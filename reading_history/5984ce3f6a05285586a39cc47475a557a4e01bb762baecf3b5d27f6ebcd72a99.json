@@ -1,0 +1,1748 @@
+{
+  "id": "knowledge-economics-009",
+  "title": "Monopoly and Pricing Power: How a Sole Seller Restricts Output to Raise Profit",
+  "level": "经济学 · 第 09 课",
+  "subtitle": "市场失灵 · 垄断定价权、边际收益与无谓损失",
+  "knowledgeCourse": "economics",
+  "exam": {
+    "type": "other"
+  },
+  "authorship": {
+    "assistant": "Antigravity"
+  },
+  "source": {
+    "kind": "original",
+    "materialLabel": "微观经济学 · 垄断、市场支配力与反垄断政策",
+    "passageLabel": "第 09 课 · 垄断与定价权：一家独大怎样少生产、多收钱？",
+    "publisher": "参考 CORE Econ《The Economy 2.0》、N. Gregory Mankiw《Principles of Economics》、Federal Reserve Education 及 IMF Finance & Development",
+    "library": [
+      {
+        "url": "https://www.core-econ.org/",
+        "label": "CORE Econ · The Economy 2.0 (The Firm and Its Customers / Market Failure)"
+      },
+      {
+        "url": "https://www.federalreserveeducation.org/",
+        "label": "Federal Reserve Education · Competition, Monopoly, and Market Structures"
+      },
+      {
+        "url": "https://www.imf.org/en/Publications/fandd",
+        "label": "IMF Finance & Development · Market Power, Competition, and Antitrust Policy"
+      }
+    ],
+    "setNumberNote": "本课紧承微观市场结构主线，拆解垄断的四大进入壁垒、单一价格垄断者为何必然满足 MR < P、无谓损失为何比高利润本身更是社会净损耗，并讨论价格歧视与反垄断/监管/专利的政策权衡。"
+  },
+  "paragraphs": [
+    {
+      "label": "P1",
+      "sentences": [
+        {
+          "sid": "p1s1",
+          "html": "Walk down a busy street lined with independent coffee shops, and you will notice that almost every cafe charges nearly the same price for a latte."
+        },
+        {
+          "sid": "p1s2",
+          "html": "Because customers can easily cross the street to a rival, each shop acts as a price taker that must accept the prevailing market price or lose its business."
+        },
+        {
+          "sid": "p1s3",
+          "html": "Now contrast that street with a regional water utility or the maker of a newly patented life-saving drug, where a single seller faces no close substitute."
+        },
+        {
+          "sid": "p1s4",
+          "html": "Such a monopolist is a price maker: although downward-sloping demand prevents it from charging an infinite price, it can deliberately raise prices by restricting how much it supplies."
+        }
+      ]
+    },
+    {
+      "label": "P2",
+      "sentences": [
+        {
+          "sid": "p2s1",
+          "html": "Monopolies rarely survive by accident; they persist because barriers to entry prevent new rivals from profitably entering the market."
+        },
+        {
+          "sid": "p2s2",
+          "html": "Sometimes the barrier is purely technological, creating a natural monopoly when huge fixed infrastructure costs—such as electricity grids or water pipes—make a single network far cheaper than two competing ones."
+        },
+        {
+          "sid": "p2s3",
+          "html": "In other cases, governments deliberately grant temporary monopolies through patents and copyrights so that firms can recover heavy research and development costs before imitators copy their breakthroughs."
+        },
+        {
+          "sid": "p2s4",
+          "html": "Digital markets often generate a third barrier known as network effects, where a platform becomes more valuable as more users join, making it hard for smaller challengers to lure people away."
+        },
+        {
+          "sid": "p2s5",
+          "html": "Finally, a firm can lock in monopoly power simply by controlling a scarce key resource that competitors cannot easily replicate."
+        }
+      ]
+    },
+    {
+      "label": "P3",
+      "sentences": [
+        {
+          "sid": "p3s1",
+          "html": "Once a firm holds a monopoly, its profit-maximizing math diverges sharply from that of a competitive seller."
+        },
+        {
+          "sid": "p3s2",
+          "html": "When a single-price monopolist wants to sell one additional unit, it cannot just lower the price for the newest customer; it must cut the price on every unit it was already selling."
+        },
+        {
+          "sid": "p3s3",
+          "html": "That price cut on earlier units drags down extra income, which is why a monopolist’s marginal revenue always lies below the price it charges."
+        },
+        {
+          "sid": "p3s4",
+          "html": "Like any firm, the monopolist stops expanding output where marginal revenue equals marginal cost, because producing beyond that point adds less revenue than cost."
+        },
+        {
+          "sid": "p3s5",
+          "html": "Yet because marginal revenue sits below price, stopping where marginal revenue meets marginal cost yields a smaller output and a higher price—leaving price well above marginal cost."
+        }
+      ]
+    },
+    {
+      "label": "P4",
+      "sentences": [
+        {
+          "sid": "p4s1",
+          "html": "Popular criticism of monopolies usually focuses on their hefty profits, yet economists such as Gregory Mankiw and the authors of CORE Econ emphasize a deeper social cost."
+        },
+        {
+          "sid": "p4s2",
+          "html": "High profits by themselves are mainly a transfer of income from buyers to the firm’s owners rather than a pure disappearance of economic value."
+        },
+        {
+          "sid": "p4s3",
+          "html": "The true waste is deadweight loss: because the monopolist keeps its price above marginal cost, potential buyers who value the good more than it costs to produce are nonetheless priced out."
+        },
+        {
+          "sid": "p4s4",
+          "html": "Every such missed transaction destroys surplus that could have made both buyer and seller better off, shrinking the total economic pie compared with a competitive market."
+        }
+      ]
+    },
+    {
+      "label": "P5",
+      "sentences": [
+        {
+          "sid": "p5s1",
+          "html": "Interestingly, a firm with market power does not always charge every customer the same uniform price."
+        },
+        {
+          "sid": "p5s2",
+          "html": "Through price discrimination—such as student movie discounts, early-bird airline fares, or tiered software subscriptions—firms separate buyers by their willingness to pay."
+        },
+        {
+          "sid": "p5s3",
+          "html": "Because lowering the price for budget-conscious students no longer forces the seller to discount tickets for business travelers, the firm becomes willing to serve customers it would otherwise exclude."
+        },
+        {
+          "sid": "p5s4",
+          "html": "Ironically, this strategy can expand total output and shrink deadweight loss, moving overall production closer to the socially efficient level."
+        },
+        {
+          "sid": "p5s5",
+          "html": "The catch is distributional: while more trades occur, price discrimination captures a larger share of consumer surplus and shifts it straight into corporate profits."
+        }
+      ]
+    },
+    {
+      "label": "P6",
+      "sentences": [
+        {
+          "sid": "p6s1",
+          "html": "Dealing with monopoly power therefore forces policymakers to balance competing goals rather than follow a single blanket rule."
+        },
+        {
+          "sid": "p6s2",
+          "html": "Where competition is workable, antitrust authorities step in to break up price-fixing cartels and block mergers that would concentrate too much market power in one firm."
+        },
+        {
+          "sid": "p6s3",
+          "html": "For natural monopolies like local power grids, breaking up the network would wastefully duplicate infrastructure, so regulators often allow one provider while capping its prices or return on investment."
+        },
+        {
+          "sid": "p6s4",
+          "html": "And in patent-protected industries, societies knowingly accept temporary monopoly pricing in the short run as a deliberate trade-off to motivate costly long-run innovation."
+        }
+      ]
+    }
+  ],
+  "questions": [],
+  "sentenceAnalysis": {
+    "p1s1": {
+      "translation": "沿着一条开满独立咖啡馆的热闹街道走一走，你会发现几乎每家店的拿铁定价都差不多。",
+      "plainExplain": "说白了：如果一条街上有十几家咖啡店，大家卖的东西差不多，价格自然会被“拉齐”。本句用最常见的街景开篇，为下一句引出“价格接受者”做直观铺垫。",
+      "readingSteps": [
+        {
+          "role": "祈使句表条件",
+          "en": "Walk down a busy street lined with independent coffee shops,",
+          "zh": "沿着一条开满独立咖啡馆的热闹街道走一走，"
+        },
+        {
+          "role": "结果主句主干",
+          "en": "and you will notice",
+          "zh": "你就会注意到"
+        },
+        {
+          "role": "宾语从句",
+          "en": "that almost every cafe charges nearly the same price for a latte.",
+          "zh": "几乎每家咖啡馆卖一杯拿铁的价格都差不多。"
+        }
+      ],
+      "vocab": [
+        {
+          "word": "independent",
+          "pos": "adj.",
+          "zh": "独立经营的",
+          "note": "在商业语境里指非连锁的小店，彼此独立定价、互相竞争"
+        },
+        {
+          "word": "charge",
+          "pos": "v.",
+          "zh": "收费；要价",
+          "note": "固定搭配 charge + 价格 + for + 商品，表示“对某物收多少钱”"
+        }
+      ],
+      "phrases": [
+        {
+          "en": "lined with",
+          "zh": "沿街排满……的；两旁林立着……的",
+          "note": "过去分词短语作后置定语，修饰 a busy street，相当于 which is lined with"
+        },
+        {
+          "en": "charge ... for ...",
+          "zh": "就某物收取……费用",
+          "note": "阅读价格类句子时要成对抓出 charge 与介词 for，切勿把 for 译成“为了”"
+        }
+      ],
+      "grammar": [
+        {
+          "label": "祈使句 + and + 陈述句（隐含条件）",
+          "tag": "重点复现",
+          "focus": "Walk down a busy street lined with independent coffee shops, and you will notice",
+          "body": "句首动词原形 Walk 构成的祈使句加上 and，在逻辑上等同于 If you walk down...（如果你沿着……走，你就会发现）。其中 lined with independent coffee shops 是过去分词短语作后置定语修饰 street，并非主句谓语。"
+        }
+      ]
+    },
+    "p1s2": {
+      "translation": "由于顾客可以轻松穿过马路去竞争对手那里，每家店都只能充当价格接受者，必须接受通行的市场价格，否则就会丢掉生意。",
+      "plainExplain": "说白了：你敢把拿铁涨五块钱，客人扭头就去对面买，所以你根本说了不算，只能跟着市场价走。这句顺着上句现象给出经济学定义——什么叫“价格接受者”。",
+      "readingSteps": [
+        {
+          "role": "原因状语从句",
+          "en": "Because customers can easily cross the street to a rival,",
+          "zh": "因为顾客可以轻松穿过马路去竞争对手那里，"
+        },
+        {
+          "role": "主句主干",
+          "en": "each shop acts as a price taker",
+          "zh": "每家店都充当着价格接受者的角色"
+        },
+        {
+          "role": "定语从句（含 or 表否则）",
+          "en": "that must accept the prevailing market price or lose its business.",
+          "zh": "即必须接受通行市场价，否则就会丢掉生意。"
+        }
+      ],
+      "vocab": [
+        {
+          "word": "rival",
+          "pos": "n.",
+          "zh": "竞争对手",
+          "note": "比 competitor 更简短生动，常指直接抢生意的同行"
+        },
+        {
+          "word": "prevailing",
+          "pos": "adj.",
+          "zh": "通行的；现行普遍的",
+          "note": "在经济学里 prevailing market price 特指“当前通行的市场价”"
+        }
+      ],
+      "phrases": [
+        {
+          "en": "act as",
+          "zh": "充当；起……的作用",
+          "note": "后接角色或身份名词，此处引出经济学核心角色 a price taker"
+        },
+        {
+          "en": "price taker",
+          "zh": "价格接受者",
+          "note": "完全竞争市场的核心术语，指单个卖家无力左右市场价格，只能被动接受"
+        }
+      ],
+      "grammar": [
+        {
+          "label": "定语从句中的并列情态结构与 or 表“否则”",
+          "tag": "限定词避坑",
+          "focus": "that must accept the prevailing market price or lose its business",
+          "body": "关系代词 that 指代先行词 a price taker，引导定语从句；从句里 must accept ... or lose ... 用 or 连接两种对立后果，译作“必须……否则就会……”，注意 lose 与 accept 并列受同一语境约束，主语仍是 each shop。"
+        }
+      ]
+    },
+    "p1s3": {
+      "translation": "现在把那条街与一家地区性自来水公司，或某款新获专利的救命药制造商对比一下：在那里，单一卖家根本没有相近的替代品。",
+      "plainExplain": "说白了：咖啡可以换一家喝，但停水了你没法去对面街接管子，救命药在专利期内也只有它家能卖。这句通过强烈反差，把视线从竞争市场切到垄断市场。",
+      "readingSteps": [
+        {
+          "role": "祈使句主干（对比引导）",
+          "en": "Now contrast that street with a regional water utility or the maker of a newly patented life-saving drug,",
+          "zh": "现在把那条街与地区水务公司或新专利救命药厂商对比一下，"
+        },
+        {
+          "role": "非限制性定语从句",
+          "en": "where a single seller faces no close substitute.",
+          "zh": "在这类场景中单一卖家面对的是没有相近替代品的局面。"
+        }
+      ],
+      "vocab": [
+        {
+          "word": "utility",
+          "pos": "n.",
+          "zh": "公用事业公司（水、电、气等）",
+          "note": "熟词僻义！日常可指“实用性”，在经济学和公共政策中常指水电气等公用事业企业"
+        },
+        {
+          "word": "substitute",
+          "pos": "n.",
+          "zh": "替代品",
+          "note": "close substitute 指“相近替代品”，有没有替代品是判断垄断力的核心标尺"
+        }
+      ],
+      "phrases": [
+        {
+          "en": "contrast A with B",
+          "zh": "将 A 与 B 进行对比",
+          "note": "固定动词搭配，注意介词用 with，先找 with 就能分清对比双方"
+        },
+        {
+          "en": "close substitute",
+          "zh": "相近替代品",
+          "note": "微观经济学高频术语，指功能与体验高度接近、能让买家轻易改买的商品"
+        }
+      ],
+      "grammar": [
+        {
+          "label": "关系副词 where 引导抽象场景定语从句",
+          "tag": "指代",
+          "focus": "where a single seller faces no close substitute",
+          "body": "关系副词 where 并非只修饰物理地点，这里回指前面提到的两类市场情境（水务公司和专利药市场），相当于 in which，用来补充说明“在这类没有替代品的市场环境中”。"
+        }
+      ]
+    },
+    "p1s4": {
+      "translation": "这样的垄断者就是价格制定者：尽管向下倾斜的需求曲线阻止它收取无穷高的价格，它仍然可以通过限制供应量来刻意抬高售价。",
+      "plainExplain": "说白了：一家独大不等于能漫天要价到一百万，因为太贵了大家也会少买甚至不买；它真正的杀手锏是“少卖点货、把价抬高”。这句直接点破本课副标题的核心机制。",
+      "readingSteps": [
+        {
+          "role": "主句主干",
+          "en": "Such a monopolist is a price maker:",
+          "zh": "这样的垄断者就是价格制定者："
+        },
+        {
+          "role": "让步状语从句",
+          "en": "although downward-sloping demand prevents it from charging an infinite price,",
+          "zh": "尽管向下倾斜的需求阻止它收取无穷高的价格，"
+        },
+        {
+          "role": "解释主句",
+          "en": "it can deliberately raise prices by restricting how much it supplies.",
+          "zh": "它仍可通过限制供应量来刻意抬高价格。"
+        }
+      ],
+      "vocab": [
+        {
+          "word": "monopolist",
+          "pos": "n.",
+          "zh": "垄断者；垄断企业",
+          "note": "由 monopoly（垄断）派生的执行者名词，注意区别于形容词 monopolistic"
+        },
+        {
+          "word": "deliberately",
+          "pos": "adv.",
+          "zh": "刻意地；有意地",
+          "note": "强调限产涨价是精明算计后的主动策略，而非产能不足"
+        }
+      ],
+      "phrases": [
+        {
+          "en": "price maker",
+          "zh": "价格制定者",
+          "note": "与前文 price taker 直接对仗，指能通过调整产量左右市场价格的卖家"
+        },
+        {
+          "en": "prevent ... from doing",
+          "zh": "阻止……做某事",
+          "note": "高频动词框架，主语是 downward-sloping demand，宾语 it 指代 monopolist"
+        }
+      ],
+      "grammar": [
+        {
+          "label": "冒号解释 + although 让步从句与方式状语",
+          "tag": "重点复现",
+          "focus": "although downward-sloping demand prevents it from charging an infinite price, it can deliberately raise prices by restricting how much it supplies",
+          "body": "冒号后用 although 引导让步从句先划清垄断定价权的边界（不能无限涨价），主句再用 by + 动名词 restricting 说明具体手段，其中 how much it supplies 是宾语从句作 restricting 的宾语，点明“靠控量来控价”。"
+        }
+      ]
+    },
+    "p2s1": {
+      "translation": "垄断很少是偶然存续的；它们之所以能持续存在，是因为进入壁垒阻止了新竞争者有利可图地进入市场。",
+      "plainExplain": "说白了：如果某个行业躺着赚大钱，别人早就冲进来分一杯羹了；一家公司能长期独大，背后一定有一道挡住后来者的“门槛”。这句作为第二段总起句，引出垄断的四大来源。",
+      "readingSteps": [
+        {
+          "role": "主句第一分句",
+          "en": "Monopolies rarely survive by accident;",
+          "zh": "垄断很少靠偶然存续；"
+        },
+        {
+          "role": "分号后主句主干",
+          "en": "they persist",
+          "zh": "它们得以持续存在"
+        },
+        {
+          "role": "原因状语从句",
+          "en": "because barriers to entry prevent new rivals from profitably entering the market.",
+          "zh": "是因为进入壁垒阻止了新对手有利可图地进入市场。"
+        }
+      ],
+      "vocab": [
+        {
+          "word": "persist",
+          "pos": "v.",
+          "zh": "持续存在；延续",
+          "note": "比 last 更正式，强调在外部压力下依然稳固存在"
+        },
+        {
+          "word": "profitably",
+          "pos": "adv.",
+          "zh": "有利可图地",
+          "note": "修饰 entering，精准说明新对手不是绝对进不来，而是进来就会亏钱"
+        }
+      ],
+      "phrases": [
+        {
+          "en": "by accident",
+          "zh": "偶然地；碰巧",
+          "note": "固定介词短语，前有否定副词 rarely，合起来表示“绝非偶然”"
+        },
+        {
+          "en": "barriers to entry",
+          "zh": "进入壁垒；市场准入门槛",
+          "note": "产业经济学核心术语，注意介词必须用 to，不能误写成 barriers of entry"
+        }
+      ],
+      "grammar": [
+        {
+          "label": "分号并列因果与副词修饰动名词",
+          "tag": "限定词避坑",
+          "focus": "prevent new rivals from profitably entering the market",
+          "body": "分号连接两个紧密相关的完整句子，后句 they 回指 Monopolies；from profitably entering 中副词 profitably 置于动名词 entering 之前，限定了进入壁垒的真实含义——即便法律没明文禁止，高成本也会让新对手无利可图。"
+        }
+      ]
+    },
+    "p2s2": {
+      "translation": "有时这种壁垒纯属技术原因：当电网或自来水管道等巨额固定基础设施成本让单一网络比两张相互竞争的网络便宜得多时，就会形成自然垄断。",
+      "plainExplain": "说白了：在一个小区里铺两套互不连通的自来水管或电网，重复修路挖坑太烧钱了，反而让每户水电费更贵；所以这种重资产行业天生只适合一家来干，这就叫“自然垄断”。",
+      "readingSteps": [
+        {
+          "role": "主句主干",
+          "en": "Sometimes the barrier is purely technological,",
+          "zh": "有时这种壁垒纯粹是技术性的，"
+        },
+        {
+          "role": "现在分词结果状语",
+          "en": "creating a natural monopoly",
+          "zh": "从而形成自然垄断"
+        },
+        {
+          "role": "时间/条件状语从句（含破折号举例）",
+          "en": "when huge fixed infrastructure costs—such as electricity grids or water pipes—make a single network far cheaper than two competing ones.",
+          "zh": "即当电网或水管等巨额固定基建成本使单一网络比两个竞争网络便宜得多时。"
+        }
+      ],
+      "vocab": [
+        {
+          "word": "infrastructure",
+          "pos": "n.",
+          "zh": "基础设施",
+          "note": "指电网、管网、铁路等前期投入极大、建成后可供大量用户共用的底层设施"
+        },
+        {
+          "word": "grid",
+          "pos": "n.",
+          "zh": "电网；输电网络",
+          "note": "electricity grids 是自然垄断最经典的教科书案例"
+        }
+      ],
+      "phrases": [
+        {
+          "en": "natural monopoly",
+          "zh": "自然垄断",
+          "note": "经济学核心概念，指由于规模经济极强，由一家企业供应全市场比多家竞争总成本更低"
+        },
+        {
+          "en": "fixed infrastructure costs",
+          "zh": "固定基础设施成本",
+          "note": "无论发多少度电，铺设线路的巨额前期投入都必须先掏出来"
+        }
+      ],
+      "grammar": [
+        {
+          "label": "破折号插入语 + make 复合宾语 + 代词 ones 回指",
+          "tag": "指代",
+          "focus": "make a single network far cheaper than two competing ones",
+          "body": "破折号里的 such as electricity grids or water pipes 是插入举例，阅读时可先跳过直接连读 costs make ...；make + 宾语（a single network）+ 宾补（far cheaper）表“使……便宜得多”；句尾 ones 复数代词回指前面单数名词 network，避免重复。"
+        }
+      ]
+    },
+    "p2s3": {
+      "translation": "在另一些情况下，政府会通过专利和版权刻意授予临时垄断权，以便企业在模仿者复制其突破成果之前，能够收回高昂的研发成本。",
+      "plainExplain": "说白了：药企花十年砸几十亿研发一款新药，如果刚上市就被别家低价仿制，以后就没人愿意搞研发了。所以国家故意给它一段“独家售卖期”，让它先把本钱赚回来。",
+      "readingSteps": [
+        {
+          "role": "状语短语",
+          "en": "In other cases,",
+          "zh": "在另一些情况下，"
+        },
+        {
+          "role": "主句主干",
+          "en": "governments deliberately grant temporary monopolies through patents and copyrights",
+          "zh": "政府通过专利和版权刻意授予临时垄断权"
+        },
+        {
+          "role": "目的状语从句",
+          "en": "so that firms can recover heavy research and development costs",
+          "zh": "以便企业能够收回沉重的研发成本"
+        },
+        {
+          "role": "时间状语从句",
+          "en": "before imitators copy their breakthroughs.",
+          "zh": "赶在模仿者复制其突破成果之前。"
+        }
+      ],
+      "vocab": [
+        {
+          "word": "grant",
+          "pos": "v.",
+          "zh": "授予；准予",
+          "note": "常用于官方或法律机构正式赋予权利，如 grant a patent / monopoly"
+        },
+        {
+          "word": "recover",
+          "pos": "v.",
+          "zh": "收回（成本）；弥补",
+          "note": "熟词僻义！这里不是“身体康复”，而是商业高频义“把投入的成本赚回来”"
+        },
+        {
+          "word": "breakthrough",
+          "pos": "n.",
+          "zh": "重大突破",
+          "note": "由 break + through 构成，常指科研、医药或技术上的关键进展"
+        }
+      ],
+      "phrases": [
+        {
+          "en": "in other cases",
+          "zh": "在另一些情况下",
+          "note": "承接上句 Sometimes，用来流畅引出第二种垄断成因"
+        },
+        {
+          "en": "research and development",
+          "zh": "研究与开发（简称 R&D）",
+          "note": "商业与经济学高频固定搭配，修饰 costs 表示研发投入"
+        }
+      ],
+      "grammar": [
+        {
+          "label": "so that 目的从句嵌套 before 时间从句",
+          "tag": "重点复现",
+          "focus": "so that firms can recover heavy research and development costs before imitators copy their breakthroughs",
+          "body": "主句说明政策动作（授予临时专利垄断），so that 引导目的状语从句说明政策意图（收回研发成本），其内部又嵌套了 before 引导的时间状语从句，点出专利保护的时间窗口本质：抢在仿制者涌入前完成回报。"
+        }
+      ]
+    },
+    "p2s4": {
+      "translation": "数字市场往往会产生第三种壁垒，称为网络效应：随着越多用户加入，一个平台就变得越有价值，从而让规模较小的挑战者很难把人吸引走。",
+      "plainExplain": "说白了：你用某个聊天软件或电商平台，不是因为它界面多好看，而是因为你的朋友和商家全在上面；人越多越好用，小平台就算做得再精致也很难挖走用户。这句补充了互联网时代最典型的垄断成因。",
+      "readingSteps": [
+        {
+          "role": "主句主干",
+          "en": "Digital markets often generate a third barrier known as network effects,",
+          "zh": "数字市场往往产生称为网络效应的第三种壁垒，"
+        },
+        {
+          "role": "非限制性定语从句",
+          "en": "where a platform becomes more valuable as more users join,",
+          "zh": "即随着更多用户加入，平台会变得更有价值，"
+        },
+        {
+          "role": "现在分词结果状语（含形式宾语 it）",
+          "en": "making it hard for smaller challengers to lure people away.",
+          "zh": "从而让规模较小的挑战者很难把用户吸引走。"
+        }
+      ],
+      "vocab": [
+        {
+          "word": "challenger",
+          "pos": "n.",
+          "zh": "挑战者；后起竞争者",
+          "note": "在商业语境里特指试图打破行业巨头地位的新锐公司"
+        },
+        {
+          "word": "lure",
+          "pos": "v.",
+          "zh": "吸引；引诱",
+          "note": "lure ... away 形象地写出把老平台用户“挖走”的费劲过程"
+        }
+      ],
+      "phrases": [
+        {
+          "en": "known as",
+          "zh": "被称为……；以……著称",
+          "note": "过去分词短语作后置定语，用来正式引入专业名词 network effects"
+        },
+        {
+          "en": "network effects",
+          "zh": "网络效应",
+          "note": "数字经济核心术语，指产品或服务的价值随用户规模扩大而递增的机制"
+        },
+        {
+          "en": "lure ... away",
+          "zh": "把……吸引走；挖走",
+          "note": "动副短语，此处宾语为 people，指代留在巨头平台上的用户"
+        }
+      ],
+      "grammar": [
+        {
+          "label": "making it + adj. + for sb. to do 形式宾语结构",
+          "tag": "重点复现",
+          "focus": "making it hard for smaller challengers to lure people away",
+          "body": "现在分词 making 引导结果状语，总结前文网络效应带来的市场后果；其中 it 是形式宾语，真正宾语是后面的不定式短语 to lure people away，for smaller challengers 引出不定式的逻辑主语，结构紧凑清晰。"
+        }
+      ]
+    },
+    "p2s5": {
+      "translation": "最后，一家企业也可以仅仅通过控制某种竞争对手难以复制的稀缺关键资源，来锁定垄断地位。",
+      "plainExplain": "说白了：最朴素的一种垄断就是“源头全在我手里”——比如独霸某种稀有矿产或独家核心牌照，别人连原材料都拿不到，自然没法跟你竞争。这句用第四种来源干净收束全段。",
+      "readingSteps": [
+        {
+          "role": "主句主干",
+          "en": "Finally, a firm can lock in monopoly power",
+          "zh": "最后，一家企业可以锁定垄断权力"
+        },
+        {
+          "role": "方式状语",
+          "en": "simply by controlling a scarce key resource",
+          "zh": "只需通过控制一种稀缺关键资源"
+        },
+        {
+          "role": "定语从句",
+          "en": "that competitors cannot easily replicate.",
+          "zh": "一种竞争对手无法轻易复制的资源。"
+        }
+      ],
+      "vocab": [
+        {
+          "word": "scarce",
+          "pos": "adj.",
+          "zh": "稀缺的；紧缺的",
+          "note": "经济学基础词，与 scarcity（稀缺性）同源"
+        },
+        {
+          "word": "replicate",
+          "pos": "v.",
+          "zh": "复制；仿制",
+          "note": "比 copy 更正式，常用于技术、商业模式或资源的复刻"
+        }
+      ],
+      "phrases": [
+        {
+          "en": "lock in",
+          "zh": "锁定；牢牢占据",
+          "note": "动词短语，在商业文本中常表示把优势、利润或市场地位稳固下来"
+        },
+        {
+          "en": "monopoly power",
+          "zh": "垄断力量；市场支配力",
+          "note": "指企业维持高于竞争水平价格的能力"
+        }
+      ],
+      "grammar": [
+        {
+          "label": "by + 动名词方式状语 + 限制性定语从句",
+          "tag": "限定词避坑",
+          "focus": "simply by controlling a scarce key resource that competitors cannot easily replicate",
+          "body": "副词 simply 修饰整个介词短语 by controlling...，突出这种途径的直接性；关系代词 that 引导定语从句修饰 a scarce key resource，在从句中作 replicate 的宾语，点明资源必须满足“难以复制”才能形成壁垒。"
+        }
+      ]
+    },
+    "p3s1": {
+      "translation": "一旦企业掌握了垄断地位，它追求利润最大化的算账逻辑就会与竞争型卖家截然不同。",
+      "plainExplain": "说白了：前两段讲完了“垄断是怎么来的”，从这一句开始进入全课最硬核的部分——拿到定价权之后，垄断企业到底怎么算账、为什么会故意少卖货？",
+      "readingSteps": [
+        {
+          "role": "时间/条件状语从句",
+          "en": "Once a firm holds a monopoly,",
+          "zh": "一旦企业掌握了垄断地位，"
+        },
+        {
+          "role": "主句主干",
+          "en": "its profit-maximizing math diverges sharply",
+          "zh": "它的利润最大化算账逻辑就会急剧偏离"
+        },
+        {
+          "role": "介词短语（含代词 that）",
+          "en": "from that of a competitive seller.",
+          "zh": "与竞争型卖家的那套逻辑截然不同。"
+        }
+      ],
+      "vocab": [
+        {
+          "word": "diverge",
+          "pos": "v.",
+          "zh": "分叉；出现分歧；偏离",
+          "note": "常与介词 from 连用，diverge sharply from 表示“与……截然不同”"
+        },
+        {
+          "word": "profit-maximizing",
+          "pos": "adj.",
+          "zh": "利润最大化的",
+          "note": "复合形容词（名词 + 现在分词），用来修饰 math/behavior/output"
+        }
+      ],
+      "phrases": [
+        {
+          "en": "diverge sharply from",
+          "zh": "与……截然不同；与……大幅背离",
+          "note": "动词 + 副词 + 介词搭配，常用于对比两种机制或模型的差异"
+        },
+        {
+          "en": "that of",
+          "zh": "……的那一个（逻辑/情况）",
+          "note": "比较结构中用 that 替代前文单数不可数或单数名词，避免重复"
+        }
+      ],
+      "grammar": [
+        {
+          "label": "指示代词 that 在比较结构中的回指",
+          "tag": "指代",
+          "focus": "diverges sharply from that of a competitive seller",
+          "body": "这里的 that 不是从句连词，而是指示代词，专门回指主句主语中的不可数名词 math（利润最大化的计算逻辑）；完整含义是 from the profit-maximizing math of a competitive seller，比较对象必须保持同类对称。"
+        }
+      ]
+    },
+    "p3s2": {
+      "translation": "当单一价格垄断者想多卖出一件商品时，它不能只给最新的那位顾客降价，而必须把此前已经在卖的每一件商品都一起降价。",
+      "plainExplain": "说白了：假设你本来 70 块能卖 3 杯，想多卖第 4 杯给只肯出 60 块的新客人；只要你标统一价，前面那 3 个老客人也只要付 60 块，每杯白白少收 10 块！这句点破了垄断定价最反直觉的机关。",
+      "readingSteps": [
+        {
+          "role": "时间/条件状语从句",
+          "en": "When a single-price monopolist wants to sell one additional unit,",
+          "zh": "当单一价格垄断者想多卖出一单位商品时，"
+        },
+        {
+          "role": "第一分句",
+          "en": "it cannot just lower the price for the newest customer;",
+          "zh": "它不能只给最新顾客降价；"
+        },
+        {
+          "role": "分号后核心结论（含省 that 定从）",
+          "en": "it must cut the price on every unit it was already selling.",
+          "zh": "它必须对已经在售的每一单位商品都降价。"
+        }
+      ],
+      "vocab": [
+        {
+          "word": "single-price",
+          "pos": "adj.",
+          "zh": "统一定价的；单一价格的",
+          "note": "精确限定前提：对所有买家标同一个价（与第 5 段的价格歧视形成对照）"
+        },
+        {
+          "word": "additional",
+          "pos": "adj.",
+          "zh": "额外的；新增的",
+          "note": "经济学里 one additional unit 就是“边际上的那一单位”"
+        }
+      ],
+      "phrases": [
+        {
+          "en": "lower the price for",
+          "zh": "为……降低价格",
+          "note": "注意介词 for 接降价受益对象（the newest customer）"
+        },
+        {
+          "en": "cut the price on",
+          "zh": "对（某批商品）降价",
+          "note": "注意介词 on 接被降价的商品单位（every unit），与前文的 for 形成精准分工"
+        }
+      ],
+      "grammar": [
+        {
+          "label": "省略关系代词的定语从句 + 过去进行时对照",
+          "tag": "省略陷阱",
+          "focus": "every unit it was already selling",
+          "body": "every unit 后面省略了作 selling 宾语的关系代词 that/which，完整为 every unit (that) it was already selling；动词用过去进行时 was already selling，强调“在决定降价扩产之前原本就已经能高价卖掉的那些销量”。"
+        }
+      ]
+    },
+    "p3s3": {
+      "translation": "对原有销量的这次降价拉低了新增收入，这就是为什么垄断者的边际收益总是低于它所收取的价格。",
+      "plainExplain": "说白了：多卖第 4 件进账 60 块，但前面 3 件各少赚 10 块（亏了 30 块），算总账你净增的收入其实只有 30 块，远低于 60 块的标价！这就是微观经济学里铁一般的结论：垄断者的 MR 永远小于 P。",
+      "readingSteps": [
+        {
+          "role": "主句主干",
+          "en": "That price cut on earlier units drags down extra income,",
+          "zh": "对原有销量的那次降价拉低了额外收入，"
+        },
+        {
+          "role": "非限制性定语从句（含表语从句）",
+          "en": "which is why a monopolist’s marginal revenue always lies below the price it charges.",
+          "zh": "这就是为什么垄断者的边际收益总是低于其售价。"
+        }
+      ],
+      "vocab": [
+        {
+          "word": "revenue",
+          "pos": "n.",
+          "zh": "收入；营业额",
+          "note": "注意区分 revenue（总收入/营收，未扣成本）与 profit（利润，扣完成本剩下的）"
+        },
+        {
+          "word": "marginal",
+          "pos": "adj.",
+          "zh": "边际的；每多一单位带来的",
+          "note": "经济学核心思维词，指“再多做一单位”引起的增量变化"
+        }
+      ],
+      "phrases": [
+        {
+          "en": "drag down",
+          "zh": "拉低；拖累",
+          "note": "动词短语，生动表达老销量降价损失把总营收增量“往下拽”的效果"
+        },
+        {
+          "en": "marginal revenue",
+          "zh": "边际收益（MR）",
+          "note": "每多卖出一单位商品所带来的总收入净增量"
+        },
+        {
+          "en": "lie below",
+          "zh": "位于……下方；低于……",
+          "note": "在坐标系曲线语境中非常地道，直接对应 MR 曲线整条压在需求曲线 P 下方"
+        }
+      ],
+      "grammar": [
+        {
+          "label": "which 引导非限制性定语从句指代整句 + 省关系代词定从",
+          "tag": "省略陷阱",
+          "focus": "which is why a monopolist’s marginal revenue always lies below the price it charges",
+          "body": "逗号后的 which 指代前面整句话（降价拉低额外收入这一事实），构成 which is why...（这就是……的原因）；句尾 the price it charges 省略了关系代词 that/which，完整为 the price (that) it charges。"
+        }
+      ]
+    },
+    "p3s4": {
+      "translation": "与任何企业一样，垄断者会在边际收益等于边际成本的地方停止扩产，因为超过那个点再继续生产，增加的收入会少于增加的成本。",
+      "plainExplain": "说白了：不管是不是垄断，老板算账的底线都一样——“多做一件多赚的钱”只要还大于“多做一件花的钱”，就继续做；一旦两边打平（MR = MC）就立刻停手，再多做就是倒贴钱。",
+      "readingSteps": [
+        {
+          "role": "类比状语",
+          "en": "Like any firm,",
+          "zh": "和任何企业一样，"
+        },
+        {
+          "role": "主句主干",
+          "en": "the monopolist stops expanding output",
+          "zh": "垄断者会停止扩大产量"
+        },
+        {
+          "role": "地点状语从句",
+          "en": "where marginal revenue equals marginal cost,",
+          "zh": "在边际收益等于边际成本之处，"
+        },
+        {
+          "role": "原因状语从句（动名词作主语）",
+          "en": "because producing beyond that point adds less revenue than cost.",
+          "zh": "因为超过那个点继续生产所增加的收入会少于成本。"
+        }
+      ],
+      "vocab": [
+        {
+          "word": "output",
+          "pos": "n.",
+          "zh": "产量；产出",
+          "note": "微观经济学里特指企业选择生产的商品数量 Q"
+        },
+        {
+          "word": "equal",
+          "pos": "v.",
+          "zh": "等于；与……相等",
+          "note": "此处作及物动词直接接宾语 marginal cost，不加介词 to"
+        }
+      ],
+      "phrases": [
+        {
+          "en": "stop doing",
+          "zh": "停止做某事",
+          "note": "stop expanding output 意为“不再继续扩产”，切勿与 stop to do（停下来去做另一件事）混淆"
+        },
+        {
+          "en": "marginal cost",
+          "zh": "边际成本（MC）",
+          "note": "每多生产一单位商品所增加的总成本"
+        },
+        {
+          "en": "beyond that point",
+          "zh": "超过那个点（产量阈值）",
+          "note": "that point 回指 MR = MC 对应的最优产量点"
+        }
+      ],
+      "grammar": [
+        {
+          "label": "where 引导地点状语从句 + 动名词作从句主语",
+          "tag": "重点复现",
+          "focus": "because producing beyond that point adds less revenue than cost",
+          "body": "主句中 where 引导地点状语从句（在图上 MR 与 MC 相交的那一点）；because 从句以动名词短语 producing beyond that point 作主语，谓语动词用单数 adds，简明解释为何不能越过 MR = MC 继续扩产。"
+        }
+      ]
+    },
+    "p3s5": {
+      "translation": "然而，正是由于边际收益位于价格下方，在边际收益与边际成本相遇处停产就会带来更低的产量和更高的价格——使售价远高于边际成本。",
+      "plainExplain": "说白了：把前两句拼在一起，谜底就彻底揭晓了！垄断者看着 MR 停手，可 MR 比价格 P 低一大截，所以它早早就收手不干了；结果就是货卖得比竞争市场少、价定得比竞争市场高，而且售价远远高出造一件的成本（P > MC）。",
+      "readingSteps": [
+        {
+          "role": "转折原因从句",
+          "en": "Yet because marginal revenue sits below price,",
+          "zh": "然而由于边际收益位于价格下方，"
+        },
+        {
+          "role": "动名词作主句主语",
+          "en": "stopping where marginal revenue meets marginal cost",
+          "zh": "在边际收益与边际成本相交处停手"
+        },
+        {
+          "role": "主句谓语与宾语",
+          "en": "yields a smaller output and a higher price—",
+          "zh": "会产生更小的产量和更高的价格——"
+        },
+        {
+          "role": "破折号后分词结果状语",
+          "en": "leaving price well above marginal cost.",
+          "zh": "从而让售价远高于边际成本。"
+        }
+      ],
+      "vocab": [
+        {
+          "word": "yield",
+          "pos": "v.",
+          "zh": "产生；带来（某种结果）",
+          "note": "学术和经济学高频动词，比 produce 更常用于指机制推导出的“结果/产出”"
+        },
+        {
+          "word": "well",
+          "pos": "adv.",
+          "zh": "远远地；大大地",
+          "note": "熟词僻义！放在 above / below / beyond 前作程度副词，well above 表示“远高于”"
+        }
+      ],
+      "phrases": [
+        {
+          "en": "sit below",
+          "zh": "位于……下方",
+          "note": "与前文 lie below 同义替换，让图表曲线的位置关系更有画面感"
+        },
+        {
+          "en": "well above",
+          "zh": "远高于……",
+          "note": "程度副词 well + 介词 above，精准刻画垄断加价（P > MC）的幅度"
+        }
+      ],
+      "grammar": [
+        {
+          "label": "动名词短语作主语 + leave 复合宾语表结果",
+          "tag": "重点复现",
+          "focus": "stopping where marginal revenue meets marginal cost yields a smaller output and a higher price—leaving price well above marginal cost",
+          "body": "主句真正的主语是包含 where 从句的动名词短语 stopping where marginal revenue meets marginal cost，因此谓语用单数 yields；破折号后现在分词 leaving 作结果状语，构成 leave + 宾语（price）+ 介词短语宾补（well above marginal cost）。"
+        }
+      ]
+    },
+    "p4s1": {
+      "translation": "大众对垄断的批评通常集中在它们丰厚的利润上，但格雷戈里·曼昆及《CORE 经济学》的作者等经济学家强调的是一种更深层的社会成本。",
+      "plainExplain": "说白了：普通人骂垄断，第一反应往往是“它赚太多暴利了”；但经济学家看得更深——暴利其实还不是最伤社会的病根。这句用转折自然引出“无谓损失”这一核心评价标准。",
+      "readingSteps": [
+        {
+          "role": "第一分句",
+          "en": "Popular criticism of monopolies usually focuses on their hefty profits,",
+          "zh": "大众对垄断的批评通常聚焦于它们丰厚的利润，"
+        },
+        {
+          "role": "转折主句",
+          "en": "yet economists such as Gregory Mankiw and the authors of CORE Econ emphasize a deeper social cost.",
+          "zh": "然而曼昆和 CORE 经济学作者等经济学家强调的是更深层的社会成本。"
+        }
+      ],
+      "vocab": [
+        {
+          "word": "hefty",
+          "pos": "adj.",
+          "zh": "丰厚的；可观的；沉重的",
+          "note": "修饰 profits / fees / fines 时非常地道，带有一点“数额相当大”的色彩"
+        },
+        {
+          "word": "emphasize",
+          "pos": "v.",
+          "zh": "强调；着重指出",
+          "note": "及物动词直接接宾语，不要误加介词 on"
+        }
+      ],
+      "phrases": [
+        {
+          "en": "focus on",
+          "zh": "聚焦于；把注意力集中在",
+          "note": "高频动词搭配，此处主语为抽象名词 Popular criticism"
+        },
+        {
+          "en": "social cost",
+          "zh": "社会成本",
+          "note": "福利经济学核心术语，衡量一项市场行为对整个社会总福利造成的净损失"
+        }
+      ],
+      "grammar": [
+        {
+          "label": "yet 并列转折句与长主语识别",
+          "tag": "重点复现",
+          "focus": "yet economists such as Gregory Mankiw and the authors of CORE Econ emphasize a deeper social cost",
+          "body": "yet 作为并列连词引导强烈语义转折（相当于 but，语气更正式）；后半句核心主语是 economists，such as 引导的举例成分较长，阅读时需跳过举例直接抓主干 economists emphasize a deeper social cost。"
+        }
+      ]
+    },
+    "p4s2": {
+      "translation": "高额利润本身主要只是收入从买家向企业所有者的一次转移，而不是经济价值的凭空消失。",
+      "plainExplain": "说白了：你买东西多掏的 40 块钱进了老板口袋，对你来说是肉疼，但钱并没有被烧掉，只是从你的钱包搬到了股东的钱包里。这句解释了为什么经济学家不把“高利润”本身直接等同于社会总损失。",
+      "readingSteps": [
+        {
+          "role": "主句主语（含反身代词）",
+          "en": "High profits by themselves",
+          "zh": "高额利润本身"
+        },
+        {
+          "role": "系表结构主干",
+          "en": "are mainly a transfer of income from buyers to the firm’s owners",
+          "zh": "主要是收入从买家向企业所有者的转移"
+        },
+        {
+          "role": "对比排除结构",
+          "en": "rather than a pure disappearance of economic value.",
+          "zh": "而不是经济价值的纯粹消失。"
+        }
+      ],
+      "vocab": [
+        {
+          "word": "transfer",
+          "pos": "n.",
+          "zh": "转移；划转",
+          "note": "经济学里 transfer 指财富在不同主体间换手，总量未增未减"
+        },
+        {
+          "word": "disappearance",
+          "pos": "n.",
+          "zh": "消失；凭空蒸发",
+          "note": "与 transfer 形成鲜明对照：换手不等于蒸发"
+        }
+      ],
+      "phrases": [
+        {
+          "en": "by themselves",
+          "zh": "就其本身而言；单单它们自己",
+          "note": "作状语或定语强调“单独来看高利润这件事”，排除其他伴随后果"
+        },
+        {
+          "en": "rather than",
+          "zh": "而不是；而非",
+          "note": "连接两个平行的名词短语 a transfer ... 与 a pure disappearance ...，明确界定概念边界"
+        }
+      ],
+      "grammar": [
+        {
+          "label": "rather than 平行对比与 from A to B 介词链",
+          "tag": "限定词避坑",
+          "focus": "a transfer of income from buyers to the firm’s owners rather than a pure disappearance of economic value",
+          "body": "副词 mainly 限定了语气（主要只是转移，并未否认分配公平问题）；a transfer 后连用 of income 与 from buyers to the firm's owners 两层后置定语，再通过 rather than 与另一名词短语平行对比，逻辑极为清晰。"
+        }
+      ]
+    },
+    "p4s3": {
+      "translation": "真正的浪费是无谓损失：因为垄断者把价格维持在边际成本之上，那些对商品的估值高于生产成本的潜在买家依然被高价挡在门外。",
+      "plainExplain": "说白了：造一件成本只要 20 块，有位顾客心里愿意出 45 块买，本来双方成交能一起净赚 25 块好处；可垄断者为了保住 60 块的高价硬是不卖给他，这笔双赢买卖就凭空泡汤了——这就叫“无谓损失”。",
+      "readingSteps": [
+        {
+          "role": "主句主干",
+          "en": "The true waste is deadweight loss:",
+          "zh": "真正的浪费是无谓损失："
+        },
+        {
+          "role": "原因状语从句",
+          "en": "because the monopolist keeps its price above marginal cost,",
+          "zh": "因为垄断者把价格维持在边际成本之上，"
+        },
+        {
+          "role": "解释主句主语（含定语从句）",
+          "en": "potential buyers who value the good more than it costs to produce",
+          "zh": "那些对商品估值高于其生产成本的潜在买家"
+        },
+        {
+          "role": "解释主句谓语",
+          "en": "are nonetheless priced out.",
+          "zh": "依然被高价挤出市场。"
+        }
+      ],
+      "vocab": [
+        {
+          "word": "value",
+          "pos": "v.",
+          "zh": "对……估价；看重",
+          "note": "熟词僻义！此处作及物动词，value the good 指“买家心里觉得这件商品值多少钱”"
+        },
+        {
+          "word": "nonetheless",
+          "pos": "adv.",
+          "zh": "尽管如此；依然",
+          "note": "强调反差：明明买家愿意出价比成本高，却还是买不到"
+        }
+      ],
+      "phrases": [
+        {
+          "en": "deadweight loss",
+          "zh": "无谓损失（DWL）",
+          "note": "福利经济学核心术语，指因市场扭曲而永久损失、谁也没拿到的总剩余"
+        },
+        {
+          "en": "be priced out",
+          "zh": "因价格过高而被挤出市场；买不起",
+          "note": "高频商业被动短语，常用于房价、票价或垄断高价把潜在买家挡在门外的语境"
+        }
+      ],
+      "grammar": [
+        {
+          "label": "定语从句嵌套比较从句 + 形式主语 it",
+          "tag": "省略陷阱",
+          "focus": "potential buyers who value the good more than it costs to produce are nonetheless priced out",
+          "body": "主干是 potential buyers ... are nonetheless priced out；中间 who 引导定语从句修饰 buyers，从句里 more than it costs to produce 含形式主语 it，真正主语是不定式 to produce (the good)，直译为“比生产它所需的成本更高”。"
+        }
+      ]
+    },
+    "p4s4": {
+      "translation": "每一笔这样错失的交易都会毁掉原本能让买卖双方都获益的剩余，从而使整个经济蛋糕比竞争市场下缩水。",
+      "plainExplain": "说白了：前面说高利润只是“切蛋糕的方式变了”，而无谓损失则是“直接把蛋糕切掉一块扔进垃圾桶”——买家没买到、卖家也没赚到，全社会的总福利实打实变小了。",
+      "readingSteps": [
+        {
+          "role": "主句主干",
+          "en": "Every such missed transaction destroys surplus",
+          "zh": "每一笔这样错失的交易都会毁掉剩余"
+        },
+        {
+          "role": "定语从句（虚拟语气）",
+          "en": "that could have made both buyer and seller better off,",
+          "zh": "原本本可以让买卖双方都变得更好的剩余，"
+        },
+        {
+          "role": "现在分词结果状语",
+          "en": "shrinking the total economic pie compared with a competitive market.",
+          "zh": "从而使总经济蛋糕相比竞争市场缩水。"
+        }
+      ],
+      "vocab": [
+        {
+          "word": "transaction",
+          "pos": "n.",
+          "zh": "交易；买卖",
+          "note": "missed transaction 指本可双赢却因高价没能成交的交易"
+        },
+        {
+          "word": "surplus",
+          "pos": "n.",
+          "zh": "剩余；净福利",
+          "note": "此处指交易创造的总剩余（消费者剩余 + 生产者剩余）"
+        },
+        {
+          "word": "shrink",
+          "pos": "v.",
+          "zh": "缩小；使缩水",
+          "note": "及物动词用法，shrinking the total economic pie 形象比喻社会总福利减少"
+        }
+      ],
+      "phrases": [
+        {
+          "en": "make ... better off",
+          "zh": "使……境况更好；让……获益",
+          "note": "经济学高频表达，与 worse off（境况变差）相对"
+        },
+        {
+          "en": "compared with",
+          "zh": "与……相比",
+          "note": "过去分词短语作比较状语，点明衡量无谓损失的参照系是完全竞争市场"
+        }
+      ],
+      "grammar": [
+        {
+          "label": "could have done 虚拟语气 + 分词结果状语",
+          "tag": "重点复现",
+          "focus": "that could have made both buyer and seller better off, shrinking the total economic pie",
+          "body": "定语从句中使用 could have made（本可以使得……），表达与现实相反的遗憾——这笔交易本来能让双方共赢，却未能发生；逗号后的 shrinking 为现在分词作自然结果状语，逻辑主语是前面整件事。"
+        }
+      ]
+    },
+    "p5s1": {
+      "translation": "有趣的是，拥有市场支配力的企业并不总是向每位顾客收取同样的统一价格。",
+      "plainExplain": "说白了：前面讲的垄断限产，前提是“所有人都标同一个价”；但如果老板能区分不同人的钱包厚度、分别标价呢？这句用“Interestingly”轻巧转折，引出第五段主题——价格歧视。",
+      "readingSteps": [
+        {
+          "role": "评注副词",
+          "en": "Interestingly,",
+          "zh": "有趣的是，"
+        },
+        {
+          "role": "主句主语（含介词后置定语）",
+          "en": "a firm with market power",
+          "zh": "一家拥有市场支配力的企业"
+        },
+        {
+          "role": "部分否定谓语与宾语",
+          "en": "does not always charge every customer the same uniform price.",
+          "zh": "并不总是向每位顾客收取相同的统一价格。"
+        }
+      ],
+      "vocab": [
+        {
+          "word": "uniform",
+          "pos": "adj.",
+          "zh": "统一的；一律相同的",
+          "note": "熟词僻义！作名词是“制服”，作形容词在经济学里指“一刀切的、无差别的”"
+        }
+      ],
+      "phrases": [
+        {
+          "en": "market power",
+          "zh": "市场支配力；定价权",
+          "note": "比纯 monopoly 更宽泛，只要企业能把价格定在边际成本之上就拥有 market power"
+        },
+        {
+          "en": "not always",
+          "zh": "并不总是（部分否定）",
+          "note": "注意不是“从不”，而是说明企业在统一价之外还有更灵活的定价策略"
+        }
+      ],
+      "grammar": [
+        {
+          "label": "not always 部分否定 + charge 双宾语结构",
+          "tag": "限定词避坑",
+          "focus": "does not always charge every customer the same uniform price",
+          "body": "not 与 always 连用构成部分否定（并非总是），而非全部否定；动词 charge 后直接跟双宾语——间接宾语 every customer 和直接宾语 the same uniform price，句首副词 Interestingly 修饰整句态度。"
+        }
+      ]
+    },
+    "p5s2": {
+      "translation": "通过价格歧视——例如学生电影票折扣、早鸟机票或分级软件订阅——企业能够按照买家的支付意愿把他们区分开来。",
+      "plainExplain": "说白了：“价格歧视”在经济学里不是骂人的词，它就是把愿意多掏钱的商务客和对价格敏感的学生党分开报价，比如学生票、提前订的便宜机票、软件的基础版和专业版。",
+      "readingSteps": [
+        {
+          "role": "方式状语（含破折号举例）",
+          "en": "Through price discrimination—such as student movie discounts, early-bird airline fares, or tiered software subscriptions—",
+          "zh": "通过价格歧视——如学生电影折扣、早鸟机票或分级软件订阅——"
+        },
+        {
+          "role": "主句主干",
+          "en": "firms separate buyers by their willingness to pay.",
+          "zh": "企业按买家的支付意愿将其区分开来。"
+        }
+      ],
+      "vocab": [
+        {
+          "word": "tiered",
+          "pos": "adj.",
+          "zh": "分级的；分档次的",
+          "note": "来自 tier（层级/档位），tiered software subscriptions 即软件的免费版/标准版/企业版"
+        },
+        {
+          "word": "fare",
+          "pos": "n.",
+          "zh": "票价；交通费",
+          "note": "特指机票、车票、船票等交通费用，区别于一般商品的 price"
+        }
+      ],
+      "phrases": [
+        {
+          "en": "price discrimination",
+          "zh": "价格歧视；差别定价",
+          "note": "经济学中性术语，指对同种商品向不同买家收取不同价格的策略"
+        },
+        {
+          "en": "willingness to pay",
+          "zh": "最高支付意愿（WTP）",
+          "note": "微观经济学高频术语，衡量买家心里最高愿意为某件商品掏多少钱"
+        }
+      ],
+      "grammar": [
+        {
+          "label": "双破折号长插入语 + separate ... by ... 方式结构",
+          "tag": "重点复现",
+          "focus": "Through price discrimination—such as student movie discounts, early-bird airline fares, or tiered software subscriptions—firms separate buyers by their willingness to pay",
+          "body": "一对破折号中间夹入三个并列生活实例，用来具象化抽象术语 price discrimination；阅读主干时先跨过破折号，抓住 Through price discrimination, firms separate buyers by...，介词 by 表示分类依据。"
+        }
+      ]
+    },
+    "p5s3": {
+      "translation": "因为给预算紧张的学生降价不再迫使卖家给商务旅客的票也打折，企业就愿意服务那些原本会被它拒之门外的顾客。",
+      "plainExplain": "说白了：还记得第 3 段垄断者为什么不肯降价吗？因为它怕连累老客户一起便宜！现在把学生票和商务票隔开卖，给学生打折完全不影响向商务客收高价，卖家自然乐意把原本嫌贵的客人也招进来。",
+      "readingSteps": [
+        {
+          "role": "原因状语从句（动名词作主语）",
+          "en": "Because lowering the price for budget-conscious students no longer forces the seller to discount tickets for business travelers,",
+          "zh": "因为给预算敏感的学生降价不再迫使卖家给商务旅客的票也打折，"
+        },
+        {
+          "role": "主句主干",
+          "en": "the firm becomes willing to serve customers",
+          "zh": "企业就变得愿意服务那些顾客"
+        },
+        {
+          "role": "省略关系代词的定语从句",
+          "en": "it would otherwise exclude.",
+          "zh": "原本会被它排除在外的顾客。"
+        }
+      ],
+      "vocab": [
+        {
+          "word": "budget-conscious",
+          "pos": "adj.",
+          "zh": "注重预算的；对价格敏感的",
+          "note": "复合形容词（名词 + conscious），常用来委婉准确地描述“手头紧、在意价格的群体”"
+        },
+        {
+          "word": "discount",
+          "pos": "v.",
+          "zh": "给……打折",
+          "note": "此处作及物动词，discount tickets 意为“把票价打折出售”"
+        },
+        {
+          "word": "exclude",
+          "pos": "v.",
+          "zh": "排斥；将……拒之门外",
+          "note": "这里指统一高价把低支付意愿买家挡在交易之外"
+        }
+      ],
+      "phrases": [
+        {
+          "en": "no longer",
+          "zh": "不再",
+          "note": "点明价格歧视打破了第 3 段“一降全降”的约束条件"
+        },
+        {
+          "en": "willing to",
+          "zh": "愿意做……",
+          "note": "be/become willing to do，强调企业动机发生了实质反转"
+        }
+      ],
+      "grammar": [
+        {
+          "label": "动名词作从句主语 + 含蓄虚拟语气 otherwise",
+          "tag": "省略陷阱",
+          "focus": "customers it would otherwise exclude",
+          "body": "because 从句以动名词短语 lowering the price for budget-conscious students 作主语，谓语用单数 forces；句尾 customers 后省略了关系代词 whom/that，副词 otherwise（否则，即若采用统一定价）触发虚拟语气 would exclude。"
+        }
+      ]
+    },
+    "p5s4": {
+      "translation": "具有讽刺意味的是，这种策略反而能够扩大总产量、缩小无谓损失，使整体产出更接近社会有效率的水平。",
+      "plainExplain": "说白了：听起来有点反直觉——大家平时总觉得“看人下菜碟”很坑，但从社会总成交量来看，因为更多原本买不起的人终于买到了，市场白白浪费掉的交易反而变少了！",
+      "readingSteps": [
+        {
+          "role": "评注副词",
+          "en": "Ironically,",
+          "zh": "讽刺的是，"
+        },
+        {
+          "role": "主句主干（并列动词）",
+          "en": "this strategy can expand total output and shrink deadweight loss,",
+          "zh": "这种策略可以扩大总产量并缩小无谓损失，"
+        },
+        {
+          "role": "现在分词结果状语",
+          "en": "moving overall production closer to the socially efficient level.",
+          "zh": "使整体生产更接近社会有效率水平。"
+        }
+      ],
+      "vocab": [
+        {
+          "word": "ironically",
+          "pos": "adv.",
+          "zh": "具有讽刺意味的是；出人意料的是",
+          "note": "提示读者下文将出现违背直觉的经济学结论"
+        },
+        {
+          "word": "efficient",
+          "pos": "adj.",
+          "zh": "有效率的",
+          "note": "socially efficient level 指总剩余最大化的理想产量水平（即 P = MC 处）"
+        }
+      ],
+      "phrases": [
+        {
+          "en": "expand total output",
+          "zh": "扩大总产量",
+          "note": "与前文 restricting output 形成直接对照"
+        },
+        {
+          "en": "closer to",
+          "zh": "更接近……",
+          "note": "比较级副词 + 介词 to，作 moving overall production 的补语"
+        }
+      ],
+      "grammar": [
+        {
+          "label": "情态动词 can 表可能性 + 现在分词结果状语",
+          "tag": "限定词避坑",
+          "focus": "this strategy can expand total output and shrink deadweight loss, moving overall production closer to the socially efficient level",
+          "body": "情态动词 can 语气严谨，说明价格歧视“在满足条件时能够”减少无谓损失，而非绝对必然；主句由 and 连接两个并列动词短语 expand... 和 shrink...，逗号后现在分词 moving 顺势交代整体效率后果。"
+        }
+      ]
+    },
+    "p5s5": {
+      "translation": "其中的代价在于分配层面：虽然成交了更多交易，但价格歧视攫取了更大份额的消费者剩余，并把它直接转移进了企业利润。",
+      "plainExplain": "说白了：天下没有白吃的午餐——蛋糕确实变大了，但切蛋糕的刀握在卖家手里；本来能捡便宜的买家被摸透了心理价位，省下来的“心理实惠”几乎全变成了公司的利润。这句精准补全了价格歧视的另一面。",
+      "readingSteps": [
+        {
+          "role": "主句主干",
+          "en": "The catch is distributional:",
+          "zh": "其中的代价是分配层面的："
+        },
+        {
+          "role": "让步状语从句",
+          "en": "while more trades occur,",
+          "zh": "虽然发生了更多交易，"
+        },
+        {
+          "role": "解释主句（并列谓语）",
+          "en": "price discrimination captures a larger share of consumer surplus and shifts it straight into corporate profits.",
+          "zh": "价格歧视攫取了更大份额的消费者剩余，并将其直接转入企业利润。"
+        }
+      ],
+      "vocab": [
+        {
+          "word": "catch",
+          "pos": "n.",
+          "zh": "隐藏的代价；弊端；圈套",
+          "note": "熟词僻义！常见表达 The catch is... 表示“听起来不错，但问题在于……”"
+        },
+        {
+          "word": "distributional",
+          "pos": "adj.",
+          "zh": "分配层面的",
+          "note": "与 efficiency（效率）相对，指利益最终落进谁的口袋"
+        },
+        {
+          "word": "capture",
+          "pos": "v.",
+          "zh": "攫取；收入囊中",
+          "note": "商业经济学常用动词，capture surplus/value 指把交易价值转化为自身利润"
+        }
+      ],
+      "phrases": [
+        {
+          "en": "consumer surplus",
+          "zh": "消费者剩余",
+          "note": "买家最高支付意愿与实际支付价格之间的差额"
+        },
+        {
+          "en": "a larger share of",
+          "zh": "更大份额的……",
+          "note": "名词量词短语，清晰表达消费者剩余被切走的比例增大"
+        },
+        {
+          "en": "shift ... into ...",
+          "zh": "将……转移进……",
+          "note": "此处宾语 it 回指前面被攫取的那部分 consumer surplus"
+        }
+      ],
+      "grammar": [
+        {
+          "label": "while 引导让步状语从句 + 代词 it 精确回指",
+          "tag": "指代",
+          "focus": "while more trades occur, price discrimination captures a larger share of consumer surplus and shifts it straight into corporate profits",
+          "body": "冒号后 while 不表“当……时”，而是表让步“虽然、尽管”；主句主语 price discrimination 带动 captures 与 shifts 两个并列谓语，其中代词 it 精确回指前文的 a larger share of consumer surplus，副词 straight 强化转移的直接性。"
+        }
+      ]
+    },
+    "p6s1": {
+      "translation": "因此，应对垄断力量迫使政策制定者去权衡相互竞争的目标，而不是套用一条一刀切的规则。",
+      "plainExplain": "说白了：既然垄断来源不同、后果也复杂，政府就不能拿同一把锤子乱砸——有的要拆散、有的要限价、有的甚至得保护。这句是最后一段的总领句，引出三大政策工具的权衡。",
+      "readingSteps": [
+        {
+          "role": "动名词作主语",
+          "en": "Dealing with monopoly power",
+          "zh": "应对垄断力量"
+        },
+        {
+          "role": "主句谓语与宾语",
+          "en": "therefore forces policymakers",
+          "zh": "因此迫使政策制定者"
+        },
+        {
+          "role": "不定式宾补（含 rather than 对比）",
+          "en": "to balance competing goals rather than follow a single blanket rule.",
+          "zh": "去权衡相互竞争的目标，而非遵循单一的一刀切规则。"
+        }
+      ],
+      "vocab": [
+        {
+          "word": "policymaker",
+          "pos": "n.",
+          "zh": "政策制定者",
+          "note": "指政府决策层与监管机构"
+        },
+        {
+          "word": "blanket",
+          "pos": "adj.",
+          "zh": "一刀切的；笼统通用的",
+          "note": "熟词僻义！作名词是“毯子”，作形容词 a blanket rule 指“不加区分、覆盖一切的死规定”"
+        }
+      ],
+      "phrases": [
+        {
+          "en": "deal with",
+          "zh": "处理；应对",
+          "note": "动名词短语 Dealing with monopoly power 作整句主语"
+        },
+        {
+          "en": "competing goals",
+          "zh": "相互竞争（彼此牵制）的目标",
+          "note": "如“压低短期价格”与“激励长期创新”之间的拉扯"
+        },
+        {
+          "en": "rather than",
+          "zh": "而不是",
+          "note": "连接两个省略了重复 to 的不定式 balance ... 与 follow ..."
+        }
+      ],
+      "grammar": [
+        {
+          "label": "动名词作主语 + force sb. to do 并列省 to 结构",
+          "tag": "省略陷阱",
+          "focus": "forces policymakers to balance competing goals rather than follow a single blanket rule",
+          "body": "动名词短语 Dealing with monopoly power 作主语，谓语用第三人称单数 forces；宾语补足语为 to balance ... rather than (to) follow ...，rather than 后的第二个不定式通常省略 to，但语法上与 balance 严格平行。"
+        }
+      ]
+    },
+    "p6s2": {
+      "translation": "在竞争行得通的领域，反垄断机构会介入拆散操纵价格的卡特尔，并叫停那些会把过多市场支配力集中到一家企业的并购案。",
+      "plainExplain": "说白了：对于本来能好好竞争的行业，政府的做法最干脆——发现几家公司暗中串通涨价就狠罚拆散，发现大巨头想吞并主要对手变成一家独大就直接否决合并。这就是反垄断法的核心抓手。",
+      "readingSteps": [
+        {
+          "role": "地点/条件状语从句",
+          "en": "Where competition is workable,",
+          "zh": "在竞争行得通的地方，"
+        },
+        {
+          "role": "主句主干（并列不定式目的）",
+          "en": "antitrust authorities step in to break up price-fixing cartels and block mergers",
+          "zh": "反垄断机构会介入拆散操纵价格的卡特尔并阻止并购"
+        },
+        {
+          "role": "定语从句",
+          "en": "that would concentrate too much market power in one firm.",
+          "zh": "那些会把过多市场支配力集中到一家企业的并购。"
+        }
+      ],
+      "vocab": [
+        {
+          "word": "antitrust",
+          "pos": "adj.",
+          "zh": "反垄断的",
+          "note": "源于美国 19 世纪末反击托拉斯（trust）垄断巨头的立法传统"
+        },
+        {
+          "word": "cartel",
+          "pos": "n.",
+          "zh": "卡特尔；价格同盟",
+          "note": "指原本竞争的企业私下串通限产提价的非法联盟"
+        },
+        {
+          "word": "merger",
+          "pos": "n.",
+          "zh": "企业并购；合并",
+          "note": "监管机构常在并购发生前提前审查，防止合并后形成垄断"
+        }
+      ],
+      "phrases": [
+        {
+          "en": "step in",
+          "zh": "介入；出手干预",
+          "note": "不及物动词短语，常用于政府或监管部门在市场失灵时出手"
+        },
+        {
+          "en": "break up",
+          "zh": "拆散；分拆",
+          "note": "反垄断领域高频词，指把垄断巨头或价格同盟拆分开来"
+        },
+        {
+          "en": "concentrate ... in ...",
+          "zh": "把……集中在……",
+          "note": "此处宾语为 too much market power，介词 in 接单一企业"
+        }
+      ],
+      "grammar": [
+        {
+          "label": "Where 条件状语从句 + 并列不定式与假设定语从句",
+          "tag": "重点复现",
+          "focus": "step in to break up price-fixing cartels and block mergers that would concentrate too much market power in one firm",
+          "body": "句首 Where 引导抽象场景状语从句（凡是在竞争可行的领域）；不定式 to break up ... and (to) block ... 表介入目的，并列省略第二个 to；that 引导定语从句修饰 mergers，情态动词 would 表示“如果放行并购将会带来的后果”。"
+        }
+      ]
+    },
+    "p6s3": {
+      "translation": "而对于本地电网这样的自然垄断行业，强行拆分网络会造成基础设施的浪费性重复建设，因此监管机构通常会允许单一供应商经营，同时对其价格或投资回报率设上限。",
+      "plainExplain": "说白了：电网、自来水不能硬拆，因为拆成三家就得拉三套电线，反而更贵；所以监管的聪明办法是“承认你独家干，但电价怎么涨、最多能赚多少利润，得由我来定天花板”。",
+      "readingSteps": [
+        {
+          "role": "范围状语",
+          "en": "For natural monopolies like local power grids,",
+          "zh": "对于本地电网这类自然垄断行业，"
+        },
+        {
+          "role": "第一分句（动名词作主语）",
+          "en": "breaking up the network would wastefully duplicate infrastructure,",
+          "zh": "拆分网络会浪费性地重复建设基础设施，"
+        },
+        {
+          "role": "so 结果分句主干",
+          "en": "so regulators often allow one provider",
+          "zh": "因此监管者常允许一家供应商经营"
+        },
+        {
+          "role": "while 伴随状语",
+          "en": "while capping its prices or return on investment.",
+          "zh": "同时对其价格或投资回报率设定上限。"
+        }
+      ],
+      "vocab": [
+        {
+          "word": "duplicate",
+          "pos": "v.",
+          "zh": "重复建设；复制",
+          "note": "此处读作 /ˈdjuːplɪkeɪt/，强调不必要地建两套相同设施的浪费"
+        },
+        {
+          "word": "cap",
+          "pos": "v.",
+          "zh": "给……设上限；封顶",
+          "note": "熟词僻义！名词是“帽子”，动词在经济政策里极常用，cap prices 即“限价”"
+        }
+      ],
+      "phrases": [
+        {
+          "en": "return on investment",
+          "zh": "投资回报率（ROI）",
+          "note": "金融与监管高频术语，公用事业监管常限制企业的合理回报率"
+        },
+        {
+          "en": "while capping",
+          "zh": "同时限制……上限",
+          "note": "连词 while + 现在分词，省略了与主句相同的主语 regulators 和 be 动词"
+        }
+      ],
+      "grammar": [
+        {
+          "label": "so 因果并列句 + while + 现在分词省略结构",
+          "tag": "省略陷阱",
+          "focus": "so regulators often allow one provider while capping its prices or return on investment",
+          "body": "前半句动名词 breaking up the network 作主语，would duplicate 表假设性后果；so 引出监管对策，结尾 while capping... 是状语从句的省略形式，完整为 while (they are) capping...，逻辑主语仍是 regulators，its 回指 one provider。"
+        }
+      ]
+    },
+    "p6s4": {
+      "translation": "而在受专利保护的行业中，社会则是有意识地在短期内接受临时垄断定价，把它当作一种刻意权衡，以此激励高成本的长期创新。",
+      "plainExplain": "说白了：最后回到专利药和高科技——我们并不是不知道专利期卖得贵、会产生无谓损失，而是故意在短期忍受一点高价，换来未来几十年源源不断的新药和新技术。这句把全课的权衡意识收得既克制又深刻。",
+      "readingSteps": [
+        {
+          "role": "场景状语",
+          "en": "And in patent-protected industries,",
+          "zh": "而在受专利保护的行业中，"
+        },
+        {
+          "role": "主句主干",
+          "en": "societies knowingly accept temporary monopoly pricing in the short run",
+          "zh": "社会有意识地在短期内接受临时垄断定价"
+        },
+        {
+          "role": "as 角色状语 + 目的不定式",
+          "en": "as a deliberate trade-off to motivate costly long-run innovation.",
+          "zh": "以此作为刻意的权衡来激励高成本的长期创新。"
+        }
+      ],
+      "vocab": [
+        {
+          "word": "knowingly",
+          "pos": "adv.",
+          "zh": "明知故为地；有意识地",
+          "note": "强调社会并非被蒙在鼓里，而是清楚利弊后主动做出的制度选择"
+        },
+        {
+          "word": "trade-off",
+          "pos": "n.",
+          "zh": "权衡；取舍",
+          "note": "经济学核心思维词，指为了得到某项收益而主动承受另一项代价"
+        }
+      ],
+      "phrases": [
+        {
+          "en": "in the short run",
+          "zh": "在短期内",
+          "note": "经济学固定时间短语，与句尾的 long-run（长期）形成工整对照"
+        },
+        {
+          "en": "a deliberate trade-off",
+          "zh": "一种刻意的权衡取舍",
+          "note": "用 as 引出，精准定性专利制度的本质"
+        }
+      ],
+      "grammar": [
+        {
+          "label": "as 介词短语定性 + 不定式目的状语与短长期对照",
+          "tag": "重点复现",
+          "focus": "accept temporary monopoly pricing in the short run as a deliberate trade-off to motivate costly long-run innovation",
+          "body": "主句 accept ... as ... 表示“把……当作……来接受”；句尾不定式 to motivate costly long-run innovation 既可作目的状语也可作 trade-off 的后置定语，与前面的 in the short run 构成短期代价换长期收益的严密对照。"
+        }
+      ]
+    }
+  },
+  "visuals": [
+    {
+      "id": "monopoly-pricing-sim",
+      "title": "垄断定价模拟器：为什么一家独大会刻意少卖？",
+      "kind": "interactive",
+      "badge": "定价模拟器",
+      "anchorPara": "P3",
+      "summary": "设定线性需求 P = 100 − 10Q、恒定边际成本 MC = 20。拖动产量滑块 Q（1–8），观察价格、边际收益 MR、利润、消费者剩余与无谓损失如何实时联动。",
+      "height": 455,
+      "css": "\n.sim{display:flex;flex-direction:column;gap:10px;padding:10px;}\n.ctrl{display:flex;flex-direction:column;gap:7px;padding:10px 12px;border-radius:10px;background:color-mix(in srgb,var(--secondary) 55%,var(--card));border:1px solid var(--border);}\n.ctrl-head{display:flex;justify-content:space-between;align-items:baseline;font-size:12px;font-weight:600;color:var(--foreground);}\n.num-big{font-size:19px;font-weight:750;color:var(--primary);font-variant-numeric:tabular-nums;}\n.presets{display:flex;flex-wrap:wrap;gap:6px;}\n.presets button{padding:5px 10px;border:1px solid var(--border);border-radius:999px;background:var(--card);color:var(--foreground);font-size:11.5px;font-weight:600;min-height:32px;cursor:pointer;}\n.presets button.on{background:var(--primary);border-color:var(--primary);color:var(--primary-foreground);}\n.chart-box{padding:8px 10px 6px;border:1px solid var(--border);border-radius:10px;background:var(--card);}\n.stats{display:grid;grid-template-columns:repeat(3,1fr);gap:6px;}\n.stat{padding:7px 8px;border-radius:8px;background:color-mix(in srgb,var(--secondary) 55%,var(--card));text-align:center;border:1px solid color-mix(in srgb,var(--border) 70%,transparent);}\n.stat small{display:block;font-size:10.5px;color:var(--muted-foreground);}\n.stat strong{font-size:14.5px;color:var(--foreground);font-variant-numeric:tabular-nums;}\n.verdict{padding:9px 11px;border-radius:9px;border-left:3px solid var(--primary);background:color-mix(in srgb,var(--primary) 9%,transparent);font-size:12px;line-height:1.58;color:var(--foreground);}\n.note{font-size:10.5px;color:var(--muted-foreground);margin:0;}\n",
+      "html": "\n<div class=\"sim\">\n  <div class=\"ctrl\">\n    <div class=\"ctrl-head\">\n      <span>选择垄断者产量 Q（需求 P = 100 − 10Q，MC = 20）</span>\n      <span class=\"num-big\" id=\"qLabel\">Q = 4 · P = 60</span>\n    </div>\n    <input type=\"range\" id=\"qSlider\" min=\"1\" max=\"8\" step=\"1\" value=\"4\" aria-label=\"选择产量 Q\">\n    <div class=\"presets\" id=\"presets\">\n      <button type=\"button\" data-q=\"2\">Q = 2（过度限产）</button>\n      <button type=\"button\" data-q=\"4\" class=\"on\">Q = 4（垄断最优 MR = MC）</button>\n      <button type=\"button\" data-q=\"6\">Q = 6（继续扩产）</button>\n      <button type=\"button\" data-q=\"8\">Q = 8（竞争基准 P = MC）</button>\n    </div>\n  </div>\n  <div class=\"chart-box\">\n    <svg id=\"econSvg\" viewBox=\"0 0 460 195\" width=\"100%\" style=\"display:block;height:auto;\"></svg>\n  </div>\n  <div class=\"stats\">\n    <div class=\"stat\"><small>售价 P / 总营收 TR</small><strong id=\"sPrice\">—</strong></div>\n    <div class=\"stat\"><small>边际收益 MR（vs MC=20）</small><strong id=\"sMR\">—</strong></div>\n    <div class=\"stat\"><small>垄断利润 Profit</small><strong id=\"sProfit\" style=\"color:var(--primary)\">—</strong></div>\n    <div class=\"stat\"><small>消费者剩余 CS</small><strong id=\"sCS\" style=\"color:var(--success)\">—</strong></div>\n    <div class=\"stat\"><small>无谓损失 DWL</small><strong id=\"sDWL\" style=\"color:var(--error)\">—</strong></div>\n    <div class=\"stat\"><small>总剩余 CS+Profit</small><strong id=\"sTotal\">—</strong></div>\n  </div>\n  <div class=\"verdict\" id=\"verdict\"></div>\n  <p class=\"note\">注：本模拟器采用标准教学线性模型（P = 100 − 10Q，连续 MR = 100 − 20Q，MC = 20），用于直观演示垄断利润最大化与无谓损失的数学机制。</p>\n</div>\n",
+      "js": "\nconst slider = document.getElementById('qSlider');\nconst qLabel = document.getElementById('qLabel');\nconst sPrice = document.getElementById('sPrice');\nconst sMR = document.getElementById('sMR');\nconst sProfit = document.getElementById('sProfit');\nconst sCS = document.getElementById('sCS');\nconst sDWL = document.getElementById('sDWL');\nconst sTotal = document.getElementById('sTotal');\nconst verdict = document.getElementById('verdict');\nconst svg = document.getElementById('econSvg');\nconst presets = document.getElementById('presets');\n\nconst MC = 20;\nlet Q = 4;\n\n// SVG coordinate mapping: Q in [0, 10] -> x in [44, 424]; P in [0, 100] -> y in [168, 18]\nfunction xOf(q) { return 44 + (q / 10) * 380; }\nfunction yOf(p) { return 168 - (p / 100) * 150; }\n\nfunction render() {\n  const P = 100 - 10 * Q;\n  const TR = P * Q;\n  const MR = 100 - 20 * Q;\n  const profit = (P - MC) * Q;\n  const cs = 0.5 * (100 - P) * Q;\n  const dwl = 0.5 * (P - MC) * (8 - Q);\n  const total = cs + profit;\n\n  qLabel.textContent = `Q = ${Q} · P = ${P}`;\n  slider.value = Q;\n  sPrice.textContent = `$${P} / $${TR}`;\n  sMR.textContent = `$${MR}`;\n  sMR.style.color = MR === MC ? 'var(--primary)' : MR > MC ? 'var(--success)' : 'var(--warning)';\n  sProfit.textContent = `$${profit}`;\n  sCS.textContent = `$${cs}`;\n  sDWL.textContent = `$${dwl}`;\n  sTotal.textContent = `$${total} / $320`;\n\n  presets.querySelectorAll('button').forEach(b => {\n    b.classList.toggle('on', Number(b.dataset.q) === Q);\n  });\n\n  const x0 = xOf(0), y0 = yOf(0), xQ = xOf(Q), yP = yOf(P), yMC = yOf(MC), xC = xOf(8), y100 = yOf(100);\n  const xM = xOf(4), yPm = yOf(60);\n\n  let g = '';\n  // Grid lines\n  [20, 40, 60, 80, 100].forEach(p => {\n    const y = yOf(p);\n    g += `<line x1=\"${x0}\" y1=\"${y}\" x2=\"430\" y2=\"${y}\" stroke=\"var(--border)\" stroke-opacity=\"0.45\" stroke-dasharray=\"3 3\"/>`;\n    g += `<text x=\"${x0 - 6}\" y=\"${y + 3.5}\" text-anchor=\"end\" font-size=\"9.5\" fill=\"var(--muted-foreground)\">${p}</text>`;\n  });\n  [2, 4, 6, 8, 10].forEach(q => {\n    const x = xOf(q);\n    g += `<text x=\"${x}\" y=\"182\" text-anchor=\"middle\" font-size=\"9.5\" fill=\"var(--muted-foreground)\">${q}</text>`;\n  });\n\n  // Shaded areas for current Q\n  // Consumer surplus triangle\n  g += `<polygon points=\"${x0},${y100} ${x0},${yP} ${xQ},${yP}\" fill=\"var(--success)\" fill-opacity=\"0.18\"/>`;\n  // Profit rectangle\n  if (profit > 0) {\n    g += `<rect x=\"${x0}\" y=\"${yP}\" width=\"${xQ - x0}\" height=\"${yMC - yP}\" fill=\"var(--primary)\" fill-opacity=\"0.18\"/>`;\n  }\n  // DWL triangle\n  if (Q < 8) {\n    g += `<polygon points=\"${xQ},${yP} ${xQ},${yMC} ${xC},${yMC}\" fill=\"var(--error)\" fill-opacity=\"0.24\"/>`;\n  }\n\n  // Axes\n  g += `<line x1=\"${x0}\" y1=\"12\" x2=\"${x0}\" y2=\"${y0}\" stroke=\"var(--foreground)\" stroke-opacity=\"0.7\" stroke-width=\"1.3\"/>`;\n  g += `<line x1=\"${x0}\" y1=\"${y0}\" x2=\"438\" y2=\"${y0}\" stroke=\"var(--foreground)\" stroke-opacity=\"0.7\" stroke-width=\"1.3\"/>`;\n  g += `<text x=\"${x0 - 6}\" y=\"11\" text-anchor=\"end\" font-size=\"10\" font-weight=\"700\" fill=\"var(--foreground)\">P</text>`;\n  g += `<text x=\"444\" y=\"${y0 + 3}\" font-size=\"10\" font-weight=\"700\" fill=\"var(--foreground)\">Q</text>`;\n\n  // Curves: Demand (0,100)-(10,0), MR (0,100)-(5,0), MC y=20\n  g += `<line x1=\"${x0}\" y1=\"${y100}\" x2=\"${xOf(10)}\" y2=\"${y0}\" stroke=\"var(--foreground)\" stroke-width=\"2\"/>`;\n  g += `<text x=\"${xOf(9.2)}\" y=\"${yOf(14)}\" font-size=\"10.5\" font-weight=\"700\" fill=\"var(--foreground)\">D (需求)</text>`;\n\n  g += `<line x1=\"${x0}\" y1=\"${y100}\" x2=\"${xOf(5)}\" y2=\"${y0}\" stroke=\"var(--warning)\" stroke-width=\"1.8\" stroke-dasharray=\"5 3\"/>`;\n  g += `<text x=\"${xOf(4.7)}\" y=\"${yOf(8)}\" font-size=\"10\" font-weight=\"700\" fill=\"var(--warning)\">MR</text>`;\n\n  g += `<line x1=\"${x0}\" y1=\"${yMC}\" x2=\"430\" y2=\"${yMC}\" stroke=\"var(--muted-foreground)\" stroke-width=\"1.6\"/>`;\n  g += `<text x=\"428\" y=\"${yMC - 5}\" text-anchor=\"end\" font-size=\"10\" font-weight=\"700\" fill=\"var(--muted-foreground)\">MC = 20</text>`;\n\n  // Reference markers: Monopoly optimum (4,60) and Competitive (8,20)\n  g += `<circle cx=\"${xM}\" cy=\"${yPm}\" r=\"3.5\" fill=\"none\" stroke=\"var(--primary)\" stroke-width=\"1.6\"/>`;\n  g += `<circle cx=\"${xC}\" cy=\"${yMC}\" r=\"3.5\" fill=\"none\" stroke=\"var(--success)\" stroke-width=\"1.6\"/>`;\n  g += `<text x=\"${xC}\" y=\"${yMC - 8}\" text-anchor=\"middle\" font-size=\"9.5\" fill=\"var(--success)\">竞争(8,20)</text>`;\n\n  // Active Q vertical guide & point\n  g += `<line x1=\"${xQ}\" y1=\"${yP}\" x2=\"${xQ}\" y2=\"${y0}\" stroke=\"var(--primary)\" stroke-width=\"1.5\" stroke-dasharray=\"3 2\"/>`;\n  g += `<line x1=\"${x0}\" y1=\"${yP}\" x2=\"${xQ}\" y2=\"${yP}\" stroke=\"var(--primary)\" stroke-width=\"1.5\" stroke-dasharray=\"3 2\"/>`;\n  g += `<circle cx=\"${xQ}\" cy=\"${yP}\" r=\"5\" fill=\"var(--primary)\"/>`;\n  g += `<text x=\"${Math.min(405, xQ + 8)}\" y=\"${Math.max(24, yP - 7)}\" font-size=\"10.5\" font-weight=\"700\" fill=\"var(--primary)\">当前 (${Q}, $${P})</text>`;\n\n  // Legend pills top-right\n  g += `<rect x=\"284\" y=\"14\" width=\"146\" height=\"46\" rx=\"7\" fill=\"var(--secondary)\" fill-opacity=\"0.75\" stroke=\"var(--border)\"/>`;\n  g += `<rect x=\"293\" y=\"23\" width=\"9\" height=\"9\" rx=\"2\" fill=\"var(--success)\" fill-opacity=\"0.45\"/><text x=\"307\" y=\"31\" font-size=\"9.8\" fill=\"var(--foreground)\">消费者剩余 CS</text>`;\n  g += `<rect x=\"293\" y=\"36\" width=\"9\" height=\"9\" rx=\"2\" fill=\"var(--primary)\" fill-opacity=\"0.45\"/><text x=\"307\" y=\"44\" font-size=\"9.8\" fill=\"var(--foreground)\">垄断利润 Profit</text>`;\n  g += `<rect x=\"366\" y=\"23\" width=\"9\" height=\"9\" rx=\"2\" fill=\"var(--error)\" fill-opacity=\"0.5\"/><text x=\"379\" y=\"31\" font-size=\"9.8\" fill=\"var(--foreground)\">DWL</text>`;\n\n  svg.innerHTML = g;\n\n  if (Q === 4) {\n    verdict.innerHTML = `<strong>垄断利润最大化点（Q = 4, P = $60）：</strong>此时 MR = MC = $20，企业拿到最高利润 <strong>$160</strong>；但售价远高于成本（$60 &gt; $20），产量比竞争市场砍半，留下 <strong>$80 无谓损失</strong>。`;\n  } else if (Q < 4) {\n    verdict.innerHTML = `<strong>产量偏低（MR = $${MR} &gt; MC = $20）：</strong>再多卖一点新增收入仍高于新增成本，企业还没赚到最大利润（当前 $${profit} &lt; $160），同时无谓损失更大（$${dwl}）。`;\n  } else if (Q < 8) {\n    verdict.innerHTML = `<strong>越过垄断最优点（MR = $${MR} &lt; MC = $20）：</strong>为了多卖到 Q = ${Q}，所有老销量都得跟着降价，导致利润从 $160 跌到 <strong>$${profit}</strong>；虽然社会总剩余提高了，单一价格垄断者不会主动这么做。`;\n  } else {\n    verdict.innerHTML = `<strong>完全竞争基准点（Q = 8, P = MC = $20）：</strong>无谓损失归零（$0），社会总剩余达到最大 <strong>$320</strong>（全归消费者），但垄断者利润降为 $0——这正是它绝不愿扩产到此的原因。`;\n  }\n}\n\nslider.addEventListener('input', () => { Q = Number(slider.value); render(); });\npresets.addEventListener('click', e => {\n  const b = e.target.closest('button[data-q]');\n  if (!b) return;\n  Q = Number(b.dataset.q);\n  render();\n});\nrender();\n"
+    },
+    {
+      "id": "monopoly-vs-comp-svg",
+      "title": "竞争市场 vs 垄断市场：MR < P 与无谓损失三角",
+      "kind": "svg",
+      "badge": "供需对比图",
+      "anchorPara": "P4",
+      "summary": "一图看清垄断者如何按 MR = MC 选定更低产量 Qm，再顺着需求曲线定出高价 Pm：绿色为消费者剩余，蓝色为垄断利润转移，红色三角为永久蒸发的无谓损失。",
+      "svg": "<svg viewBox=\"0 0 540 315\" xmlns=\"http://www.w3.org/2000/svg\" font-family=\"-apple-system,BlinkMacSystemFont,'PingFang SC',sans-serif\">\n  <!-- Main chart frame -->\n  <rect x=\"10\" y=\"10\" width=\"328\" height=\"295\" rx=\"12\" fill=\"var(--card)\" stroke=\"var(--border)\"/>\n  <text x=\"24\" y=\"32\" font-size=\"13\" font-weight=\"700\" fill=\"var(--foreground)\">价格 (P) 与产量 (Q) 均衡对比</text>\n\n  <!-- Shaded regions: origin (52,258), y100=58, Pm=138 (Q=4 -> x=164), MC=218 (Qc=8 -> x=276) -->\n  <!-- Consumer Surplus triangle -->\n  <polygon points=\"52,58 52,138 164,138\" fill=\"var(--success)\" fill-opacity=\"0.18\"/>\n  <text x=\"84\" y=\"116\" font-size=\"11\" font-weight=\"700\" fill=\"var(--success)\">消费者剩余</text>\n\n  <!-- Monopoly Profit rectangle -->\n  <rect x=\"52\" y=\"138\" width=\"112\" height=\"80\" fill=\"var(--primary)\" fill-opacity=\"0.18\"/>\n  <text x=\"108\" y=\"176\" text-anchor=\"middle\" font-size=\"11.5\" font-weight=\"700\" fill=\"var(--primary)\">垄断利润</text>\n  <text x=\"108\" y=\"191\" text-anchor=\"middle\" font-size=\"9.8\" fill=\"var(--muted-foreground)\">（收入转移）</text>\n\n  <!-- Deadweight Loss triangle -->\n  <polygon points=\"164,138 164,218 276,218\" fill=\"var(--error)\" fill-opacity=\"0.24\"/>\n  <text x=\"206\" y=\"198\" text-anchor=\"middle\" font-size=\"11\" font-weight=\"700\" fill=\"var(--error)\">无谓损失</text>\n  <text x=\"206\" y=\"211\" text-anchor=\"middle\" font-size=\"9.5\" fill=\"var(--error)\">(DWL)</text>\n\n  <!-- Axes -->\n  <line x1=\"52\" y1=\"44\" x2=\"52\" y2=\"258\" stroke=\"var(--foreground)\" stroke-opacity=\"0.8\" stroke-width=\"1.5\"/>\n  <line x1=\"52\" y1=\"258\" x2=\"322\" y2=\"258\" stroke=\"var(--foreground)\" stroke-opacity=\"0.8\" stroke-width=\"1.5\"/>\n  <text x=\"45\" y=\"49\" text-anchor=\"end\" font-size=\"11\" font-weight=\"700\" fill=\"var(--foreground)\">P</text>\n  <text x=\"325\" y=\"262\" font-size=\"11\" font-weight=\"700\" fill=\"var(--foreground)\">Q</text>\n\n  <!-- Curves -->\n  <!-- Demand: (52,58) to (304,238) passing through (164,138) and (276,218) -> slope 80/112 -->\n  <line x1=\"52\" y1=\"58\" x2=\"318\" y2=\"248\" stroke=\"var(--foreground)\" stroke-width=\"2.2\"/>\n  <text x=\"294\" y=\"246\" font-size=\"11.5\" font-weight=\"700\" fill=\"var(--foreground)\">D (需求)</text>\n\n  <!-- MR: (52,58) through (164,218) to (192,258) -->\n  <line x1=\"52\" y1=\"58\" x2=\"192\" y2=\"258\" stroke=\"var(--warning)\" stroke-width=\"2\" stroke-dasharray=\"5 3\"/>\n  <text x=\"197\" y=\"252\" font-size=\"11\" font-weight=\"700\" fill=\"var(--warning)\">MR</text>\n\n  <!-- MC horizontal at y=218 -->\n  <line x1=\"52\" y1=\"218\" x2=\"318\" y2=\"218\" stroke=\"var(--muted-foreground)\" stroke-width=\"1.8\"/>\n  <text x=\"316\" y=\"212\" text-anchor=\"end\" font-size=\"11\" font-weight=\"700\" fill=\"var(--muted-foreground)\">MC</text>\n\n  <!-- Dashed guides -->\n  <line x1=\"164\" y1=\"138\" x2=\"164\" y2=\"258\" stroke=\"var(--primary)\" stroke-width=\"1.4\" stroke-dasharray=\"3 3\"/>\n  <line x1=\"52\" y1=\"138\" x2=\"164\" y2=\"138\" stroke=\"var(--primary)\" stroke-width=\"1.4\" stroke-dasharray=\"3 3\"/>\n  <line x1=\"276\" y1=\"218\" x2=\"276\" y2=\"258\" stroke=\"var(--success)\" stroke-width=\"1.4\" stroke-dasharray=\"3 3\"/>\n\n  <!-- Key points -->\n  <!-- MR = MC intersection -->\n  <circle cx=\"164\" cy=\"218\" r=\"4\" fill=\"var(--warning)\"/>\n  <!-- Monopoly point (Qm, Pm) -->\n  <circle cx=\"164\" cy=\"138\" r=\"5\" fill=\"var(--primary)\"/>\n  <text x=\"172\" y=\"131\" font-size=\"11\" font-weight=\"700\" fill=\"var(--primary)\">垄断 (Qm, Pm)</text>\n\n  <!-- Competitive point (Qc, Pc) -->\n  <circle cx=\"276\" cy=\"218\" r=\"5\" fill=\"var(--success)\"/>\n  <text x=\"276\" y=\"206\" text-anchor=\"middle\" font-size=\"10.8\" font-weight=\"700\" fill=\"var(--success)\">竞争 (Qc, Pc)</text>\n\n  <!-- Axis ticks -->\n  <text x=\"46\" y=\"142\" text-anchor=\"end\" font-size=\"11\" font-weight=\"700\" fill=\"var(--primary)\">Pm</text>\n  <text x=\"46\" y=\"222\" text-anchor=\"end\" font-size=\"11\" font-weight=\"700\" fill=\"var(--muted-foreground)\">Pc=MC</text>\n  <text x=\"164\" y=\"274\" text-anchor=\"middle\" font-size=\"11\" font-weight=\"700\" fill=\"var(--primary)\">Qm</text>\n  <text x=\"276\" y=\"274\" text-anchor=\"middle\" font-size=\"11\" font-weight=\"700\" fill=\"var(--success)\">Qc</text>\n\n  <!-- Output restriction arrow -->\n  <text x=\"220\" y=\"293\" text-anchor=\"middle\" font-size=\"10.5\" fill=\"var(--error)\">← 刻意限产 (Qc − Qm) →</text>\n\n  <!-- Right side structured comparison cards -->\n  <rect x=\"348\" y=\"10\" width=\"182\" height=\"90\" rx=\"10\" fill=\"var(--secondary)\" stroke=\"var(--border)\"/>\n  <text x=\"360\" y=\"30\" font-size=\"12\" font-weight=\"700\" fill=\"var(--primary)\">1. 为什么 MR &lt; P？</text>\n  <text x=\"360\" y=\"48\" font-size=\"10.8\" fill=\"var(--foreground)\">单一价格垄断者想多卖</text>\n  <text x=\"360\" y=\"64\" font-size=\"10.8\" fill=\"var(--foreground)\">1 件，老销量也得一起降</text>\n  <text x=\"360\" y=\"80\" font-size=\"10.8\" fill=\"var(--foreground)\">价，MR 曲线必在 D 下方。</text>\n\n  <rect x=\"348\" y=\"110\" width=\"182\" height=\"90\" rx=\"10\" fill=\"var(--secondary)\" stroke=\"var(--border)\"/>\n  <text x=\"360\" y=\"130\" font-size=\"12\" font-weight=\"700\" fill=\"var(--foreground)\">2. 定价两步法</text>\n  <text x=\"360\" y=\"148\" font-size=\"10.8\" fill=\"var(--foreground)\">① 先找 MR = MC 定产量 Qm</text>\n  <text x=\"360\" y=\"164\" font-size=\"10.8\" fill=\"var(--foreground)\">② 向上找需求曲线定高价 Pm</text>\n  <text x=\"360\" y=\"180\" font-size=\"10.8\" fill=\"var(--muted-foreground)\">结果：Qm &lt; Qc，Pm &gt; MC</text>\n\n  <rect x=\"348\" y=\"210\" width=\"182\" height=\"95\" rx=\"10\" fill=\"var(--error)\" fill-opacity=\"0.1\" stroke=\"var(--error)\" stroke-opacity=\"0.45\"/>\n  <text x=\"360\" y=\"230\" font-size=\"12\" font-weight=\"700\" fill=\"var(--error)\">3. 真正的社会成本</text>\n  <text x=\"360\" y=\"248\" font-size=\"10.8\" fill=\"var(--foreground)\">在 Qm 到 Qc 之间，买家</text>\n  <text x=\"360\" y=\"264\" font-size=\"10.8\" fill=\"var(--foreground)\">愿付价格高于边际成本，</text>\n  <text x=\"360\" y=\"280\" font-size=\"10.8\" fill=\"var(--foreground)\">却因高价未能成交 → 红色</text>\n  <text x=\"360\" y=\"295\" font-size=\"10.8\" font-weight=\"700\" fill=\"var(--error)\">无谓损失三角永久蒸发。</text>\n</svg>"
+    }
+  ],
+  "queued": true,
+  "answers": {},
+  "notes": [],
+  "addedAt": "2026-12-16T15:53:43.623786+08:00"
+}

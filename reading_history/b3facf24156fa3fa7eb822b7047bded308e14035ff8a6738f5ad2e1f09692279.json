@@ -1,0 +1,1777 @@
+{
+  "id": "knowledge-game-psychology-001",
+  "title": "Why Smart Players End Up Worse Off: The Prisoner’s Dilemma and Dominant Strategies",
+  "level": "博弈心理学 · 第 01 课",
+  "subtitle": "策略直觉 · 囚徒困境与占优策略",
+  "knowledgeCourse": "game-psychology",
+  "exam": {
+    "type": "other"
+  },
+  "source": {
+    "kind": "original",
+    "materialLabel": "博弈心理学基础 · 囚徒困境与占优策略",
+    "passageLabel": "第 01 课 · 策略直觉与理性博弈",
+    "publisher": "参考 Merrill Flood & Melvin Dresher (1950)、Albert Tucker 经典囚徒困境模型与行为博弈研究",
+    "library": [
+      {
+        "url": "https://plato.stanford.edu/entries/prisoner-dilemma/",
+        "label": "Stanford Encyclopedia of Philosophy · Prisoner's Dilemma"
+      },
+      {
+        "url": "https://plato.stanford.edu/entries/game-theory/",
+        "label": "Stanford Encyclopedia of Philosophy · Game Theory"
+      }
+    ],
+    "setNumberNote": "本课从经典的两人同时决策（咖啡店价格战与囚徒困境）引入占优策略与个体理性同集体结果之间的矛盾，并点明一次性博弈与真实重复互动的差异。"
+  },
+  "paragraphs": [
+    {
+      "label": "P1",
+      "sentences": [
+        {
+          "sid": "p1s1",
+          "html": "Imagine two rival coffee shops across from each other deciding at the same time whether to keep regular prices or cut prices sharply."
+        },
+        {
+          "sid": "p1s2",
+          "html": "If both keep regular prices, each earns 400 dollars a day, whereas if both slash prices, each earns only 250 dollars."
+        },
+        {
+          "sid": "p1s3",
+          "html": "In terms of daily profits, both owners can clearly see that avoiding a price war leaves them better off, yet both often cut prices anyway."
+        },
+        {
+          "sid": "p1s4",
+          "html": "Game theorists explain this puzzling outcome through a classic model created in 1950 and later named the Prisoner’s Dilemma, in which two suspects are questioned in separate rooms without any chance to talk."
+        }
+      ]
+    },
+    {
+      "label": "P2",
+      "sentences": [
+        {
+          "sid": "p2s1",
+          "html": "Each suspect faces two choices: stay silent, which means cooperating with the partner, or confess and blame the other person."
+        },
+        {
+          "sid": "p2s2",
+          "html": "If both stay silent, the police lack strong evidence, so each receives only one year in prison."
+        },
+        {
+          "sid": "p2s3",
+          "html": "If both confess, each receives a medium sentence of five years."
+        },
+        {
+          "sid": "p2s4",
+          "html": "However, if one suspect confesses while the other stays silent, the confessor walks free immediately with zero years, and the silent partner receives ten years."
+        },
+        {
+          "sid": "p2s5",
+          "html": "Notice the trap in those numbers: staying silent together gives two total years of prison, yet each suspect can avoid the worst sentence only by confessing."
+        }
+      ]
+    },
+    {
+      "label": "P3",
+      "sentences": [
+        {
+          "sid": "p3s1",
+          "html": "To see why the dilemma happens, put yourself in the shoes of Suspect A and test both possibilities for what Suspect B might do."
+        },
+        {
+          "sid": "p3s2",
+          "html": "Suppose Suspect B stays silent: confessing gives Suspect A zero years instead of one year, so A gains by confessing."
+        },
+        {
+          "sid": "p3s3",
+          "html": "Now suppose Suspect B confesses: confessing gives Suspect A five years instead of ten years, so A still saves five years by confessing."
+        },
+        {
+          "sid": "p3s4",
+          "html": "Because confessing produces a better outcome no matter what B chooses, game theorists call it a dominant strategy."
+        }
+      ]
+    },
+    {
+      "label": "P4",
+      "sentences": [
+        {
+          "sid": "p4s1",
+          "html": "Suspect B faces the exact same payoff table, so confessing is also B’s dominant strategy."
+        },
+        {
+          "sid": "p4s2",
+          "html": "Even though both suspects know that staying silent together would leave them far better off, neither can safely trust the other in a single isolated round."
+        },
+        {
+          "sid": "p4s3",
+          "html": "If A stays silent out of goodwill while B protects himself, A ends up serving ten years alone."
+        },
+        {
+          "sid": "p4s4",
+          "html": "As a result, two smart individuals follow their separate single-round incentives and land on five years each rather than one year each."
+        },
+        {
+          "sid": "p4s5",
+          "html": "This gap between smart individual reasoning and a good group result is the heart of the Prisoner’s Dilemma."
+        }
+      ]
+    },
+    {
+      "label": "P5",
+      "sentences": [
+        {
+          "sid": "p5s1",
+          "html": "Similar traps appear across everyday life, from two companies buying expensive ads that cancel each other out to commuters driving alone and causing traffic jams."
+        },
+        {
+          "sid": "p5s2",
+          "html": "Yet real people do not always defect in every experiment, especially when they expect to meet again or care about fairness and reputation."
+        },
+        {
+          "sid": "p5s3",
+          "html": "In spite of the clear math favoring self-interest in a one-shot test, human players often find it natural to cooperate when they sense social trust."
+        },
+        {
+          "sid": "p5s4",
+          "html": "Behavioral game theory studies both why this conflict occurs in single encounters and when real psychology helps people escape it."
+        }
+      ]
+    },
+    {
+      "label": "P6",
+      "sentences": [
+        {
+          "sid": "p6s1",
+          "html": "The first lesson of strategic psychology is not to assume people behave badly simply because they have weak character."
+        },
+        {
+          "sid": "p6s2",
+          "html": "Before judging someone’s choice, you must look at the payoff structure that rewards self-protection and punishes unguarded trust."
+        },
+        {
+          "sid": "p6s3",
+          "html": "A player may want to cooperate, yet still choose differently unless the rules make cooperation safe."
+        },
+        {
+          "sid": "p6s4",
+          "html": "Once you recognize a Prisoner’s Dilemma, you stop relying on empty lectures and start asking how to change the rules of the game."
+        },
+        {
+          "sid": "p6s5",
+          "html": "For example, clear contracts, shared monitoring, or repeated long-term contact can turn a losing trap into stable cooperation."
+        }
+      ]
+    }
+  ],
+  "questions": [
+    {
+      "number": 1,
+      "prompt": "What is the main point of the Prisoner’s Dilemma as explained in the passage?",
+      "promptZh": "如文中所解释的，囚徒困境的核心要义是什么？",
+      "options": [
+        "A. People always make irrational mistakes whenever they are questioned in separate rooms.",
+        "B. Two players following their best individual incentives in one round can end up with a worse result for both.",
+        "C. Competing coffee shops must cut prices to 250 dollars in order to earn higher daily profits.",
+        "D. Suspects who stay silent will always receive shorter sentences than suspects who confess."
+      ],
+      "optionsZh": [
+        "人们只要被分开审讯，就一定会做出非理性错误。",
+        "两名参与者如果在单轮里各自追求个人最优激励，最终可能一起得到更差的结果。",
+        "竞争的咖啡店必须降价到 250 美元，才能赚取更高的每日利润。",
+        "保持沉默的嫌疑人总会比坦白的嫌疑人判得更轻。"
+      ],
+      "answerIndex": 1,
+      "evidenceSid": "p4s5",
+      "cat": "主旨与核心概念",
+      "pill": "主旨与观点",
+      "hints": [
+        {
+          "title": "看第四段总结",
+          "body": "注意第四段末尾如何概括“个人理性推理”与“集体结果”之间的落差。"
+        }
+      ],
+      "explain": "第四段指出，两名嫌疑人各自顺着最有利的个人激励做选择，反而共同落入各判五年的更差结果。C 把降价后的低利润 250 美元说成更高利润，与 P1 数字相反；D 忽略了“对方坦白时沉默者会被判十年”这一条件。",
+      "assessment": "reading"
+    },
+    {
+      "number": 2,
+      "prompt": "Why is confessing called a “dominant strategy” for Suspect A?",
+      "promptZh": "为什么坦白被称为嫌疑人 A 的“占优策略”？",
+      "options": [
+        "A. It requires Suspect A to trust that Suspect B will stay silent.",
+        "B. It guarantees that Suspect A will walk free with zero years in prison.",
+        "C. It gives Suspect A a better outcome regardless of which choice Suspect B makes.",
+        "D. It is the only option that police allow Suspect A to choose."
+      ],
+      "optionsZh": [
+        "它要求嫌疑人 A 相信嫌疑人 B 会保持沉默。",
+        "它保证嫌疑人 A 一定能零年刑期立刻获释。",
+        "无论嫌疑人 B 做出哪种选择，它都能给 A 带来更好的结果。",
+        "这是警方唯一允许嫌疑人 A 做出的选择。"
+      ],
+      "answerIndex": 2,
+      "evidenceSid": "p3s4",
+      "cat": "概念定义与条件核对",
+      "pill": "细节与定义",
+      "hints": [
+        {
+          "title": "核对第三段两种假设",
+          "body": "对照 B 沉默（0 年 vs 1 年）和 B 坦白（5 年 vs 10 年）两种情况下的比较。"
+        }
+      ],
+      "explain": "第三段分两种情形比较：无论 B 沉默还是 B 坦白，A 坦白的刑期都更短（0<1，5<10），因此叫占优策略。B 把最好情况说成“保证”，属于过度绝对化。",
+      "assessment": "reading"
+    },
+    {
+      "number": 3,
+      "prompt": "What does the fifth paragraph suggest about human behavior in real experiments?",
+      "promptZh": "第五段对真实实验中的人类行为给出了什么看法？",
+      "options": [
+        "A. Human players never cooperate unless they are forced to sign a contract first.",
+        "B. Real players always ignore self-interest and share profits equally.",
+        "C. One-shot mathematical payoffs prevent people from caring about fairness.",
+        "D. People sometimes cooperate even in a one-shot game, especially when trust, fairness, or future meetings matter."
+      ],
+      "optionsZh": [
+        "除非先被迫签合同，否则人类玩家从不合作。",
+        "真实玩家总会忽略自身利益并平分收益。",
+        "单次博弈的数学收益会阻止人们关心公平。",
+        "即使在单次博弈中，人们有时也会合作，尤其是在看重信任、公平或未来还会见面时。"
+      ],
+      "answerIndex": 3,
+      "evidenceSid": "p5s2",
+      "cat": "限定词与实验结论",
+      "pill": "观点与限定",
+      "hints": [
+        {
+          "title": "注意语气限定词",
+          "body": "看第五段中的 do not always、often 和 especially when 后面的条件。"
+        }
+      ],
+      "explain": "p5s2–p5s3 说明真实玩家并不总是背叛，在有社会信任、关心公平或预期再次相遇时常会合作。A、B 中的 never / always 与原文限定不符。",
+      "assessment": "reading"
+    },
+    {
+      "number": 4,
+      "prompt": "According to the last paragraph, what should you do before judging people stuck in a Prisoner’s Dilemma?",
+      "promptZh": "根据最后一段，在评判陷入囚徒困境的人之前，你应当先看什么？",
+      "options": [
+        "A. Examine the payoff rules that reward self-protection and ask how to make cooperation safe.",
+        "B. Lecture both players until they improve their personal moral character.",
+        "C. Find out which player started blaming the other person first.",
+        "D. Assume that anyone who defects must prefer losing money or serving longer."
+      ],
+      "optionsZh": [
+        "审视奖励自保的收益规则，并思考如何让合作变得安全。",
+        "向双方说教，直到他们改善个人道德品质。",
+        "查明究竟是哪一方先开始指责对方。",
+        "认定凡是背叛的人必定更喜欢亏钱或坐更久的牢。"
+      ],
+      "answerIndex": 0,
+      "evidenceSid": "p6s2",
+      "cat": "作者主张",
+      "pill": "作者观点",
+      "hints": [
+        {
+          "title": "对照“不要做什么”和“要做什么”",
+          "body": "看第六段 p6s2 的 Before judging... 与 p6s4 的 stop relying on ... and start asking ...。"
+        }
+      ],
+      "explain": "最后一段主张不要把困境简单归咎于人品或空洞说教，而要先看清奖惩收益结构，再通过改写规则（如合同、共同监督或长期接触）让合作变得安全。B 与作者建议相反。",
+      "assessment": "reading"
+    },
+    {
+      "number": 5,
+      "prompt": "Two roommates both prefer a clean kitchen, yet each skips washing dishes because doing all the work alone takes 30 minutes while leaving them dirty lets one rest. If both skip, the kitchen stays messy all week. Which step best uses the lesson of this passage?",
+      "promptZh": "两位室友都希望厨房干净，但各自都不想洗碗——因为独自包揽要花 30 分钟，而偷懒不洗能休息；结果两人都偷懒，厨房整周都乱糟糟。哪项做法最符合本课的思路？",
+      "options": [
+        "A. Remind both roommates every evening that selfish people have weak character.",
+        "B. Set a clear rotation rule or shared penalty so neither roommate gets stuck doing all the work alone.",
+        "C. Wait silently to see which roommate cleans first, without setting any agreement.",
+        "D. Assume both roommates secretly prefer a messy kitchen over a clean one."
+      ],
+      "optionsZh": [
+        "每天晚上提醒两位室友，自私的人品格不好。",
+        "定下明确的轮流规则或共同约束，让任何一方都不会独自包揽全部工作。",
+        "不做任何约定，默默等着看哪位室友先去洗碗。",
+        "直接认定两位室友内心其实更喜欢脏乱的厨房。"
+      ],
+      "answerIndex": 1,
+      "evidenceSid": "p6s5",
+      "cat": "概念应用 · 改写困境规则",
+      "pill": "概念应用",
+      "hints": [
+        {
+          "title": "用博弈结构思考",
+          "body": "室友偷懒是“个人省力”占优，结果造成“集体脏乱”。按第 6 段，该改的是说教还是规则？"
+        }
+      ],
+      "explain": "即使双方都偏好干净厨房，独自干活成本高、搭便车省力，也会形成囚徒困境。B 通过定下轮值与约束规则改变收益结构，符合第六段“改变博弈规则”的解法；A 是空洞说教，D 混淆了行为结果与真实偏好。",
+      "assessment": "application"
+    }
+  ],
+  "sentenceAnalysis": {
+    "p1s1": {
+      "translation": "想象一下，街对面的两家竞争咖啡店在同一时间决定：是维持常规价格，还是大幅降价。",
+      "readingSteps": [
+        {
+          "role": "主干 · 祈使句",
+          "en": "Imagine two rival coffee shops",
+          "zh": "想象两家相互竞争的咖啡店"
+        },
+        {
+          "role": "地点定语",
+          "en": "across from each other",
+          "zh": "彼此开在街对面"
+        },
+        {
+          "role": "现在分词后置定语",
+          "en": "deciding at the same time",
+          "zh": "正在同一时间做决定"
+        },
+        {
+          "role": "宾语 · 选择结构",
+          "en": "whether to keep regular prices or cut prices sharply",
+          "zh": "是维持常规价格，还是大幅降价"
+        }
+      ],
+      "vocab": [
+        {
+          "word": "rival",
+          "pos": "adj.",
+          "zh": "竞争的、互为对手的",
+          "note": "此处作定语修饰 coffee shops，也常作名词表“竞争对手”"
+        },
+        {
+          "word": "regular",
+          "pos": "adj.",
+          "zh": "常规的、原价的",
+          "note": "与 prices 搭配指未打折的正常标价，不要译成“有规律的”"
+        },
+        {
+          "word": "sharply",
+          "pos": "adv.",
+          "zh": "大幅地、急剧地",
+          "note": "此处不是“锋利地”，与 cut prices 搭配指猛烈降价"
+        }
+      ],
+      "phrases": [
+        {
+          "en": "across from each other",
+          "zh": "在彼此对面",
+          "note": "空间方位短语，直接作后置定语修饰 two rival coffee shops"
+        },
+        {
+          "en": "whether to ... or ...",
+          "zh": "是……还是……",
+          "note": "疑问词+不定式结构作 deciding 的宾语，并列第二个动作省略 to"
+        }
+      ],
+      "grammar": [
+        {
+          "label": "现在分词作后置定语",
+          "focus": "deciding at the same time",
+          "body": "deciding 的逻辑主语是 two rival coffee shops，后置修饰它们“正在同时做决定”，相当于定语从句 that are deciding at the same time；不要误认成全句谓语。"
+        },
+        {
+          "label": "并列不定式省略 to",
+          "tag": "省略陷阱",
+          "focus": "whether to keep regular prices or cut prices sharply",
+          "body": "whether to keep ... or (to) cut ... 中 or 后的 cut 省略了重复的 to，整体构成二选一结构作 deciding 的宾语。"
+        }
+      ]
+    },
+    "p1s2": {
+      "translation": "如果两家都维持原价，每家每天赚 400 美元；而如果两家都大幅杀价，每家每天就只赚 250 美元。",
+      "readingSteps": [
+        {
+          "role": "条件从句",
+          "en": "If both keep regular prices",
+          "zh": "如果两家都维持原价"
+        },
+        {
+          "role": "主干",
+          "en": "each earns 400 dollars a day",
+          "zh": "每家每天赚 400 美元"
+        },
+        {
+          "role": "对比条件从句",
+          "en": "whereas if both slash prices",
+          "zh": "而如果两家都大幅杀价"
+        },
+        {
+          "role": "对比主干",
+          "en": "each earns only 250 dollars",
+          "zh": "每家只赚 250 美元"
+        }
+      ],
+      "vocab": [
+        {
+          "word": "whereas",
+          "pos": "conj.",
+          "zh": "然而、而",
+          "note": "专用于引出前后两组事实或数据的鲜明对比，不表时间"
+        },
+        {
+          "word": "slash",
+          "pos": "v.",
+          "zh": "大幅削减、猛砍",
+          "note": "原义“挥刀猛砍”，商业语境常配 prices/costs 表急剧压价"
+        }
+      ],
+      "phrases": [
+        {
+          "en": "a day",
+          "zh": "每天",
+          "note": "相当于 per day，用于标明每日利润频率"
+        }
+      ],
+      "grammar": [
+        {
+          "label": "对比连词 whereas 与主谓一致",
+          "focus": "whereas if both slash prices, each earns only 250 dollars",
+          "body": "whereas 并列两组“条件+结果”结构，突出 400 美元与 250 美元的反差；both 作主语配复数谓语（keep / slash），而 each 作主语必须配单数谓语（earns）。"
+        }
+      ]
+    },
+    "p1s3": {
+      "translation": "就每日利润而言，两位店主都能清楚看到避免价格战会让双方处境更好，但两人往往还是会降价。",
+      "readingSteps": [
+        {
+          "role": "范围状语",
+          "en": "In terms of daily profits",
+          "zh": "就每日利润而言"
+        },
+        {
+          "role": "主干",
+          "en": "both owners can clearly see",
+          "zh": "两位店主都能清楚看到"
+        },
+        {
+          "role": "宾语从句",
+          "en": "that avoiding a price war leaves them better off",
+          "zh": "避免价格战会让他们的境况更好"
+        },
+        {
+          "role": "转折分句",
+          "en": "yet both often cut prices anyway",
+          "zh": "但双方往往还是会降价"
+        }
+      ],
+      "vocab": [
+        {
+          "word": "profit",
+          "pos": "n.",
+          "zh": "利润、盈利",
+          "note": "常用复数 profits 指持续产生的日常盈利"
+        },
+        {
+          "word": "anyway",
+          "pos": "adv.",
+          "zh": "无论如何、还是",
+          "note": "放转折句末，强调“明知吃亏，却依然照做”的无奈结果"
+        }
+      ],
+      "phrases": [
+        {
+          "en": "In terms of",
+          "zh": "就……而言、在……方面",
+          "note": "常放句首限定讨论维度，直接扫读不要拆成字面词"
+        },
+        {
+          "en": "leave sb better off",
+          "zh": "使某人境况更好",
+          "note": "leave + 宾语 + 形容词补语表“使处于某种状态”，反义为 worse off"
+        }
+      ],
+      "grammar": [
+        {
+          "label": "高频信号词 In terms of",
+          "tag": "重点复现",
+          "focus": "In terms of daily profits",
+          "body": "In terms of + 名词短语放句首，迅速框定评价维度（按每日利润算）。阅读时整块秒懂，不要逐词硬译 terms。"
+        },
+        {
+          "label": "动名词作从句主语与 leave 宾补",
+          "focus": "that avoiding a price war leaves them better off",
+          "body": "that 宾语从句的主语是动名词短语 avoiding a price war（视作单数，谓语用 leaves）；better off 作宾语 them 的补足语，说明避免价格战后的状态。"
+        }
+      ]
+    },
+    "p1s4": {
+      "translation": "博弈论学者通过一个创立于 1950 年、后来被称为“囚徒困境”的经典模型来解释这种令人费解的结果：在这个模型里，两名嫌疑人在分开的房间里接受审讯，没有任何交谈机会。",
+      "readingSteps": [
+        {
+          "role": "主干",
+          "en": "Game theorists explain this puzzling outcome",
+          "zh": "博弈论学者解释这个令人费解的结果"
+        },
+        {
+          "role": "方式状语",
+          "en": "through a classic model",
+          "zh": "通过一个经典模型"
+        },
+        {
+          "role": "过去分词后置定语",
+          "en": "created in 1950 and later named the Prisoner’s Dilemma",
+          "zh": "该模型创立于 1950 年，后来被称为“囚徒困境”"
+        },
+        {
+          "role": "定语从句",
+          "en": "in which two suspects are questioned in separate rooms",
+          "zh": "在其中两名嫌疑人在分开的房间里受审"
+        },
+        {
+          "role": "伴随状语",
+          "en": "without any chance to talk",
+          "zh": "没有任何交谈机会"
+        }
+      ],
+      "vocab": [
+        {
+          "word": "puzzling",
+          "pos": "adj.",
+          "zh": "令人困惑的、费解的",
+          "note": "-ing 修饰事物 outcome，区别于修饰人感受的 puzzled"
+        },
+        {
+          "word": "suspect",
+          "pos": "n.",
+          "zh": "嫌疑人",
+          "note": "作名词重音在前 /ˈsʌspekt/；作动词“怀疑”时重音在后"
+        },
+        {
+          "word": "question",
+          "pos": "v.",
+          "zh": "审讯、盘问",
+          "note": "此处不是名词“问题”，被动语态 are questioned 指被警方讯问"
+        }
+      ],
+      "phrases": [
+        {
+          "en": "in which",
+          "zh": "在其中（= where）",
+          "note": "介词+关系代词引导定语从句，回指前面的经典模型"
+        },
+        {
+          "en": "without any chance to talk",
+          "zh": "没有任何交谈机会",
+          "note": "不定式 to talk 作后置定语修饰 chance"
+        }
+      ],
+      "grammar": [
+        {
+          "label": "形近词 through 与过去分词后置定语",
+          "tag": "重点复现",
+          "focus": "through a classic model created in 1950 and later named the Prisoner’s Dilemma",
+          "body": "through（含字母 r，意为“通过、凭借”）切勿混看成 though（虽然）或 thought（想法）。created ... and later named ... 为并列过去分词短语，后置修饰 a classic model，表被动完成，相当于 which was created ... and later named ...。"
+        },
+        {
+          "label": "介词 + which 引导非限制性定语从句",
+          "focus": "in which two suspects are questioned in separate rooms",
+          "body": "逗号后的 in which 回指前面的模型（a classic model），相当于 in the model，在从句中作情境状语。"
+        }
+      ]
+    },
+    "p2s1": {
+      "translation": "每位嫌疑人都面临两个选择：保持沉默（意味着与同伙合作），或者坦白并把责任推给对方。",
+      "readingSteps": [
+        {
+          "role": "主干",
+          "en": "Each suspect faces two choices",
+          "zh": "每位嫌疑人都面对两个选择"
+        },
+        {
+          "role": "同位列举 · 选项一",
+          "en": "stay silent",
+          "zh": "保持沉默"
+        },
+        {
+          "role": "非限制性定语从句",
+          "en": "which means cooperating with the partner",
+          "zh": "这意味着与同伙合作"
+        },
+        {
+          "role": "同位列举 · 选项二",
+          "en": "or confess and blame the other person",
+          "zh": "或者坦白并把责任推给对方"
+        }
+      ],
+      "vocab": [
+        {
+          "word": "confess",
+          "pos": "v.",
+          "zh": "坦白、招供",
+          "note": "在囚徒困境中对应“背叛同伙”的策略动作"
+        },
+        {
+          "word": "cooperate",
+          "pos": "v.",
+          "zh": "合作、配合",
+          "note": "常搭配介词 with 表示“与某人合作”"
+        },
+        {
+          "word": "blame",
+          "pos": "v.",
+          "zh": "指责、把责任推给",
+          "note": "此处指招供并供出同伙、推卸罪责"
+        }
+      ],
+      "phrases": [
+        {
+          "en": "stay silent",
+          "zh": "保持沉默",
+          "note": "系动词 stay + 形容词表维持某种状态"
+        },
+        {
+          "en": "mean doing",
+          "zh": "意味着做某事",
+          "note": "区别于 mean to do（打算做某事），此处解释沉默的博弈含义"
+        }
+      ],
+      "grammar": [
+        {
+          "label": "冒号展开与非限制性定语从句",
+          "focus": "stay silent, which means cooperating with the partner",
+          "body": "冒号后用两个并列动词原形短语（stay silent 和 confess and blame ...）具体解释 two choices；which 指代前面整个动作 stay silent，因此从句谓语 means 用单三形式。"
+        }
+      ]
+    },
+    "p2s2": {
+      "translation": "如果两人都保持沉默，警方就缺乏有力证据，因此每人只会被判一年监禁。",
+      "readingSteps": [
+        {
+          "role": "条件从句",
+          "en": "If both stay silent",
+          "zh": "如果两人都保持沉默"
+        },
+        {
+          "role": "主干",
+          "en": "the police lack strong evidence",
+          "zh": "警方缺少有力证据"
+        },
+        {
+          "role": "结果分句",
+          "en": "so each receives only one year in prison",
+          "zh": "因此每人只获刑一年"
+        }
+      ],
+      "vocab": [
+        {
+          "word": "lack",
+          "pos": "v.",
+          "zh": "缺乏、缺少",
+          "note": "作及物动词直接接宾语 strong evidence，不要多加 of（名词 a lack of 才加）"
+        },
+        {
+          "word": "evidence",
+          "pos": "n.",
+          "zh": "证据",
+          "note": "不可数名词，不能加复数 -s 或直接加不定冠词 a/an"
+        }
+      ],
+      "phrases": [
+        {
+          "en": "in prison",
+          "zh": "在狱中、坐牢",
+          "note": "不加冠词 the 时强调“服刑状态”，而非指代监狱大楼本身"
+        }
+      ],
+      "grammar": [
+        {
+          "label": "集合名词主谓一致与条件结果链",
+          "focus": "the police lack strong evidence, so each receives only one year in prison",
+          "body": "the police 作主语恒视作复数，谓语用原形 lack；so 引出结果，only 限定“一年”是双方合作换来的最轻共同惩罚。"
+        }
+      ]
+    },
+    "p2s3": {
+      "translation": "如果两人都坦白，每人都会得到五年的中等刑期。",
+      "readingSteps": [
+        {
+          "role": "条件从句",
+          "en": "If both confess",
+          "zh": "如果两人都坦白"
+        },
+        {
+          "role": "主干",
+          "en": "each receives a medium sentence of five years",
+          "zh": "每人都会获得五年的中等刑期"
+        }
+      ],
+      "vocab": [
+        {
+          "word": "sentence",
+          "pos": "n.",
+          "zh": "刑期、判决",
+          "note": "熟词僻义：法律语境下不是“句子”，指法院判处的刑罚或刑期"
+        },
+        {
+          "word": "medium",
+          "pos": "adj.",
+          "zh": "中等的、居中的",
+          "note": "指介于一年轻判与十年重刑之间的五年刑期"
+        }
+      ],
+      "phrases": [
+        {
+          "en": "a sentence of five years",
+          "zh": "五年刑期",
+          "note": "介词 of 后接具体时长，补充说明刑期长度"
+        }
+      ],
+      "grammar": [
+        {
+          "label": "熟词僻义与 of 量化修饰",
+          "focus": "a medium sentence of five years",
+          "body": "在司法与博弈案例中，sentence 务必直接读作“刑期/判决”；of five years 用来精确限定 sentence 的时长。"
+        }
+      ]
+    },
+    "p2s4": {
+      "translation": "然而，如果一人坦白而另一人保持沉默，坦白者会立刻以零年刑期获释，沉默的同伙则要坐十年牢。",
+      "readingSteps": [
+        {
+          "role": "转折条件从句",
+          "en": "However, if one suspect confesses",
+          "zh": "然而，如果一名嫌疑人坦白"
+        },
+        {
+          "role": "对比状语从句",
+          "en": "while the other stays silent",
+          "zh": "而另一人保持沉默"
+        },
+        {
+          "role": "主干 · 分句一",
+          "en": "the confessor walks free immediately with zero years",
+          "zh": "坦白者会立刻以零年刑期获释"
+        },
+        {
+          "role": "主干 · 分句二",
+          "en": "and the silent partner receives ten years",
+          "zh": "而沉默的同伙被判十年"
+        }
+      ],
+      "vocab": [
+        {
+          "word": "confessor",
+          "pos": "n.",
+          "zh": "坦白者、招供的人",
+          "note": "动词 confess + 后缀 -or 构成行为主体"
+        },
+        {
+          "word": "immediately",
+          "pos": "adv.",
+          "zh": "立刻、马上",
+          "note": "强调背叛换取释放的即时诱惑"
+        }
+      ],
+      "phrases": [
+        {
+          "en": "one ... the other",
+          "zh": "（两者中的）一个……另一个……",
+          "note": "明确限定总数只有两人，不能替换成 another"
+        },
+        {
+          "en": "walk free",
+          "zh": "无罪释放、自由离开",
+          "note": "法律与新闻高频固定搭配，free 作补语，切勿字面译成“免费走”"
+        }
+      ],
+      "grammar": [
+        {
+          "label": "对比连词 while 与固定搭配 walk free",
+          "focus": "while the other stays silent, the confessor walks free",
+          "body": "while 在条件从句内部对照两人的相反选择，译为“而”；walk free 是系表化短语（类似 go free），精准对应零年刑期当场获释。"
+        }
+      ]
+    },
+    "p2s5": {
+      "translation": "注意这组数字里的陷阱：两人一起沉默总刑期只有两年，但每位嫌疑人却只有靠坦白才能避开最重的刑期。",
+      "readingSteps": [
+        {
+          "role": "主干 · 祈使句",
+          "en": "Notice the trap in those numbers",
+          "zh": "注意这组数字里暗藏的陷阱"
+        },
+        {
+          "role": "冒号解释 · 集体结果",
+          "en": "staying silent together gives two total years of prison",
+          "zh": "一起沉默加起来只有两年总刑期"
+        },
+        {
+          "role": "转折分句 · 个人自保",
+          "en": "yet each suspect can avoid the worst sentence",
+          "zh": "然而每位嫌疑人能够避开最重刑期"
+        },
+        {
+          "role": "限定方式状语",
+          "en": "only by confessing",
+          "zh": "唯有通过坦白这一种方式"
+        }
+      ],
+      "vocab": [
+        {
+          "word": "trap",
+          "pos": "n.",
+          "zh": "陷阱、圈套",
+          "note": "比喻把理性个体一步步拖入双输局面的收益机制"
+        },
+        {
+          "word": "avoid",
+          "pos": "v.",
+          "zh": "避开、避免",
+          "note": "直接接宾语 the worst sentence（指独自坐十年牢）"
+        }
+      ],
+      "phrases": [
+        {
+          "en": "only by doing",
+          "zh": "只有通过做某事",
+          "note": "强限定方式状语，点出个体无法靠沉默封死最坏风险"
+        }
+      ],
+      "grammar": [
+        {
+          "label": "强限定结构 only by doing 与动名词主语",
+          "tag": "限定词避坑",
+          "focus": "avoid the worst sentence only by confessing",
+          "body": "staying silent together 为动名词短语作主语（单数谓语 gives）；后半句 only by confessing 精准限定“躲开十年重刑的唯一办法是坦白”，阅读题常围绕这一限定设问。"
+        }
+      ]
+    },
+    "p3s1": {
+      "translation": "要明白困境为何发生，不妨设身处地站在嫌疑人 A 的角度，逐一检验嫌疑人 B 可能做出的两种选择。",
+      "readingSteps": [
+        {
+          "role": "目的状语",
+          "en": "To see why the dilemma happens",
+          "zh": "为了看清困境为什么会发生"
+        },
+        {
+          "role": "主干 · 祈使句一",
+          "en": "put yourself in the shoes of Suspect A",
+          "zh": "设身处地站在嫌疑人 A 的立场上"
+        },
+        {
+          "role": "主干 · 祈使句二",
+          "en": "and test both possibilities",
+          "zh": "并检验两种可能性"
+        },
+        {
+          "role": "介词宾语从句",
+          "en": "for what Suspect B might do",
+          "zh": "即针对嫌疑人 B 可能会做什么"
+        }
+      ],
+      "vocab": [
+        {
+          "word": "dilemma",
+          "pos": "n.",
+          "zh": "困境、两难局面",
+          "note": "指左右为难、无论怎么选都带有棘手后果的僵局"
+        },
+        {
+          "word": "possibility",
+          "pos": "n.",
+          "zh": "可能性、可能情形",
+          "note": "复数 possibilities 在此指 B 的两种可能动作：沉默或坦白"
+        }
+      ],
+      "phrases": [
+        {
+          "en": "put yourself in the shoes of",
+          "zh": "设身处地站在……的立场上",
+          "note": "高频习语，字面是“穿上某人的鞋”，意为换位思考"
+        }
+      ],
+      "grammar": [
+        {
+          "label": "目的不定式 + 介词宾语从句",
+          "focus": "To see why the dilemma happens, put yourself in the shoes of Suspect A and test both possibilities for what Suspect B might do",
+          "body": "句首 To see ... 表目的，内部 why the dilemma happens 为陈述语序宾语从句；主句由 and 并列两个祈使动词 put 和 test；句末 what Suspect B might do 整体作介词 for 的宾语，what 充当 do 的宾语。"
+        }
+      ]
+    },
+    "p3s2": {
+      "translation": "假设嫌疑人 B 保持沉默：坦白能让嫌疑人 A 获刑零年而不是一年，所以 A 靠坦白更划算。",
+      "readingSteps": [
+        {
+          "role": "假设分句",
+          "en": "Suppose Suspect B stays silent",
+          "zh": "假设嫌疑人 B 保持沉默"
+        },
+        {
+          "role": "主干",
+          "en": "confessing gives Suspect A zero years instead of one year",
+          "zh": "坦白让嫌疑人 A 获刑零年而不是一年"
+        },
+        {
+          "role": "结果分句",
+          "en": "so A gains by confessing",
+          "zh": "所以 A 通过坦白占了便宜"
+        }
+      ],
+      "vocab": [
+        {
+          "word": "suppose",
+          "pos": "v.",
+          "zh": "假设、假定",
+          "note": "放句首作祈使动词，功能相当于 If，引出推演前提"
+        },
+        {
+          "word": "gain",
+          "pos": "v.",
+          "zh": "获益、占到便宜",
+          "note": "此处作不及物动词，指相比沉默少坐一年牢"
+        }
+      ],
+      "phrases": [
+        {
+          "en": "instead of",
+          "zh": "而不是、代替",
+          "note": "介词短语，引出被排除的较差对照结果（one year）"
+        }
+      ],
+      "grammar": [
+        {
+          "label": "Suppose 引导假设与动名词主语",
+          "focus": "confessing gives Suspect A zero years instead of one year",
+          "body": "Suppose 后省略连接词 that，直接接假设条件；冒号后以动名词 confessing 作主语（单三谓语 gives），通过 zero years instead of one year 直观算出收益差。"
+        }
+      ]
+    },
+    "p3s3": {
+      "translation": "再假设嫌疑人 B 坦白：坦白能让嫌疑人 A 获刑五年而不是十年，所以 A 靠坦白依然少坐五年牢。",
+      "readingSteps": [
+        {
+          "role": "假设分句",
+          "en": "Now suppose Suspect B confesses",
+          "zh": "现在假设嫌疑人 B 坦白"
+        },
+        {
+          "role": "主干",
+          "en": "confessing gives Suspect A five years instead of ten years",
+          "zh": "坦白让嫌疑人 A 获刑五年而不是十年"
+        },
+        {
+          "role": "结果分句",
+          "en": "so A still saves five years by confessing",
+          "zh": "所以 A 靠坦白依然省下五年刑期"
+        }
+      ],
+      "vocab": [
+        {
+          "word": "save",
+          "pos": "v.",
+          "zh": "省下、减少（损失）",
+          "note": "此处不是“拯救”或“存钱”，指把十年减为五年、省掉五年牢狱"
+        }
+      ],
+      "phrases": [
+        {
+          "en": "instead of",
+          "zh": "而不是",
+          "note": "与前一句保持对称对照（5 年对比 10 年）"
+        }
+      ],
+      "grammar": [
+        {
+          "label": "平行穷举结构与强调副词 still",
+          "focus": "so A still saves five years by confessing",
+          "body": "整句与 p3s2 保持完全对称的“假设—比较—结论”框架，穷举完 B 的第二种可能；副词 still 突出即便对方背叛，坦白依然更有利。"
+        }
+      ]
+    },
+    "p3s4": {
+      "translation": "由于无论 B 怎么选，坦白都能带来更好的结果，博弈论学者便称它为“占优策略”。",
+      "readingSteps": [
+        {
+          "role": "原因从句",
+          "en": "Because confessing produces a better outcome",
+          "zh": "因为坦白总能带来更好的结果"
+        },
+        {
+          "role": "让步状语从句",
+          "en": "no matter what B chooses",
+          "zh": "无论 B 选择什么"
+        },
+        {
+          "role": "主干",
+          "en": "game theorists call it a dominant strategy",
+          "zh": "博弈论学者称之为占优策略"
+        }
+      ],
+      "vocab": [
+        {
+          "word": "outcome",
+          "pos": "n.",
+          "zh": "结果、结局",
+          "note": "博弈论高频词，指各方行动组合后产生的最终结果"
+        },
+        {
+          "word": "dominant",
+          "pos": "adj.",
+          "zh": "占优势的、主导的",
+          "note": "与 strategy 组成核心术语 dominant strategy（占优策略）"
+        }
+      ],
+      "phrases": [
+        {
+          "en": "no matter what",
+          "zh": "无论什么、不管怎么",
+          "note": "引导让步状语从句（相当于 whatever），精准界定占优策略的前提"
+        }
+      ],
+      "grammar": [
+        {
+          "label": "让步从句嵌套与 call 宾补结构",
+          "focus": "no matter what B chooses, game theorists call it a dominant strategy",
+          "body": "no matter what B chooses 嵌在 Because 原因从句中，说明“更优结果不依赖对手选择”；主句 call it a dominant strategy 中 it 回指 confessing，a dominant strategy 作宾语补足语。"
+        }
+      ]
+    },
+    "p4s1": {
+      "translation": "嫌疑人 B 面对完全相同的收益表，因此坦白同样也是 B 的占优策略。",
+      "readingSteps": [
+        {
+          "role": "主干",
+          "en": "Suspect B faces the exact same payoff table",
+          "zh": "嫌疑人 B 面对完全相同的收益表"
+        },
+        {
+          "role": "结果分句",
+          "en": "so confessing is also B’s dominant strategy",
+          "zh": "所以坦白同样是 B 的占优策略"
+        }
+      ],
+      "vocab": [
+        {
+          "word": "payoff",
+          "pos": "n.",
+          "zh": "收益、回报（或代价）",
+          "note": "博弈论核心术语，payoff table 即收益表/收益矩阵"
+        }
+      ],
+      "phrases": [
+        {
+          "en": "the exact same",
+          "zh": "完全一模一样的",
+          "note": "用 exact 强化 same，突出双方博弈结构完全对称"
+        }
+      ],
+      "grammar": [
+        {
+          "label": "强调修饰与对称推论",
+          "focus": "the exact same payoff table",
+          "body": "the exact same 强调两人面临的奖惩表毫无差别；后半句动名词 confessing 作主语，直接由结构对称推出 B 同样以坦白为占优策略。"
+        }
+      ]
+    },
+    "p4s2": {
+      "translation": "尽管两名嫌疑人都知道一起保持沉默会让两人好过得多，但在孤立的单轮博弈里，谁也不能放心地信任对方。",
+      "readingSteps": [
+        {
+          "role": "让步从句",
+          "en": "Even though both suspects know",
+          "zh": "尽管两名嫌疑人都知道"
+        },
+        {
+          "role": "宾语从句",
+          "en": "that staying silent together would leave them far better off",
+          "zh": "一起保持沉默会让他们处境好得多"
+        },
+        {
+          "role": "主干",
+          "en": "neither can safely trust the other",
+          "zh": "两人都无法放心地信任对方"
+        },
+        {
+          "role": "情境限定状语",
+          "en": "in a single isolated round",
+          "zh": "在孤立的单轮博弈中"
+        }
+      ],
+      "vocab": [
+        {
+          "word": "isolated",
+          "pos": "adj.",
+          "zh": "孤立的、隔绝的",
+          "note": "指没有后续互动或外部约束的单次对局"
+        },
+        {
+          "word": "round",
+          "pos": "n.",
+          "zh": "回合、轮次",
+          "note": "此处指博弈中的一轮，不是“圆形”"
+        }
+      ],
+      "phrases": [
+        {
+          "en": "Even though",
+          "zh": "尽管、即使",
+          "note": "从属连词，后接完整句子，不能替换成介词短语 In spite of"
+        },
+        {
+          "en": "far better off",
+          "zh": "境况好得多",
+          "note": "far 修饰比较级 better off，表程度相差很大"
+        }
+      ],
+      "grammar": [
+        {
+          "label": "Even though 接从句 vs In spite of 接名词",
+          "tag": "重点复现",
+          "focus": "Even though both suspects know",
+          "body": "Even though 是连词，后面必须接完整主谓从句（both suspects know ...），切勿和介词短语 In spite of（见第 5 段 p5s3）混用；注意主句前绝不再加 but。"
+        },
+        {
+          "label": "虚拟结果 would 与前提限定",
+          "tag": "限定词避坑",
+          "focus": "neither can safely trust the other in a single isolated round",
+          "body": "would leave them far better off 用 would 表假设结果；主语 neither 表“两者都不”（全否定）；末尾 in a single isolated round 严格限定了该结论的前提范围。"
+        }
+      ]
+    },
+    "p4s3": {
+      "translation": "如果 A 出于善意保持沉默而 B 选择自保，A 最终就要独自坐十年牢。",
+      "readingSteps": [
+        {
+          "role": "条件从句",
+          "en": "If A stays silent out of goodwill",
+          "zh": "如果 A 出于善意保持沉默"
+        },
+        {
+          "role": "对比状语从句",
+          "en": "while B protects himself",
+          "zh": "而 B 选择保护自己"
+        },
+        {
+          "role": "主干",
+          "en": "A ends up serving ten years alone",
+          "zh": "A 最终落得独自服刑十年"
+        }
+      ],
+      "vocab": [
+        {
+          "word": "goodwill",
+          "pos": "n.",
+          "zh": "善意、好意",
+          "note": "不可数名词，指愿意合作或为对方着想的心意"
+        },
+        {
+          "word": "serve",
+          "pos": "v.",
+          "zh": "服（刑）",
+          "note": "熟词僻义：与刑期 ten years 搭配指“服刑、坐牢”，不是“服务”"
+        }
+      ],
+      "phrases": [
+        {
+          "en": "out of",
+          "zh": "出于（某种动机/情绪）",
+          "note": "out of goodwill = 出于善意，高频动因介词短语"
+        },
+        {
+          "en": "end up doing",
+          "zh": "最终落得……、结果变成……",
+          "note": "后接动名词 serving，常带“并非本意却落入某结果”的语感"
+        }
+      ],
+      "grammar": [
+        {
+          "label": "动因短语 out of 与 end up doing",
+          "focus": "If A stays silent out of goodwill while B protects himself, A ends up serving ten years alone",
+          "body": "out of goodwill 交代沉默的心理出发点；while 对比两人的相反抉择；主句 end up 后必须跟动词 -ing（serving），强调善意单方面落空的沉重下场。"
+        }
+      ]
+    },
+    "p4s4": {
+      "translation": "结果就是，两个聪明人顺着各自的单轮激励行动，落到每人坐五年牢，而不是每人一年。",
+      "readingSteps": [
+        {
+          "role": "结果状语",
+          "en": "As a result",
+          "zh": "结果"
+        },
+        {
+          "role": "主干 · 动作一",
+          "en": "two smart individuals follow their separate single-round incentives",
+          "zh": "两个聪明人顺着各自的单轮激励行动"
+        },
+        {
+          "role": "主干 · 动作二",
+          "en": "and land on five years each",
+          "zh": "最终落到每人五年刑期"
+        },
+        {
+          "role": "对比状语",
+          "en": "rather than one year each",
+          "zh": "而不是每人一年"
+        }
+      ],
+      "vocab": [
+        {
+          "word": "incentive",
+          "pos": "n.",
+          "zh": "激励、诱因、动机",
+          "note": "经济学与博弈论核心词，指驱动行动的利害刺激"
+        },
+        {
+          "word": "separate",
+          "pos": "adj.",
+          "zh": "各自的、分开的",
+          "note": "强调双方分别从个人利益出发，未能协同"
+        }
+      ],
+      "phrases": [
+        {
+          "en": "As a result",
+          "zh": "结果、因此",
+          "note": "常用因果过渡短语，引出前文推演的最终落点"
+        },
+        {
+          "en": "land on",
+          "zh": "最终落入、停在（某个结果）",
+          "note": "形象描绘博弈最终收敛到的结果格"
+        }
+      ],
+      "grammar": [
+        {
+          "label": "并列谓语与 rather than 对照",
+          "focus": "land on five years each rather than one year each",
+          "body": "主语 two smart individuals 发出并列动作 follow ... and land on ...；rather than 对照两种结果，each 置于数量短语之后作同位语，表“各自、每人”。"
+        }
+      ]
+    },
+    "p4s5": {
+      "translation": "聪明个体推理与良好集体结果之间的这道落差，正是囚徒困境的核心。",
+      "readingSteps": [
+        {
+          "role": "主语",
+          "en": "This gap",
+          "zh": "这道落差"
+        },
+        {
+          "role": "介词后置定语",
+          "en": "between smart individual reasoning and a good group result",
+          "zh": "位于聪明个体推理与良好集体结果之间"
+        },
+        {
+          "role": "主干 · 系表结构",
+          "en": "is the heart of the Prisoner’s Dilemma",
+          "zh": "正是囚徒困境的核心所在"
+        }
+      ],
+      "vocab": [
+        {
+          "word": "reasoning",
+          "pos": "n.",
+          "zh": "推理、理性思考",
+          "note": "动词 reason 的名词形式，指按逻辑权衡的过程"
+        },
+        {
+          "word": "heart",
+          "pos": "n.",
+          "zh": "核心、要害",
+          "note": "熟词僻义：the heart of sth 表示“某事物的核心本质”，而非“心脏”"
+        }
+      ],
+      "phrases": [
+        {
+          "en": "the heart of",
+          "zh": "……的核心",
+          "note": "A of B 倒译结构，常标志全段或全篇主旨句"
+        }
+      ],
+      "grammar": [
+        {
+          "label": "长介词定语与主干提炼",
+          "tag": "重点复现",
+          "focus": "This gap between smart individual reasoning and a good group result is the heart of the Prisoner’s Dilemma",
+          "body": "主语中心词是单数名词 This gap，between ... and ... 整段是后置定语修饰 gap，因此谓语用单数 is；表语 the heart of the Prisoner’s Dilemma 遵循 A of B 倒译规律（囚徒困境的核心）。"
+        }
+      ]
+    },
+    "p5s1": {
+      "translation": "类似的陷阱遍布日常生活，从两家公司花重金投放互相抵消的广告，到通勤者各自开车从而引发交通拥堵。",
+      "readingSteps": [
+        {
+          "role": "主干",
+          "en": "Similar traps appear across everyday life",
+          "zh": "类似的陷阱遍布日常生活"
+        },
+        {
+          "role": "举例范围 · 起点",
+          "en": "from two companies buying expensive ads",
+          "zh": "从两家公司购买昂贵的广告"
+        },
+        {
+          "role": "定语从句",
+          "en": "that cancel each other out",
+          "zh": "而这些广告彼此抵消"
+        },
+        {
+          "role": "举例范围 · 终点",
+          "en": "to commuters driving alone and causing traffic jams",
+          "zh": "到通勤者独自开车并造成交通拥堵"
+        }
+      ],
+      "vocab": [
+        {
+          "word": "commuter",
+          "pos": "n.",
+          "zh": "通勤者、往返上下班的人",
+          "note": "由动词 commute（通勤）+ -er 构成"
+        }
+      ],
+      "phrases": [
+        {
+          "en": "from ... to ...",
+          "zh": "从……到……",
+          "note": "并列举出两个跨领域现实案例，展示普遍性"
+        },
+        {
+          "en": "cancel each other out",
+          "zh": "互相抵消",
+          "note": "cancel out 表“抵消、归零”，加 each other 强调双方投入彼此抹平"
+        }
+      ],
+      "grammar": [
+        {
+          "label": "动名词复合结构与定语从句",
+          "focus": "from two companies buying expensive ads that cancel each other out to commuters driving alone and causing traffic jams",
+          "body": "介词 from 和 to 后均接“名词 + doing”复合结构作宾语（two companies buying ... / commuters driving ... and causing ...）；that cancel each other out 修饰复数名词 ads，因此谓语 cancel 用复数原形。"
+        }
+      ]
+    },
+    "p5s2": {
+      "translation": "然而，真实的人在实验中并不总是选择背叛，尤其是当他们预计还会再见面，或者在意公平与声誉的时候。",
+      "readingSteps": [
+        {
+          "role": "转折主干",
+          "en": "Yet real people do not always defect in every experiment",
+          "zh": "然而真实的人在每场实验中并不总是背叛"
+        },
+        {
+          "role": "时间/条件从句",
+          "en": "especially when they expect to meet again",
+          "zh": "尤其是当他们预计未来还会再见面"
+        },
+        {
+          "role": "并列条件",
+          "en": "or care about fairness and reputation",
+          "zh": "或者在意公平与声誉时"
+        }
+      ],
+      "vocab": [
+        {
+          "word": "defect",
+          "pos": "v.",
+          "zh": "背叛、选择不合作",
+          "note": "熟词僻义：作名词常指“缺陷”，但在博弈论中作动词（重音在后）专指“背叛、拒绝合作”"
+        },
+        {
+          "word": "reputation",
+          "pos": "n.",
+          "zh": "声誉、名声",
+          "note": "在长期互动中约束短期背叛的重要社会资产"
+        }
+      ],
+      "phrases": [
+        {
+          "en": "care about",
+          "zh": "在意、关心",
+          "note": "与 expect to 并列作 when 从句谓语，说明合作动机"
+        }
+      ],
+      "grammar": [
+        {
+          "label": "部分否定 not always 与条件限定",
+          "tag": "限定词避坑",
+          "focus": "do not always defect in every experiment",
+          "body": "not always 与 not ... every 构成“部分否定”，意为“并不总是/并非每次都”，切勿错读成“从不背叛”；后半句 especially when 给出促使真人合作的两个具体条件。"
+        }
+      ]
+    },
+    "p5s3": {
+      "translation": "尽管单次测试中清晰的数学计算偏向自利，人类参与者只要感受到社会信任，往往还是觉得合作很自然。",
+      "readingSteps": [
+        {
+          "role": "让步状语",
+          "en": "In spite of the clear math favoring self-interest in a one-shot test",
+          "zh": "尽管单次测试中清晰的数学计算偏向自利"
+        },
+        {
+          "role": "主干",
+          "en": "human players often find it natural to cooperate",
+          "zh": "人类参与者常常觉得合作很自然"
+        },
+        {
+          "role": "时间/条件从句",
+          "en": "when they sense social trust",
+          "zh": "当他们感受到社会信任时"
+        }
+      ],
+      "vocab": [
+        {
+          "word": "favor",
+          "pos": "v.",
+          "zh": "偏向、有利于",
+          "note": "此处以现在分词 favoring 修饰 math，不要只记成名词“帮忙”"
+        },
+        {
+          "word": "one-shot",
+          "pos": "adj.",
+          "zh": "一次性的、单次的",
+          "note": "博弈论高频复合词，指只玩一轮、不再重逢的实验"
+        },
+        {
+          "word": "sense",
+          "pos": "v.",
+          "zh": "感受到、察觉到",
+          "note": "此处作及物动词接宾语 social trust"
+        }
+      ],
+      "phrases": [
+        {
+          "en": "In spite of",
+          "zh": "尽管、不顾",
+          "note": "介词短语，后接名词短语（the clear math ...），不能直接接句子"
+        },
+        {
+          "en": "find it + adj. + to do",
+          "zh": "觉得做某事很……",
+          "note": "形式宾语句型，it 占位，真正内容是后面的 to cooperate"
+        }
+      ],
+      "grammar": [
+        {
+          "label": "In spite of 接名词短语 + 现在分词定语",
+          "tag": "重点复现",
+          "focus": "In spite of the clear math favoring self-interest in a one-shot test",
+          "body": "对比第 4 段 p4s2 的 Even though（接句子），此处 In spite of 为介词短语，只能接名词短语 the clear math；后面的 favoring self-interest 是现在分词作后置定语修饰 math，而非谓语动词。"
+        },
+        {
+          "label": "形式宾语 find it + adj. + to do",
+          "tag": "重点复现",
+          "focus": "find it natural to cooperate",
+          "body": "it 是无实义的形式宾语，natural 为宾语补足语，真正的宾语是不定式 to cooperate；顺读时直接连成“觉得（合作）很自然”。"
+        }
+      ]
+    },
+    "p5s4": {
+      "translation": "行为博弈论既研究这种冲突为什么会在单次遭遇中发生，也研究真实的心理机制何时能帮助人们走出困境。",
+      "readingSteps": [
+        {
+          "role": "主干",
+          "en": "Behavioral game theory studies",
+          "zh": "行为博弈论研究两方面问题"
+        },
+        {
+          "role": "并列宾语从句一",
+          "en": "both why this conflict occurs in single encounters",
+          "zh": "既研究这种冲突为何在单次遭遇中发生"
+        },
+        {
+          "role": "并列宾语从句二",
+          "en": "and when real psychology helps people escape it",
+          "zh": "也研究真实心理何时能帮人们摆脱它"
+        }
+      ],
+      "vocab": [
+        {
+          "word": "encounter",
+          "pos": "n.",
+          "zh": "遭遇、碰面、互动",
+          "note": "single encounters 与前文 one-shot test、single isolated round 同义呼应"
+        },
+        {
+          "word": "escape",
+          "pos": "v.",
+          "zh": "摆脱、逃离",
+          "note": "此处作及物动词，直接接宾语 it（回指 this conflict）"
+        }
+      ],
+      "phrases": [
+        {
+          "en": "both ... and ...",
+          "zh": "既……又……",
+          "note": "对称连接 why 和 when 两个间接疑问宾语从句"
+        },
+        {
+          "en": "help sb (to) do",
+          "zh": "帮助某人做某事",
+          "note": "helps people escape 省略了不定式符号 to"
+        }
+      ],
+      "grammar": [
+        {
+          "label": "并列疑问宾语从句与省略 to",
+          "tag": "省略陷阱",
+          "focus": "both why this conflict occurs in single encounters and when real psychology helps people escape it",
+          "body": "both ... and ... 并列连接两个陈述语序的疑问从句作 studies 的宾语；helps people (to) escape 省去 to；句末代词 it 准确回指前文的 this conflict。"
+        }
+      ]
+    },
+    "p6s1": {
+      "translation": "策略心理学的第一课，就是不要仅仅因为人们表现糟糕，就轻易假定他们品格软弱。",
+      "readingSteps": [
+        {
+          "role": "主语",
+          "en": "The first lesson of strategic psychology",
+          "zh": "策略心理学的第一课"
+        },
+        {
+          "role": "主干 · 否定表语",
+          "en": "is not to assume people behave badly",
+          "zh": "就是不要假定人们表现糟糕"
+        },
+        {
+          "role": "原因从句",
+          "en": "simply because they have weak character",
+          "zh": "仅仅是因为他们品格软弱"
+        }
+      ],
+      "vocab": [
+        {
+          "word": "strategic",
+          "pos": "adj.",
+          "zh": "策略的、战略性的",
+          "note": "由 strategy 派生，strategic psychology 即策略心理学"
+        },
+        {
+          "word": "assume",
+          "pos": "v.",
+          "zh": "假定、想当然地认为",
+          "note": "常暗含“未经审视就草率下结论”的批判语气"
+        },
+        {
+          "word": "character",
+          "pos": "n.",
+          "zh": "品格、品性",
+          "note": "熟词僻义：此处不可数，指人的道德品行，而非“汉字/角色”"
+        }
+      ],
+      "phrases": [
+        {
+          "en": "simply because",
+          "zh": "仅仅因为",
+          "note": "用 simply 批评单一化归因，提醒看到更深层的结构原因"
+        }
+      ],
+      "grammar": [
+        {
+          "label": "否定不定式作表语与省略 that",
+          "tag": "省略陷阱",
+          "focus": "is not to assume people behave badly simply because",
+          "body": "不定式的否定须把 not 置于 to 之前（not to assume），整体作表语；assume 后省略了宾语从句引导词 that，且否定焦点落在“把糟糕表现简单归咎于人品差”这一因果判断上。"
+        }
+      ]
+    },
+    "p6s2": {
+      "translation": "在评判某人的选择之前，你必须先看清那个奖励自我保护、惩罚毫无防备的信任的收益结构。",
+      "readingSteps": [
+        {
+          "role": "时间状语",
+          "en": "Before judging someone’s choice",
+          "zh": "在评判某人的选择之前"
+        },
+        {
+          "role": "主干",
+          "en": "you must look at the payoff structure",
+          "zh": "你必须先看清收益结构"
+        },
+        {
+          "role": "定语从句",
+          "en": "that rewards self-protection and punishes unguarded trust",
+          "zh": "即那个奖励自保、惩罚不设防信任的结构"
+        }
+      ],
+      "vocab": [
+        {
+          "word": "reward",
+          "pos": "v.",
+          "zh": "奖励、回报",
+          "note": "与 punishes 形成直接反义对照，说明规则奖惩方向"
+        },
+        {
+          "word": "unguarded",
+          "pos": "adj.",
+          "zh": "毫无防备的、不设防的",
+          "note": "un-（不）+ guarded（有防备的），形容缺乏保障的盲目信任"
+        }
+      ],
+      "phrases": [
+        {
+          "en": "payoff structure",
+          "zh": "收益结构",
+          "note": "核心概念，指博弈规则背后真正的奖惩分布"
+        }
+      ],
+      "grammar": [
+        {
+          "label": "介词+动名词与并列定语从句",
+          "focus": "Before judging someone’s choice, you must look at the payoff structure that rewards self-protection and punishes unguarded trust",
+          "body": "Before 作介词接动名词 judging（逻辑主语即主句主语 you）；that 引导定语从句修饰单数名词 the payoff structure，从句中两个并列谓语 rewards 和 punishes 均用单三形式。"
+        }
+      ]
+    },
+    "p6s3": {
+      "translation": "参与者也许本想合作，但除非规则让合作变得安全，否则他们依然会做出不同选择。",
+      "readingSteps": [
+        {
+          "role": "主干 · 分句一",
+          "en": "A player may want to cooperate",
+          "zh": "参与者也许本想合作"
+        },
+        {
+          "role": "转折分句",
+          "en": "yet still choose differently",
+          "zh": "却仍然会做出不同选择"
+        },
+        {
+          "role": "条件从句",
+          "en": "unless the rules make cooperation safe",
+          "zh": "除非规则让合作变得安全"
+        }
+      ],
+      "vocab": [
+        {
+          "word": "differently",
+          "pos": "adv.",
+          "zh": "不同地、另作他选",
+          "note": "此处委婉指代与“想合作”相反的行动（即选择自保/背叛）"
+        }
+      ],
+      "phrases": [
+        {
+          "en": "make sth + adj.",
+          "zh": "使某事变得……",
+          "note": "make cooperation safe 中形容词 safe 作宾语补足语"
+        }
+      ],
+      "grammar": [
+        {
+          "label": "情态词 may 与否定条件连词 unless",
+          "tag": "限定词避坑",
+          "focus": "A player may want to cooperate, yet still choose differently unless the rules make cooperation safe",
+          "body": "may 保留“也许有合作意愿”的弹性（后面 choose 共享情态动词 may）；unless 相当于 if ... not（除非……否则），点出让合作真正发生的必要条件。"
+        }
+      ]
+    },
+    "p6s4": {
+      "translation": "一旦你识别出一个囚徒困境，就会停止指望空洞的说教，转而开始追问如何改写这场博弈的规则。",
+      "readingSteps": [
+        {
+          "role": "条件/时间从句",
+          "en": "Once you recognize a Prisoner’s Dilemma",
+          "zh": "一旦你识别出一个囚徒困境"
+        },
+        {
+          "role": "主干 · 动作一",
+          "en": "you stop relying on empty lectures",
+          "zh": "你就会停止指望空洞的说教"
+        },
+        {
+          "role": "主干 · 动作二",
+          "en": "and start asking how to change the rules of the game",
+          "zh": "转而开始追问如何改写博弈规则"
+        }
+      ],
+      "vocab": [
+        {
+          "word": "recognize",
+          "pos": "v.",
+          "zh": "识别出、认出",
+          "note": "此处指看穿眼前的矛盾本质上属于囚徒困境"
+        },
+        {
+          "word": "lecture",
+          "pos": "n.",
+          "zh": "说教、训话",
+          "note": "熟词僻义：搭配 empty 时不是大学“讲座”，指苍白无力的道德说教"
+        }
+      ],
+      "phrases": [
+        {
+          "en": "rely on",
+          "zh": "依赖、指望",
+          "note": "与 stop 构成 stop relying on（停止指望）"
+        },
+        {
+          "en": "the rules of the game",
+          "zh": "博弈规则、游戏规则",
+          "note": "典型 A of B 倒译结构"
+        }
+      ],
+      "grammar": [
+        {
+          "label": "stop doing 对比 start doing 与 A of B 倒译",
+          "tag": "重点复现",
+          "focus": "stop relying on empty lectures and start asking how to change the rules of the game",
+          "body": "stop doing 表“停止正在做的事”（区别于 stop to do 停下来去做另一事），与 start asking 构成行动转向；how to change ... 为疑问词+不定式作 asking 宾语；the rules of the game 按 A of B 倒译为“博弈的规则”。"
+        }
+      ]
+    },
+    "p6s5": {
+      "translation": "例如，清晰的合同、共同监督或反复的长期接触，都能把一个双输陷阱变成稳定的合作。",
+      "readingSteps": [
+        {
+          "role": "举例过渡",
+          "en": "For example",
+          "zh": "例如"
+        },
+        {
+          "role": "并列主语",
+          "en": "clear contracts, shared monitoring, or repeated long-term contact",
+          "zh": "清晰的合同、共同监督或反复的长期接触"
+        },
+        {
+          "role": "主干 · 转化结果",
+          "en": "can turn a losing trap into stable cooperation",
+          "zh": "都能把双输陷阱变成稳定的合作"
+        }
+      ],
+      "vocab": [
+        {
+          "word": "monitoring",
+          "pos": "n.",
+          "zh": "监督、监测",
+          "note": "shared monitoring 指各方共同可见的履约监督"
+        },
+        {
+          "word": "losing",
+          "pos": "adj.",
+          "zh": "双输的、吃亏的",
+          "note": "作形容词修饰 trap，指让参与者共同受损的困局"
+        },
+        {
+          "word": "stable",
+          "pos": "adj.",
+          "zh": "稳定的、可持续的",
+          "note": "形容不易被短期私利瓦解的长期合作"
+        }
+      ],
+      "phrases": [
+        {
+          "en": "turn A into B",
+          "zh": "把 A 转变为 B",
+          "note": "高频转化搭配，点明改写规则的最终效果"
+        }
+      ],
+      "grammar": [
+        {
+          "label": "三项并列主语与转化搭配 turn A into B",
+          "focus": "clear contracts, shared monitoring, or repeated long-term contact can turn a losing trap into stable cooperation",
+          "body": "三个名词短语由 or 并列作主语，给出改写规则的三种现实工具；情态动词 can 语气克制（“能够”而非绝对保证）；turn A into B 把困局与出路收束在一句之内。"
+        }
+      ]
+    }
+  },
+  "queued": true,
+  "answers": {},
+  "notes": [],
+  "addedAt": "2026-12-09T18:57:37.057410+08:00"
+}

@@ -1,0 +1,824 @@
+{
+  "id": "cet4-real-202306-set2-school-year",
+  "title": "2023年6月四级真题 · 暑假与全年学制",
+  "level": "四级 · 仔细阅读",
+  "subtitle": "第2套 · Section C · Passage Two · 第51—55题",
+  "exam": {
+    "type": "CET-4",
+    "year": 2023,
+    "month": 6,
+    "set": 2,
+    "passage": 2
+  },
+  "source": {
+    "kind": "past-paper",
+    "path": "四级真题/2023年6月CET4/2023年6月大学英语四级考试真题 卷2 .pdf",
+    "answerPath": "四级真题/2023年6月CET4/2023年6月大学英语四级考试答案及解析 卷2 .pdf",
+    "materialLabel": "本地四级真题原卷与配套参考答案 · 2023年6月第2套",
+    "page": "原卷 PDF 第7—8页，第51—55题；配套答案 PDF 第12—13页",
+    "teachingNote": "英文原文、原题和选项按本地原卷核对；中文译文、语法、提示及解题讲解由 AI 补充。答案为本地配套资料参考答案。"
+  },
+  "paragraphs": [
+    {
+      "label": "P1",
+      "sentences": [
+        {
+          "sid": "p1s1",
+          "html": "The traditional school year, with three months of vacation every summer, was first implemented when America was an agricultural society and the summer months were needed for farm work."
+        },
+        {
+          "sid": "p1s2",
+          "html": "Since then, we've completely changed as a nation."
+        },
+        {
+          "sid": "p1s3",
+          "html": "Students no longer spend summers farming, but they aren't in school, either."
+        },
+        {
+          "sid": "p1s4",
+          "html": "The average American student receives 13 weeks off from school each calendar year-with about 11 of those during the summer."
+        },
+        {
+          "sid": "p1s5",
+          "html": "Few other countries have more than seven weeks off in a school calendar."
+        }
+      ]
+    },
+    {
+      "label": "P2",
+      "sentences": [
+        {
+          "sid": "p2s1",
+          "html": "With the U.S. lagging behind other countries in academics, it's time to consider year-round schooling."
+        },
+        {
+          "sid": "p2s2",
+          "html": "One benefit of this change is that students will not fall victim to the \"summer slide,\" or the well-documented phenomenon where students forget some of the knowledge they have acquired when too much time is taken off from school."
+        },
+        {
+          "sid": "p2s3",
+          "html": "Decades of research shows that it can take from 8 to 13 weeks at the beginning of every school year for students to get back to where they were before the summer holiday."
+        }
+      ]
+    },
+    {
+      "label": "P3",
+      "sentences": [
+        {
+          "sid": "p3s1",
+          "html": "But year-round schooling isn't just about academics."
+        },
+        {
+          "sid": "p3s2",
+          "html": "Teachers and students experience a closer relationship in year-round schools than they do in traditional schools and, in the absence of any long-term break, students do not feel detached from the school environment."
+        },
+        {
+          "sid": "p3s3",
+          "html": "These closer bonds and greater attachment pay off."
+        },
+        {
+          "sid": "p3s4",
+          "html": "Research shows that students in year-round schools are more self-confident and feel more positive about their schooling experience."
+        }
+      ]
+    },
+    {
+      "label": "P4",
+      "sentences": [
+        {
+          "sid": "p4s1",
+          "html": "But don't kids need time to relax?"
+        },
+        {
+          "sid": "p4s2",
+          "html": "Some childhood development experts believe that time off from school is vital to healthy development as kids are not designed to spend so much of their time inside classrooms and the summer break provides a perfect opportunity to get outside."
+        },
+        {
+          "sid": "p4s3",
+          "html": "The problem with this argument is that most children aren't playing outside or even spending time with other kids."
+        },
+        {
+          "sid": "p4s4",
+          "html": "While some children visit summer camps, most stay at home, watching TV or playing games on electronic devices, which hardly benefits them."
+        }
+      ]
+    },
+    {
+      "label": "P5",
+      "sentences": [
+        {
+          "sid": "p5s1",
+          "html": "The U.S. has changed from a farming economy to a knowledge- and innovation-based economy, so it makes sense for the school year to change as well."
+        }
+      ]
+    }
+  ],
+  "questions": [
+    {
+      "number": 51,
+      "prompt": "Why did America's traditional school year have a three-month summer vacation?",
+      "options": [
+        "A) Students needed to help with farm work.",
+        "B) Students needed time to learn necessary farming skills.",
+        "C) The agricultural society then attached less importance to academics.",
+        "D) America lagged behind other countries in making a scientific school calendar."
+      ],
+      "promptZh": "为什么美国传统学年设置了三个月的暑假？",
+      "optionsZh": [
+        "学生需要帮忙干农活。",
+        "学生需要时间学习必要的务农技能。",
+        "当时的农业社会不太重视学业。",
+        "美国在制定科学校历方面落后于其他国家。"
+      ],
+      "answerIndex": 0,
+      "evidenceSid": "p1s1",
+      "pill": "原因细节",
+      "cat": "四级真题阅读 · 暑假与全年学制 · 原因细节",
+      "hints": [
+        {
+          "title": "先定位",
+          "body": "看首段对传统学年起源的说明。"
+        },
+        {
+          "title": "再比较",
+          "body": "区分当时需要做的事情与学习某种技能；后者是否明确写出？"
+        }
+      ],
+      "explain": "选 A。首句说当时是农业社会，夏季几个月 were needed for farm work。B 添入学习技能；C 添入不重视学业；D 把后文当前学业表现落后，错移为当年校历制定落后。"
+    },
+    {
+      "number": 52,
+      "prompt": "What benefit will year-round schooling bring students in addition to improving their learning?",
+      "options": [
+        "A) It will help them get back to where their lessons started.",
+        "B) It will enable them to absorb what they have learned.",
+        "C) It will familiarize them with the school environment.",
+        "D) It will strengthen their relationship with teachers."
+      ],
+      "promptZh": "除了改善学习之外，全年学制还会给学生带来什么好处？",
+      "optionsZh": [
+        "帮助他们回到课程开始时的状态。",
+        "使他们能够吸收已学知识。",
+        "使他们熟悉学校环境。",
+        "加强他们与老师的关系。"
+      ],
+      "answerIndex": 3,
+      "evidenceSid": "p3s2",
+      "pill": "范围与关系",
+      "cat": "四级真题阅读 · 暑假与全年学制 · 范围与关系",
+      "hints": [
+        {
+          "title": "先定位",
+          "body": "题干有 in addition to，要求找学业之外的收益，看看第三段。"
+        },
+        {
+          "title": "再比较",
+          "body": "别把学业效果再次当成新增好处；找直接写到的关系变化。"
+        }
+      ],
+      "explain": "选 D。第三段明确说师生在全年制学校 experience a closer relationship，对应 strengthen their relationship with teachers。A 仍在学业范围内；B 未直接说明；C 把不感到与学校疏离改成让他们熟悉学校，含义不够准确。"
+    },
+    {
+      "number": 53,
+      "prompt": "What do some childhood development experts believe about the long summer vacation?",
+      "options": [
+        "A) It meets students' need to study on their own.",
+        "B) It enables students to learn about the outside world.",
+        "C) It satisfies students' desire to stay longer at home.",
+        "D) It contributes to students' healthy growth."
+      ],
+      "promptZh": "一些儿童发展专家对长暑假有什么看法？",
+      "optionsZh": [
+        "它满足学生自主学习的需要。",
+        "它使学生能够了解外部世界。",
+        "它满足学生想更久待在家里的愿望。",
+        "它有助于学生健康成长。"
+      ],
+      "answerIndex": 3,
+      "evidenceSid": "p4s2",
+      "pill": "区分观点来源",
+      "cat": "四级真题阅读 · 暑假与全年学制 · 区分观点来源",
+      "hints": [
+        {
+          "title": "先定位",
+          "body": "定位第四段 Some childhood development experts believe。"
+        },
+        {
+          "title": "再比较",
+          "body": "题目问专家的看法，暂时不要把作者随后提出的反驳混进来。"
+        }
+      ],
+      "explain": "选 D。专家说 time off from school is vital to healthy development，直接对应 healthy growth。B 虽与外出接近，但把外出活动的目的改成了解外部世界；A、C 均非专家主张。"
+    },
+    {
+      "number": 54,
+      "prompt": "What is the argument against the experts' idea of a long summer vacation?",
+      "options": [
+        "A) It does little good to most students.",
+        "B) It benefits few students playing outside.",
+        "C) It leads students to neglect their studies.",
+        "D) It makes students addicted to computer games."
+      ],
+      "promptZh": "反对专家所主张的长暑假的理由是什么？",
+      "optionsZh": [
+        "长暑假对多数学生没什么好处。",
+        "它让极少数在户外玩的学生受益。",
+        "它导致学生忽视学业。",
+        "它使学生沉迷电脑游戏。"
+      ],
+      "answerIndex": 0,
+      "evidenceSid": "p4s4",
+      "pill": "反驳逻辑",
+      "cat": "四级真题阅读 · 暑假与全年学制 · 反驳逻辑",
+      "hints": [
+        {
+          "title": "先定位",
+          "body": "定位 The problem with this argument 及后面一句。"
+        },
+        {
+          "title": "再比较",
+          "body": "注意 most 与 some，以及 hardly 的否定程度；别把玩游戏直接升级为成瘾。"
+        }
+      ],
+      "explain": "选 A。作者说多数孩子并未外出，而是在家看电视或玩电子游戏，which hardly benefits them。B 不是反驳的核心；C 本段未说忽视学业；D 把玩游戏夸大成沉迷。"
+    },
+    {
+      "number": 55,
+      "prompt": "What does the author think of the traditional school year in the U.S. today?",
+      "options": [
+        "A) Well-grounded.",
+        "B) Culture-bound.",
+        "C) Outdated.",
+        "D) Welcomed."
+      ],
+      "promptZh": "作者如何看待当今美国的传统学年安排？",
+      "optionsZh": [
+        "有充分依据的。",
+        "受文化限制的。",
+        "过时的。",
+        "受欢迎的。"
+      ],
+      "answerIndex": 2,
+      "evidenceSid": "p5s1",
+      "pill": "作者态度",
+      "cat": "四级真题阅读 · 暑假与全年学制 · 作者态度",
+      "hints": [
+        {
+          "title": "先定位",
+          "body": "看最后一段的经济变化与学年变化之间的关系。"
+        },
+        {
+          "title": "再比较",
+          "body": "作者认为学年应该随现实调整，这暗示旧安排是否仍适合今天？"
+        }
+      ],
+      "explain": "选 C。作者指出经济已从农业转向知识与创新，因此改变学年安排 makes sense，暗示旧安排已不适应当下。A、B、D 都没有相应评价依据。这里的判断针对文中的论证，并非要求记住各国实际假期长度。"
+    }
+  ],
+  "sentenceAnalysis": {
+    "p1s1": {
+      "translation": "传统学年每年夏季放假三个月，最初是在美国仍是农业社会、夏季需要从事农活时实行的。",
+      "readingSteps": [
+        {
+          "en": "The traditional school year",
+          "zh": "传统学年"
+        },
+        {
+          "en": "with three months of vacation every summer",
+          "zh": "每年夏天放假三个月的"
+        },
+        {
+          "en": "was first implemented",
+          "zh": "最初被实行"
+        },
+        {
+          "en": "when America was an agricultural society",
+          "zh": "当美国还是农业社会时"
+        },
+        {
+          "en": "and the summer months were needed for farm work",
+          "zh": "而夏季几个月需要用于农活"
+        }
+      ],
+      "grammar": [
+        {
+          "focus": "with three months of vacation every summer",
+          "label": "with 短语补充特点",
+          "body": "这段插入语说明传统学年的安排。先读主干 The traditional school year was first implemented，再补时间从句。"
+        },
+        {
+          "focus": "was first implemented",
+          "label": "一般过去时的被动语态",
+          "body": "implemented 是实施；was implemented 是被实施，不是学生自己实施学年。"
+        },
+        {
+          "focus": "when America was an agricultural society",
+          "label": "when 引导时间从句",
+          "body": "when 后说明当时背景；agricultural 是农业的，来自 agriculture。"
+        },
+        {
+          "focus": "and the summer months were needed for farm work",
+          "label": "when 从句中的并列关系",
+          "body": "and 连接两个当时的情况：美国是农业社会，夏季要干农活；for 表示用途。"
+        }
+      ]
+    },
+    "p1s2": {
+      "translation": "从那时起，美国作为一个国家已经发生了彻底变化。",
+      "readingSteps": [
+        {
+          "en": "Since then",
+          "zh": "从那时起"
+        },
+        {
+          "en": "we've completely changed as a nation",
+          "zh": "我们这个国家已彻底改变"
+        }
+      ],
+      "grammar": [
+        {
+          "focus": "Since then",
+          "label": "since then 与现在完成时",
+          "body": "then 指实行传统农业学年的时期。since then 表示从过去那个时间点一直到现在。"
+        },
+        {
+          "focus": "we've completely changed as a nation",
+          "label": "we have changed",
+          "body": "we 指美国人及美国社会；as a nation 是作为一个国家、从全国社会来看，不是“像一个国家”。"
+        }
+      ]
+    },
+    "p1s3": {
+      "translation": "学生暑期不再务农，但他们也不在学校上课。",
+      "readingSteps": [
+        {
+          "en": "Students no longer spend summers farming",
+          "zh": "学生不再把夏天用来务农"
+        },
+        {
+          "en": "but they aren't in school, either",
+          "zh": "但他们也不在学校"
+        }
+      ],
+      "grammar": [
+        {
+          "focus": "Students no longer spend summers farming",
+          "label": "spend + 时间 + doing",
+          "body": "no longer 是不再；spend summers farming 表示暑期从事农活，不是花钱购买农场。"
+        },
+        {
+          "focus": "but they aren't in school, either",
+          "label": "either：否定句中的“也”",
+          "body": "either 放在否定句末表示也不。与 no longer 形成对照：农业需求已变，放假安排却仍保留。"
+        }
+      ]
+    },
+    "p1s4": {
+      "translation": "美国学生平均每个日历年有十三周不上学，其中约十一周在夏季。",
+      "readingSteps": [
+        {
+          "en": "The average American student receives 13 weeks off from school each calendar year",
+          "zh": "美国学生平均每年有十三周不上学"
+        },
+        {
+          "en": "with about 11 of those during the summer",
+          "zh": "其中约十一周在夏季"
+        }
+      ],
+      "grammar": [
+        {
+          "focus": "The average American student receives 13 weeks off from school each calendar year",
+          "label": "weeks off：休假周数",
+          "body": "off from school 是不用上学，不是被学校开除；calendar year 是一个日历年，区别于 school year 学年。"
+        },
+        {
+          "focus": "with about 11 of those during the summer",
+          "label": "those 指前面的周数",
+          "body": "11 of those 表示那十三周中的十一周。with 后是补充说明，不是又增加十一周假期。"
+        }
+      ]
+    },
+    "p1s5": {
+      "translation": "其他国家中，很少有国家一个学年放假超过七周。",
+      "readingSteps": [
+        {
+          "en": "Few other countries",
+          "zh": "很少有其他国家"
+        },
+        {
+          "en": "have more than seven weeks off in a school calendar",
+          "zh": "在一个学年安排中有超过七周假期"
+        }
+      ],
+      "grammar": [
+        {
+          "focus": "Few other countries",
+          "label": "few 与 a few 的区别",
+          "body": "few 带否定意味，强调很少；a few 是有几个。注意这是本文引用的说法，不是在当前日期重新统计各国假期。"
+        },
+        {
+          "focus": "have more than seven weeks off in a school calendar",
+          "label": "more than：超过",
+          "body": "这里比较的是假期周数。in a school calendar 指学年安排中的时间，不是一本纸质日历。"
+        }
+      ]
+    },
+    "p2s1": {
+      "translation": "鉴于美国学业表现落后于其他国家，是时候考虑全年学制了。",
+      "readingSteps": [
+        {
+          "en": "With the U.S. lagging behind other countries in academics",
+          "zh": "由于美国在学业方面落后于其他国家"
+        },
+        {
+          "en": "it's time to consider year-round schooling",
+          "zh": "是时候考虑全年学制了"
+        }
+      ],
+      "grammar": [
+        {
+          "focus": "With the U.S. lagging behind other countries in academics",
+          "label": "with + 名词 + doing",
+          "body": "with 结构说明背景或原因，the U.S. 是逻辑主语，lagging 是其状态。lag behind 是落后于；in academics 限定比较维度。"
+        },
+        {
+          "focus": "it's time to consider year-round schooling",
+          "label": "it is time to do",
+          "body": "表示到了该做某事的时候。year-round schooling 是把上课和短假期分散在全年，本文主要对照长暑假，并非全年每天都上课。"
+        }
+      ]
+    },
+    "p2s2": {
+      "translation": "这种改变的一个好处是学生不再受“暑期退步”影响：这是一种已有充分记录的现象，即离校太久会让学生忘记已经学过的部分知识。",
+      "readingSteps": [
+        {
+          "en": "One benefit of this change is that",
+          "zh": "这种变化的一个好处是"
+        },
+        {
+          "en": "students will not fall victim to the \"summer slide,\"",
+          "zh": "学生不会成为暑期退步的受害者"
+        },
+        {
+          "en": "or the well-documented phenomenon",
+          "zh": "也就是这种有充分记录的现象"
+        },
+        {
+          "en": "where students forget some of the knowledge they have acquired",
+          "zh": "在这种现象中，学生忘掉已学知识的一部分"
+        },
+        {
+          "en": "when too much time is taken off from school",
+          "zh": "当离开学校的时间太长时"
+        }
+      ],
+      "grammar": [
+        {
+          "focus": "One benefit of this change is that",
+          "label": "that 引导表语从句",
+          "body": "主干是 One benefit is ...；of this change 说明是什么的好处，that 后整个从句说明好处的内容。"
+        },
+        {
+          "focus": "students will not fall victim to the \"summer slide,\"",
+          "label": "fall victim to：受到……伤害",
+          "body": "固定短语，to 是介词；summer slide 在这里是暑假后学习水平回落，不是夏季滑梯。"
+        },
+        {
+          "focus": "or the well-documented phenomenon",
+          "label": "or：换个说法解释",
+          "body": "or 在此不是二选一，而是用后面内容解释 summer slide。well-documented 表示已有充分记录或证据。"
+        },
+        {
+          "focus": "where students forget some of the knowledge they have acquired",
+          "label": "两层修饰：where 与省略 that",
+          "body": "where 修饰抽象名词 phenomenon；they have acquired 修饰 knowledge，省略宾语关系词 that。acquire knowledge 是获得知识。"
+        },
+        {
+          "focus": "when too much time is taken off from school",
+          "label": "when：说明何时发生",
+          "body": "take time off from school 是请假或放假不上学；此处被动形式强调离校时长。不要把这一层 when 错接到整篇年代背景。"
+        }
+      ]
+    },
+    "p2s3": {
+      "translation": "数十年的研究表明，每个学年开始时，学生可能需要八到十三周，才能恢复到暑假前的学习水平。",
+      "readingSteps": [
+        {
+          "en": "Decades of research shows that",
+          "zh": "数十年的研究表明"
+        },
+        {
+          "en": "it can take from 8 to 13 weeks at the beginning of every school year",
+          "zh": "每个学年开始时可能要花八到十三周"
+        },
+        {
+          "en": "for students to get back to where they were before the summer holiday",
+          "zh": "让学生回到暑假前的学习水平"
+        }
+      ],
+      "grammar": [
+        {
+          "focus": "Decades of research shows that",
+          "label": "保留原卷表达",
+          "body": "原卷写作 shows，导入保留原文；按常规主谓一致，decades 作复数中心词通常配 show，或改写为 Research over decades shows。这里理解为研究表明即可。"
+        },
+        {
+          "focus": "it can take from 8 to 13 weeks at the beginning of every school year",
+          "label": "it takes + 时间 + for somebody + to do",
+          "body": "it 是形式主语，真正需要时间的是后面的学生恢复学习水平这件事。from 8 to 13 weeks 是八到十三周的范围。"
+        },
+        {
+          "focus": "for students to get back to where they were before the summer holiday",
+          "label": "get back to / where 从句",
+          "body": "get back to 是恢复到；where they were 表示原先所处的水平，作介词 to 的宾语，不是回到某个教室。"
+        }
+      ]
+    },
+    "p3s1": {
+      "translation": "但全年学制的意义不仅在于学业。",
+      "readingSteps": [
+        {
+          "en": "But year-round schooling",
+          "zh": "但全年学制"
+        },
+        {
+          "en": "isn't just about academics",
+          "zh": "不只是涉及学业"
+        }
+      ],
+      "grammar": [
+        {
+          "focus": "isn't just about academics",
+          "label": "not just：不只是",
+          "body": "about 在此表示关于、涉及。句子承上启下：前段谈知识保持，后段转谈师生关系与归属感。"
+        }
+      ]
+    },
+    "p3s2": {
+      "translation": "全年制学校的师生关系比传统学校更亲密；没有长期离校的假期，学生也不会觉得与学校环境脱节。",
+      "readingSteps": [
+        {
+          "en": "Teachers and students experience a closer relationship in year-round schools",
+          "zh": "在全年制学校，师生关系更亲密"
+        },
+        {
+          "en": "than they do in traditional schools",
+          "zh": "比他们在传统学校中更亲密"
+        },
+        {
+          "en": "and, in the absence of any long-term break",
+          "zh": "而且，在没有长期假期的情况下"
+        },
+        {
+          "en": "students do not feel detached from the school environment",
+          "zh": "学生不会感到与学校环境脱节"
+        }
+      ],
+      "grammar": [
+        {
+          "focus": "Teachers and students experience a closer relationship in year-round schools",
+          "label": "closer：更亲近的",
+          "body": "experience 在这里是经历、感受到，作动词；closer relationship 是更亲密的关系，不是更近的物理距离。"
+        },
+        {
+          "focus": "than they do in traditional schools",
+          "label": "do 替代前面动词内容",
+          "body": "they 指老师和学生；do 替代 experience a relationship，避免重复。than 引出比较对象。"
+        },
+        {
+          "focus": "and, in the absence of any long-term break",
+          "label": "in the absence of：在缺少……时",
+          "body": "这是插在第二个分句里的介词短语，absence 后接名词，不接完整句子。break 这里是休假。"
+        },
+        {
+          "focus": "students do not feel detached from the school environment",
+          "label": "feel detached from：感到与……疏离",
+          "body": "detached 表示脱离的、疏离的；from 连接疏离对象 school environment。不要理解成环境被拆除。"
+        }
+      ]
+    },
+    "p3s3": {
+      "translation": "这些更亲密的联系和更强的归属感会带来好处。",
+      "readingSteps": [
+        {
+          "en": "These closer bonds and greater attachment",
+          "zh": "这些更亲密的联系与更强的归属感"
+        },
+        {
+          "en": "pay off",
+          "zh": "产生好处、取得回报"
+        }
+      ],
+      "grammar": [
+        {
+          "focus": "These closer bonds and greater attachment",
+          "label": "两个并列主语成分",
+          "body": "bonds 指师生联系；attachment 指对学校的依恋、归属感，不是电子邮件附件。"
+        },
+        {
+          "focus": "pay off",
+          "label": "pay off：有成效",
+          "body": "这里不接债务宾语，表示努力或某种安排带来积极结果，不是支付费用。"
+        }
+      ]
+    },
+    "p3s4": {
+      "translation": "研究表明，全年制学校的学生更自信，也更积极地看待自己的学校生活。",
+      "readingSteps": [
+        {
+          "en": "Research shows that",
+          "zh": "研究表明"
+        },
+        {
+          "en": "students in year-round schools are more self-confident",
+          "zh": "全年制学校的学生更自信"
+        },
+        {
+          "en": "and feel more positive about their schooling experience",
+          "zh": "并对学校生活有更积极的感受"
+        }
+      ],
+      "grammar": [
+        {
+          "focus": "students in year-round schools are more self-confident",
+          "label": "that 从句的主干",
+          "body": "主语是 students，in year-round schools 修饰学生所在的学校类型；are 后接形容词 self-confident。"
+        },
+        {
+          "focus": "and feel more positive about their schooling experience",
+          "label": "feel positive about：积极看待",
+          "body": "are 和 feel 是并列谓语，共用 students 作主语；schooling experience 是接受学校教育的经历。"
+        }
+      ]
+    },
+    "p4s1": {
+      "translation": "可是，孩子们难道不需要时间放松吗？",
+      "readingSteps": [
+        {
+          "en": "But don't kids need time to relax?",
+          "zh": "可是，孩子难道不需要放松时间吗？"
+        }
+      ],
+      "grammar": [
+        {
+          "focus": "But don't kids need time to relax?",
+          "label": "否定疑问句：引出质疑",
+          "body": "do not 提到主语 kids 前形成疑问。语气是在提出反对者的合理顾虑；to relax 修饰 time，说明用来放松的时间。"
+        }
+      ]
+    },
+    "p4s2": {
+      "translation": "一些儿童发展专家认为，离校休息对健康成长至关重要，因为孩子不适合长时间待在教室里，而暑假提供了外出活动的绝好机会。",
+      "readingSteps": [
+        {
+          "en": "Some childhood development experts believe that",
+          "zh": "一些儿童发展专家认为"
+        },
+        {
+          "en": "time off from school is vital to healthy development",
+          "zh": "离校休息对健康成长至关重要"
+        },
+        {
+          "en": "as kids are not designed to spend so much of their time inside classrooms",
+          "zh": "因为孩子并不适合把这么多时间花在教室里"
+        },
+        {
+          "en": "and the summer break provides a perfect opportunity to get outside",
+          "zh": "而暑假提供外出活动的绝好机会"
+        }
+      ],
+      "grammar": [
+        {
+          "focus": "Some childhood development experts believe that",
+          "label": "believe that 引出专家观点",
+          "body": "后面是专家的主张，下一句作者会回应。阅读时要区分专家观点和作者评价，不能见到观点就当作者赞同。"
+        },
+        {
+          "focus": "time off from school is vital to healthy development",
+          "label": "be vital to：对……至关重要",
+          "body": "主语是 time off from school；to 是介词，后接 healthy development。不是“离开学校去发展”。"
+        },
+        {
+          "focus": "as kids are not designed to spend so much of their time inside classrooms",
+          "label": "as 表原因 / be designed to",
+          "body": "as 在这里相当于 because；are not designed to 是按天性并不适合，不是有人真的设计了孩子。spend time + 地点描述时间花在哪里。"
+        },
+        {
+          "focus": "and the summer break provides a perfect opportunity to get outside",
+          "label": "provide an opportunity to do",
+          "body": "and 连接理由中的另一个分句。to get outside 修饰 opportunity；get outside 在此是到户外去。"
+        }
+      ]
+    },
+    "p4s3": {
+      "translation": "这种观点的问题在于，多数孩子并没有去户外玩，甚至也没有花时间和其他孩子相处。",
+      "readingSteps": [
+        {
+          "en": "The problem with this argument is that",
+          "zh": "这种论点的问题在于"
+        },
+        {
+          "en": "most children aren't playing outside",
+          "zh": "多数孩子没有在户外玩"
+        },
+        {
+          "en": "or even spending time with other kids",
+          "zh": "甚至也没有花时间与其他孩子相处"
+        }
+      ],
+      "grammar": [
+        {
+          "focus": "The problem with this argument is that",
+          "label": "problem with / that 表语从句",
+          "body": "with this argument 是关于这套说法；this argument 指前句用暑假促进户外活动的理由。that 后说明问题。"
+        },
+        {
+          "focus": "or even spending time with other kids",
+          "label": "否定范围覆盖 or 后内容",
+          "body": "are not 同时否定 playing 和 spending。even 加强语气，不是“或者他们甚至正在一起玩”。"
+        }
+      ]
+    },
+    "p4s4": {
+      "translation": "虽然有些孩子参加夏令营，但多数待在家里看电视或玩电子游戏，这对他们几乎没什么好处。",
+      "readingSteps": [
+        {
+          "en": "While some children visit summer camps",
+          "zh": "虽然有些孩子参加夏令营"
+        },
+        {
+          "en": "most stay at home",
+          "zh": "多数待在家里"
+        },
+        {
+          "en": "watching TV or playing games on electronic devices",
+          "zh": "看电视或在电子设备上玩游戏"
+        },
+        {
+          "en": "which hardly benefits them",
+          "zh": "而这几乎不能让他们受益"
+        }
+      ],
+      "grammar": [
+        {
+          "focus": "While some children visit summer camps",
+          "label": "while：对比、让步",
+          "body": "这里不是“与此同时”这个时间义；它拿少数参加夏令营的孩子与多数待在家里的孩子作对比。"
+        },
+        {
+          "focus": "most stay at home",
+          "label": "most 省略 children",
+          "body": "most 在此作代词，指多数孩子，后面仍用复数谓语 stay。"
+        },
+        {
+          "focus": "watching TV or playing games on electronic devices",
+          "label": "现在分词说明伴随活动",
+          "body": "watching 和 playing 并列，补充孩子待在家里做什么，不是句子的独立谓语。"
+        },
+        {
+          "focus": "which hardly benefits them",
+          "label": "which 指前面整个情况",
+          "body": "which 回指在家看电视或玩电子游戏这一行为；hardly 是几乎不，不能误读成努力地；them 指孩子。"
+        }
+      ]
+    },
+    "p5s1": {
+      "translation": "美国已从农业经济转向以知识和创新为基础的经济，因此相应调整学年安排也合乎情理。",
+      "readingSteps": [
+        {
+          "en": "The U.S. has changed from a farming economy",
+          "zh": "美国已从农业经济转变"
+        },
+        {
+          "en": "to a knowledge- and innovation-based economy",
+          "zh": "为以知识和创新为基础的经济"
+        },
+        {
+          "en": "so it makes sense for the school year to change as well",
+          "zh": "所以学年安排也应相应改变"
+        }
+      ],
+      "grammar": [
+        {
+          "focus": "The U.S. has changed from a farming economy",
+          "label": "change from A to B",
+          "body": "from 指起点，to 指终点；主语是美国这一经济体，has changed 表示已经发生的变化。"
+        },
+        {
+          "focus": "to a knowledge- and innovation-based economy",
+          "label": "共用 -based 的复合修饰语",
+          "body": "knowledge- and innovation-based 相当于 knowledge-based and innovation-based；不要把 knowledge- 当成缺字。"
+        },
+        {
+          "focus": "so it makes sense for the school year to change as well",
+          "label": "make sense / 形式主语 it",
+          "body": "make sense 是合乎情理、有道理，不是制造感觉。it 是形式主语；for the school year to change 才是合乎情理的事情，as well 是也。"
+        }
+      ]
+    }
+  },
+  "queued": true,
+  "answers": {},
+  "notes": [],
+  "addedAt": "2026-12-07T22:57:06.524541+08:00"
+}

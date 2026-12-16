@@ -1,0 +1,1617 @@
+{
+  "id": "knowledge-game-psychology-002",
+  "title": "Look Forward and Reason Back: Why Backward Induction Challenges Intuition",
+  "level": "博弈心理学 · 第 02 课",
+  "subtitle": "策略直觉 · 逆向归纳与先后手博弈",
+  "knowledgeCourse": "game-psychology",
+  "exam": {
+    "type": "other"
+  },
+  "source": {
+    "kind": "original",
+    "materialLabel": "博弈心理学基础 · 逆向归纳与先后手博弈",
+    "passageLabel": "第 02 课 · 向前看、往后推",
+    "publisher": "参考 Avinash Dixit & Barry Nalebuff 序贯博弈分析与行为博弈蜈蚣博弈（Centipede Game）实验",
+    "library": [
+      {
+        "url": "https://plato.stanford.edu/entries/game-theory/",
+        "label": "Stanford Encyclopedia of Philosophy · Game Theory"
+      },
+      {
+        "url": "https://plato.stanford.edu/entries/prisoner-dilemma/",
+        "label": "Stanford Encyclopedia of Philosophy · Prisoner's Dilemma"
+      }
+    ],
+    "setNumberNote": "本课讲解序贯博弈中的逆向归纳（backward induction），通过新店进场与老店价格战威胁说明如何识别空头威胁，并结合实验中的蜈蚣博弈说明真实人类的有限推演步数。"
+  },
+  "paragraphs": [
+    {
+      "label": "P1",
+      "sentences": [
+        {
+          "sid": "p1s1",
+          "html": "Unlike the Prisoner’s Dilemma, where players decide at the same moment, many real decisions happen in sequence."
+        },
+        {
+          "sid": "p1s2",
+          "html": "One person makes a move, the other side observes it, and then responds with a move of its own."
+        },
+        {
+          "sid": "p1s3",
+          "html": "In terms of strategy, this order changes everything because later choices depend on earlier ones."
+        },
+        {
+          "sid": "p1s4",
+          "html": "Whether you are negotiating a salary offer or entering a competitive market, your best first step depends on how the other side will react at the end."
+        }
+      ]
+    },
+    {
+      "label": "P2",
+      "sentences": [
+        {
+          "sid": "p2s1",
+          "html": "To handle sequential games well, strategists use a rule called backward induction: look forward and reason back."
+        },
+        {
+          "sid": "p2s2",
+          "html": "Instead of guessing what feels right at the opening move, you trace the decision tree to its final branch first."
+        },
+        {
+          "sid": "p2s3",
+          "html": "At that final point, you ask what the last decision-maker will actually prefer once the game arrives there."
+        },
+        {
+          "sid": "p2s4",
+          "html": "After predicting that final choice, you work backward step by step until you know which opening move serves you best."
+        }
+      ]
+    },
+    {
+      "label": "P3",
+      "sentences": [
+        {
+          "sid": "p3s1",
+          "html": "Consider a small bakery planning to open across the street from an established cafe chain."
+        },
+        {
+          "sid": "p3s2",
+          "html": "Before the bakery signs a lease, the chain warns that it will launch a brutal price war if a newcomer enters."
+        },
+        {
+          "sid": "p3s3",
+          "html": "Look forward to the final step: once the bakery is already open, the chain must choose between sharing customers at a modest profit or cutting prices and losing money heavily."
+        },
+        {
+          "sid": "p3s4",
+          "html": "Because fighting hurts the chain itself, reasoning back tells the bakery that a rational chain will accept sharing rather than burn cash."
+        }
+      ]
+    },
+    {
+      "label": "P4",
+      "sentences": [
+        {
+          "sid": "p4s1",
+          "html": "Many newcomers still find it frightening to enter when they hear a loud warning."
+        },
+        {
+          "sid": "p4s2",
+          "html": "Human intuition often focuses on the immediate threat without asking whether carrying it out would punish the threatener too."
+        },
+        {
+          "sid": "p4s3",
+          "html": "Even though a rival sounds fierce today, its future choice is shaped by the costs it will face tomorrow."
+        },
+        {
+          "sid": "p4s4",
+          "html": "Through this forward-and-backward check, you can often separate a genuine commitment from an empty bluff."
+        }
+      ]
+    },
+    {
+      "label": "P5",
+      "sentences": [
+        {
+          "sid": "p5s1",
+          "html": "Yet behavioral experiments reveal a twist when people play multi-step games with a clear finish line."
+        },
+        {
+          "sid": "p5s2",
+          "html": "In the famous Centipede Game, two players take turns choosing whether to grab a larger share of a growing cash pot or pass it on so the pot doubles."
+        },
+        {
+          "sid": "p5s3",
+          "html": "Pure backward induction predicts that the first player must grab the money on turn one, because waiting until the final turn invites the partner to grab it first."
+        },
+        {
+          "sid": "p5s4",
+          "html": "In spite of that clear logic, real players rarely stop on turn one; many pass for several rounds because they think only a few steps ahead or hope the partner will reciprocate."
+        }
+      ]
+    },
+    {
+      "label": "P6",
+      "sentences": [
+        {
+          "sid": "p6s1",
+          "html": "This contrast shows why strategic psychology needs both sharp logic and realistic insight into human behavior."
+        },
+        {
+          "sid": "p6s2",
+          "html": "Backward induction trains you to test whether another person’s future action makes sense once the situation has already changed."
+        },
+        {
+          "sid": "p6s3",
+          "html": "At the same time, real opponents may react out of pride, anger, or limited foresight rather than pure cost calculation."
+        },
+        {
+          "sid": "p6s4",
+          "html": "Looking ahead helps you spot empty threats, while watching human motives warns you not to assume every rival plays like a textbook machine."
+        }
+      ]
+    }
+  ],
+  "questions": [
+    {
+      "number": 1,
+      "prompt": "What is the core idea of backward induction?",
+      "promptZh": "逆向归纳的核心思路是什么？",
+      "options": [
+        "A. Making whichever opening move feels boldest and adjusting only if trouble appears.",
+        "B. Starting from the final decision point to predict later choices, then tracing back to your first move.",
+        "C. Assuming every rival will always cooperate for several rounds before defecting.",
+        "D. Ignoring the order of moves so that sequential games work like simultaneous ones."
+      ],
+      "optionsZh": [
+        "先走出看起来最大胆的第一步，等麻烦出现再调整。",
+        "先从最后一个决策点推演后续选择，再倒推回你的第一步。",
+        "假定每个对手在背叛之前总会先合作好几轮。",
+        "忽略出牌顺序，让序贯博弈变得和同时博弈一样。"
+      ],
+      "answerIndex": 1,
+      "evidenceSid": "p2s2",
+      "cat": "核心方法定义",
+      "pill": "主旨与定义",
+      "hints": [
+        {
+          "title": "定位第二段",
+          "body": "看 look forward and reason back 后面两句具体的思考顺序。"
+        }
+      ],
+      "explain": "第二段明确说明逆向归纳就是先沿着决策树走到最终分支，判断最后做决定的人在那一刻真正会选什么，再一步步倒推回第一步该如何出手。",
+      "assessment": "reading"
+    },
+    {
+      "number": 2,
+      "prompt": "Why does backward induction suggest that the cafe chain’s price-war warning is likely a bluff?",
+      "promptZh": "为什么逆向归纳提示咖啡连锁店的价格战警告很可能是虚张声势？",
+      "options": [
+        "A. Because once the bakery has entered, starting a price war would cause heavy losses for the chain itself.",
+        "B. Because the bakery is guaranteed to earn higher profits than the chain in every situation.",
+        "C. Because established chains are legally forbidden from lowering their prices.",
+        "D. Because the bakery can sign a lease without anyone noticing it."
+      ],
+      "optionsZh": [
+        "因为一旦小面包店已经开张，发动价格战会让连锁店自己也蒙受严重亏损。",
+        "因为小面包店在任何情况下都保证比连锁店赚得更多。",
+        "因为成熟连锁店在法律上被禁止降价。",
+        "因为小面包店可以悄悄签租约而不被任何人发现。"
+      ],
+      "answerIndex": 0,
+      "evidenceSid": "p3s3",
+      "cat": "因果推理",
+      "pill": "因果细节",
+      "hints": [
+        {
+          "title": "看最终节点的选择",
+          "body": "当新店已经进场时，连锁店面临哪两个选项？哪一个对连锁店自身损失更小？"
+        }
+      ],
+      "explain": "p3s3–p3s4 说明，当新店已经开业后，连锁店只有两个现实选择：小赚着共享客源，或者打价格战一起大亏。理性权衡下，后者同样伤害自己。",
+      "assessment": "reading"
+    },
+    {
+      "number": 3,
+      "prompt": "What did real players actually do in the Centipede Game experiments described in paragraph 5?",
+      "promptZh": "第五段描述的蜈蚣博弈实验中，真实参与者实际上怎么做的？",
+      "options": [
+        "A. Almost every first player grabbed the cash pot on turn one.",
+        "B. Players always passed the cash pot until the very last turn without stopping.",
+        "C. Most players seldom stopped on turn one and instead passed for several rounds.",
+        "D. Players refused to play because the rules were too hard to understand."
+      ],
+      "optionsZh": [
+        "几乎每位先手玩家都在第一轮就拿走了现金。",
+        "玩家总会一直把现金传递到最后一轮才停。",
+        "多数玩家很少在第一轮就停手，而是会连续传递好几轮。",
+        "玩家因为规则太难理解而拒绝参与游戏。"
+      ],
+      "answerIndex": 2,
+      "evidenceSid": "p5s4",
+      "cat": "理论预测 vs 实验事实",
+      "pill": "证据与限定",
+      "hints": [
+        {
+          "title": "区分 predicts 与 real players",
+          "body": "对照 p5s3 的理论预测和 p5s4 的真实玩家表现（注意 rarely 和 several rounds）。"
+        }
+      ],
+      "explain": "纯逆向归纳预测第一轮就拿钱结束（p5s3），但实验里真实玩家很少在第一轮就停（rarely stop on turn one），往往会传几轮（for several rounds），并非一直传到最后（B 错）。",
+      "assessment": "reading"
+    },
+    {
+      "number": 4,
+      "prompt": "What warning does the author give in the final paragraph?",
+      "promptZh": "作者在最后一段给出了什么提醒？",
+      "options": [
+        "A. Backward induction is useless outside textbook classrooms.",
+        "B. Threats can never become real if they cost the threatener money.",
+        "C. Real opponents may act from anger, pride, or short foresight rather than pure cost calculation.",
+        "D. A player should always assume rivals think ten steps ahead."
+      ],
+      "optionsZh": [
+        "逆向归纳在教科书课堂之外毫无用处。",
+        "只要让威胁者花钱的威胁就永远不可能成真。",
+        "现实对手可能出于愤怒、面子或有限远见行动，而不只做纯成本计算。",
+        "参与者应当始终假定对手会往前想十步。"
+      ],
+      "answerIndex": 2,
+      "evidenceSid": "p6s3",
+      "cat": "限定条件与作者判断",
+      "pill": "观点与限定",
+      "hints": [
+        {
+          "title": "找转折后的提醒",
+          "body": "看第六段 At the same time 后面对现实对手心理动机的描述。"
+        }
+      ],
+      "explain": "p6s3 提醒即使理论上是空头威胁，现实对手仍可能受面子、怒气或有限推演影响而照样反击，所以 B 写得过于绝对（never），C 准确对应原文。",
+      "assessment": "reading"
+    },
+    {
+      "number": 5,
+      "prompt": "A freelance designer quotes $2,000 for a website. The client replies, “Lower it to $1,200, or I’ll cancel the project and hire someone else tomorrow.” The designer knows the client’s launch event is in five days and hiring a new designer takes at least a week. Using backward induction, what should the designer realize—and still watch out for?",
+      "promptZh": "一位自由职业设计师报价 2000 美元做网站，客户回复：“降到 1200 美元，否则我明天就取消项目找别人。”设计师知道客户五天后就要举办上线活动，而另找新人至少需要一周。运用逆向归纳，设计师既应看清什么，又还需留意什么？",
+      "options": [
+        "A. The client’s threat is costly to carry out because canceling misses the launch, yet pride or anger could still push the client to walk away.",
+        "B. The client will definitely accept $2,500 if the designer raises the price right now.",
+        "C. Canceling the project has zero cost for the client, so the designer must cut the price to $1,200 immediately.",
+        "D. Because the client moved second, backward induction cannot be used in price talks."
+      ],
+      "optionsZh": [
+        "客户真要取消项目会耽误上线活动（代价高），但面子或怒气仍可能让对方真的走人。",
+        "如果设计师现在立刻加价到 2500 美元，客户也一定会接受。",
+        "取消项目对客户零成本，所以设计师必须立刻降到 1200 美元。",
+        "因为客户后出牌，逆向归纳无法用于价格谈判。"
+      ],
+      "answerIndex": 0,
+      "evidenceSid": "p6s4",
+      "cat": "概念应用 · 识别威胁与心理风险",
+      "pill": "概念应用",
+      "hints": [
+        {
+          "title": "结合两点判断",
+          "body": "先推算客户若真取消会遇到什么时间代价，再结合第 6 段提示人类情绪可能带来的偏差。"
+        }
+      ],
+      "explain": "往后推一步：另找新人要一周、五天后就要上线，真取消对客户伤害很大，因此口头威胁大概率是虚张声势；但按第 6 段，真实谈判中仍要留心对方因面子或情绪硬碰硬的风险（A），不能盲目挑衅（B）。",
+      "assessment": "application"
+    }
+  ],
+  "sentenceAnalysis": {
+    "p1s1": {
+      "translation": "不同于参与者在同一时刻做决定的囚徒困境，现实中的许多决策是按先后顺序发生的。",
+      "readingSteps": [
+        {
+          "role": "对比状语",
+          "en": "Unlike the Prisoner’s Dilemma",
+          "zh": "不同于囚徒困境"
+        },
+        {
+          "role": "非限制性定语从句",
+          "en": "where players decide at the same moment",
+          "zh": "在其中参与者在同一时刻做决定"
+        },
+        {
+          "role": "主干",
+          "en": "many real decisions happen in sequence",
+          "zh": "许多真实决策是按先后顺序发生的"
+        }
+      ],
+      "vocab": [
+        {
+          "word": "unlike",
+          "pos": "prep.",
+          "zh": "与……不同",
+          "note": "介词放句首直接引出对照对象，区别于动词 dislike（不喜欢）"
+        },
+        {
+          "word": "sequence",
+          "pos": "n.",
+          "zh": "顺序、先后次序",
+          "note": "下文核心词 sequential（序贯的）即由它派生"
+        }
+      ],
+      "phrases": [
+        {
+          "en": "at the same moment",
+          "zh": "在同一时刻",
+          "note": "点明囚徒困境“同时决策”的关键特征"
+        },
+        {
+          "en": "in sequence",
+          "zh": "按顺序、先后相继",
+          "note": "方式状语，直接与同时决策形成对比"
+        }
+      ],
+      "grammar": [
+        {
+          "label": "抽象情境定语从句 where",
+          "focus": "Unlike the Prisoner’s Dilemma, where players decide at the same moment",
+          "body": "where 不仅修饰具体地点，也常修饰抽象的模型、情境或案例（这里修饰 the Prisoner’s Dilemma），相当于 in which，在从句中作情境状语。"
+        }
+      ]
+    },
+    "p1s2": {
+      "translation": "一方先采取行动，另一方观察这一举动，随后再做出自己的回应。",
+      "readingSteps": [
+        {
+          "en": "One person makes a move,",
+          "role": "分句 1 · 先手行动",
+          "zh": "一方先采取行动，"
+        },
+        {
+          "en": "the other side observes it,",
+          "role": "分句 2 · 观察信息",
+          "zh": "另一方先观察它，"
+        },
+        {
+          "en": "and then responds with a move of its own.",
+          "role": "并列谓语 · 后手回应",
+          "zh": "然后再以自己的行动回应。"
+        }
+      ],
+      "vocab": [
+        {
+          "word": "observes",
+          "pos": "v.",
+          "zh": "观察；注意到",
+          "note": "在博弈语境中强调“看到对手的真实行动”，而非仅靠猜测"
+        },
+        {
+          "word": "responds",
+          "pos": "v.",
+          "zh": "回应；作出反应",
+          "note": "常与 with / to 搭配"
+        }
+      ],
+      "phrases": [
+        {
+          "en": "make a move",
+          "zh": "迈出一步；采取行动",
+          "note": "棋类与博弈高频搭配，相当于 take an action"
+        },
+        {
+          "en": "of its own",
+          "zh": "属于它自己的",
+          "note": "置于名词后作定语，a move of its own = 自己的回应行动"
+        }
+      ],
+      "grammar": [
+        {
+          "label": "时间顺序三连动",
+          "focus": "makes a move ... observes it, and then responds",
+          "body": "用三个一般现在时动词串起“先手→观察→后手”的序贯博弈链条，结构清晰直接。"
+        }
+      ]
+    },
+    "p1s3": {
+      "translation": "就策略而言，这种先后顺序改变了一切，因为后来的选择取决于早先的行动。",
+      "readingSteps": [
+        {
+          "en": "In terms of strategy,",
+          "role": "范围状语",
+          "zh": "就策略而言，"
+        },
+        {
+          "en": "this order changes everything",
+          "role": "主句主干",
+          "zh": "这种顺序改变了一切，"
+        },
+        {
+          "en": "because later choices depend on earlier ones.",
+          "role": "原因状语从句",
+          "zh": "因为后面的选择取决于前面的选择。"
+        }
+      ],
+      "vocab": [
+        {
+          "word": "strategy",
+          "pos": "n.",
+          "zh": "策略；博弈方案",
+          "note": "区别于 tactic（具体战术），strategy 偏整体应对方案"
+        },
+        {
+          "word": "order",
+          "pos": "n.",
+          "zh": "顺序；先后次序",
+          "note": "熟词多义：此处不是“命令/订单”，而是行动的先后顺序"
+        }
+      ],
+      "phrases": [
+        {
+          "en": "In terms of",
+          "zh": "就……而言；从……角度看",
+          "note": "高频维度信号词，一扫即译“就……来说”"
+        },
+        {
+          "en": "depend on",
+          "zh": "取决于；依赖",
+          "note": "后接决定结果的先决条件"
+        }
+      ],
+      "grammar": [
+        {
+          "label": "高频信号词秒懂 + 替代词 ones",
+          "tag": "重点复现",
+          "focus": "In terms of ... earlier ones",
+          "body": "In terms of 用来限定讨论维度；句尾 ones 指代前文复数名词 choices，避免重复。"
+        }
+      ]
+    },
+    "p1s4": {
+      "translation": "无论你是在谈薪资报价，还是进入一个竞争市场，你最好的第一步都取决于对方最后会如何反应。",
+      "readingSteps": [
+        {
+          "role": "让步条件从句",
+          "en": "Whether you are negotiating a salary offer or entering a competitive market",
+          "zh": "无论你在谈薪资报价，还是进入竞争市场"
+        },
+        {
+          "role": "主干",
+          "en": "your best first step depends on",
+          "zh": "你最好的第一步取决于"
+        },
+        {
+          "role": "介词宾语从句",
+          "en": "how the other side will react at the end",
+          "zh": "对方最终会如何反应"
+        }
+      ],
+      "vocab": [
+        {
+          "word": "negotiate",
+          "pos": "v.",
+          "zh": "谈判、协商",
+          "note": "此处作及物动词，直接接宾语 a salary offer（谈薪资报价）"
+        },
+        {
+          "word": "react",
+          "pos": "v.",
+          "zh": "作出反应、回应",
+          "note": "侧重面对他人举动后的后续反应"
+        }
+      ],
+      "phrases": [
+        {
+          "en": "whether ... or ...",
+          "zh": "无论是……还是……",
+          "note": "引出两个跨场景例子，说明这一策略规律具有普适性"
+        },
+        {
+          "en": "at the end",
+          "zh": "在最后、到终点时",
+          "note": "时间定位短语，引出下段“先看终点”的核心思路"
+        }
+      ],
+      "grammar": [
+        {
+          "label": "Whether ... or ... 让步从句 + 介词宾语从句",
+          "focus": "depends on how the other side will react at the end",
+          "body": "句首 Whether ... or ... 引导让步状语从句，negotiating 和 entering 共享助动词 are；主句中 how 引导陈述语序从句，整体作介词 on 的宾语。"
+        }
+      ]
+    },
+    "p2s1": {
+      "translation": "为了处理好序贯博弈，策略家使用一条叫作“逆向归纳”的原则：向前看，往后推。",
+      "readingSteps": [
+        {
+          "role": "目的状语",
+          "en": "To handle sequential games well",
+          "zh": "为了处理好序贯博弈"
+        },
+        {
+          "role": "主干",
+          "en": "strategists use a rule",
+          "zh": "策略家采用一条原则"
+        },
+        {
+          "role": "过去分词后置定语",
+          "en": "called backward induction",
+          "zh": "叫作“逆向归纳”"
+        },
+        {
+          "role": "冒号同位解释",
+          "en": "look forward and reason back",
+          "zh": "向前看，往回推"
+        }
+      ],
+      "vocab": [
+        {
+          "word": "sequential",
+          "pos": "adj.",
+          "zh": "序贯的、按先后顺序的",
+          "note": "sequential games 指轮流先后出手的序贯博弈"
+        },
+        {
+          "word": "induction",
+          "pos": "n.",
+          "zh": "归纳、推演",
+          "note": "backward induction 为博弈论核心术语“逆向归纳法”"
+        },
+        {
+          "word": "reason",
+          "pos": "v.",
+          "zh": "推理、推演",
+          "note": "熟词僻义：此处不是名词“原因”，而是动词“理性推理”"
+        }
+      ],
+      "phrases": [
+        {
+          "en": "look forward and reason back",
+          "zh": "向前看、往后推",
+          "note": "逆向归纳的经典口诀，由两个对称祈使动词构成"
+        }
+      ],
+      "grammar": [
+        {
+          "label": "过去分词后置定语与动词 reason",
+          "focus": "a rule called backward induction: look forward and reason back",
+          "body": "called backward induction 后置修饰 a rule，表被动“被称为……”；冒号后用两个并列祈使动词 look 和 reason 解释规则内容，注意 reason 在这里是动词原形。"
+        }
+      ]
+    },
+    "p2s2": {
+      "translation": "与其在开局第一步凭感觉乱猜，不如先顺着决策树一路看到它的最后一个分支。",
+      "readingSteps": [
+        {
+          "en": "Instead of guessing what feels right at the opening move,",
+          "role": "对比介词短语",
+          "zh": "与其在开局那一步凭直觉猜测什么合适，"
+        },
+        {
+          "en": "you trace the decision tree",
+          "role": "主句主干",
+          "zh": "你沿着决策树追踪，"
+        },
+        {
+          "en": "to its final branch first.",
+          "role": "终点方向状语",
+          "zh": "先一直看到它的最后一个分支。"
+        }
+      ],
+      "vocab": [
+        {
+          "word": "trace",
+          "pos": "v.",
+          "zh": "追溯；沿着……推演",
+          "note": "此处表示按路径一步步往下/往回看"
+        },
+        {
+          "word": "branch",
+          "pos": "n.",
+          "zh": "分支；树杈",
+          "note": "在决策树模型里指每一步选择引出的后续路径"
+        }
+      ],
+      "phrases": [
+        {
+          "en": "instead of doing",
+          "zh": "与其做……不如；而不是",
+          "note": "介词短语后接动名词 guessing"
+        },
+        {
+          "en": "opening move",
+          "zh": "开局第一步；起手招",
+          "note": "源自象棋术语，指博弈最初的行动"
+        },
+        {
+          "en": "decision tree",
+          "zh": "决策树",
+          "note": "博弈论里用来画出先后行动与结果分支的图示工具"
+        }
+      ],
+      "grammar": [
+        {
+          "label": "介词短语嵌套宾语从句",
+          "focus": "Instead of guessing what feels right",
+          "body": "what feels right 作动名词 guessing 的宾语（“感觉对的那一步”），不要把 what 翻成疑问词。"
+        }
+      ]
+    },
+    "p2s3": {
+      "translation": "在那个最终节点，你要问：一旦博弈真的走到那一步，最后做决定的人实际上会偏好哪一个选择。",
+      "readingSteps": [
+        {
+          "role": "节点状语",
+          "en": "At that final point",
+          "zh": "在那个最终节点上"
+        },
+        {
+          "role": "主干",
+          "en": "you ask",
+          "zh": "你发问"
+        },
+        {
+          "role": "宾语从句",
+          "en": "what the last decision-maker will actually prefer",
+          "zh": "最后做决定的人实际上会更偏好什么"
+        },
+        {
+          "role": "条件/时间从句",
+          "en": "once the game arrives there",
+          "zh": "一旦博弈真的走到了那里"
+        }
+      ],
+      "vocab": [
+        {
+          "word": "decision-maker",
+          "pos": "n.",
+          "zh": "决策者",
+          "note": "复合名词，指在该节点掌握选择权的一方"
+        },
+        {
+          "word": "actually",
+          "pos": "adv.",
+          "zh": "实际上、真正地",
+          "note": "暗中对比“事前口头威胁”与“届时真实偏好”"
+        }
+      ],
+      "phrases": [
+        {
+          "en": "once ...",
+          "zh": "一旦……",
+          "note": "强调用“已经走到终点”的既成事实去检验对方真实利益"
+        }
+      ],
+      "grammar": [
+        {
+          "label": "主将从现与地点回指",
+          "focus": "what the last decision-maker will actually prefer once the game arrives there",
+          "body": "宾语从句用将来时 will prefer，而 once 条件/时间从句用一般现在时 arrives（主将从现）；副词 there 回指句首的 that final point。"
+        }
+      ]
+    },
+    "p2s4": {
+      "translation": "预测出那最后一步的选择之后，你一步一步往回倒推，直到看清哪一个开局动作对你最有利。",
+      "readingSteps": [
+        {
+          "role": "时间状语",
+          "en": "After predicting that final choice",
+          "zh": "在预测出那个最终选择之后"
+        },
+        {
+          "role": "主干",
+          "en": "you work backward step by step",
+          "zh": "你一步步往回倒推"
+        },
+        {
+          "role": "时间状语从句",
+          "en": "until you know which opening move serves you best",
+          "zh": "直到明确哪一步开局对你最有利"
+        }
+      ],
+      "vocab": [
+        {
+          "word": "predict",
+          "pos": "v.",
+          "zh": "预测、预判",
+          "note": "指通过终点收益推知对方的真实反应"
+        },
+        {
+          "word": "serve",
+          "pos": "v.",
+          "zh": "对……有利、符合……利益",
+          "note": "熟词僻义：serve sb best 不是“最好地服务”，而是“最符合某人的最佳利益”"
+        }
+      ],
+      "phrases": [
+        {
+          "en": "step by step",
+          "zh": "一步步地、逐步地",
+          "note": "刻画沿决策树逐层回推的过程"
+        },
+        {
+          "en": "serve sb best",
+          "zh": "对某人最有利",
+          "note": "地道评价搭配，用于选出最优开局方案"
+        }
+      ],
+      "grammar": [
+        {
+          "label": "until 从句嵌套 which 宾语从句",
+          "focus": "until you know which opening move serves you best",
+          "body": "until 引导时间状语从句，内部 know 后接 which 引导的宾语从句；which opening move 整体充当从句主语（单数，故谓语用 serves），无需助动词倒装。"
+        }
+      ]
+    },
+    "p3s1": {
+      "translation": "设想一家计划开在老牌咖啡连锁店街对面的小面包店。",
+      "readingSteps": [
+        {
+          "role": "主干 · 祈使句",
+          "en": "Consider a small bakery",
+          "zh": "设想一家小面包店"
+        },
+        {
+          "role": "现在分词后置定语",
+          "en": "planning to open",
+          "zh": "它正计划开业"
+        },
+        {
+          "role": "地点状语",
+          "en": "across the street from an established cafe chain",
+          "zh": "开在一家老牌咖啡连锁店的街对面"
+        }
+      ],
+      "vocab": [
+        {
+          "word": "established",
+          "pos": "adj.",
+          "zh": "老牌的、成熟的、站稳脚跟的",
+          "note": "熟词僻义：商业语境中不是“刚建立的”，而是“经营已久、根基稳固的”"
+        },
+        {
+          "word": "chain",
+          "pos": "n.",
+          "zh": "连锁店、连锁品牌",
+          "note": "cafe chain 指咖啡连锁企业，不是“链条”"
+        }
+      ],
+      "phrases": [
+        {
+          "en": "across the street from",
+          "zh": "在……的街对面",
+          "note": "复合介词短语，清晰说明两家店近距离直面竞争"
+        }
+      ],
+      "grammar": [
+        {
+          "label": "现在分词作后置定语",
+          "focus": "planning to open across the street from an established cafe chain",
+          "body": "全句主干是祈使句 Consider a small bakery；planning to open ... 后置修饰 a small bakery（相当于 that is planning to open ...），不要把 planning 误看成主句谓语。"
+        }
+      ]
+    },
+    "p3s2": {
+      "translation": "在面包店签租约之前，连锁店警告说，一旦有新店进来，它就会发动一场残酷的价格战。",
+      "readingSteps": [
+        {
+          "role": "时间状语从句",
+          "en": "Before the bakery signs a lease",
+          "zh": "在面包店签租约之前"
+        },
+        {
+          "role": "主干",
+          "en": "the chain warns",
+          "zh": "连锁店警告说"
+        },
+        {
+          "role": "宾语从句",
+          "en": "that it will launch a brutal price war",
+          "zh": "它会发动一场残酷的价格战"
+        },
+        {
+          "role": "条件从句",
+          "en": "if a newcomer enters",
+          "zh": "如果有新入局者进场"
+        }
+      ],
+      "vocab": [
+        {
+          "word": "lease",
+          "pos": "n.",
+          "zh": "租约、租赁合同",
+          "note": "sign a lease 指签下店面租约，意味着正式投入不可撤回的成本"
+        },
+        {
+          "word": "launch",
+          "pos": "v.",
+          "zh": "发动、发起",
+          "note": "商业语境常与 price war / campaign 搭配"
+        },
+        {
+          "word": "brutal",
+          "pos": "adj.",
+          "zh": "残酷的、惨烈的",
+          "note": "强化连锁店口头威慑的凶狠程度"
+        }
+      ],
+      "phrases": [
+        {
+          "en": "sign a lease",
+          "zh": "签署租约",
+          "note": "标志着进场决策即将落地成为既成事实"
+        }
+      ],
+      "grammar": [
+        {
+          "label": "从句嵌套与主将从现",
+          "focus": "that it will launch a brutal price war if a newcomer enters",
+          "body": "that 宾语从句内嵌 if 条件从句，严格遵循“主将从现”（will launch 对 enters）；代词 it 准确回指 the chain。"
+        }
+      ]
+    },
+    "p3s3": {
+      "translation": "往最后一步看：一旦小面包店已经开业，连锁品牌就必须在“平分客源赚取适度利润”与“降价恶性竞争大亏一笔”之间二选一。",
+      "readingSteps": [
+        {
+          "en": "Look forward to the final step:",
+          "role": "祈使句引导",
+          "zh": "往前看到最后一步："
+        },
+        {
+          "en": "once the bakery is already open,",
+          "role": "时间条件从句",
+          "zh": "一旦面包店已经开了门，"
+        },
+        {
+          "en": "the chain must choose between sharing customers at a modest profit",
+          "role": "主干 · 选项 A",
+          "zh": "连锁店必须在“以适度利润平分顾客”"
+        },
+        {
+          "en": "or cutting prices and losing money heavily.",
+          "role": "并列选项 B",
+          "zh": "或“降价并严重亏钱”之间作选择。"
+        }
+      ],
+      "vocab": [
+        {
+          "word": "chain",
+          "pos": "n.",
+          "zh": "连锁店；连锁品牌",
+          "note": "熟词僻义：商业语境里常指大型连锁企业"
+        },
+        {
+          "word": "modest",
+          "pos": "adj.",
+          "zh": "适度的；不算高的",
+          "note": "修饰利润/金额时表示“不多但还过得去”，不是“谦虚的”"
+        }
+      ],
+      "phrases": [
+        {
+          "en": "look forward to",
+          "zh": "向前看到（某一步）",
+          "note": "注意语境义！这里字面意思是“往后看时间轴的最后一步”，不是“期待”"
+        },
+        {
+          "en": "at a modest profit",
+          "zh": "以适度利润（盈利）",
+          "note": "介词 at 表示处于某种利润/价格水平"
+        },
+        {
+          "en": "cut prices",
+          "zh": "降价；打价格战",
+          "note": "商业竞争高频搭配"
+        }
+      ],
+      "grammar": [
+        {
+          "label": "between A or B 动名词并列",
+          "focus": "choose between sharing ... or cutting ... and losing ...",
+          "body": "介词 between 后接两组动名词短语形成对比：sharing customers 与 cutting prices and losing money。"
+        }
+      ]
+    },
+    "p3s4": {
+      "translation": "因为开战同样会伤害连锁店自己，逆向推理会告诉面包店：理性的连锁店会选择接受共享市场，而不是烧钱拼命。",
+      "readingSteps": [
+        {
+          "en": "Because fighting hurts the chain itself,",
+          "role": "原因状语从句",
+          "zh": "因为打价格战会伤到连锁店自己，"
+        },
+        {
+          "en": "reasoning back tells the bakery",
+          "role": "主句主干",
+          "zh": "倒推回去就告诉了面包店"
+        },
+        {
+          "en": "that a rational chain will accept sharing rather than burn cash.",
+          "role": "宾语从句",
+          "zh": "理性的连锁店会接受平分市场，而不是白白烧钱。"
+        }
+      ],
+      "vocab": [
+        {
+          "word": "rational",
+          "pos": "adj.",
+          "zh": "理性的；权衡利弊的",
+          "note": "博弈论核心词，指按自身收益最大化行事"
+        }
+      ],
+      "phrases": [
+        {
+          "en": "reason back",
+          "zh": "逆向推理；倒推",
+          "note": "reason 作动词意为“推理”，reasoning back 为动名词作主语"
+        },
+        {
+          "en": "rather than",
+          "zh": "而不是；宁愿……也不",
+          "note": "连接对称成分 accept sharing 与 burn cash"
+        },
+        {
+          "en": "burn cash",
+          "zh": "烧钱；大量消耗资金",
+          "note": "商业英语地道表达"
+        }
+      ],
+      "grammar": [
+        {
+          "label": "动名词短语作主语 + rather than 平行结构",
+          "focus": "reasoning back tells ... accept sharing rather than burn cash",
+          "body": "reasoning back 作主语（单数动词 tells）；rather than 后接动词原形 burn，与前面 will 后的 accept 构成平行。"
+        }
+      ]
+    },
+    "p4s1": {
+      "translation": "听到声势浩大的警告时，许多新入局者依然觉得进场很吓人。",
+      "readingSteps": [
+        {
+          "role": "主干",
+          "en": "Many newcomers still find it frightening to enter",
+          "zh": "许多新入局者仍然觉得进场很吓人"
+        },
+        {
+          "role": "时间状语从句",
+          "en": "when they hear a loud warning",
+          "zh": "当他们听到响亮的警告时"
+        }
+      ],
+      "vocab": [
+        {
+          "word": "newcomer",
+          "pos": "n.",
+          "zh": "新入局者、新人",
+          "note": "指准备进入市场的新竞争者"
+        },
+        {
+          "word": "frightening",
+          "pos": "adj.",
+          "zh": "令人害怕的、吓人的",
+          "note": "-ing 修饰事情 to enter，区别于修饰人感受的 frightened"
+        }
+      ],
+      "phrases": [
+        {
+          "en": "find it + adj. + to do",
+          "zh": "觉得做某事很……",
+          "note": "形式宾语经典句型，it 占位，真正内容是 to enter"
+        }
+      ],
+      "grammar": [
+        {
+          "label": "形式宾语 find it + adj. + to do",
+          "tag": "重点复现",
+          "focus": "find it frightening to enter",
+          "body": "it 为形式宾语，frightening 是宾语补足语，真正让人害怕的动作是后面的不定式 to enter；顺读时直接连成“觉得（进场）很吓人”。"
+        }
+      ]
+    },
+    "p4s2": {
+      "translation": "人的直觉往往紧盯着眼前的威胁，却不问一句：真把威胁付诸行动，会不会也惩罚到威胁者自己。",
+      "readingSteps": [
+        {
+          "en": "Human intuition often focuses on the immediate threat",
+          "role": "主句主干",
+          "zh": "人的直觉常常只盯着眼前的威胁，"
+        },
+        {
+          "en": "without asking",
+          "role": "伴随否定状语",
+          "zh": "却不去追问"
+        },
+        {
+          "en": "whether carrying it out would punish the threatener too.",
+          "role": "whether 宾语从句",
+          "zh": "把这威胁真正执行下去会不会也伤到威胁者自己。"
+        }
+      ],
+      "vocab": [
+        {
+          "word": "intuition",
+          "pos": "n.",
+          "zh": "直觉；第一反应",
+          "note": "常与 careful reasoning / analysis 形成对照"
+        },
+        {
+          "word": "immediate",
+          "pos": "adj.",
+          "zh": "眼前的；直接的",
+          "note": "指当下立即可见、最先冲击注意力的"
+        }
+      ],
+      "phrases": [
+        {
+          "en": "focus on",
+          "zh": "把注意力集中在",
+          "note": "后接关注对象"
+        },
+        {
+          "en": "carry out",
+          "zh": "执行；兑现（威胁/计划）",
+          "note": "代词 it 必须夹在中间：carry it out"
+        }
+      ],
+      "grammar": [
+        {
+          "label": "宾语从句中动名词作主语",
+          "focus": "whether carrying it out would punish the threatener",
+          "body": "whether 引导 asking 的宾语从句，从句主语是动名词短语 carrying it out（把威胁付诸实施），谓语是 would punish。"
+        }
+      ]
+    },
+    "p4s3": {
+      "translation": "尽管对手今天听起来气势汹汹，它未来的选择仍会受制于明天要付出的代价。",
+      "readingSteps": [
+        {
+          "en": "Even though a rival sounds fierce today,",
+          "role": "让步状语从句",
+          "zh": "尽管对手今天听起来很凶狠，"
+        },
+        {
+          "en": "its future choice is shaped by the costs",
+          "role": "主句主干（被动）",
+          "zh": "它未来的选择是由代价塑造的"
+        },
+        {
+          "en": "it will face tomorrow.",
+          "role": "定语从句（省 that）",
+          "zh": "——即它明天将面对的代价。"
+        }
+      ],
+      "vocab": [
+        {
+          "word": "rival",
+          "pos": "n.",
+          "zh": "对手；竞争者",
+          "note": "商业与博弈语境高频词"
+        },
+        {
+          "word": "fierce",
+          "pos": "adj.",
+          "zh": "凶狠的；激烈的",
+          "note": "既可形容态度凶猛，也可形容竞争激烈（fierce competition）"
+        }
+      ],
+      "phrases": [
+        {
+          "en": "Even though",
+          "zh": "尽管；即使",
+          "note": "从属连词，后面必须接完整主谓句子"
+        },
+        {
+          "en": "be shaped by",
+          "zh": "受……塑造；由……决定",
+          "note": "学术与议论文常用高级表达，比 be decided by 更自然"
+        }
+      ],
+      "grammar": [
+        {
+          "label": "马甲词辨析 + 省略关系代词",
+          "tag": "重点复现",
+          "focus": "Even though ... the costs [that] it will face",
+          "body": "Even though 接完整从句（区别于 In spite of 接名词短语）；the costs 后省略了作 face 宾语的 that/which。"
+        }
+      ]
+    },
+    "p4s4": {
+      "translation": "通过这种“往前看、往回推”的核验，你往往能分辨出什么是真正可信的承诺，什么是虚张声势的空头威胁。",
+      "readingSteps": [
+        {
+          "en": "Through this forward-and-backward check,",
+          "role": "方式状语",
+          "zh": "通过这种往前看再倒推的核验，"
+        },
+        {
+          "en": "you can often separate a genuine commitment",
+          "role": "主句主干 · 对象 A",
+          "zh": "你往往能把真正的承诺"
+        },
+        {
+          "en": "from an empty bluff.",
+          "role": "区分对象 B",
+          "zh": "和空头虚张声势区分开来。"
+        }
+      ],
+      "vocab": [
+        {
+          "word": "genuine",
+          "pos": "adj.",
+          "zh": "真正的；可信的",
+          "note": "常与 empty / fake 构成反义对照"
+        },
+        {
+          "word": "bluff",
+          "pos": "n.",
+          "zh": "虚张声势；吓唬人的空招",
+          "note": "扑克与谈判高频词，call someone's bluff = 戳穿某人的虚张声势"
+        }
+      ],
+      "phrases": [
+        {
+          "en": "separate A from B",
+          "zh": "把 A 和 B 区分开来",
+          "note": "复习 Anki 生词 separate 的核心动词搭配"
+        },
+        {
+          "en": "forward-and-backward check",
+          "zh": "前瞻倒推核验",
+          "note": "连字符复合形容词作定语"
+        }
+      ],
+      "grammar": [
+        {
+          "label": "separate A from B 动宾介结构",
+          "tag": "Anki 复现",
+          "focus": "separate a genuine commitment from an empty bluff",
+          "body": "注意 separate 在这里作动词“区分、辨别”，不是形容词“分开的”；记住搭配 separate A from B。"
+        }
+      ]
+    },
+    "p5s1": {
+      "translation": "然而，当人们玩有明确终点的多回合博弈时，行为实验却揭示了一个意想不到的转折。",
+      "readingSteps": [
+        {
+          "en": "Yet behavioral experiments reveal a twist",
+          "role": "转折主干",
+          "zh": "然而行为实验揭示了一个转折，"
+        },
+        {
+          "en": "when people play multi-step games",
+          "role": "时间状语从句",
+          "zh": "当人们玩多步骤博弈时"
+        },
+        {
+          "en": "with a clear finish line.",
+          "role": "介词短语后置定语",
+          "zh": "——且博弈有着明确的终点线。"
+        }
+      ],
+      "vocab": [
+        {
+          "word": "twist",
+          "pos": "n.",
+          "zh": "意想不到的转折；反转",
+          "note": "指现实结果偏离理论预期，常用于引出新发现"
+        },
+        {
+          "word": "reveal",
+          "pos": "v.",
+          "zh": "揭示；显示出",
+          "note": "学术文章高频报告动词，搭配 experiments / studies reveal"
+        }
+      ],
+      "phrases": [
+        {
+          "en": "multi-step games",
+          "zh": "多回合/多步骤博弈",
+          "note": "对应前文的序贯博弈"
+        },
+        {
+          "en": "finish line",
+          "zh": "终点线；明确结束回合",
+          "note": "比喻有固定最后一轮的有限次博弈"
+        }
+      ],
+      "grammar": [
+        {
+          "label": "介词短语 with 作后置定语",
+          "focus": "multi-step games with a clear finish line",
+          "body": "with a clear finish line 修饰 games（“带有明确终点的多步骤博弈”），说明这是有限回合博弈。"
+        }
+      ]
+    },
+    "p5s2": {
+      "translation": "在著名的蜈蚣博弈中，两名玩家轮流决定：是直接拿走不断增长奖金池里的较大份额，还是传下去让奖金池翻倍。",
+      "readingSteps": [
+        {
+          "role": "背景状语",
+          "en": "In the famous Centipede Game",
+          "zh": "在著名的蜈蚣博弈中"
+        },
+        {
+          "role": "主干",
+          "en": "two players take turns choosing",
+          "zh": "两名玩家轮流作出选择"
+        },
+        {
+          "role": "宾语 · 选项一",
+          "en": "whether to grab a larger share of a growing cash pot",
+          "zh": "是拿走不断增长的奖金池里较大那份"
+        },
+        {
+          "role": "宾语 · 选项二",
+          "en": "or pass it on so the pot doubles",
+          "zh": "还是传下去好让奖金池翻倍"
+        }
+      ],
+      "vocab": [
+        {
+          "word": "grab",
+          "pos": "v.",
+          "zh": "抓走、一把拿走",
+          "note": "指立即终结博弈并取走当前较大份额的奖金"
+        },
+        {
+          "word": "pot",
+          "pos": "n.",
+          "zh": "奖金池、总彩池",
+          "note": "熟词僻义：cash pot 在牌局与实验中指桌面上不断累积的总奖金，不是“锅”"
+        },
+        {
+          "word": "double",
+          "pos": "v.",
+          "zh": "翻倍、变成两倍",
+          "note": "此处作不及物动词（the pot doubles）"
+        }
+      ],
+      "phrases": [
+        {
+          "en": "take turns doing",
+          "zh": "轮流做某事",
+          "note": "后接动名词 choosing，直接定义交替行动规则"
+        },
+        {
+          "en": "pass sth on",
+          "zh": "把……传下去",
+          "note": "指本轮不拿钱，把选择权与奖金池继续传给对方"
+        }
+      ],
+      "grammar": [
+        {
+          "label": "take turns doing 与并列不定式省略 to",
+          "tag": "省略陷阱",
+          "focus": "take turns choosing whether to grab a larger share of a growing cash pot or pass it on",
+          "body": "take turns 后接动名词 choosing；whether to grab ... or (to) pass it on 中 or 后省略了重复的 to；结尾 so 相当于 so that，引出“传下去”的目的与结果（让奖金池翻倍）。"
+        }
+      ]
+    },
+    "p5s3": {
+      "translation": "纯粹的逆向归纳法预测第一位玩家必须在第一回合就把钱拿走，因为拖到最后一回合只会让对手抢先拿走。",
+      "readingSteps": [
+        {
+          "en": "Pure backward induction predicts",
+          "role": "主句主干",
+          "zh": "纯粹的逆向归纳预测"
+        },
+        {
+          "en": "that the first player must grab the money on turn one,",
+          "role": "宾语从句",
+          "zh": "先手玩家必须在第一回合就拿走钱，"
+        },
+        {
+          "en": "because waiting until the final turn invites the partner to grab it first.",
+          "role": "原因状语从句",
+          "zh": "因为等到最后一回合会招致对手抢先拿走它。"
+        }
+      ],
+      "vocab": [
+        {
+          "word": "grab",
+          "pos": "v.",
+          "zh": "抢走；抓走",
+          "note": "生动表达“立即落袋为安、终止游戏”的动作"
+        },
+        {
+          "word": "invites",
+          "pos": "v.",
+          "zh": "招致；引发（不利结果）",
+          "note": "熟词僻义：不是“礼貌邀请”，而是给对方创造机会/引来某种后果"
+        }
+      ],
+      "phrases": [
+        {
+          "en": "backward induction",
+          "zh": "逆向归纳法",
+          "note": "从博弈终点一步步倒推当前最优解的核心方法"
+        },
+        {
+          "en": "on turn one",
+          "zh": "在第一回合",
+          "note": "游戏回合用介词 on"
+        }
+      ],
+      "grammar": [
+        {
+          "label": "动名词作主语 + invite sb. to do",
+          "focus": "waiting until the final turn invites the partner to grab it",
+          "body": "waiting until the final turn 作从句主语（单数谓语 invites）；invite sb. to do sth. 在此表示“无意中促使对手去做某事”。"
+        }
+      ]
+    },
+    "p5s4": {
+      "translation": "尽管那套逻辑清清楚楚，现实中的玩家却很少在第一回合就停手；许多人会连续多轮选择传递下去，因为他们只往后多想几步，或者寄希望于对方也会投桃报李。",
+      "readingSteps": [
+        {
+          "en": "In spite of that clear logic,",
+          "role": "让步介词短语",
+          "zh": "尽管那套逻辑很清楚，"
+        },
+        {
+          "en": "real players rarely stop on turn one;",
+          "role": "分句 1 · 现实反差",
+          "zh": "真实玩家很少在第一回合停手；"
+        },
+        {
+          "en": "many pass for several rounds",
+          "role": "分句 2 · 具体表现",
+          "zh": "许多人会连续让过/传递好几轮，"
+        },
+        {
+          "en": "because they think only a few steps ahead or hope the partner will reciprocate.",
+          "role": "原因状语从句",
+          "zh": "因为他们只向前看几步，或者希望搭档会回报合作。"
+        }
+      ],
+      "vocab": [
+        {
+          "word": "reciprocate",
+          "pos": "v.",
+          "zh": "回报；投桃报李",
+          "note": "博弈心理学核心词，指以合作回报合作"
+        },
+        {
+          "word": "pass",
+          "pos": "v.",
+          "zh": "继续传递；把机会让给下一轮",
+          "note": "熟词僻义：在蜈蚣博弈里指不拿钱、让奖池继续翻倍"
+        }
+      ],
+      "phrases": [
+        {
+          "en": "In spite of",
+          "zh": "尽管；不顾",
+          "note": "介词短语，后接名词短语 that clear logic，不能直接接句子"
+        },
+        {
+          "en": "think a few steps ahead",
+          "zh": "往前多想几步",
+          "note": "ahead 为副词“向前、提前”"
+        }
+      ],
+      "grammar": [
+        {
+          "label": "马甲词词性 + 分号并列",
+          "tag": "重点复现",
+          "focus": "In spite of that clear logic ... ; many pass ...",
+          "body": "In spite of 后只能接名词短语（that clear logic），对比前文 Even though 接完整句子；分号连接两个紧密呼应的独立分句。"
+        }
+      ]
+    },
+    "p6s1": {
+      "translation": "这种反差说明了，为什么策略心理学既需要敏锐的逻辑，也需要对人类行为的现实洞察。",
+      "readingSteps": [
+        {
+          "role": "主干",
+          "en": "This contrast shows",
+          "zh": "这一反差说明了"
+        },
+        {
+          "role": "宾语从句",
+          "en": "why strategic psychology needs",
+          "zh": "为什么策略心理学需要"
+        },
+        {
+          "role": "并列宾语",
+          "en": "both sharp logic and realistic insight into human behavior",
+          "zh": "敏锐的逻辑与对人类行为的现实洞察"
+        }
+      ],
+      "vocab": [
+        {
+          "word": "contrast",
+          "pos": "n.",
+          "zh": "反差、对比",
+          "note": "回指第 5 段纯理论预测与真实玩家表现之间的落差"
+        },
+        {
+          "word": "sharp",
+          "pos": "adj.",
+          "zh": "敏锐的、犀利的",
+          "note": "修饰 logic 时指严密清晰的逻辑判断"
+        },
+        {
+          "word": "insight",
+          "pos": "n.",
+          "zh": "洞察、深刻理解",
+          "note": "固定搭配介词 into"
+        }
+      ],
+      "phrases": [
+        {
+          "en": "insight into",
+          "zh": "对……的洞察",
+          "note": "学术高频搭配，引出洞察的对象 human behavior"
+        }
+      ],
+      "grammar": [
+        {
+          "label": "why 宾语从句与 both ... and ... 总括",
+          "focus": "why strategic psychology needs both sharp logic and realistic insight into human behavior",
+          "body": "why 引导陈述语序宾语从句作 shows 的宾语；both A and B 把全篇两条主线（逻辑推演与人性观察）整合为终章核心立场。"
+        }
+      ]
+    },
+    "p6s2": {
+      "translation": "逆向归纳训练你检验：一旦局势已经改变，另一个人未来的动作是否还说得通。",
+      "readingSteps": [
+        {
+          "role": "主干",
+          "en": "Backward induction trains you to test",
+          "zh": "逆向归纳训练你去检验"
+        },
+        {
+          "role": "宾语从句",
+          "en": "whether another person’s future action makes sense",
+          "zh": "另一个人未来的动作是否合理"
+        },
+        {
+          "role": "条件/时间从句",
+          "en": "once the situation has already changed",
+          "zh": "一旦局势已经发生改变"
+        }
+      ],
+      "vocab": [
+        {
+          "word": "train",
+          "pos": "v.",
+          "zh": "训练、培养",
+          "note": "train sb to do sth 强调逆向归纳是一种可反复操练的思维习惯"
+        }
+      ],
+      "phrases": [
+        {
+          "en": "make sense",
+          "zh": "说得通、有道理、合乎情理",
+          "note": "高频核心短语，此处检验对方威胁在未来是否真符合其利益"
+        }
+      ],
+      "grammar": [
+        {
+          "label": "高频短语 make sense 与现在完成时前提",
+          "focus": "whether another person’s future action makes sense once the situation has already changed",
+          "body": "whether 引导 test 的宾语从句，主语为单数 another person’s future action，谓语用 makes sense；once 从句用现在完成时 has already changed，突出“先站到木已成舟的新局势里再判断”。"
+        }
+      ]
+    },
+    "p6s3": {
+      "translation": "与此同时，现实中的对手也许会出于面子、怒气或有限的远见而作出反应，而不只是做纯粹的成本核算。",
+      "readingSteps": [
+        {
+          "role": "过渡状语",
+          "en": "At the same time",
+          "zh": "与此同时"
+        },
+        {
+          "role": "主干",
+          "en": "real opponents may react",
+          "zh": "现实中的对手可能会作出反应"
+        },
+        {
+          "role": "动因状语",
+          "en": "out of pride, anger, or limited foresight",
+          "zh": "出于面子、愤怒或有限远见"
+        },
+        {
+          "role": "对比状语",
+          "en": "rather than pure cost calculation",
+          "zh": "而不是纯粹的成本算计"
+        }
+      ],
+      "vocab": [
+        {
+          "word": "opponent",
+          "pos": "n.",
+          "zh": "对手、对立一方",
+          "note": "与前文 rival 近义替换，指博弈中的另一方"
+        },
+        {
+          "word": "pride",
+          "pos": "n.",
+          "zh": "自尊、面子",
+          "note": "此处不是褒义的“骄傲自豪”，而是让人不愿服软的好强心理"
+        },
+        {
+          "word": "foresight",
+          "pos": "n.",
+          "zh": "远见、前瞻力",
+          "note": "fore-（提前）+ sight（眼光），limited foresight 指推演步数有限"
+        }
+      ],
+      "phrases": [
+        {
+          "en": "At the same time",
+          "zh": "与此同时、另一方面",
+          "note": "用来引出与前句互补的现实提醒"
+        },
+        {
+          "en": "out of",
+          "zh": "出于（某种情绪或动机）",
+          "note": "后接三个并列心理动因（pride, anger, or limited foresight）"
+        }
+      ],
+      "grammar": [
+        {
+          "label": "情态词 may 提示风险与 out of 动因对比",
+          "tag": "限定词避坑",
+          "focus": "real opponents may react out of pride, anger, or limited foresight rather than pure cost calculation",
+          "body": "may 表示“可能会”，客观提醒情绪化反击的现实风险（不可误读成必定发生）；out of 引出非理性动因，与 rather than 后的 pure cost calculation 形成精准对照。"
+        }
+      ]
+    },
+    "p6s4": {
+      "translation": "向前看帮你识破空头威胁，而观察人性动机则提醒你不要假定每个对手都像教科书机器那样出牌。",
+      "readingSteps": [
+        {
+          "role": "主干 · 分句一",
+          "en": "Looking ahead helps you spot empty threats",
+          "zh": "向前看帮你识破空头威胁"
+        },
+        {
+          "role": "对比分句",
+          "en": "while watching human motives warns you",
+          "zh": "而观察人的动机则提醒你"
+        },
+        {
+          "role": "否定不定式宾补",
+          "en": "not to assume every rival plays like a textbook machine",
+          "zh": "不要假定每个对手都像教科书机器般出牌"
+        }
+      ],
+      "vocab": [
+        {
+          "word": "spot",
+          "pos": "v.",
+          "zh": "识破、敏锐发现",
+          "note": "熟词僻义：作动词指“看穿、发现”，不是名词“斑点/地点”"
+        },
+        {
+          "word": "motive",
+          "pos": "n.",
+          "zh": "动机、心理动因",
+          "note": "指隐藏在策略背后的情绪、面子或利益驱动"
+        },
+        {
+          "word": "textbook",
+          "pos": "adj.",
+          "zh": "教科书式的、照本宣科的",
+          "note": "名词作定语修饰 machine，比喻纯粹按公式行动的理想玩家"
+        }
+      ],
+      "phrases": [
+        {
+          "en": "warn sb not to do",
+          "zh": "告诫/提醒某人不要做某事",
+          "note": "否定词 not 紧贴 to 前面，引出关键避坑忠告"
+        }
+      ],
+      "grammar": [
+        {
+          "label": "对称动名词主语 + while 对比 + 省略陷阱",
+          "tag": "省略陷阱",
+          "focus": "Looking ahead helps you spot empty threats, while watching human motives warns you not to assume every rival plays like a textbook machine",
+          "body": "while 对照两个动名词短语主语（Looking ahead 和 watching human motives，均视作单数配单三 helps / warns）；helps you (to) spot 省略了 to，assume 后也省略了宾语从句连词 that。"
+        }
+      ]
+    }
+  },
+  "queued": true,
+  "answers": {},
+  "notes": [],
+  "addedAt": "2026-12-09T18:57:37.057902+08:00"
+}

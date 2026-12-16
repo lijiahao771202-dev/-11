@@ -1,0 +1,728 @@
+{
+  "id": "cet4-real-202312-set2-multitasking",
+  "title": "2023年12月四级真题 · 多任务处理",
+  "level": "四级 · 仔细阅读",
+  "subtitle": "第2套 · Section C · Passage Two · 第51—55题",
+  "exam": {
+    "type": "CET-4",
+    "year": 2023,
+    "month": 12,
+    "set": 2,
+    "passage": 2
+  },
+  "source": {
+    "kind": "past-paper",
+    "url": "https://eol.nju.edu.cn/cet4/papers/202312-2.html",
+    "path": "四级真题/2023年12月CET4/2023年12月大学英语四级考试真题 卷2 .pdf",
+    "answerPath": "四级真题/2023年12月CET4/2023年12月大学英语四级考试答案及解析 卷2 .pdf",
+    "materialLabel": "本地四级真题资料 · 2023年12月第2套",
+    "page": "原卷印刷页16—17，第51—55题"
+  },
+  "paragraphs": [
+    {
+      "label": "P1",
+      "sentences": [
+        {
+          "sid": "s1",
+          "html": "A multitasker is one who can perform two or more tasks effectively at the same time, which—apart from the obvious differences—is similar to what a computer does."
+        },
+        {
+          "sid": "s2",
+          "html": "The concept does indeed come from the realms of technology, where it is used to refer to an operating system that can execute multiple tasks at the same time."
+        },
+        {
+          "sid": "s3",
+          "html": "However, the question is: can a person really be a multitasker?"
+        }
+      ]
+    },
+    {
+      "label": "P2",
+      "sentences": [
+        {
+          "sid": "s4",
+          "html": "For most scientists, the answer is no."
+        },
+        {
+          "sid": "s5",
+          "html": "So much so that, according to experts in neuroscience, our brains do not handle multitasking situations well."
+        },
+        {
+          "sid": "s6",
+          "html": "As soon as two tasks require our attention, productivity suffers."
+        },
+        {
+          "sid": "s7",
+          "html": "What we call multitasking, therefore, is in reality the ability to move more or less quickly from one task to another."
+        },
+        {
+          "sid": "s8",
+          "html": "This requires two essential conditions: that one of the tasks needs to be automatic, like walking or eating, and that they both need different mental processes."
+        },
+        {
+          "sid": "s9",
+          "html": "Answering the phone and writing at the same time, for example."
+        }
+      ]
+    },
+    {
+      "label": "P3",
+      "sentences": [
+        {
+          "sid": "s10",
+          "html": "However, on the other side of the coin there are people who maintain that it is possible to be, or at least seem to be, multitasking."
+        },
+        {
+          "sid": "s11",
+          "html": "A recent study concluded that regardless of whether people are actually handling several tasks or not, the mere fact that they perceive this activity as multitasking has a positive effect on their performance."
+        }
+      ]
+    },
+    {
+      "label": "P4",
+      "sentences": [
+        {
+          "sid": "s12",
+          "html": "The business perspective offers a different view: multitasking is understood as the ability to adapt to all types of environment within a company and effectively undertake different activities within a set time frame."
+        },
+        {
+          "sid": "s13",
+          "html": "Indeed, many companies look for people who are skilled in multitasking to improve their productivity."
+        },
+        {
+          "sid": "s14",
+          "html": "From this different perspective, you can not only be multitasking but this ability can also be taught: something that is easier in fluid organisations, which favour flexibility in their working practices."
+        }
+      ]
+    },
+    {
+      "label": "P5",
+      "sentences": [
+        {
+          "sid": "s15",
+          "html": "The benefits of multitasking are clear."
+        },
+        {
+          "sid": "s16",
+          "html": "Being quicker and more efficient increases our performance and the number of tasks completed."
+        },
+        {
+          "sid": "s17",
+          "html": "But having to pay attention to several things at once means that the powers of concentration are reduced and that can lead to more mistakes."
+        }
+      ]
+    }
+  ],
+  "questions": [
+    {
+      "number": 51,
+      "prompt": "What does a “multitasker” originally refer to?",
+      "promptZh": "“多任务处理者”最初指什么？",
+      "options": [
+        "A) An operating system capable of doing several tasks at once.",
+        "B) A skilled worker executing more than one task at the same time.",
+        "C) A sophisticated technology doing several tasks effectively at once.",
+        "D) An efficient person able to perform multiple tasks at the same time."
+      ],
+      "optionsZh": [
+        "能够同时完成几项任务的操作系统。",
+        "同时执行多项任务的熟练工人。",
+        "能同时有效完成多项任务的复杂技术。",
+        "能够同时完成多项任务的高效人士。"
+      ],
+      "answerIndex": 0,
+      "evidenceSid": "s2",
+      "cat": "四级真题阅读 · 多任务处理",
+      "pill": "词义理解",
+      "hints": [
+        {
+          "title": "定位",
+          "body": "先读 P1，找到与题干相关的信息。"
+        },
+        {
+          "title": "比较",
+          "body": "对照原文的意思与选项，留意范围和因果关系。"
+        }
+      ],
+      "explain": "第一段说这一技术概念指可以同时执行多个任务的操作系统，因此选 A；其他选项说的是人或技术本身。"
+    },
+    {
+      "number": 52,
+      "prompt": "Why can't people really be multitaskers according to neuroscientists?",
+      "promptZh": "神经科学家认为，人们为什么无法真正同时处理多项任务？",
+      "options": [
+        "A) They are not sufficiently exposed to multitasking situations.",
+        "B) They are not comparable to mechanical operating systems.",
+        "C) Their brains do not allow them to multitask.",
+        "D) Their attention span cannot be expanded."
+      ],
+      "optionsZh": [
+        "他们接触多任务情形的机会不够。",
+        "他们不能与机械操作系统相比。",
+        "他们的大脑不允许他们同时处理多项任务。",
+        "他们的注意力持续时间无法延长。"
+      ],
+      "answerIndex": 2,
+      "evidenceSid": "s5",
+      "cat": "四级真题阅读 · 多任务处理",
+      "pill": "因果细节",
+      "hints": [
+        {
+          "title": "定位",
+          "body": "先读 P2，找到与题干相关的信息。"
+        },
+        {
+          "title": "比较",
+          "body": "对照原文的意思与选项，留意范围和因果关系。"
+        }
+      ],
+      "explain": "第二段说大脑不能很好地处理多任务情形，同时需要注意力的任务会降低效率，对应 C。"
+    },
+    {
+      "number": 53,
+      "prompt": "What do we learn from the conclusion of a recent study on multitasking?",
+      "promptZh": "关于多任务处理，最近一项研究的结论告诉我们什么？",
+      "options": [
+        "A) People make greater achievements by maintaining whatever they are doing is multitasking.",
+        "B) People's performance benefits from the perception of what they are doing as multitasking.",
+        "C) People's active mental processes exert a positive effect on their multitasking.",
+        "D) People can improve their capabilities by handling multitasking situations."
+      ],
+      "optionsZh": [
+        "人们坚持认为自己所做的任何事都是多任务处理，就能取得更大成就。",
+        "人们认为自己在同时处理多项任务，这种认知有利于他们的表现。",
+        "人们活跃的心理过程对其多任务处理有积极影响。",
+        "人们可以通过处理多任务情形提高能力。"
+      ],
+      "answerIndex": 1,
+      "evidenceSid": "s11",
+      "cat": "四级真题阅读 · 多任务处理",
+      "pill": "研究结论",
+      "hints": [
+        {
+          "title": "定位",
+          "body": "先读 P3，找到与题干相关的信息。"
+        },
+        {
+          "title": "比较",
+          "body": "对照原文的意思与选项，留意范围和因果关系。"
+        }
+      ],
+      "explain": "第三段说仅仅认为自己正在多任务处理，就可能对表现产生积极影响，对应 B；研究没有断言实际同时完成多项任务。"
+    },
+    {
+      "number": 54,
+      "prompt": "How does the business world view multitasking?",
+      "promptZh": "商界如何看待多任务处理？",
+      "options": [
+        "A) It is a rare skill often found in fluid organisations.",
+        "B) It is an adaptable capability required of all workers.",
+        "C) It is an essential quality many employees lack.",
+        "D) It is a desirable ability that can be developed."
+      ],
+      "optionsZh": [
+        "它是灵活组织中常见的一种罕见技能。",
+        "它是所有员工都必须具备的适应能力。",
+        "它是许多员工缺少的基本素质。",
+        "它是一种受欢迎且可以培养的能力。"
+      ],
+      "answerIndex": 3,
+      "evidenceSid": "s14",
+      "cat": "四级真题阅读 · 多任务处理",
+      "pill": "观点理解",
+      "hints": [
+        {
+          "title": "定位",
+          "body": "先读 P4，找到与题干相关的信息。"
+        },
+        {
+          "title": "比较",
+          "body": "对照原文的意思与选项，留意范围和因果关系。"
+        }
+      ],
+      "explain": "第四段说许多公司寻找这种能力，而且它可以被教授，对应 D；文章未说所有员工都必须具备。"
+    },
+    {
+      "number": 55,
+      "prompt": "What does the author imply we should do if we have to focus on some task and do it well?",
+      "promptZh": "作者暗示，如果我们必须专注于一项任务并做好它，应该怎么做？",
+      "options": [
+        "A) Work in a flexible way.",
+        "B) Learn from mistakes.",
+        "C) Avoid multitasking.",
+        "D) Increase efficiency."
+      ],
+      "optionsZh": [
+        "灵活地工作。",
+        "从错误中学习。",
+        "避免同时处理多项任务。",
+        "提高效率。"
+      ],
+      "answerIndex": 2,
+      "evidenceSid": "s17",
+      "cat": "四级真题阅读 · 多任务处理",
+      "pill": "推断",
+      "hints": [
+        {
+          "title": "定位",
+          "body": "先读 P5，找到与题干相关的信息。"
+        },
+        {
+          "title": "比较",
+          "body": "对照原文的意思与选项，留意范围和因果关系。"
+        }
+      ],
+      "explain": "末段说同时关注几件事会降低注意力并可能造成更多错误，因此要专注做好一项任务应避免多任务处理，对应 C。"
+    }
+  ],
+  "sentenceAnalysis": {
+    "s1": {
+      "translation": "多任务处理者是能同时有效完成两项或更多任务的人。撇开明显的差异，这与计算机所做的事相似。",
+      "readingSteps": [
+        {
+          "en": "A multitasker is one",
+          "zh": "多任务处理者是这样的人"
+        },
+        {
+          "en": "who can perform two or more tasks effectively at the same time",
+          "zh": "能同时有效完成两项或更多任务"
+        },
+        {
+          "en": "apart from the obvious differences",
+          "zh": "撇开明显的差异"
+        },
+        {
+          "en": "is similar to what a computer does",
+          "zh": "这与计算机做的事相似"
+        }
+      ],
+      "grammar": [
+        {
+          "focus": "who can perform two or more tasks effectively at the same time",
+          "label": "句意与结构",
+          "body": "who 引出定语从句修饰 one。which 指前面的多任务处理，与计算机所做的事比较。"
+        }
+      ]
+    },
+    "s2": {
+      "translation": "这个概念确实来自技术领域，在那里，它指能够同时执行多项任务的操作系统。",
+      "readingSteps": [
+        {
+          "en": "The concept does indeed come from the realms of technology",
+          "zh": "这个概念确实来自技术领域"
+        },
+        {
+          "en": "where it is used to refer to an operating system",
+          "zh": "在那里，它用来指一种操作系统"
+        },
+        {
+          "en": "that can execute multiple tasks at the same time",
+          "zh": "这种系统能同时执行多项任务"
+        }
+      ],
+      "grammar": [
+        {
+          "focus": "where it is used to refer to an operating system",
+          "label": "句意与结构",
+          "body": "where 指技术领域，it 指这一概念；refer to 表示“指”。"
+        }
+      ]
+    },
+    "s3": {
+      "translation": "然而，问题是：人真的能同时处理多项任务吗？",
+      "readingSteps": [
+        {
+          "en": "the question is",
+          "zh": "问题是"
+        },
+        {
+          "en": "can a person really be a multitasker",
+          "zh": "人真的能同时处理多项任务吗"
+        }
+      ],
+      "grammar": [
+        {
+          "focus": "can a person really be a multitasker",
+          "label": "句意与结构",
+          "body": "冒号后提出具体问题；really 强调是否真正能够做到。"
+        }
+      ]
+    },
+    "s4": {
+      "translation": "对大多数科学家来说，答案是否定的。",
+      "readingSteps": [
+        {
+          "en": "For most scientists",
+          "zh": "对大多数科学家来说"
+        },
+        {
+          "en": "the answer is no",
+          "zh": "答案是否定的"
+        }
+      ],
+      "grammar": [
+        {
+          "focus": "For most scientists",
+          "label": "句意与结构",
+          "body": "for 在此引出持这种看法的人，“对大多数科学家来说”。"
+        }
+      ]
+    },
+    "s5": {
+      "translation": "神经科学专家甚至认为，我们的大脑不能很好地处理多任务情形。",
+      "readingSteps": [
+        {
+          "en": "according to experts in neuroscience",
+          "zh": "据神经科学专家所说"
+        },
+        {
+          "en": "our brains do not handle multitasking situations well",
+          "zh": "我们的大脑不能很好地处理多任务情形"
+        }
+      ],
+      "grammar": [
+        {
+          "focus": "our brains do not handle multitasking situations well",
+          "label": "句意与结构",
+          "body": "do not ... well 表示处理得不好；according to 引出看法来源。"
+        }
+      ]
+    },
+    "s6": {
+      "translation": "一旦两项任务都需要我们的注意力，效率就会受到影响。",
+      "readingSteps": [
+        {
+          "en": "As soon as two tasks require our attention",
+          "zh": "一旦两项任务都需要我们的注意力"
+        },
+        {
+          "en": "productivity suffers",
+          "zh": "效率就会下降"
+        }
+      ],
+      "grammar": [
+        {
+          "focus": "As soon as two tasks require our attention",
+          "label": "句意与结构",
+          "body": "as soon as 表示“一旦”，后面是条件发生时的结果。"
+        }
+      ]
+    },
+    "s7": {
+      "translation": "因此，我们所谓的多任务处理，实际上是在不同任务之间或快或慢地切换的能力。",
+      "readingSteps": [
+        {
+          "en": "What we call multitasking",
+          "zh": "我们所谓的多任务处理"
+        },
+        {
+          "en": "is in reality the ability",
+          "zh": "实际上是这种能力"
+        },
+        {
+          "en": "to move more or less quickly from one task to another",
+          "zh": "或快或慢地从一项任务转到另一项任务"
+        }
+      ],
+      "grammar": [
+        {
+          "focus": "What we call multitasking",
+          "label": "句意与结构",
+          "body": "what 引导主语从句，表示“我们称为多任务处理的事情”；in reality 是“实际上”。"
+        }
+      ]
+    },
+    "s8": {
+      "translation": "这需要两个基本条件：其中一项任务必须是自动完成的，例如走路或吃饭，而且两项任务要使用不同的心理过程。",
+      "readingSteps": [
+        {
+          "en": "This requires two essential conditions",
+          "zh": "这需要两个基本条件"
+        },
+        {
+          "en": "one of the tasks needs to be automatic",
+          "zh": "其中一项任务必须是自动完成的"
+        },
+        {
+          "en": "like walking or eating",
+          "zh": "例如走路或吃饭"
+        },
+        {
+          "en": "they both need different mental processes",
+          "zh": "两项任务需要不同的心理过程"
+        }
+      ],
+      "grammar": [
+        {
+          "focus": "This requires two essential conditions",
+          "label": "句意与结构",
+          "body": "This 指前面所说在任务之间切换；冒号后两个 that 从句列举条件。"
+        }
+      ]
+    },
+    "s9": {
+      "translation": "例如，同时接电话和写字。",
+      "readingSteps": [
+        {
+          "en": "Answering the phone and writing at the same time",
+          "zh": "同时接电话和写字"
+        },
+        {
+          "en": "for example",
+          "zh": "例如"
+        }
+      ],
+      "grammar": [
+        {
+          "focus": "Answering the phone and writing at the same time",
+          "label": "句意与结构",
+          "body": "这是承接上句的举例片段，列出两种同时进行的活动。"
+        }
+      ]
+    },
+    "s10": {
+      "translation": "然而，从另一方面看，有些人认为，同时处理多项任务是可能的，或者至少看起来是可能的。",
+      "readingSteps": [
+        {
+          "en": "on the other side of the coin",
+          "zh": "从事情的另一面来看"
+        },
+        {
+          "en": "there are people who maintain",
+          "zh": "有些人认为"
+        },
+        {
+          "en": "that it is possible to be",
+          "zh": "做……是可能的"
+        },
+        {
+          "en": "or at least seem to be",
+          "zh": "或者至少看起来是"
+        },
+        {
+          "en": "multitasking",
+          "zh": "同时处理多项任务"
+        }
+      ],
+      "grammar": [
+        {
+          "focus": "on the other side of the coin",
+          "label": "句意与结构",
+          "body": "这一习语表示“从另一方面看”；who 引导从句修饰 people。"
+        }
+      ]
+    },
+    "s11": {
+      "translation": "最近一项研究得出结论，无论人们实际上是否在处理多项任务，仅仅是认为自己在同时处理多项任务这一事实，就会对他们的表现产生积极影响。",
+      "readingSteps": [
+        {
+          "en": "A recent study concluded that",
+          "zh": "最近一项研究得出结论"
+        },
+        {
+          "en": "regardless of whether people are actually handling several tasks or not",
+          "zh": "无论人们是否真的在处理多项任务"
+        },
+        {
+          "en": "the mere fact that they perceive this activity as multitasking",
+          "zh": "仅仅是他们认为这一活动属于多任务处理这一事实"
+        },
+        {
+          "en": "has a positive effect on their performance",
+          "zh": "就会对表现产生积极影响"
+        }
+      ],
+      "grammar": [
+        {
+          "focus": "the mere fact that they perceive this activity as multitasking",
+          "label": "句意与结构",
+          "body": "that 从句说明 fact 的具体内容；perceive A as B 是“把 A 视为 B”。主句谓语是 has。"
+        }
+      ]
+    },
+    "s12": {
+      "translation": "商业视角提供了不同看法：多任务处理被理解为适应公司内各种环境，并在规定时间内有效完成不同活动的能力。",
+      "readingSteps": [
+        {
+          "en": "The business perspective offers a different view",
+          "zh": "商业视角提供了不同看法"
+        },
+        {
+          "en": "multitasking is understood as the ability",
+          "zh": "多任务处理被理解为一种能力"
+        },
+        {
+          "en": "to adapt to all types of environment within a company",
+          "zh": "适应公司内各种环境"
+        },
+        {
+          "en": "and effectively undertake different activities within a set time frame",
+          "zh": "并在规定时间内有效完成不同活动"
+        }
+      ],
+      "grammar": [
+        {
+          "focus": "multitasking is understood as the ability",
+          "label": "句意与结构",
+          "body": "be understood as 表示“被理解为”；后面两个不定式说明这种能力的内容。"
+        }
+      ]
+    },
+    "s13": {
+      "translation": "事实上，许多公司寻找擅长同时处理多项任务的人，以提高生产效率。",
+      "readingSteps": [
+        {
+          "en": "many companies look for people",
+          "zh": "许多公司寻找这样的人"
+        },
+        {
+          "en": "who are skilled in multitasking",
+          "zh": "他们擅长同时处理多项任务"
+        },
+        {
+          "en": "to improve their productivity",
+          "zh": "以提高生产效率"
+        }
+      ],
+      "grammar": [
+        {
+          "focus": "who are skilled in multitasking",
+          "label": "句意与结构",
+          "body": "who 从句修饰 people；be skilled in 是“擅长”，末尾 to improve 表目的。"
+        }
+      ]
+    },
+    "s14": {
+      "translation": "从这一不同视角看，人不仅可以同时处理多项任务，这种能力还可以通过教学获得；在工作方式灵活的组织里，教会这种能力更容易。",
+      "readingSteps": [
+        {
+          "en": "From this different perspective",
+          "zh": "从这一不同视角看"
+        },
+        {
+          "en": "you can not only be multitasking",
+          "zh": "人不仅可以同时处理多项任务"
+        },
+        {
+          "en": "but this ability can also be taught",
+          "zh": "这种能力也可以通过教学获得"
+        },
+        {
+          "en": "something that is easier in fluid organisations",
+          "zh": "在灵活的组织里这一点更容易"
+        },
+        {
+          "en": "which favour flexibility in their working practices",
+          "zh": "这些组织偏好灵活的工作方式"
+        }
+      ],
+      "grammar": [
+        {
+          "focus": "this ability can also be taught",
+          "label": "句意与结构",
+          "body": "not only ... but also ... 连接两个观点；被动语态 can be taught 表示能力可以被教授。"
+        }
+      ]
+    },
+    "s15": {
+      "translation": "多任务处理的好处很明显。",
+      "readingSteps": [
+        {
+          "en": "The benefits of multitasking",
+          "zh": "多任务处理的好处"
+        },
+        {
+          "en": "are clear",
+          "zh": "很明显"
+        }
+      ],
+      "grammar": [
+        {
+          "focus": "The benefits of multitasking",
+          "label": "句意与结构",
+          "body": "benefits of ... 表示“……的好处”，of 后说明好处所属的事物。"
+        }
+      ]
+    },
+    "s16": {
+      "translation": "更快、更高效地工作能提高我们的表现和完成的任务数量。",
+      "readingSteps": [
+        {
+          "en": "Being quicker and more efficient",
+          "zh": "更快、更高效地工作"
+        },
+        {
+          "en": "increases our performance and the number of tasks completed",
+          "zh": "能提高我们的表现和完成的任务数量"
+        }
+      ],
+      "grammar": [
+        {
+          "focus": "Being quicker and more efficient",
+          "label": "句意与结构",
+          "body": "动名词短语作主语；and 连接被提高的两项内容。"
+        }
+      ]
+    },
+    "s17": {
+      "translation": "但同时关注几件事意味着注意力会下降，这可能导致更多错误。",
+      "readingSteps": [
+        {
+          "en": "having to pay attention to several things at once",
+          "zh": "不得不同时关注几件事"
+        },
+        {
+          "en": "means that the powers of concentration are reduced",
+          "zh": "意味着注意力下降"
+        },
+        {
+          "en": "and that can lead to more mistakes",
+          "zh": "这可能导致更多错误"
+        }
+      ],
+      "grammar": [
+        {
+          "focus": "having to pay attention to several things at once",
+          "label": "句意与结构",
+          "body": "having to ... 作主语；that 引导 means 的内容，末尾 that 指前面的注意力下降。"
+        }
+      ]
+    }
+  },
+  "queued": true,
+  "answers": {
+    "0": {
+      "chosenIdx": 0,
+      "ok": true,
+      "guess": false,
+      "hintsUsed": 0
+    },
+    "1": {
+      "chosenIdx": 2,
+      "ok": true,
+      "guess": false,
+      "hintsUsed": 0
+    },
+    "2": {
+      "chosenIdx": 1,
+      "ok": true,
+      "guess": false,
+      "hintsUsed": 0
+    },
+    "3": {
+      "chosenIdx": 1,
+      "ok": false,
+      "guess": false,
+      "hintsUsed": 0
+    },
+    "4": {
+      "chosenIdx": 0,
+      "ok": false,
+      "guess": false,
+      "hintsUsed": 0
+    }
+  },
+  "notes": [],
+  "completedAt": "2026-12-07T17:11:59+08:00",
+  "finishedLogged": true
+}

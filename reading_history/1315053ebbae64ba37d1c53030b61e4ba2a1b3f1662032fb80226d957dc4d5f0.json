@@ -1,0 +1,305 @@
+{
+  "id": "cet4-real-202406-willpower-html",
+  "title": "2024年6月四级真题 · 仔细阅读 · 意志力与习惯",
+  "level": "CET-4 · 2024 年 6 月真题",
+  "subtitle": "Section C · Passage One · 第 46—50 题 · 来源页标第 2 套",
+  "source": {
+    "kind": "live-original-exam",
+    "publisher": "南京大学在线真题资料页",
+    "landingUrl": "https://xxgcxy.ztbu.edu.cn/2024_11/05_17/content-58245.html",
+    "pdfUrl": "https://xxgcxy.ztbu.edu.cn/attachment/sites/item/2024_11/05_17/4d0b3f6a269e09ef.pdf",
+    "pages": [
+      6,
+      7
+    ],
+    "sourceSet": 2,
+    "setNumberNote": "本页按南京大学在线版标第2套；其他资料站套号可能不同，以文章与题号定位。",
+    "answerSource": "https://mtoutiao.xdf.cn/cet4-6/202406/13800981.html",
+    "liveUrl": "https://eol.nju.edu.cn/cet4/papers/202406-2.html"
+  },
+  "paragraphs": [
+    {
+      "label": "P1",
+      "sentences": [
+        {
+          "sid": "real-s1",
+          "html": "People often wonder why some entrepreneurs have greater success than others."
+        },
+        {
+          "sid": "real-s2",
+          "html": "Is it habits, connections, luck, work ethic or any other behavior?"
+        },
+        {
+          "sid": "real-s3",
+          "html": "I believe the key to success is willpower."
+        },
+        {
+          "sid": "real-s4",
+          "html": "Willpower is the ability to control yourself."
+        },
+        {
+          "sid": "real-s5",
+          "html": "It is a strong determination that allows you to do something difficult."
+        },
+        {
+          "sid": "real-s6",
+          "html": "It is a behavior we are born with more than one we learn; however, it is possible to not only learn it, but also strengthen it with constant exercise."
+        },
+        {
+          "sid": "real-s7",
+          "html": "Willpower is just like a muscle; to keep it strong you need to constantly exercise it."
+        }
+      ]
+    },
+    {
+      "label": "P2",
+      "sentences": [
+        {
+          "sid": "real-s8",
+          "html": "People with a great amount of willpower have the discipline to develop positive, successful habits."
+        },
+        {
+          "sid": "real-s9",
+          "html": "Even with an incredible amount of talent, without the discipline and motivation to create positive habits, it can be difficult to achieve success."
+        }
+      ]
+    },
+    {
+      "label": "P3",
+      "sentences": [
+        {
+          "sid": "real-s10",
+          "html": "Willpower and habits go hand in hand."
+        },
+        {
+          "sid": "real-s11",
+          "html": "It is critical to create good habits and take the actions necessary to stick to those habits day in and day out for greater success."
+        },
+        {
+          "sid": "real-s12",
+          "html": "Almost half of our daily actions are part of our habits and not decisions, so once the correct habits are in place, you will automatically perform those tasks on a day-to-day basis."
+        }
+      ]
+    },
+    {
+      "label": "P4",
+      "sentences": [
+        {
+          "sid": "real-s13",
+          "html": "The best way to create and stick to a habit is to have strong motivation."
+        },
+        {
+          "sid": "real-s14",
+          "html": "It's easier to change your habits to lose weight if you have a health issue and you want to be around longer for your kids, or if your business is something you're passionate about."
+        },
+        {
+          "sid": "real-s15",
+          "html": "Having a valuable outcome associated with a habit will help you stick to that habit permanently."
+        }
+      ]
+    },
+    {
+      "label": "P5",
+      "sentences": [
+        {
+          "sid": "real-s16",
+          "html": "The art of self-control is one that most successful individuals have mastered."
+        },
+        {
+          "sid": "real-s17",
+          "html": "Self-control enables you to avoid behaviors that don't contribute to your success and adopt those that do."
+        }
+      ]
+    },
+    {
+      "label": "P6",
+      "sentences": [
+        {
+          "sid": "real-s18",
+          "html": "Because there is a delayed satisfaction associated with self-control, it can be easy to get off track."
+        },
+        {
+          "sid": "real-s19",
+          "html": "However, if you work on sticking to those small positive habits one day at a time, it becomes easier to stay strong and achieve that delayed reward."
+        },
+        {
+          "sid": "real-s20",
+          "html": "Once a reward is achieved, it is much easier to continue sticking to your habits."
+        }
+      ]
+    }
+  ],
+  "questions": [
+    {
+      "cat": "四级真题阅读 · 2024年6月 · 意志力与习惯",
+      "pill": "原卷第 46 题",
+      "prompt": "What does the author say we need to do to strengthen our willpower?",
+      "options": [
+        "A. Keep it under control.",
+        "B. Apply it continuously.",
+        "C. Learn from entrepreneurs.",
+        "D. Aim at success determinedly."
+      ],
+      "answerIndex": 1,
+      "hints": [
+        {
+          "title": "提示 1 · 从哪里找",
+          "body": "回到文章开头，找作者用来解释意志力的比喻。"
+        },
+        {
+          "title": "提示 2 · 辨别做法",
+          "body": "把“保持强壮的肌肉需要怎么做”对应到意志力，注意选项强调的是控制、运用还是学习别人。"
+        }
+      ],
+      "explain": "作者把意志力比作肌肉，维持强度需要持续锻炼。因此“持续运用”符合原意；定义中提到的“控制自己”不等于增强意志力的方法。",
+      "tip": "原文、题干和选项保持真题内容；提示与中文解析为 AI 辅助。",
+      "number": 46,
+      "evidenceSid": "real-s7",
+      "evidenceNeedle": "Willpower is just like"
+    },
+    {
+      "cat": "四级真题阅读 · 2024年6月 · 意志力与习惯",
+      "pill": "原卷第 47 题",
+      "prompt": "How are almost half of our daily actions performed according to the passage?",
+      "options": [
+        "A. Out of habit.",
+        "B. With determination.",
+        "C. Like muscle building.",
+        "D. By self-discipline."
+      ],
+      "answerIndex": 0,
+      "hints": [
+        {
+          "title": "提示 1 · 抓住比例",
+          "body": "定位 almost half，分清该句谈的是习惯还是临时决定。"
+        },
+        {
+          "title": "提示 2 · 看逻辑对照",
+          "body": "句中的 and not 用来排除一种行为来源；依据被肯定的那一部分判断。"
+        }
+      ],
+      "explain": "原文说近一半的日常行为来自习惯，而非当下作出的决定。其余选项虽与主题相关，却没有回答这一比例对应的行为来源。",
+      "tip": "原文、题干和选项保持真题内容；提示与中文解析为 AI 辅助。",
+      "number": 47,
+      "evidenceSid": "real-s12",
+      "evidenceNeedle": "Almost half"
+    },
+    {
+      "cat": "四级真题阅读 · 2024年6月 · 意志力与习惯",
+      "pill": "原卷第 48 题",
+      "prompt": "What will help people stick to doing something constructive automatically?",
+      "options": [
+        "A. Practising it on a day-to-day basis.",
+        "B. Associating it with improving health.",
+        "C. Possessing a reasonable amount of talent.",
+        "D. Foreseeing the desired outcome it will yield."
+      ],
+      "answerIndex": 3,
+      "hints": [
+        {
+          "title": "提示 1 · 找坚持的原因",
+          "body": "定位讨论如何形成并坚持习惯的部分，不要只看前文谈行动频率的句子。"
+        },
+        {
+          "title": "提示 2 · 辨别例子与概括",
+          "body": "健康与事业是举例。找例子后总结“为什么能长期坚持”的句子，再核对选项。"
+        }
+      ],
+      "explain": "作者在健康和事业的例子后总结：把习惯与有价值的结果联系起来，能帮助人长久坚持。题目问坚持的动力，不能把“每天重复”的方式当作这个原因。",
+      "tip": "原文、题干和选项保持真题内容；提示与中文解析为 AI 辅助。",
+      "number": 48,
+      "evidenceSid": "real-s15",
+      "evidenceNeedle": "Having a valuable"
+    },
+    {
+      "cat": "四级真题阅读 · 2024年6月 · 意志力与习惯",
+      "pill": "原卷第 49 题",
+      "prompt": "How does the art of self-control help us succeed?",
+      "options": [
+        "A. By allowing us to remain clear-headed permanently.",
+        "B. By enabling us to alter our behaviors constantly.",
+        "C. By enabling us to take positive actions.",
+        "D. By allowing us to avoid taking risks."
+      ],
+      "answerIndex": 2,
+      "hints": [
+        {
+          "title": "提示 1 · 定位功能",
+          "body": "找到 self-control 的作用，注意作者同时说了“避开什么”和“采取什么”。"
+        },
+        {
+          "title": "提示 2 · 留意指代",
+          "body": "those 指前面的 behaviors，that do 省略了重复的动词内容。两部分合起来理解。"
+        }
+      ],
+      "explain": "自控让人避开无助于成功的行为，采取有助于成功的行为。原文没有承诺永远清醒，也没有主张不断改变行为或回避一切风险。",
+      "tip": "原文、题干和选项保持真题内容；提示与中文解析为 AI 辅助。",
+      "number": 49,
+      "evidenceSid": "real-s17",
+      "evidenceNeedle": "Self-control enables"
+    },
+    {
+      "cat": "四级真题阅读 · 2024年6月 · 意志力与习惯",
+      "pill": "原卷第 50 题",
+      "prompt": "Why can it be difficult for us to maintain self-control?",
+      "options": [
+        "A. Most of us are not in the habit of exercising self-control.",
+        "B. We may not get immediate rewards from self-control.",
+        "C. Self-control tends to be associated with pains.",
+        "D. Self-control only brings about small benefits."
+      ],
+      "answerIndex": 1,
+      "hints": [
+        {
+          "title": "提示 1 · 找因果",
+          "body": "回到最后一段，找 Because 引导的原因，再对照“难以坚持自控”这个结果。"
+        },
+        {
+          "title": "提示 2 · 拆开概念",
+          "body": "delayed 修饰 satisfaction。这里强调的是回报出现的时间，还是回报的多少？"
+        }
+      ],
+      "explain": "最后一段指出，自控带来的满足往往有延迟，所以人容易偏离目标。“没有即时回报”符合原因；原文没有把困难归因于回报小。",
+      "tip": "原文、题干和选项保持真题内容；提示与中文解析为 AI 辅助。",
+      "number": 50,
+      "evidenceSid": "real-s18",
+      "evidenceNeedle": "Because there"
+    }
+  ],
+  "zhSummary": [],
+  "answers": {
+    "0": {
+      "chosenIdx": 2,
+      "ok": false,
+      "guess": false,
+      "hintsUsed": 1
+    },
+    "1": {
+      "chosenIdx": 3,
+      "ok": false,
+      "guess": false,
+      "hintsUsed": 2
+    },
+    "2": {
+      "chosenIdx": 0,
+      "ok": false,
+      "guess": false,
+      "hintsUsed": 0
+    },
+    "3": {
+      "chosenIdx": 2,
+      "ok": true,
+      "guess": false,
+      "hintsUsed": 0
+    },
+    "4": {
+      "chosenIdx": 1,
+      "ok": true,
+      "guess": false,
+      "hintsUsed": 0
+    }
+  },
+  "notes": [],
+  "finishedLogged": true,
+  "sourceSnapshot": true
+}

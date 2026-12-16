@@ -1,0 +1,659 @@
+{
+  "version": 1,
+  "articles": {
+    "knowledge-game-psychology-005": {
+      "ratings": {
+        "depth": 3,
+        "clarity": 4,
+        "examples": 4,
+        "interest": 5,
+        "english": 3
+      },
+      "suggestion": "内容更有趣深入一些",
+      "lasting": false,
+      "withdrawn": false,
+      "articleId": "knowledge-game-psychology-005",
+      "courseId": "game-psychology",
+      "title": "Why Empty Words Fail: Credible Commitments and Burning Your Bridges",
+      "authorLabel": "作者未记录",
+      "revision": 1,
+      "createdAt": "2026-12-14T23:25:06.802030+08:00",
+      "updatedAt": "2026-12-14T23:25:06.802030+08:00",
+      "history": [
+        {
+          "ratings": {
+            "depth": 3,
+            "clarity": 4,
+            "examples": 4,
+            "interest": 5,
+            "english": 3
+          },
+          "suggestion": "内容更有趣深入一些",
+          "lasting": false,
+          "withdrawn": false,
+          "articleId": "knowledge-game-psychology-005",
+          "courseId": "game-psychology",
+          "title": "Why Empty Words Fail: Credible Commitments and Burning Your Bridges",
+          "authorLabel": "作者未记录",
+          "revision": 1,
+          "createdAt": "2026-12-14T23:25:06.802030+08:00",
+          "updatedAt": "2026-12-14T23:25:06.802030+08:00"
+        }
+      ]
+    },
+    "knowledge-game-psychology-004": {
+      "ratings": {
+        "depth": 4,
+        "clarity": 2,
+        "examples": 4,
+        "interest": 5,
+        "english": 3,
+        "insight": 5,
+        "evidence": 4,
+        "coherence": 4,
+        "length": 2,
+        "density": 3
+      },
+      "suggestion": "",
+      "lasting": false,
+      "withdrawn": false,
+      "articleId": "knowledge-game-psychology-004",
+      "courseId": "game-psychology",
+      "title": "Meeting Without a Word: Focal Points and Coordination Games",
+      "authorLabel": "作者未记录",
+      "revision": 1,
+      "createdAt": "2026-12-14T23:34:28.662353+08:00",
+      "updatedAt": "2026-12-14T23:34:28.662353+08:00",
+      "history": [
+        {
+          "ratings": {
+            "depth": 4,
+            "clarity": 2,
+            "examples": 4,
+            "interest": 5,
+            "english": 3,
+            "insight": 5,
+            "evidence": 4,
+            "coherence": 4,
+            "length": 2,
+            "density": 3
+          },
+          "suggestion": "",
+          "lasting": false,
+          "withdrawn": false,
+          "articleId": "knowledge-game-psychology-004",
+          "courseId": "game-psychology",
+          "title": "Meeting Without a Word: Focal Points and Coordination Games",
+          "authorLabel": "作者未记录",
+          "revision": 1,
+          "createdAt": "2026-12-14T23:34:28.662353+08:00",
+          "updatedAt": "2026-12-14T23:34:28.662353+08:00"
+        }
+      ]
+    },
+    "knowledge-game-psychology-003": {
+      "ratings": {
+        "depth": 4,
+        "clarity": 4,
+        "examples": 4,
+        "interest": 4,
+        "english": 3
+      },
+      "suggestion": "",
+      "lasting": false,
+      "withdrawn": false,
+      "articleId": "knowledge-game-psychology-003",
+      "courseId": "game-psychology",
+      "title": "When No One Can Gain Alone: How Nash Equilibrium Locks In a Standoff",
+      "authorLabel": "作者未记录",
+      "revision": 1,
+      "createdAt": "2026-12-14T23:34:49.943733+08:00",
+      "updatedAt": "2026-12-14T23:34:49.943733+08:00",
+      "history": [
+        {
+          "ratings": {
+            "depth": 4,
+            "clarity": 4,
+            "examples": 4,
+            "interest": 4,
+            "english": 3
+          },
+          "suggestion": "",
+          "lasting": false,
+          "withdrawn": false,
+          "articleId": "knowledge-game-psychology-003",
+          "courseId": "game-psychology",
+          "title": "When No One Can Gain Alone: How Nash Equilibrium Locks In a Standoff",
+          "authorLabel": "作者未记录",
+          "revision": 1,
+          "createdAt": "2026-12-14T23:34:49.943733+08:00",
+          "updatedAt": "2026-12-14T23:34:49.943733+08:00"
+        }
+      ]
+    },
+    "knowledge-game-psychology-002": {
+      "ratings": {
+        "depth": 3,
+        "clarity": 2,
+        "examples": 2,
+        "interest": 4,
+        "english": 3
+      },
+      "suggestion": "",
+      "lasting": false,
+      "withdrawn": false,
+      "articleId": "knowledge-game-psychology-002",
+      "courseId": "game-psychology",
+      "title": "Look Forward and Reason Back: Why Backward Induction Challenges Intuition",
+      "authorLabel": "作者未记录",
+      "revision": 1,
+      "createdAt": "2026-12-14T23:35:02.981903+08:00",
+      "updatedAt": "2026-12-14T23:35:02.981903+08:00",
+      "history": [
+        {
+          "ratings": {
+            "depth": 3,
+            "clarity": 2,
+            "examples": 2,
+            "interest": 4,
+            "english": 3
+          },
+          "suggestion": "",
+          "lasting": false,
+          "withdrawn": false,
+          "articleId": "knowledge-game-psychology-002",
+          "courseId": "game-psychology",
+          "title": "Look Forward and Reason Back: Why Backward Induction Challenges Intuition",
+          "authorLabel": "作者未记录",
+          "revision": 1,
+          "createdAt": "2026-12-14T23:35:02.981903+08:00",
+          "updatedAt": "2026-12-14T23:35:02.981903+08:00"
+        }
+      ]
+    },
+    "knowledge-game-psychology-001": {
+      "ratings": {
+        "depth": 3,
+        "clarity": 2,
+        "examples": 2,
+        "interest": 2,
+        "english": 3
+      },
+      "suggestion": "",
+      "lasting": false,
+      "withdrawn": false,
+      "articleId": "knowledge-game-psychology-001",
+      "courseId": "game-psychology",
+      "title": "Why Smart Players End Up Worse Off: The Prisoner’s Dilemma and Dominant Strategies",
+      "authorLabel": "作者未记录",
+      "revision": 1,
+      "createdAt": "2026-12-14T23:35:10.988717+08:00",
+      "updatedAt": "2026-12-14T23:35:10.988717+08:00",
+      "history": [
+        {
+          "ratings": {
+            "depth": 3,
+            "clarity": 2,
+            "examples": 2,
+            "interest": 2,
+            "english": 3
+          },
+          "suggestion": "",
+          "lasting": false,
+          "withdrawn": false,
+          "articleId": "knowledge-game-psychology-001",
+          "courseId": "game-psychology",
+          "title": "Why Smart Players End Up Worse Off: The Prisoner’s Dilemma and Dominant Strategies",
+          "authorLabel": "作者未记录",
+          "revision": 1,
+          "createdAt": "2026-12-14T23:35:10.988717+08:00",
+          "updatedAt": "2026-12-14T23:35:10.988717+08:00"
+        }
+      ]
+    },
+    "knowledge-game-psychology-006": {
+      "ratings": {
+        "depth": 5,
+        "clarity": 5,
+        "examples": 5,
+        "interest": 5,
+        "english": 2,
+        "insight": 5,
+        "evidence": 5,
+        "length": 3,
+        "density": 3
+      },
+      "suggestion": "",
+      "lasting": false,
+      "withdrawn": false,
+      "articleId": "knowledge-game-psychology-006",
+      "courseId": "game-psychology",
+      "title": "When Being Unpredictable Wins: Mixed Strategies and Randomization",
+      "authorLabel": "作者未记录",
+      "revision": 1,
+      "createdAt": "2026-12-14T23:52:26.346171+08:00",
+      "updatedAt": "2026-12-14T23:52:26.346171+08:00",
+      "history": [
+        {
+          "ratings": {
+            "depth": 5,
+            "clarity": 5,
+            "examples": 5,
+            "interest": 5,
+            "english": 2,
+            "insight": 5,
+            "evidence": 5,
+            "length": 3,
+            "density": 3
+          },
+          "suggestion": "",
+          "lasting": false,
+          "withdrawn": false,
+          "articleId": "knowledge-game-psychology-006",
+          "courseId": "game-psychology",
+          "title": "When Being Unpredictable Wins: Mixed Strategies and Randomization",
+          "authorLabel": "作者未记录",
+          "revision": 1,
+          "createdAt": "2026-12-14T23:52:26.346171+08:00",
+          "updatedAt": "2026-12-14T23:52:26.346171+08:00"
+        }
+      ]
+    },
+    "knowledge-ai-001": {
+      "ratings": {
+        "depth": 1,
+        "clarity": 1,
+        "examples": 1,
+        "interest": 2,
+        "english": 4,
+        "insight": 1,
+        "evidence": 2,
+        "coherence": 1,
+        "length": 2,
+        "density": 4
+      },
+      "suggestion": "",
+      "lasting": false,
+      "withdrawn": false,
+      "articleId": "knowledge-ai-001",
+      "courseId": "ai",
+      "title": "How a Spam Filter Learns from Examples",
+      "authorLabel": "作者未记录",
+      "revision": 1,
+      "createdAt": "2026-12-15T00:50:23.971824+08:00",
+      "updatedAt": "2026-12-15T00:50:23.971824+08:00",
+      "history": [
+        {
+          "ratings": {
+            "depth": 1,
+            "clarity": 1,
+            "examples": 1,
+            "interest": 2,
+            "english": 4,
+            "insight": 1,
+            "evidence": 2,
+            "coherence": 1,
+            "length": 2,
+            "density": 4
+          },
+          "suggestion": "",
+          "lasting": false,
+          "withdrawn": false,
+          "articleId": "knowledge-ai-001",
+          "courseId": "ai",
+          "title": "How a Spam Filter Learns from Examples",
+          "authorLabel": "作者未记录",
+          "revision": 1,
+          "createdAt": "2026-12-15T00:50:23.971824+08:00",
+          "updatedAt": "2026-12-15T00:50:23.971824+08:00"
+        }
+      ]
+    },
+    "knowledge-ai-002": {
+      "ratings": {
+        "depth": 2,
+        "clarity": 1,
+        "examples": 1,
+        "interest": 1,
+        "english": 4,
+        "insight": 2,
+        "evidence": 2,
+        "coherence": 2
+      },
+      "suggestion": "",
+      "lasting": false,
+      "withdrawn": false,
+      "articleId": "knowledge-ai-002",
+      "courseId": "ai",
+      "title": "How Does ChatGPT Write an Answer?",
+      "authorLabel": "作者未记录",
+      "revision": 1,
+      "createdAt": "2026-12-15T00:50:38.829436+08:00",
+      "updatedAt": "2026-12-15T00:50:38.829436+08:00",
+      "history": [
+        {
+          "ratings": {
+            "depth": 2,
+            "clarity": 1,
+            "examples": 1,
+            "interest": 1,
+            "english": 4,
+            "insight": 2,
+            "evidence": 2,
+            "coherence": 2
+          },
+          "suggestion": "",
+          "lasting": false,
+          "withdrawn": false,
+          "articleId": "knowledge-ai-002",
+          "courseId": "ai",
+          "title": "How Does ChatGPT Write an Answer?",
+          "authorLabel": "作者未记录",
+          "revision": 1,
+          "createdAt": "2026-12-15T00:50:38.829436+08:00",
+          "updatedAt": "2026-12-15T00:50:38.829436+08:00"
+        }
+      ]
+    },
+    "knowledge-ai-003": {
+      "ratings": {
+        "depth": 4,
+        "clarity": 5,
+        "examples": 5,
+        "interest": 5,
+        "english": 3,
+        "insight": 5,
+        "evidence": 5,
+        "coherence": 5,
+        "length": 3,
+        "density": 3
+      },
+      "suggestion": "",
+      "lasting": false,
+      "withdrawn": false,
+      "articleId": "knowledge-ai-003",
+      "courseId": "ai",
+      "title": "Can AI Answer Accurately from a Campus Notice? Grounding, RAG, and Where It Fails",
+      "authorLabel": "Antigravity",
+      "revision": 1,
+      "createdAt": "2026-12-15T21:46:32.101488+08:00",
+      "updatedAt": "2026-12-15T21:46:32.101488+08:00",
+      "history": [
+        {
+          "ratings": {
+            "depth": 4,
+            "clarity": 5,
+            "examples": 5,
+            "interest": 5,
+            "english": 3,
+            "insight": 5,
+            "evidence": 5,
+            "coherence": 5,
+            "length": 3,
+            "density": 3
+          },
+          "suggestion": "",
+          "lasting": false,
+          "withdrawn": false,
+          "articleId": "knowledge-ai-003",
+          "courseId": "ai",
+          "title": "Can AI Answer Accurately from a Campus Notice? Grounding, RAG, and Where It Fails",
+          "authorLabel": "Antigravity",
+          "revision": 1,
+          "createdAt": "2026-12-15T21:46:32.101488+08:00",
+          "updatedAt": "2026-12-15T21:46:32.101488+08:00"
+        }
+      ]
+    },
+    "knowledge-ai-004": {
+      "ratings": {
+        "depth": 4,
+        "clarity": 4,
+        "examples": 4,
+        "interest": 5,
+        "english": 3
+      },
+      "suggestion": "",
+      "lasting": false,
+      "withdrawn": false,
+      "articleId": "knowledge-ai-004",
+      "courseId": "ai",
+      "title": "Autocomplete, Search Engines, and Chatbots: Three Different Jobs Behind One Text Box",
+      "authorLabel": "Antigravity",
+      "revision": 1,
+      "createdAt": "2026-12-15T22:43:51.462746+08:00",
+      "updatedAt": "2026-12-15T22:43:51.462746+08:00",
+      "history": [
+        {
+          "ratings": {
+            "depth": 4,
+            "clarity": 4,
+            "examples": 4,
+            "interest": 5,
+            "english": 3
+          },
+          "suggestion": "",
+          "lasting": false,
+          "withdrawn": false,
+          "articleId": "knowledge-ai-004",
+          "courseId": "ai",
+          "title": "Autocomplete, Search Engines, and Chatbots: Three Different Jobs Behind One Text Box",
+          "authorLabel": "Antigravity",
+          "revision": 1,
+          "createdAt": "2026-12-15T22:43:51.462746+08:00",
+          "updatedAt": "2026-12-15T22:43:51.462746+08:00"
+        }
+      ]
+    },
+    "knowledge-ai-005": {
+      "ratings": {
+        "depth": 5,
+        "clarity": 3,
+        "examples": 4,
+        "interest": 4,
+        "english": 4
+      },
+      "suggestion": "",
+      "lasting": false,
+      "withdrawn": false,
+      "articleId": "knowledge-ai-005",
+      "courseId": "ai",
+      "title": "AI, Machine Learning, and Deep Learning: Who Does the Work?",
+      "authorLabel": "Antigravity",
+      "revision": 1,
+      "createdAt": "2026-12-15T23:00:05.753235+08:00",
+      "updatedAt": "2026-12-15T23:00:05.753235+08:00",
+      "history": [
+        {
+          "ratings": {
+            "depth": 5,
+            "clarity": 3,
+            "examples": 4,
+            "interest": 4,
+            "english": 4
+          },
+          "suggestion": "",
+          "lasting": false,
+          "withdrawn": false,
+          "articleId": "knowledge-ai-005",
+          "courseId": "ai",
+          "title": "AI, Machine Learning, and Deep Learning: Who Does the Work?",
+          "authorLabel": "Antigravity",
+          "revision": 1,
+          "createdAt": "2026-12-15T23:00:05.753235+08:00",
+          "updatedAt": "2026-12-15T23:00:05.753235+08:00"
+        }
+      ]
+    },
+    "knowledge-economics-006": {
+      "ratings": {
+        "depth": 4,
+        "clarity": 3,
+        "examples": 3,
+        "interest": 3,
+        "english": 3
+      },
+      "suggestion": "",
+      "lasting": false,
+      "withdrawn": false,
+      "articleId": "knowledge-economics-006",
+      "courseId": "economics",
+      "title": "Why Trade Can Make the Pie Bigger",
+      "authorLabel": "作者未记录",
+      "revision": 1,
+      "createdAt": "2026-12-15T23:09:03.898177+08:00",
+      "updatedAt": "2026-12-15T23:09:03.898177+08:00",
+      "history": [
+        {
+          "ratings": {
+            "depth": 4,
+            "clarity": 3,
+            "examples": 3,
+            "interest": 3,
+            "english": 3
+          },
+          "suggestion": "",
+          "lasting": false,
+          "withdrawn": false,
+          "articleId": "knowledge-economics-006",
+          "courseId": "economics",
+          "title": "Why Trade Can Make the Pie Bigger",
+          "authorLabel": "作者未记录",
+          "revision": 1,
+          "createdAt": "2026-12-15T23:09:03.898177+08:00",
+          "updatedAt": "2026-12-15T23:09:03.898177+08:00"
+        }
+      ]
+    },
+    "knowledge-game-psychology-007": {
+      "ratings": {
+        "depth": 5,
+        "clarity": 5,
+        "examples": 5,
+        "interest": 5,
+        "english": 3
+      },
+      "suggestion": "",
+      "lasting": false,
+      "withdrawn": false,
+      "articleId": "knowledge-game-psychology-007",
+      "courseId": "game-psychology",
+      "title": "The Keynesian Beauty Contest: How Many Steps Ahead Should You Think?",
+      "authorLabel": "Antigravity",
+      "revision": 1,
+      "createdAt": "2026-12-16T13:36:45.458025+08:00",
+      "updatedAt": "2026-12-16T13:36:45.458025+08:00",
+      "history": [
+        {
+          "ratings": {
+            "depth": 5,
+            "clarity": 5,
+            "examples": 5,
+            "interest": 5,
+            "english": 3
+          },
+          "suggestion": "",
+          "lasting": false,
+          "withdrawn": false,
+          "articleId": "knowledge-game-psychology-007",
+          "courseId": "game-psychology",
+          "title": "The Keynesian Beauty Contest: How Many Steps Ahead Should You Think?",
+          "authorLabel": "Antigravity",
+          "revision": 1,
+          "createdAt": "2026-12-16T13:36:45.458025+08:00",
+          "updatedAt": "2026-12-16T13:36:45.458025+08:00"
+        }
+      ]
+    },
+    "knowledge-game-psychology-008": {
+      "ratings": {
+        "depth": 5,
+        "clarity": 5,
+        "examples": 5,
+        "interest": 5,
+        "english": 4
+      },
+      "suggestion": "",
+      "lasting": false,
+      "withdrawn": false,
+      "articleId": "knowledge-game-psychology-008",
+      "courseId": "game-psychology",
+      "title": "The Ultimatum Game: Why People Reject Free Money to Punish Unfairness",
+      "authorLabel": "Antigravity",
+      "revision": 1,
+      "createdAt": "2026-12-16T15:24:51.044717+08:00",
+      "updatedAt": "2026-12-16T15:24:51.044717+08:00",
+      "history": [
+        {
+          "ratings": {
+            "depth": 5,
+            "clarity": 5,
+            "examples": 5,
+            "interest": 5,
+            "english": 4
+          },
+          "suggestion": "",
+          "lasting": false,
+          "withdrawn": false,
+          "articleId": "knowledge-game-psychology-008",
+          "courseId": "game-psychology",
+          "title": "The Ultimatum Game: Why People Reject Free Money to Punish Unfairness",
+          "authorLabel": "Antigravity",
+          "revision": 1,
+          "createdAt": "2026-12-16T15:24:51.044717+08:00",
+          "updatedAt": "2026-12-16T15:24:51.044717+08:00"
+        }
+      ]
+    },
+    "knowledge-economics-007": {
+      "ratings": {
+        "depth": 3,
+        "clarity": 4,
+        "examples": 3,
+        "interest": 3,
+        "english": 3,
+        "insight": 3,
+        "evidence": 3,
+        "coherence": 3,
+        "length": 4,
+        "density": 3
+      },
+      "suggestion": "",
+      "lasting": false,
+      "withdrawn": false,
+      "articleId": "knowledge-economics-007",
+      "courseId": "economics",
+      "title": "Externalities: When Market Prices Miss the Hidden Costs and Benefits",
+      "authorLabel": "Antigravity",
+      "revision": 1,
+      "createdAt": "2026-12-16T18:58:35.304050+08:00",
+      "updatedAt": "2026-12-16T18:58:35.304050+08:00",
+      "history": [
+        {
+          "ratings": {
+            "depth": 3,
+            "clarity": 4,
+            "examples": 3,
+            "interest": 3,
+            "english": 3,
+            "insight": 3,
+            "evidence": 3,
+            "coherence": 3,
+            "length": 4,
+            "density": 3
+          },
+          "suggestion": "",
+          "lasting": false,
+          "withdrawn": false,
+          "articleId": "knowledge-economics-007",
+          "courseId": "economics",
+          "title": "Externalities: When Market Prices Miss the Hidden Costs and Benefits",
+          "authorLabel": "Antigravity",
+          "revision": 1,
+          "createdAt": "2026-12-16T18:58:35.304050+08:00",
+          "updatedAt": "2026-12-16T18:58:35.304050+08:00"
+        }
+      ]
+    }
+  }
+}

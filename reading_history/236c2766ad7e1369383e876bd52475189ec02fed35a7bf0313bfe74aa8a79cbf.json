@@ -1,0 +1,665 @@
+{
+  "id": "knowledge-ai-002",
+  "title": "How Does ChatGPT Write an Answer?",
+  "level": "人工智能 · 第 02 篇",
+  "subtitle": "语言模型入门 · 文本单位、上下文与生成",
+  "knowledgeCourse": "ai",
+  "exam": {
+    "type": "other"
+  },
+  "source": {
+    "kind": "original",
+    "materialLabel": "原创阅读 · 附英文参考资料",
+    "library": [
+      {
+        "url": "https://huggingface.co/learn/llm-course/chapter1/4",
+        "label": "Hugging Face · 语言模型预训练"
+      },
+      {
+        "url": "https://developers.openai.com/api/docs/concepts",
+        "label": "OpenAI · Token 与上下文"
+      }
+    ]
+  },
+  "paragraphs": [
+    {
+      "label": "P1",
+      "sentences": [
+        {
+          "sid": "p1s1",
+          "html": "Finish this sentence in your head: “I opened the window and heard the sound of ...”"
+        },
+        {
+          "sid": "p1s2",
+          "html": "If you picture a house by the sea, you might think of waves."
+        },
+        {
+          "sid": "p1s3",
+          "html": "With a busy city street in mind, however, the sound of traffic may seem more likely."
+        },
+        {
+          "sid": "p1s4",
+          "html": "These are two different ways of continuing the same words because the imagined situations are different."
+        }
+      ]
+    },
+    {
+      "label": "P2",
+      "sentences": [
+        {
+          "sid": "p2s1",
+          "html": "A language model works with tokens, pieces of text that may be a whole word, part of a word, or a punctuation mark."
+        },
+        {
+          "sid": "p2s2",
+          "html": "Given some context, the model estimates which token could come next and selects one using its generation settings."
+        },
+        {
+          "sid": "p2s3",
+          "html": "Once a token is added, it becomes part of the context for choosing the following one."
+        }
+      ]
+    },
+    {
+      "label": "P3",
+      "sentences": [
+        {
+          "sid": "ext-a1",
+          "html": "Training repeatedly asks the model to predict what follows an existing piece of text, then adjusts its internal settings in light of the difference between its prediction and the recorded continuation."
+        },
+        {
+          "sid": "ext-a2",
+          "html": "Over many examples, this gives the model ways to handle not only familiar expressions but also combinations of words it may never have encountered together."
+        }
+      ]
+    },
+    {
+      "label": "P4",
+      "sentences": [
+        {
+          "sid": "ext-b1",
+          "html": "When a polished answer contains a mistake, its fluency can make the mistake harder to notice."
+        },
+        {
+          "sid": "ext-b2",
+          "html": "A particular date may fit an email perfectly well at the level of grammar, even though there is nothing in the conversation to confirm that the event takes place on that date."
+        },
+        {
+          "sid": "ext-b3",
+          "html": "The model can produce words that follow naturally without having access to the calendar on which the real appointment was recorded."
+        }
+      ]
+    },
+    {
+      "label": "P5",
+      "sentences": [
+        {
+          "sid": "p3s1",
+          "html": "When you ask for a reply to an email, a detail such as “the meeting was moved to Friday” can change the continuation."
+        },
+        {
+          "sid": "p3s2",
+          "html": "The model may now write about Friday instead of repeating the original plan for Tuesday."
+        },
+        {
+          "sid": "p3s3",
+          "html": "If Friday is the date that matters, compare the finished reply with the information you provided before you send it."
+        }
+      ]
+    },
+    {
+      "label": "P6",
+      "sentences": [
+        {
+          "sid": "ext-c1",
+          "html": "This difference becomes especially important when the reply is forwarded to people who never saw the original request."
+        },
+        {
+          "sid": "ext-c2",
+          "html": "They may be able to judge whether the reply reads well, but only the earlier email or the calendar can settle whether the meeting is actually on Friday."
+        }
+      ]
+    }
+  ],
+  "questions": [
+    {
+      "number": 1,
+      "prompt": "What does the passage chiefly explain?",
+      "promptZh": "文章主要在解释什么？",
+      "options": [
+        "A. How people can remember the sound of a city.",
+        "B. Why emails are usually shorter on Fridays.",
+        "C. How a language model uses context while generating an answer step by step.",
+        "D. How an email service moves a meeting on a calendar."
+      ],
+      "optionsZh": [
+        "人们怎样记住城市的声音。",
+        "为什么周五的邮件通常更短。",
+        "语言模型逐步生成答案时怎样使用上下文。",
+        "邮件服务怎样在日历上改会期。"
+      ],
+      "answerIndex": 2,
+      "evidenceSid": "p2s3",
+      "cat": "阅读主旨",
+      "pill": "阅读主旨",
+      "hints": [
+        {
+          "title": "找线索",
+          "body": "把第一段的续写例子和第二段的生成过程联系起来。"
+        }
+      ],
+      "explain": "前两段解释上下文和逐个生成 token，第三段用邮件展示效果，C 概括全文。",
+      "assessment": "reading"
+    },
+    {
+      "number": 2,
+      "prompt": "Why is the recorded continuation useful during training?",
+      "promptZh": "为什么实际续文在训练时有用？",
+      "options": [
+        "A. It supplies a comparison that helps adjust the model’s predictions.",
+        "B. It proves there is one reasonable continuation for every sentence.",
+        "C. It gives the trained model ongoing access to the writer’s documents.",
+        "D. It turns a token into a complete sentence before the model reads it."
+      ],
+      "optionsZh": [
+        "它提供比较基准，帮助调整模型的预测。",
+        "它证明每个句子只有一种合理续写。",
+        "它让训练后的模型能够继续查阅作者的文件。",
+        "它在模型阅读前把 token 变成完整句子。"
+      ],
+      "answerIndex": 0,
+      "evidenceSid": "ext-a1",
+      "cat": "机制推断",
+      "pill": "机制推断",
+      "hints": [
+        {
+          "title": "找线索",
+          "body": "找出文章说比较哪些东西，以及比较之后会发生什么。"
+        }
+      ],
+      "explain": "实际续文提供训练中的反馈。文章开头的例子也表明语境改变时可能有其他自然的续写。",
+      "assessment": "reading"
+    },
+    {
+      "number": 3,
+      "prompt": "What does “settle” most nearly mean in the last sentence?",
+      "promptZh": "末句中的 settle 最接近什么意思？",
+      "options": [
+        "A. Make a reply easier to read.",
+        "B. Bring the scheduled meeting to an end.",
+        "C. Persuade the recipients to attend.",
+        "D. Resolve a question by checking the evidence."
+      ],
+      "optionsZh": [
+        "让回复更容易阅读。",
+        "结束已经安排的会议。",
+        "说服收件人参加。",
+        "通过核对证据确定答案。"
+      ],
+      "answerIndex": 3,
+      "evidenceSid": "ext-c2",
+      "cat": "语境词义",
+      "pill": "语境词义",
+      "hints": [
+        {
+          "title": "找线索",
+          "body": "看 settle 后面的 whether 从句，判断待确定的问题是什么。"
+        }
+      ],
+      "explain": "这里要解决的是会议日期是否确实为周五的问题，settle 表示查明并确定。",
+      "assessment": "reading"
+    },
+    {
+      "number": 4,
+      "prompt": "Which judgment about a well-written reply agrees with the passage?",
+      "promptZh": "关于写得很顺的回复，哪项判断符合文章？",
+      "options": [
+        "A. A natural sentence can be trusted if its date fits the grammar.",
+        "B. Its wording and its factual support must be considered separately.",
+        "C. A forward makes its claims easier to verify without further evidence.",
+        "D. Fluency increases only when the model has checked an outside source."
+      ],
+      "optionsZh": [
+        "只要日期符合句子语法，自然的句子就可信。",
+        "需要分别查看它的表达和事实依据。",
+        "转发后无需更多证据就更容易核实它的说法。",
+        "只有模型核查外部来源后，表达才会更流畅。"
+      ],
+      "answerIndex": 1,
+      "evidenceSid": "ext-b2",
+      "cat": "作者观点",
+      "pill": "作者观点",
+      "hints": [
+        {
+          "title": "找线索",
+          "body": "分清语法上合适和现实里有证据这两件事。"
+        }
+      ],
+      "explain": "作者用日期举例：从语法上接得自然不等于可以查证是否真实。B 保留这个区别。",
+      "assessment": "reading"
+    },
+    {
+      "number": 5,
+      "prompt": "Two users type “Please write a short notice.” One previously says a library is closing early, while the other mentions a new exhibition. What is the best prediction?",
+      "promptZh": "两个人都输入“请写一则简短通知”。前一个此前说图书馆要提前关门，后一个提到新展览。哪种预测最合理？",
+      "options": [
+        "A. Both will necessarily get the same notice because their last sentence is identical.",
+        "B. Both must get a notice about an exhibition.",
+        "C. The notices can differ because the earlier details provide different context.",
+        "D. The model must first search for the library’s website."
+      ],
+      "optionsZh": [
+        "最后一句一样，所以两人一定会得到同一通知。",
+        "两人一定会收到关于展览的通知。",
+        "两份通知可能不同，因为前面的细节构成不同的上下文。",
+        "模型必须先搜索图书馆网站。"
+      ],
+      "answerIndex": 2,
+      "evidenceSid": "p1s4",
+      "cat": "概念应用",
+      "pill": "概念应用",
+      "hints": [
+        {
+          "title": "找线索",
+          "body": "对照开头的“海边”和“城市街道”两种背景。"
+        }
+      ],
+      "explain": "C 把同一个请求和不同背景两部分都用上了。前文会改变后续 token 的选择，单看最后一句得不出相同输出的结论。",
+      "assessment": "application"
+    }
+  ],
+  "sentenceAnalysis": {
+    "p1s1": {
+      "translation": "试着在心里补完这句话：“我打开窗户，听到了……的声音。”",
+      "readingSteps": [
+        {
+          "en": "Finish this sentence in your head",
+          "zh": "在心里补完这句话"
+        },
+        {
+          "en": "I opened the window and heard the sound of",
+          "zh": "我打开窗户，听到了……的声音"
+        }
+      ],
+      "grammar": [
+        {
+          "focus": "I opened the window and heard",
+          "label": "I opened the window and heard",
+          "body": "and 连接 opened 和 heard，两个动作共用主语 I。in your head 表示在脑子里进行。"
+        }
+      ]
+    },
+    "p1s2": {
+      "translation": "如果你想象的是一栋海边的房子，你可能想到海浪。",
+      "readingSteps": [
+        {
+          "en": "If you picture a house by the sea",
+          "zh": "如果你想象一栋海边的房子"
+        },
+        {
+          "en": "you might think of waves",
+          "zh": "你可能会想到海浪"
+        }
+      ],
+      "grammar": [
+        {
+          "focus": "picture a house by the sea",
+          "label": "picture a house by the sea",
+          "body": "picture 这里作动词，表示“在脑中想象”。by the sea 修饰 house，表示临海的位置。"
+        }
+      ]
+    },
+    "p1s3": {
+      "translation": "不过如果你想到的是繁忙的城市街道，车流声似乎更可能。",
+      "readingSteps": [
+        {
+          "en": "With a busy city street in mind",
+          "zh": "如果脑子里想的是一条繁忙的城市道路"
+        },
+        {
+          "en": "the sound of traffic may seem more likely",
+          "zh": "车流声似乎更可能"
+        }
+      ],
+      "grammar": [
+        {
+          "focus": "With a busy city street in mind",
+          "label": "With a busy city street in mind",
+          "body": "with + 名词 + in mind 表示“心里想着……”，相当于给后面的判断设定背景。however 承接前面的海边场景。"
+        }
+      ]
+    },
+    "p1s4": {
+      "translation": "两种设想的情境不同，同一个开头就有两种续写方式。",
+      "readingSteps": [
+        {
+          "en": "These are two different ways of continuing the same words",
+          "zh": "这是续写同一个开头的两种办法"
+        },
+        {
+          "en": "because the imagined situations are different",
+          "zh": "因为想象的情境不同"
+        }
+      ],
+      "grammar": [
+        {
+          "focus": "ways of continuing the same words",
+          "label": "ways of continuing the same words",
+          "body": "of 后用 continuing 说明 ways 所指的做法。because 把续写的差异归因于情境差异。"
+        }
+      ]
+    },
+    "p2s1": {
+      "translation": "语言模型处理的是 token，也就是文本单位，可能是整个单词、单词的一部分或一个标点。",
+      "readingSteps": [
+        {
+          "en": "A language model works with tokens",
+          "zh": "语言模型处理 token"
+        },
+        {
+          "en": "pieces of text",
+          "zh": "也就是一小段一小段的文本"
+        },
+        {
+          "en": "that may be a whole word, part of a word, or a punctuation mark",
+          "zh": "可能是整个单词、单词的一部分或一个标点"
+        }
+      ],
+      "grammar": [
+        {
+          "focus": "pieces of text that may be",
+          "label": "pieces of text that may be",
+          "body": "pieces of text 是 tokens 的同位语。that 引出定语从句，解释文本单位可能是什么。"
+        }
+      ]
+    },
+    "p2s2": {
+      "translation": "给定一些上下文后，模型估计哪个 token 可能接着出现，再根据生成设置选一个。",
+      "readingSteps": [
+        {
+          "en": "Given some context",
+          "zh": "给定一些上下文后"
+        },
+        {
+          "en": "the model estimates which token could come next",
+          "zh": "模型估计哪个 token 可能接着出现"
+        },
+        {
+          "en": "and selects one using its generation settings",
+          "zh": "然后根据生成设置选出一个"
+        }
+      ],
+      "grammar": [
+        {
+          "focus": "Given some context",
+          "label": "Given some context",
+          "body": "Given 在句首表示“给定……”。后面 one 指一个 token，using 说明选择的方式。"
+        }
+      ]
+    },
+    "p2s3": {
+      "translation": "一旦加上一个 token，它就成了选择下一个 token 时的上下文的一部分。",
+      "readingSteps": [
+        {
+          "en": "Once a token is added",
+          "zh": "一旦一个 token 被加进来"
+        },
+        {
+          "en": "it becomes part of the context",
+          "zh": "它就成为上下文的一部分"
+        },
+        {
+          "en": "for choosing the following one",
+          "zh": "供模型选择再下一个 token"
+        }
+      ],
+      "grammar": [
+        {
+          "focus": "Once a token is added",
+          "label": "Once a token is added",
+          "body": "once 表示“一旦”，引出时间从句。is added 是被动，it 和 one 分别指刚加进去的 token 和接下来要选的 token。"
+        }
+      ]
+    },
+    "p3s1": {
+      "translation": "你请模型代拟邮件回复时，像“会议改到了周五”这样的细节会改变接下来生成的内容。",
+      "readingSteps": [
+        {
+          "en": "When you ask for a reply to an email",
+          "zh": "当你请求代拟邮件回复时"
+        },
+        {
+          "en": "a detail such as “the meeting was moved to Friday”",
+          "zh": "一个细节，比如“会议改到了星期五”"
+        },
+        {
+          "en": "can change the continuation",
+          "zh": "可能改变接下来生成的内容"
+        }
+      ],
+      "grammar": [
+        {
+          "focus": "the meeting was moved to Friday",
+          "label": "the meeting was moved to Friday",
+          "body": "was moved to 在日程里表示“改到某时间”，was moved 是被动。"
+        }
+      ]
+    },
+    "p3s2": {
+      "translation": "模型现在可能会写到周五，而不再重复原来的周二计划。",
+      "readingSteps": [
+        {
+          "en": "The model may now write about Friday",
+          "zh": "模型现在可能会写周五"
+        },
+        {
+          "en": "instead of repeating the original plan for Tuesday",
+          "zh": "而不是重复原来的周二计划"
+        }
+      ],
+      "grammar": [
+        {
+          "focus": "instead of repeating",
+          "label": "instead of repeating",
+          "body": "instead of 后接名词或动名词。这里把 write about Friday 和 repeating the original plan 两个做法对应起来。"
+        }
+      ]
+    },
+    "p3s3": {
+      "translation": "如果要紧的是周五这个日期，发出前要把生成的回复和你给出的信息对照一下。",
+      "readingSteps": [
+        {
+          "en": "If Friday is the date that matters",
+          "zh": "如果周五是关键日期"
+        },
+        {
+          "en": "compare the finished reply with the information you provided",
+          "zh": "把写好的回复与你提供的信息对照"
+        },
+        {
+          "en": "before you send it",
+          "zh": "再把回复发出去"
+        }
+      ],
+      "grammar": [
+        {
+          "focus": "the information you provided",
+          "label": "the information you provided",
+          "body": "information 后跟省略关系词 that 的定语从句。you provided 的宾语正是前面的 information。"
+        }
+      ]
+    },
+    "ext-a1": {
+      "translation": "训练反复让模型预测一段文字后面接什么，再根据预测与实际续文之间的差异调整模型的内部参数。",
+      "readingSteps": [
+        {
+          "en": "Training repeatedly asks the model to predict what follows an existing piece of text",
+          "zh": "训练反复让模型预测一段原有文字后面接什么"
+        },
+        {
+          "en": "then adjusts its internal settings",
+          "zh": "接着调整模型的内部参数"
+        },
+        {
+          "en": "in light of the difference between its prediction and the recorded continuation",
+          "zh": "依据预测与实际续文之间的差异"
+        }
+      ],
+      "grammar": [
+        {
+          "label": "in light of the difference",
+          "body": "in light of 表示“考虑到、依据”；its 指模型。",
+          "focus": "in light of the difference"
+        }
+      ]
+    },
+    "ext-a2": {
+      "translation": "学习大量例子后，模型既能处理熟悉的表达，也能应对过去可能从未见过的词语组合。",
+      "readingSteps": [
+        {
+          "en": "Over many examples",
+          "zh": "学习大量例子后"
+        },
+        {
+          "en": "this gives the model ways to handle",
+          "zh": "这个过程让模型可以处理"
+        },
+        {
+          "en": "not only familiar expressions but also combinations of words",
+          "zh": "既有熟悉表达，也有一些词语组合"
+        },
+        {
+          "en": "it may never have encountered together",
+          "zh": "它过去可能没见过这些词放在一起"
+        }
+      ],
+      "grammar": [
+        {
+          "label": "it may never have encountered together",
+          "body": "是修饰 combinations of words 的定语从句，省略了作宾语的关系词。",
+          "focus": "it may never have encountered together"
+        }
+      ]
+    },
+    "ext-b1": {
+      "translation": "当一段写得流畅的回答有错时，流畅的表达会让错误更难被发现。",
+      "readingSteps": [
+        {
+          "en": "When a polished answer contains a mistake",
+          "zh": "当一段打磨得很顺的回答包含错误时"
+        },
+        {
+          "en": "its fluency can make the mistake harder to notice",
+          "zh": "它的流畅性会让那个错误更难发现"
+        }
+      ],
+      "grammar": [
+        {
+          "label": "make the mistake harder to notice",
+          "body": "make 加宾语和形容词宾补；notice 的隐含宾语是 the mistake。",
+          "focus": "make the mistake harder to notice"
+        }
+      ]
+    },
+    "ext-b2": {
+      "translation": "某个日期从语法上看完全可以放进邮件，但对话里可能没有任何信息能证实活动就在那天举行。",
+      "readingSteps": [
+        {
+          "en": "A particular date may fit an email perfectly well at the level of grammar",
+          "zh": "某个日期在语法层面完全适合放进这封邮件"
+        },
+        {
+          "en": "even though there is nothing in the conversation",
+          "zh": "即使对话中没有任何内容"
+        },
+        {
+          "en": "to confirm that the event takes place on that date",
+          "zh": "可以证实活动在那天举行"
+        }
+      ],
+      "grammar": [
+        {
+          "label": "even though there is nothing",
+          "body": "even though 引出完整的让步从句；take place 指事件发生或举行。",
+          "focus": "even though there is nothing"
+        }
+      ]
+    },
+    "ext-b3": {
+      "translation": "模型即使无法查到记录真实预约的日历，也能生成听起来自然的后续文字。",
+      "readingSteps": [
+        {
+          "en": "The model can produce words that follow naturally",
+          "zh": "模型可以生成接续自然的词句"
+        },
+        {
+          "en": "without having access to the calendar",
+          "zh": "即使它无法访问日历"
+        },
+        {
+          "en": "on which the real appointment was recorded",
+          "zh": "实际预约记在那本日历上"
+        }
+      ],
+      "grammar": [
+        {
+          "label": "without having access to the calendar",
+          "body": "without 接动名词；have access to 表示能访问或查阅。",
+          "focus": "without having access to the calendar"
+        }
+      ]
+    },
+    "ext-c1": {
+      "translation": "如果回复被转发给没看过原始请求的人，这一区别就尤其重要。",
+      "readingSteps": [
+        {
+          "en": "This difference becomes especially important",
+          "zh": "这一区别尤其重要"
+        },
+        {
+          "en": "when the reply is forwarded to people",
+          "zh": "当回复被转发给某些人时"
+        },
+        {
+          "en": "who never saw the original request",
+          "zh": "这些人从未看过原始请求"
+        }
+      ],
+      "grammar": [
+        {
+          "label": "who never saw the original request",
+          "body": "who 修饰 people，逻辑主语是收信人。",
+          "focus": "who never saw the original request"
+        }
+      ]
+    },
+    "ext-c2": {
+      "translation": "这些人可以判断回复读起来顺不顺，但要确认会议究竟是不是周五，得查先前的邮件或日历。",
+      "readingSteps": [
+        {
+          "en": "They may be able to judge whether the reply reads well",
+          "zh": "他们或许能判断回复写得是否流畅"
+        },
+        {
+          "en": "but only the earlier email or the calendar can settle",
+          "zh": "但只有先前的邮件或日历能够确定"
+        },
+        {
+          "en": "whether the meeting is actually on Friday",
+          "zh": "会议是否真的在星期五"
+        }
+      ],
+      "grammar": [
+        {
+          "label": "can settle whether the meeting is actually on Friday",
+          "body": "settle 在此指“确定有争议的问题”；whether 从句作 settle 的宾语。",
+          "focus": "can settle whether the meeting is actually on Friday"
+        }
+      ]
+    }
+  },
+  "addedAt": "2026-12-08T00:18:21.720193+08:00",
+  "queued": true,
+  "answers": {},
+  "notes": []
+}

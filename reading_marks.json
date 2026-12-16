@@ -1,0 +1,506 @@
+{
+  "version": 1,
+  "sessions": {
+    "cet4-real-202406-set1-self-worth-html": [
+      {
+        "id": "88558ae8-8ad0-4b7c-ae38-f7a432841685",
+        "label": "P2",
+        "start": 123,
+        "end": 217,
+        "color": "difficult"
+      },
+      {
+        "id": "mmx8rz3m0-2avpx8gnqxb",
+        "label": "P1",
+        "start": 41,
+        "end": 47,
+        "color": "difficult"
+      },
+      {
+        "id": "mmx8rz8ae-ufc9je3gb3i",
+        "label": "P2",
+        "start": 33,
+        "end": 80,
+        "color": "question"
+      },
+      {
+        "id": "mmx8rzdll-mu4hn8bos1b",
+        "label": "P3",
+        "start": 0,
+        "end": 83,
+        "color": "question"
+      },
+      {
+        "id": "mmx8rzga4-0ka2vr9ttmjd",
+        "label": "P3",
+        "start": 84,
+        "end": 111,
+        "color": "question"
+      },
+      {
+        "id": "mmx8rzga4-qn2k8k1tkgi",
+        "label": "P3",
+        "start": 115,
+        "end": 163,
+        "color": "question"
+      },
+      {
+        "id": "mmx8rzga4-j2imfv7mg2l",
+        "label": "P3",
+        "start": 183,
+        "end": 199,
+        "color": "question"
+      },
+      {
+        "id": "mmx8rzkww-feqyj7wckjs",
+        "label": "P3",
+        "start": 245,
+        "end": 318,
+        "color": "question"
+      },
+      {
+        "id": "a2a24a19-b292-48dd-b102-9a75073b0e00",
+        "label": "P1",
+        "start": 19,
+        "end": 91,
+        "color": "question"
+      },
+      {
+        "id": "mmx8trfgw-gmdjp9oc7on",
+        "label": "P2",
+        "start": 0,
+        "end": 312,
+        "color": "question"
+      }
+    ],
+    "cet4-real-202412-set1-nature-html": [
+      {
+        "id": "d3f815c1-8312-4b64-aa0c-88b059d28c3c",
+        "label": "P2",
+        "start": 0,
+        "end": 79,
+        "color": "question"
+      },
+      {
+        "id": "6d33fc93-37d6-4a28-8162-be78fc2b2663",
+        "label": "P2",
+        "start": 81,
+        "end": 143,
+        "color": "question"
+      },
+      {
+        "id": "5d6f8db8-b606-4bbb-930a-070b174d36c5",
+        "label": "P2",
+        "start": 0,
+        "end": 216,
+        "color": "difficult"
+      },
+      {
+        "id": "bdf0507b-b06b-4301-ba25-255b4439fccf",
+        "label": "P2",
+        "start": 218,
+        "end": 245,
+        "color": "question"
+      },
+      {
+        "id": "c124d9b0-3fcd-4f18-b616-a667b0076cec",
+        "label": "P3",
+        "start": 0,
+        "end": 91,
+        "color": "difficult"
+      },
+      {
+        "id": "b059576e-87d1-4fef-b044-0c9ecbe72944",
+        "label": "P5",
+        "start": 0,
+        "end": 39,
+        "color": "important",
+        "note": "666"
+      },
+      {
+        "id": "bcd85dc3-beba-4e2e-9acf-482931f21a5e",
+        "label": "P5",
+        "start": 0,
+        "end": 10,
+        "color": "important",
+        "note": "除了"
+      },
+      {
+        "id": "812aab79-3b1b-45e8-893d-86b1a42d1426",
+        "label": "P5",
+        "start": 0,
+        "end": 106,
+        "color": "important"
+      }
+    ],
+    "cet4-real-202412-set1-engineering-html": [
+      {
+        "id": "7b465705-9a9d-4567-85bb-43eee9abd876",
+        "label": "P2",
+        "start": 0,
+        "end": 101,
+        "color": "question"
+      }
+    ],
+    "knowledge-ai-001": [
+      {
+        "id": "15351346-0d2b-4eaa-b40b-b57d9ab0538f",
+        "label": "P4",
+        "start": 98,
+        "end": 322,
+        "color": "difficult"
+      },
+      {
+        "id": "1fbb9431-149b-422e-ad23-cc516f292b03",
+        "label": "P5",
+        "start": 0,
+        "end": 43,
+        "color": "question"
+      }
+    ],
+    "knowledge-game-psychology-001": [
+      {
+        "id": "b02d9081-31ab-4e49-8fbc-286ac4fd34a9",
+        "label": "P5",
+        "start": 43,
+        "end": 161,
+        "color": "difficult"
+      },
+      {
+        "id": "56ada3e5-2b79-48e1-9880-3a52636b40aa",
+        "label": "P5",
+        "start": 88,
+        "end": 112,
+        "color": "question"
+      },
+      {
+        "id": "9ab99648-b683-4942-a114-55b72237d00b",
+        "label": "P5",
+        "start": 302,
+        "end": 449,
+        "color": "difficult"
+      },
+      {
+        "id": "d01c92d4-13d2-4494-ab4f-53e0bedc1145",
+        "label": "P6",
+        "start": 78,
+        "end": 92,
+        "color": "question"
+      },
+      {
+        "id": "90d96342-8caa-4197-9349-e37b060aa888",
+        "label": "P6",
+        "start": 281,
+        "end": 290,
+        "color": "question",
+        "createdAt": "2026-12-09T19:55:09+08:00",
+        "updatedAt": "2026-12-09T19:55:09+08:00"
+      }
+    ],
+    "knowledge-game-psychology-002": [
+      {
+        "id": "03cde86a-fea0-4172-a2d6-583dbaacf11f",
+        "label": "P4",
+        "start": 81,
+        "end": 205,
+        "color": "difficult",
+        "createdAt": "2026-12-09T21:31:10+08:00",
+        "updatedAt": "2026-12-09T21:31:10+08:00"
+      },
+      {
+        "id": "6932416b-9397-4c1f-b177-8696a58a0b8c",
+        "label": "P5",
+        "start": 251,
+        "end": 412,
+        "color": "difficult",
+        "createdAt": "2026-12-09T21:36:32+08:00",
+        "updatedAt": "2026-12-09T21:36:32+08:00"
+      },
+      {
+        "id": "d7af7c0e-5624-428c-9034-0d5895ff00fe",
+        "label": "P6",
+        "start": 240,
+        "end": 358,
+        "color": "important",
+        "createdAt": "2026-12-09T21:40:12+08:00",
+        "updatedAt": "2026-12-09T21:40:12+08:00"
+      }
+    ],
+    "knowledge-game-psychology-003": [
+      {
+        "id": "ed743f83-2ff9-4278-9d64-76b4119da28f",
+        "label": "P4",
+        "start": 0,
+        "end": 112,
+        "color": "important",
+        "createdAt": "2026-12-09T22:02:53+08:00",
+        "updatedAt": "2026-12-09T22:02:53+08:00"
+      },
+      {
+        "id": "c875e4d0-22e3-4f3b-9894-5c9555c53f53",
+        "label": "P4",
+        "start": 194,
+        "end": 345,
+        "color": "important",
+        "note": "单方面打破均衡会被惩罚",
+        "createdAt": "2026-12-09T22:05:24+08:00",
+        "updatedAt": "2026-12-09T22:05:24+08:00"
+      }
+    ],
+    "knowledge-economics-001": [
+      {
+        "id": "8edaee11-f06e-4f96-94c8-2642d2e616f9",
+        "label": "P3",
+        "start": 36,
+        "end": 52,
+        "color": "question",
+        "createdAt": "2026-12-10T15:38:37+08:00",
+        "updatedAt": "2026-12-10T15:38:37+08:00"
+      }
+    ],
+    "knowledge-economics-002": [
+      {
+        "id": "2d4595de-8f53-4ae1-b693-90784a61716f",
+        "label": "P2",
+        "start": 0,
+        "end": 113,
+        "color": "difficult",
+        "createdAt": "2026-12-10T16:12:01+08:00",
+        "updatedAt": "2026-12-10T16:12:01+08:00"
+      }
+    ],
+    "knowledge-economics-003": [
+      {
+        "id": "3ac05fc3-0109-479d-b079-01be7b32fe6c",
+        "label": "P1",
+        "start": 105,
+        "end": 117,
+        "color": "difficult",
+        "createdAt": "2026-12-10T16:32:58+08:00",
+        "updatedAt": "2026-12-10T16:32:58+08:00"
+      },
+      {
+        "id": "180a3f3a-d790-4736-9140-972377a5253f",
+        "label": "P1",
+        "start": 175,
+        "end": 184,
+        "color": "question",
+        "createdAt": "2026-12-10T16:33:28+08:00",
+        "updatedAt": "2026-12-10T16:33:28+08:00"
+      },
+      {
+        "id": "4970f6ed-237e-487b-8613-4f6e5e2c102c",
+        "label": "P1",
+        "start": 210,
+        "end": 293,
+        "color": "question",
+        "createdAt": "2026-12-10T16:34:20+08:00",
+        "updatedAt": "2026-12-10T16:34:20+08:00"
+      }
+    ],
+    "knowledge-game-psychology-007": [
+      {
+        "id": "a1a3f2f7-a532-4933-a7e8-b39f5a46f3f8",
+        "label": "P6",
+        "start": 448,
+        "end": 454,
+        "color": "question",
+        "createdAt": "2026-12-16T13:35:18+08:00",
+        "updatedAt": "2026-12-16T13:35:18+08:00"
+      }
+    ],
+    "knowledge-game-psychology-008": [
+      {
+        "id": "2b80afdf-92bd-475d-b92b-ed19cbfb02fc",
+        "label": "P1",
+        "start": 179,
+        "end": 191,
+        "color": "difficult",
+        "createdAt": "2026-12-16T14:12:49+08:00",
+        "updatedAt": "2026-12-16T14:12:49+08:00"
+      },
+      {
+        "id": "0ed216b9-a43d-4471-88f3-8c7e65a4db83",
+        "label": "P1",
+        "start": 86,
+        "end": 111,
+        "color": "question",
+        "createdAt": "2026-12-16T14:12:53+08:00",
+        "updatedAt": "2026-12-16T14:12:53+08:00"
+      },
+      {
+        "id": "84e701fe-0210-497d-87d0-8d5daee8f368",
+        "label": "P1",
+        "start": 222,
+        "end": 233,
+        "color": "question",
+        "createdAt": "2026-12-16T14:13:25+08:00",
+        "updatedAt": "2026-12-16T14:13:25+08:00"
+      },
+      {
+        "id": "9e82d0b0-5696-4e3e-b919-e0a977dfce1f",
+        "label": "P1",
+        "start": 447,
+        "end": 466,
+        "color": "question",
+        "createdAt": "2026-12-16T14:15:03+08:00",
+        "updatedAt": "2026-12-16T14:15:03+08:00"
+      },
+      {
+        "id": "e70dbf51-fbba-4814-a3c4-6d355865d7e1",
+        "label": "P1",
+        "start": 606,
+        "end": 636,
+        "color": "difficult",
+        "createdAt": "2026-12-16T14:16:00+08:00",
+        "updatedAt": "2026-12-16T14:16:00+08:00"
+      },
+      {
+        "id": "a87e0370-8dae-4bac-964a-8da0c1345496",
+        "label": "P1",
+        "start": 827,
+        "end": 847,
+        "color": "question",
+        "createdAt": "2026-12-16T14:16:54+08:00",
+        "updatedAt": "2026-12-16T14:16:54+08:00"
+      },
+      {
+        "id": "55b865e1-2fa3-4df0-ba47-90e8f44d6022",
+        "label": "P1",
+        "start": 670,
+        "end": 680,
+        "color": "question",
+        "createdAt": "2026-12-16T14:17:06+08:00",
+        "updatedAt": "2026-12-16T14:17:06+08:00"
+      },
+      {
+        "id": "4f84c46b-bbdf-4192-90f6-fe0ea2c7f5dd",
+        "label": "P2",
+        "start": 91,
+        "end": 118,
+        "color": "question",
+        "createdAt": "2026-12-16T14:17:58+08:00",
+        "updatedAt": "2026-12-16T14:17:58+08:00"
+      },
+      {
+        "id": "4e7cbf87-c2c8-43e6-9496-ef2caeb1851f",
+        "label": "P3",
+        "start": 251,
+        "end": 366,
+        "color": "difficult",
+        "createdAt": "2026-12-16T14:34:59+08:00",
+        "updatedAt": "2026-12-16T14:34:59+08:00"
+      },
+      {
+        "id": "0a7ca680-632a-4728-a614-1b6539c2c0c0",
+        "label": "P3",
+        "start": 493,
+        "end": 506,
+        "color": "question",
+        "createdAt": "2026-12-16T14:37:07+08:00",
+        "updatedAt": "2026-12-16T14:37:07+08:00"
+      },
+      {
+        "id": "3f2e7d09-4a0b-4333-b21f-298691d7179c",
+        "label": "P3",
+        "start": 706,
+        "end": 714,
+        "color": "difficult",
+        "createdAt": "2026-12-16T14:38:17+08:00",
+        "updatedAt": "2026-12-16T14:38:17+08:00"
+      },
+      {
+        "id": "18e6faaa-3596-40d2-ac6e-41cce15a99bf",
+        "label": "P4",
+        "start": 95,
+        "end": 136,
+        "color": "difficult",
+        "createdAt": "2026-12-16T14:40:36+08:00",
+        "updatedAt": "2026-12-16T14:40:36+08:00"
+      },
+      {
+        "id": "c0a03a74-f863-41b8-b868-6a52cac98692",
+        "label": "P4",
+        "start": 558,
+        "end": 577,
+        "color": "question",
+        "createdAt": "2026-12-16T14:42:58+08:00",
+        "updatedAt": "2026-12-16T14:42:58+08:00"
+      },
+      {
+        "id": "a6cec2a3-4be8-4cf4-888e-6015d79287c0",
+        "label": "P5",
+        "start": 35,
+        "end": 48,
+        "color": "question",
+        "createdAt": "2026-12-16T14:45:20+08:00",
+        "updatedAt": "2026-12-16T14:45:20+08:00"
+      },
+      {
+        "id": "976d8249-a4df-48ac-9a69-25834ca05157",
+        "label": "P5",
+        "start": 0,
+        "end": 115,
+        "color": "difficult",
+        "createdAt": "2026-12-16T14:45:42+08:00",
+        "updatedAt": "2026-12-16T14:45:42+08:00"
+      },
+      {
+        "id": "d243061c-6c52-4f8b-9921-50ea9d0d1fd0",
+        "label": "P5",
+        "start": 371,
+        "end": 380,
+        "color": "question",
+        "createdAt": "2026-12-16T14:46:40+08:00",
+        "updatedAt": "2026-12-16T14:46:40+08:00"
+      },
+      {
+        "id": "45672d6a-17ae-4227-b263-8947174a17e0",
+        "label": "P6",
+        "start": 57,
+        "end": 66,
+        "color": "question",
+        "createdAt": "2026-12-16T14:48:32+08:00",
+        "updatedAt": "2026-12-16T14:48:32+08:00"
+      },
+      {
+        "id": "a82a3946-a132-487b-83f7-cbc930990db2",
+        "label": "P6",
+        "start": 274,
+        "end": 299,
+        "color": "difficult",
+        "createdAt": "2026-12-16T14:49:42+08:00",
+        "updatedAt": "2026-12-16T14:49:42+08:00"
+      }
+    ],
+    "knowledge-economics-007": [
+      {
+        "id": "5e3e540b-d49f-4868-8b65-4e31c30edf15",
+        "label": "P2",
+        "start": 497,
+        "end": 506,
+        "color": "question",
+        "createdAt": "2026-12-16T16:23:55+08:00",
+        "updatedAt": "2026-12-16T16:23:55+08:00"
+      },
+      {
+        "id": "99290c02-9fef-4e09-992b-defb30375e6f",
+        "label": "P4",
+        "start": 200,
+        "end": 210,
+        "color": "important",
+        "createdAt": "2026-12-16T18:09:46+08:00",
+        "updatedAt": "2026-12-16T18:09:55+08:00"
+      },
+      {
+        "id": "51aaa61a-2eb2-4a42-83cb-965ff719767f",
+        "label": "P6",
+        "start": 169,
+        "end": 222,
+        "color": "question",
+        "createdAt": "2026-12-16T18:33:24+08:00",
+        "updatedAt": "2026-12-16T18:33:24+08:00"
+      }
+    ]
+  }
+}

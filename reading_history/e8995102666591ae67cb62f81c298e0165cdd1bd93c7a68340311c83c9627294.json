@@ -1,0 +1,1727 @@
+{
+  "id": "knowledge-ai-005",
+  "title": "AI, Machine Learning, and Deep Learning: Who Does the Work?",
+  "level": "人工智能 · 第 05 课",
+  "subtitle": "日常 AI 与问题定义 · 规则式 AI、机器学习与深度学习的分工演进",
+  "knowledgeCourse": "ai",
+  "exam": {
+    "type": "other"
+  },
+  "authorship": {
+    "assistant": "Antigravity"
+  },
+  "source": {
+    "kind": "original",
+    "materialLabel": "人工智能导论 · 规则式 AI、机器学习与深度学习的人机分工演进",
+    "passageLabel": "第 05 课 · 人工智能、机器学习和深度学习有什么关系？",
+    "publisher": "参考 Google Machine Learning Crash Course、Dive into Deep Learning (d2l.ai)、Goodfellow et al. Deep Learning (2016)、Mitchell (1997) 及 ACM/IEEE-CS/AAAI CS2023 AI Core",
+    "library": [
+      {
+        "url": "https://developers.google.com/machine-learning/crash-course",
+        "label": "Google Machine Learning Crash Course"
+      },
+      {
+        "url": "https://d2l.ai/",
+        "label": "Zhang, Lipton, Li & Smola · Dive into Deep Learning (d2l.ai)"
+      },
+      {
+        "url": "https://www.deeplearningbook.org/",
+        "label": "Goodfellow, Bengio & Courville (2016) · Deep Learning (MIT Press)"
+      },
+      {
+        "url": "https://csed.acm.org/ai-cs-core/",
+        "label": "ACM / IEEE-CS / AAAI · CS2023 AI Core"
+      }
+    ],
+    "setNumberNote": "本课跳出“三个同心圆”的表层口号，以手写邮编数字识别、IBM 深蓝、AlexNet 与结构化表格预测等真实工程案例为线索，拆解规则式 AI、传统机器学习与深度学习在“谁写规则、谁提特征、谁学表示”上的人机分工转移及各自适用边界。"
+  },
+  "paragraphs": [
+    {
+      "label": "P1",
+      "sentences": [
+        {
+          "sid": "p1s1",
+          "html": "Whenever people explain artificial intelligence, they almost always draw three nested circles: AI on the outside, machine learning inside it, and deep learning at the center."
+        },
+        {
+          "sid": "p1s2",
+          "html": "That diagram is accurate, yet it leaves out the most practical part of the story."
+        },
+        {
+          "sid": "p1s3",
+          "html": "The real difference between the three layers is not just age or hype, but how they divide labor between human engineers and computers."
+        },
+        {
+          "sid": "p1s4",
+          "html": "To see that shift clearly, follow one classic task across all three approaches: teaching a machine to read messy handwritten zip codes on envelopes."
+        }
+      ]
+    },
+    {
+      "label": "P2",
+      "sentences": [
+        {
+          "sid": "p2s1",
+          "html": "Artificial intelligence is the broadest umbrella, covering any computer system that performs tasks we associate with intelligent behavior, even if it never learns from data."
+        },
+        {
+          "sid": "p2s2",
+          "html": "For decades, engineers built AI mainly by hand-crafting explicit rules and fast search strategies."
+        },
+        {
+          "sid": "p2s3",
+          "html": "In 1997, IBM's Deep Blue defeated world chess champion Garry Kasparov not by learning from games on its own, but by combining high-speed tree search with human-written chess evaluation rules."
+        },
+        {
+          "sid": "p2s4",
+          "html": "Explicit rules shine whenever a problem has exact boundaries, such as checking tax brackets or verifying scholarship eligibility."
+        },
+        {
+          "sid": "p2s5",
+          "html": "Yet try writing an \"if-then\" rule for every tilted, smudged, or looping handwritten \"7\", and the rulebook collapses under endless exceptions."
+        }
+      ]
+    },
+    {
+      "label": "P3",
+      "sentences": [
+        {
+          "sid": "p3s1",
+          "html": "Machine learning takes a different path: instead of hard-coding every decision rule, engineers let an algorithm improve its performance through experience with labeled examples, as Tom Mitchell famously framed it in 1997."
+        },
+        {
+          "sid": "p3s2",
+          "html": "In classical machine learning, however, humans still carry a heavy share of the design work."
+        },
+        {
+          "sid": "p3s3",
+          "html": "Engineers first decide which measurable clues—called features—the model should look at, such as the number of closed loops, stroke angles, or pixel density in each corner of a digit."
+        },
+        {
+          "sid": "p3s4",
+          "html": "Algorithms like logistic regression, decision trees, or support vector machines then learn how to weight those features to separate a \"7\" from a \"1\"."
+        },
+        {
+          "sid": "p3s5",
+          "html": "This approach handles messy variation far better than rigid rules, yet its accuracy is still capped by how cleverly humans design those features."
+        }
+      ]
+    },
+    {
+      "label": "P4",
+      "sentences": [
+        {
+          "sid": "p4s1",
+          "html": "Deep learning removes that manual feature bottleneck by stacking many layers of simple mathematical units into a deep neural network."
+        },
+        {
+          "sid": "p4s2",
+          "html": "Rather than waiting for engineers to define loops or stroke angles, the network takes raw pixel values directly and learns its own hierarchy of representations."
+        },
+        {
+          "sid": "p4s3",
+          "html": "Early layers pick up tiny local patterns like dark edges, middle layers combine edges into curves and corners, and deeper layers assemble whole digits or faces."
+        },
+        {
+          "sid": "p4s4",
+          "html": "In 2012, Alex Krizhevsky, Ilya Sutskever, and Geoffrey Hinton showcased this power when their deep convolutional network, AlexNet, slashed error rates on the ImageNet visual recognition benchmark."
+        },
+        {
+          "sid": "p4s5",
+          "html": "As Goodfellow, Bengio, and Courville emphasize in Deep Learning, the defining leap is representation learning: letting data shape both the clues and the final decision."
+        }
+      ]
+    },
+    {
+      "label": "P5",
+      "sentences": [
+        {
+          "sid": "p5s1",
+          "html": "Because deep learning sits at the center of the diagram, beginners often assume it automatically beats older methods on every task."
+        },
+        {
+          "sid": "p5s2",
+          "html": "In practice, deep networks excel on unstructured data—such as images, audio, and natural language—where massive datasets and specialized GPUs are available."
+        },
+        {
+          "sid": "p5s3",
+          "html": "On small or medium-sized tabular datasets, such as predicting loan defaults or house prices from twenty clean spreadsheet columns, classical tree-based methods like gradient-boosted trees frequently match or outperform deep networks at a fraction of the computing cost."
+        },
+        {
+          "sid": "p5s4",
+          "html": "Meanwhile, strict legal checks, medical dosage limits, and financial compliance gates still rely on explicit rules because organizations need guaranteed, auditable behavior."
+        }
+      ]
+    },
+    {
+      "label": "P6",
+      "sentences": [
+        {
+          "sid": "p6s1",
+          "html": "Seen this way, AI, machine learning, and deep learning are not a ladder of buzzwords where newer always replaces older."
+        },
+        {
+          "sid": "p6s2",
+          "html": "They represent a spectrum of automation—from humans writing exact rules, to humans designing features, to machines learning layered representations directly from raw data."
+        },
+        {
+          "sid": "p6s3",
+          "html": "When you face a real engineering problem, two practical questions quickly point to the right layer: are the rules already exact, and are the inputs clean tables or raw sensory signals?"
+        },
+        {
+          "sid": "p6s4",
+          "html": "Matching the tool to who can best do the work is what separates sound AI engineering from empty hype."
+        }
+      ]
+    }
+  ],
+  "questions": [],
+  "sentenceAnalysis": {
+    "p1s1": {
+      "translation": "每当人们解释人工智能时，几乎总会画出三个嵌套的圆：最外层是人工智能，里面是机器学习，最中心是深度学习。",
+      "plainExplain": "说白了：几乎所有 AI 科普开场都会画那张“大圆套中圆、中圆套小圆”的图。作者一上来先摆出大家最熟悉的这张图，就是为了下一句指出它漏掉了什么关键信息。",
+      "readingSteps": [
+        {
+          "role": "时间状语从句",
+          "en": "Whenever people explain artificial intelligence,",
+          "zh": "每当人们解释人工智能时，"
+        },
+        {
+          "role": "主句主干",
+          "en": "they almost always draw three nested circles:",
+          "zh": "他们几乎总会画出三个嵌套的圆："
+        },
+        {
+          "role": "冒号同位语列举",
+          "en": "AI on the outside, machine learning inside it, and deep learning at the center.",
+          "zh": "最外层是人工智能，里面是机器学习，最中心是深度学习。"
+        }
+      ],
+      "vocab": [
+        {
+          "word": "nested",
+          "pos": "adj.",
+          "zh": "嵌套的；层层相套的",
+          "note": "源自 nest（鸟巢），像俄罗斯套娃一样一层包着一层，计算机领域也常说 nested loops（嵌套循环）"
+        }
+      ],
+      "phrases": [
+        {
+          "en": "artificial intelligence",
+          "zh": "人工智能",
+          "note": "AI 的全称，作 explain 的宾语"
+        },
+        {
+          "en": "on the outside",
+          "zh": "在最外层",
+          "note": "与后面的 inside it、at the center 形成空间层级的三段并列"
+        },
+        {
+          "en": "at the center",
+          "zh": "在最中心",
+          "note": "指同心圆最核心的位置，对应深度学习"
+        }
+      ],
+      "grammar": [
+        {
+          "label": "冒号后的无动词并列结构（省略 is）",
+          "tag": "省略陷阱",
+          "focus": "AI on the outside, machine learning inside it, and deep learning at the center",
+          "body": "冒号后用三个“名词 + 介词短语”并列解释 three nested circles，每一项都省略了系动词 is，形成极简的画面感；同时注意 inside it 中的 it 指代前面最外层的 AI 圆圈，而不是整张图。"
+        }
+      ]
+    },
+    "p1s2": {
+      "translation": "这张图没错，但它漏掉了这件事里最实用的一部分。",
+      "plainExplain": "说白了：这三个圈的包含关系本身是对的，但光看包含关系没法帮你在干活时做选择。这句用 yet 完成转折，正式把文章从“科普套话”拉向真正的干货。",
+      "readingSteps": [
+        {
+          "role": "前半句（让步肯定）",
+          "en": "That diagram is accurate,",
+          "zh": "那张图是准确的，"
+        },
+        {
+          "role": "转折并列句",
+          "en": "yet it leaves out the most practical part of the story.",
+          "zh": "但它漏掉了这个故事里最实用的部分。"
+        }
+      ],
+      "vocab": [
+        {
+          "word": "accurate",
+          "pos": "adj.",
+          "zh": "准确的；无误的",
+          "note": "表示“事实本身没错”，但常与 yet/but 连用引出“虽然没错但不够完整”"
+        },
+        {
+          "word": "practical",
+          "pos": "adj.",
+          "zh": "实用的；面向工程落地的",
+          "note": "与纯概念分类相对，强调在真实工作里能指导决策"
+        }
+      ],
+      "phrases": [
+        {
+          "en": "leave out",
+          "zh": "遗漏；省去没讲",
+          "note": "高频动词短语，此处主语是 it（指代 That diagram），意为“这张图没把关键信息画出来”"
+        }
+      ],
+      "grammar": [
+        {
+          "label": "并列连词 yet 引导转折分句",
+          "tag": "逻辑衔接",
+          "focus": "yet it leaves out the most practical part of the story",
+          "body": "yet 在句中作并列连词而非副词，语气比 but 略带“然而却”的对照感；主语 it 严格回指前半句的 That diagram，与前句的 accurate 构成“先承认对、再指出缺”的典型论证转折。"
+        }
+      ]
+    },
+    "p1s3": {
+      "translation": "这三层之间真正的区别，不只是出现早晚或炒作热度，而是它们如何在人类工程师与计算机之间分配工作。",
+      "plainExplain": "说白了：别把 AI、机器学习、深度学习当成“老一代、中生代、最新潮”的辈分排行，真正的核心区别是“哪些脏活累活由人来干，哪些交给机器自己算”。这句就是全文的总纲。",
+      "readingSteps": [
+        {
+          "role": "主语（含介词后置定语）",
+          "en": "The real difference between the three layers",
+          "zh": "这三层之间真正的区别"
+        },
+        {
+          "role": "系表结构（否定前半）",
+          "en": "is not just age or hype,",
+          "zh": "不只是年代早晚或概念炒作，"
+        },
+        {
+          "role": "表语从句（肯定核心）",
+          "en": "but how they divide labor between human engineers and computers.",
+          "zh": "而是它们如何在人类工程师和计算机之间分工。"
+        }
+      ],
+      "vocab": [
+        {
+          "word": "hype",
+          "pos": "n.",
+          "zh": "过度宣传；炒作热度",
+          "note": "科技新闻高频词，常指商业营销里被吹得很热的概念"
+        }
+      ],
+      "phrases": [
+        {
+          "en": "not just ... but ...",
+          "zh": "不只是……而且是/而是……",
+          "note": "把读者注意力从表面印象（age or hype）引向本质机制（how they divide labor）"
+        },
+        {
+          "en": "divide labor",
+          "zh": "分工；分配工作",
+          "note": "对应经济学里的 division of labor，这里指人与机器各承担哪几步设计工作"
+        }
+      ],
+      "grammar": [
+        {
+          "label": "not just A, but B 连接名词与 how 表语从句",
+          "tag": "重点复现",
+          "focus": "is not just age or hype, but how they divide labor between human engineers and computers",
+          "body": "系动词 is 后用 not just ... but ... 并列两个表语：前一项是普通名词短语 age or hype，后一项是 how 引导的表语从句；从句内使用陈述语序（they divide），其中 they 回指 the three layers。"
+        }
+      ]
+    },
+    "p1s4": {
+      "translation": "为了看清这种转移，我们沿着一个经典任务依次看这三种方法：教机器识别信封上潦草的手写邮编。",
+      "plainExplain": "说白了：光讲抽象概念太干巴，所以下面三段会用同一个具体例子——“识别信封上手写的邮编数字”——一路跑完三种技术，让你一眼看出人机分工是怎么一步步转移的。",
+      "readingSteps": [
+        {
+          "role": "目的状语",
+          "en": "To see that shift clearly,",
+          "zh": "为了看清那种分工转移，"
+        },
+        {
+          "role": "祈使句主干",
+          "en": "follow one classic task across all three approaches:",
+          "zh": "请沿着一个经典任务依次观察这三种方法："
+        },
+        {
+          "role": "冒号同位语（动名词短语）",
+          "en": "teaching a machine to read messy handwritten zip codes on envelopes.",
+          "zh": "教机器辨认信封上潦草的手写邮编。"
+        }
+      ],
+      "vocab": [
+        {
+          "word": "shift",
+          "pos": "n.",
+          "zh": "转移；转变",
+          "note": "指工作重心从人向机器的逐步转移"
+        },
+        {
+          "word": "messy",
+          "pos": "adj.",
+          "zh": "潦草的；杂乱不规整的",
+          "note": "形象说明真实手写体千奇百怪、很难用死规矩穷举"
+        }
+      ],
+      "phrases": [
+        {
+          "en": "zip codes",
+          "zh": "邮政编码",
+          "note": "美式英语常用词；手写邮编识别（如美国邮政 MNIST 前身数据集）正是机器学习史上的经典标杆任务"
+        },
+        {
+          "en": "teach ... to do",
+          "zh": "教……去做某事",
+          "note": "动名词 teaching 引导整个冒号后的任务说明，作 one classic task 的同位语"
+        }
+      ],
+      "grammar": [
+        {
+          "label": "不定式作目的状语 + 祈使句 + 动名词同位语",
+          "tag": "句式结构",
+          "focus": "To see that shift clearly, follow one classic task across all three approaches: teaching a machine to read",
+          "body": "句首 To see... 是目的状语，主句采用省略主语 you 的祈使句 follow... 直接邀请读者跟读；冒号后的动名词短语 teaching a machine to read... 充当 one classic task 的同位语，具体交代这个经典任务是什么。"
+        }
+      ]
+    },
+    "p2s1": {
+      "translation": "人工智能是最宽泛的总称，涵盖任何能完成我们与智能行为相关联任务的计算机系统，即便它从不向数据学习。",
+      "plainExplain": "说白了：只要程序干的事看起来“像人在动脑子”，哪怕它里面全是一行行写死的规则、压根不会自己学习，也依然属于人工智能。这句先破除“AI 一定等于会学习”的常见误解。",
+      "readingSteps": [
+        {
+          "role": "主句主干",
+          "en": "Artificial intelligence is the broadest umbrella,",
+          "zh": "人工智能是最宽泛的总称，"
+        },
+        {
+          "role": "现在分词作补充说明",
+          "en": "covering any computer system",
+          "zh": "涵盖任何一种计算机系统，"
+        },
+        {
+          "role": "定语从句（含嵌套省略定语从句）",
+          "en": "that performs tasks we associate with intelligent behavior,",
+          "zh": "只要它能完成我们与智能行为联系在一起的任务，"
+        },
+        {
+          "role": "让步状语从句",
+          "en": "even if it never learns from data.",
+          "zh": "哪怕它从来不从数据中学习。"
+        }
+      ],
+      "vocab": [
+        {
+          "word": "umbrella",
+          "pos": "n.",
+          "zh": "总称；大类（喻指“大伞”）",
+          "note": "英语学术写作常用 umbrella term / broadest umbrella 比喻“能罩住很多子领域的总概念”"
+        }
+      ],
+      "phrases": [
+        {
+          "en": "associate ... with ...",
+          "zh": "把……与……联系在一起",
+          "note": "此处 tasks 被提到前面作先行词，原语序为 we associate tasks with intelligent behavior"
+        },
+        {
+          "en": "even if",
+          "zh": "即便；哪怕",
+          "note": "引导让步状语从句，专门划清“AI 不必依赖数据学习”的边界"
+        },
+        {
+          "en": "learn from data",
+          "zh": "从数据中学习",
+          "note": "机器学习的核心动作，此处用 never 否定它来界定最外层 AI 的宽泛范围"
+        }
+      ],
+      "grammar": [
+        {
+          "label": "双层嵌套定语从句（内层省略 that/which）",
+          "tag": "省略陷阱",
+          "focus": "any computer system that performs tasks we associate with intelligent behavior",
+          "body": "外层 that performs tasks 修饰 any computer system；紧接着 tasks 后省略了作 associate 宾语的关系代词 that/which，完整为 tasks (that) we associate with intelligent behavior。读到这里要立刻把 tasks 补回 associate 后面，才不会看串。"
+        }
+      ]
+    },
+    "p2s2": {
+      "translation": "几十年来，工程师打造人工智能主要靠手工编写明确规则和高速搜索策略。",
+      "plainExplain": "说白了：在早期 AI 里，聪明劲儿全来自工程师的脑袋——人把规则一条条写成代码，机器主要负责以极快的速度去查表、推演和搜索。这句承接上句，交代规则式 AI 是怎么造出来的。",
+      "readingSteps": [
+        {
+          "role": "时间状语",
+          "en": "For decades,",
+          "zh": "几十年来，"
+        },
+        {
+          "role": "主句主干",
+          "en": "engineers built AI",
+          "zh": "工程师构建人工智能"
+        },
+        {
+          "role": "方式状语（by + 动名词）",
+          "en": "mainly by hand-crafting explicit rules and fast search strategies.",
+          "zh": "主要通过手工编写明确规则和高速搜索策略。"
+        }
+      ],
+      "vocab": [
+        {
+          "word": "hand-crafting",
+          "pos": "v.",
+          "zh": "手工精心编写；人工打造",
+          "note": "带连字符的复合动词，强调全靠人力逐条雕琢，而非机器自动生成"
+        },
+        {
+          "word": "explicit",
+          "pos": "adj.",
+          "zh": "明确的；显式写死的",
+          "note": "与 implicit（隐含的、黑盒学出来的）相对，指每一条判断条件都清清楚楚写在代码里"
+        }
+      ],
+      "phrases": [
+        {
+          "en": "for decades",
+          "zh": "几十年来",
+          "note": "点明符号主义/规则式 AI 曾长期主导人工智能发展史"
+        },
+        {
+          "en": "search strategies",
+          "zh": "搜索策略",
+          "note": "经典 AI 核心方法，指在庞大状态树中快速寻找最优解的算法"
+        }
+      ],
+      "grammar": [
+        {
+          "label": "介词 by + 动名词短语作方式状语",
+          "tag": "句式结构",
+          "focus": "mainly by hand-crafting explicit rules and fast search strategies",
+          "body": "副词 mainly 修饰整个 by 介词短语；动名词 hand-crafting 同时管辖由 and 连接的两个宾语 explicit rules 与 fast search strategies，说明“规则”和“搜索”都是由工程师人工设计出来的。"
+        }
+      ]
+    },
+    "p2s3": {
+      "translation": "1997 年，IBM 的“深蓝”击败国际象棋世界冠军加里·卡斯帕罗夫，靠的不是自己从棋局中学习，而是把高速博弈树搜索与人类编写的棋局评估规则结合起来。",
+      "plainExplain": "说白了：很多人以为战胜棋王的“深蓝”是自己学会下棋的，其实它背后是国际象棋大师和工程师一起写好的打分规则，再加上计算机每秒算几亿步棋的暴力搜索。这是规则式 AI 最著名的实证案例。",
+      "readingSteps": [
+        {
+          "role": "时间状语与主句主干",
+          "en": "In 1997, IBM's Deep Blue defeated world chess champion Garry Kasparov",
+          "zh": "1997 年，IBM 的“深蓝”击败了国际象棋世界冠军加里·卡斯帕罗夫，"
+        },
+        {
+          "role": "否定方式状语",
+          "en": "not by learning from games on its own,",
+          "zh": "靠的不是自己从对局中学习，"
+        },
+        {
+          "role": "肯定方式状语",
+          "en": "but by combining high-speed tree search with human-written chess evaluation rules.",
+          "zh": "而是将高速树搜索与人类编写的棋局评估规则结合起来。"
+        }
+      ],
+      "vocab": [
+        {
+          "word": "evaluation",
+          "pos": "n.",
+          "zh": "评估；打分",
+          "note": "在棋类 AI 中，evaluation rules 指用来衡量当前棋盘局势优劣的评分函数"
+        }
+      ],
+      "phrases": [
+        {
+          "en": "on its own",
+          "zh": "靠自己；独立地",
+          "note": "修饰 learning from games，强调深蓝并不是自主学习成长的"
+        },
+        {
+          "en": "combine A with B",
+          "zh": "把 A 与 B 结合起来",
+          "note": "结构清晰：A 为 high-speed tree search，B 为 human-written chess evaluation rules"
+        },
+        {
+          "en": "tree search",
+          "zh": "树搜索（博弈树搜索）",
+          "note": "AI 经典术语，指把每一步走法及对手的可能回应展开成树状分支来推演"
+        }
+      ],
+      "grammar": [
+        {
+          "label": "not by doing A, but by doing B 方式对照结构",
+          "tag": "重点复现",
+          "focus": "not by learning from games on its own, but by combining high-speed tree search with human-written chess evaluation rules",
+          "body": "整句主干在 Kasparov 处已完整，后面用 not by ... but by ... 两个平行的介词短语说明“深蓝是怎么赢的”，既纠正了大众直觉（不是自学），又把功劳精确拆成“机器快搜 + 人类写规则”两半。"
+        }
+      ]
+    },
+    "p2s4": {
+      "translation": "只要问题的边界清清楚楚，例如核对个人所得税税档或审核奖学金资格，明确规则就会大放异彩。",
+      "plainExplain": "说白了：规则式 AI 一点也不落伍——遇到“年收入超过多少交多少税”“绩点够不够 3.8”这种黑白分明的硬条件，写死规则又快又准、绝不会胡猜。这句交代它的主场优势。",
+      "readingSteps": [
+        {
+          "role": "主句主干",
+          "en": "Explicit rules shine",
+          "zh": "明确规则大放异彩，"
+        },
+        {
+          "role": "条件/时间状语从句",
+          "en": "whenever a problem has exact boundaries,",
+          "zh": "每当一个问题拥有清晰精确的边界时，"
+        },
+        {
+          "role": "举例说明（such as + 动名词）",
+          "en": "such as checking tax brackets or verifying scholarship eligibility.",
+          "zh": "例如核对税率档次或审核奖学金资格。"
+        }
+      ],
+      "vocab": [
+        {
+          "word": "shine",
+          "pos": "v.",
+          "zh": "大放异彩；表现出色",
+          "note": "熟词生义/比喻用法，科技写作里常用来表示某种方法在特定场景下极其好用"
+        },
+        {
+          "word": "eligibility",
+          "pos": "n.",
+          "zh": "资格；符合条件",
+          "note": "形容词为 eligible（有资格的），常见于政策、考试、奖学金审核语境"
+        }
+      ],
+      "phrases": [
+        {
+          "en": "tax brackets",
+          "zh": "税率档次；税阶",
+          "note": "不同收入区间对应不同税率的硬性分段标准"
+        },
+        {
+          "en": "such as",
+          "zh": "例如",
+          "note": "介词性质，后接两个并列动名词短语 checking ... 和 verifying ..."
+        }
+      ],
+      "grammar": [
+        {
+          "label": "whenever 引导泛指条件从句 + such as 并列动名词",
+          "tag": "限定词避坑",
+          "focus": "whenever a problem has exact boundaries, such as checking tax brackets or verifying scholarship eligibility",
+          "body": "whenever 在此相当于“凡是……的情况下”，精确划出规则式 AI 好用的前提（exact boundaries）；such as 后不能直接跟完整句子，因此用 checking 和 verifying 两个动名词短语举例。"
+        }
+      ]
+    },
+    "p2s5": {
+      "translation": "但只要试着给每一个写歪了、蹭花了或者带回钩的手写“7”都写一条“如果……那么……”规则，整本规则手册就会在无穷无尽的例外面前彻底崩塌。",
+      "plainExplain": "说白了：回到开头那个手写邮编任务——有人把“7”写得歪斜、有人中间加一横、有人墨水蹭花，你刚写完一百条规则，马上又冒出第一百零一种写法，靠人工硬写根本穷举不完。这句自然引出下一段的机器学习。",
+      "readingSteps": [
+        {
+          "role": "转折祈使分句（表假设条件）",
+          "en": "Yet try writing an \"if-then\" rule",
+          "zh": "但你只要试着写一条“如果……那么……”规则"
+        },
+        {
+          "role": "介词短语（含三重并列定语）",
+          "en": "for every tilted, smudged, or looping handwritten \"7\",",
+          "zh": "来覆盖每一个倾斜、蹭脏或带回环的手写“7”，"
+        },
+        {
+          "role": "结果并列句",
+          "en": "and the rulebook collapses under endless exceptions.",
+          "zh": "整本规则手册就会在无穷无尽的例外中崩溃。"
+        }
+      ],
+      "vocab": [
+        {
+          "word": "tilted",
+          "pos": "adj.",
+          "zh": "倾斜的；写歪的",
+          "note": "动词 tilt 表示“倾斜”，这里生动描绘手写字歪斜的状态"
+        },
+        {
+          "word": "smudged",
+          "pos": "adj.",
+          "zh": "蹭花的；模糊涂脏的",
+          "note": "指墨迹被手指蹭开、边缘糊掉的样子"
+        },
+        {
+          "word": "collapse",
+          "pos": "v.",
+          "zh": "崩塌；彻底失效",
+          "note": "比 fail 更有画面感，形容规则系统被无数补丁和例外压垮"
+        }
+      ],
+      "phrases": [
+        {
+          "en": "try doing",
+          "zh": "试着做某事（看看后果）",
+          "note": "区分 try doing（尝试体验/验证）与 try to do（努力争取做成）"
+        },
+        {
+          "en": "collapse under ...",
+          "zh": "在……的重压下崩溃",
+          "note": "under 引出导致系统失效的压倒性因素（endless exceptions）"
+        }
+      ],
+      "grammar": [
+        {
+          "label": "祈使句 + and + 陈述句（隐含 If 条件句）",
+          "tag": "重点复现",
+          "focus": "Yet try writing an \"if-then\" rule for every tilted, smudged, or looping handwritten \"7\", and the rulebook collapses",
+          "body": "“祈使句 + and + 结果句”是英语里非常地道的条件表达，等价于 If you try writing ..., the rulebook will collapse；用现在时 collapses 强调这是必然发生的技术困局，语气比普通 if 句更紧凑有力。"
+        }
+      ]
+    },
+    "p3s1": {
+      "translation": "机器学习走了另一条路：工程师不再把每一条决策规则写死，而是让算法通过接触带标签的样本来不断提升表现——正如汤姆·米切尔在 1997 年所作的经典概括。",
+      "plainExplain": "说白了：既然“7”的写法穷举不完，那就别手写规则了，直接拿几万张标好“这是 7、这是 1”的图片喂给算法，让它自己从例子里总结规律。这句正式引出机器学习的核心定义，并引用了教科书级经典出处。",
+      "readingSteps": [
+        {
+          "role": "主句引入",
+          "en": "Machine learning takes a different path:",
+          "zh": "机器学习采取了另一条路径："
+        },
+        {
+          "role": "替代状语（instead of）",
+          "en": "instead of hard-coding every decision rule,",
+          "zh": "工程师不再硬编码每一条决策规则，"
+        },
+        {
+          "role": "核心主干（使役结构）",
+          "en": "engineers let an algorithm improve its performance through experience with labeled examples,",
+          "zh": "而是让算法通过带标签样本的经验来提升表现，"
+        },
+        {
+          "role": "方式/出处状语从句",
+          "en": "as Tom Mitchell famously framed it in 1997.",
+          "zh": "正如汤姆·米切尔在 1997 年所作的著名表述。"
+        }
+      ],
+      "vocab": [
+        {
+          "word": "hard-coding",
+          "pos": "v.",
+          "zh": "硬编码；在代码里写死",
+          "note": "软件工程术语，指把逻辑或参数固定死在源码里，不能靠数据动态调整"
+        },
+        {
+          "word": "labeled",
+          "pos": "adj.",
+          "zh": "带标签的；已标注答案的",
+          "note": "在监督学习里指每条样本都配好了正确答案（比如这张图对应数字 7）"
+        },
+        {
+          "word": "framed",
+          "pos": "v.",
+          "zh": "表述；界定；搭建概念框架",
+          "note": "熟词生义，此处不是“装画框”或“陷害”，而是指学者对一个领域给出经典定义"
+        }
+      ],
+      "phrases": [
+        {
+          "en": "take a different path",
+          "zh": "另辟蹊径；走另一条路",
+          "note": "承上启下的自然过渡，把规则式 AI 与机器学习清楚分开"
+        },
+        {
+          "en": "instead of",
+          "zh": "而不是；不再……",
+          "note": "介词短语，后接动名词 hard-coding，点明被替代的旧做法"
+        },
+        {
+          "en": "labeled examples",
+          "zh": "带标签样本",
+          "note": "机器学习核心术语，即带有已知“标准答案”的训练数据"
+        }
+      ],
+      "grammar": [
+        {
+          "label": "as 引导非限制性方式/引证从句",
+          "tag": "指代",
+          "focus": "as Tom Mitchell famously framed it in 1997",
+          "body": "句末 as 引导非限制性从句表示“正如……所说”，其中的代词 it 并非指前面的某一个名词，而是指代整个“算法通过经验提升任务表现（T, P, E）”这一核心定义。"
+        }
+      ]
+    },
+    "p3s2": {
+      "translation": "然而，在传统机器学习里，人类仍然承担着相当大一部分的设计工作。",
+      "plainExplain": "说白了：别以为用了机器学习，工程师就能当甩手掌柜。这句用 however 轻轻一转，提醒你传统机器学习只是把“写最终规则”交给了机器，但前面还有一大块苦力活得靠人来干。",
+      "readingSteps": [
+        {
+          "role": "范围状语 + 转折插入语",
+          "en": "In classical machine learning, however,",
+          "zh": "然而，在传统机器学习中，"
+        },
+        {
+          "role": "主句主干",
+          "en": "humans still carry a heavy share of the design work.",
+          "zh": "人类仍然承担着很重一部分设计工作。"
+        }
+      ],
+      "vocab": [
+        {
+          "word": "classical",
+          "pos": "adj.",
+          "zh": "传统的；经典的",
+          "note": "在 AI 语境里，classical machine learning 特指深度学习兴起前、依赖人工特征工程的机器学习方法"
+        },
+        {
+          "word": "share",
+          "pos": "n.",
+          "zh": "份额；一部分",
+          "note": "carry a heavy share 意为“扛起很重的一份担子”"
+        }
+      ],
+      "phrases": [
+        {
+          "en": "a heavy share of",
+          "zh": "相当大一部分；很重的份额",
+          "note": "比 a lot of 更具象，呼应第一段提出的“人机分工（divide labor）”主线"
+        }
+      ],
+      "grammar": [
+        {
+          "label": "副词 however 插入语与 still 限定对比",
+          "tag": "限定词避坑",
+          "focus": "In classical machine learning, however, humans still carry a heavy share",
+          "body": "however 置于介词短语与主句之间作语义转折，不能像 but 一样直接连两个独立句子；副词 still 紧跟主语 humans，强调尽管告别了手写死规则，人工设计负担依然没有消失。"
+        }
+      ]
+    },
+    "p3s3": {
+      "translation": "工程师必须先决定模型应该看哪些可量化的线索——也就是所谓的“特征”——比如闭合圆环的数量、笔画角度，或者数字各个角落的像素密度。",
+      "plainExplain": "说白了：传统机器学习没法直接看懂一整张图片，工程师得先当“侦探队长”，人工把图片翻译成一组可测量的线索（特征）：有没有封口的圆圈？斜线大概多少度？左上角黑点多不多？这句把“特征工程”讲得清清楚楚。",
+      "readingSteps": [
+        {
+          "role": "主句主干",
+          "en": "Engineers first decide",
+          "zh": "工程师首先决定"
+        },
+        {
+          "role": "宾语从句（含破折号插入定义）",
+          "en": "which measurable clues—called features—the model should look at,",
+          "zh": "模型应该关注哪些可测量的线索——称为“特征”——"
+        },
+        {
+          "role": "举例说明（such as 三项并列）",
+          "en": "such as the number of closed loops, stroke angles, or pixel density in each corner of a digit.",
+          "zh": "例如闭合圆环的数量、笔画角度，或数字每个角落的像素密度。"
+        }
+      ],
+      "vocab": [
+        {
+          "word": "measurable",
+          "pos": "adj.",
+          "zh": "可量化的；可测量的",
+          "note": "特征必须能变成数字交给算法计算，不能是模糊的主观感觉"
+        },
+        {
+          "word": "features",
+          "pos": "n.",
+          "zh": "特征（输入变量）",
+          "note": "机器学习最核心术语之一，指从原始对象中抽取出来供模型判断的数值线索"
+        },
+        {
+          "word": "density",
+          "pos": "n.",
+          "zh": "密度",
+          "note": "pixel density 在手写识别里指某个小区域内深色墨迹像素所占的比例"
+        }
+      ],
+      "phrases": [
+        {
+          "en": "look at",
+          "zh": "关注；考察",
+          "note": "在宾语从句中，which measurable clues 是 look at 的前置宾语"
+        },
+        {
+          "en": "the number of",
+          "zh": "……的数量",
+          "note": "注意区分 the number of（……的数量，单数概念）与 a number of（许多）"
+        },
+        {
+          "en": "closed loops",
+          "zh": "闭合圆环",
+          "note": "比如数字 0、6、8、9 里都有闭合圆环，而 1 和 7 通常没有，是很典型的手写体特征"
+        }
+      ],
+      "grammar": [
+        {
+          "label": "which 宾语从句 + 破折号过去分词插入语",
+          "tag": "重点复现",
+          "focus": "which measurable clues—called features—the model should look at",
+          "body": "decide 后接 which 引导的宾语从句，从句采用陈述语序 the model should look at；两个破折号夹住的过去分词短语 called features 作 clues 的后置定语，顺手完成术语定义而不打断主句语流。"
+        }
+      ]
+    },
+    "p3s4": {
+      "translation": "随后，逻辑回归、决策树或支持向量机等算法再学习如何给这些特征分配权重，从而把“7”和“1”区分开来。",
+      "plainExplain": "说白了：人类把“圆环数、笔画角度、角落墨点”这些线索表做好之后，才轮到算法上场——算法的工作是从大量样本里算出“每条线索占几分权重”，最后把 7 和 1 稳稳分开。",
+      "readingSteps": [
+        {
+          "role": "主语（含举例定语）",
+          "en": "Algorithms like logistic regression, decision trees, or support vector machines",
+          "zh": "像逻辑回归、决策树或支持向量机这样的算法"
+        },
+        {
+          "role": "谓语与宾语（how to do）",
+          "en": "then learn how to weight those features",
+          "zh": "随后学习如何给这些特征分配权重，"
+        },
+        {
+          "role": "目的状语",
+          "en": "to separate a \"7\" from a \"1\".",
+          "zh": "以将“7”与“1”区分开来。"
+        }
+      ],
+      "vocab": [
+        {
+          "word": "weight",
+          "pos": "v.",
+          "zh": "赋予权重；加权",
+          "note": "熟词动词化！不是“称体重（weigh）”，而是机器学习里的“给不同特征分配重要程度系数”"
+        }
+      ],
+      "phrases": [
+        {
+          "en": "logistic regression",
+          "zh": "逻辑回归",
+          "note": "经典二分类线性模型，名字带“回归”但常用于分类任务"
+        },
+        {
+          "en": "decision trees",
+          "zh": "决策树",
+          "note": "通过层层条件分裂做预测的经典树模型"
+        },
+        {
+          "en": "support vector machines",
+          "zh": "支持向量机（SVM）",
+          "note": "通过寻找最大间隔分类边界来区分样本的经典算法"
+        },
+        {
+          "en": "separate A from B",
+          "zh": "将 A 与 B 区分开来",
+          "note": "分类任务最直观的日常动词搭配"
+        }
+      ],
+      "grammar": [
+        {
+          "label": "疑问词 + 不定式作宾语 + 不定式目的状语",
+          "tag": "句式结构",
+          "focus": "then learn how to weight those features to separate a \"7\" from a \"1\"",
+          "body": "learn 后接 how to weight those features（疑问词 + 不定式）充当宾语，相当于 how they should weight those features；句末 to separate... 是目的状语，交代“算权重”最终要达成的分类目标。"
+        }
+      ]
+    },
+    "p3s5": {
+      "translation": "这种方法处理杂乱变化的能力远胜死板规则，但它的准确率上限依然受制于人类设计这些特征有多高明。",
+      "plainExplain": "说白了：传统机器学习比手写规则强太多了，但天花板还是卡在人身上——如果工程师挑出来的特征不够好，再厉害的算法也变不出奇迹。这句正好铺垫出下一段深度学习要解决的痛点。",
+      "readingSteps": [
+        {
+          "role": "前半句（肯定优势）",
+          "en": "This approach handles messy variation far better than rigid rules,",
+          "zh": "这种方法处理杂乱变化比死板规则强得多，"
+        },
+        {
+          "role": "转折后半句（点出瓶颈）",
+          "en": "yet its accuracy is still capped by how cleverly humans design those features.",
+          "zh": "但它的准确率上限依然受限于人类把这些特征设计得多巧妙。"
+        }
+      ],
+      "vocab": [
+        {
+          "word": "variation",
+          "pos": "n.",
+          "zh": "变化；差异形态",
+          "note": "指不同人写同一个数字时千变万化的字形差异"
+        },
+        {
+          "word": "rigid",
+          "pos": "adj.",
+          "zh": "死板的；僵硬的",
+          "note": "精准对应上一段无法适应例外的“if-then”手工规则"
+        },
+        {
+          "word": "capped",
+          "pos": "v.",
+          "zh": "被封顶；受限于上限",
+          "note": "原意为“盖上帽子”，被动语态 is capped by 常译为“上限被……卡死”"
+        }
+      ],
+      "phrases": [
+        {
+          "en": "far better than",
+          "zh": "比……好得多",
+          "note": "far 用来加强比较级 better 的程度"
+        },
+        {
+          "en": "be capped by",
+          "zh": "上限受制于……",
+          "note": "非常地道的工程表达，强调性能存在难以突破的天花板"
+        }
+      ],
+      "grammar": [
+        {
+          "label": "介词 by 后接 how 引导的名词性宾语从句",
+          "tag": "重点复现",
+          "focus": "is still capped by how cleverly humans design those features",
+          "body": "被动结构 is capped by 后没有接普通名词，而是接了 how cleverly 引导的宾语从句；注意副词 cleverly 紧跟 how 提前修饰动词 design，且从句内部保持正常陈述语序 humans design。"
+        }
+      ]
+    },
+    "p4s1": {
+      "translation": "深度学习通过把许多层简单的数学单元堆叠成深度神经网络，打破了人工设计特征的瓶颈。",
+      "plainExplain": "说白了：既然人工想特征成了天花板，深度学习干脆把很多层简单的数学计算模块叠在一起，让网络自己去拆解原始输入，不再靠工程师手动熬夜挑线索。",
+      "readingSteps": [
+        {
+          "role": "主句主干",
+          "en": "Deep learning removes that manual feature bottleneck",
+          "zh": "深度学习消除了那个人工特征瓶颈，"
+        },
+        {
+          "role": "方式状语（by + 动名词）",
+          "en": "by stacking many layers of simple mathematical units into a deep neural network.",
+          "zh": "方法是将许多层简单的数学单元堆叠成一个深度神经网络。"
+        }
+      ],
+      "vocab": [
+        {
+          "word": "bottleneck",
+          "pos": "n.",
+          "zh": "瓶颈；卡住整体的短板",
+          "note": "用“瓶口最窄处”比喻整个系统被人工特征工程卡住的环节"
+        },
+        {
+          "word": "stacking",
+          "pos": "v.",
+          "zh": "堆叠；层层叠加",
+          "note": "对应 deep（深度）一词的字面来源：网络层数堆得很深"
+        }
+      ],
+      "phrases": [
+        {
+          "en": "stack ... into ...",
+          "zh": "把……堆叠成……",
+          "note": "清楚展示“简单单元 → 多层堆叠 → 深度网络”的构造过程"
+        },
+        {
+          "en": "deep neural network",
+          "zh": "深度神经网络",
+          "note": "深度学习的核心模型结构，由输入层、多层隐藏层和输出层组成"
+        }
+      ],
+      "grammar": [
+        {
+          "label": "指示代词 that 回指上段结论 + by 方式状语",
+          "tag": "指代",
+          "focus": "removes that manual feature bottleneck by stacking many layers of simple mathematical units into a deep neural network",
+          "body": "that manual feature bottleneck 精准回指 P3 结尾提到的“准确率被人工特征卡死”的困境，实现段间无缝衔接；by stacking A into B 说明实现这一突破的具体架构手段。"
+        }
+      ]
+    },
+    "p4s2": {
+      "translation": "网络不再等待工程师去定义圆环或笔画角度，而是直接接收原始像素值，并自主学习出一套分层级的数据表示。",
+      "plainExplain": "说白了：以前是人先提取线索再交给机器，现在直接把整张图的原始像素点扔给神经网络，让它自己从零摸索出有用的中间特征，这一步就叫“表示学习”。",
+      "readingSteps": [
+        {
+          "role": "替代状语（Rather than）",
+          "en": "Rather than waiting for engineers to define loops or stroke angles,",
+          "zh": "不是等待工程师去定义圆环或笔画角度，"
+        },
+        {
+          "role": "主语与第一谓语",
+          "en": "the network takes raw pixel values directly",
+          "zh": "网络直接接收原始像素值，"
+        },
+        {
+          "role": "并列第二谓语",
+          "en": "and learns its own hierarchy of representations.",
+          "zh": "并学习出自己的一套分层级表示。"
+        }
+      ],
+      "vocab": [
+        {
+          "word": "raw",
+          "pos": "adj.",
+          "zh": "原始的；未经人工提炼的",
+          "note": "raw pixel values 指图片最底层的亮度/颜色数值，没经过人工特征提取"
+        },
+        {
+          "word": "hierarchy",
+          "pos": "n.",
+          "zh": "层级结构；从低到高的体系",
+          "note": "对应下句从边缘、曲线到完整数字的逐层抽象"
+        },
+        {
+          "word": "representations",
+          "pos": "n.",
+          "zh": "表示；表征",
+          "note": "深度学习核心术语，指模型内部用来理解原始数据的特征表达形式"
+        }
+      ],
+      "phrases": [
+        {
+          "en": "rather than",
+          "zh": "而不是；与其……不如……",
+          "note": "后接动名词 waiting，与主句的 takes ... and learns 形成鲜明对照"
+        },
+        {
+          "en": "wait for ... to do",
+          "zh": "等待某人做某事",
+          "note": "拟人化写法，形象体现深度学习摆脱了对人工特征工程的依赖"
+        }
+      ],
+      "grammar": [
+        {
+          "label": "Rather than 引导前置对比状语 + 双谓语并列",
+          "tag": "句式结构",
+          "focus": "Rather than waiting for engineers to define loops or stroke angles, the network takes raw pixel values directly and learns",
+          "body": "句首 Rather than 后接动名词短语 waiting for engineers to define...，把“抛弃旧方式”提前点明；主句主语 the network 带出两个紧密衔接的谓语动作 takes... and learns...，一口气讲完“输入原始数据→自主学表示”。"
+        }
+      ]
+    },
+    "p4s3": {
+      "translation": "浅层网络捕捉深色边缘这类微小的局部模式，中层把边缘组合成曲线和拐角，而更深层则拼装出完整的数字或人脸。",
+      "plainExplain": "说白了：深度网络就像一条流水线——第一层只看哪儿有黑边，中间层把黑边拼成弧线和直角，最后几层再把弧线和直角认成整个“7”或一张脸。这句把上一句抽象的“分层级表示”彻底具象化了。",
+      "readingSteps": [
+        {
+          "role": "第一分句（浅层作用）",
+          "en": "Early layers pick up tiny local patterns like dark edges,",
+          "zh": "浅层网络捕捉像深色边缘这样的微小局部模式，"
+        },
+        {
+          "role": "第二分句（中层作用）",
+          "en": "middle layers combine edges into curves and corners,",
+          "zh": "中层把边缘组合成曲线和拐角，"
+        },
+        {
+          "role": "第三分句（深层作用）",
+          "en": "and deeper layers assemble whole digits or faces.",
+          "zh": "而更深层则拼装出完整的数字或人脸。"
+        }
+      ],
+      "vocab": [
+        {
+          "word": "assemble",
+          "pos": "v.",
+          "zh": "拼装；组合而成",
+          "note": "像搭积木或装配零件一样，把局部形状拼成高层次的完整物体"
+        }
+      ],
+      "phrases": [
+        {
+          "en": "pick up",
+          "zh": "捕捉到；识别出（信号/模式）",
+          "note": "熟词多义，此处不是“捡起”或“开车接人”，而是指浅层神经元检测到微小视觉信号"
+        },
+        {
+          "en": "combine A into B",
+          "zh": "把 A 组合成 B",
+          "note": "体现信息从低级元素（edges）向上一级结构（curves and corners）的逐层汇总"
+        }
+      ],
+      "grammar": [
+        {
+          "label": "三段式排比并列句呈现层级递进",
+          "tag": "逻辑衔接",
+          "focus": "Early layers pick up tiny local patterns like dark edges, middle layers combine edges into curves and corners, and deeper layers assemble whole digits or faces",
+          "body": "三个结构工整的简单句用逗号与 and 并列（Early layers → middle layers → deeper layers），动词依次选用 pick up（捕捉）、combine（组合）、assemble（拼装），在句法节奏上直接模拟了信号由浅入深逐层抽象的过程。"
+        }
+      ]
+    },
+    "p4s4": {
+      "translation": "2012 年，亚历克斯·克里热夫斯基、伊利亚·苏茨克维和杰弗里·辛顿展示了这种威力——他们的深度卷积网络 AlexNet 大幅拉低了 ImageNet 视觉识别基准测试的错误率。",
+      "plainExplain": "说白了：深度网络这套想法并不是纸上谈兵——2012 年 AlexNet 在顶级图像识别比赛 ImageNet 上把错误率狠狠砍了一大截，直接引爆了过去十多年的深度学习浪潮。",
+      "readingSteps": [
+        {
+          "role": "时间状语与主句主干",
+          "en": "In 2012, Alex Krizhevsky, Ilya Sutskever, and Geoffrey Hinton showcased this power",
+          "zh": "2012 年，克里热夫斯基、苏茨克维和辛顿展示了这种威力，"
+        },
+        {
+          "role": "时间状语从句（含同位语 AlexNet）",
+          "en": "when their deep convolutional network, AlexNet, slashed error rates on the ImageNet visual recognition benchmark.",
+          "zh": "当时他们的深度卷积网络 AlexNet 大幅削减了 ImageNet 视觉识别基准测试的错误率。"
+        }
+      ],
+      "vocab": [
+        {
+          "word": "showcased",
+          "pos": "v.",
+          "zh": "充分展示；精彩呈现",
+          "note": "比 showed 更有“在公开大舞台上证明实力”的意味"
+        },
+        {
+          "word": "slashed",
+          "pos": "v.",
+          "zh": "大幅削减；猛砍",
+          "note": "新闻与科技写作高频动词，形容错误率或成本断崖式下降"
+        },
+        {
+          "word": "benchmark",
+          "pos": "n.",
+          "zh": "基准测试；行业标尺",
+          "note": "AI 领域指用来公平比较不同模型实力的公开标准数据集与评测赛道"
+        }
+      ],
+      "phrases": [
+        {
+          "en": "deep convolutional network",
+          "zh": "深度卷积神经网络（CNN）",
+          "note": "擅长处理图像空间结构的经典深度学习架构"
+        },
+        {
+          "en": "error rates",
+          "zh": "错误率",
+          "note": "衡量分类模型答错比例的核心指标，越低越好"
+        },
+        {
+          "en": "visual recognition",
+          "zh": "视觉识别",
+          "note": "计算机视觉的核心任务，即让机器看懂图像里是什么物体"
+        }
+      ],
+      "grammar": [
+        {
+          "label": "when 时间状语从句 + 双逗号同位语",
+          "tag": "句式结构",
+          "focus": "when their deep convolutional network, AlexNet, slashed error rates",
+          "body": "when 引导的从句既交代时间背景，又具体解释主句中 this power 是如何体现的；从句主语 their deep convolutional network 后用双逗号插入名称 AlexNet 作同位语，读的时候不要把 AlexNet 误当成独立谓语成分。"
+        }
+      ]
+    },
+    "p4s5": {
+      "translation": "正如古德费洛、本吉奥和库维尔在《深度学习》一书中所强调的，决定性的飞跃在于“表示学习”：让数据同时塑造线索本身和最终决策。",
+      "plainExplain": "说白了：用一句话总结深度学习到底“深”在哪儿——不是光算得更慢更贵，而是把“找线索”和“做判断”两步打包交给了数据自动学，这就是教科书里说的“表示学习”。",
+      "readingSteps": [
+        {
+          "role": "引证状语从句",
+          "en": "As Goodfellow, Bengio, and Courville emphasize in Deep Learning,",
+          "zh": "正如古德费洛、本吉奥和库维尔在《深度学习》中强调的，"
+        },
+        {
+          "role": "主句主干",
+          "en": "the defining leap is representation learning:",
+          "zh": "决定性的飞跃在于表示学习："
+        },
+        {
+          "role": "冒号同位语（动名词短语）",
+          "en": "letting data shape both the clues and the final decision.",
+          "zh": "让数据同时塑造线索与最终决策。"
+        }
+      ],
+      "vocab": [
+        {
+          "word": "defining",
+          "pos": "adj.",
+          "zh": "决定性的；最能界定本质的",
+          "note": "defining leap 指“最能定义这次范式跃迁本质的关键一步”"
+        },
+        {
+          "word": "shape",
+          "pos": "v.",
+          "zh": "塑造；决定……的形态",
+          "note": "在此处比 decide 更形象，指数据通过反向传播不断雕琢中间特征和最终输出"
+        }
+      ],
+      "phrases": [
+        {
+          "en": "representation learning",
+          "zh": "表示学习；表征学习",
+          "note": "《深度学习》教材开篇强调的核心概念，即让模型自动学会如何表达原始输入"
+        },
+        {
+          "en": "both ... and ...",
+          "zh": "同时……与……",
+          "note": "一语道破深度学习与传统机器学习的分水岭：不再只学后者（final decision），而是连前者（clues）一起学"
+        }
+      ],
+      "grammar": [
+        {
+          "label": "As 引证从句 + 冒号动名词同位语",
+          "tag": "重点复现",
+          "focus": "the defining leap is representation learning: letting data shape both the clues and the final decision",
+          "body": "句首 As 引导非限制性定语/方式从句指代后面整个主句观点；冒号后用动名词短语 letting data shape... 作 representation learning 的同位语，其中 let sb/sth do 使用不带 to 的动词原形 shape。"
+        }
+      ]
+    },
+    "p5s1": {
+      "translation": "因为深度学习位于那张同心圆图的最中心，初学者常常以为它在所有任务上都会自动击败老方法。",
+      "plainExplain": "说白了：画图时深度学习在最里面，名字听起来又最炫酷，很多人就会误以为“越往里越高级、不管啥活全上深度学习就完事了”。这句先点破这个常见误区，准备展开工程权衡。",
+      "readingSteps": [
+        {
+          "role": "原因状语从句",
+          "en": "Because deep learning sits at the center of the diagram,",
+          "zh": "因为深度学习位于那张图的最中心，"
+        },
+        {
+          "role": "主句主干",
+          "en": "beginners often assume",
+          "zh": "初学者常常以为"
+        },
+        {
+          "role": "宾语从句（省略 that）",
+          "en": "it automatically beats older methods on every task.",
+          "zh": "它在每一项任务上都会自动打败旧方法。"
+        }
+      ],
+      "vocab": [
+        {
+          "word": "assume",
+          "pos": "v.",
+          "zh": "想当然地认为；假定",
+          "note": "在科普与论证文章里，people/beginners often assume 几乎必然预示下一句要反驳这个想法"
+        },
+        {
+          "word": "automatically",
+          "pos": "adv.",
+          "zh": "理所当然地；自动地",
+          "note": "用来强化初学者的过度概括心理"
+        }
+      ],
+      "phrases": [
+        {
+          "en": "sit at the center of",
+          "zh": "位于……的正中心",
+          "note": "动词 sit 在英语里常用来表示物体或概念“处于某个位置”，比 is 更生动"
+        },
+        {
+          "en": "on every task",
+          "zh": "在每一项任务上",
+          "note": "绝对化限定词 every 正是误区所在，后文会立刻拆解不同任务的边界"
+        }
+      ],
+      "grammar": [
+        {
+          "label": "Because 原因从句 + 省略 that 的宾语从句",
+          "tag": "限定词避坑",
+          "focus": "beginners often assume it automatically beats older methods on every task",
+          "body": "assume 后省略了引导宾语从句的 that，其中 it 回指前文的 deep learning；注意 automatically 和 every 两个绝对化限定词，它们往往是作者树立“待纠正靶子”的明确信号。"
+        }
+      ]
+    },
+    "p5s2": {
+      "translation": "在实际工程中，深度网络最擅长处理非结构化数据——比如图像、音频和自然语言——前提是拥有海量数据集和专用 GPU。",
+      "plainExplain": "说白了：深度学习真正的拿手好戏，是图片、声音、文字这种没法直接塞进 Excel 表格里的“非结构化数据”，而且还得有够多的数据和算力（GPU）喂着它才行。",
+      "readingSteps": [
+        {
+          "role": "范围状语与主句主干",
+          "en": "In practice, deep networks excel on unstructured data",
+          "zh": "在实践中，深度网络在非结构化数据上表现卓越——"
+        },
+        {
+          "role": "破折号举例插入语",
+          "en": "—such as images, audio, and natural language—",
+          "zh": "比如图像、音频和自然语言——"
+        },
+        {
+          "role": "定语从句（限定前提条件）",
+          "en": "where massive datasets and specialized GPUs are available.",
+          "zh": "在这些具备海量数据集和专用 GPU 的场景中。"
+        }
+      ],
+      "vocab": [
+        {
+          "word": "excel",
+          "pos": "v.",
+          "zh": "表现卓越；特别擅长",
+          "note": "常用搭配 excel on / excel at / excel in，比 be good at 更精准书面"
+        },
+        {
+          "word": "unstructured",
+          "pos": "adj.",
+          "zh": "非结构化的",
+          "note": "指没有固定行列字段的原始信息（图片像素、声波、自由文本），与下句的 tabular（表格）相对"
+        }
+      ],
+      "phrases": [
+        {
+          "en": "in practice",
+          "zh": "在实际工程中；在实践中",
+          "note": "用来把话题从“初学者想象”拉回“真实落地效果”"
+        },
+        {
+          "en": "natural language",
+          "zh": "自然语言",
+          "note": "指人类日常读写使用的语言，与编程语言相对"
+        },
+        {
+          "en": "specialized GPUs",
+          "zh": "专用图形处理器（GPU）",
+          "note": "擅长大规模矩阵并行计算的硬件，是训练深度网络的核心算力基础"
+        }
+      ],
+      "grammar": [
+        {
+          "label": "抽象地点定语从句 where + 破折号插入语",
+          "tag": "重点复现",
+          "focus": "excel on unstructured data—such as images, audio, and natural language—where massive datasets and specialized GPUs are available",
+          "body": "读这句时要跨过两个破折号之间的举例，把 where 从句与前面的使用场景连起来看；英语中 where 不仅指物理地点，还常修饰“领域、任务、场景”，表示“在这些条件具备的情况下”。"
+        }
+      ]
+    },
+    "p5s3": {
+      "translation": "而在中小型表格数据集上——例如根据二十列干净的电子表格字段来预测贷款违约或房价——像梯度提升树这样的传统树模型往往只需极低的计算成本，就能追平甚至超越深度网络。",
+      "plainExplain": "说白了：如果你的数据本来就是一份 20 列的干净 Excel 表（比如收入、房龄、负债率），拿传统树模型（像梯度提升树）跑一跑，既便宜又快，效果还常常不输甚至打赢昂贵的深度学习。这就是真实世界里的工程权衡。",
+      "readingSteps": [
+        {
+          "role": "场景状语",
+          "en": "On small or medium-sized tabular datasets,",
+          "zh": "在中小型表格数据集上，"
+        },
+        {
+          "role": "举例插入（such as + 动名词）",
+          "en": "such as predicting loan defaults or house prices from twenty clean spreadsheet columns,",
+          "zh": "例如根据二十列干净的表格数据预测贷款违约或房价，"
+        },
+        {
+          "role": "主句主语（含举例定语）",
+          "en": "classical tree-based methods like gradient-boosted trees",
+          "zh": "像梯度提升树这样的传统树模型"
+        },
+        {
+          "role": "主句谓语与宾语",
+          "en": "frequently match or outperform deep networks",
+          "zh": "往往能追平甚至超越深度网络，"
+        },
+        {
+          "role": "代价状语",
+          "en": "at a fraction of the computing cost.",
+          "zh": "而所需的计算成本只是后者的一小部分。"
+        }
+      ],
+      "vocab": [
+        {
+          "word": "tabular",
+          "pos": "adj.",
+          "zh": "表格形式的；结构化行列的",
+          "note": "源自 table，指像数据库或 Excel 那样每一行是一条记录、每一列是一个明确字段的数据"
+        },
+        {
+          "word": "defaults",
+          "pos": "n.",
+          "zh": "违约；拖欠还款",
+          "note": "熟词生义！在计算机里常译“默认值”，但在金融语境 loan defaults 里指“贷款违约不还”"
+        },
+        {
+          "word": "outperform",
+          "pos": "v.",
+          "zh": "表现优于；胜过",
+          "note": "词根拆解：out-（超过）+ perform（表现），科技论文评测高频词"
+        }
+      ],
+      "phrases": [
+        {
+          "en": "gradient-boosted trees",
+          "zh": "梯度提升树（GBDT 类模型）",
+          "note": "包括 XGBoost、LightGBM 等，是表格数据竞赛与工业界的常青主力"
+        },
+        {
+          "en": "at a fraction of",
+          "zh": "只需……的一小部分成本/代价",
+          "note": "极高频的对比短语，强调成本差距悬殊（比如几分之一甚至几百分之一）"
+        },
+        {
+          "en": "computing cost",
+          "zh": "计算成本；算力开销",
+          "note": "指训练和运行模型所消耗的硬件、时间与电费"
+        }
+      ],
+      "grammar": [
+        {
+          "label": "长前置状语 + 双动词并列谓语（match or outperform）",
+          "tag": "长句拆解",
+          "focus": "classical tree-based methods like gradient-boosted trees frequently match or outperform deep networks at a fraction of the computing cost",
+          "body": "本句开头有两个较长的逗号区块作场景铺垫，真正的主干从 classical tree-based methods 才开始；谓语用 match or outperform 精准表态（追平或超越），且注意副词 frequently 留有余地，不做绝对化断言。"
+        }
+      ]
+    },
+    "p5s4": {
+      "translation": "与此同时，严格的法律审核、医疗用药剂量上限以及金融合规关卡仍然依赖明确规则，因为机构需要有保证、可审计的系统行为。",
+      "plainExplain": "说白了：不仅传统机器学习没过时，连最老派的“明确规则”也照样不可替代——像开药不能超安全剂量、银行反洗钱红线这种出不得半点差错的地方，必须用写死的硬规则兜底，出事时才能一条条查账追责。",
+      "readingSteps": [
+        {
+          "role": "过渡副词 + 三项并列主语",
+          "en": "Meanwhile, strict legal checks, medical dosage limits, and financial compliance gates",
+          "zh": "与此同时，严格的法律审核、医疗剂量上限和金融合规关卡"
+        },
+        {
+          "role": "主句谓语与宾语",
+          "en": "still rely on explicit rules",
+          "zh": "依然依赖明确规则，"
+        },
+        {
+          "role": "原因状语从句",
+          "en": "because organizations need guaranteed, auditable behavior.",
+          "zh": "因为机构需要有保障且可审计的行为。"
+        }
+      ],
+      "vocab": [
+        {
+          "word": "dosage",
+          "pos": "n.",
+          "zh": "用药剂量",
+          "note": "源自 dose（一剂药），medical dosage limits 指药物安全用量的硬性红线"
+        },
+        {
+          "word": "compliance",
+          "pos": "n.",
+          "zh": "合规；遵守法规",
+          "note": "金融、医疗、数据安全领域高频词，financial compliance gates 指交易放行前的合规审查关卡"
+        },
+        {
+          "word": "auditable",
+          "pos": "adj.",
+          "zh": "可审计的；可逐条核查追责的",
+          "note": "audit（审计）+ -able，指每一次判断都能清楚解释依据了哪条规定"
+        }
+      ],
+      "phrases": [
+        {
+          "en": "rely on",
+          "zh": "依赖；依靠",
+          "note": "与副词 still 搭配，呼应前文，证明规则式 AI 至今仍是高风险场景的基石"
+        },
+        {
+          "en": "explicit rules",
+          "zh": "明确规则",
+          "note": "与 P2 形成前后呼应，把三层技术的现实位置全部闭环"
+        }
+      ],
+      "grammar": [
+        {
+          "label": "三项名词短语并列作主语 + because 原因从句",
+          "tag": "逻辑衔接",
+          "focus": "strict legal checks, medical dosage limits, and financial compliance gates still rely on explicit rules",
+          "body": "Meanwhile 引出与前两句并行的第三类场景；主语由三个不同高风险行业的例子并列构成，因此谓语动词 rely 用复数形式；because 从句中的 guaranteed, auditable 并列修饰 behavior，直指规则系统的核心不可替代性。"
+        }
+      ]
+    },
+    "p6s1": {
+      "translation": "从这个角度看，人工智能、机器学习和深度学习并不是一条“新词永远淘汰旧词”的流行语阶梯。",
+      "plainExplain": "说白了：读完前面这些例子，你就能彻底摆脱把这三个词当成“过时货→升级版→终极版”的误解了。它们不是谁取代谁，而是各有分工的工具箱。",
+      "readingSteps": [
+        {
+          "role": "过去分词短语作条件/视角状语",
+          "en": "Seen this way,",
+          "zh": "从这个角度来看，"
+        },
+        {
+          "role": "主句主干",
+          "en": "AI, machine learning, and deep learning are not a ladder of buzzwords",
+          "zh": "人工智能、机器学习和深度学习并不是一架流行语阶梯，"
+        },
+        {
+          "role": "定语从句",
+          "en": "where newer always replaces older.",
+          "zh": "在那里新东西总是会取代旧东西。"
+        }
+      ],
+      "vocab": [
+        {
+          "word": "buzzwords",
+          "pos": "n.",
+          "zh": "流行热词；营销行话",
+          "note": "带轻微批判色彩，指听起来很时髦但常被滥用的概念词"
+        }
+      ],
+      "phrases": [
+        {
+          "en": "seen this way",
+          "zh": "从这个角度看；这样一来",
+          "note": "收尾段极其自然的总结起手式，承接全文分析"
+        },
+        {
+          "en": "a ladder of",
+          "zh": "一架……的阶梯（喻指高低层级排行）",
+          "note": "用“梯子”比喻人们误以为三者有绝对高低优劣的线性排序"
+        }
+      ],
+      "grammar": [
+        {
+          "label": "过去分词短语 Seen this way 作状语 + where 定语从句",
+          "tag": "省略陷阱",
+          "focus": "Seen this way, AI, machine learning, and deep learning are not a ladder of buzzwords where newer always replaces older",
+          "body": "Seen this way 是 (When they are) seen this way 的省略形式，逻辑主语与主句三项概念一致；where 引导定语从句修饰抽象比喻 a ladder of buzzwords，从句中 newer 和 older 是形容词比较级直接名词化，分别指代“较新的方法”与“较旧的方法”。"
+        }
+      ]
+    },
+    "p6s2": {
+      "translation": "它们代表的是一条自动化光谱——从人类编写精确规则，到人类设计特征，再到机器直接从原始数据中学习分层表示。",
+      "plainExplain": "说白了：把全文压缩成一句话记住——三者构成一条“自动化程度从低到高”的连续谱：人写死规则 → 人挑特征、机器算权重 → 机器连特征带决策一起从原始数据里学。",
+      "readingSteps": [
+        {
+          "role": "主句主干",
+          "en": "They represent a spectrum of automation",
+          "zh": "它们代表的是一条自动化光谱——"
+        },
+        {
+          "role": "破折号同位语（第一阶段）",
+          "en": "—from humans writing exact rules,",
+          "zh": "从人类编写精确规则，"
+        },
+        {
+          "role": "递进第二阶段",
+          "en": "to humans designing features,",
+          "zh": "到人类设计特征，"
+        },
+        {
+          "role": "递进第三阶段",
+          "en": "to machines learning layered representations directly from raw data.",
+          "zh": "再到机器直接从原始数据中学习分层表示。"
+        }
+      ],
+      "vocab": [
+        {
+          "word": "spectrum",
+          "pos": "n.",
+          "zh": "光谱；连续分布范围",
+          "note": "常用来替代非黑即白的二分法，强调事物沿着某个维度连续过渡"
+        },
+        {
+          "word": "automation",
+          "pos": "n.",
+          "zh": "自动化程度",
+          "note": "这里特指“把多少设计工作交给机器自动完成”的程度"
+        }
+      ],
+      "phrases": [
+        {
+          "en": "from ... to ... to ...",
+          "zh": "从……到……再到……",
+          "note": "三段递进结构，精准浓缩 P2、P3、P4 三段的核心机制"
+        },
+        {
+          "en": "layered representations",
+          "zh": "分层表示",
+          "note": "呼应 P4 浅层边缘→中层曲线→深层物体的逐层表示学习"
+        }
+      ],
+      "grammar": [
+        {
+          "label": "介词 + 逻辑主语 + 动名词（动名词复合结构）",
+          "tag": "重点复现",
+          "focus": "from humans writing exact rules, to humans designing features, to machines learning layered representations",
+          "body": "破折号后连续三次使用“介词（from/to）+ 名词（humans/machines）+ 动名词（writing/designing/learning）”的复合结构，把动作执行者从 humans 平滑切换到 machines，读起来既有高度概括力又层次分明。"
+        }
+      ]
+    },
+    "p6s3": {
+      "translation": "当你面对一个真实的工程问题时，两个务实的问题就能迅速指向合适的层级：规则本身是否已经明确？输入是干净的表格，还是原始感官信号？",
+      "plainExplain": "说白了：下次遇到具体项目不知道该选哪一层，只要问自己两句话：第一，规则能不能写死？（能就用规则式 AI）；第二，数据是干净的表格，还是图片/声音/文本这类原始信号？（前者优先传统机器学习，后者再上深度学习）。",
+      "readingSteps": [
+        {
+          "role": "时间状语从句",
+          "en": "When you face a real engineering problem,",
+          "zh": "当你面对一个真实的工程问题时，"
+        },
+        {
+          "role": "主句主干",
+          "en": "two practical questions quickly point to the right layer:",
+          "zh": "两个务实的问题就能迅速指向合适的层级："
+        },
+        {
+          "role": "冒号后两个并列疑问句",
+          "en": "are the rules already exact, and are the inputs clean tables or raw sensory signals?",
+          "zh": "规则是否已经精确明确？以及输入是干净的表格，还是原始感官信号？"
+        }
+      ],
+      "vocab": [
+        {
+          "word": "sensory",
+          "pos": "adj.",
+          "zh": "感官的；感知类的",
+          "note": "raw sensory signals 统指视觉（图像）、听觉（语音）等未经整理的原始感知信号"
+        }
+      ],
+      "phrases": [
+        {
+          "en": "point to",
+          "zh": "指向；引导至",
+          "note": "表示这两个判断标准能直接帮你锁定最合适的技术路线"
+        },
+        {
+          "en": "the right layer",
+          "zh": "合适的层级",
+          "note": "呼应第一段的 three layers（规则式 AI / 传统机器学习 / 深度学习）"
+        }
+      ],
+      "grammar": [
+        {
+          "label": "冒号后并列一般疑问句作同位语",
+          "tag": "句式结构",
+          "focus": "are the rules already exact, and are the inputs clean tables or raw sensory signals?",
+          "body": "冒号后用两个完整的一般疑问句直接充当 two practical questions 的具体内容，因此都采用倒装语序（are the rules... / are the inputs...），并用 and 连接成可立即落地的两步决策清单。"
+        }
+      ]
+    },
+    "p6s4": {
+      "translation": "根据谁最擅长干这份活来匹配工具，正是区分扎实 AI 工程与空洞炒作的分水岭。",
+      "plainExplain": "说白了：真正靠谱的 AI 工程师不是见啥都往最贵、最深的模型上套，而是看清“这件事人干更稳还是机器干更强”，选对最合手的工具。这句漂亮地呼应了标题“Who Does the Work?”。",
+      "readingSteps": [
+        {
+          "role": "动名词短语作主语",
+          "en": "Matching the tool to who can best do the work",
+          "zh": "把工具与最擅长完成这项工作的一方相匹配，"
+        },
+        {
+          "role": "系表结构（what 表语从句）",
+          "en": "is what separates sound AI engineering from empty hype.",
+          "zh": "正是区分扎实 AI 工程与空洞炒作的关键所在。"
+        }
+      ],
+      "vocab": [
+        {
+          "word": "sound",
+          "pos": "adj.",
+          "zh": "扎实可靠的；经得起推敲的",
+          "note": "熟词生义！作形容词时不是“声音”，而是“稳健、靠谱、合乎道理的”，如 sound engineering / sound judgment"
+        }
+      ],
+      "phrases": [
+        {
+          "en": "match A to B",
+          "zh": "把 A 与 B 精准匹配",
+          "note": "此处 A 是 the tool，B 是 who can best do the work 这一整句宾语从句"
+        },
+        {
+          "en": "separate A from B",
+          "zh": "区分 A 与 B；构成 A 与 B 的分水岭",
+          "note": "与 P3 的 separate a '7' from a '1' 遥相呼应，此处升华为工程品味的分水岭"
+        },
+        {
+          "en": "empty hype",
+          "zh": "空洞炒作",
+          "note": "呼应 P1 的 hype，形成首尾闭环"
+        }
+      ],
+      "grammar": [
+        {
+          "label": "动名词主语嵌套 who 宾语从句 + what 表语从句",
+          "tag": "重点复现",
+          "focus": "Matching the tool to who can best do the work is what separates sound AI engineering from empty hype",
+          "body": "整句是一个非常精炼的“动名词主语 + is + what 表语从句”结构：介词 to 后接 who can best do the work 作宾语（意为“最适合干活的那一方”）；表语从句中的 what 相当于 the thing that，在从句中作主语，因此动词 separates 用第三人称单数。"
+        }
+      ]
+    }
+  },
+  "visuals": [
+    {
+      "id": "ai-paradigm-sandbox",
+      "title": "同一个任务，三代 AI 怎么分工？选型沙盒",
+      "kind": "interactive",
+      "badge": "范式分工器",
+      "anchorPara": "P5",
+      "summary": "先选一个真实任务，再切换「规则式 AI / 传统机器学习 / 深度学习」，观察流水线里哪些环节由人类工程师负责、哪些交给机器自动学习，以及哪种方案最合身。",
+      "height": 430,
+      "css": "\n.lab{display:flex;flex-direction:column;gap:10px;padding:10px;font-family:-apple-system,BlinkMacSystemFont,'PingFang SC',sans-serif;color:var(--foreground);}\n.sec-label{font-size:11px;font-weight:700;color:var(--muted-foreground);letter-spacing:0.03em;margin-bottom:4px;}\n.btn-row{display:flex;flex-wrap:wrap;gap:6px;}\n.btn-row button{padding:6px 10px;border:1px solid var(--border);border-radius:999px;background:var(--card);color:var(--muted-foreground);font-size:12px;font-weight:600;min-height:34px;cursor:pointer;transition:all .15s ease;}\n.btn-row button.on{background:var(--primary);border-color:var(--primary);color:var(--primary-foreground);}\n.legend{display:flex;flex-wrap:wrap;gap:10px;font-size:11px;color:var(--muted-foreground);align-items:center;}\n.dot{display:inline-block;width:9px;height:9px;border-radius:50%;margin-right:4px;vertical-align:middle;}\n.dot-h{background:var(--warning);}\n.dot-m{background:var(--primary);}\n.dot-n{background:var(--border);}\n.pipe{display:grid;grid-template-columns:repeat(4,1fr);gap:6px;}\n@media (max-width:440px){.pipe{grid-template-columns:repeat(2,1fr);}}\n.step{padding:8px 7px;border-radius:10px;border:1.5px solid var(--border);background:var(--card);display:flex;flex-direction:column;gap:4px;min-height:76px;}\n.step.human{border-color:var(--warning);background:color-mix(in srgb,var(--warning) 11%,var(--card));}\n.step.machine{border-color:var(--primary);background:color-mix(in srgb,var(--primary) 12%,var(--card));}\n.step.unused{opacity:0.46;border-style:dashed;}\n.step-name{font-size:12px;font-weight:700;color:var(--foreground);}\n.step-tag{display:inline-block;align-self:flex-start;padding:1px 6px;border-radius:999px;font-size:10px;font-weight:700;}\n.step.human .step-tag{background:color-mix(in srgb,var(--warning) 22%,transparent);color:var(--warning);}\n.step.machine .step-tag{background:color-mix(in srgb,var(--primary) 20%,transparent);color:var(--primary);}\n.step.unused .step-tag{background:var(--secondary);color:var(--muted-foreground);}\n.step-desc{font-size:10.5px;line-height:1.4;color:var(--muted-foreground);}\n.card-box{padding:10px 12px;border-radius:10px;border:1px solid var(--border);background:color-mix(in srgb,var(--secondary) 55%,var(--card));display:flex;flex-direction:column;gap:6px;}\n.fit-head{display:flex;justify-content:space-between;align-items:center;gap:8px;flex-wrap:wrap;}\n.fit-title{font-size:12.5px;font-weight:700;}\n.fit-badge{padding:2px 8px;border-radius:999px;font-size:11px;font-weight:700;}\n.fit-best{background:color-mix(in srgb,var(--success) 18%,transparent);color:var(--success);border:1px solid color-mix(in srgb,var(--success) 45%,transparent);}\n.fit-ok{background:color-mix(in srgb,var(--warning) 18%,transparent);color:var(--warning);border:1px solid color-mix(in srgb,var(--warning) 45%,transparent);}\n.fit-bad{background:color-mix(in srgb,var(--error) 16%,transparent);color:var(--error);border:1px solid color-mix(in srgb,var(--error) 42%,transparent);}\n.fit-body{font-size:12px;line-height:1.58;color:var(--foreground);}\n.hint{font-size:10.5px;color:var(--muted-foreground);margin:0;}\n",
+      "html": "\n<div class=\"lab\">\n  <div>\n    <div class=\"sec-label\">① 选择一个真实任务</div>\n    <div class=\"btn-row\" id=\"taskBtns\" role=\"group\" aria-label=\"选择任务\">\n      <button type=\"button\" data-task=\"zip\" class=\"on\">识别手写邮编数字</button>\n      <button type=\"button\" data-task=\"loan\">银行表格预测违约（20列）</button>\n      <button type=\"button\" data-task=\"scholar\">奖学金硬性资格审核</button>\n    </div>\n  </div>\n  <div>\n    <div class=\"sec-label\">② 切换所用的 AI 范式</div>\n    <div class=\"btn-row\" id=\"paraBtns\" role=\"group\" aria-label=\"选择范式\">\n      <button type=\"button\" data-para=\"rule\">规则式 AI</button>\n      <button type=\"button\" data-para=\"ml\">传统机器学习</button>\n      <button type=\"button\" data-para=\"dl\" class=\"on\">深度学习</button>\n    </div>\n  </div>\n  <div class=\"legend\">\n    <span><i class=\"dot dot-h\"></i>人类工程师负责</span>\n    <span><i class=\"dot dot-m\"></i>机器自动学习/执行</span>\n    <span><i class=\"dot dot-n\"></i>该范式跳过</span>\n  </div>\n  <div class=\"pipe\" id=\"pipeGrid\"></div>\n  <div class=\"card-box\">\n    <div class=\"fit-head\">\n      <span class=\"fit-title\" id=\"fitTitle\"></span>\n      <span class=\"fit-badge\" id=\"fitBadge\"></span>\n    </div>\n    <div class=\"fit-body\" id=\"fitBody\"></div>\n  </div>\n  <p class=\"hint\">操作提示：依次点选 3 个任务与 3 种范式，重点观察“人类（橙色）”与“机器（主色）”在 4 个环节里的接力位置。</p>\n</div>\n",
+      "js": "\nconst PIPELINES = {\n  rule: [\n    { name: '规则编写', owner: 'human', desc: '人工手写所有 if-then 条件与边界' },\n    { name: '特征工程', owner: 'unused', desc: '不从数据抽特征，直接按规则判断' },\n    { name: '表示学习', owner: 'unused', desc: '无多层自动表示学习' },\n    { name: '决策输出', owner: 'machine', desc: '机器按写死规则或高速搜索给出确定结果' }\n  ],\n  ml: [\n    { name: '规则编写', owner: 'unused', desc: '不再硬编码最终判断规则' },\n    { name: '特征工程', owner: 'human', desc: '人类挑选可量化线索（圆环、角度、表格字段）' },\n    { name: '表示学习', owner: 'unused', desc: '不自动从原始像素逐层提炼特征' },\n    { name: '决策输出', owner: 'machine', desc: '算法从标注样本中学习特征权重并分类' }\n  ],\n  dl: [\n    { name: '规则编写', owner: 'unused', desc: '无需人工编写判断规则' },\n    { name: '特征工程', owner: 'unused', desc: '省去手工挑选特征的瓶颈' },\n    { name: '表示学习', owner: 'machine', desc: '多层神经网络直接从原始数据学边缘→形状→物体' },\n    { name: '决策输出', owner: 'machine', desc: '端到端联合优化表示与最终分类结果' }\n  ]\n};\n\nconst MATRIX = {\n  zip: {\n    rule: { level: 'bad', label: '不推荐 · 规则崩塌', title: '手写邮编 × 规则式 AI', body: '手写“7”倾斜、蹭脏、带回钩的变化无穷无尽，人工 if-then 规则会被源源不断的例外压垮，难以维护。' },\n    ml:   { level: 'ok',  label: '可用 · 受限于人工特征', title: '手写邮编 × 传统机器学习', body: '比死板规则强得多：工程师提取闭合圆环、笔画角度、角落像素密度后，SVM 或逻辑回归能做出不错识别，但准确率上限卡在特征设计上。' },\n    dl:   { level: 'best', label: '最佳匹配 · 非结构化主场', title: '手写邮编 × 深度学习', body: '图像属于典型非结构化原始像素数据。深度卷积网络直接从像素学出边缘→曲线→完整数字的分层表示，精度最高。' }\n  },\n  loan: {\n    rule: { level: 'ok',  label: '仅作兜底红线', title: '20列违约预测 × 规则式 AI', body: '可以写“黑名单直接拒贷”等硬性合规红线，但无法综合 20 个变量之间微妙的概率关联来做精准风险评分。' },\n    ml:   { level: 'best', label: '最佳匹配 · 表格数据主力', title: '20列违约预测 × 传统机器学习', body: '20 列干净表格本身就是高质量特征！梯度提升树（如 XGBoost / LightGBM）在这类中小规模表格数据上常追平甚至超越深度网络，算力极省且更易解释。' },\n    dl:   { level: 'ok',  label: '可用 · 往往杀鸡用牛刀', title: '20列违约预测 × 深度学习', body: '在仅有几十列的结构化中小表格上，深度网络并没有明显精度优势，却需要更多调参和算力成本，性价比不如树模型。' }\n  },\n  scholar: {\n    rule: { level: 'best', label: '最佳匹配 · 明确边界', title: '奖学金资格审核 × 规则式 AI', body: '绩点门槛、学分要求、违纪记录全都是黑白分明的精确边界。显式规则 100% 确定、可逐条审计追责，绝不会出现概率误判。' },\n    ml:   { level: 'bad', label: '不推荐 · 丧失确定性', title: '奖学金资格审核 × 传统机器学习', body: '资格审核需要严格按章办事，不需要从历史数据里“猜概率”。用机器学习反而可能引入历史偏见或边界误判。' },\n    dl:   { level: 'bad', label: '不推荐 · 黑盒且不可审计', title: '奖学金资格审核 × 深度学习', body: '既缺乏海量非结构化输入，又无法向申诉学生给出清晰可审计的条款依据，属于典型的错配工具。' }\n  }\n};\n\nlet task = 'zip';\nlet para = 'dl';\nconst pipeGrid = document.getElementById('pipeGrid');\nconst fitTitle = document.getElementById('fitTitle');\nconst fitBadge = document.getElementById('fitBadge');\nconst fitBody = document.getElementById('fitBody');\n\nfunction render() {\n  const steps = PIPELINES[para];\n  pipeGrid.innerHTML = steps.map(s => {\n    const ownerText = s.owner === 'human' ? '人类负责' : s.owner === 'machine' ? '机器负责' : '本范式跳过';\n    return `<div class=\"step ${s.owner}\"><div class=\"step-name\">${s.name}</div><span class=\"step-tag\">${ownerText}</span><div class=\"step-desc\">${s.desc}</div></div>`;\n  }).join('');\n  const info = MATRIX[task][para];\n  fitTitle.textContent = info.title;\n  fitBadge.textContent = info.label;\n  fitBadge.className = 'fit-badge fit-' + info.level;\n  fitBody.textContent = info.body;\n}\n\ndocument.getElementById('taskBtns').addEventListener('click', e => {\n  const b = e.target.closest('button[data-task]');\n  if (!b) return;\n  task = b.dataset.task;\n  document.querySelectorAll('#taskBtns button').forEach(x => x.classList.toggle('on', x === b));\n  render();\n});\ndocument.getElementById('paraBtns').addEventListener('click', e => {\n  const b = e.target.closest('button[data-para]');\n  if (!b) return;\n  para = b.dataset.para;\n  document.querySelectorAll('#paraBtns button').forEach(x => x.classList.toggle('on', x === b));\n  render();\n});\nrender();\n"
+    },
+    {
+      "id": "ai-division-of-labor-svg",
+      "title": "不只是同心圆：从规则到表示学习的“人机分工转移”",
+      "kind": "svg",
+      "badge": "层级与分工图",
+      "anchorPara": "P1",
+      "summary": "左侧是常见的 AI ⊃ ML ⊃ DL 包含关系；右侧拆解真正重要的本质——越往内圈走，人类手工设计逐步让位给机器从数据中自动学习。",
+      "svg": "<svg viewBox=\"0 0 540 315\" xmlns=\"http://www.w3.org/2000/svg\" font-family=\"-apple-system,BlinkMacSystemFont,'PingFang SC',sans-serif\">\n  <defs>\n    <marker id=\"arrow-m\" viewBox=\"0 0 10 10\" refX=\"8\" refY=\"5\" markerWidth=\"5.5\" markerHeight=\"5.5\" orient=\"auto\">\n      <path d=\"M 0 1 L 10 5 L 0 9 z\" fill=\"var(--muted-foreground)\"/>\n    </marker>\n  </defs>\n\n  <!-- Header -->\n  <text x=\"102\" y=\"22\" text-anchor=\"middle\" font-size=\"13\" font-weight=\"700\" fill=\"var(--foreground)\">表面包含关系</text>\n  <text x=\"368\" y=\"22\" text-anchor=\"middle\" font-size=\"13\" font-weight=\"700\" fill=\"var(--foreground)\">本质：人机分工如何逐步转移</text>\n\n  <!-- Left Nested Circles -->\n  <circle cx=\"102\" cy=\"150\" r=\"88\" fill=\"var(--secondary)\" stroke=\"var(--border)\" stroke-width=\"1.5\"/>\n  <text x=\"102\" y=\"84\" text-anchor=\"middle\" font-size=\"12\" font-weight=\"700\" fill=\"var(--foreground)\">人工智能 (AI)</text>\n  <text x=\"102\" y=\"99\" text-anchor=\"middle\" font-size=\"10\" fill=\"var(--muted-foreground)\">含规则式与搜索系统</text>\n\n  <circle cx=\"102\" cy=\"168\" r=\"62\" fill=\"var(--primary)\" fill-opacity=\"0.10\" stroke=\"var(--primary)\" stroke-opacity=\"0.45\" stroke-width=\"1.5\"/>\n  <text x=\"102\" y=\"128\" text-anchor=\"middle\" font-size=\"11.5\" font-weight=\"700\" fill=\"var(--primary)\">机器学习 (ML)</text>\n  <text x=\"102\" y=\"142\" text-anchor=\"middle\" font-size=\"9.8\" fill=\"var(--muted-foreground)\">从样本学权重</text>\n\n  <circle cx=\"102\" cy=\"188\" r=\"36\" fill=\"var(--primary)\" fill-opacity=\"0.22\" stroke=\"var(--primary)\" stroke-width=\"1.6\"/>\n  <text x=\"102\" y=\"185\" text-anchor=\"middle\" font-size=\"11.5\" font-weight=\"700\" fill=\"var(--primary)\">深度学习</text>\n  <text x=\"102\" y=\"200\" text-anchor=\"middle\" font-size=\"9.8\" fill=\"var(--foreground)\">(DL)</text>\n\n  <!-- Legend under circles -->\n  <rect x=\"24\" y=\"252\" width=\"12\" height=\"12\" rx=\"3\" fill=\"var(--warning)\" fill-opacity=\"0.22\" stroke=\"var(--warning)\"/>\n  <text x=\"41\" y=\"262\" font-size=\"10.5\" fill=\"var(--muted-foreground)\">人类设计</text>\n  <rect x=\"104\" y=\"252\" width=\"12\" height=\"12\" rx=\"3\" fill=\"var(--primary)\" fill-opacity=\"0.22\" stroke=\"var(--primary)\"/>\n  <text x=\"121\" y=\"262\" font-size=\"10.5\" fill=\"var(--muted-foreground)\">机器自动学</text>\n\n  <!-- Right 3-Row Pipeline Breakdown -->\n  <!-- Row 1: Rule-based AI -->\n  <rect x=\"210\" y=\"38\" width=\"316\" height=\"66\" rx=\"10\" fill=\"var(--card)\" stroke=\"var(--border)\"/>\n  <text x=\"222\" y=\"56\" font-size=\"12\" font-weight=\"700\" fill=\"var(--foreground)\">1. 规则式 AI</text>\n  <text x=\"308\" y=\"56\" font-size=\"10.5\" fill=\"var(--muted-foreground)\">例：深蓝象棋、税档与资格审核</text>\n  <rect x=\"222\" y=\"65\" width=\"82\" height=\"28\" rx=\"6\" fill=\"var(--secondary)\" stroke=\"var(--border)\"/>\n  <text x=\"263\" y=\"83\" text-anchor=\"middle\" font-size=\"11\" fill=\"var(--foreground)\">输入数据</text>\n  <line x1=\"304\" y1=\"79\" x2=\"320\" y2=\"79\" stroke=\"var(--muted-foreground)\" stroke-width=\"1.3\" marker-end=\"url(#arrow-m)\"/>\n  <rect x=\"322\" y=\"65\" width=\"108\" height=\"28\" rx=\"6\" fill=\"var(--warning)\" fill-opacity=\"0.18\" stroke=\"var(--warning)\"/>\n  <text x=\"376\" y=\"83\" text-anchor=\"middle\" font-size=\"11\" font-weight=\"700\" fill=\"var(--warning)\">人写死规则</text>\n  <line x1=\"430\" y1=\"79\" x2=\"446\" y2=\"79\" stroke=\"var(--muted-foreground)\" stroke-width=\"1.3\" marker-end=\"url(#arrow-m)\"/>\n  <rect x=\"448\" y=\"65\" width=\"66\" height=\"28\" rx=\"6\" fill=\"var(--secondary)\" stroke=\"var(--border)\"/>\n  <text x=\"481\" y=\"83\" text-anchor=\"middle\" font-size=\"11\" fill=\"var(--foreground)\">输出</text>\n\n  <!-- Row 2: Classical ML -->\n  <rect x=\"210\" y=\"116\" width=\"316\" height=\"66\" rx=\"10\" fill=\"var(--card)\" stroke=\"var(--border)\"/>\n  <text x=\"222\" y=\"134\" font-size=\"12\" font-weight=\"700\" fill=\"var(--primary)\">2. 传统机器学习</text>\n  <text x=\"326\" y=\"134\" font-size=\"10.5\" fill=\"var(--muted-foreground)\">例：20列表格违约预测 (GBDT)</text>\n  <rect x=\"222\" y=\"143\" width=\"58\" height=\"28\" rx=\"6\" fill=\"var(--secondary)\" stroke=\"var(--border)\"/>\n  <text x=\"251\" y=\"161\" text-anchor=\"middle\" font-size=\"10.8\" fill=\"var(--foreground)\">输入</text>\n  <line x1=\"280\" y1=\"157\" x2=\"292\" y2=\"157\" stroke=\"var(--muted-foreground)\" stroke-width=\"1.3\" marker-end=\"url(#arrow-m)\"/>\n  <rect x=\"294\" y=\"143\" width=\"82\" height=\"28\" rx=\"6\" fill=\"var(--warning)\" fill-opacity=\"0.18\" stroke=\"var(--warning)\"/>\n  <text x=\"335\" y=\"161\" text-anchor=\"middle\" font-size=\"10.8\" font-weight=\"700\" fill=\"var(--warning)\">人提特征</text>\n  <line x1=\"376\" y1=\"157\" x2=\"388\" y2=\"157\" stroke=\"var(--muted-foreground)\" stroke-width=\"1.3\" marker-end=\"url(#arrow-m)\"/>\n  <rect x=\"390\" y=\"143\" width=\"76\" height=\"28\" rx=\"6\" fill=\"var(--primary)\" fill-opacity=\"0.16\" stroke=\"var(--primary)\"/>\n  <text x=\"428\" y=\"161\" text-anchor=\"middle\" font-size=\"10.8\" font-weight=\"700\" fill=\"var(--primary)\">机学权重</text>\n  <line x1=\"466\" y1=\"157\" x2=\"476\" y2=\"157\" stroke=\"var(--muted-foreground)\" stroke-width=\"1.3\" marker-end=\"url(#arrow-m)\"/>\n  <rect x=\"478\" y=\"143\" width=\"38\" height=\"28\" rx=\"6\" fill=\"var(--secondary)\" stroke=\"var(--border)\"/>\n  <text x=\"497\" y=\"161\" text-anchor=\"middle\" font-size=\"10.5\" fill=\"var(--foreground)\">输出</text>\n\n  <!-- Row 3: Deep Learning -->\n  <rect x=\"210\" y=\"194\" width=\"316\" height=\"66\" rx=\"10\" fill=\"var(--primary)\" fill-opacity=\"0.06\" stroke=\"var(--primary)\" stroke-opacity=\"0.55\"/>\n  <text x=\"222\" y=\"212\" font-size=\"12\" font-weight=\"700\" fill=\"var(--primary)\">3. 深度学习</text>\n  <text x=\"302\" y=\"212\" font-size=\"10.5\" fill=\"var(--muted-foreground)\">例：手写数字、AlexNet 图像识别</text>\n  <rect x=\"222\" y=\"221\" width=\"68\" height=\"28\" rx=\"6\" fill=\"var(--secondary)\" stroke=\"var(--border)\"/>\n  <text x=\"256\" y=\"239\" text-anchor=\"middle\" font-size=\"10.8\" fill=\"var(--foreground)\">原始像素</text>\n  <line x1=\"290\" y1=\"235\" x2=\"304\" y2=\"235\" stroke=\"var(--muted-foreground)\" stroke-width=\"1.3\" marker-end=\"url(#arrow-m)\"/>\n  <rect x=\"306\" y=\"221\" width=\"156\" height=\"28\" rx=\"6\" fill=\"var(--primary)\" fill-opacity=\"0.20\" stroke=\"var(--primary)\"/>\n  <text x=\"384\" y=\"239\" text-anchor=\"middle\" font-size=\"10.8\" font-weight=\"700\" fill=\"var(--primary)\">机器多层学表示 + 学决策</text>\n  <line x1=\"462\" y1=\"235\" x2=\"476\" y2=\"235\" stroke=\"var(--muted-foreground)\" stroke-width=\"1.3\" marker-end=\"url(#arrow-m)\"/>\n  <rect x=\"478\" y=\"221\" width=\"38\" height=\"28\" rx=\"6\" fill=\"var(--secondary)\" stroke=\"var(--border)\"/>\n  <text x=\"497\" y=\"239\" text-anchor=\"middle\" font-size=\"10.5\" fill=\"var(--foreground)\">输出</text>\n\n  <!-- Bottom Takeaway -->\n  <rect x=\"14\" y=\"274\" width=\"512\" height=\"30\" rx=\"8\" fill=\"var(--secondary)\" stroke=\"var(--border)\"/>\n  <text x=\"270\" y=\"293\" text-anchor=\"middle\" font-size=\"11.5\" font-weight=\"700\" fill=\"var(--foreground)\">选型口诀：规则明确用规则式 AI · 干净表格优先传统 ML · 原始图像/语音/文本用深度学习</text>\n</svg>"
+    }
+  ],
+  "queued": true,
+  "answers": {},
+  "notes": [],
+  "addedAt": "2026-12-08T00:18:21.720618+08:00"
+}

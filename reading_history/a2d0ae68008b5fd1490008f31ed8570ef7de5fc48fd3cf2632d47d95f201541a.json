@@ -1,0 +1,1081 @@
+{
+  "id": "cet4-real-202412-set1-engineering-html",
+  "title": "2024年12月四级真题 · 美国工程领域的女性",
+  "level": "CET-4",
+  "subtitle": "第1套 · Section C · Passage Two · 第51—55题",
+  "queued": true,
+  "source": {
+    "liveUrl": "https://eol.nju.edu.cn/cet4/papers/202412-1.html",
+    "publisher": "南京大学在线四级资料",
+    "examLabel": "2024年12月",
+    "sourceSet": 1,
+    "passageIndex": 1,
+    "passageLabel": "Passage Two",
+    "setNumberNote": "套号按南京大学在线资料标注；与懒笔记同套核对，题目参考答案一致。"
+  },
+  "paragraphs": [
+    {
+      "label": "P1",
+      "sentences": [
+        {
+          "sid": "real-s1",
+          "html": "Engineering in the U.S. has long been a male-dominated profession."
+        },
+        {
+          "sid": "real-s2",
+          "html": "Fifty years ago, it looked like that might change."
+        }
+      ]
+    },
+    {
+      "label": "P2",
+      "sentences": [
+        {
+          "sid": "real-s3",
+          "html": "In 1970, the percentage of women majoring in engineering was less than 1%."
+        },
+        {
+          "sid": "real-s4",
+          "html": "In 1979, that number was 9%."
+        },
+        {
+          "sid": "real-s5",
+          "html": "Many hoped women would continue to enter the field at the same rate."
+        },
+        {
+          "sid": "real-s6",
+          "html": "But that's not what happened."
+        },
+        {
+          "sid": "real-s7",
+          "html": "Today, only 21% of engineering majors are women, a number largely unchanged since 2000."
+        }
+      ]
+    },
+    {
+      "label": "P3",
+      "sentences": [
+        {
+          "sid": "real-s8",
+          "html": "I am a historian who, along with my colleagues, surveyed 251 women engineers who graduated from college in the 1970s."
+        },
+        {
+          "sid": "real-s9",
+          "html": "These pioneers reflected on the challenges they faced—and had advice for women entering the field today."
+        }
+      ]
+    },
+    {
+      "label": "P4",
+      "sentences": [
+        {
+          "sid": "real-s10",
+          "html": "One survey taker explained, \"The greatest challenge for me was continuing to believe in myself, when all the messages I was getting were that I would never be taken seriously or promoted or given raises at the same rate as men, who were clearly less qualified and not as smart as I was.\""
+        }
+      ]
+    },
+    {
+      "label": "P5",
+      "sentences": [
+        {
+          "sid": "real-s11",
+          "html": "A chemical engineer who worked in manufacturing agreed, \"You have to prove yourself just because you are female."
+        },
+        {
+          "sid": "real-s12",
+          "html": "And you have to work twice as hard!\""
+        }
+      ]
+    },
+    {
+      "label": "P6",
+      "sentences": [
+        {
+          "sid": "real-s13",
+          "html": "A civil engineer said, \"We are 'women engineers.'"
+        },
+        {
+          "sid": "real-s14",
+          "html": "People don't refer to a man as a 'man engineer'—he's an engineer."
+        },
+        {
+          "sid": "real-s15",
+          "html": "We are constantly reminded that we don't truly belong.\""
+        },
+        {
+          "sid": "real-s16",
+          "html": "Another civil engineer stated, \"On many levels, you're never quite one of the groups.\""
+        }
+      ]
+    },
+    {
+      "label": "P7",
+      "sentences": [
+        {
+          "sid": "real-s17",
+          "html": "Women also talked about family caregiving responsibilities."
+        },
+        {
+          "sid": "real-s18",
+          "html": "A retired vice president from a major chemical company stated, \"Young women engineers are on an equal footing until they have children, then they struggle to balance work and family—and compete with men who don't have the same household responsibilities.\""
+        }
+      ]
+    },
+    {
+      "label": "P8",
+      "sentences": [
+        {
+          "sid": "real-s19",
+          "html": "But over the years things have changed a lot."
+        },
+        {
+          "sid": "real-s20",
+          "html": "Young women engineers are more accepted mostly because there are just more of them."
+        }
+      ]
+    },
+    {
+      "label": "P9",
+      "sentences": [
+        {
+          "sid": "real-s21",
+          "html": "Many women engineers hailed the benefits of their chosen career."
+        },
+        {
+          "sid": "real-s22",
+          "html": "A program manager in manufacturing stated that engineering is the best degree."
+        },
+        {
+          "sid": "real-s23",
+          "html": "A mechanical engineer said, \"It will give you the flexibility to do almost anything."
+        },
+        {
+          "sid": "real-s24",
+          "html": "It is also satisfying to see the effects of what you have done.\""
+        }
+      ]
+    }
+  ],
+  "questions": [
+    {
+      "number": 51,
+      "pill": "时间与数据",
+      "cat": "四级真题阅读 · 2024年12月第1套 · 美国工程领域的女性",
+      "evidenceSid": "real-s4",
+      "hints": [
+        {
+          "title": "定位",
+          "body": "先读 P1–P2，给文中的几个年份和数字做对应。"
+        },
+        {
+          "title": "排干扰",
+          "body": "区分 20 世纪 70 年代的变化和 2000 年后的变化，也区分专业学生比例和行业总人数。"
+        }
+      ],
+      "explain": "正文说 1970 到 1979 年间，工程专业学生中的女性比例从不足 1% 升到 9%。参考选项概括这一阶段女性明显增多；正文的具体统计对象是工程专业学生。后来增长并不一直保持原来的势头。",
+      "prompt": "What does the passage say about the engineering profession in the United States?",
+      "options": [
+        "A. It has seen a change in attitude towards women engineers since 1979.",
+        "B. It witnessed a significant increase in women engineers in the 1970s.",
+        "C. It has experienced the gradual weakening of male dominance.",
+        "D. It boasted the largest number of engineering majors in 2000."
+      ],
+      "answerIndex": 1
+    },
+    {
+      "number": 52,
+      "pill": "长句主干",
+      "cat": "四级真题阅读 · 2024年12月第1套 · 美国工程领域的女性",
+      "evidenceSid": "real-s10",
+      "hints": [
+        {
+          "title": "定位",
+          "body": "到 P4 的引语里找「最大的挑战」在句中的补语。"
+        },
+        {
+          "title": "分主次",
+          "body": "引语后半段说的是让这项挑战变难的处境。先找当事人要坚持做什么。"
+        }
+      ],
+      "explain": "受访者说最难的是一直相信自己。得不到尊重、升职或加薪是使自信难以保持的处境，主干不是说她很难争取某一次升职。",
+      "prompt": "What does one survey taker say was her greatest challenge?",
+      "options": [
+        "A. Not to feel superior to less qualified male engineers.",
+        "B. Not to take seriously all the messages she was getting.",
+        "C. Not to think highly of her qualifications when promoted or given a pay raise.",
+        "D. Not to lose self-confidence though constantly discouraged or unfairly treated."
+      ],
+      "answerIndex": 3
+    },
+    {
+      "number": 53,
+      "pill": "合并人物观点",
+      "cat": "四级真题阅读 · 2024年12月第1套 · 美国工程领域的女性",
+      "evidenceSid": "real-s15",
+      "hints": [
+        {
+          "title": "定位",
+          "body": "P6 两位受访者分别怎么描述自己的处境？"
+        },
+        {
+          "title": "找共同点",
+          "body": "一位说别人如何称呼她们，另一位说她们是否是圈内一员。找能涵盖两处的感受。"
+        }
+      ],
+      "explain": "给女性工程师特意加性别标签，让她们感觉自己始终不是圈内一员。两人的共同点是缺少被接纳的归属感；工作量是另一人的发言。",
+      "prompt": "How do women engineers frequently feel according to the two civil engineers?",
+      "options": [
+        "A. Disqualified on many levels.",
+        "B. Excluded from the group.",
+        "C. Overworked by their organizations.",
+        "D. Looked down upon by male colleagues."
+      ],
+      "answerIndex": 1
+    },
+    {
+      "number": 54,
+      "pill": "原因定位",
+      "cat": "四级真题阅读 · 2024年12月第1套 · 美国工程领域的女性",
+      "evidenceSid": "real-s20",
+      "hints": [
+        {
+          "title": "定位",
+          "body": "P8 从过去转到近年的变化，找解释原因的连接词。"
+        },
+        {
+          "title": "分因果",
+          "body": "不要把变化的结果当成原因。也不要把 P7 育儿造成的困难当作 P8 的解释。"
+        }
+      ],
+      "explain": "P8 直接把年轻女性更受接纳与女性工程师人数上升相联系。工作与家庭的平衡是前一段交代的困难，不是此处给出的解释。",
+      "prompt": "What probably makes young women engineers more accepted nowadays?",
+      "options": [
+        "A. Their success in gaining an equal footing.",
+        "B. Their ability to balance work and family.",
+        "C. The change in their responsibilities.",
+        "D. The increase in their number."
+      ],
+      "answerIndex": 3
+    },
+    {
+      "number": 55,
+      "pill": "由例证推断态度",
+      "cat": "四级真题阅读 · 2024年12月第1套 · 美国工程领域的女性",
+      "evidenceSid": "real-s24",
+      "hints": [
+        {
+          "title": "定位",
+          "body": "看 P9 最后一位工程师用了哪些评价。"
+        },
+        {
+          "title": "推断态度",
+          "body": "区分职业具有什么好处、受访者对职业持什么态度。避开把「有机会」读成「已经做到」。"
+        }
+      ],
+      "explain": "最后一位工程师肯定职业选择的灵活性，也说看到成果会有满足感；结合段首多人肯定职业价值，可推断她们以自己的选择为荣。原话没有说她们已经证明自己什么都能做。",
+      "prompt": "What can we conclude about many female engineers from the statement of a mechanical engineer?",
+      "options": [
+        "A. They take great pride in their chosen career.",
+        "B. They have reaped the benefits of being flexible.",
+        "C. They enjoy doing engineering to the best degree.",
+        "D. They have proved capable of doing almost anything."
+      ],
+      "answerIndex": 0
+    }
+  ],
+  "sentenceAnalysis": {
+    "real-s1": {
+      "translation": "在美国，工程这个行业长期以来一直由男性占多数。",
+      "readingSteps": [
+        {
+          "zh": "美国的工程行业",
+          "en": "Engineering in the U.S."
+        },
+        {
+          "zh": "长期以来一直是",
+          "en": "has long been"
+        },
+        {
+          "zh": "男性占主导的行业",
+          "en": "a male-dominated profession"
+        }
+      ],
+      "grammar": [
+        {
+          "label": "学科还是行业？",
+          "body": "这个句子用 profession 给出范围，engineering 在这里说的是工程这个职业领域。",
+          "focus": "Engineering in the U.S."
+        },
+        {
+          "label": "长期状态",
+          "body": "现在完成时交代从过去持续到文章所说的当时；long 表示持续很久。",
+          "focus": "has long been"
+        },
+        {
+          "label": "谁占主导？",
+          "body": "这个复合形容词描述行业中男性占优势；不意味着没有女性。",
+          "focus": "male-dominated"
+        }
+      ]
+    },
+    "real-s2": {
+      "translation": "五十年前的情况，似乎表明这种局面可能改变。",
+      "readingSteps": [
+        {
+          "zh": "五十年前",
+          "en": "Fifty years ago"
+        },
+        {
+          "zh": "看起来似乎",
+          "en": "it looked like"
+        },
+        {
+          "zh": "这种局面可能会改变",
+          "en": "that might change"
+        }
+      ],
+      "grammar": [
+        {
+          "label": "看起来像是……",
+          "body": "此处 like 后接完整的判断，表示从当时情况推测，并非说眼睛看见了变化。",
+          "focus": "it looked like"
+        },
+        {
+          "label": "that 指的是什么？",
+          "body": "that 是后面小句的主语，指上句男性占多数的格局；might 只说明当时有这种可能。",
+          "focus": "that might change"
+        }
+      ]
+    },
+    "real-s3": {
+      "translation": "1970 年，工程专业学生中，女性所占比例不到 1%。",
+      "readingSteps": [
+        {
+          "zh": "1970 年",
+          "en": "In 1970"
+        },
+        {
+          "zh": "工程专业学生中的女性比例",
+          "en": "the percentage of women majoring in engineering"
+        },
+        {
+          "zh": "不到 1%",
+          "en": "was less than 1%"
+        }
+      ],
+      "grammar": [
+        {
+          "label": "先找中心词",
+          "body": "主语中心是 percentage，所以谓语用单数。上下文比较的是工程专业中女性所占比例。",
+          "focus": "the percentage of women majoring in engineering"
+        },
+        {
+          "label": "主修工程的",
+          "body": "这一分词短语修饰女性，相当于「那些主修工程的女性」。",
+          "focus": "majoring in engineering"
+        }
+      ]
+    },
+    "real-s4": {
+      "translation": "到了 1979 年，这一比例是 9%。",
+      "readingSteps": [
+        {
+          "zh": "1979 年",
+          "en": "In 1979"
+        },
+        {
+          "zh": "这一数字为 9%",
+          "en": "that number was 9%"
+        }
+      ],
+      "grammar": [
+        {
+          "label": "数字指代",
+          "body": "指上一句工程专业学生中的女性比例；从不到 1% 到 9%，比较的是比例。",
+          "focus": "that number"
+        }
+      ]
+    },
+    "real-s5": {
+      "translation": "很多人当时希望女性继续以同样的速度进入这个领域。",
+      "readingSteps": [
+        {
+          "zh": "许多人希望",
+          "en": "Many hoped"
+        },
+        {
+          "zh": "女性将继续进入该领域",
+          "en": "women would continue to enter the field"
+        },
+        {
+          "zh": "增势保持不变",
+          "en": "at the same rate"
+        }
+      ],
+      "grammar": [
+        {
+          "label": "过去的期待",
+          "body": "hoped 后可省略 that。would 是站在过去看后来的事，叙述期待而没有保证它成真。",
+          "focus": "Many hoped women would"
+        },
+        {
+          "label": "保持的是增长势头",
+          "body": "rate 在这里看的是进入工程领域的趋势，不是说比例永远维持在 9%。",
+          "focus": "at the same rate"
+        }
+      ]
+    },
+    "real-s6": {
+      "translation": "可后来的实际情况并非如此。",
+      "readingSteps": [
+        {
+          "zh": "可结果并没有",
+          "en": "But that's not"
+        },
+        {
+          "zh": "按期待的那样发生",
+          "en": "what happened"
+        }
+      ],
+      "grammar": [
+        {
+          "label": "转折提示",
+          "body": "下文要把实际情况和上文的期待做对比。",
+          "focus": "But"
+        },
+        {
+          "label": "发生的实际情况",
+          "body": "what 起「……的事情」这个作用，整个从句说明实际发生了什么；不是一个提问。",
+          "focus": "what happened"
+        }
+      ]
+    },
+    "real-s7": {
+      "translation": "到文章所说的当时，工程专业学生中只有 21% 是女性；自 2000 年起，这个比例就基本没变。",
+      "readingSteps": [
+        {
+          "zh": "到当时，只有 21%",
+          "en": "Today, only 21%"
+        },
+        {
+          "zh": "工程专业的学生是女性",
+          "en": "of engineering majors are women"
+        },
+        {
+          "zh": "这个数字从 2000 年起基本没变",
+          "en": "a number largely unchanged since 2000"
+        }
+      ],
+      "grammar": [
+        {
+          "label": "majors 在这里指人",
+          "body": "和 women 对应，指主修工程的学生，不是在数有多少个工程专业。",
+          "focus": "of engineering majors are women"
+        },
+        {
+          "label": "补充说明这个数字",
+          "body": "逗号后说明的是 21%。largely 是「基本上」；since 给出起点，没说从 1979 年起不变。",
+          "focus": "a number largely unchanged since 2000"
+        }
+      ]
+    },
+    "real-s8": {
+      "translation": "我是一位历史学者，曾和同事一起调查过 251 位女性工程师，她们都在 20 世纪 70 年代大学毕业。",
+      "readingSteps": [
+        {
+          "zh": "我是一名历史学者",
+          "en": "I am a historian"
+        },
+        {
+          "zh": "我与同事一起进行调查",
+          "en": "who, along with my colleagues, surveyed"
+        },
+        {
+          "zh": "对象是 251 位女性工程师",
+          "en": "251 women engineers"
+        },
+        {
+          "zh": "她们在 20 世纪 70 年代大学毕业",
+          "en": "who graduated from college in the 1970s"
+        }
+      ],
+      "grammar": [
+        {
+          "label": "第一个 who",
+          "body": "回指历史学者，即作者，接着介绍作者做的调查。",
+          "focus": "who"
+        },
+        {
+          "label": "与同事一起",
+          "body": "被逗号隔开，是对调查过程的补充；不是后一个 who 的修饰对象。",
+          "focus": "along with my colleagues"
+        },
+        {
+          "label": "第二个 who",
+          "body": "回指最接近的女性工程师，说明受访者的毕业年代；这个年代不是调查发生的时间。",
+          "focus": "who graduated from college in the 1970s"
+        }
+      ]
+    },
+    "real-s9": {
+      "translation": "这些先行者回顾了自己经历的困难，也给如今想进入工程领域的女性提供了建议。",
+      "readingSteps": [
+        {
+          "zh": "这些先行者回顾了",
+          "en": "These pioneers reflected on"
+        },
+        {
+          "zh": "她们曾经面临的困难",
+          "en": "the challenges they faced"
+        },
+        {
+          "zh": "也给女性提出了建议",
+          "en": "and had advice for women"
+        },
+        {
+          "zh": "这些女性如今正在入行",
+          "en": "entering the field today"
+        }
+      ],
+      "grammar": [
+        {
+          "label": "这些人是谁？",
+          "body": "指上一句接受调查的女性工程师；在女性从业者很少的年代，她们率先入行。",
+          "focus": "These pioneers"
+        },
+        {
+          "label": "回想并反思",
+          "body": "指回顾经历、思考经验；这里的 reflect 不表示照出影像。",
+          "focus": "reflected on"
+        },
+        {
+          "label": "省略了关系词",
+          "body": "可在 challenges 后补上 that 或 which；她们是面对困难的人。",
+          "focus": "the challenges they faced"
+        },
+        {
+          "label": "修饰哪群女性？",
+          "body": "分词短语紧跟 women，限定建议对象是如今正在进入工程行业的人。",
+          "focus": "entering the field today"
+        }
+      ]
+    },
+    "real-s10": {
+      "translation": "一位受访者说：最难的是一直相信自己。周围传来的讯息都在告诉她，她永远不会受到同等重视，也不会像男性那样获得晋升或加薪，而在她看来，那些男性明显不如她有资历，也没她聪明。",
+      "readingSteps": [
+        {
+          "zh": "一位受访者解释",
+          "en": "One survey taker explained"
+        },
+        {
+          "zh": "对我来说，最大的难关是",
+          "en": "The greatest challenge for me was"
+        },
+        {
+          "zh": "继续相信自己",
+          "en": "continuing to believe in myself"
+        },
+        {
+          "zh": "可我不断接收到的讯息都是",
+          "en": "when all the messages I was getting were that"
+        },
+        {
+          "zh": "我不会受到重视，也不会获得晋升或加薪",
+          "en": "I would never be taken seriously or promoted or given raises"
+        },
+        {
+          "zh": "和男性得到这些待遇的频率相比",
+          "en": "at the same rate as men"
+        },
+        {
+          "zh": "那些男性明明资历更差，也没有我聪明",
+          "en": "who were clearly less qualified and not as smart as I was"
+        }
+      ],
+      "grammar": [
+        {
+          "label": "难关究竟是什么？",
+          "body": "continuing 作 was 后的补语；相信自己指保持对自身能力的信心。重点是坚持多久都不失去自信。",
+          "focus": "continuing to believe in myself"
+        },
+        {
+          "label": "when 交代处境",
+          "body": "可以理解成「在那样的处境下」，说明保持自信为什么难。",
+          "focus": "when"
+        },
+        {
+          "label": "听到的是种种暗示",
+          "body": "messages 不限于书面消息，可以是工作中反复接收到的信号。I was getting 修饰 messages，省略了关系词。",
+          "focus": "all the messages I was getting"
+        },
+        {
+          "label": "讯息具体是什么？",
+          "body": "were 后的 that 引出解释性从句；先抓住这个结构，再看从句里列出的三种待遇。",
+          "focus": "were that"
+        },
+        {
+          "label": "三个并列的被动",
+          "body": "共用前面的 be，依次是被认真看待、被晋升、被加薪。raises 在这里是名词，指工资的涨幅或加薪。",
+          "focus": "be taken seriously or promoted or given raises"
+        },
+        {
+          "label": "比较的是待遇",
+          "body": "rate 指获得相关待遇的频率或机会，意思是待遇没有达到男同事的水平。",
+          "focus": "at the same rate as men"
+        },
+        {
+          "label": "谁资历更差？",
+          "body": "who 修饰前面的男同事。less qualified 表示条件或资历更不够。这是受访者对那些人的描述。",
+          "focus": "who were clearly less qualified"
+        },
+        {
+          "label": "比较的后半截",
+          "body": "not as…as… 表示「不如……聪明」。最后的 was 后省略前面提过的 smart，避免重复。",
+          "focus": "not as smart as I was"
+        }
+      ]
+    },
+    "real-s11": {
+      "translation": "一位在制造业工作的化学工程师表示同意：只是因为你是女性，你就得额外证明自己的能力。",
+      "readingSteps": [
+        {
+          "zh": "一位在制造业工作的化学工程师",
+          "en": "A chemical engineer who worked in manufacturing"
+        },
+        {
+          "zh": "表示认同",
+          "en": "agreed"
+        },
+        {
+          "zh": "你得证明自己的能力",
+          "en": "You have to prove yourself"
+        },
+        {
+          "zh": "仅仅因为你是女性",
+          "en": "just because you are female"
+        }
+      ],
+      "grammar": [
+        {
+          "label": "定语从句",
+          "body": "who 后这段说明她在哪个领域工作，主句谓语在后面。",
+          "focus": "engineer who worked in manufacturing"
+        },
+        {
+          "label": "证明自己",
+          "body": "不是证明身份，而是用表现让别人承认自己能胜任。",
+          "focus": "to prove yourself"
+        },
+        {
+          "label": "仅仅因为",
+          "body": "just 修饰 because：受到额外要求的原因是性别。",
+          "focus": "just because you are female"
+        }
+      ]
+    },
+    "real-s12": {
+      "translation": "而且，你得付出双倍的努力！",
+      "readingSteps": [
+        {
+          "zh": "而且你还得努力工作",
+          "en": "And you have to work"
+        },
+        {
+          "zh": "付出双倍的努力",
+          "en": "twice as hard"
+        }
+      ],
+      "grammar": [
+        {
+          "label": "两倍比较",
+          "body": "hard 在这里是副词「努力地」。比较对象从上一段语境可知是男同事，后面可以省略，不必再写出来。",
+          "focus": "twice as hard"
+        }
+      ]
+    },
+    "real-s13": {
+      "translation": "一位土木工程师说：别人认定我们是「女性工程师」。",
+      "readingSteps": [
+        {
+          "zh": "一位土木工程师说",
+          "en": "A civil engineer said"
+        },
+        {
+          "zh": "我们被称为「女性工程师」",
+          "en": "We are 'women engineers"
+        }
+      ],
+      "grammar": [
+        {
+          "label": "行业用语",
+          "body": "civil engineer 是做土木工程的工程师；civil 不指普通市民。",
+          "focus": "civil engineer"
+        },
+        {
+          "label": "引号里的标签",
+          "body": "强调别人会特意说出她们的性别。下一句拿男性的称呼做对照。",
+          "focus": "women engineers"
+        }
+      ]
+    },
+    "real-s14": {
+      "translation": "人们不会把男性叫作「男性工程师」——他就只是一个工程师。",
+      "readingSteps": [
+        {
+          "zh": "人们不这样称呼男性",
+          "en": "People don't refer to a man"
+        },
+        {
+          "zh": "给他加上「男性工程师」的称号",
+          "en": "as a 'man engineer"
+        },
+        {
+          "zh": "他就是工程师",
+          "en": "he's an engineer"
+        }
+      ],
+      "grammar": [
+        {
+          "label": "称某人为……",
+          "body": "refer to 某人 as 某个称呼。as 引出别人赋予的称呼，不是说「当他做工程师时」。",
+          "focus": "refer to a man as a 'man engineer"
+        },
+        {
+          "label": "破折号后的对照",
+          "body": "直接说职业、不加性别；男性被视作普通一员。",
+          "focus": "he's an engineer"
+        }
+      ]
+    },
+    "real-s15": {
+      "translation": "这样的区别不断提醒我们：我们在这个圈子里仍没有真正的归属感。",
+      "readingSteps": [
+        {
+          "zh": "我们总被提醒",
+          "en": "We are constantly reminded"
+        },
+        {
+          "zh": "自己并未真正融入",
+          "en": "that we don't truly belong"
+        }
+      ],
+      "grammar": [
+        {
+          "label": "被动与频率",
+          "body": "主语是接受提醒的人，constantly 表示反复发生。这里提醒她们的是周围的行为和称呼。",
+          "focus": "are constantly reminded"
+        },
+        {
+          "label": "有归属感",
+          "body": "belong 可以不带宾语，表示是某个群体的一员、融入环境，不是指所有权。",
+          "focus": "we don't truly belong"
+        }
+      ]
+    },
+    "real-s16": {
+      "translation": "另一位土木工程师说：很多时候，你始终不完全是这个圈子里的一员。",
+      "readingSteps": [
+        {
+          "zh": "另一位土木工程师说",
+          "en": "Another civil engineer stated"
+        },
+        {
+          "zh": "从多方面看",
+          "en": "On many levels"
+        },
+        {
+          "zh": "你从来不完全算这个圈子里的人",
+          "en": "you're never quite one of the groups"
+        }
+      ],
+      "grammar": [
+        {
+          "label": "从很多方面看",
+          "body": "levels 在此是不同层面，不是在说职位等级。",
+          "focus": "On many levels"
+        },
+        {
+          "label": "程度和语气",
+          "body": "never 是否定，quite 强调完整的程度；说的是始终不能完全融入。",
+          "focus": "you're never quite"
+        },
+        {
+          "label": "谁是圈内人",
+          "body": "此处用群体成员的身份表达被接纳感；不必理解为正式的组织资格。",
+          "focus": "one of the groups"
+        }
+      ]
+    },
+    "real-s17": {
+      "translation": "受访女性也谈到了照护家人的责任。",
+      "readingSteps": [
+        {
+          "zh": "她们也谈到",
+          "en": "Women also talked about"
+        },
+        {
+          "zh": "照护家人的责任",
+          "en": "family caregiving responsibilities"
+        }
+      ],
+      "grammar": [
+        {
+          "label": "在家庭中照护谁？",
+          "body": "caregiving 是照看儿童或其他有需要的家人；这里引出工作与家庭的冲突。",
+          "focus": "family caregiving responsibilities"
+        }
+      ]
+    },
+    "real-s18": {
+      "translation": "一位大型化工公司的退休副总裁说：年轻女性工程师在有孩子以前尚能与男性处于同一起点，有孩子之后，她们既要费力兼顾工作与家庭，又要和不承担同样家庭责任的男性竞争。",
+      "readingSteps": [
+        {
+          "zh": "一家大化工公司的退休副总裁说",
+          "en": "A retired vice president from a major chemical company stated"
+        },
+        {
+          "zh": "年轻女性工程师原本处在平等起点",
+          "en": "Young women engineers are on an equal footing"
+        },
+        {
+          "zh": "这种情况持续到有孩子时",
+          "en": "until they have children"
+        },
+        {
+          "zh": "那以后，她们很难兼顾工作和家庭",
+          "en": "then they struggle to balance work and family"
+        },
+        {
+          "zh": "还要和没有同等家庭负担的男性竞争",
+          "en": "and compete with men who don't have the same household responsibilities"
+        }
+      ],
+      "grammar": [
+        {
+          "label": "处在同等地位",
+          "body": "这里比较的是从事同类工作时的处境；footing 是比喻，不是脚步。",
+          "focus": "on an equal footing"
+        },
+        {
+          "label": "平等只持续到什么时候？",
+          "body": "until 标出前面状态的界限。有孩子后情况变化；不是「有了孩子才平等」。",
+          "focus": "until they have children"
+        },
+        {
+          "label": "尽力做却有困难",
+          "body": "struggle 后接不定式，表示做到这件事并不容易。balance 表示兼顾两方面。",
+          "focus": "struggle to balance work and family"
+        },
+        {
+          "label": "谁没有同等家庭负担？",
+          "body": "who 修饰的是要与她们竞争的男性；the same 指与受访者所说的女性家庭负担作比较。",
+          "focus": "who don't have the same household responsibilities"
+        }
+      ]
+    },
+    "real-s19": {
+      "translation": "不过，这些年来情况已经发生了很大变化。",
+      "readingSteps": [
+        {
+          "zh": "不过，这么多年过去",
+          "en": "But over the years"
+        },
+        {
+          "zh": "情况已经变了很多",
+          "en": "things have changed a lot"
+        }
+      ],
+      "grammar": [
+        {
+          "label": "转折到现在",
+          "body": "上文讲过去的障碍，后面转向改善之处。",
+          "focus": "But"
+        },
+        {
+          "label": "到当时积累的变化",
+          "body": "现在完成时把多年来的改变与当时的状态连起来；a lot 说明幅度。",
+          "focus": "have changed a lot"
+        }
+      ]
+    },
+    "real-s20": {
+      "translation": "年轻的女性工程师如今更容易被接纳，主要因为从业的女性人数更多了。",
+      "readingSteps": [
+        {
+          "zh": "年轻女性工程师更容易被接纳",
+          "en": "Young women engineers are more accepted"
+        },
+        {
+          "zh": "主要是因为",
+          "en": "mostly because"
+        },
+        {
+          "zh": "她们的人数更多了",
+          "en": "there are just more of them"
+        }
+      ],
+      "grammar": [
+        {
+          "label": "更被接受",
+          "body": "被动结构说的是环境对女性的接纳程度；more 修饰接纳程度，和后半句的「人数更多」是两件事。",
+          "focus": "are more accepted"
+        },
+        {
+          "label": "主要原因",
+          "body": "mostly 指主要原因，不表示唯一原因或「大多数女性」。",
+          "focus": "mostly because"
+        },
+        {
+          "label": "更多的是谁？",
+          "body": "them 指女性工程师；这句说明人数增长，而不是女性承担了更多责任。",
+          "focus": "more of them"
+        }
+      ]
+    },
+    "real-s21": {
+      "translation": "很多女性工程师都对自己选择的职业赞赏有加，肯定它带来的好处。",
+      "readingSteps": [
+        {
+          "zh": "许多女性工程师都称赞",
+          "en": "Many women engineers hailed"
+        },
+        {
+          "zh": "她们选择的职业所带来的好处",
+          "en": "the benefits of their chosen career"
+        }
+      ],
+      "grammar": [
+        {
+          "label": "称赞",
+          "body": "这里是公开肯定职业的好处，不是「向某人打招呼」。",
+          "focus": "hailed"
+        },
+        {
+          "label": "自己选择的职业",
+          "body": "chosen 修饰 career，交代是谁选的，从前文可知就是这些女性。",
+          "focus": "their chosen career"
+        }
+      ]
+    },
+    "real-s22": {
+      "translation": "一位制造业项目经理说，工程是最好的学位选择。",
+      "readingSteps": [
+        {
+          "zh": "一位制造业项目经理表示",
+          "en": "A program manager in manufacturing stated"
+        },
+        {
+          "zh": "工程是最好的学位选择",
+          "en": "that engineering is the best degree"
+        }
+      ],
+      "grammar": [
+        {
+          "label": "职业与领域",
+          "body": "program manager 管理项目，后面的介词短语说明她在制造业工作。",
+          "focus": "program manager in manufacturing"
+        },
+        {
+          "label": "这里的 degree",
+          "body": "指学历或学位选择，不表示「程度」；这是受访者自己的评价。",
+          "focus": "that engineering is the best degree"
+        }
+      ]
+    },
+    "real-s23": {
+      "translation": "一位机械工程师说：学工程让你有灵活选择的余地，几乎什么领域都可以去尝试。",
+      "readingSteps": [
+        {
+          "zh": "一位机械工程师说",
+          "en": "A mechanical engineer said"
+        },
+        {
+          "zh": "它会给你灵活选择的空间",
+          "en": "It will give you the flexibility"
+        },
+        {
+          "zh": "几乎可以尝试任何事情",
+          "en": "to do almost anything"
+        }
+      ],
+      "grammar": [
+        {
+          "label": "它指什么？",
+          "body": "这里的 it 有实际指代，回指工程专业或学位。留意和下一句开头的形式主语对比。",
+          "focus": "It"
+        },
+        {
+          "label": "选择的灵活性",
+          "body": "不定式说明灵活性体现在哪；almost 保留限度，不是保证每件事都做得到。",
+          "focus": "the flexibility to do almost anything"
+        }
+      ]
+    },
+    "real-s24": {
+      "translation": "看到自己做出的工作产生了实际效果，也是件令人满足的事。",
+      "readingSteps": [
+        {
+          "zh": "这也很让人有成就感",
+          "en": "It is also satisfying"
+        },
+        {
+          "zh": "看到它带来的效果",
+          "en": "to see the effects"
+        },
+        {
+          "zh": "也就是你所做的工作带来的效果",
+          "en": "of what you have"
+        }
+      ],
+      "grammar": [
+        {
+          "label": "形式主语",
+          "body": "此处 it 不回指工程学位；真正令人满足的是后面的「看到工作成果」这件事。",
+          "focus": "It is also satisfying to see"
+        },
+        {
+          "label": "什么产生了效果？",
+          "body": "what 引出「你已经做过的事」，of 把这件事和它造成的效果连起来。",
+          "focus": "the effects of what you have"
+        }
+      ]
+    }
+  },
+  "zhSummary": "从女性进入工程专业的人数变化说起，通过访谈展示早期从业者的处境，以及她们对职业价值的看法。",
+  "answers": {
+    "0": {
+      "chosenIdx": 2,
+      "ok": false,
+      "guess": false,
+      "hintsUsed": 0
+    },
+    "1": {
+      "chosenIdx": 3,
+      "ok": true,
+      "guess": false,
+      "hintsUsed": 0
+    },
+    "2": {
+      "chosenIdx": 0,
+      "ok": false,
+      "guess": false,
+      "hintsUsed": 0
+    },
+    "3": {
+      "chosenIdx": 3,
+      "ok": true,
+      "guess": false,
+      "hintsUsed": 0
+    },
+    "4": {
+      "chosenIdx": 0,
+      "ok": true,
+      "guess": false,
+      "hintsUsed": 0
+    }
+  },
+  "notes": [],
+  "sourceSnapshot": true,
+  "completedAt": "2026-12-04T23:49:55+08:00",
+  "finishedLogged": true
+}

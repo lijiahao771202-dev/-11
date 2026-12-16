@@ -1,0 +1,793 @@
+{
+  "id": "cet4-real-202306-set3-homelessness",
+  "title": "2023年6月四级真题 · 洛杉矶的无家可归问题",
+  "level": "四级 · 仔细阅读",
+  "subtitle": "第3套 · Section C · Passage Two · 第51—55题",
+  "exam": {
+    "type": "CET-4",
+    "year": 2023,
+    "month": 6,
+    "set": 3,
+    "passage": 2
+  },
+  "source": {
+    "kind": "past-paper",
+    "path": "四级真题/2023年6月CET4/2023年6月大学英语四级考试真题 卷3 .pdf",
+    "answerPath": "四级真题/2023年6月CET4/2023年6月大学英语四级考试答案及解析 卷3 .pdf",
+    "materialLabel": "本地四级真题原卷与配套参考答案 · 2023年6月第3套",
+    "page": "原卷 PDF 第5—6页，第51—55题；配套答案 PDF 第7—8页",
+    "teachingNote": "英文原文、原题和选项按本地原卷核对；中文译文、语法、提示及解题讲解由 AI 补充。答案为本地配套资料参考答案。"
+  },
+  "paragraphs": [
+    {
+      "label": "P1",
+      "sentences": [
+        {
+          "sid": "p1s1",
+          "html": "There are close to 58,000 homeless people in Los Angeles county."
+        },
+        {
+          "sid": "p1s2",
+          "html": "That's a shocking and tragic number for a region that's home to some of the richest people in the world."
+        },
+        {
+          "sid": "p1s3",
+          "html": "At last, the problem became so acute-and so visible-that Los Angeles took extraordinary action."
+        },
+        {
+          "sid": "p1s4",
+          "html": "The citizens of this county voted in November 2016 and again in March 2017 to raise their own taxes."
+        },
+        {
+          "sid": "p1s5",
+          "html": "The purpose of such action is to fund an enormous multibillion-dollar, 10-year program of housing and social services for the homeless."
+        }
+      ]
+    },
+    {
+      "label": "P2",
+      "sentences": [
+        {
+          "sid": "p2s1",
+          "html": "As a result, Los Angeles now has its best chance in decades to combat homelessness."
+        },
+        {
+          "sid": "p2s2",
+          "html": "This is an opportunity that surely all can agree must not be wasted."
+        },
+        {
+          "sid": "p2s3",
+          "html": "It is neither desirable nor morally acceptable nor practical for this county to tolerate the signs of deprivation more commonly associated with the slums (贫民窟) of Rio de Janiero."
+        }
+      ]
+    },
+    {
+      "label": "P3",
+      "sentences": [
+        {
+          "sid": "p3s1",
+          "html": "How did we get here?"
+        },
+        {
+          "sid": "p3s2",
+          "html": "For as long as there are homeless people, there is a tendency to blame the victims themselves for their condition—to see their failure to thrive as an issue of character, of moral weakness, of laziness."
+        },
+        {
+          "sid": "p3s3",
+          "html": "But contrary to popular belief, the homeless in Los Angeles are not mostly mentally ill or drug addicted or frightening, although a sizable minority meet some of those descriptions."
+        },
+        {
+          "sid": "p3s4",
+          "html": "Today, a greater and greater proportion of people living on the streets are there because of bad luck or a series of mistakes, or because the economy forgot them—they lost a job or were evicted (逐出) or fled an abusive marriage just as the housing market was growing increasingly unforgiving."
+        }
+      ]
+    },
+    {
+      "label": "P4",
+      "sentences": [
+        {
+          "sid": "p4s1",
+          "html": "The challenges are enormous, even if everyone is pulling in the same direction."
+        },
+        {
+          "sid": "p4s2",
+          "html": "That reality was driven home this month by a new Los Angeles Homeless Services Authority report showing that the county's homeless population is growing faster than the supply of new housing."
+        }
+      ]
+    },
+    {
+      "label": "P5",
+      "sentences": [
+        {
+          "sid": "p5s1",
+          "html": "In the world's richest nation, homelessness on this scale should be shameful and shocking."
+        },
+        {
+          "sid": "p5s2",
+          "html": "But most Los Angeles residents are no longer either shocked or shamed."
+        },
+        {
+          "sid": "p5s3",
+          "html": "Increasingly, we are uncomfortable, annoyed, disgusted, scared or unaware."
+        },
+        {
+          "sid": "p5s4",
+          "html": "Compassion (同情心) is being replaced by resignation."
+        }
+      ]
+    }
+  ],
+  "questions": [
+    {
+      "number": 51,
+      "prompt": "Why did the citizens of Los Angeles vote to raise their own taxes?",
+      "options": [
+        "A) To combat the county's homelessness.",
+        "B) To reform the county's service system.",
+        "C) To fund the development of local infrastructure.",
+        "D) To narrow the gap between the rich and the poor."
+      ],
+      "promptZh": "洛杉矶居民为什么投票提高自己缴纳的税款？",
+      "optionsZh": [
+        "为了解决该县的无家可归问题。",
+        "为了改革该县的服务体系。",
+        "为了资助当地基础设施发展。",
+        "为了缩小贫富差距。"
+      ],
+      "answerIndex": 0,
+      "evidenceSid": "p1s5",
+      "pill": "目的细节",
+      "cat": "四级真题阅读 · 洛杉矶的无家可归问题 · 目的细节",
+      "hints": [
+        {
+          "title": "先定位",
+          "body": "在首段找到投票之后直接说明目的的句子。"
+        },
+        {
+          "title": "再比较",
+          "body": "把资金明确服务的对象与更宽泛的社会目标区分开。"
+        }
+      ],
+      "explain": "选 A。首段末句说明资金用于为无家可归者提供住房与社会服务。B、C、D 即使看似有道理，也不是这项加税行动在原文中写明的直接目的。"
+    },
+    {
+      "number": 52,
+      "prompt": "What do people tend to believe about the homeless?",
+      "options": [
+        "A) They seldom meet the descriptions of homelessness.",
+        "B) They are the victims of fast economic development.",
+        "C) They are responsible for their own condition.",
+        "D) They account for the majority of drug addicts."
+      ],
+      "promptZh": "人们倾向于怎样看待无家可归者？",
+      "optionsZh": [
+        "他们很少符合无家可归者的描述。",
+        "他们是经济快速发展的受害者。",
+        "他们应对自己的处境负责。",
+        "他们占吸毒成瘾者的大多数。"
+      ],
+      "answerIndex": 2,
+      "evidenceSid": "p3s2",
+      "pill": "区分成见与作者观点",
+      "cat": "四级真题阅读 · 洛杉矶的无家可归问题 · 区分成见与作者观点",
+      "hints": [
+        {
+          "title": "先定位",
+          "body": "看第三段开头 blame the victims themselves 所在句。"
+        },
+        {
+          "title": "再比较",
+          "body": "问题问人们倾向于相信什么；别把后面作者反驳成见的内容当成答案。"
+        }
+      ],
+      "explain": "选 C。人们常 blame the victims themselves for their condition，认为当事人自身性格或懒惰导致处境。作者接下来正反对这种简单归因。A、B 不是这种成见；D 偷换了无家可归者与吸毒成瘾者的比例关系。"
+    },
+    {
+      "number": 53,
+      "prompt": "What is one of the causes for more and more people in Los Angeles to become homeless?",
+      "options": [
+        "A) They find it increasingly difficult to afford a place to live.",
+        "B) The divorce rate in the county has been on a steady rise.",
+        "C) They have been compelled to take low-paying jobs.",
+        "D) The society fails to forgive them for their mistakes."
+      ],
+      "promptZh": "造成越来越多洛杉矶人无家可归的原因之一是什么？",
+      "optionsZh": [
+        "他们发现自己越来越难以负担住所。",
+        "该县离婚率一直稳步上升。",
+        "他们被迫从事低薪工作。",
+        "社会不肯原谅他们的错误。"
+      ],
+      "answerIndex": 0,
+      "evidenceSid": "p3s4",
+      "pill": "比喻与因果",
+      "cat": "四级真题阅读 · 洛杉矶的无家可归问题 · 比喻与因果",
+      "hints": [
+        {
+          "title": "先定位",
+          "body": "定位第三段末尾讲实际原因的长句。"
+        },
+        {
+          "title": "再比较",
+          "body": "the housing market was growing increasingly unforgiving 是住房市场的比喻，别按“原谅”字面理解。"
+        }
+      ],
+      "explain": "选 A。人们失业、被逐出住所或逃离不幸婚姻，同时住房市场 increasingly unforgiving，意即住房越来越难以负担。B 没有离婚率数据；C 把失业换成低薪就业；D 将住房市场的比喻错解为社会不肯原谅。"
+    },
+    {
+      "number": 54,
+      "prompt": "What do we learn from the new Los Angeles Homeless Services Authority report?",
+      "options": [
+        "A) Supplying enough job opportunities for the homeless remains a challenge.",
+        "B) Everyone is pulling in the same direction to solve the homelessness problem.",
+        "C) The increase in new housing falls short of the demand of the growing homeless population.",
+        "D) Los Angeles' homeless condition is deteriorating faster than many people predict."
+      ],
+      "promptZh": "从洛杉矶无家可归者服务管理局的新报告中，我们了解到什么？",
+      "optionsZh": [
+        "给无家可归者提供足够工作机会仍是一项挑战。",
+        "每个人都正同心协力解决无家可归问题。",
+        "新增住房的供给赶不上日益增长的无家可归人口需求。",
+        "洛杉矶的无家可归状况恶化得比许多人预测的更快。"
+      ],
+      "answerIndex": 2,
+      "evidenceSid": "p4s2",
+      "pill": "比较关系",
+      "cat": "四级真题阅读 · 洛杉矶的无家可归问题 · 比较关系",
+      "hints": [
+        {
+          "title": "先定位",
+          "body": "看第四段 report showing that 后面的比较句。"
+        },
+        {
+          "title": "再比较",
+          "body": "留意 faster than 比较哪两个量；even if 的假设不能当作已证实事实。"
+        }
+      ],
+      "explain": "选 C。报告说无家可归人口 growing faster than the supply of new housing，即住房增长赶不上人口需求。A 换成工作岗位；B 把让步假设当事实；D 添入原文没有的“许多人预测”。"
+    },
+    {
+      "number": 55,
+      "prompt": "How do most Los Angeles residents now feel about homelessness?",
+      "options": [
+        "A) They are increasingly ashamed about its scale.",
+        "B) They find it no more scaring than it appears.",
+        "C) They are less and less indifferent to it.",
+        "D) They no longer find it shocking."
+      ],
+      "promptZh": "多数洛杉矶居民如今对无家可归现象有什么感受？",
+      "optionsZh": [
+        "他们对其规模越来越感到羞愧。",
+        "他们认为它并没有看起来那么可怕。",
+        "他们对此越来越不漠视。",
+        "他们不再觉得它令人震惊。"
+      ],
+      "answerIndex": 3,
+      "evidenceSid": "p5s2",
+      "pill": "态度与否定",
+      "cat": "四级真题阅读 · 洛杉矶的无家可归问题 · 态度与否定",
+      "hints": [
+        {
+          "title": "先定位",
+          "body": "定位末段 But 后的实际反应，区分作者认为应该如何与居民实际上如何。"
+        },
+        {
+          "title": "再比较",
+          "body": "读清 no longer 的否定范围，以及末句同情心变化的方向。"
+        }
+      ],
+      "explain": "选 D。most ... are no longer either shocked or shamed，直接表示不再震惊或羞愧。A 与此相反；B 原文未作“看起来”与实际的程度比较；C 是越来越不漠视，而原文说同情正在被无奈麻木取代，方向相反。"
+    }
+  ],
+  "sentenceAnalysis": {
+    "p1s1": {
+      "translation": "洛杉矶县有将近五万八千名无家可归者。",
+      "readingSteps": [
+        {
+          "en": "There are close to 58,000 homeless people",
+          "zh": "有将近五万八千名无家可归者"
+        },
+        {
+          "en": "in Los Angeles county",
+          "zh": "在洛杉矶县"
+        }
+      ],
+      "grammar": [
+        {
+          "focus": "There are close to 58,000 homeless people",
+          "label": "there be / close to",
+          "body": "There are 表示有、存在；close to 在数字前表示接近、大约，不是空间距离近。homeless 是无家可归的，-less 表示缺少。"
+        },
+        {
+          "focus": "in Los Angeles county",
+          "label": "数字属于原文语境",
+          "body": "这里保存考试文章当时的数字，不是当前人口统计。county 是县级行政区域，与 city 城市不同。"
+        }
+      ]
+    },
+    "p1s2": {
+      "translation": "对于一个住着一些世界最富有人群的地区来说，这个数字令人震惊而悲哀。",
+      "readingSteps": [
+        {
+          "en": "That's a shocking and tragic number",
+          "zh": "这是一个令人震惊而悲哀的数字"
+        },
+        {
+          "en": "for a region that's home to some of the richest people in the world",
+          "zh": "对一个有部分世界最富有人群居住的地区而言"
+        }
+      ],
+      "grammar": [
+        {
+          "focus": "That's a shocking and tragic number",
+          "label": "that 指前面的数字",
+          "body": "shocking 和 tragic 并列修饰 number；不是说这些无家可归者令人厌恶。"
+        },
+        {
+          "focus": "for a region that's home to some of the richest people in the world",
+          "label": "be home to / that 定语从句",
+          "body": "that 修饰 region；be home to 是……的家园、居住地。some of 指其中一部分。for 引出作者评价的对象。"
+        }
+      ]
+    },
+    "p1s3": {
+      "translation": "最终，问题严重而显眼到如此地步，以至于洛杉矶采取了非同寻常的行动。",
+      "readingSteps": [
+        {
+          "en": "At last",
+          "zh": "最终"
+        },
+        {
+          "en": "the problem became so acute-and so visible-that",
+          "zh": "问题变得如此严重、如此显眼，以至于"
+        },
+        {
+          "en": "Los Angeles took extraordinary action",
+          "zh": "洛杉矶采取了非同寻常的行动"
+        }
+      ],
+      "grammar": [
+        {
+          "focus": "the problem became so acute-and so visible-that",
+          "label": "so + 形容词 + that",
+          "body": "acute 在这里是严重的，不是锐角的。破折号中的 and so visible 补充同一个问题的另一特点；先抓 so acute that 这个结果结构。"
+        },
+        {
+          "focus": "Los Angeles took extraordinary action",
+          "label": "take action：采取行动",
+          "body": "that 后是结果从句。extraordinary 修饰 action，说明行动超出一般做法。"
+        }
+      ]
+    },
+    "p1s4": {
+      "translation": "该县居民分别在 2016 年 11 月和 2017 年 3 月投票，决定提高自己缴纳的税款。",
+      "readingSteps": [
+        {
+          "en": "The citizens of this county voted",
+          "zh": "该县居民投票"
+        },
+        {
+          "en": "in November 2016 and again in March 2017",
+          "zh": "在 2016 年 11 月及 2017 年 3 月再次"
+        },
+        {
+          "en": "to raise their own taxes",
+          "zh": "决定提高自己的税款"
+        }
+      ],
+      "grammar": [
+        {
+          "focus": "The citizens of this county voted",
+          "label": "of this county 修饰 citizens",
+          "body": "主干是 citizens voted；不要把 county 当作主语。this county 指洛杉矶县。"
+        },
+        {
+          "focus": "to raise their own taxes",
+          "label": "vote to do：投票决定做",
+          "body": "raise 是提高、增加；their own 强调居民同意增加自己的税负，而不是只给别人加税。"
+        }
+      ]
+    },
+    "p1s5": {
+      "translation": "此举旨在为一项规模达数十亿美元、为期十年的计划筹资，向无家可归者提供住房和社会服务。",
+      "readingSteps": [
+        {
+          "en": "The purpose of such action is",
+          "zh": "这项行动的目的是"
+        },
+        {
+          "en": "to fund an enormous multibillion-dollar, 10-year program",
+          "zh": "资助一项数十亿美元、为期十年的大型计划"
+        },
+        {
+          "en": "of housing and social services for the homeless",
+          "zh": "为无家可归者提供住房和社会服务的"
+        }
+      ],
+      "grammar": [
+        {
+          "focus": "The purpose of such action is",
+          "label": "purpose of：……的目的",
+          "body": "such action 回指居民投票加税；is 后的不定式说明目的是什么。"
+        },
+        {
+          "focus": "to fund an enormous multibillion-dollar, 10-year program",
+          "label": "fund 作动词 / 复合形容词",
+          "body": "fund 是提供资金；multibillion-dollar 表示涉及多个十亿美元，10-year 作定语所以 year 不加 s。"
+        },
+        {
+          "focus": "of housing and social services for the homeless",
+          "label": "the + 形容词：一类人",
+          "body": "the homeless 指无家可归的人们。of 说明计划内容，for 说明服务对象。"
+        }
+      ]
+    },
+    "p2s1": {
+      "translation": "因此，洛杉矶如今拥有了数十年来解决无家可归问题的最佳机会。",
+      "readingSteps": [
+        {
+          "en": "As a result",
+          "zh": "因此、结果"
+        },
+        {
+          "en": "Los Angeles now has its best chance in decades",
+          "zh": "洛杉矶现在有了数十年来最好的机会"
+        },
+        {
+          "en": "to combat homelessness",
+          "zh": "来解决无家可归问题"
+        }
+      ],
+      "grammar": [
+        {
+          "focus": "As a result",
+          "label": "as a result：独立因果短语",
+          "body": "整个短语承接前段的筹资计划。它后面不直接接原因名词；as a result of + 名词才是由于……。"
+        },
+        {
+          "focus": "Los Angeles now has its best chance in decades",
+          "label": "in decades：数十年来",
+          "body": "its 指洛杉矶；in decades 限定 best 的比较时间范围，不是说机会要持续几十年。"
+        },
+        {
+          "focus": "to combat homelessness",
+          "label": "chance to do",
+          "body": "to combat 修饰 chance，说明做什么的机会；combat 在这里是应对、解决社会问题，不是实际交战。"
+        }
+      ]
+    },
+    "p2s2": {
+      "translation": "这无疑是一个所有人都能同意绝不能浪费的机会。",
+      "readingSteps": [
+        {
+          "en": "This is an opportunity",
+          "zh": "这是一个机会"
+        },
+        {
+          "en": "that surely all can agree must not be wasted",
+          "zh": "所有人无疑都能同意，它决不能被浪费"
+        }
+      ],
+      "grammar": [
+        {
+          "focus": "that surely all can agree must not be wasted",
+          "label": "嵌入成分与定语从句主干",
+          "body": "that 修饰 opportunity，主干可先读 an opportunity that must not be wasted。all can agree 是嵌入的“人人都能同意”；must not 是绝不能，be wasted 是被浪费。"
+        }
+      ]
+    },
+    "p2s3": {
+      "translation": "对该县而言，容忍那些更常见于里约热内卢贫民窟的贫困迹象，既不可取，也不合道德，更不现实。",
+      "readingSteps": [
+        {
+          "en": "It is neither desirable nor morally acceptable nor practical",
+          "zh": "这既不可取，也不合道德，更不现实"
+        },
+        {
+          "en": "for this county to tolerate the signs of deprivation",
+          "zh": "让这个县容忍贫困迹象这件事"
+        },
+        {
+          "en": "more commonly associated with the slums (贫民窟) of Rio de Janiero",
+          "zh": "这些迹象更常与里约热内卢的贫民窟联系起来"
+        }
+      ],
+      "grammar": [
+        {
+          "focus": "It is neither desirable nor morally acceptable nor practical",
+          "label": "形式主语 it / 多项否定",
+          "body": "真正的主语是后面的 to tolerate ...；neither ... nor ... nor ... 连续否定三个评价。morally 修饰 acceptable，表示在道德上可接受。"
+        },
+        {
+          "focus": "for this county to tolerate the signs of deprivation",
+          "label": "for + 逻辑主语 + to do",
+          "body": "this county 是 tolerate 的逻辑主语。deprivation 表示基本生活条件匮乏，不是普通的个人情绪低落。"
+        },
+        {
+          "focus": "more commonly associated with the slums (贫民窟) of Rio de Janiero",
+          "label": "过去分词修饰 signs",
+          "body": "associated with 修饰 the signs of deprivation，相当于 that are associated with。原卷人名地名拼写按资料保留；这里理解为里约热内卢即可。"
+        }
+      ]
+    },
+    "p3s1": {
+      "translation": "我们怎么会走到这一步？",
+      "readingSteps": [
+        {
+          "en": "How did we get here?",
+          "zh": "我们怎么会落到这种局面？"
+        }
+      ],
+      "grammar": [
+        {
+          "focus": "How did we get here?",
+          "label": "get here 的比喻义",
+          "body": "here 回指前面如此严重的社会状况，不是在问走路路线。疑问句用 did 后，get 保持原形。"
+        }
+      ]
+    },
+    "p3s2": {
+      "translation": "只要无家可归现象存在，人们就倾向于把处境归咎于当事人自己，认为他们未能过好生活，是性格、道德薄弱或懒惰的问题。",
+      "readingSteps": [
+        {
+          "en": "For as long as there are homeless people",
+          "zh": "只要无家可归者仍然存在"
+        },
+        {
+          "en": "there is a tendency to blame the victims themselves for their condition",
+          "zh": "人们倾向于因受害者的处境而责怪他们自己"
+        },
+        {
+          "en": "to see their failure to thrive as an issue of character, of moral weakness, of laziness",
+          "zh": "把他们未能过好生活看作性格、道德薄弱和懒惰的问题"
+        }
+      ],
+      "grammar": [
+        {
+          "focus": "For as long as there are homeless people",
+          "label": "for as long as：在……存在的整个期间",
+          "body": "这里强调这种指责长期存在，近似“只要还有……就……”。there are 仍是存在结构。"
+        },
+        {
+          "focus": "there is a tendency to blame the victims themselves for their condition",
+          "label": "tendency to do / blame A for B",
+          "body": "there is a tendency 是有一种倾向；to blame 说明倾向的内容。themselves 强调受害者本人，their condition 指无家可归的境遇。"
+        },
+        {
+          "focus": "to see their failure to thrive as an issue of character, of moral weakness, of laziness",
+          "label": "see A as B：把 A 视作 B",
+          "body": "破折号后解释前面的指责。failure to thrive 是未能兴旺、好好生活；后面三个 of 短语并列说明人们归咎的方面。这是社会成见，不是作者认可的判断。"
+        }
+      ]
+    },
+    "p3s3": {
+      "translation": "但与普遍看法相反，洛杉矶的大多数无家可归者并非精神患病、吸毒成瘾或令人害怕，尽管相当一部分少数人符合其中某些描述。",
+      "readingSteps": [
+        {
+          "en": "But contrary to popular belief",
+          "zh": "但与普遍看法相反"
+        },
+        {
+          "en": "the homeless in Los Angeles are not mostly mentally ill or drug addicted or frightening",
+          "zh": "洛杉矶的无家可归者大多并非患精神疾病、吸毒成瘾或可怕的人"
+        },
+        {
+          "en": "although a sizable minority meet some of those descriptions",
+          "zh": "尽管相当一部分少数人符合其中一些描述"
+        }
+      ],
+      "grammar": [
+        {
+          "focus": "But contrary to popular belief",
+          "label": "contrary to：与……相反",
+          "body": "to 是介词，后接名词 belief；这段明确转向纠正成见。popular 这里是普遍的，不是受喜爱的。"
+        },
+        {
+          "focus": "the homeless in Los Angeles are not mostly mentally ill or drug addicted or frightening",
+          "label": "not mostly：否定多数，非否定全部",
+          "body": "作者没有说所有人都完全不符合这些描述。mentally 修饰 ill；frightening 是令人害怕，frightened 才是自己害怕。"
+        },
+        {
+          "focus": "although a sizable minority meet some of those descriptions",
+          "label": "although + 完整从句",
+          "body": "although 引导让步，后面有主语 minority 和谓语 meet；不能换成 despite 后仍保留整句。meet descriptions 是符合描述，不是与描述见面。"
+        }
+      ]
+    },
+    "p3s4": {
+      "translation": "如今，越来越多的人流落街头，是因为运气不佳、一连串失误，或被经济发展抛下：他们失业、被逐出住所，或逃离有虐待的不幸婚姻，而此时住房市场变得越来越难以承受。",
+      "readingSteps": [
+        {
+          "en": "Today, a greater and greater proportion of people living on the streets are there",
+          "zh": "如今，流落街头的人中越来越大的一部分处于这种境地"
+        },
+        {
+          "en": "because of bad luck or a series of mistakes",
+          "zh": "由于坏运气或一连串失误"
+        },
+        {
+          "en": "or because the economy forgot them",
+          "zh": "或因为经济发展把他们抛下"
+        },
+        {
+          "en": "they lost a job or were evicted (逐出) or fled an abusive marriage",
+          "zh": "他们失业、被驱逐或逃离有虐待的婚姻"
+        },
+        {
+          "en": "just as the housing market was growing increasingly unforgiving",
+          "zh": "恰逢住房市场变得越来越难以承受"
+        }
+      ],
+      "grammar": [
+        {
+          "focus": "Today, a greater and greater proportion of people living on the streets are there",
+          "label": "主干与后置修饰",
+          "body": "主干先读 a ... proportion of people are there。living on the streets 修饰 people；there 指街头，greater and greater 是越来越大的。"
+        },
+        {
+          "focus": "because of bad luck or a series of mistakes",
+          "label": "because of + 名词短语",
+          "body": "bad luck 和 a series of mistakes 都是名词短语；这里用 because of。series of 是一连串，不是单次失误。"
+        },
+        {
+          "focus": "or because the economy forgot them",
+          "label": "because + 完整句子",
+          "body": "这里有主语 the economy 和谓语 forgot，所以用 because 而不是 because of。经济遗忘他们是拟人，表示没能让他们获得基本保障。"
+        },
+        {
+          "focus": "they lost a job or were evicted (逐出) or fled an abusive marriage",
+          "label": "破折号后的具体解释",
+          "body": "三个经历并列；were evicted 是被动语态，fled 是 flee 的过去式。它们解释被经济抛下的处境，不是三个新的总论点。"
+        },
+        {
+          "focus": "just as the housing market was growing increasingly unforgiving",
+          "label": "just as / grow + 形容词",
+          "body": "just as 是恰好在……时；grow 在这里是变得。unforgiving 比喻对经济困难者毫不宽容，结合住房语境理解为越来越难负担，并非社会拒绝原谅个人错误。"
+        }
+      ]
+    },
+    "p4s1": {
+      "translation": "即使所有人都朝同一方向努力，挑战仍然巨大。",
+      "readingSteps": [
+        {
+          "en": "The challenges are enormous",
+          "zh": "挑战十分巨大"
+        },
+        {
+          "en": "even if everyone is pulling in the same direction",
+          "zh": "即使人人都朝同一方向努力"
+        }
+      ],
+      "grammar": [
+        {
+          "focus": "even if everyone is pulling in the same direction",
+          "label": "even if：让步条件",
+          "body": "even if 是即使、哪怕，不表示文中已经确认大家齐心协力。pull in the same direction 比喻目标一致、共同努力。"
+        }
+      ]
+    },
+    "p4s2": {
+      "translation": "本月洛杉矶无家可归者服务管理局的一份新报告让人深刻认识到这一现实：该县无家可归人口的增长快于新住房供给的增长。",
+      "readingSteps": [
+        {
+          "en": "That reality was driven home this month",
+          "zh": "本月，这一现实让人有了深刻认识"
+        },
+        {
+          "en": "by a new Los Angeles Homeless Services Authority report",
+          "zh": "通过管理局的一份新报告"
+        },
+        {
+          "en": "showing that the county's homeless population is growing faster than the supply of new housing",
+          "zh": "报告显示无家可归人口增长快于新住房供给"
+        }
+      ],
+      "grammar": [
+        {
+          "focus": "That reality was driven home this month",
+          "label": "drive something home：使人深刻认识",
+          "body": "不是把现实开车送回家。被动语态 was driven home 强调现实被清楚揭示；that reality 指挑战依然巨大。"
+        },
+        {
+          "focus": "by a new Los Angeles Homeless Services Authority report",
+          "label": "by 引出被动句施动者",
+          "body": "report 是这段长名词短语的中心词，前面的机构名称说明报告来自哪里。"
+        },
+        {
+          "focus": "showing that the county's homeless population is growing faster than the supply of new housing",
+          "label": "showing 后置修饰 / faster than",
+          "body": "showing 修饰 report；that 引出报告内容。比较的是人口与住房供给的增长，不能推断成报告预测错误或就业岗位不足。"
+        }
+      ]
+    },
+    "p5s1": {
+      "translation": "在世界最富有的国家，出现这种规模的无家可归现象，理应让人羞愧和震惊。",
+      "readingSteps": [
+        {
+          "en": "In the world's richest nation",
+          "zh": "在世界最富有的国家"
+        },
+        {
+          "en": "homelessness on this scale should be shameful and shocking",
+          "zh": "这种规模的无家可归现象理应令人羞愧和震惊"
+        }
+      ],
+      "grammar": [
+        {
+          "focus": "homelessness on this scale should be shameful and shocking",
+          "label": "should：应然评价",
+          "body": "on this scale 是如此规模；should 表示作者认为应有的反应。shameful 评价这种社会现象，并非羞辱无家可归者个人。"
+        }
+      ]
+    },
+    "p5s2": {
+      "translation": "但大多数洛杉矶居民已经既不震惊，也不再感到羞愧。",
+      "readingSteps": [
+        {
+          "en": "But most Los Angeles residents",
+          "zh": "但多数洛杉矶居民"
+        },
+        {
+          "en": "are no longer either shocked or shamed",
+          "zh": "不再感到震惊或羞愧"
+        }
+      ],
+      "grammar": [
+        {
+          "focus": "are no longer either shocked or shamed",
+          "label": "no longer 与 either ... or 的否定范围",
+          "body": "no longer 否定后面两种反应，意思是两种都不再有。上句说理应如何，本句说实际如何；shocked 是感到震惊，shocking 是令人震惊。"
+        }
+      ]
+    },
+    "p5s3": {
+      "translation": "我们越来越感到不适、恼怒、反感或害怕，也可能对此视而不见。",
+      "readingSteps": [
+        {
+          "en": "Increasingly",
+          "zh": "越来越"
+        },
+        {
+          "en": "we are uncomfortable, annoyed, disgusted, scared or unaware",
+          "zh": "我们不适、恼怒、反感、害怕或浑然不觉"
+        }
+      ],
+      "grammar": [
+        {
+          "focus": "Increasingly",
+          "label": "副词修饰整体变化",
+          "body": "不是说人数或税款增加，而是下列心态逐渐增强。"
+        },
+        {
+          "focus": "we are uncomfortable, annoyed, disgusted, scared or unaware",
+          "label": "并列形容词作表语",
+          "body": "这些词并列描述居民心态；or 表示不同人可能有不同反应。unaware 是未察觉，这里体现漠视，并不是所有人同时具有全部情绪。"
+        }
+      ]
+    },
+    "p5s4": {
+      "translation": "同情心正在被无奈的听之任之取代。",
+      "readingSteps": [
+        {
+          "en": "Compassion (同情心)",
+          "zh": "同情心"
+        },
+        {
+          "en": "is being replaced by resignation",
+          "zh": "正在被无奈接受、听之任之取代"
+        }
+      ],
+      "grammar": [
+        {
+          "focus": "is being replaced by resignation",
+          "label": "现在进行时被动 / resignation",
+          "body": "is being replaced 表示正在被取代；by 后是取代它的新心态。resignation 在这里是无奈接受现实，不是辞职。"
+        }
+      ]
+    }
+  },
+  "queued": true,
+  "answers": {},
+  "notes": [],
+  "addedAt": "2026-12-07T22:57:06.524158+08:00"
+}

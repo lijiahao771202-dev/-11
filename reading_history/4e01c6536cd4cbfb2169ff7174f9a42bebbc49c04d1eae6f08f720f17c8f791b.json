@@ -1,0 +1,1868 @@
+{
+  "id": "knowledge-economics-002",
+  "title": "Why the Next Coffee Matters: Thinking at the Margin",
+  "level": "经济学 · 第 02 课",
+  "subtitle": "边际收益与成本 · 递减的新增满足 · 沉没成本与可回收价值",
+  "knowledgeCourse": "economics",
+  "exam": {
+    "type": "other"
+  },
+  "source": {
+    "kind": "original",
+    "materialLabel": "AI 原创经济学精读 · 第 02 课：边际决策",
+    "passageLabel": "经济学 · 微观直觉 · 第 02 课",
+    "publisher": "AI 原创讲解；概念参考 OpenStax 与 University of Victoria 开放教材",
+    "library": [
+      {
+        "label": "OpenStax · Principles of Economics 3e · 2.1 Marginal decisions and sunk costs",
+        "url": "https://openstax.org/books/principles-economics-3e/pages/2-1-how-individuals-make-choices-based-on-their-budget-constraint"
+      },
+      {
+        "label": "OpenStax · Principles of Economics 3e · 6.1 Total and marginal utility",
+        "url": "https://openstax.org/books/principles-economics-3e/pages/6-1-consumption-choices"
+      },
+      {
+        "label": "University of Victoria / BCcampus · 1.3 Marginal Analysis",
+        "url": "https://pressbooks.bccampus.ca/uvicecon103/chapter/1-3-marginal-analysis/"
+      },
+      {
+        "label": "University of Victoria / BCcampus · 1.2 Opportunity Costs & Sunk Costs",
+        "url": "https://pressbooks.bccampus.ca/uvicecon103/chapter/1-2-opportunity-costs-sunk-costs/"
+      }
+    ],
+    "setNumberNote": "原创教学案例。咖啡意愿支付、咖啡店利润、电影票与题目中的金额均为说明机制的假设数字，不是调查或实验结果；正文逐项说明其他成本、转售和后续影响的条件。英文正文与中文译文、解析均为 AI 编写。"
+  },
+  "paragraphs": [
+    {
+      "label": "P1",
+      "sentences": [
+        {
+          "sid": "p1s1",
+          "html": "Mei has finished her first cup of coffee, and a second cup costs twenty yuan."
+        },
+        {
+          "sid": "p1s2",
+          "html": "She loved the first one, but that does not settle whether she should order another."
+        },
+        {
+          "sid": "p1s3",
+          "html": "The useful question is how much extra enjoyment the next cup will bring compared with what she must give up."
+        },
+        {
+          "sid": "p1s4",
+          "html": "This way of thinking moves attention from defending an earlier choice to evaluating the next step."
+        }
+      ]
+    },
+    {
+      "label": "P2",
+      "sentences": [
+        {
+          "sid": "p2s1",
+          "html": "Economists call the extra gain from one more unit its marginal benefit, and the extra sacrifice its marginal cost."
+        },
+        {
+          "sid": "p2s2",
+          "html": "Suppose Mei would pay up to thirty yuan for her first cup, twenty-four for her second, and ten for her third."
+        },
+        {
+          "sid": "p2s3",
+          "html": "These invented amounts express her preferences today; they are not measurements of anyone else’s happiness."
+        },
+        {
+          "sid": "p2s4",
+          "html": "Assume every cup costs twenty yuan, her budget allows it, and there are no other relevant costs."
+        },
+        {
+          "sid": "p2s5",
+          "html": "Under these conditions, buying the second cup adds value for her, while buying the third does not."
+        },
+        {
+          "sid": "p2s6",
+          "html": "The twenty yuan could buy something else, so it represents a sacrifice rather than just a number on the receipt."
+        }
+      ]
+    },
+    {
+      "label": "P3",
+      "sentences": [
+        {
+          "sid": "p3s1",
+          "html": "The pattern illustrates diminishing marginal utility: additional satisfaction tends to shrink as a person consumes more of the same good."
+        },
+        {
+          "sid": "p3s2",
+          "html": "The third cup may still bring pleasure, so total enjoyment can rise even as the extra gain falls."
+        },
+        {
+          "sid": "p3s3",
+          "html": "This is a common pattern, not a promise about every person or situation."
+        },
+        {
+          "sid": "p3s4",
+          "html": "If another cup would also keep Mei awake tonight, that expected harm belongs in the comparison."
+        }
+      ]
+    },
+    {
+      "label": "P4",
+      "sentences": [
+        {
+          "sid": "p4s1",
+          "html": "Total and average figures can hide the difference between past results and future choices."
+        },
+        {
+          "sid": "p4s2",
+          "html": "Imagine a café that has already earned one thousand yuan in profit today."
+        },
+        {
+          "sid": "p4s3",
+          "html": "One extra order would bring in eighteen yuan but require twenty-two yuan in additional ingredients and labor."
+        },
+        {
+          "sid": "p4s4",
+          "html": "Assume it changes nothing else, including future sales or the café’s reputation."
+        },
+        {
+          "sid": "p4s5",
+          "html": "Accepting the order would cut profit by four yuan; the successful day does not make this particular order worthwhile."
+        },
+        {
+          "sid": "p4s6",
+          "html": "If the order built a valuable customer relationship, that expected future benefit would also count."
+        }
+      ]
+    },
+    {
+      "label": "P5",
+      "sentences": [
+        {
+          "sid": "p5s1",
+          "html": "Looking forward also changes how we treat money already spent."
+        },
+        {
+          "sid": "p5s2",
+          "html": "Mei paid sixty yuan for a film ticket that cannot be refunded or sold, and she now expects to dislike the film."
+        },
+        {
+          "sid": "p5s3",
+          "html": "Whether she attends or stays home, she cannot get those sixty yuan back."
+        },
+        {
+          "sid": "p5s4",
+          "html": "The payment is a sunk cost: a past expense that the present decision cannot recover."
+        },
+        {
+          "sid": "p5s5",
+          "html": "She should compare the film’s expected enjoyment with the value of her next two hours and any extra travel costs."
+        }
+      ]
+    },
+    {
+      "label": "P6",
+      "sentences": [
+        {
+          "sid": "p6s1",
+          "html": "Now change one fact: Mei can still sell the ticket for forty yuan."
+        },
+        {
+          "sid": "p6s2",
+          "html": "Attending would mean giving up those forty yuan, so the ticket’s resale value must enter her decision."
+        },
+        {
+          "sid": "p6s3",
+          "html": "A cost is not sunk merely because the original payment happened yesterday; what matters is whether value remains recoverable now."
+        },
+        {
+          "sid": "p6s4",
+          "html": "Past experience can also help predict future enjoyment, without making unrecoverable spending a reason to continue."
+        }
+      ]
+    },
+    {
+      "label": "P7",
+      "sentences": [
+        {
+          "sid": "p7s1",
+          "html": "Marginal thinking does not mean that people must turn every feeling into an exact price."
+        },
+        {
+          "sid": "p7s2",
+          "html": "It means separating what the next action changes from what stays the same."
+        },
+        {
+          "sid": "p7s3",
+          "html": "Consider another unit when its expected extra benefit exceeds its full extra cost; reconsider unless that comparison still favors continuing."
+        },
+        {
+          "sid": "p7s4",
+          "html": "If expected benefit and cost are equal, either choice gives the same net value under the stated assumptions."
+        },
+        {
+          "sid": "p7s5",
+          "html": "Before another coffee, work hour, or project, ask what you gain, what you give up, and which expenses you can still avoid or recover."
+        }
+      ]
+    }
+  ],
+  "questions": [
+    {
+      "number": 1,
+      "assessment": "reading",
+      "cat": "阅读主旨 · 边际决策",
+      "pill": "主旨概括",
+      "prompt": "Which question best expresses the main approach recommended in the passage?",
+      "promptZh": "哪个问题最能体现本文推荐的主要思路？",
+      "options": [
+        "A. How much have I spent on all my earlier choices?",
+        "B. What extra benefit and cost will the next action create?",
+        "C. How can I make every activity cost the same amount?",
+        "D. Which choice has given other people the most happiness?"
+      ],
+      "optionsZh": [
+        "我此前所有选择一共花了多少钱？",
+        "下一步行动会产生什么新增收益与成本？",
+        "我怎样才能让每项活动的花费都一样？",
+        "哪种选择给其他人带来的幸福最多？"
+      ],
+      "answerIndex": 1,
+      "evidenceSid": "p7s2",
+      "hints": [
+        {
+          "title": "看开头与结尾",
+          "body": "先看文章把注意力从哪里移到哪里，再看末段要求区分哪两类东西。"
+        },
+        {
+          "title": "比较选项的时间方向",
+          "body": "留意 earlier 与 next；作者的关键判断针对哪一步？"
+        }
+      ],
+      "explain": "B 概括边际分析：比较下一步新增的收益和完整新增成本。p1s4 将重点转向 next step，p7s2 要区分下一步会改变什么。A 围着历史支出打转；C 把比较误读为统一价格；D 把个人当前偏好换成了他人的幸福。"
+    },
+    {
+      "number": 2,
+      "assessment": "reading",
+      "cat": "因果证据 · 新增利润",
+      "pill": "因果与证据",
+      "prompt": "Why would accepting the extra café order reduce profit under the stated assumptions?",
+      "promptZh": "在文中已说明的假设下，为什么接下咖啡馆的额外订单会减少利润？",
+      "options": [
+        "A. The café has not earned any profit earlier in the day.",
+        "B. Every additional customer damages the café’s reputation.",
+        "C. The original ingredients can no longer be sold.",
+        "D. Its additional cost is four yuan greater than its additional revenue."
+      ],
+      "optionsZh": [
+        "咖啡馆当天此前还没有赚取任何利润。",
+        "每一位新增顾客都会损害咖啡馆的声誉。",
+        "原有原料已经无法出售。",
+        "这笔单的新增成本比新增收入高四元。"
+      ],
+      "answerIndex": 3,
+      "evidenceSid": "p4s3",
+      "hints": [
+        {
+          "title": "只取这笔订单的变化",
+          "body": "把今日已经赚到的利润和这笔尚未接受的订单分开。"
+        },
+        {
+          "title": "比较同一笔单的两项金额",
+          "body": "分别找到订单带来的收入和它要求增加的原料、人工费用，再看差额方向。"
+        }
+      ],
+      "explain": "D 对应 p4s3–p4s5：新增收入十八元，新增成本二十二元，利润变化为 18 − 22 = −4。此前已盈利一千元不能改变这笔订单的负增量。B 与“无声誉等其他影响”的假设相反；A、C 也不符合正文。"
+    },
+    {
+      "number": 3,
+      "assessment": "reading",
+      "cat": "限定条件 · 递减与总量",
+      "pill": "限定与推断",
+      "prompt": "Which statement stays within the passage’s claim about diminishing marginal utility?",
+      "promptZh": "关于边际效用递减，哪种说法保留了原文的结论范围？",
+      "options": [
+        "A. Extra satisfaction commonly becomes smaller, while total enjoyment may still rise.",
+        "B. Every additional cup must provide less pleasure for every consumer.",
+        "C. Total enjoyment must fall whenever the extra gain becomes smaller.",
+        "D. A third cup cannot provide any pleasure once a second cup has been consumed."
+      ],
+      "optionsZh": [
+        "新增满足感通常变少，而总享受仍可能上升。",
+        "对每一位消费者而言，每多一杯带来的愉悦都必然更少。",
+        "只要新增收获变少，总享受就必然下降。",
+        "喝过第二杯之后，第三杯就不可能再带来任何愉悦。"
+      ],
+      "answerIndex": 0,
+      "evidenceSid": "p3s2",
+      "hints": [
+        {
+          "title": "区分两条变化",
+          "body": "第三段分别谈 total enjoyment 和 extra gain，二者的方向一定相同吗？"
+        },
+        {
+          "title": "检查语气强度",
+          "body": "对照原文 tends to、may、common 与选项里的 must、every、cannot。"
+        }
+      ],
+      "explain": "A 同时保留“常见趋势”与“可能仍然上升”的边界。p3s2 说明新增收益虽变小但仍可为正，因此累计总享受还会增加。B 将 common 绝对化为 every；C 混淆总量和增量；D 把新增满足减少误成完全没有。"
+    },
+    {
+      "number": 4,
+      "assessment": "reading",
+      "cat": "作者观点改写 · 沉没与信息",
+      "pill": "观点改写",
+      "prompt": "Which statement best paraphrases the author’s view of past payments and past experience?",
+      "promptZh": "哪种说法最准确地改写了作者对过去付款与过去经验的看法？",
+      "options": [
+        "A. Everything connected with the past should be ignored in a current decision.",
+        "B. Paying yesterday makes the full original price a cost that must be counted again today.",
+        "C. Unrecoverable spending is not a reason to continue, but experience and recoverable value may still matter.",
+        "D. Anyone who has bought a ticket should attend unless the whole price can be refunded."
+      ],
+      "optionsZh": [
+        "当前决定应忽略所有与过去有关的事情。",
+        "昨天付款就意味着今天必须把全部原价再算一次成本。",
+        "不可回收的支出不是继续的理由，但过去经验与可回收价值仍可能重要。",
+        "买了票的人都应到场，除非能拿回全部票款。"
+      ],
+      "answerIndex": 2,
+      "evidenceSid": "p6s4",
+      "hints": [
+        {
+          "title": "对照两种票的条件",
+          "body": "第六段只改了一个事实，它为什么会让一部分票的价值重新进入比较？"
+        },
+        {
+          "title": "找经验的作用",
+          "body": "注意作者区分“用过去预测未来”和“因钱已花掉而继续”。哪项同时保留这两层意思？"
+        }
+      ],
+      "explain": "C 综合 p6s2–p6s4：可转售的四十元是当前放弃的机会，应计入；过去经验能帮助预测未来享受；真正不可回收的付款本身不是继续的理由。A 错把 sunk-cost 规则扩大到全部历史信息，B 重复计算已不可回收部分，D 无依据地把是否全额退款设为必须到场的条件。"
+    },
+    {
+      "number": 5,
+      "assessment": "application",
+      "cat": "概念迁移 · 可转售材料与边际收益",
+      "pill": "新情境应用",
+      "prompt": "A student club paid 200 yuan last week for materials. Today it can sell them for 80 yuan or use them for a workshop. Running the workshop would bring in 150 yuan and require 50 yuan in new spending. The club values only these monetary outcomes; assume no other benefits or costs. What does marginal analysis recommend?",
+      "promptZh": "一个学生社团上周花二百元买了材料。今天可以把材料卖八十元，或用它们办活动。办活动会带来一百五十元收入，并需新增支出五十元。社团只考虑这些金钱结果，假设没有其他收益与成本。边际分析建议怎样做？",
+      "options": [
+        "A. Sell the materials because the original 200 yuan exceeds the workshop revenue.",
+        "B. Run the workshop because it leaves 100 yuan, which is 20 yuan more than selling.",
+        "C. Run the workshop because using materials already purchased has no opportunity cost.",
+        "D. Treat both options as equal because the original 200 yuan cannot be fully recovered."
+      ],
+      "optionsZh": [
+        "出售材料，因为原先二百元的支出超过活动收入。",
+        "举办活动，因为活动剩下一百元，比出售材料多二十元。",
+        "举办活动，因为使用已经买好的材料没有机会成本。",
+        "认为两种选择相同，因为原先二百元无法全额收回。"
+      ],
+      "answerIndex": 1,
+      "evidenceSid": "p6s2",
+      "hints": [
+        {
+          "title": "先分开过去与今天",
+          "body": "列出今天两种选择各能带来多少净现金。上周支出会随今天的选择改变吗？"
+        },
+        {
+          "title": "检查使用材料放弃了什么",
+          "body": "使用材料就不能卖出。把这笔可获得的出售收入与办活动扣除新增支出后的结果比较。"
+        }
+      ],
+      "explain": "B。出售能得八十元；办活动得到 150 − 50 = 100 元，比出售多二十元，所以在题设范围内应办活动。等价算法为活动新增收益 150 减新增支出 50 再减放弃出售的机会成本 80，净增二十元。原购价二百元不会因今天选哪项而改变，不应再扣一次；但可收回的八十元不能忽略，因此 C 虽选对动作，理由仍错。"
+    }
+  ],
+  "sentenceAnalysis": {
+    "p1s1": {
+      "translation": "梅已经喝完了第一杯咖啡，再来一杯要花二十元。",
+      "readingSteps": [
+        {
+          "role": "并列分句一 · 现在完成时",
+          "en": "Mei has finished her first cup of coffee",
+          "zh": "梅已经喝完了第一杯咖啡"
+        },
+        {
+          "role": "并列分句二 · 价格",
+          "en": "and a second cup costs twenty yuan",
+          "zh": "而第二杯要二十元"
+        }
+      ],
+      "vocab": [
+        {
+          "word": "costs",
+          "pos": "v.",
+          "zh": "需花费",
+          "note": "主语是物 a second cup；此处说明价格，不是“让人付出代价”的抽象义。"
+        }
+      ],
+      "phrases": [
+        {
+          "en": "a second cup",
+          "zh": "再一杯、第二杯",
+          "note": "a + 序数词可强调再添一个；承接已经喝完的第一杯。"
+        }
+      ],
+      "grammar": [
+        {
+          "label": "完成的消费与待做的决定",
+          "focus": "has finished her first cup of coffee",
+          "body": "has finished 是现在完成时，交代第一杯已经喝完。and 后用一般现在时 costs 说明再买一杯的当前价格，为“下一步”比较设定起点。"
+        }
+      ]
+    },
+    "p1s2": {
+      "translation": "她很喜欢第一杯，但这并不能决定她是否该再点一杯。",
+      "readingSteps": [
+        {
+          "role": "并列分句一 · 过去评价",
+          "en": "She loved the first one",
+          "zh": "她很喜欢第一杯"
+        },
+        {
+          "role": "并列分句二 · 否定主干",
+          "en": "but that does not settle",
+          "zh": "但那不能决定"
+        },
+        {
+          "role": "whether 宾语从句",
+          "en": "whether she should order another",
+          "zh": "她是否该再点一杯"
+        }
+      ],
+      "vocab": [
+        {
+          "word": "settle",
+          "pos": "v.",
+          "zh": "决定、解决",
+          "note": "熟词语境义：不是“定居”，而是把某个问题确定下来。"
+        }
+      ],
+      "phrases": [
+        {
+          "en": "order another",
+          "zh": "再点一杯",
+          "note": "another 后省略 cup；one 与 another 都回指咖啡，避免重复。"
+        }
+      ],
+      "grammar": [
+        {
+          "label": "that 的指代与 whether 从句",
+          "focus": "that does not settle whether she should order another",
+          "body": "that 指“她很喜欢第一杯”这件事。settle 后由 whether 从句作宾语；should 问下一步是否值得做，过去的好体验不能直接替代这次判断。"
+        }
+      ]
+    },
+    "p1s3": {
+      "translation": "真正有用的问题是：与她必须放弃的东西相比，下一杯究竟能带来多少额外享受。",
+      "readingSteps": [
+        {
+          "role": "主干 · 系表结构",
+          "en": "The useful question is",
+          "zh": "有用的问题是"
+        },
+        {
+          "role": "表语从句 · 收益有多少",
+          "en": "how much extra enjoyment the next cup will bring",
+          "zh": "下一杯会带来多少额外享受"
+        },
+        {
+          "role": "过去分词比较状语",
+          "en": "compared with what she must give up",
+          "zh": "与她必须放弃的东西相比"
+        }
+      ],
+      "vocab": [
+        {
+          "word": "extra",
+          "pos": "adj.",
+          "zh": "额外的、新增的",
+          "note": "修饰 enjoyment，问题比较的是增加多少，不是此前累计的全部享受。"
+        }
+      ],
+      "phrases": [
+        {
+          "en": "compared with",
+          "zh": "与……相比",
+          "note": "引出比较基准；后面的 what 从句整体作 with 的宾语。"
+        },
+        {
+          "en": "give up",
+          "zh": "放弃",
+          "note": "give up 是完整动词短语，what 是其宾语；不要把 up 划给后面的结构。"
+        }
+      ],
+      "grammar": [
+        {
+          "label": "how much 的数量范围",
+          "focus": "how much extra enjoyment the next cup will bring",
+          "body": "how much 修饰不可数名词 enjoyment，并随整个名词短语提前。从句仍是 the next cup will bring 的陈述语序，不倒装成疑问句。",
+          "tag": "限定词避坑"
+        },
+        {
+          "label": "what 与 give up 的边界",
+          "focus": "what she must give up",
+          "body": "what 相当于 the things that，作 give up 的宾语。must 在此表示买咖啡必然需要放弃相应资源，不是说她“必须再买一杯”。",
+          "tag": "重点复现"
+        }
+      ]
+    },
+    "p1s4": {
+      "translation": "这种思维把注意力从为先前的选择辩护，转向评估下一步。",
+      "readingSteps": [
+        {
+          "role": "主干",
+          "en": "This way of thinking moves attention",
+          "zh": "这种思维转移注意力"
+        },
+        {
+          "role": "from 起点 · 动名词短语",
+          "en": "from defending an earlier choice",
+          "zh": "从为先前的选择辩护"
+        },
+        {
+          "role": "to 终点 · 动名词短语",
+          "en": "to evaluating the next step",
+          "zh": "转向评估下一步"
+        }
+      ],
+      "vocab": [
+        {
+          "word": "defending",
+          "pos": "v.-ing",
+          "zh": "为……辩护",
+          "note": "此处是坚持证明旧选择没错，不是保卫一块地方。"
+        },
+        {
+          "word": "evaluating",
+          "pos": "v.-ing",
+          "zh": "评估",
+          "note": "判断下一步可能带来的价值与代价。"
+        }
+      ],
+      "phrases": [
+        {
+          "en": "from defending an earlier choice to evaluating the next step",
+          "zh": "从为旧选择辩护转向评估下一步",
+          "note": "from 与 to 构成起点到终点的整体框架；两端都是动名词短语。"
+        }
+      ],
+      "grammar": [
+        {
+          "label": "from ... doing ... to ... doing ... 的并列边界",
+          "focus": "from defending an earlier choice to evaluating the next step",
+          "body": "主干是 This way of thinking moves attention。from 后接 defending an earlier choice，to 后接 evaluating the next step；这里 to 是介词，不能把它当作 defend 的不定式搭配，也不能把 earlier choice to 连着读。",
+          "tag": "重点复现"
+        }
+      ]
+    },
+    "p2s1": {
+      "translation": "经济学家把多增加一单位带来的额外收获称为边际收益，把额外牺牲称为边际成本。",
+      "readingSteps": [
+        {
+          "role": "主干 · call + 宾语 + 宾补",
+          "en": "Economists call the extra gain from one more unit its marginal benefit",
+          "zh": "经济学家把多一单位的额外收获称为它的边际收益"
+        },
+        {
+          "role": "并列省略 · call 被省略",
+          "en": "and the extra sacrifice its marginal cost",
+          "zh": "并把额外牺牲称为它的边际成本"
+        }
+      ],
+      "vocab": [
+        {
+          "word": "marginal",
+          "pos": "adj.",
+          "zh": "边际的、再增一单位的",
+          "note": "经济学术语，指相对当前状态的增量，不是“不重要的”。"
+        },
+        {
+          "word": "sacrifice",
+          "pos": "n.",
+          "zh": "牺牲、所放弃的价值",
+          "note": "成本包括放弃的其他用途，并不限于钱。"
+        }
+      ],
+      "phrases": [
+        {
+          "en": "one more unit",
+          "zh": "再增加一单位",
+          "note": "unit 可是一杯、一个小时或一笔订单，取决于正在讨论的动作。"
+        }
+      ],
+      "grammar": [
+        {
+          "label": "call 的宾语与宾补及并列省略",
+          "focus": "call the extra gain from one more unit its marginal benefit",
+          "body": "call A B 表示“把 A 称作 B”，B 是宾语补足语。and 后沿用 call，完整意思是 call the extra sacrifice its marginal cost；省略动词不等于后半句没有对应关系。",
+          "tag": "省略陷阱"
+        }
+      ]
+    },
+    "p2s2": {
+      "translation": "假设梅为第一杯最多愿付三十元，为第二杯最多愿付二十四元，为第三杯最多愿付十元。",
+      "readingSteps": [
+        {
+          "role": "祈使主干 · 设定假设",
+          "en": "Suppose",
+          "zh": "假设"
+        },
+        {
+          "role": "宾语从句 · 第一杯",
+          "en": "Mei would pay up to thirty yuan for her first cup",
+          "zh": "梅为第一杯最多愿付三十元"
+        },
+        {
+          "role": "并列省略 · 第二杯",
+          "en": "twenty-four for her second",
+          "zh": "为第二杯愿付二十四元"
+        },
+        {
+          "role": "并列省略 · 第三杯",
+          "en": "and ten for her third",
+          "zh": "为第三杯愿付十元"
+        }
+      ],
+      "vocab": [
+        {
+          "word": "Suppose",
+          "pos": "v.",
+          "zh": "假设",
+          "note": "让读者暂时接受一个教学设定，不是在报告调查数据。"
+        }
+      ],
+      "phrases": [
+        {
+          "en": "up to thirty yuan",
+          "zh": "最多三十元",
+          "note": "up to 标出上限；愿付上限与实际价格并不相同。"
+        }
+      ],
+      "grammar": [
+        {
+          "label": "愿付上限与重复部分省略",
+          "focus": "twenty-four for her second, and ten for her third",
+          "body": "这两项省略了 Mei would pay up to 和 cup；三个金额对应第一、第二、第三杯各自的最高愿付额，并非累计愿付额。would 表示假设下的意愿。",
+          "tag": "省略陷阱"
+        }
+      ]
+    },
+    "p2s3": {
+      "translation": "这些虚构金额表达的是她今天的偏好，并不是对其他人幸福程度的测量。",
+      "readingSteps": [
+        {
+          "role": "分号前主干",
+          "en": "These invented amounts express her preferences today",
+          "zh": "这些虚构金额表达她今天的偏好"
+        },
+        {
+          "role": "分号后否定主干",
+          "en": "they are not measurements of anyone else’s happiness",
+          "zh": "它们不是对其他人幸福的测量"
+        }
+      ],
+      "vocab": [
+        {
+          "word": "preferences",
+          "pos": "n. pl.",
+          "zh": "偏好",
+          "note": "指这个人此时更愿意要什么，不是所有人的共同排序。"
+        },
+        {
+          "word": "measurements",
+          "pos": "n. pl.",
+          "zh": "测量、测量值",
+          "note": "此处提醒别把愿付金额当成可跨人直接比较的幸福刻度。"
+        }
+      ],
+      "phrases": [
+        {
+          "en": "anyone else’s happiness",
+          "zh": "其他任何人的幸福",
+          "note": "else 放在不定代词 anyone 后，所有格 ’s 接在整个 anyone else 后。"
+        }
+      ],
+      "grammar": [
+        {
+          "label": "分号连接与代词回指",
+          "focus": "they are not measurements of anyone else’s happiness",
+          "body": "分号连接两个完整分句，they 回指 invented amounts。not 否定“把金额当作他人幸福的测量值”这一解释，不是否定梅有自己的消费偏好。"
+        }
+      ]
+    },
+    "p2s4": {
+      "translation": "假定每杯都卖二十元，她的预算付得起，而且没有其他相关成本。",
+      "readingSteps": [
+        {
+          "role": "祈使主干",
+          "en": "Assume",
+          "zh": "假定"
+        },
+        {
+          "role": "宾语分句一 · 相同价格",
+          "en": "every cup costs twenty yuan",
+          "zh": "每杯都要二十元"
+        },
+        {
+          "role": "宾语分句二 · 预算许可",
+          "en": "her budget allows it",
+          "zh": "她的预算允许这样消费"
+        },
+        {
+          "role": "宾语分句三 · 排除其他成本",
+          "en": "and there are no other relevant costs",
+          "zh": "而且没有其他相关成本"
+        }
+      ],
+      "vocab": [
+        {
+          "word": "relevant",
+          "pos": "adj.",
+          "zh": "与当前决定有关的",
+          "note": "这里是会因买不买下一杯而改变的成本，如额外时间或睡眠影响。"
+        }
+      ],
+      "phrases": [
+        {
+          "en": "her budget allows it",
+          "zh": "她的预算允许",
+          "note": "it 指按这些价格购买咖啡的安排；不是说预算能决定她喝了是否开心。"
+        }
+      ],
+      "grammar": [
+        {
+          "label": "三个并列的模型假设",
+          "focus": "every cup costs twenty yuan, her budget allows it, and there are no other relevant costs",
+          "body": "Assume 后省略 that，接三个并列分句。every 与 no other 都是明确限制：例子结论成立需要这些条件，不能省掉成本或预算条件直接推广。",
+          "tag": "限定词避坑"
+        }
+      ]
+    },
+    "p2s5": {
+      "translation": "在这些条件下，买第二杯能让她获得净增价值，而买第三杯不能。",
+      "readingSteps": [
+        {
+          "role": "条件范围状语",
+          "en": "Under these conditions",
+          "zh": "在这些条件下"
+        },
+        {
+          "role": "主干 · 动名词作主语",
+          "en": "buying the second cup adds value for her",
+          "zh": "买第二杯为她增加价值"
+        },
+        {
+          "role": "while 对比分句 · 谓语省略",
+          "en": "while buying the third does not",
+          "zh": "而买第三杯则不能"
+        }
+      ],
+      "vocab": [
+        {
+          "word": "conditions",
+          "pos": "n. pl.",
+          "zh": "条件、前提",
+          "note": "回指刚才的价格、预算和其他成本假设。"
+        }
+      ],
+      "phrases": [
+        {
+          "en": "adds value",
+          "zh": "增加价值",
+          "note": "第二杯愿付二十四元、价格二十元，差额为正；是对梅而言的净收益。"
+        }
+      ],
+      "grammar": [
+        {
+          "label": "while 表对比与 does not 的替代",
+          "focus": "while buying the third does not",
+          "body": "while 在这里表示“而”，不是“在……期间”。does not 省略重复的 add value for her；不能误读成第三杯完全没有任何享受。",
+          "tag": "省略陷阱"
+        }
+      ]
+    },
+    "p2s6": {
+      "translation": "这二十元本可以用来买别的东西，因此它代表一项牺牲，而不只是小票上的数字。",
+      "readingSteps": [
+        {
+          "role": "原因分句",
+          "en": "The twenty yuan could buy something else",
+          "zh": "这二十元本可以购买其他东西"
+        },
+        {
+          "role": "结果主干",
+          "en": "so it represents a sacrifice",
+          "zh": "所以它代表一种牺牲"
+        },
+        {
+          "role": "rather than 对比补充",
+          "en": "rather than just a number on the receipt",
+          "zh": "而不只是小票上的一个数字"
+        }
+      ],
+      "vocab": [
+        {
+          "word": "receipt",
+          "pos": "n.",
+          "zh": "收据、小票",
+          "note": "注意与 recipe“食谱”的拼写和词义不同。"
+        }
+      ],
+      "phrases": [
+        {
+          "en": "rather than",
+          "zh": "而不是",
+          "note": "对比 sacrifice 与 a number 两种对同一金额的理解。"
+        }
+      ],
+      "grammar": [
+        {
+          "label": "could 与机会用途",
+          "focus": "The twenty yuan could buy something else",
+          "body": "could 表示被放弃的可能用途，不是说梅实际上已经用这笔钱买了别的东西。so 将“可用于别处”与“构成牺牲”连成因果关系。"
+        }
+      ]
+    },
+    "p3s1": {
+      "translation": "这个模式说明了边际效用递减：一个人消费同一种物品越多，新增的满足感通常越少。",
+      "readingSteps": [
+        {
+          "role": "主干 · 提出概念",
+          "en": "The pattern illustrates diminishing marginal utility",
+          "zh": "这个模式说明边际效用递减"
+        },
+        {
+          "role": "冒号后解释主干",
+          "en": "additional satisfaction tends to shrink",
+          "zh": "新增满足感往往会减少"
+        },
+        {
+          "role": "as 变化从句",
+          "en": "as a person consumes more of the same good",
+          "zh": "随着一个人消费更多同一种物品"
+        }
+      ],
+      "vocab": [
+        {
+          "word": "utility",
+          "pos": "n.",
+          "zh": "效用、消费带来的满足",
+          "note": "经济学中的 utility 不是水电等“公用事业”的意思。"
+        },
+        {
+          "word": "diminishing",
+          "pos": "adj.",
+          "zh": "逐渐减少的",
+          "note": "修饰 marginal utility，减少的是新增的一部分。"
+        }
+      ],
+      "phrases": [
+        {
+          "en": "tends to shrink",
+          "zh": "往往会缩小",
+          "note": "tend to 表示常见趋势，保留例外，不是必然定律。"
+        }
+      ],
+      "grammar": [
+        {
+          "label": "冒号释义与 as 的变化关系",
+          "focus": "additional satisfaction tends to shrink as a person consumes more of the same good",
+          "body": "冒号后把术语展开成完整解释。as 表“随着”；主语是 additional satisfaction，故减小的是每一新增单位带来的满足。tends to 不能改写成 always。",
+          "tag": "限定词避坑"
+        }
+      ]
+    },
+    "p3s2": {
+      "translation": "第三杯可能仍会带来愉悦，因此即使新增收获变少，总享受也仍可能上升。",
+      "readingSteps": [
+        {
+          "role": "原因分句 · 可能仍有正收益",
+          "en": "The third cup may still bring pleasure",
+          "zh": "第三杯可能仍带来愉悦"
+        },
+        {
+          "role": "结果主干",
+          "en": "so total enjoyment can rise",
+          "zh": "所以总享受可以增加"
+        },
+        {
+          "role": "even as 同时变化",
+          "en": "even as the extra gain falls",
+          "zh": "即便新增收获在下降"
+        }
+      ],
+      "vocab": [
+        {
+          "word": "total",
+          "pos": "adj.",
+          "zh": "总的、累计的",
+          "note": "total enjoyment 指所有已消费杯数带来的累计满足，与 extra gain 区别。"
+        }
+      ],
+      "phrases": [
+        {
+          "en": "may still",
+          "zh": "可能仍然",
+          "note": "既保留可能性，也说明新增收益变少不等于已变成负数。"
+        }
+      ],
+      "grammar": [
+        {
+          "label": "总量与增量的两个主语",
+          "focus": "total enjoyment can rise even as the extra gain falls",
+          "body": "rise 的主语是累计总享受，falls 的主语是新增一杯的收益；两者可同时发生。may / can 均表达可能，不能从此推出每个消费者都会如此。",
+          "tag": "限定词避坑"
+        }
+      ]
+    },
+    "p3s3": {
+      "translation": "这是常见模式，并不保证适用于每个人或每种情况。",
+      "readingSteps": [
+        {
+          "role": "主干 · 概括性质",
+          "en": "This is a common pattern",
+          "zh": "这是一个常见模式"
+        },
+        {
+          "role": "not 否定补语",
+          "en": "not a promise about every person or situation",
+          "zh": "不是对每个人或每种情况的保证"
+        }
+      ],
+      "vocab": [
+        {
+          "word": "promise",
+          "pos": "n.",
+          "zh": "保证",
+          "note": "熟词语境义，不是人与人约定某次行动，而是确保某结论必然成立。"
+        }
+      ],
+      "phrases": [
+        {
+          "en": "every person or situation",
+          "zh": "每个人或每种情况",
+          "note": "every 扩大到全体；not a promise 否定这种无例外的推广。"
+        }
+      ],
+      "grammar": [
+        {
+          "label": "not 的否定范围",
+          "focus": "not a promise about every person or situation",
+          "body": "not 后省略重复的 This is，补充排除“对所有人都保证成立”。common 表示常见，强度低于 universal；阅读改写时要保留这一边界。",
+          "tag": "限定词避坑"
+        }
+      ]
+    },
+    "p3s4": {
+      "translation": "如果再来一杯还会让梅今晚睡不着，那么这种预期损害也应该计入比较。",
+      "readingSteps": [
+        {
+          "role": "if 条件从句",
+          "en": "If another cup would also keep Mei awake tonight",
+          "zh": "如果另一杯还会让梅今晚清醒难眠"
+        },
+        {
+          "role": "主干",
+          "en": "that expected harm belongs in the comparison",
+          "zh": "那项预期损害应纳入比较"
+        }
+      ],
+      "vocab": [
+        {
+          "word": "harm",
+          "pos": "n.",
+          "zh": "损害、不利影响",
+          "note": "这里举睡眠受到影响的可能代价，并未给出医学剂量判断。"
+        }
+      ],
+      "phrases": [
+        {
+          "en": "keep Mei awake",
+          "zh": "让梅保持清醒",
+          "note": "keep + 宾语 + 形容词，awake 描述 Mei 的状态。"
+        }
+      ],
+      "grammar": [
+        {
+          "label": "条件带来的成本扩展",
+          "focus": "that expected harm belongs in the comparison",
+          "body": "that 修饰 harm，回指条件从句中的睡不着。前段曾假设没有其他成本，本句改变这一假设，所以应把新出现的代价加入比较；不是无条件劝人增加消费。"
+        }
+      ]
+    },
+    "p4s1": {
+      "translation": "总量数字与平均数字可能掩盖过去的结果与未来的选择之间的差别。",
+      "readingSteps": [
+        {
+          "role": "主干",
+          "en": "Total and average figures can hide the difference",
+          "zh": "总量数字与平均数字可能掩盖差别"
+        },
+        {
+          "role": "between 并列范围",
+          "en": "between past results and future choices",
+          "zh": "差别存在于过去结果与未来选择之间"
+        }
+      ],
+      "vocab": [
+        {
+          "word": "figures",
+          "pos": "n. pl.",
+          "zh": "数字、数据",
+          "note": "熟词语境义：不是图形或人物，而是表示经营结果的数字。"
+        }
+      ],
+      "phrases": [
+        {
+          "en": "between past results and future choices",
+          "zh": "过去结果与未来选择之间",
+          "note": "between 与 and 共同划定两项；不要把 and future choices 读成 hide 的第二个宾语。"
+        }
+      ],
+      "grammar": [
+        {
+          "label": "can 的可能性与 between ... and ...",
+          "focus": "can hide the difference between past results and future choices",
+          "body": "can 表示总量或平均数可能造成的误导，并非说这些数字总没有用。between A and B 中 A、B 并列，均受 difference 的范围限定；下文以当天总利润说明历史成绩无法决定下一笔订单的增量。",
+          "tag": "限定词避坑"
+        }
+      ]
+    },
+    "p4s2": {
+      "translation": "设想一家咖啡馆今天已经赚到一千元利润。",
+      "readingSteps": [
+        {
+          "role": "祈使主干",
+          "en": "Imagine a café",
+          "zh": "设想一家咖啡馆"
+        },
+        {
+          "role": "that 定语从句",
+          "en": "that has already earned one thousand yuan in profit today",
+          "zh": "它今天已经赚到一千元利润"
+        }
+      ],
+      "vocab": [
+        {
+          "word": "profit",
+          "pos": "n.",
+          "zh": "利润",
+          "note": "收入扣除成本后的余额；不是全部销售收入。"
+        }
+      ],
+      "phrases": [
+        {
+          "en": "in profit",
+          "zh": "以利润计、利润为",
+          "note": "one thousand yuan in profit 明确金额是利润而不是营业额。"
+        }
+      ],
+      "grammar": [
+        {
+          "label": "that 定语从句与现在完成时",
+          "focus": "that has already earned one thousand yuan in profit today",
+          "body": "that 指代 a café 并在从句中作主语。has already earned 交代到目前已实现的结果，后文要把它与尚未接受的订单分开。"
+        }
+      ]
+    },
+    "p4s3": {
+      "translation": "一笔额外订单会带来十八元收入，却需要另外花二十二元购买原料并支付人工。",
+      "readingSteps": [
+        {
+          "role": "主语与并列谓语一",
+          "en": "One extra order would bring in eighteen yuan",
+          "zh": "一笔额外订单会带来十八元收入"
+        },
+        {
+          "role": "并列谓语二",
+          "en": "but require twenty-two yuan",
+          "zh": "但会需要二十二元"
+        },
+        {
+          "role": "成本构成",
+          "en": "in additional ingredients and labor",
+          "zh": "用于新增的原料与人工"
+        }
+      ],
+      "vocab": [
+        {
+          "word": "ingredients",
+          "pos": "n. pl.",
+          "zh": "原料",
+          "note": "这里指制作订单所需的食品或饮品原料。"
+        },
+        {
+          "word": "labor",
+          "pos": "n.",
+          "zh": "人工、劳动",
+          "note": "此处是新增订单引起的人工投入与费用。"
+        }
+      ],
+      "phrases": [
+        {
+          "en": "bring in",
+          "zh": "带来、赚得收入",
+          "note": "bring in 是动词短语，in 是小品词；其宾语是 eighteen yuan。"
+        }
+      ],
+      "grammar": [
+        {
+          "label": "共用 would 的并列谓语",
+          "focus": "would bring in eighteen yuan but require twenty-two yuan",
+          "body": "would 同时支配 bring in 和 require，两者原形并列。but 后没有另起新主语；不要把 in eighteen yuan but require 误并成介词结构。",
+          "tag": "重点复现"
+        }
+      ]
+    },
+    "p4s4": {
+      "translation": "假定这笔订单不会改变其他任何事情，包括未来销售或咖啡馆的声誉。",
+      "readingSteps": [
+        {
+          "role": "祈使主干",
+          "en": "Assume",
+          "zh": "假定"
+        },
+        {
+          "role": "宾语从句",
+          "en": "it changes nothing else",
+          "zh": "它不会改变其他事情"
+        },
+        {
+          "role": "including 补充范围",
+          "en": "including future sales or the café’s reputation",
+          "zh": "包括未来销售或咖啡馆声誉"
+        }
+      ],
+      "vocab": [
+        {
+          "word": "reputation",
+          "pos": "n.",
+          "zh": "声誉",
+          "note": "顾客对店铺的长期评价，现实中可能影响后续收入。"
+        }
+      ],
+      "phrases": [
+        {
+          "en": "nothing else",
+          "zh": "没有其他事情",
+          "note": "else 后置修饰 nothing；本例特意排除后续收入等潜在影响。"
+        }
+      ],
+      "grammar": [
+        {
+          "label": "it 的回指和 including 的范围",
+          "focus": "it changes nothing else, including future sales or the café’s reputation",
+          "body": "it 回指 one extra order。including 列举被排除的其他变化，说明此题只比较十八元新增收入与二十二元新增成本；不是断言现实订单都没有长期影响。",
+          "tag": "限定词避坑"
+        }
+      ]
+    },
+    "p4s5": {
+      "translation": "接下这笔订单会使利润减少四元；当天整体生意成功，并不能让这笔特定订单变得划算。",
+      "readingSteps": [
+        {
+          "role": "动名词主语与假设结果",
+          "en": "Accepting the order would cut profit by four yuan",
+          "zh": "接单会使利润减少四元"
+        },
+        {
+          "role": "分号后主干 · make + 宾语 + 宾补",
+          "en": "the successful day does not make this particular order worthwhile",
+          "zh": "当天的成功不能让这一笔订单变得划算"
+        }
+      ],
+      "vocab": [
+        {
+          "word": "worthwhile",
+          "pos": "adj.",
+          "zh": "值得做的、划算的",
+          "note": "评价付出之后是否值得，与单纯有收入不同。"
+        },
+        {
+          "word": "particular",
+          "pos": "adj.",
+          "zh": "特定的、这一个的",
+          "note": "把关注点限定在眼前这笔订单。"
+        }
+      ],
+      "phrases": [
+        {
+          "en": "cut profit by four yuan",
+          "zh": "使利润减少四元",
+          "note": "by 引出变化幅度，不是减少到四元。"
+        }
+      ],
+      "grammar": [
+        {
+          "label": "变化幅度与宾语补足语",
+          "focus": "make this particular order worthwhile",
+          "body": "make 后接 this particular order 作宾语，worthwhile 描述该订单的性质。前半句 by four yuan 指减少额：18 − 22 = −4；不能用此前盈利抵消这笔单自身的负增量。"
+        }
+      ]
+    },
+    "p4s6": {
+      "translation": "如果这笔订单能建立有价值的客户关系，那么这项预期的未来收益也应算进去。",
+      "readingSteps": [
+        {
+          "role": "if 假设条件从句",
+          "en": "If the order built a valuable customer relationship",
+          "zh": "如果这笔订单能建立有价值的客户关系"
+        },
+        {
+          "role": "主干 · 假设结果",
+          "en": "that expected future benefit would also count",
+          "zh": "那项预期未来收益也应计入"
+        }
+      ],
+      "vocab": [
+        {
+          "word": "count",
+          "pos": "v.",
+          "zh": "算数、应计入考虑",
+          "note": "熟词语境义，不是逐个数数。"
+        }
+      ],
+      "phrases": [
+        {
+          "en": "customer relationship",
+          "zh": "客户关系",
+          "note": "此处作为可能改变后续收益的因素，不给它预设具体金额。"
+        }
+      ],
+      "grammar": [
+        {
+          "label": "假设条件改变比较内容",
+          "focus": "If the order built a valuable customer relationship",
+          "body": "built 用过去式与主句 would 呼应，提出与前句“无其他影响”不同的假设。also 表示应把新收益加到比较中，并不保证加上后一定值得接单。"
+        }
+      ]
+    },
+    "p5s1": {
+      "translation": "向前看，也会改变我们对已经花掉的钱的处理方式。",
+      "readingSteps": [
+        {
+          "role": "动名词主语",
+          "en": "Looking forward",
+          "zh": "向前看"
+        },
+        {
+          "role": "主干谓语",
+          "en": "also changes",
+          "zh": "也会改变"
+        },
+        {
+          "role": "how 宾语从句",
+          "en": "how we treat money already spent",
+          "zh": "我们如何对待已花掉的钱"
+        }
+      ],
+      "vocab": [
+        {
+          "word": "treat",
+          "pos": "v.",
+          "zh": "对待、处理",
+          "note": "此处指在决策分析中如何算这笔钱，不是款待或治疗。"
+        }
+      ],
+      "phrases": [
+        {
+          "en": "Looking forward",
+          "zh": "着眼未来",
+          "note": "forward 是副词；此处不是 look forward to doing“期待做某事”的结构。"
+        }
+      ],
+      "grammar": [
+        {
+          "label": "动名词主语与过去分词后置定语",
+          "focus": "how we treat money already spent",
+          "body": "how 从句作 changes 的宾语。already spent 是过去分词短语，后置修饰 money，相当于 money that has already been spent。",
+          "tag": "省略陷阱"
+        }
+      ]
+    },
+    "p5s2": {
+      "translation": "梅花六十元买了一张既不能退款也不能转卖的电影票，而她现在预计自己不会喜欢这部电影。",
+      "readingSteps": [
+        {
+          "role": "并列分句一主干",
+          "en": "Mei paid sixty yuan for a film ticket",
+          "zh": "梅花六十元买了一张电影票"
+        },
+        {
+          "role": "that 定语从句 · 被动",
+          "en": "that cannot be refunded or sold",
+          "zh": "它既不能退款也不能转卖"
+        },
+        {
+          "role": "并列分句二",
+          "en": "and she now expects to dislike the film",
+          "zh": "而她现在预计不会喜欢这部电影"
+        }
+      ],
+      "vocab": [
+        {
+          "word": "refunded",
+          "pos": "v. pp.",
+          "zh": "退款、退还款项",
+          "note": "被动 be refunded 说明票款是否可退回。"
+        }
+      ],
+      "phrases": [
+        {
+          "en": "paid sixty yuan for",
+          "zh": "花六十元购买",
+          "note": "pay + 金额 + for + 商品；for 后是支付的对象。"
+        }
+      ],
+      "grammar": [
+        {
+          "label": "cannot 的双重范围",
+          "focus": "that cannot be refunded or sold",
+          "body": "that 指 a film ticket；cannot 同时否定 be refunded 与 be sold。只有既不能退款又不能转售，六十元才在本例中完全不可回收。",
+          "tag": "限定词避坑"
+        }
+      ]
+    },
+    "p5s3": {
+      "translation": "无论她去看电影还是待在家里，都拿不回那六十元。",
+      "readingSteps": [
+        {
+          "role": "whether ... or ... 状语从句",
+          "en": "Whether she attends or stays home",
+          "zh": "无论她去看还是待在家"
+        },
+        {
+          "role": "否定主干",
+          "en": "she cannot get those sixty yuan back",
+          "zh": "她都拿不回那六十元"
+        }
+      ],
+      "vocab": [
+        {
+          "word": "attends",
+          "pos": "v.",
+          "zh": "到场、参加放映",
+          "note": "省略可由语境补出的 the film；不是“注意”之意。"
+        }
+      ],
+      "phrases": [
+        {
+          "en": "get those sixty yuan back",
+          "zh": "拿回那六十元",
+          "note": "get ... back 表示取回；宾语插在动词 get 与小品词 back 之间。"
+        }
+      ],
+      "grammar": [
+        {
+          "label": "whether ... or ... 与 get ... back",
+          "focus": "Whether she attends or stays home",
+          "body": "whether A or B 放在句首表示两种情况下主句结果都不变。get ... back 是可拆分动词短语，those sixty yuan 是完整宾语，back 不修饰后面别的结构。",
+          "tag": "重点复现"
+        }
+      ]
+    },
+    "p5s4": {
+      "translation": "这笔付款是沉没成本，也就是当前决定已无法挽回的过去支出。",
+      "readingSteps": [
+        {
+          "role": "主干 · 系表结构",
+          "en": "The payment is a sunk cost",
+          "zh": "这笔付款是沉没成本"
+        },
+        {
+          "role": "冒号后同位解释",
+          "en": "a past expense",
+          "zh": "一项过去的支出"
+        },
+        {
+          "role": "that 定语从句",
+          "en": "that the present decision cannot recover",
+          "zh": "当前的决定无法把它收回"
+        }
+      ],
+      "vocab": [
+        {
+          "word": "sunk",
+          "pos": "adj.",
+          "zh": "沉没的、不可回收的",
+          "note": "sunk 原为 sink 的过去分词；sunk cost 是固定经济学术语。"
+        },
+        {
+          "word": "recover",
+          "pos": "v.",
+          "zh": "收回、挽回",
+          "note": "此处是收回价值，不是身体康复。"
+        }
+      ],
+      "phrases": [
+        {
+          "en": "a sunk cost",
+          "zh": "一项沉没成本",
+          "note": "过去已经发生且不能因当前选择而收回的成本，两项条件缺一不可。"
+        }
+      ],
+      "grammar": [
+        {
+          "label": "同位语与定语从句宾语空位",
+          "focus": "that the present decision cannot recover",
+          "body": "that 引导定语从句修饰 expense，并作 recover 的宾语；从句主语是 the present decision。冒号后的名词短语解释 sunk cost 的含义，不是另一个独立句。"
+        }
+      ]
+    },
+    "p5s5": {
+      "translation": "她应该把电影预期带来的享受，与接下来两小时的其他用途价值和所有新增路费作比较。",
+      "readingSteps": [
+        {
+          "role": "主干 · 比较对象一",
+          "en": "She should compare the film’s expected enjoyment",
+          "zh": "她应该比较电影预期带来的享受"
+        },
+        {
+          "role": "with 比较对象二 · 时间价值",
+          "en": "with the value of her next two hours",
+          "zh": "与她接下来两小时的价值"
+        },
+        {
+          "role": "并列成本项",
+          "en": "and any extra travel costs",
+          "zh": "以及所有新增出行费用"
+        }
+      ],
+      "vocab": [
+        {
+          "word": "expected",
+          "pos": "adj.",
+          "zh": "预期的",
+          "note": "判断尚未发生的享受，存在不确定性，并非已经实现的快乐。"
+        }
+      ],
+      "phrases": [
+        {
+          "en": "compare the film’s expected enjoyment with",
+          "zh": "把电影预期带来的享受与……比较",
+          "note": "本句使用 compare A with B；A 是预期享受，B 是未来会付出的时间价值与新增路费。"
+        }
+      ],
+      "grammar": [
+        {
+          "label": "compare A with B 的宾语边界",
+          "focus": "with the value of her next two hours and any extra travel costs",
+          "body": "with 后连接两个并列成本项：the value of her next two hours 和 any extra travel costs。这里比较未来会变化的项目，没有把已无法收回的六十元再算一次。"
+        }
+      ]
+    },
+    "p6s1": {
+      "translation": "现在改变一个事实：梅仍可以把这张票卖四十元。",
+      "readingSteps": [
+        {
+          "role": "祈使主干",
+          "en": "Now change one fact",
+          "zh": "现在改变一个事实"
+        },
+        {
+          "role": "冒号后新条件",
+          "en": "Mei can still sell the ticket for forty yuan",
+          "zh": "梅仍可以把票卖四十元"
+        }
+      ],
+      "vocab": [
+        {
+          "word": "fact",
+          "pos": "n.",
+          "zh": "事实、设定条件",
+          "note": "在教学案例里指现在调整的一项已知条件。"
+        }
+      ],
+      "phrases": [
+        {
+          "en": "sell the ticket for forty yuan",
+          "zh": "把票卖四十元",
+          "note": "for 引出出售所得金额，与买票时 paid sixty yuan 对照。"
+        }
+      ],
+      "grammar": [
+        {
+          "label": "祈使句后的冒号说明",
+          "focus": "Mei can still sell the ticket for forty yuan",
+          "body": "冒号后具体说明改变的唯一条件：现在可以转售。can still 表明这项可选机会当前仍存在，不能继续按上一段完全不可回收的设定计算。"
+        }
+      ]
+    },
+    "p6s2": {
+      "translation": "去看电影就意味着放弃那四十元，所以票的转售价值必须纳入她的决定。",
+      "readingSteps": [
+        {
+          "role": "动名词主语与谓语",
+          "en": "Attending would mean",
+          "zh": "去看电影将意味着"
+        },
+        {
+          "role": "mean 的动名词宾语",
+          "en": "giving up those forty yuan",
+          "zh": "放弃那四十元"
+        },
+        {
+          "role": "so 结果主干",
+          "en": "so the ticket’s resale value must enter her decision",
+          "zh": "因此票的转售价值必须纳入决定"
+        }
+      ],
+      "vocab": [
+        {
+          "word": "resale",
+          "pos": "n.",
+          "zh": "转售、再次出售",
+          "note": "resale value 是现在还能通过出售收回的价值，不是原购入价格。"
+        }
+      ],
+      "phrases": [
+        {
+          "en": "giving up",
+          "zh": "放弃",
+          "note": "give up 为整体；选择用票就放弃了转售机会，损失的是可收回的四十元。"
+        }
+      ],
+      "grammar": [
+        {
+          "label": "mean doing 与 must 的必要范围",
+          "focus": "would mean giving up those forty yuan",
+          "body": "mean doing 表示“意味着做某事”；不是 mean to do“打算做”。must 的主语是 resale value，意思是分析必须计入它，并非说梅必须去看电影。",
+          "tag": "限定词避坑"
+        }
+      ]
+    },
+    "p6s3": {
+      "translation": "不能仅仅因为原付款发生在昨天，就把一项成本视为沉没成本；关键在于现在是否仍有价值可回收。",
+      "readingSteps": [
+        {
+          "role": "否定主干",
+          "en": "A cost is not sunk",
+          "zh": "一项成本并非就是沉没成本"
+        },
+        {
+          "role": "because 原因从句 · 仅凭此不足",
+          "en": "merely because the original payment happened yesterday",
+          "zh": "仅因为原付款发生在昨天"
+        },
+        {
+          "role": "分号后主语从句与系词",
+          "en": "what matters is",
+          "zh": "关键在于"
+        },
+        {
+          "role": "whether 表语从句",
+          "en": "whether value remains recoverable now",
+          "zh": "价值现在是否仍可回收"
+        }
+      ],
+      "vocab": [
+        {
+          "word": "merely",
+          "pos": "adv.",
+          "zh": "仅仅、只不过",
+          "note": "限制后面的理由，单凭发生在过去不足以判定沉没。"
+        },
+        {
+          "word": "recoverable",
+          "pos": "adj.",
+          "zh": "可收回的、可挽回的",
+          "note": "recover + -able；强调当前还有可回收的价值。"
+        }
+      ],
+      "phrases": [
+        {
+          "en": "what matters",
+          "zh": "重要的事情、关键",
+          "note": "what 从句整体充当主语，相当于 the thing that matters。"
+        }
+      ],
+      "grammar": [
+        {
+          "label": "not ... merely because 与 what / whether 从句",
+          "focus": "what matters is whether value remains recoverable now",
+          "body": "what matters 是主语从句，what 在其中作 matters 的主语；whether 从句作表语，提出“能否回收”的判断标准。前半句否定“仅凭付款发生在昨天”就下结论。",
+          "tag": "限定词避坑"
+        }
+      ]
+    },
+    "p6s4": {
+      "translation": "过去的经验也可以帮助预测未来的享受，但不必把无法收回的支出当成继续下去的理由。",
+      "readingSteps": [
+        {
+          "role": "主干",
+          "en": "Past experience can also help predict future enjoyment",
+          "zh": "过去的经验也能帮助预测未来享受"
+        },
+        {
+          "role": "without 方式限制",
+          "en": "without making unrecoverable spending a reason to continue",
+          "zh": "同时不把不可回收的支出变成继续的理由"
+        }
+      ],
+      "vocab": [
+        {
+          "word": "unrecoverable",
+          "pos": "adj.",
+          "zh": "无法收回的",
+          "note": "un- 否定前缀；与上句 recoverable 对照。"
+        },
+        {
+          "word": "predict",
+          "pos": "v.",
+          "zh": "预测",
+          "note": "用信息估计未来，与试图收回已经损失的付款不同。"
+        }
+      ],
+      "phrases": [
+        {
+          "en": "a reason to continue",
+          "zh": "继续的理由",
+          "note": "to continue 是不定式后置定语，解释是什么理由。"
+        }
+      ],
+      "grammar": [
+        {
+          "label": "without + doing 与 make 宾补",
+          "focus": "without making unrecoverable spending a reason to continue",
+          "body": "without 是介词，后接 making。make A B 中 A 为 unrecoverable spending，B 为 a reason to continue；这里说可利用历史信息预测收益，同时不把沉没付款本身当作继续理由。"
+        }
+      ]
+    },
+    "p7s1": {
+      "translation": "边际思维并不意味着人们必须把每一种感受都换算成一个精确价格。",
+      "readingSteps": [
+        {
+          "role": "否定主干",
+          "en": "Marginal thinking does not mean",
+          "zh": "边际思维并不意味着"
+        },
+        {
+          "role": "that 宾语从句",
+          "en": "that people must turn every feeling into an exact price",
+          "zh": "人们必须把每一种感受变成精确价格"
+        }
+      ],
+      "vocab": [
+        {
+          "word": "exact",
+          "pos": "adj.",
+          "zh": "精确的",
+          "note": "提醒前文金额只是让取舍更清楚的说明工具。"
+        }
+      ],
+      "phrases": [
+        {
+          "en": "turn every feeling into an exact price",
+          "zh": "把每一种感受转换为精确价格",
+          "note": "turn A into B 表示把 A 变成 B；整个要求处于 does not mean 的否定范围内。"
+        }
+      ],
+      "grammar": [
+        {
+          "label": "主句否定与从句 must 的范围",
+          "focus": "does not mean that people must turn every feeling into an exact price",
+          "body": "must 位于被 does not mean 否定的内容中：作者没有提出“每种感受都必须标价”的要求。不能只截取 people must... 当作作者建议。",
+          "tag": "限定词避坑"
+        }
+      ]
+    },
+    "p7s2": {
+      "translation": "它意味着分清下一步会改变什么，以及什么保持不变。",
+      "readingSteps": [
+        {
+          "role": "主干 · means doing",
+          "en": "It means separating",
+          "zh": "它意味着区分"
+        },
+        {
+          "role": "separate 的宾语 · what 从句",
+          "en": "what the next action changes",
+          "zh": "下一步行动会改变的东西"
+        },
+        {
+          "role": "from 比较界线 · what 从句",
+          "en": "from what stays the same",
+          "zh": "与保持不变的东西"
+        }
+      ],
+      "vocab": [
+        {
+          "word": "separating",
+          "pos": "v.-ing",
+          "zh": "区分、分开",
+          "note": "此处是思考时把两类项目辨认开，不是物理搬开。"
+        }
+      ],
+      "phrases": [
+        {
+          "en": "stays the same",
+          "zh": "保持不变",
+          "note": "stay 为系动词，the same 说明状态持续不变。"
+        }
+      ],
+      "grammar": [
+        {
+          "label": "separate A from B 与两个 what 从句",
+          "focus": "separating what the next action changes from what stays the same",
+          "body": "separate A from B 是“把 A 与 B 分开”。第一个 what 在从句中作 changes 的宾语，第二个 what 作 stays 的主语；from 不属于 changes 的搭配。",
+          "tag": "重点复现"
+        }
+      ]
+    },
+    "p7s3": {
+      "translation": "当下一单位的预期新增收益超过完整的新增成本时，可以考虑增加它；除非比较后仍然支持继续，否则就应重新考虑。",
+      "readingSteps": [
+        {
+          "role": "祈使主干一",
+          "en": "Consider another unit",
+          "zh": "考虑再增加一个单位"
+        },
+        {
+          "role": "when 条件从句",
+          "en": "when its expected extra benefit exceeds its full extra cost",
+          "zh": "当其预期新增收益超过完整新增成本时"
+        },
+        {
+          "role": "祈使主干二",
+          "en": "reconsider",
+          "zh": "重新考虑"
+        },
+        {
+          "role": "unless 条件从句",
+          "en": "unless that comparison still favors continuing",
+          "zh": "除非那项比较仍支持继续"
+        }
+      ],
+      "vocab": [
+        {
+          "word": "exceeds",
+          "pos": "v.",
+          "zh": "超过",
+          "note": "收益必须与完整新增成本比较，单有正收益不足以说明值得做。"
+        },
+        {
+          "word": "reconsider",
+          "pos": "v.",
+          "zh": "重新考虑",
+          "note": "re- 表示再一次；提醒信息或条件变化后重新比较。"
+        }
+      ],
+      "phrases": [
+        {
+          "en": "favors continuing",
+          "zh": "支持继续",
+          "note": "favor 在此作动词，意为比较结果对继续有利，后接动名词。"
+        }
+      ],
+      "grammar": [
+        {
+          "label": "unless 的条件方向",
+          "focus": "reconsider unless that comparison still favors continuing",
+          "body": "unless 相当于 if ... not。意思是“如果比较已不再支持继续，就重新考虑”，不是“除非收益低于成本才继续”。that comparison 回指新增收益与完整新增成本的比较。",
+          "tag": "限定词避坑"
+        }
+      ]
+    },
+    "p7s4": {
+      "translation": "如果预期收益与成本相等，那么在已说明的假设下，两种选择带来的净价值相同。",
+      "readingSteps": [
+        {
+          "role": "if 条件从句",
+          "en": "If expected benefit and cost are equal",
+          "zh": "如果预期收益与成本相等"
+        },
+        {
+          "role": "主干",
+          "en": "either choice gives the same net value",
+          "zh": "任一选择都产生相同净价值"
+        },
+        {
+          "role": "条件范围状语",
+          "en": "under the stated assumptions",
+          "zh": "在已说明的假设下"
+        }
+      ],
+      "vocab": [
+        {
+          "word": "net",
+          "pos": "adj.",
+          "zh": "净的、扣除成本后的",
+          "note": "net value 指收益减成本后的价值，不是未扣成本的总收益。"
+        },
+        {
+          "word": "assumptions",
+          "pos": "n. pl.",
+          "zh": "假设、前提",
+          "note": "等值判断受这里的收益成本估计与模型条件限制。"
+        }
+      ],
+      "phrases": [
+        {
+          "en": "either choice",
+          "zh": "两种选择中的任意一种",
+          "note": "either 在这里修饰单数 choice，谓语用 gives。"
+        }
+      ],
+      "grammar": [
+        {
+          "label": "either 与 under 的限制",
+          "focus": "either choice gives the same net value under the stated assumptions",
+          "body": "either choice 指多做这一单位或不做。under the stated assumptions 限制等值结论，现实中若有漏掉的成本、风险或后续收益，就须重新比较。",
+          "tag": "限定词避坑"
+        }
+      ]
+    },
+    "p7s5": {
+      "translation": "在再加一杯咖啡、一个工作小时或一个项目前，先问：你能得到什么，要放弃什么，以及哪些费用仍然可以避免或收回。",
+      "readingSteps": [
+        {
+          "role": "before 时间状语",
+          "en": "Before another coffee, work hour, or project",
+          "zh": "在再增加一杯咖啡、一个工作小时或一个项目前"
+        },
+        {
+          "role": "祈使主干与宾语一",
+          "en": "ask what you gain",
+          "zh": "问你能得到什么"
+        },
+        {
+          "role": "并列宾语二",
+          "en": "what you give up",
+          "zh": "你要放弃什么"
+        },
+        {
+          "role": "并列宾语三",
+          "en": "and which expenses you can still avoid or recover",
+          "zh": "以及哪些费用仍可避免或收回"
+        }
+      ],
+      "vocab": [
+        {
+          "word": "expenses",
+          "pos": "n. pl.",
+          "zh": "支出、费用",
+          "note": "此处引导重新核对可退、可转售等部分，不能一看到“过去”就全当沉没。"
+        }
+      ],
+      "phrases": [
+        {
+          "en": "give up",
+          "zh": "放弃",
+          "note": "与 gain 对照；up 属于 give up 这个动词短语，不与后面的 which 连读成结构。"
+        }
+      ],
+      "grammar": [
+        {
+          "label": "三个并列宾语从句",
+          "focus": "ask what you gain, what you give up, and which expenses you can still avoid or recover",
+          "body": "ask 后有三个并列问题，均用陈述语序。前两个 what 从句分别问收益与牺牲，第三个 which 从句追问可回收部分；or 只连接最后一项里的 avoid / recover。",
+          "tag": "重点复现"
+        }
+      ]
+    }
+  },
+  "queued": true,
+  "answers": {},
+  "notes": [],
+  "addedAt": "2026-12-09T23:47:50.986765+08:00"
+}

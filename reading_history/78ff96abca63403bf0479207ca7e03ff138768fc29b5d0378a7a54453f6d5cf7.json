@@ -1,0 +1,936 @@
+{
+  "id": "knowledge-negotiation-002",
+  "title": "Why Small Concessions Slow Talks Down and Multiple Parties Multiply the Difficulty",
+  "level": "谈判心理学 · Getting to Yes · 第 02 篇",
+  "subtitle": "原书第 1 章中 · 效率、关系与多方谈判",
+  "knowledgeCourse": "negotiation",
+  "exam": {
+    "type": "other"
+  },
+  "source": {
+    "kind": "original",
+    "materialLabel": "依原书改写 · 第 1 章中 · 效率、关系与多方谈判",
+    "passageLabel": "原书第 1 章 · PDF 21–22 页",
+    "publisher": "Getting to Yes · Roger Fisher、William Ury、Bruce Patton · Penguin Books 2011 年第三修订版",
+    "library": [
+      {
+        "url": "https://penguinrandomhousehighereducation.com/book/?isbn=9781101539545",
+        "label": "Penguin 官方电子版与试读"
+      },
+      {
+        "url": "https://iucat.iu.edu/catalog/13307799",
+        "label": "印第安纳大学馆藏目录 · 第三修订版"
+      }
+    ],
+    "setNumberNote": "原书范围为第 1 章关于效率（小幅让步、拖延策略）、损害持续关系（意志较量与怨气），以及多方参与时立场式讨价还价如何进一步恶化（约 150 国联合会议、象征性联盟与不在场的上级批准）。对应项目 PDF 第 21–22 页。",
+    "path": "knowledge_courses/negotiation/sources/getting-to-yes-2011-third-edition.pdf"
+  },
+  "paragraphs": [
+    {
+      "label": "P1",
+      "sentences": [
+        {
+          "sid": "p1s1",
+          "html": "Even though positional bargaining may end in an agreement, as with the brass dish, or in a breakdown, as with the inspection talks, the process usually takes a great deal of time."
+        },
+        {
+          "sid": "p1s2",
+          "html": "To raise their odds of getting favorable terms, negotiators often open with an extreme demand, hold to it stubbornly, hide their true views, and make only small concessions to keep the talks moving."
+        },
+        {
+          "sid": "p1s3",
+          "html": "Because the other side uses the same approach, both parties end up creating incentives that delay a settlement."
+        },
+        {
+          "sid": "p1s4",
+          "html": "The more extreme the opening positions and the smaller the concessions, the more time and effort it takes to discover whether an agreement is even possible."
+        }
+      ]
+    },
+    {
+      "label": "P2",
+      "sentences": [
+        {
+          "sid": "p2s1",
+          "html": "This back-and-forth also forces negotiators to make many separate decisions about what to offer, what to reject, and how much to give up."
+        },
+        {
+          "sid": "p2s2",
+          "html": "Making those decisions is slow and demanding at best, even when both sides hope to reach a deal."
+        },
+        {
+          "sid": "p2s3",
+          "html": "Worse still, when every concession means yielding to the other side and creates pressure to yield even further, a negotiator has little reason to move quickly."
+        },
+        {
+          "sid": "p2s4",
+          "html": "As a result, dragging one’s feet, threatening to walk out, and stonewalling become common tactics that raise costs and increase the risk of complete failure."
+        }
+      ]
+    },
+    {
+      "label": "P3",
+      "sentences": [
+        {
+          "sid": "p3s1",
+          "html": "Arguing over positions also endangers ongoing relationships because it turns joint problem-solving into a contest of will."
+        },
+        {
+          "sid": "p3s2",
+          "html": "Instead of building a workable solution together, each side tries through sheer willpower to force the other to change, much like saying, “If you want to go to the movies with me, it’s Avatar or nothing.”"
+        },
+        {
+          "sid": "p3s3",
+          "html": "When one side sees itself bending to a rigid demand while its own legitimate concerns go unaddressed, anger and resentment often follow."
+        },
+        {
+          "sid": "p3s4",
+          "html": "Over time, that bitterness can strain or shatter ties: longtime business partners may part ways, neighbors may stop speaking, and hard feelings from one clash may last a lifetime."
+        }
+      ]
+    },
+    {
+      "label": "P4",
+      "sentences": [
+        {
+          "sid": "p4s1",
+          "html": "In terms of simple explanation, it is convenient to discuss negotiation as a talk between two people, “you” and “the other side.”"
+        },
+        {
+          "sid": "p4s2",
+          "html": "In reality, however, almost every negotiation involves more than two people."
+        },
+        {
+          "sid": "p4s3",
+          "html": "Several different parties may sit at the table, or each negotiator may have to deal with voters, higher-ups, boards of directors, or committees."
+        },
+        {
+          "sid": "p4s4",
+          "html": "The more people a negotiation involves, the more serious the drawbacks of positional bargaining become."
+        }
+      ]
+    },
+    {
+      "label": "P5",
+      "sentences": [
+        {
+          "sid": "p5s1",
+          "html": "At a United Nations conference where roughly 150 countries are negotiating, positional bargaining becomes next to impossible."
+        },
+        {
+          "sid": "p5s2",
+          "html": "A deal may require all to say yes while allowing only one to say no, and reciprocal concessions break down when no one knows to whom a concession should be made."
+        },
+        {
+          "sid": "p5s3",
+          "html": "Even thousands of separate two-party deals would still fall short of a single multilateral agreement."
+        },
+        {
+          "sid": "p5s4",
+          "html": "In spite of those barriers, countries must still coordinate, so positional bargaining pushes them into coalitions whose shared interests are often more symbolic than substantive, such as broad blocs labeled “the North” and “the South” or “the East” and “the West.”"
+        }
+      ]
+    },
+    {
+      "label": "P6",
+      "sentences": [
+        {
+          "sid": "p6s1",
+          "html": "Because a coalition contains many members with competing priorities, its negotiators often find it exhausting just to agree on one common position."
+        },
+        {
+          "sid": "p6s2",
+          "html": "Once they have painfully built that shared position, changing it becomes much harder because reopening it threatens the group’s fragile unity."
+        },
+        {
+          "sid": "p6s3",
+          "html": "Altering a position proves equally difficult when additional participants are higher authorities who sit away from the table yet must still give their approval."
+        },
+        {
+          "sid": "p6s4",
+          "html": "In short, adding more parties and approval layers multiplies the delays, rigidity, and strain on relationships that positional bargaining already causes between two people."
+        }
+      ]
+    }
+  ],
+  "questions": [
+    {
+      "number": 1,
+      "prompt": "What is the passage mainly explaining?",
+      "promptZh": "这篇文章主要解释什么？",
+      "options": [
+        "A. Why two-party talks always produce fairer results than multilateral conferences.",
+        "B. How small concessions help business partners maintain trust over many years.",
+        "C. Why positional bargaining wastes time and harms relationships, and why involving more parties worsens those problems.",
+        "D. Why United Nations delegates should avoid forming any groups or coalitions."
+      ],
+      "optionsZh": [
+        "为什么双边谈判总是比多边会议产出更公平的结果。",
+        "小幅让步如何帮助商业伙伴多年保持信任。",
+        "为什么立场式讨价还价既耗时又伤关系，而且参与方越多这些问题越严重。",
+        "为什么联合国代表应当避免组成任何团体或联盟。"
+      ],
+      "answerIndex": 2,
+      "evidenceSid": "p6s4",
+      "cat": "主旨与论证结构",
+      "pill": "主旨与观点",
+      "hints": [
+        {
+          "title": "看全文推进",
+          "body": "前两段讲时间成本，第三段讲关系损害，后三段讲多方参与怎样把前两种代价放大。"
+        }
+      ],
+      "explain": "全文顺着第 1 章的三个小节展开：小幅让步和反复权衡拖慢进程、意志较量破坏关系，而多方与上级审批进一步放大拖延、僵化与摩擦。D 只抓了第五段的一个例子，A 和 B 与原文判断相反。",
+      "assessment": "reading"
+    },
+    {
+      "number": 2,
+      "prompt": "According to the second paragraph, why do negotiators have little reason to move quickly?",
+      "promptZh": "根据第二段，为什么谈判者没有动力快速推进？",
+      "options": [
+        "A. Higher authorities forbid them from changing any opening demand during talks.",
+        "B. Making each decision is easy once both sides hide their real opinions.",
+        "C. Stalling and threatening to walk out always guarantee a better final deal.",
+        "D. Every concession feels like giving in and invites pressure to give up even more."
+      ],
+      "optionsZh": [
+        "上级主管禁止他们在谈判中改变任何最初要求。",
+        "一旦双方隐藏真实想法，做决定就会变得很容易。",
+        "拖延和威胁退席总能保证最终拿到更好的协议。",
+        "每一次让步都像是在屈服，并会招来要求继续退让的压力。"
+      ],
+      "answerIndex": 3,
+      "evidenceSid": "p2s3",
+      "cat": "因果细节与限定词",
+      "pill": "因果与限定",
+      "hints": [
+        {
+          "title": "定位第二段",
+          "body": "找 little reason to move quickly 前面的条件句，注意每一步让步会带来什么连带压力。"
+        }
+      ],
+      "explain": "p2s3 明确指出，当每一次让步都意味着向对方屈服并会引来进一步退让的压力时，谈判者就没有动力快走。A 混淆了第六段的背景且写成了“禁止”，B 与“slow and demanding at best”相反，C 的 always 与原文“raise costs and increase the risk of complete failure”相悖。",
+      "assessment": "reading"
+    },
+    {
+      "number": 3,
+      "prompt": "What does the author point out about positional bargaining at a United Nations conference of roughly 150 countries?",
+      "promptZh": "作者针对约 150 个国家参与的联合国会议下的立场式讨价还价指出了什么？",
+      "options": [
+        "A. Reaching an agreement becomes nearly impossible because one refusal may block a deal and mutual concessions lose clear targets.",
+        "B. Signing thousands of two-party agreements is enough to replace a single multilateral deal.",
+        "C. Every participating country must vote no before a conference can break down.",
+        "D. Countries easily adjust their coalition positions because their shared interests are mostly practical."
+      ],
+      "optionsZh": [
+        "达成协议几乎变得不可能，因为一国反对就可能卡住全局，而且互相让步也失去了明确对象。",
+        "签下成千上万份双边协议就足以替代一份多边协议。",
+        "必须所有参会国都投反对票，会议才会谈崩。",
+        "各国很容易调整联盟立场，因为它们的共同利益主要是实际具体的。"
+      ],
+      "answerIndex": 0,
+      "evidenceSid": "p5s2",
+      "cat": "示例与限制条件",
+      "pill": "证据与限制",
+      "hints": [
+        {
+          "title": "核对数量和主体",
+          "body": "在第五段比对 all 与 only one 的区别，并看作者如何评价双边协议与联盟共同利益。"
+        }
+      ],
+      "explain": "第五段说明多方会议中可能要全体同意、却只要一国反对就能阻断，而且不知该向谁让步。B 与“still fall short of a single multilateral agreement”相反；C 把 all say yes / one say no 颠倒了；D 把“more symbolic than substantive”与“harder to change”说反了。",
+      "assessment": "reading"
+    },
+    {
+      "number": 4,
+      "prompt": "Why does the author mention higher authorities who sit away from the table?",
+      "promptZh": "作者为什么提到坐在谈判桌之外的更高层级审批者？",
+      "options": [
+        "A. To argue that negotiators should ignore internal committees and decide alone.",
+        "B. To show that absent decision-makers who hold approval power make changing a position just as hard as large coalitions do.",
+        "C. To prove that senior leaders always reject compromises reached by their representatives.",
+        "D. To suggest that two-party talks are unaffected by anyone outside the meeting room."
+      ],
+      "optionsZh": [
+        "为了主张谈判者应当绕开内部委员会独自做决定。",
+        "为了说明握有批准权的缺席决策者，会让改变立场像庞大联盟内部改口一样困难。",
+        "为了证明高层领导总会否决代表达成的妥协方案。",
+        "为了说明双边会谈不会受到会议室之外任何人的影响。"
+      ],
+      "answerIndex": 1,
+      "evidenceSid": "p6s3",
+      "cat": "作者意图与跨段关联",
+      "pill": "论证作用",
+      "hints": [
+        {
+          "title": "看段间衔接",
+          "body": "把第四段提到的上级和委员会，与第六段里的 equally difficult 连起来看。"
+        }
+      ],
+      "explain": "p6s3 用 equally difficult 把“大联盟难改口”和“缺席上级握有最终批准权”并列，说明多出来的批准层级同样锁定立场。C 强加了 always reject，A、D 与原书描述相反。",
+      "assessment": "reading"
+    },
+    {
+      "number": 5,
+      "prompt": "Three project teams are bargaining over one shared budget, and each representative must get final sign-off from a director who is not in the meeting. Based on the passage, what risk is most likely if they stick to positional bargaining?",
+      "promptZh": "三个项目组正在就一份共享预算讨价还价，每位代表都必须获得不在会场内的总监最终签字。根据本文，如果他们坚持立场式讨价还价，最可能出现什么风险？",
+      "options": [
+        "A. Each representative can swap positions freely in the room because the directors are absent.",
+        "B. Bilateral side deals between any two teams will automatically settle the whole three-team budget.",
+        "C. Each team may lock into a hard-won internal position that is difficult to revise, while slow concessions stir resentment across teams.",
+        "D. Threatening to walk out will make the absent directors approve the opening offer right away."
+      ],
+      "optionsZh": [
+        "因为总监不在场，每位代表在会上都可以轻松互换或修改立场。",
+        "任意两组之间达成的双边私下协议会自动解决整个三组预算问题。",
+        "各组可能被好不容易定下的内部立场套牢而难以修改，同时缓慢的让步会在团队之间激起怨气。",
+        "威胁退席会让缺席的总监立刻批准最初报价。"
+      ],
+      "answerIndex": 2,
+      "evidenceSid": "p6s4",
+      "cat": "概念理解与多方迁移",
+      "pill": "概念应用",
+      "hints": [
+        {
+          "title": "套用两个放大器",
+          "body": "想一想多方内部先定立场、再加上场外审批权，会怎样影响改口难度和团队关系。"
+        }
+      ],
+      "explain": "该场景同时具备多方参与与缺席上级审批两个条件。按第四至六段，内部好不容易达成的立场和场外总监的批准权都会让修改要求变得困难，而拖延与意志较量又会消耗跨团队关系，对应 C。",
+      "assessment": "application"
+    }
+  ],
+  "sentenceAnalysis": {
+    "p1s1": {
+      "translation": "尽管立场式讨价还价有时会以达成协议告终（比如黄铜盘子），有时会以谈崩收场（比如核查谈判），但整个过程通常要花掉大量时间。",
+      "readingSteps": [
+        {
+          "en": "Even though positional bargaining may end in an agreement",
+          "zh": "尽管立场式讨价还价可能以达成协议收场"
+        },
+        {
+          "en": "as with the brass dish",
+          "zh": "就像黄铜盘子那次"
+        },
+        {
+          "en": "or in a breakdown",
+          "zh": "或以谈崩收场"
+        },
+        {
+          "en": "as with the inspection talks",
+          "zh": "就像核查谈判那样"
+        },
+        {
+          "en": "the process usually takes a great deal of time",
+          "zh": "这个过程通常要耗费大量时间"
+        }
+      ],
+      "grammar": [
+        {
+          "label": "让步连词 vs 介词短语",
+          "body": "Even though 后面接完整从句（主语 positional bargaining + 谓语 may end），不能换成只接名词短语的 In spite of。as with 表示“正如……的情况一样”，回扣第 01 篇的两个例子。",
+          "focus": "Even though positional bargaining may end"
+        },
+        {
+          "label": "程度限定",
+          "body": "may 表示可能的结果，usually 表示通常如此，说明作者留出了分寸，没有说“每次必然谈崩”。",
+          "focus": "usually takes a great deal of time"
+        }
+      ]
+    },
+    "p1s2": {
+      "translation": "为了提高拿到有利条件的胜算，谈判者往往一开始就提出极端要求、死守不放、隐瞒真实想法，只做微小让步以维持谈话不散。",
+      "readingSteps": [
+        {
+          "en": "To raise their odds of getting favorable terms",
+          "zh": "为了提高拿到有利条件的概率"
+        },
+        {
+          "en": "negotiators often open with an extreme demand",
+          "zh": "谈判者常以极端要求开局"
+        },
+        {
+          "en": "hold to it stubbornly",
+          "zh": "顽固地咬住它不放"
+        },
+        {
+          "en": "hide their true views",
+          "zh": "掩饰真实看法"
+        },
+        {
+          "en": "and make only small concessions to keep the talks moving",
+          "zh": "只做小让步好让谈判继续下去"
+        }
+      ],
+      "grammar": [
+        {
+          "label": "并列动词串",
+          "body": "open、hold、hide、make 四个动作共用主语 negotiators，依次画出立场式谈法的常见套路。hold to it 中的 it 指前面的 extreme demand。",
+          "focus": "open with an extreme demand, hold to it stubbornly, hide their true views, and make only small concessions"
+        },
+        {
+          "label": "高频短语",
+          "body": "raise the odds of doing sth 表示“提高做某事的概率”。keep + 宾语 + moving 表示“让某事继续推进”。",
+          "focus": "odds of getting favorable terms"
+        }
+      ]
+    },
+    "p1s3": {
+      "translation": "由于对方也用同一套做法，双方最终制造出一种激励机制，反而拖慢了问题的解决。",
+      "readingSteps": [
+        {
+          "en": "Because the other side uses the same approach",
+          "zh": "因为另一方也用同样的做法"
+        },
+        {
+          "en": "both parties end up creating incentives",
+          "zh": "双方到头来都在制造激励"
+        },
+        {
+          "en": "that delay a settlement",
+          "zh": "而这种激励会拖延协议达成"
+        }
+      ],
+      "grammar": [
+        {
+          "label": "结果表达",
+          "body": "end up doing sth 表示“结果落得……、最终变成了……”。that delay a settlement 是定语从句，修饰复数名词 incentives，因此动词 delay 用原形。",
+          "focus": "end up creating incentives that delay a settlement"
+        }
+      ]
+    },
+    "p1s4": {
+      "translation": "初始立场越极端、每次让步越小，双方光是弄清究竟有没有可能达成协议，就要花掉越多的时间和精力。",
+      "readingSteps": [
+        {
+          "en": "The more extreme the opening positions and the smaller the concessions",
+          "zh": "开局立场越极端，让步越小"
+        },
+        {
+          "en": "the more time and effort it takes",
+          "zh": "就需要越多时间和精力"
+        },
+        {
+          "en": "to discover whether an agreement is even possible",
+          "zh": "去弄清到底有没有可能达成协议"
+        }
+      ],
+      "grammar": [
+        {
+          "label": "越……越……结构",
+          "body": "The + 比较级 ..., the + 比较级 ...。前半句有两个并列条件（the more extreme... 和 the smaller...），后面用形式主语 it takes ... to discover 说明真正耗费精力的动作是 discover。",
+          "focus": "the more time and effort it takes to discover"
+        }
+      ]
+    },
+    "p2s1": {
+      "translation": "这种来回试探还迫使谈判者不断做出一个个单独决定：报什么价、拒绝什么条件、以及让步多少。",
+      "readingSteps": [
+        {
+          "en": "This back-and-forth also forces negotiators",
+          "zh": "这种来回拉锯也迫使谈判者"
+        },
+        {
+          "en": "to make many separate decisions",
+          "zh": "做出许多单独的决定"
+        },
+        {
+          "en": "about what to offer, what to reject, and how much to give up",
+          "zh": "决定报什么价、拒什么价、让出多少"
+        }
+      ],
+      "grammar": [
+        {
+          "label": "复合名词与并列不定式",
+          "body": "back-and-forth 在此作名词，指“来来回回的拉锯”。about 后接三个“疑问词 + to do”并列结构，具体拆解要做的决定内容。",
+          "focus": "what to offer, what to reject, and how much to give up"
+        }
+      ]
+    },
+    "p2s2": {
+      "translation": "即使双方都希望谈成交易，做这些决定在最好的情况下也既慢又费神。",
+      "readingSteps": [
+        {
+          "en": "Making those decisions",
+          "zh": "做出那些决定"
+        },
+        {
+          "en": "is slow and demanding at best",
+          "zh": "往好里说也既慢又费力"
+        },
+        {
+          "en": "even when both sides hope to reach a deal",
+          "zh": "哪怕双方都盼着谈成"
+        }
+      ],
+      "grammar": [
+        {
+          "label": "限定短语 at best",
+          "body": "at best 表示“充其量、在最好的情况下”，用来压低预期，说明哪怕意愿很好，这套机制本身还是低效。demanding 在这里是“费心力的、要求高的”。",
+          "focus": "slow and demanding at best"
+        }
+      ]
+    },
+    "p2s3": {
+      "translation": "更糟糕的是，当每一次让步都意味着向对方屈服，并且会招来进一步退让的压力时，谈判者就几乎没有理由快走。",
+      "readingSteps": [
+        {
+          "en": "Worse still",
+          "zh": "更糟糕的是"
+        },
+        {
+          "en": "when every concession means yielding to the other side",
+          "zh": "当每次让步都意味着向对方退让"
+        },
+        {
+          "en": "and creates pressure to yield even further",
+          "zh": "并制造出继续退让的压力时"
+        },
+        {
+          "en": "a negotiator has little reason to move quickly",
+          "zh": "谈判者几乎没有理由动作快"
+        }
+      ],
+      "grammar": [
+        {
+          "label": "否定词 little",
+          "body": "little reason 意为“几乎没有理由”，接近否定，与 a little（有一点）不同。mean doing 表示“意味着……”，yield to 指“向……屈服或让步”。",
+          "focus": "has little reason to move quickly"
+        }
+      ]
+    },
+    "p2s4": {
+      "translation": "于是，故意拖延、威胁退席以及拒不配合成了常见手段，推高了成本，也增大了彻底谈不成的风险。",
+      "readingSteps": [
+        {
+          "en": "As a result",
+          "zh": "结果就是"
+        },
+        {
+          "en": "dragging one’s feet, threatening to walk out, and stonewalling",
+          "zh": "故意拖延、威胁离席和一味阻挠"
+        },
+        {
+          "en": "become common tactics",
+          "zh": "成了常见手段"
+        },
+        {
+          "en": "that raise costs and increase the risk of complete failure",
+          "zh": "推高成本并增大彻底失败的风险"
+        }
+      ],
+      "grammar": [
+        {
+          "label": "动名词作主语与习惯表达",
+          "body": "三个并列动名词短语作主语。drag one’s feet 字面是“拖着脚走”，引申为故意磨蹭拖延；stonewalling 指拒不表态或蓄意阻挡推进。",
+          "focus": "dragging one’s feet, threatening to walk out, and stonewalling"
+        }
+      ]
+    },
+    "p3s1": {
+      "translation": "围绕立场争执还会危及持续中的关系，因为它把共同解决问题变成了一场意志力的较量。",
+      "readingSteps": [
+        {
+          "en": "Arguing over positions also endangers ongoing relationships",
+          "zh": "围绕立场争吵也会危及持续关系"
+        },
+        {
+          "en": "because it turns joint problem-solving",
+          "zh": "因为它把共同解决问题"
+        },
+        {
+          "en": "into a contest of will",
+          "zh": "变成了一场意志的较量"
+        }
+      ],
+      "grammar": [
+        {
+          "label": "动名词主语与词义",
+          "body": "Arguing over positions 作主语，谓语 endangers 用第三人称单数。turn A into B 表示“把 A 变成 B”。ongoing 表示“持续进行中的”。",
+          "focus": "turns joint problem-solving into a contest of will"
+        }
+      ]
+    },
+    "p3s2": {
+      "translation": "双方不是一起设计可行方案，而是凭着硬碰硬的意志逼对方改口，就像说：“想跟我去看电影，要么看《阿凡达》，要么免谈。”",
+      "readingSteps": [
+        {
+          "en": "Instead of building a workable solution together",
+          "zh": "不是共同搭建可行的办法"
+        },
+        {
+          "en": "each side tries through sheer willpower",
+          "zh": "各方都试图凭纯粹的意志力"
+        },
+        {
+          "en": "to force the other to change",
+          "zh": "逼迫另一方改变"
+        },
+        {
+          "en": "much like saying, “If you want to go to the movies with me, it’s Avatar or nothing.”",
+          "zh": "就像说“要和我去看电影，就只能看《阿凡达》，否则免谈”"
+        }
+      ],
+      "grammar": [
+        {
+          "label": "形近词 through 与引语例子",
+          "body": "注意 through（r=穿过/凭借）与 though/thought 的拼写区别。try ... to force 表示“试图强迫”。much like saying 引出原书用来说明硬碰硬态度的生活例子。",
+          "focus": "tries through sheer willpower to force the other to change"
+        }
+      ]
+    },
+    "p3s3": {
+      "translation": "当一方觉得自己被迫向对方僵硬的要求低头，而自己正当的顾虑却无人理会时，愤怒与怨气往往随之而来。",
+      "readingSteps": [
+        {
+          "en": "When one side sees itself bending to a rigid demand",
+          "zh": "当一方眼看自己向死板的要求低头"
+        },
+        {
+          "en": "while its own legitimate concerns go unaddressed",
+          "zh": "而自身正当顾虑却无人理会时"
+        },
+        {
+          "en": "anger and resentment often follow",
+          "zh": "愤怒和怨恨常会接踵而至"
+        }
+      ],
+      "grammar": [
+        {
+          "label": "感官动词结构与对比连词",
+          "body": "see oneself doing sth 表示“看着自己陷入某种状态”；go unaddressed 里的 go 相当于系动词，表示“处于无人处理的状态”。while 在此对照双方此消彼长的处境。",
+          "focus": "sees itself bending to a rigid demand while its own legitimate concerns go unaddressed"
+        }
+      ]
+    },
+    "p3s4": {
+      "translation": "久而久之，这股怨气会拉紧甚至撕裂关系：多年的商业伙伴可能分道扬镳，邻居可能不再说话，一次冲突留下的心结可能持续一辈子。",
+      "readingSteps": [
+        {
+          "en": "Over time, that bitterness can strain or shatter ties",
+          "zh": "久而久之，那种怨气会绷紧甚至打碎关系"
+        },
+        {
+          "en": "longtime business partners may part ways",
+          "zh": "多年商业伙伴可能分道扬镳"
+        },
+        {
+          "en": "neighbors may stop speaking",
+          "zh": "邻居可能不再往来"
+        },
+        {
+          "en": "and hard feelings from one clash may last a lifetime",
+          "zh": "一次冲突积下的怨怼可能持续一生"
+        }
+      ],
+      "grammar": [
+        {
+          "label": "冒号解释与情态词 may",
+          "body": "冒号后用三个并列分句具体举例说明 strain or shatter ties。三个分句都用 may（可能），表示常见后果而不是绝对必然。",
+          "focus": "longtime business partners may part ways"
+        }
+      ]
+    },
+    "p4s1": {
+      "translation": "就简化说明而言，把谈判当作“你”和“对方”两个人之间的对话确实方便。",
+      "readingSteps": [
+        {
+          "en": "In terms of simple explanation",
+          "zh": "就简化讲解而言"
+        },
+        {
+          "en": "it is convenient to discuss negotiation",
+          "zh": "把谈判讨论成……很方便"
+        },
+        {
+          "en": "as a talk between two people, “you” and “the other side.”",
+          "zh": "“你”和“对方”两个人之间的谈话"
+        }
+      ],
+      "grammar": [
+        {
+          "label": "高频短语与形式主语",
+          "body": "In terms of 固定译为“就……而言、在……方面”。it 是形式主语，真正的主语是不定式 to discuss negotiation as ...。",
+          "focus": "In terms of simple explanation, it is convenient to discuss"
+        }
+      ]
+    },
+    "p4s2": {
+      "translation": "然而在现实中，几乎每一场谈判都涉及不止两个人。",
+      "readingSteps": [
+        {
+          "en": "In reality, however",
+          "zh": "但在现实中"
+        },
+        {
+          "en": "almost every negotiation involves more than two people",
+          "zh": "几乎每场谈判都牵涉不止两个人"
+        }
+      ],
+      "grammar": [
+        {
+          "label": "插入语转折与限定词",
+          "body": "however 夹在逗号中间作转折，与前句“教学上为了方便”形成对照。almost every 表示“几乎所有”，留出少数纯双人情况的余地。",
+          "focus": "almost every negotiation involves"
+        }
+      ]
+    },
+    "p4s3": {
+      "translation": "谈判桌上可能坐着好几个不同的利益方，或者每位谈判代表都必须面对选民、上级、董事会或委员会。",
+      "readingSteps": [
+        {
+          "en": "Several different parties may sit at the table",
+          "zh": "好几个不同派别可能同坐一桌"
+        },
+        {
+          "en": "or each negotiator may have to deal with",
+          "zh": "或者每位谈判者可能都要应对"
+        },
+        {
+          "en": "voters, higher-ups, boards of directors, or committees",
+          "zh": "选民、上级、董事会或各类委员会"
+        }
+      ],
+      "grammar": [
+        {
+          "label": "两类多方情形",
+          "body": "or 连接两种情况：一种是桌上就有多方，另一种是虽然看似一对一，但代表背后各自要向更高层或群体交代。higher-ups 指上级领导。",
+          "focus": "voters, higher-ups, boards of directors, or committees"
+        }
+      ]
+    },
+    "p4s4": {
+      "translation": "一场谈判牵涉的人越多，立场式讨价还价的缺陷就会变得越严重。",
+      "readingSteps": [
+        {
+          "en": "The more people a negotiation involves",
+          "zh": "一场谈判涉及的人越多"
+        },
+        {
+          "en": "the more serious the drawbacks of positional bargaining become",
+          "zh": "立场式讨价还价的弊端就变得越严重"
+        }
+      ],
+      "grammar": [
+        {
+          "label": "越……越……结构",
+          "body": "前段中的 people 作 involves 的宾语，因此整个前半句的逻辑顺序是 a negotiation involves more people；后半句主语是 the drawbacks of positional bargaining。",
+          "focus": "the more serious the drawbacks of positional bargaining become"
+        }
+      ]
+    },
+    "p5s1": {
+      "translation": "在大约 150 个国家同时谈判的联合国会议上，立场式讨价还价几乎变得不可能。",
+      "readingSteps": [
+        {
+          "en": "At a United Nations conference",
+          "zh": "在联合国会议上"
+        },
+        {
+          "en": "where roughly 150 countries are negotiating",
+          "zh": "大约有 150 个国家在同时谈判"
+        },
+        {
+          "en": "positional bargaining becomes next to impossible",
+          "zh": "立场式讨价还价几乎变成不可能"
+        }
+      ],
+      "grammar": [
+        {
+          "label": "定语从句与程度表达",
+          "body": "where 引导定语从句修饰 conference，在从句中相当于 in the conference。next to impossible 是固定表达，意为“几乎不可能”。",
+          "focus": "becomes next to impossible"
+        }
+      ]
+    },
+    "p5s2": {
+      "translation": "一份协议可能要求所有国家都点头、却允许哪怕一个国家否决；而且当没人知道该向谁做出让步时，互相让步的机制就会失灵。",
+      "readingSteps": [
+        {
+          "en": "A deal may require all to say yes",
+          "zh": "一项协议可能要求全都说行"
+        },
+        {
+          "en": "while allowing only one to say no",
+          "zh": "同时只要一个说不行就能否决"
+        },
+        {
+          "en": "and reciprocal concessions break down",
+          "zh": "而且相互让步会失灵"
+        },
+        {
+          "en": "when no one knows to whom a concession should be made",
+          "zh": "当没人知道这份让步该给谁时"
+        }
+      ],
+      "grammar": [
+        {
+          "label": "对比限定与介词前置",
+          "body": "while 在这里对比 all（全部同意）与 only one（只需一票否决）。to whom 引导宾语从句，把 make a concession to sb 中的介词 to 提到了 whom 前面。",
+          "focus": "to whom a concession should be made"
+        }
+      ]
+    },
+    "p5s3": {
+      "translation": "哪怕达成上千份各自独立的双边协议，也仍然构不出一份真正的多边协议。",
+      "readingSteps": [
+        {
+          "en": "Even thousands of separate two-party deals",
+          "zh": "哪怕成千上万份各自的两方协议"
+        },
+        {
+          "en": "would still fall short of",
+          "zh": "仍然达不到"
+        },
+        {
+          "en": "a single multilateral agreement",
+          "zh": "一份单一的多边协议"
+        }
+      ],
+      "grammar": [
+        {
+          "label": "假设语气与动词短语",
+          "body": "would 表示退一步假设的情形。fall short of 表示“达不到、不足以构成”。multilateral 指“多边的”，与前面的 two-party（双边的）相对。",
+          "focus": "would still fall short of a single multilateral agreement"
+        }
+      ]
+    },
+    "p5s4": {
+      "translation": "尽管有这些障碍，各国仍必须协同行动，于是立场式讨价还价把它们推进各种联盟——这些联盟的共同利益往往象征意义大于实质内容，比如贴上“北方”与“南方”或“东方”与“西方”标签的大阵营。",
+      "readingSteps": [
+        {
+          "en": "In spite of those barriers",
+          "zh": "尽管存在那些障碍"
+        },
+        {
+          "en": "countries must still coordinate",
+          "zh": "各国仍得相互协调"
+        },
+        {
+          "en": "so positional bargaining pushes them into coalitions",
+          "zh": "于是立场式讨价还价把它们推入联盟"
+        },
+        {
+          "en": "whose shared interests are often more symbolic than substantive",
+          "zh": "这些联盟的共同利益往往象征意义多于实质内容"
+        },
+        {
+          "en": "such as broad blocs labeled “the North” and “the South” or “the East” and “the West.”",
+          "zh": "例如被贴上“北方”“南方”或“东方”“西方”标签的大阵营"
+        }
+      ],
+      "grammar": [
+        {
+          "label": "介词短语 In spite of 与比较结构",
+          "body": "In spite of 后接名词短语 those barriers，不能直接接完整句子（对比第 1 句的 Even though）。more A than B 意为“与其说是 B，不如说是 A”。whose 修饰 coalitions。",
+          "focus": "In spite of those barriers"
+        },
+        {
+          "label": "过去分词作后置定语",
+          "body": "labeled ... 修饰 broad blocs，意为“被称为/标作……的大阵营”。",
+          "focus": "whose shared interests are often more symbolic than substantive"
+        }
+      ]
+    },
+    "p6s1": {
+      "translation": "由于一个联盟里包含许多优先事项彼此冲突的成员，谈判代表光是就一个共同立场达成一致，往往就觉得精疲力竭。",
+      "readingSteps": [
+        {
+          "en": "Because a coalition contains many members with competing priorities",
+          "zh": "因为联盟里有很多诉求互相竞争的成员"
+        },
+        {
+          "en": "its negotiators often find it exhausting",
+          "zh": "它的谈判代表常常觉得非常耗神"
+        },
+        {
+          "en": "just to agree on one common position",
+          "zh": "光是就一个共同立场达成一致就已如此"
+        }
+      ],
+      "grammar": [
+        {
+          "label": "形式宾语 find it + adj. + to do",
+          "body": "find 后面的 it 是形式宾语，exhausting 是宾语补足语，真正觉得耗神的事情是后面的不定式 to agree on one common position。",
+          "focus": "find it exhausting just to agree on one common position"
+        }
+      ]
+    },
+    "p6s2": {
+      "translation": "一旦好不容易建起了那个共同立场，想要修改它就变得难上加难，因为重开讨论会威胁到群体脆弱的团结。",
+      "readingSteps": [
+        {
+          "en": "Once they have painfully built that shared position",
+          "zh": "一旦他们历经艰难建立起共同立场"
+        },
+        {
+          "en": "changing it becomes much harder",
+          "zh": "再想改它就难得多"
+        },
+        {
+          "en": "because reopening it threatens the group’s fragile unity",
+          "zh": "因为重新打开它就会威胁团队脆弱的团结"
+        }
+      ],
+      "grammar": [
+        {
+          "label": "动名词主语与指代",
+          "body": "changing it 和 reopening it 都是动名词作主语，两个 it 都回指前面那个耗尽心力才定下的 shared position。",
+          "focus": "changing it becomes much harder"
+        }
+      ]
+    },
+    "p6s3": {
+      "translation": "当额外参与进来的是坐在谈判桌之外、却依然掌握最终批准权的上级决策者时，修改立场同样会变得十分困难。",
+      "readingSteps": [
+        {
+          "en": "Altering a position proves equally difficult",
+          "zh": "修改立场同样困难"
+        },
+        {
+          "en": "when additional participants are higher authorities",
+          "zh": "当新增的参与者是更高层级领导时"
+        },
+        {
+          "en": "who sit away from the table yet must still give their approval",
+          "zh": "他们人不在谈判桌上，却仍必须点头批准"
+        }
+      ],
+      "grammar": [
+        {
+          "label": "系动词 prove 与转折定语从句",
+          "body": "prove 在此作系动词，相当于 turn out to be（证明同样困难）。定语从句中用 yet 连接两个反差动作：人在桌外（sit away）却握有批准权（must still give their approval）。",
+          "focus": "who sit away from the table yet must still give their approval"
+        }
+      ]
+    },
+    "p6s4": {
+      "translation": "简而言之，增加参与方和审批层级，会把立场式讨价还价在两人之间本就造成的拖延、僵化和关系紧绷成倍放大。",
+      "readingSteps": [
+        {
+          "en": "In short, adding more parties and approval layers",
+          "zh": "简言之，增加参与方和审批层级"
+        },
+        {
+          "en": "multiplies the delays, rigidity, and strain on relationships",
+          "zh": "会成倍放大拖延、僵化和关系紧绷"
+        },
+        {
+          "en": "that positional bargaining already causes between two people",
+          "zh": "即立场式讨价还价在两人间本就会引发的这些问题"
+        }
+      ],
+      "grammar": [
+        {
+          "label": "总结定语从句",
+          "body": "that 引导定语从句，修饰前面并列的三个名词（delays, rigidity, and strain on relationships），在从句中作 causes 的宾语。",
+          "focus": "multiplies the delays, rigidity, and strain on relationships that positional bargaining already causes"
+        }
+      ]
+    }
+  },
+  "queued": true,
+  "answers": {},
+  "notes": [],
+  "addedAt": "2026-12-09T16:04:27.188096+08:00"
+}

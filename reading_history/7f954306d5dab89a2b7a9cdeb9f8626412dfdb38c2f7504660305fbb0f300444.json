@@ -1,0 +1,845 @@
+{
+  "id": "bc-a2-invitation-to-a-party",
+  "title": "An invitation to a party · 聚会邀请与问路",
+  "level": "其他 · British Council A2 听力",
+  "subtitle": "官方学习素材（非四级真题）· 原站录音 · Task 2 · 8题",
+  "exam": {
+    "type": "other"
+  },
+  "source": {
+    "kind": "published-practice",
+    "publisher": "British Council · LearnEnglish",
+    "materialLabel": "A2 Listening · 官方学习素材",
+    "url": "https://learnenglish.britishcouncil.org/free-resources/listening/a2/invitation-party",
+    "pdfUrl": "https://learnenglish.britishcouncil.org/sites/podcasts/files/LearnEnglish-Listening-A2-An-invitation-to-a-party.pdf",
+    "answerUrl": "https://learnenglish.britishcouncil.org/sites/podcasts/files/LearnEnglish-Listening-A2-An-invitation-to-a-party.pdf#page=5",
+    "path": "output/LearnEnglish-Listening-A2-An-invitation-to-a-party.pdf",
+    "setNumberNote": "本站接入原站 Task 2 的8道原题；Preparation 方向词配对和 Task 1 留言分类保留在原站。录音在线播放，需要联网；中文、提示和语法为 AI 教学补充，默认隐藏。",
+    "verifiedAt": "2026-12-06",
+    "verification": "逐项核对官方课程 Transcript 和官方 Worksheet；答案对照第5页，保留原题与选项顺序。"
+  },
+  "originalAudio": {
+    "url": "https://learnenglish.britishcouncil.org/sites/podcasts/files/LE_listening_A2_An_invitation_to_a_party.mp3",
+    "paragraph": "P1",
+    "publisher": "British Council"
+  },
+  "paragraphs": [
+    {
+      "label": "P1",
+      "sentences": [
+        {
+          "sid": "invitationtoapartys1",
+          "speaker": "Automated message",
+          "html": "You have two new messages. Message number one, received today at 3.45 p.m."
+        },
+        {
+          "sid": "invitationtoapartys2",
+          "speaker": "Woman",
+          "html": "Hi, it's me. How's it going? I guess you're at work and you don't have your phone on, right?"
+        },
+        {
+          "sid": "invitationtoapartys3",
+          "speaker": "Woman",
+          "html": "First of all, thank you, THANK YOU for the birthday card and message. I received it this morning. That's so nice of you."
+        },
+        {
+          "sid": "invitationtoapartys4",
+          "speaker": "Woman",
+          "html": "I'm organising a little party for my birthday. It's nothing very big – only a few of my best and closest friends. That means you too!"
+        },
+        {
+          "sid": "invitationtoapartys5",
+          "speaker": "Woman",
+          "html": "We're going to have it at my cousin's house. She lives in the countryside in a nice big house with a swimming pool."
+        },
+        {
+          "sid": "invitationtoapartys6",
+          "speaker": "Woman",
+          "html": "I'd love to see you there. It's going to be this Friday. I'll send you the instructions on how to get there later, OK?"
+        },
+        {
+          "sid": "invitationtoapartys7",
+          "speaker": "Woman",
+          "html": "Anyway, have fun at work. Don't work too hard, OK? Talk soon."
+        },
+        {
+          "sid": "invitationtoapartys8",
+          "speaker": "Automated message",
+          "html": "You have two new messages. Message number two, received today at 5.15 p.m."
+        },
+        {
+          "sid": "invitationtoapartys9",
+          "speaker": "Woman",
+          "html": "Aw, you're still not answering your phone! OK, here are the instructions to get to my cousin's house for the party. Are you going to take your car?"
+        },
+        {
+          "sid": "invitationtoapartys10",
+          "speaker": "Woman",
+          "html": "If you take the car, drive straight on Forest Road until you get to the motorway. Drive past Brownsville and take exit 13A. That's 13A."
+        },
+        {
+          "sid": "invitationtoapartys11",
+          "speaker": "Woman",
+          "html": "You drive down the road there and turn left. It's the first big house on the right. OK?"
+        },
+        {
+          "sid": "invitationtoapartys12",
+          "speaker": "Woman",
+          "html": "If you're taking a bus, you can get the number 80 to Brownsville."
+        },
+        {
+          "sid": "invitationtoapartys13",
+          "speaker": "Woman",
+          "html": "Call me when you get there and somebody can pick you up in a car."
+        },
+        {
+          "sid": "invitationtoapartys14",
+          "speaker": "Woman",
+          "html": "I can't wait. This is going to be so great!"
+        }
+      ]
+    }
+  ],
+  "questions": [
+    {
+      "type": "choice",
+      "number": 1,
+      "prompt": "She is having a party for ...",
+      "promptZh": "她办聚会是为了邀请……",
+      "options": [
+        "a. her family.",
+        "b. her very good friends.",
+        "c. everybody at work."
+      ],
+      "optionsZh": [
+        "她的家人。",
+        "她非常要好的朋友。",
+        "工作单位的所有人。"
+      ],
+      "answerIndex": 1,
+      "evidenceSid": "invitationtoapartys4",
+      "cat": "British Council A2 听力 · An invitation to a party",
+      "pill": "原站 Task 2 · 听清受邀对象",
+      "hints": [
+        {
+          "title": "先听什么",
+          "body": "听她介绍聚会规模和受邀的人。"
+        },
+        {
+          "title": "再核对",
+          "body": "注意 only 后限定的是哪个人群。"
+        }
+      ],
+      "explain": "【AI 讲解；答案核对官方 Worksheet】她说 only a few of my best and closest friends，限定为几个最亲近的朋友。家人和所有同事都不符合。"
+    },
+    {
+      "type": "choice",
+      "number": 2,
+      "prompt": "The party is at ...",
+      "promptZh": "聚会地点是……",
+      "options": [
+        "a. the swimming pool at her house.",
+        "b. her cousin’s house.",
+        "c. work."
+      ],
+      "optionsZh": [
+        "她自己家的泳池。",
+        "她表亲家。",
+        "工作单位。"
+      ],
+      "answerIndex": 1,
+      "evidenceSid": "invitationtoapartys5",
+      "cat": "British Council A2 听力 · An invitation to a party",
+      "pill": "原站 Task 2 · 分清地点归属",
+      "hints": [
+        {
+          "title": "先听什么",
+          "body": "听 have it 后面的地点。"
+        },
+        {
+          "title": "再核对",
+          "body": "泳池是谁家的？留意 cousin。"
+        }
+      ],
+      "explain": "【AI 讲解；答案核对官方 Worksheet】她明确说 at my cousin’s house，接着用 She lives... 介绍表亲家的泳池，不能把地点误认成她自己家。"
+    },
+    {
+      "type": "choice",
+      "number": 3,
+      "prompt": "To get to the party, drive ...",
+      "promptZh": "开车去聚会时，应……",
+      "options": [
+        "a. straight on Forest Road.",
+        "b. right on Forest Road.",
+        "c. left on Forest Road."
+      ],
+      "optionsZh": [
+        "沿 Forest Road 直行。",
+        "在 Forest Road 右转。",
+        "在 Forest Road 左转。"
+      ],
+      "answerIndex": 0,
+      "evidenceSid": "invitationtoapartys10",
+      "cat": "British Council A2 听力 · An invitation to a party",
+      "pill": "原站 Task 2 · 方向词",
+      "hints": [
+        {
+          "title": "先听什么",
+          "body": "听第二条留言中第一次提到 Forest Road 的指示。"
+        },
+        {
+          "title": "再核对",
+          "body": "区分 straight 与稍后出现的 turn left。"
+        }
+      ],
+      "explain": "【AI 讲解；答案核对官方 Worksheet】在 Forest Road 上要 drive straight。左转是在下高速后的另一段路上，不能混在一起。"
+    },
+    {
+      "type": "choice",
+      "number": 4,
+      "prompt": "The motorway exit you need is ...",
+      "promptZh": "你需要走的高速出口是……",
+      "options": [
+        "a. 3A.",
+        "b. 13A.",
+        "c. 30A."
+      ],
+      "optionsZh": [
+        "3A。",
+        "13A。",
+        "30A。"
+      ],
+      "answerIndex": 1,
+      "evidenceSid": "invitationtoapartys10",
+      "cat": "British Council A2 听力 · An invitation to a party",
+      "pill": "原站 Task 2 · 数字辨听",
+      "hints": [
+        {
+          "title": "先听什么",
+          "body": "出口号说了两次，可以交叉确认。"
+        },
+        {
+          "title": "再核对",
+          "body": "听清 thirteen 与 thirty 的词尾和重音。"
+        }
+      ],
+      "explain": "【AI 讲解；答案核对官方 Worksheet】原文 take exit 13A，随后又重复 That’s 13A；出口号是13A。"
+    },
+    {
+      "type": "choice",
+      "number": 5,
+      "prompt": "The house is the first big house ...",
+      "promptZh": "这栋房子是第一栋大房子，位于……",
+      "options": [
+        "a. on the right.",
+        "b. on the left.",
+        "c. down at the end of the road."
+      ],
+      "optionsZh": [
+        "右侧。",
+        "左侧。",
+        "道路尽头。"
+      ],
+      "answerIndex": 0,
+      "evidenceSid": "invitationtoapartys11",
+      "cat": "British Council A2 听力 · An invitation to a party",
+      "pill": "原站 Task 2 · 区分转弯与方位",
+      "hints": [
+        {
+          "title": "先听什么",
+          "body": "题目问房子的位置。"
+        },
+        {
+          "title": "再核对",
+          "body": "把 turn left 的驾驶动作和 house 后的方位分开。"
+        }
+      ],
+      "explain": "【AI 讲解；答案核对官方 Worksheet】先 turn left，再找 the first big house on the right。左转是路线动作，房子在右边。"
+    },
+    {
+      "type": "choice",
+      "number": 6,
+      "prompt": "If you go by public transport, take …",
+      "promptZh": "如果乘公共交通，应乘……",
+      "options": [
+        "a. bus 18 to Brownsville.",
+        "b. bus 80 to Forest Road.",
+        "c. bus 80 to Brownsville."
+      ],
+      "optionsZh": [
+        "去 Brownsville 的18路。",
+        "去 Forest Road 的80路。",
+        "去 Brownsville 的80路。"
+      ],
+      "answerIndex": 2,
+      "evidenceSid": "invitationtoapartys12",
+      "cat": "British Council A2 听力 · An invitation to a party",
+      "pill": "原站 Task 2 · 车次与目的地组合",
+      "hints": [
+        {
+          "title": "先听什么",
+          "body": "同时记公交号码和下车地点。"
+        },
+        {
+          "title": "再核对",
+          "body": "留意 eighty / eighteen，以及 to 后面的地名。"
+        }
+      ],
+      "explain": "【AI 讲解；答案核对官方 Worksheet】原文 get the number 80 to Brownsville。A 错在号码，B 错在目的地。"
+    },
+    {
+      "type": "choice",
+      "number": 7,
+      "prompt": "The woman received the birthday card ...",
+      "promptZh": "这位女士收到生日卡是在……",
+      "options": [
+        "a. this morning.",
+        "b. last night.",
+        "c. yesterday morning."
+      ],
+      "optionsZh": [
+        "今天早上。",
+        "昨天晚上。",
+        "昨天早上。"
+      ],
+      "answerIndex": 0,
+      "evidenceSid": "invitationtoapartys3",
+      "cat": "British Council A2 听力 · An invitation to a party",
+      "pill": "原站 Task 2 · 时间与事件配对",
+      "hints": [
+        {
+          "title": "先听什么",
+          "body": "听第一条留言道谢后的时间。"
+        },
+        {
+          "title": "再核对",
+          "body": "不要把系统报的留言时间当成卡片到达时间。"
+        }
+      ],
+      "explain": "【AI 讲解；答案核对官方 Worksheet】I received it this morning 指今天早上收到生日卡；系统播报的下午时刻是留言接收时间。"
+    },
+    {
+      "type": "choice",
+      "number": 8,
+      "prompt": "If you take a bus, ...",
+      "promptZh": "如果你坐公交，……",
+      "options": [
+        "a. you can walk from the town to the house.",
+        "b. somebody will drive you from the town to the house.",
+        "c. there is a bus stop outside the house."
+      ],
+      "optionsZh": [
+        "你可以从镇上步行到那栋房子。",
+        "会有人开车把你从镇上接到那栋房子。",
+        "那栋房子外面有公交站。"
+      ],
+      "answerIndex": 1,
+      "evidenceSid": "invitationtoapartys13",
+      "cat": "British Council A2 听力 · An invitation to a party",
+      "pill": "原站 Task 2 · 听懂后续接送",
+      "hints": [
+        {
+          "title": "先听什么",
+          "body": "坐公交到镇上后，还有什么安排？"
+        },
+        {
+          "title": "再核对",
+          "body": "留意 pick you up 这个短语。"
+        }
+      ],
+      "explain": "【AI 讲解；答案核对官方 Worksheet】到 Brownsville 后打电话，somebody can pick you up in a car，表示有人开车来接；没有说步行或屋外有公交站。"
+    }
+  ],
+  "sentenceAnalysis": {
+    "invitationtoapartys1": {
+      "translation": "你有两条新留言。第一条留言，今天下午3点45分收到。",
+      "readingSteps": [
+        {
+          "en": "You have two new messages.",
+          "zh": "你有两条新留言。"
+        },
+        {
+          "en": "Message number one,",
+          "zh": "第一条留言，"
+        },
+        {
+          "en": "received today at 3.45 p.m.",
+          "zh": "今天下午3点45分收到。"
+        }
+      ],
+      "grammar": [
+        {
+          "focus": "received today",
+          "label": "received：被收到的",
+          "body": "这里相当于 which was received，用过去分词补充说明留言何时收到，不是让你去收留言。"
+        },
+        {
+          "focus": "at 3.45 p.m.",
+          "label": "at + 时刻",
+          "body": "p.m. 是下午；3.45 p.m. 也可读 a quarter to four，差一刻四点。"
+        }
+      ]
+    },
+    "invitationtoapartys2": {
+      "translation": "嗨，是我。最近怎么样？我猜你正在上班，而且手机没开，对吧？",
+      "readingSteps": [
+        {
+          "en": "Hi, it's me.",
+          "zh": "嗨，是我。"
+        },
+        {
+          "en": "How's it going?",
+          "zh": "最近怎么样？"
+        },
+        {
+          "en": "I guess you're at work",
+          "zh": "我猜你在上班"
+        },
+        {
+          "en": "and you don't have your phone on, right?",
+          "zh": "而且没开手机，对吧？"
+        }
+      ],
+      "grammar": [
+        {
+          "focus": "How's it going?",
+          "label": "How is it going?：最近怎么样",
+          "body": "口语问候，it 指近况，不是问某个物体怎么走。"
+        },
+        {
+          "focus": "have your phone on",
+          "label": "have + 物品 + on：让……开着",
+          "body": "on 表示设备开启；have your phone on 是手机处于开机状态，不是把手机放在身体上。"
+        },
+        {
+          "focus": "I guess you're at work",
+          "label": "guess 后接省略 that 的宾语从句",
+          "body": "I guess 是“我猜”；you are at work 是猜测的内容。"
+        }
+      ]
+    },
+    "invitationtoapartys3": {
+      "translation": "首先，谢谢你，太谢谢你寄来的生日卡和祝福了。我今天早上收到了。你真贴心。",
+      "readingSteps": [
+        {
+          "en": "First of all,",
+          "zh": "首先，"
+        },
+        {
+          "en": "thank you, THANK YOU for the birthday card and message.",
+          "zh": "谢谢你，太谢谢你寄来的生日卡和祝福了。"
+        },
+        {
+          "en": "I received it this morning.",
+          "zh": "我今天早上收到了。"
+        },
+        {
+          "en": "That's so nice of you.",
+          "zh": "你真贴心。"
+        }
+      ],
+      "grammar": [
+        {
+          "focus": "thank you, THANK YOU for",
+          "label": "thank somebody for：因……感谢某人",
+          "body": "for 后接感谢的原因；THANK YOU 的大写表示强调感谢。"
+        },
+        {
+          "focus": "That's so nice of you.",
+          "label": "nice of you：你这样做很贴心",
+          "body": "of you 指做出贴心行为的人；that 指寄生日卡和祝福这件事。"
+        }
+      ]
+    },
+    "invitationtoapartys4": {
+      "translation": "我在筹办一个小小的生日聚会。规模不大，只有几个最要好、最亲近的朋友。当然也包括你！",
+      "readingSteps": [
+        {
+          "en": "I'm organising a little party for my birthday.",
+          "zh": "我在筹办一个小小的生日聚会。"
+        },
+        {
+          "en": "It's nothing very big",
+          "zh": "规模不大"
+        },
+        {
+          "en": "only a few of my best and closest friends.",
+          "zh": "只有几个最要好、最亲近的朋友。"
+        },
+        {
+          "en": "That means you too!",
+          "zh": "当然也包括你！"
+        }
+      ],
+      "grammar": [
+        {
+          "focus": "I'm organising",
+          "label": "现在进行时：正在筹办",
+          "body": "organise 是组织、筹办；进行时说明筹备正在进行，不表示聚会此刻已经开始。"
+        },
+        {
+          "focus": "a few of my best and closest friends",
+          "label": "a few of：……中的几个",
+          "body": "of 后指一个确定的群体；best and closest 修饰 friends，意思是最要好、最亲近的朋友。"
+        },
+        {
+          "focus": "That means you too!",
+          "label": "you too：你也在内",
+          "body": "that 指受邀的好朋友这个范围，too 表示“也”。"
+        }
+      ]
+    },
+    "invitationtoapartys5": {
+      "translation": "我们打算在我表亲家办。她住在乡下一栋带泳池的漂亮大房子里。",
+      "readingSteps": [
+        {
+          "en": "We're going to have it",
+          "zh": "我们打算办这个聚会"
+        },
+        {
+          "en": "at my cousin's house.",
+          "zh": "在我表亲家。"
+        },
+        {
+          "en": "She lives in the countryside",
+          "zh": "她住在乡下"
+        },
+        {
+          "en": "in a nice big house with a swimming pool.",
+          "zh": "一栋带泳池的漂亮大房子里。"
+        }
+      ],
+      "grammar": [
+        {
+          "focus": "We're going to have it",
+          "label": "be going to do：打算做",
+          "body": "it 指 party；have a party 表示办聚会。cousin 既可指堂亲也可指表亲，英语原文不区分。"
+        },
+        {
+          "focus": "with a swimming pool",
+          "label": "with：带有",
+          "body": "介词短语修饰 house，说明房子的设施；泳池属于表亲家，不能听成说话人自己家的泳池。"
+        }
+      ]
+    },
+    "invitationtoapartys6": {
+      "translation": "很希望你能来。聚会定在这周五。我晚点把怎么去那里的路线说明发给你，好吗？",
+      "readingSteps": [
+        {
+          "en": "I'd love to see you there.",
+          "zh": "很希望你能来。"
+        },
+        {
+          "en": "It's going to be this Friday.",
+          "zh": "聚会定在这周五。"
+        },
+        {
+          "en": "I'll send you the instructions",
+          "zh": "我会把路线说明发给你"
+        },
+        {
+          "en": "on how to get there later, OK?",
+          "zh": "说明怎么去那里，晚点发，好吗？"
+        }
+      ],
+      "grammar": [
+        {
+          "focus": "I'd love to",
+          "label": "would love to：很希望、很想",
+          "body": "I'd = I would；后接动词原形 see，表达热情的愿望。"
+        },
+        {
+          "focus": "on how to get there",
+          "label": "how to do：怎样做……",
+          "body": "on 表示“关于”，how to get there 说明 instructions 的内容。later 修饰 send，表示晚点发送，不是晚点才到达。"
+        }
+      ]
+    },
+    "invitationtoapartys7": {
+      "translation": "总之，上班愉快。别太辛苦，好吗？回头聊。",
+      "readingSteps": [
+        {
+          "en": "Anyway,",
+          "zh": "总之，"
+        },
+        {
+          "en": "have fun at work.",
+          "zh": "上班愉快。"
+        },
+        {
+          "en": "Don't work too hard, OK?",
+          "zh": "别太辛苦，好吗？"
+        },
+        {
+          "en": "Talk soon.",
+          "zh": "回头聊。"
+        }
+      ],
+      "grammar": [
+        {
+          "focus": "have fun",
+          "label": "have fun：过得愉快",
+          "body": "fun 是名词，整个短语表示玩得开心、过得愉快。"
+        },
+        {
+          "focus": "Don't work too hard",
+          "label": "否定祈使句",
+          "body": "Do not + 动词原形，劝对方不要工作太拼；hard 是副词“努力地”，too 表示过度。"
+        },
+        {
+          "focus": "Talk soon.",
+          "label": "告别时的省略表达",
+          "body": "相当于 We will talk soon，表示回头再聊，不是下达命令。"
+        }
+      ]
+    },
+    "invitationtoapartys8": {
+      "translation": "你有两条新留言。第二条留言，今天下午5点15分收到。",
+      "readingSteps": [
+        {
+          "en": "You have two new messages.",
+          "zh": "你有两条新留言。"
+        },
+        {
+          "en": "Message number two,",
+          "zh": "第二条留言，"
+        },
+        {
+          "en": "received today at 5.15 p.m.",
+          "zh": "今天下午5点15分收到。"
+        }
+      ],
+      "grammar": [
+        {
+          "focus": "Message number two",
+          "label": "number two：编号二",
+          "body": "number two 后置，给 message 编号。"
+        },
+        {
+          "focus": "at 5.15 p.m.",
+          "label": "5.15 p.m.：下午五点一刻",
+          "body": "这是第二条留言的接收时间，不是生日卡到达时间，也不是聚会开始时间。"
+        }
+      ]
+    },
+    "invitationtoapartys9": {
+      "translation": "唉，你还是不接电话！好吧，下面告诉你怎么去我表亲家参加聚会。你打算开车吗？",
+      "readingSteps": [
+        {
+          "en": "Aw, you're still not answering your phone!",
+          "zh": "唉，你还是不接电话！"
+        },
+        {
+          "en": "OK, here are the instructions",
+          "zh": "好吧，下面是路线说明"
+        },
+        {
+          "en": "to get to my cousin's house for the party.",
+          "zh": "告诉你怎么去我表亲家参加聚会。"
+        },
+        {
+          "en": "Are you going to take your car?",
+          "zh": "你打算开车吗？"
+        }
+      ],
+      "grammar": [
+        {
+          "focus": "answering your phone",
+          "label": "answer the phone：接电话",
+          "body": "answer 除了“回答”还表示接听；still not 表示仍然没有。"
+        },
+        {
+          "focus": "here are the instructions",
+          "label": "Here are + 复数名词",
+          "body": "用来介绍接下来提供的信息；instructions 是说明、指示，这里指路线。"
+        },
+        {
+          "focus": "take your car",
+          "label": "take the car：选择开车前往",
+          "body": "交通语境表示使用汽车，不是把车拿在手里。"
+        }
+      ]
+    },
+    "invitationtoapartys10": {
+      "translation": "如果你开车，就沿 Forest Road 一直开，直到上高速。开过 Brownsville 后，从13A出口驶出。是13A。",
+      "readingSteps": [
+        {
+          "en": "If you take the car,",
+          "zh": "如果你开车，"
+        },
+        {
+          "en": "drive straight on Forest Road",
+          "zh": "就沿 Forest Road 一直开"
+        },
+        {
+          "en": "until you get to the motorway.",
+          "zh": "直到上高速。"
+        },
+        {
+          "en": "Drive past Brownsville",
+          "zh": "开过 Brownsville"
+        },
+        {
+          "en": "and take exit 13A.",
+          "zh": "然后从13A出口驶出。"
+        },
+        {
+          "en": "That's 13A.",
+          "zh": "是13A。"
+        }
+      ],
+      "grammar": [
+        {
+          "focus": "If you take the car",
+          "label": "if 条件句 + 祈使句",
+          "body": "if 后用现在时表达未来条件；主句 drive... 给出操作指示。"
+        },
+        {
+          "focus": "drive straight on Forest Road",
+          "label": "straight：直行",
+          "body": "straight 说明驾驶方向；on Forest Road 说明所在道路，不能把 on 听成右转或左转。"
+        },
+        {
+          "focus": "Drive past Brownsville",
+          "label": "past：经过并越过",
+          "body": "past 在这里是介词，后接地名；不是动词 pass 的过去式 passed。"
+        },
+        {
+          "focus": "take exit 13A",
+          "label": "take an exit：走某个出口",
+          "body": "take 在交通搭配里表示选择路线或出口；听清 thirteen 和 thirty 的差别。"
+        }
+      ]
+    },
+    "invitationtoapartys11": {
+      "translation": "沿那条路往前开，然后左转。就是右边第一栋大房子。明白吗？",
+      "readingSteps": [
+        {
+          "en": "You drive down the road there",
+          "zh": "沿那条路往前开"
+        },
+        {
+          "en": "and turn left.",
+          "zh": "然后左转。"
+        },
+        {
+          "en": "It's the first big house on the right.",
+          "zh": "就是右边第一栋大房子。"
+        },
+        {
+          "en": "OK?",
+          "zh": "明白吗？"
+        }
+      ],
+      "grammar": [
+        {
+          "focus": "drive down the road",
+          "label": "down the road：沿这条路",
+          "body": "down 描述沿着道路前进，不一定是下坡，也不保证朝南。"
+        },
+        {
+          "focus": "turn left",
+          "label": "turn left：左转",
+          "body": "left 是方向副词；随后 on the right 才是房子的位置，两个方向描述不同的事情。"
+        },
+        {
+          "focus": "the first big house on the right",
+          "label": "后置地点短语",
+          "body": "on the right 修饰 house，表示位于右侧；first 表示沿途第一栋符合描述的房子。"
+        }
+      ]
+    },
+    "invitationtoapartys12": {
+      "translation": "如果你坐公交，可以坐80路到 Brownsville。",
+      "readingSteps": [
+        {
+          "en": "If you're taking a bus,",
+          "zh": "如果你坐公交，"
+        },
+        {
+          "en": "you can get the number 80",
+          "zh": "可以坐80路"
+        },
+        {
+          "en": "to Brownsville.",
+          "zh": "到 Brownsville。"
+        }
+      ],
+      "grammar": [
+        {
+          "focus": "If you're taking a bus",
+          "label": "进行时表示出行安排",
+          "body": "这里说的是即将采用的交通方式，不是说对方此刻已经在公交上。"
+        },
+        {
+          "focus": "get the number 80",
+          "label": "get a bus：乘坐公交",
+          "body": "the number 80 省略了 bus；eighty 是80，注意和 eighteen（18）的重音不同。"
+        }
+      ]
+    },
+    "invitationtoapartys13": {
+      "translation": "到那里后打电话给我，会有人开车去接你。",
+      "readingSteps": [
+        {
+          "en": "Call me",
+          "zh": "给我打电话"
+        },
+        {
+          "en": "when you get there",
+          "zh": "当你到那里时"
+        },
+        {
+          "en": "and somebody can pick you up in a car.",
+          "zh": "会有人开车去接你。"
+        }
+      ],
+      "grammar": [
+        {
+          "focus": "when you get there",
+          "label": "when 时间从句：到达时",
+          "body": "there 指 Brownsville；谈未来安排时，when 从句一般用现在时 get，不用 will get。"
+        },
+        {
+          "focus": "pick you up",
+          "label": "pick somebody up：接某人",
+          "body": "此处指开车接人。代词 you 必须放 pick 和 up 之间，不能说 pick up you。"
+        },
+        {
+          "focus": "in a car",
+          "label": "in a car：乘车、开车来",
+          "body": "说明接送使用汽车；不表示屋外另有直达公交站。"
+        }
+      ]
+    },
+    "invitationtoapartys14": {
+      "translation": "我等不及了。这一定会特别棒！",
+      "readingSteps": [
+        {
+          "en": "I can't wait.",
+          "zh": "我等不及了。"
+        },
+        {
+          "en": "This is going to be so great!",
+          "zh": "这一定会特别棒！"
+        }
+      ],
+      "grammar": [
+        {
+          "focus": "I can't wait",
+          "label": "can't wait：迫不及待",
+          "body": "口语表达期待，而不是抱怨没有时间等待。可接 to do，表示迫不及待想做某事。"
+        },
+        {
+          "focus": "This is going to be so great!",
+          "label": "be going to：对即将发生的事作预测",
+          "body": "this 指即将到来的聚会；so 加强 great 的程度。"
+        }
+      ]
+    }
+  },
+  "queued": true,
+  "answers": {},
+  "notes": [],
+  "addedAt": "2026-12-06T17:58:52.735518+08:00"
+}

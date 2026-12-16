@@ -1,0 +1,349 @@
+{
+  "practices": {
+    "translation-20261205-01": {
+      "q1": {
+        "chineseText": "尽管天气不好，但会议依旧在昨天举行",
+        "englishText": "Even though The weather was bad，The meeting still took place yesterday",
+        "stage": 2,
+        "chineseRevealed": true,
+        "hintsUsed": 0,
+        "revealed": true
+      },
+      "q2": {
+        "chineseText": "",
+        "englishText": "",
+        "stage": 1,
+        "chineseRevealed": false,
+        "hintsUsed": 0,
+        "revealed": false
+      },
+      "q3": {
+        "chineseText": "",
+        "englishText": "",
+        "stage": 1,
+        "chineseRevealed": false,
+        "hintsUsed": 0,
+        "revealed": false,
+        "chineseTextRevision": 19,
+        "updatedAt": "2026-12-05T18:52:33.703008+08:00",
+        "englishTextRevision": 21,
+        "gradeHistory": [
+          {
+            "summary": "已按原句逐词对照；不同表达也可能正确，本检查不判断语义或语法。",
+            "strengths": [],
+            "issues": [
+              "拼写可能有差异：你写的是 diffcult，原句是 difficult。",
+              "原句此处：to；你的答案对应处没有这些词。",
+              "原句此处：habit every day；你的答案此处：habbit for everyday。"
+            ],
+            "corrected": "",
+            "suggestions": [],
+            "submittedText": "i find it diffcult to stick a good habbit for everyday,but i want to keep trying",
+            "stage": 2,
+            "gradedAt": "2026-12-05T18:50:03.640528+08:00",
+            "sourceChinese": "我发现每天坚持一个好习惯很困难，当我还想继续尝试。"
+          }
+        ]
+      }
+    },
+    "cet4-202412-set2-backtranslation-01": {
+      "q1": {
+        "chineseText": "666",
+        "englishText": "As a university , student I’ve come to realise just how little I know about money.",
+        "stage": 2,
+        "chineseRevealed": false,
+        "hintsUsed": 0,
+        "revealed": false,
+        "chineseTextRevision": 23,
+        "updatedAt": "2026-12-05T19:02:02.406190+08:00",
+        "englishTextRevision": 42,
+        "chineseFeedback": {
+          "summary": "中文译文已保存。本地检查无法判断中文意思是否正确，请自行查看中文参考并对照。",
+          "strengths": [],
+          "issues": [],
+          "corrected": "",
+          "suggestions": [],
+          "submittedText": "666",
+          "stage": 1,
+          "gradedAt": "2026-12-05T18:57:49.824309+08:00"
+        },
+        "gradeHistory": [
+          {
+            "summary": "中文译文已保存。本地检查无法判断中文意思是否正确，请自行查看中文参考并对照。",
+            "strengths": [],
+            "issues": [],
+            "corrected": "",
+            "suggestions": [],
+            "submittedText": "666",
+            "stage": 1,
+            "gradedAt": "2026-12-05T18:57:41.590668+08:00"
+          },
+          {
+            "summary": "中文译文已保存。本地检查无法判断中文意思是否正确，请自行查看中文参考并对照。",
+            "strengths": [],
+            "issues": [],
+            "corrected": "",
+            "suggestions": [],
+            "submittedText": "666",
+            "stage": 1,
+            "gradedAt": "2026-12-05T18:57:49.086313+08:00"
+          },
+          {
+            "summary": "中文译文已保存。本地检查无法判断中文意思是否正确，请自行查看中文参考并对照。",
+            "strengths": [],
+            "issues": [],
+            "corrected": "",
+            "suggestions": [],
+            "submittedText": "666",
+            "stage": 1,
+            "gradedAt": "2026-12-05T18:57:49.824309+08:00"
+          },
+          {
+            "summary": "已按原句逐词对照；不同表达也可能正确，本检查不判断语义或语法。",
+            "strengths": [
+              "单词与原句一致（忽略大小写和标点）。"
+            ],
+            "issues": [],
+            "corrected": "",
+            "suggestions": [],
+            "submittedText": "As a university student, I’ve come to realise just how little I know about money.",
+            "stage": 2,
+            "gradedAt": "2026-12-05T18:58:01.388507+08:00",
+            "sourceChinese": "666"
+          },
+          {
+            "summary": "已按原句逐词对照；不同表达也可能正确，本检查不判断语义或语法。",
+            "strengths": [],
+            "issues": [
+              "原句此处：student；你的答案对应处没有这些词。"
+            ],
+            "corrected": "",
+            "suggestions": [],
+            "submittedText": "As a university , I’ve come to realise just how little I know about money.",
+            "stage": 2,
+            "gradedAt": "2026-12-05T18:58:33.567066+08:00",
+            "sourceChinese": "666"
+          },
+          {
+            "summary": "已按原句逐词对照；不同表达也可能正确，本检查不判断语义或语法。",
+            "strengths": [],
+            "issues": [
+              "原句此处：student；你的答案对应处没有这些词。"
+            ],
+            "corrected": "",
+            "suggestions": [],
+            "submittedText": "As a university , I’ve come to realise just how little I know about money.",
+            "stage": 2,
+            "gradedAt": "2026-12-05T18:58:44.669478+08:00",
+            "sourceChinese": "666"
+          },
+          {
+            "summary": "已按原句逐词对照；不同表达也可能正确，本检查不判断语义或语法。",
+            "strengths": [],
+            "issues": [
+              "原句此处：student；你的答案对应处没有这些词。"
+            ],
+            "corrected": "",
+            "suggestions": [],
+            "submittedText": "As a university , I’ve come to realise just how little I know about money.",
+            "stage": 2,
+            "gradedAt": "2026-12-05T18:58:45.208187+08:00",
+            "sourceChinese": "666"
+          },
+          {
+            "summary": "已按原句逐词对照；不同表达也可能正确，本检查不判断语义或语法。",
+            "strengths": [
+              "单词与原句一致（忽略大小写和标点）。"
+            ],
+            "issues": [],
+            "corrected": "",
+            "suggestions": [],
+            "submittedText": "As a university , student I’ve come to realise just how little I know about money.",
+            "stage": 2,
+            "gradedAt": "2026-12-05T19:01:34.825177+08:00",
+            "sourceChinese": "666"
+          }
+        ],
+        "englishFeedback": {
+          "summary": "已按原句逐词对照；不同表达也可能正确，本检查不判断语义或语法。",
+          "strengths": [
+            "单词与原句一致（忽略大小写和标点）。"
+          ],
+          "issues": [],
+          "corrected": "",
+          "suggestions": [],
+          "submittedText": "As a university , student I’ve come to realise just how little I know about money.",
+          "stage": 2,
+          "gradedAt": "2026-12-05T19:01:34.825177+08:00",
+          "sourceChinese": "666"
+        }
+      },
+      "q2": {
+        "chineseText": "这些农场之后将不得不被转移到更冷的山区，这些山区是野生动物的自然栖息地",
+        "englishText": "those farms will then have to ",
+        "stage": 2,
+        "chineseRevealed": true,
+        "hintsUsed": 0,
+        "revealed": true,
+        "chineseTextRevision": 33,
+        "updatedAt": "2026-12-05T18:27:27.916755+08:00",
+        "englishTextRevision": 10
+      },
+      "q3": {
+        "chineseText": "正如学习语言或技能所花费的时间一样，搭建财政技能需要练习和时间去逐步积累零碎的知识\n",
+        "englishText": "in the same way that learning a langugage or news skills takes time ,building financials skills requires practice and years to gradually accumulate bits and pieces of knowledge",
+        "stage": 2,
+        "chineseRevealed": false,
+        "hintsUsed": 0,
+        "revealed": true,
+        "updatedAt": "2026-12-05T18:57:23.011711+08:00",
+        "chineseTextRevision": 31,
+        "englishTextRevision": 53
+      }
+    },
+    "cet4-202412-set1-backtranslation-01": {
+      "q1": {
+        "chineseText": "看到自己所做的事情的结果也是很令人满足的",
+        "englishText": "it is also satisfying to see the effects of what you have done\n",
+        "stage": 2,
+        "chineseRevealed": false,
+        "hintsUsed": 0,
+        "revealed": false,
+        "updatedAt": "2026-12-06T16:35:20.084598+08:00",
+        "chineseTextRevision": 7,
+        "englishTextRevision": 11,
+        "gradeHistory": [
+          {
+            "summary": "已按原句逐词对照；不同表达也可能正确，本检查不判断语义或语法。",
+            "strengths": [],
+            "issues": [
+              "拼写可能有差异：你写的是 effect，原句是 effects。"
+            ],
+            "corrected": "",
+            "suggestions": [],
+            "submittedText": "it is also satisfying to see the effect of what you have done\n",
+            "stage": 2,
+            "gradedAt": "2026-12-06T16:34:58.563287+08:00",
+            "sourceChinese": "看到自己所做的事情的结果也是很令人满足的"
+          },
+          {
+            "summary": "已按原句逐词对照；不同表达也可能正确，本检查不判断语义或语法。",
+            "strengths": [],
+            "issues": [
+              "拼写可能有差异：你写的是 effect，原句是 effects。"
+            ],
+            "corrected": "",
+            "suggestions": [],
+            "submittedText": "it is also satisfying to see the effect of what you have done\n",
+            "stage": 2,
+            "gradedAt": "2026-12-06T16:35:18.433792+08:00",
+            "sourceChinese": "看到自己所做的事情的结果也是很令人满足的"
+          }
+        ]
+      },
+      "q2": {
+        "chineseText": "",
+        "englishText": "",
+        "stage": 1,
+        "chineseRevealed": false,
+        "hintsUsed": 0,
+        "revealed": false,
+        "chineseTextRevision": 17,
+        "updatedAt": "2026-12-06T16:42:52.807842+08:00",
+        "gradeHistory": [
+          {
+            "summary": "中文译文已保存。本地检查无法判断中文意思是否正确，请自行查看中文参考并对照。",
+            "strengths": [],
+            "issues": [],
+            "corrected": "",
+            "suggestions": [],
+            "submittedText": "对于数以万计的人来说，工作就是一件把食物放到桌之上的能力",
+            "stage": 1,
+            "gradedAt": "2026-12-06T16:36:45.379279+08:00"
+          },
+          {
+            "summary": "已按原句逐词对照；不同表达也可能正确，本检查不判断语义或语法。",
+            "strengths": [],
+            "issues": [
+              "拼写可能有差异：你写的是 million，原句是 millions。",
+              "你的答案此处：the；原句对应处没有这些词。",
+              "你的答案此处：the；原句对应处没有这些词。"
+            ],
+            "corrected": "",
+            "suggestions": [],
+            "submittedText": "For million of people, the work is about being able to put the food on the table",
+            "stage": 2,
+            "gradedAt": "2026-12-06T16:39:22.189677+08:00",
+            "sourceChinese": "对于数以万计的人来说，工作就是有能力把食物放到桌子上"
+          }
+        ],
+        "englishTextRevision": 17
+      },
+      "q3": {
+        "chineseText": "我们回家即使身体上我们在家，但是头脑上，我们依然可能处理在工作上发生的事情。\n",
+        "englishText": "we come home even though psycially at home ,mentally still may be processing thing that happened at work",
+        "stage": 2,
+        "chineseRevealed": true,
+        "hintsUsed": 0,
+        "revealed": false,
+        "chineseTextRevision": 24,
+        "updatedAt": "2026-12-06T16:45:55.929739+08:00",
+        "chineseFeedback": {
+          "summary": "中文译文已保存。本地检查无法判断中文意思是否正确，请自行查看中文参考并对照。",
+          "strengths": [],
+          "issues": [],
+          "corrected": "",
+          "suggestions": [],
+          "submittedText": "我们回家即使身体上我们在家，但是头脑上，我们依然可能处理在工作上发生的事情。\n",
+          "stage": 1,
+          "gradedAt": "2026-12-06T16:44:28.842728+08:00"
+        },
+        "gradeHistory": [
+          {
+            "summary": "中文译文已保存。本地检查无法判断中文意思是否正确，请自行查看中文参考并对照。",
+            "strengths": [],
+            "issues": [],
+            "corrected": "",
+            "suggestions": [],
+            "submittedText": "我们回家即使身体上我们在家，但是头脑上，我们依然可能处理在工作上发生的事情。\n",
+            "stage": 1,
+            "gradedAt": "2026-12-06T16:44:28.842728+08:00"
+          },
+          {
+            "summary": "已按原句逐词对照；不同表达也可能正确，本检查不判断语义或语法。",
+            "strengths": [],
+            "issues": [
+              "原句此处：and；你的答案对应处没有这些词。",
+              "原句此处：physically we are there；你的答案此处：psycially at home。",
+              "原句此处：we；你的答案对应处没有这些词。",
+              "拼写可能有差异：你写的是 thing，原句是 things。"
+            ],
+            "corrected": "",
+            "suggestions": [],
+            "submittedText": "we come home even though psycially at home ,mentally still may be processing thing that happened at work",
+            "stage": 2,
+            "gradedAt": "2026-12-06T16:45:55.929739+08:00",
+            "sourceChinese": "我们回家即使身体上我们在家，但是头脑上，我们依然可能处理在工作上发生的事情。\n"
+          }
+        ],
+        "englishTextRevision": 25,
+        "englishFeedback": {
+          "summary": "已按原句逐词对照；不同表达也可能正确，本检查不判断语义或语法。",
+          "strengths": [],
+          "issues": [
+            "原句此处：and；你的答案对应处没有这些词。",
+            "原句此处：physically we are there；你的答案此处：psycially at home。",
+            "原句此处：we；你的答案对应处没有这些词。",
+            "拼写可能有差异：你写的是 thing，原句是 things。"
+          ],
+          "corrected": "",
+          "suggestions": [],
+          "submittedText": "we come home even though psycially at home ,mentally still may be processing thing that happened at work",
+          "stage": 2,
+          "gradedAt": "2026-12-06T16:45:55.929739+08:00",
+          "sourceChinese": "我们回家即使身体上我们在家，但是头脑上，我们依然可能处理在工作上发生的事情。\n"
+        }
+      }
+    }
+  }
+}

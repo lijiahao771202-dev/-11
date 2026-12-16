@@ -1,0 +1,727 @@
+{
+  "id": "cet4-real-202412-set2-financial-education",
+  "title": "2024年12月四级真题 · 大学生理财教育",
+  "level": "CET-4",
+  "subtitle": "第2套 · Section C · Passage One · 第46—50题",
+  "exam": {
+    "type": "CET-4",
+    "year": 2024,
+    "month": 12,
+    "set": 2,
+    "passage": 1
+  },
+  "source": {
+    "kind": "past-paper",
+    "path": "四级真题/2024年12月CET4（三套全）/2024年12月第2套英语四级真题.pdf",
+    "answerPath": "四级真题/2024年12月CET4（三套全）/2024年12月第2套英语四级真题解析.pdf",
+    "materialLabel": "2024年12月英语四级真题第2套（本地真题与解析PDF）",
+    "page": "Section C · Passage One · Questions 46-50（原卷PDF第7、9页）",
+    "setNumberNote": "套号按本地真题文件标注为2024年12月第2套；答案已与同套解析PDF核对。"
+  },
+  "paragraphs": [
+    {
+      "label": "P1",
+      "sentences": [
+        {
+          "sid": "p1s1",
+          "html": "As a university student, I've come to realise just how little I know about money."
+        },
+        {
+          "sid": "p1s2",
+          "html": "I've come to the brutal realisation that Australia's youth are being done a great disservice by not receiving any consistent financial education."
+        }
+      ]
+    },
+    {
+      "label": "P2",
+      "sentences": [
+        {
+          "sid": "p2s1",
+          "html": "Diving headfirst into the crash course of starting university, I've quickly tried to get myself up to speed with the financial terms of the modern era to help manage my personal finances."
+        }
+      ]
+    },
+    {
+      "label": "P3",
+      "sentences": [
+        {
+          "sid": "p3s1",
+          "html": "I've read some financial education books, done some online learning, and have spoken to my nearest and dearest for their pearls of financial wisdom."
+        }
+      ]
+    },
+    {
+      "label": "P4",
+      "sentences": [
+        {
+          "sid": "p4s1",
+          "html": "There are undoubtedly hundreds of great resources out there for those wishing to improve their financial literacy, but while I was researching, I still kept wishing that I didn't have to play catch-up with the money world."
+        },
+        {
+          "sid": "p4s2",
+          "html": "I felt that I was sailing the financial seas with no skills and no life jacket!"
+        }
+      ]
+    },
+    {
+      "label": "P5",
+      "sentences": [
+        {
+          "sid": "p5s1",
+          "html": "However, after talking to my friends who felt the same, I quickly realised that it wasn't my ignorance but the lack of financial education in our schooling system that is leaving high schoolers seriously behind in the modern world of money."
+        }
+      ]
+    },
+    {
+      "label": "P6",
+      "sentences": [
+        {
+          "sid": "p6s1",
+          "html": "Let's compare a theoretical financial education subject to the standard compulsory English class."
+        },
+        {
+          "sid": "p6s2",
+          "html": "On average, English may not be the most popular subject, but it's consistently on the schedule throughout high school, with all students graduating fluent in English."
+        }
+      ]
+    },
+    {
+      "label": "P7",
+      "sentences": [
+        {
+          "sid": "p7s1",
+          "html": "A financial education subject should do just the same."
+        },
+        {
+          "sid": "p7s2",
+          "html": "It shouldn't be just a one-day event but a course integrated throughout the whole of high school that would allow students to gradually expand their financial literacy, and would prevent the need for a 'catch up' phase once we're out on our own after graduation."
+        }
+      ]
+    },
+    {
+      "label": "P8",
+      "sentences": [
+        {
+          "sid": "p8s1",
+          "html": "In the same way that learning a language or new skills takes time, building financial skills requires practice and years to gradually accumulate bits and pieces of knowledge."
+        }
+      ]
+    },
+    {
+      "label": "P9",
+      "sentences": [
+        {
+          "sid": "p9s1",
+          "html": "Giving young people the opportunity to become familiar with the world of money would provide them with a great advantage to enter adulthood with confidence and security so that they are able to manage their own money and look after themselves."
+        }
+      ]
+    }
+  ],
+  "questions": [
+    {
+      "number": 46,
+      "prompt": "What has the author come to realise since entering university?",
+      "promptZh": "进入大学后，作者逐渐意识到了什么？",
+      "options": [
+        "A. He needs a crash course on financial terms.",
+        "B. He is very much lacking in financial literacy.",
+        "C. It requires consistent education to be financially independent.",
+        "D. It is unrealistic to give all Australian youth a financial education."
+      ],
+      "optionsZh": [
+        "他需要上一门关于金融术语的速成课。",
+        "他非常缺乏金融知识（理财素养）。",
+        "要实现财务独立需要持续性的教育。",
+        "让所有澳大利亚年轻人都接受金融教育是不现实的。"
+      ],
+      "answerIndex": 1,
+      "evidenceSid": "p1s1",
+      "cat": "四级真题阅读 · 2024年12月第2套 · 大学生理财教育",
+      "pill": "细节理解",
+      "hints": [
+        {
+          "title": "定位原句",
+          "body": "题干问 come to realise（逐渐意识到什么），直接看 P1 开头两句。"
+        },
+        {
+          "title": "区分动作与认知",
+          "body": "先分辨清楚：哪一句写的是进入大学后的“认识”，哪一句写的是随后的“补救动作”；还要看清 P1 第二句到底有没有提“财务独立”或“不现实”。"
+        }
+      ],
+      "explain": "P1 首句明确说“作为大学生，我逐渐意识到自己对金钱的了解有多么匮乏”（how little I know about money），B 项的 very much lacking in financial literacy 是同义改写。A 项把 P2 的比喻（把开始上大学比作一头扎进速成班）当成了作者“意识到的需求”；C 项把“缺乏持续金融教育对年轻人不利”偷换成了“实现财务独立需要持续教育”；D 项属于无中生有。"
+    },
+    {
+      "number": 47,
+      "prompt": "How did the author feel in today's money world?",
+      "promptZh": "作者在当今的金钱世界中感受如何？",
+      "options": [
+        "A. Badly equipped to survive.",
+        "B. Ignorant of financial literature.",
+        "C. Barely capable of moving ahead.",
+        "D. Overwhelmed by the resources online."
+      ],
+      "optionsZh": [
+        "缺乏应对生存的能力（装备严重不足）。",
+        "对金融文献一无所知。",
+        "勉强能够向前推进。",
+        "被网上的各种资源淹没了。"
+      ],
+      "answerIndex": 0,
+      "evidenceSid": "p4s2",
+      "cat": "四级真题阅读 · 2024年12月第2套 · 大学生理财教育",
+      "pill": "比喻推理",
+      "hints": [
+        {
+          "title": "定位感受",
+          "body": "题干问作者的感受（feel），去 P4 找带有 I felt that... 的句子。"
+        },
+        {
+          "title": "读懂比喻",
+          "body": "作者把自己比作在“金融大海”里航行，却没有技能（no skills）、没有救生衣（no life jacket），这表达了怎样的处境？"
+        }
+      ],
+      "explain": "P4 末句用航海比喻：感觉自己在金融海洋里航行却“既无技能又无救生衣”，生动说明自己在现代金钱世界里缺乏应对与生存的准备（Badly equipped to survive），对应 A。B 项把 financial literacy（金融素养）错换成 literature（文献）；C 项“勉强能前进”弱化并偏离了原文无助感；D 项与原文“有很多好资源”态度不符，作者并非被资源淹没。"
+    },
+    {
+      "number": 48,
+      "prompt": "What did the author realise after talking to his friends?",
+      "promptZh": "和朋友们交谈之后，作者意识到了什么？",
+      "options": [
+        "A. They were as keen as he was on financial matters.",
+        "B. The schooling system was to blame for his trouble.",
+        "C. High schoolers knew nothing about the modern financial world.",
+        "D. Financial courses were as unpopular as compulsory English classes."
+      ],
+      "optionsZh": [
+        "他们和他一样热衷于金融事务。",
+        "学校的教育体系应对他的困境负责。",
+        "高中生对现代金融世界一无所知。",
+        "金融课程和必修英语课一样不受欢迎。"
+      ],
+      "answerIndex": 1,
+      "evidenceSid": "p5s1",
+      "cat": "四级真题阅读 · 2024年12月第2套 · 大学生理财教育",
+      "pill": "转折定位",
+      "hints": [
+        {
+          "title": "找信号词",
+          "body": "看 P5 开头的转折词 However 以及后面的 after talking to my friends..."
+        },
+        {
+          "title": "看清 not... but...",
+          "body": "注意句子里的 wasn't my ignorance but the lack of...：作者排除了什么原因，真正归因于谁？"
+        }
+      ],
+      "explain": "P5 用 However 引出转折：和有同样感受的朋友聊过之后，作者很快意识到“不是我无知，而是学校教育体系缺乏金融教育”，这才让高中生严重落伍，因此学校教育体系要为他的困境负责（to blame），选 B。A 项“同样热衷”偷换了 felt the same（有同样的无力感）；C 项 knew nothing 过于绝对，原文是 leaving high schoolers seriously behind；D 项原文并未把金融课和英语课的受欢迎程度作比较。"
+    },
+    {
+      "number": 49,
+      "prompt": "What is the author's idea of a financial education course?",
+      "promptZh": "作者对金融教育课程的设想是什么？",
+      "options": [
+        "A. It should foresee students' needs after graduation.",
+        "B. It should provide students with some basic knowledge.",
+        "C. It should be taught the same way as English is taught.",
+        "D. It should be integrated into high school education."
+      ],
+      "optionsZh": [
+        "它应当预见学生毕业后的需求。",
+        "它应当为学生提供一些基础知识。",
+        "它的教学方式应当与英语教学相同。",
+        "它应当被纳入并贯穿高中教育。"
+      ],
+      "answerIndex": 3,
+      "evidenceSid": "p7s2",
+      "cat": "四级真题阅读 · 2024年12月第2套 · 大学生理财教育",
+      "pill": "作者观点",
+      "hints": [
+        {
+          "title": "定位课程设想",
+          "body": "看 P6 和 P7，作者拿英语课作类比之后，在 P7 直接给出了自己理想的课程形态。"
+        },
+        {
+          "title": "警惕类比错位",
+          "body": "作者拿英语课对比，比的是“在高中课表上持续开设”，还是“用同样的教法来教”？再看 P7 中的 integrated throughout..."
+        }
+      ],
+      "explain": "P7 明确提出：金融教育课不应只是一天的活动，而应当是一门“融入整个高中阶段的课程”（a course integrated throughout the whole of high school），直接对应 D。C 项是高频干扰项：P6-P7 说的是像英语课一样“贯穿高中课程安排”，而非“用同样的教学方式”；A、B 两项在 P7 中均未作为课程设想的核心提出。"
+    },
+    {
+      "number": 50,
+      "prompt": "What would financial literacy do to young people?",
+      "promptZh": "金融素养（理财知识）会对年轻人产生什么作用？",
+      "options": [
+        "A. Allow them to enter adulthood with financial security.",
+        "B. Enable them to look after themselves without worrying about money.",
+        "C. Render them confident and secure in terms of money management.",
+        "D. Help them become familiar with the world of money."
+      ],
+      "optionsZh": [
+        "让他们带着财务保障步入成年期。",
+        "使他们能够照顾好自己而不必为钱发愁。",
+        "让他们在理财方面变得自信且有安全感。",
+        "帮助他们熟悉金钱的世界。"
+      ],
+      "answerIndex": 2,
+      "evidenceSid": "p9s1",
+      "cat": "四级真题阅读 · 2024年12月第2套 · 大学生理财教育",
+      "pill": "结果推理",
+      "hints": [
+        {
+          "title": "定位末段",
+          "body": "读最后一段 P9，分清“先决条件”和“带来的结果”。"
+        },
+        {
+          "title": "看清 in terms of 与因果链",
+          "body": "注意 become familiar with... 是“前置机会”，而 so that 后面和 enter adulthood with... 才是结果；还要辨析“心里有安全感”与“拥有财务保障”的区别。"
+        }
+      ],
+      "explain": "P9 的逻辑链是：先给年轻人“熟悉金钱世界的机会”（这是前提，所以排除 D），这会让他们在步入成年时“充满自信和安全感”（confidence and security），从而“能够管理好自己的钱并照顾自己”。C 项用 in terms of money management（在理财方面）精准概括了这种自信与安全感。A 项把心理上的 security（安全感/踏实感）偷换成了客观上的 financial security（经济/财务保障）；B 项“不用为钱发愁”原文未提。"
+    }
+  ],
+  "sentenceAnalysis": {
+    "p1s1": {
+      "translation": "作为一名大学生，我逐渐意识到自己对金钱的了解有多么匮乏。",
+      "readingSteps": [
+        {
+          "en": "As a university student,",
+          "zh": "作为一名大学生，"
+        },
+        {
+          "en": "I've come to realise",
+          "zh": "我逐渐意识到"
+        },
+        {
+          "en": "just how little I know about money.",
+          "zh": "自己对金钱的了解到底有多么少。"
+        }
+      ],
+      "grammar": [
+        {
+          "focus": "come to realise",
+          "label": "固定搭配：come to do",
+          "body": "表示“逐渐开始……、慢慢意识到……”，比单纯说 I realised 多了一层逐步醒悟的过程。realise 是英式拼写（美式常写作 realize）。"
+        },
+        {
+          "focus": "just how little I know about money",
+          "label": "感叹语序作宾语从句",
+          "body": "how little 整体提前到从句开头，强调“多么匮乏”；注意 little 表示否定倾向的“几乎没有/很少”，just 在这里起加强语气的作用，译作“究竟有多么少”。"
+        }
+      ]
+    },
+    "p1s2": {
+      "translation": "我残酷地意识到，澳大利亚的年轻人由于没有接受任何持续性的金融教育，正在遭受极大的伤害。",
+      "readingSteps": [
+        {
+          "en": "I've come to the brutal realisation",
+          "zh": "我逐渐得出了一个残酷的认识："
+        },
+        {
+          "en": "that Australia's youth are being done a great disservice",
+          "zh": "澳大利亚的年轻人正受到极大的亏待（伤害），"
+        },
+        {
+          "en": "by not receiving any consistent financial education.",
+          "zh": "因为他们没有接受任何持续性的金融教育。"
+        }
+      ],
+      "grammar": [
+        {
+          "focus": "the brutal realisation that Australia's youth are being done a great disservice",
+          "label": "that 引导同位语从句 + 现在进行时被动",
+          "body": "that 从句具体解释“这个残酷的认识”是什么内容。do someone a disservice 是地道表达，意思是“给某人帮倒忙 / 损害某人利益”；这里用被动进行时 are being done...，表示这种伤害“正在持续发生”。"
+        },
+        {
+          "focus": "by not receiving any consistent financial education",
+          "label": "by + not doing 表方式/原因",
+          "body": "by 引出造成这种伤害的原因或途径；动名词的否定直接在前面加 not（not receiving），而不能用 don't。"
+        }
+      ]
+    },
+    "p2s1": {
+      "translation": "一头扎进上大学这门“速成课”后，我很快便努力让自己跟上现代金融术语，以便帮助打理个人财务。",
+      "readingSteps": [
+        {
+          "en": "Diving headfirst into the crash course of starting university,",
+          "zh": "一头扎进“开始上大学”这门速成课后，"
+        },
+        {
+          "en": "I've quickly tried to get myself up to speed",
+          "zh": "我很快试着让自己尽快跟上节奏，"
+        },
+        {
+          "en": "with the financial terms of the modern era",
+          "zh": "掌握现代的各类金融术语，"
+        },
+        {
+          "en": "to help manage my personal finances.",
+          "zh": "好帮助打理我的个人财务。"
+        }
+      ],
+      "grammar": [
+        {
+          "focus": "Diving headfirst into the crash course of starting university,",
+          "label": "现在分词短语作时间/伴随状语",
+          "body": "主语是后面的 I，表示“一头扎进……”和“我试着……”是同一人连续发生的动作。crash course 指“速成课”；这里把刚上大学独立生活比作一门迫使人快速学会理财的速成课，并不是说作者真的报了一门金融术语速成班（第46题 A 项正是利用这里挖的坑）。"
+        },
+        {
+          "focus": "get myself up to speed with",
+          "label": "习语：get up to speed with...",
+          "body": "字面意思是“把速度提上来”，引申为“及时掌握、迅速跟上（某领域的最新知识或情况）”。"
+        },
+        {
+          "focus": "to help manage my personal finances",
+          "label": "不定式表目的 + help (to) do",
+          "body": "to help 在此表示前面学习金融术语的目的；help 后面可直接接动词原形 manage，省略了第二个 to。注意 finances 作复数时常指“个人财力、财务状况”。"
+        }
+      ]
+    },
+    "p3s1": {
+      "translation": "我读了一些理财教育书籍，进行了在线学习，还向身边最亲近的人请教了他们的理财真知灼见。",
+      "readingSteps": [
+        {
+          "en": "I've read some financial education books,",
+          "zh": "我读了一些金融教育书籍，"
+        },
+        {
+          "en": "done some online learning,",
+          "zh": "进行了一些线上学习，"
+        },
+        {
+          "en": "and have spoken to my nearest and dearest",
+          "zh": "还向我最亲近的亲友请教，"
+        },
+        {
+          "en": "for their pearls of financial wisdom.",
+          "zh": "听取他们的理财金玉良言。"
+        }
+      ],
+      "grammar": [
+        {
+          "focus": "I've read some financial education books, done some online learning, and have spoken",
+          "label": "现在完成时三连并列（注意省略）",
+          "body": "三个动作共用主语 I 和助动词 have：I've read..., (have) done..., and have spoken...。第二项省略了 have，第三项又补回 have 以平衡长句节奏。"
+        },
+        {
+          "focus": "my nearest and dearest",
+          "label": "固定表达：最亲近的亲友",
+          "body": "字面是“最近的和最亲爱的人”，整体作名词用，指家人、挚友等最亲近的人。后面的 pearls of wisdom 字面是“智慧的珍珠”，译作“真知灼见 / 金玉良言”。"
+        }
+      ]
+    },
+    "p4s1": {
+      "translation": "毫无疑问，对于那些希望提高金融素养的人来说，外面有成百上千的优质资源；但在我查阅学习的过程中，我还是总希望自己本来不必这样去追赶金钱世界的进度。",
+      "readingSteps": [
+        {
+          "en": "There are undoubtedly hundreds of great resources out there",
+          "zh": "毫无疑问，外面有成百上千的优质资源，"
+        },
+        {
+          "en": "for those wishing to improve their financial literacy,",
+          "zh": "供那些想提升金融素养的人使用，"
+        },
+        {
+          "en": "but while I was researching,",
+          "zh": "但在我搜寻学习的过程中，"
+        },
+        {
+          "en": "I still kept wishing that I didn't have to play catch-up with the money world.",
+          "zh": "我还是总在盼着自己本不用这样去追赶金钱世界的进度。"
+        }
+      ],
+      "grammar": [
+        {
+          "focus": "for those wishing to improve their financial literacy",
+          "label": "those + 现在分词作后置定语",
+          "body": "those 指代“那些人”（等价于 people who wish to...），wishing 主动修饰 those。注意区分 literacy（素养、读写能力）和第47题 B 项的 literature（文献）。"
+        },
+        {
+          "focus": "while I was researching",
+          "label": "while 表示“在……期间”",
+          "body": "这里不是对比转折，而是时间状语“在我做调研/查阅资料的同时”。前面已有 but 承担转折。"
+        },
+        {
+          "focus": "kept wishing that I didn't have to play catch-up",
+          "label": "wish 后的虚拟语气 + 动宾搭配",
+          "body": "wish 后接宾语从句时常用一般过去时（didn't have to）表示“真希望现实不是这样 / 本不用这样”的遗憾心情。play catch-up 意为“奋力追赶、补课”。"
+        }
+      ]
+    },
+    "p4s2": {
+      "translation": "我觉得自己就像在金融的汪洋大海里航行，既没有技能，也没有救生衣！",
+      "readingSteps": [
+        {
+          "en": "I felt that I was sailing the financial seas",
+          "zh": "我觉得自己仿佛正在金融的大海里航行，"
+        },
+        {
+          "en": "with no skills and no life jacket!",
+          "zh": "身上既没有技能，也没有救生衣！"
+        }
+      ],
+      "grammar": [
+        {
+          "focus": "with no skills and no life jacket",
+          "label": "with 介词短语作伴随状态",
+          "body": "修饰前面的 sailing，说明航行时“没有任何装备和保护”的状态。这是第47题 A 项 Badly equipped to survive 的直接出处。"
+        }
+      ]
+    },
+    "p5s1": {
+      "translation": "然而，在和有同样感受的朋友们交谈后，我很快意识到，并不是我无知，而是我们学校教育体系中缺乏金融教育，才让高中生在现代金钱世界中严重落后。",
+      "readingSteps": [
+        {
+          "en": "However, after talking to my friends who felt the same,",
+          "zh": "然而，在和有同样感受的朋友们交谈后，"
+        },
+        {
+          "en": "I quickly realised that",
+          "zh": "我很快意识到"
+        },
+        {
+          "en": "it wasn't my ignorance but the lack of financial education in our schooling system",
+          "zh": "不是我的无知，而是我们学校教育体系中金融教育的缺失，"
+        },
+        {
+          "en": "that is leaving high schoolers seriously behind in the modern world of money.",
+          "zh": "才正让高中生在现代金钱世界中严重落伍。"
+        }
+      ],
+      "grammar": [
+        {
+          "focus": "friends who felt the same",
+          "label": "who 定语从句 + the same 指代",
+          "body": "who 修饰 friends；felt the same 省略了后面具体内容，指代“同样觉得自己在金融世界里手足无措、毫无准备”。"
+        },
+        {
+          "focus": "it wasn't my ignorance but the lack of financial education in our schooling system that is leaving high schoolers seriously behind",
+          "label": "强调句 + not A but B 并列结构",
+          "body": "这是一个很容易读断的复合长句：外层是 I realised that...，宾语从句内部用了强调句型 It is/was [X] that...；其中被强调部分 [X] 又套了一层对比结构 not my ignorance but the lack of...（不是……而是……）。主干抓出来就是：真正把高中生甩在后面的，是教育体系的缺失。"
+        },
+        {
+          "focus": "the lack of financial education in our schooling system",
+          "label": "A of B 短语作主语/强调核心",
+          "body": "the lack of... 是无动词的名词短语（“……的缺失”），后面接介词短语 in our schooling system 限定范围，对应第48题中的 schooling system。"
+        }
+      ]
+    },
+    "p6s1": {
+      "translation": "不妨把一门设想中的金融教育学科，和标准的必修英语课作个对比。",
+      "readingSteps": [
+        {
+          "en": "Let's compare a theoretical financial education subject",
+          "zh": "让我们把一门设想中的金融教育学科"
+        },
+        {
+          "en": "to the standard compulsory English class.",
+          "zh": "和标准的必修英语课作个对比。"
+        }
+      ],
+      "grammar": [
+        {
+          "focus": "compare a theoretical financial education subject to the standard compulsory English class",
+          "label": "compare A to B：把 A 比作/与 B 对比",
+          "body": "theoretical 在此不是“高深理论的”，而是“假设的、设想中的（尚不存在的）”金融课，用来和现实中已经存在的 compulsory（必修的）英语课对比。"
+        }
+      ]
+    },
+    "p6s2": {
+      "translation": "总体而言，英语或许不是最受欢迎的科目，但它在整个高中阶段一直稳居课表之中，所有学生毕业时都能流利使用英语。",
+      "readingSteps": [
+        {
+          "en": "On average,",
+          "zh": "平均来看（总体而言），"
+        },
+        {
+          "en": "English may not be the most popular subject,",
+          "zh": "英语也许不是最受欢迎的科目，"
+        },
+        {
+          "en": "but it's consistently on the schedule throughout high school,",
+          "zh": "但它在整个高中期间一直都在课程表上，"
+        },
+        {
+          "en": "with all students graduating fluent in English.",
+          "zh": "结果是所有学生毕业时英语都很流利。"
+        }
+      ],
+      "grammar": [
+        {
+          "focus": "On average,",
+          "label": "高频副词短语：总体而言 / 平均来说",
+          "body": "此处引出对学生普遍看法的概括。"
+        },
+        {
+          "focus": "with all students graduating fluent in English",
+          "label": "with 复合结构表伴随结果",
+          "body": "结构为 with + 名词（all students）+ 现在分词（graduating）+ 形容词短语（fluent in English），说明持续排课带来的结果：学生毕业时都达到流利水平。fluent in English 修饰主语 students 的状态。"
+        }
+      ]
+    },
+    "p7s1": {
+      "translation": "金融教育课也应当做到这一点。",
+      "readingSteps": [
+        {
+          "en": "A financial education subject",
+          "zh": "一门金融教育学科"
+        },
+        {
+          "en": "should do just the same.",
+          "zh": "也应该做到同样的事。"
+        }
+      ],
+      "grammar": [
+        {
+          "focus": "do just the same",
+          "label": "替代指代：do the same",
+          "body": "用 do the same 回指上一段英语课的做法——“贯穿整个高中课表、让学生毕业时熟练掌握”，并不是指“采用和英语课完全一样的教学方法”（第49题 C 项的陷阱就在这里）。"
+        }
+      ]
+    },
+    "p7s2": {
+      "translation": "它不应该只是一次性的单日活动，而应当是一门融入整个高中阶段的课程，让学生逐步拓展金融素养，并避免我们毕业后独立生活时还要经历一个“补课”阶段。",
+      "readingSteps": [
+        {
+          "en": "It shouldn't be just a one-day event",
+          "zh": "它不应该只是一场一天的活动，"
+        },
+        {
+          "en": "but a course integrated throughout the whole of high school",
+          "zh": "而应该是一门融入整个高中阶段的课程，"
+        },
+        {
+          "en": "that would allow students to gradually expand their financial literacy,",
+          "zh": "它能让学生逐步拓展自己的金融素养，"
+        },
+        {
+          "en": "and would prevent the need for a 'catch up' phase",
+          "zh": "并消除这种“补课”阶段的需要——"
+        },
+        {
+          "en": "once we're out on our own after graduation.",
+          "zh": "一旦我们毕业后开始独自打拼时所需的补课。"
+        }
+      ],
+      "grammar": [
+        {
+          "focus": "shouldn't be just a one-day event but a course integrated throughout the whole of high school",
+          "label": "not... but... 对比 + 过去分词作定语",
+          "body": "先用 shouldn't be... but... 否定“一天活动”的做法，正面提出理想形态。integrated 是过去分词作后置定语，修饰 a course，意思是“被融入/纳入整个高中课程体系的”。"
+        },
+        {
+          "focus": "that would allow students to gradually expand their financial literacy, and would prevent the need for a 'catch up' phase",
+          "label": "跨短语定语从句（修饰 a course）",
+          "body": "that 跳过中间定语，修饰核心名词 a course，里面包含两个并列谓语 would allow... and would prevent...；用 would 表示设想中的课程能够起到的作用。"
+        },
+        {
+          "focus": "once we're out on our own after graduation",
+          "label": "once 引导时间/条件从句",
+          "body": "once 译为“一旦……”；on our own 是常用短语，意思是“独自、独立地（离开父母或学校靠自己生活）”。"
+        }
+      ]
+    },
+    "p8s1": {
+      "translation": "正如学习一门语言或新技能需要时间一样，培养理财技能也需要反复练习，并花上数年时间逐步积累点滴知识。",
+      "readingSteps": [
+        {
+          "en": "In the same way that learning a language or new skills takes time,",
+          "zh": "正如学习一门语言或新技能需要时间一样，"
+        },
+        {
+          "en": "building financial skills requires practice and years",
+          "zh": "培养理财技能同样需要练习和多年时间，"
+        },
+        {
+          "en": "to gradually accumulate bits and pieces of knowledge.",
+          "zh": "以逐步积累零零碎碎的点滴知识。"
+        }
+      ],
+      "grammar": [
+        {
+          "focus": "In the same way that learning a language or new skills takes time,",
+          "label": "类比方式状语从句 + 动名词作主语",
+          "body": "In the same way that... 相当于“以同样的方式 / 正如……一样”。从句里 learning a language or new skills 是动名词短语作主语，整体视为单数概念，所以谓语用三单 takes。"
+        },
+        {
+          "focus": "to gradually accumulate bits and pieces of knowledge",
+          "label": "分裂不定式 + bits and pieces",
+          "body": "to gradually accumulate 把副词放在 to 和动词之间，强调“逐步”积累；bits and pieces of knowledge 指“零碎的、点点滴滴的知识”，与上文“不可能靠一天活动学成”呼应。"
+        }
+      ]
+    },
+    "p9s1": {
+      "translation": "让年轻人有机会熟悉金钱的世界，能为他们提供巨大优势，使他们带着自信与安全感步入成年，从而能够管理好自己的钱财并照顾好自己。",
+      "readingSteps": [
+        {
+          "en": "Giving young people the opportunity to become familiar with the world of money",
+          "zh": "让年轻人有机会去熟悉金钱的世界，"
+        },
+        {
+          "en": "would provide them with a great advantage",
+          "zh": "会给他们带来巨大的优势，"
+        },
+        {
+          "en": "to enter adulthood with confidence and security",
+          "zh": "让他们带着自信与安全感步入成年期，"
+        },
+        {
+          "en": "so that they are able to manage their own money and look after themselves.",
+          "zh": "这样他们就能自己管好钱财，并照顾好自己。"
+        }
+      ],
+      "grammar": [
+        {
+          "focus": "Giving young people the opportunity to become familiar with the world of money",
+          "label": "动名词长主语",
+          "body": "整个短语作全句主语，核心动作是 Giving；其中 to become familiar with... 作后置定语修饰 opportunity。注意这只是“前置做法”，不是第50题问的“最终带来的作用”。"
+        },
+        {
+          "focus": "enter adulthood with confidence and security",
+          "label": "with + 抽象名词表状态",
+          "body": "confidence and security 指面对金钱时的“自信和心里的踏实感/安全感”（心理状态），对应第50题 C 项 confident and secure in terms of money management，而不是 A 项的“经济保障”。"
+        },
+        {
+          "focus": "so that they are able to manage their own money and look after themselves",
+          "label": "so that 引导目的/结果状语从句",
+          "body": "说明带着自信与安全感进入成年之后能实现的结果：自己管钱（manage their own money）和独立照顾自己（look after themselves）。"
+        }
+      ]
+    }
+  },
+  "queued": true,
+  "answers": {
+    "0": {
+      "chosenIdx": 0,
+      "ok": false,
+      "guess": false,
+      "hintsUsed": 0
+    },
+    "1": {
+      "chosenIdx": 0,
+      "ok": true,
+      "guess": false,
+      "hintsUsed": 0
+    },
+    "2": {
+      "chosenIdx": 1,
+      "ok": true,
+      "guess": false,
+      "hintsUsed": 0
+    },
+    "3": {
+      "chosenIdx": 2,
+      "ok": false,
+      "guess": false,
+      "hintsUsed": 0
+    },
+    "4": {
+      "chosenIdx": 0,
+      "ok": false,
+      "guess": false,
+      "hintsUsed": 0
+    }
+  },
+  "notes": [],
+  "completedAt": "2026-12-05T15:21:06+08:00",
+  "finishedLogged": true
+}

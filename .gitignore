@@ -26,27 +26,6 @@ playwright-report/
 .idea/
 .vscode/
 
-# Personal learning state stays on the local machine
-/profile.md
-/current_session.json
-/events.jsonl
-/reading_notes.jsonl
-/reading_marks.json
-/reading_signals.json
-/reading_ink.json
-/reading_history/
-/reading_library.json
-/knowledge_feedback.json
-/tracker_stats.json
-/translation_progress.json
-/translation_archive.json
-/dictation_progress.json
-/listening_state.json
-/anki_blocks.json
-/anki_organization_state.json
-/readings/*completed*.json
-/readings/previous-session*.json
-
 # Downloaded dictionaries, original exam papers, books and recordings
 /四级真题/
 /六级真题/

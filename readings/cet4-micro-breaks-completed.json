@@ -1,0 +1,278 @@
+{
+  "id": "cet4-micro-breaks",
+  "title": "Why Micro-Breaks Beat Marathon Studying",
+  "level": "CET-4 仔细阅读 · 进阶篇",
+  "subtitle": "约 255 词 · 4 段 · 5 题（已融入 In terms of / Even though / In spite of / thorough 等复测点，可随时划线直发提问）",
+  "paragraphs": [
+    {
+      "label": "P1",
+      "sentences": [
+        {
+          "sid": "s1",
+          "html": "<span class=\"mod-chunk\"><span class=\"conn-word\">For</span> many college students preparing for exams,</span> <span class=\"core-chunk\">sitting at a desk for three hours straight seems like the fastest way to get <span class=\"vocab-word\" data-word=\"through\" data-ipa=\"/θruː/\" data-pos=\"prep.\" data-zh=\"通过，完成\">through</span> a heavy reading list.</span>"
+        },
+        {
+          "sid": "s2",
+          "html": "<span class=\"core-chunk\">They often feel <span class=\"vocab-word\" data-word=\"guilty\" data-ipa=\"/ˈɡɪlti/\" data-pos=\"adj.\" data-zh=\"内疚的，愧疚的\">guilty</span> if they stand up for even five minutes.</span>"
+        },
+        {
+          "sid": "s3",
+          "html": "<span class=\"conn-word\">However</span>, <span class=\"core-chunk\">brain scientists point out that marathon studying often backfires</span> <span class=\"mod-chunk\"><span class=\"conn-word\">due to</span> mental <span class=\"vocab-word\" data-word=\"exhaustion\" data-ipa=\"/ɪɡˈzɔːstʃən/\" data-pos=\"n.\" data-zh=\"精疲力竭，疲惫\">exhaustion</span>.</span>"
+        }
+      ]
+    },
+    {
+      "label": "P2",
+      "sentences": [
+        {
+          "sid": "s4",
+          "html": "<span class=\"mod-chunk\"><span class=\"conn-word\">Even though</span> a student stares at the same page all evening,</span> <span class=\"core-chunk\">the brain slowly stops <span class=\"vocab-word\" data-word=\"absorbing\" data-ipa=\"/əbˈzɔːbɪŋ/\" data-pos=\"v.\" data-zh=\"吸收，理解\">absorbing</span> new details after about forty minutes.</span>"
+        },
+        {
+          "sid": "s5",
+          "html": "<span class=\"core-chunk\">Many learners find it harder to <span class=\"vocab-word\" data-word=\"concentrate\" data-ipa=\"/ˈkɒnsntreɪt/\" data-pos=\"v.\" data-zh=\"集中注意力，专心\">concentrate</span></span> <span class=\"mod-chunk\">and end up rereading the same sentence three times.</span>"
+        },
+        {
+          "sid": "s6",
+          "html": "<span class=\"conn-word\">As a result</span>, <span class=\"core-chunk\">long hours do not always lead to high <span class=\"vocab-word\" data-word=\"efficiency\" data-ipa=\"/ɪˈfɪʃnsi/\" data-pos=\"n.\" data-zh=\"效率，效能\">efficiency</span>.</span>"
+        }
+      ]
+    },
+    {
+      "label": "P3",
+      "sentences": [
+        {
+          "sid": "s7",
+          "html": "<span class=\"conn-word\">In contrast</span>, <span class=\"core-chunk\">taking short \"micro-breaks\" every 35 to 45 minutes can <span class=\"vocab-word\" data-word=\"refresh\" data-ipa=\"/rɪˈfreʃ/\" data-pos=\"v.\" data-zh=\"使恢复精力，提神\">refresh</span> your attention.</span>"
+        },
+        {
+          "sid": "s8",
+          "html": "<span class=\"mod-chunk\"><span class=\"conn-word\">In spite of</span> their short length,</span> <span class=\"core-chunk\">a quick walk, a glass of water, or looking out of the window helps the mind stay <span class=\"vocab-word\" data-word=\"alert\" data-ipa=\"/əˈlɜːt/\" data-pos=\"adj.\" data-zh=\"警觉的，清醒敏捷的\">alert</span>.</span>"
+        },
+        {
+          "sid": "s9",
+          "html": "<span class=\"conn-word\">On the other hand</span>, <span class=\"core-chunk\">checking social media during a break is usually a poor choice</span> <span class=\"mod-chunk\"><span class=\"conn-word\">because</span> fast videos flood the brain with extra noise.</span>"
+        },
+        {
+          "sid": "s10",
+          "html": "<span class=\"conn-word\">In addition</span>, <span class=\"core-chunk\">scrolling on a phone makes it difficult to <span class=\"vocab-word\" data-word=\"switch\" data-ipa=\"/swɪtʃ/\" data-pos=\"v.\" data-zh=\"切换，转变\">switch</span> back to serious study.</span>"
+        }
+      ]
+    },
+    {
+      "label": "P4",
+      "sentences": [
+        {
+          "sid": "s11",
+          "html": "<span class=\"mod-chunk\"><span class=\"conn-word\">In terms of</span> exam preparation,</span> <span class=\"core-chunk\">a <span class=\"vocab-word\" data-word=\"sustainable\" data-ipa=\"/səˈsteɪnəbl/\" data-pos=\"adj.\" data-zh=\"可持续的，能长期坚持的\">sustainable</span> rhythm matters far more than raw willpower.</span>"
+        },
+        {
+          "sid": "s12",
+          "html": "<span class=\"conn-word\">Therefore</span>, <span class=\"core-chunk\">instead of forcing yourself through endless hours, plan brief pauses</span> <span class=\"mod-chunk\">so that your study stays both <span class=\"vocab-word\" data-word=\"thorough\" data-ipa=\"/ˈθʌrə/\" data-pos=\"adj.\" data-zh=\"彻底的，深入细致的\">thorough</span> and energetic.</span>"
+        }
+      ]
+    }
+  ],
+  "questions": [
+    {
+      "cat": "四级阅读 · 因果细节",
+      "pill": "Q1 · 因果细节题 (P1)",
+      "evidenceSid": "s3",
+      "prompt": "According to Paragraph 1, why does \"marathon studying\" often backfire?",
+      "sub": "注意 P1 末尾的转折词 However 和因果短语 due to！",
+      "options": [
+        "A. Students spend too much time walking around the library.",
+        "B. Heavy reading lists usually contain too many new words.",
+        "C. Long continuous study causes mental exhaustion and reduces results.",
+        "D. Feeling guilty stops students from reading fast enough."
+      ],
+      "answerIndex": 2,
+      "hints": [
+        {
+          "title": "💡 提示 1 · 找因果词",
+          "body": "盯紧 P1 最后一句 However 后面的 due to...（由于……）！"
+        },
+        {
+          "title": "💡 提示 2 · 同义替换",
+          "body": "due to mental exhaustion（精神疲惫）＝ mental tiredness。"
+        }
+      ],
+      "explain": "定位到 P1 末句 However 之后：marathon studying often backfires due to mental exhaustion（由于精神疲惫，马拉松式学习往往适得其反），与 C 完全对应。",
+      "tip": "看到 due to / because of 后面紧跟的名词短语，往往就是因果题的直接答案。"
+    },
+    {
+      "cat": "四级阅读 · 句意/词义推断",
+      "pill": "Q2 · 细节推断题 (P2)",
+      "evidenceSid": "s5",
+      "prompt": "What happens to students after studying non-stop for about forty minutes (Paragraph 2)?",
+      "sub": "顺手复测 find it harder to... 和生词 concentrate！",
+      "options": [
+        "A. Remember every detail easily without taking notes.",
+        "B. Find it difficult to stay focused on what they are reading.",
+        "C. Finish the whole reading list three times faster.",
+        "D. Feel excited about reading long sentences repeatedly."
+      ],
+      "answerIndex": 1,
+      "hints": [
+        {
+          "title": "💡 提示 1 · 结合上下文",
+          "body": "点一下文中带虚线的 concentrate 看看意思，再结合前后句！"
+        },
+        {
+          "title": "💡 提示 2 · 找近义表达",
+          "body": "find it harder to concentrate ≈ struggle to stay focused（难以保持专注）。"
+        }
+      ],
+      "explain": "P2 提到超过 40 分钟后大脑停止吸收细节（stops absorbing new details），后面紧接着说不得不把同一句话重读三遍，说明“无法集中注意力”，对应 B（stay focused）。",
+      "tip": "四级常把原文的 concentrate 同义替换成选项里的 stay focused / pay attention。"
+    },
+    {
+      "cat": "四级阅读 · 对比分析",
+      "pill": "Q3 · 原因分析题 (P3)",
+      "evidenceSid": "s9",
+      "prompt": "Why does the author advise against checking social media during a micro-break?",
+      "sub": "盯紧 P3 的 On the other hand 和 In addition！",
+      "options": [
+        "A. It takes at least thirty-five minutes to open social media apps.",
+        "B. Short walks make students forget what they have just learned.",
+        "C. Fast videos overload the brain with noise and hurt the return to study.",
+        "D. Looking out of the window is less effective than watching short videos."
+      ],
+      "answerIndex": 2,
+      "hints": [
+        {
+          "title": "💡 提示 1 · 找段落后半段",
+          "body": "先找到 P3 里的 On the other hand 和 because 后面的内容！"
+        },
+        {
+          "title": "💡 提示 2 · 核对细节",
+          "body": "extra noise（额外噪音/信息过载）+ hard to switch back to serious study。"
+        }
+      ],
+      "explain": "P3 用 On the other hand 转折提醒：刷社交媒体不是好的休息方式，because fast videos flood the brain with extra noise，且更难切回严肃学习，对应 C。",
+      "tip": "On the other hand（另一方面）后常考“例外情况或反面提醒”。"
+    },
+    {
+      "cat": "四级阅读 · 词汇辨析",
+      "pill": "Q4 · 词义题 (P4 复测 thorough)",
+      "evidenceSid": "s12",
+      "prompt": "The word \"thorough\" in the last sentence is closest in meaning to ______.",
+      "sub": "老熟人复测：把 thorough 和 through 分清楚！",
+      "options": [
+        "A. Finished quickly in a single night.",
+        "B. Careful, deep, and complete.",
+        "C. Easy to skip without taking notes.",
+        "D. Done mainly through watching videos."
+      ],
+      "answerIndex": 1,
+      "hints": [
+        {
+          "title": "💡 提示 1 · 回忆形近词锚点",
+          "body": "还记得之前练过的“o-r-o 两只眼睛盯遍每个角落”吗？"
+        },
+        {
+          "title": "💡 提示 2 · 选近义词",
+          "body": "thorough = 彻底的、深入细致的，不要和 through（穿过）搞混！"
+        }
+      ],
+      "explain": "句中 thorough 修饰 study（学习），与前面的 sustainable rhythm（可持续节奏）和后面的 energetic（精力充沛的）呼应，意为“深入细致的 / 扎实的”，对应 B（careful and complete）。",
+      "tip": "遇到词汇题，先看它在句中修饰什么名词（study），再结合并列词（energetic）判断正负感情色彩。"
+    },
+    {
+      "cat": "四级阅读 · 主旨建议",
+      "pill": "Q5 · 主旨与态度题 (P4)",
+      "evidenceSid": "s11",
+      "prompt": "What is the main message of the passage?",
+      "sub": "用 P4 里的 In terms of 和 Therefore 锁定作者核心观点！",
+      "options": [
+        "A. Studying for three hours straight is essential for passing CET-4.",
+        "B. A sustainable rhythm with short breaks works better than forcing long hours.",
+        "C. Raw willpower is the only factor that decides exam performance.",
+        "D. Students should avoid resting until they finish the entire reading list."
+      ],
+      "answerIndex": 1,
+      "hints": [
+        {
+          "title": "💡 提示 1 · 抓末段信号词",
+          "body": "盯准 P4 开头的 In terms of 和结尾的 Therefore 句！"
+        },
+        {
+          "title": "💡 提示 2 · 看准比较关系",
+          "body": "sustainable rhythm（可持续的节奏）> raw willpower（硬撑的意志力）。"
+        }
+      ],
+      "explain": "P4 用 In terms of 总结核心观点：sustainable rhythm matters far more than raw willpower，并用 Therefore 建议安排短休息，对应 B。",
+      "tip": "In terms of ... + Therefore ... 是四级末段最常见的“总结—建议”黄金组合。"
+    }
+  ],
+  "zhSummary": [
+    {
+      "label": "P1（现象与反转）",
+      "text": "对许多备考的大学生来说，连续在桌前坐三小时似乎是看完繁重阅读清单最快的方法。哪怕站起来五分钟他们都会觉得内疚。然而，脑科学家指出，由于精神疲惫，马拉松式学习往往会适得其反。"
+    },
+    {
+      "label": "P2（原理剖析）",
+      "text": "即使学生一整晚都盯着同一页，大约四十分钟后大脑也会慢慢停止吸收新细节。许多学习者会觉得更难集中注意力，结果把同一句话重读三遍。因此，长时间学习并不总能带来高效率。"
+    },
+    {
+      "label": "P3（正确做法 vs 误区）",
+      "text": "相比之下，每 35 到 45 分钟进行一次简短的“微休息”能恢复你的注意力。尽管时间很短，散散步、喝杯水或看看窗外都能让头脑保持清醒敏捷。另一方面，休息时刷社交媒体通常是个糟糕的选择，因为快节奏视频会让大脑被额外噪音淹没。此外，刷手机会让人很难切换回严肃的学习状态。"
+    },
+    {
+      "label": "P4（结论建议）",
+      "text": "就备考而言，可持续的节奏远比硬撑的意志力更重要。因此，与其强迫自己熬过漫长小时，不如安排短暂的停顿，让你的学习既深入扎实又精力充沛。"
+    }
+  ],
+  "answers": {
+    "0": {
+      "chosenIdx": 2,
+      "ok": true,
+      "guess": false,
+      "hintsUsed": 0
+    },
+    "1": {
+      "chosenIdx": 1,
+      "ok": true,
+      "guess": false,
+      "hintsUsed": 0
+    },
+    "2": {
+      "chosenIdx": 2,
+      "ok": true,
+      "guess": false,
+      "hintsUsed": 0
+    },
+    "3": {
+      "chosenIdx": 1,
+      "ok": true,
+      "guess": false,
+      "hintsUsed": 0
+    },
+    "4": {
+      "chosenIdx": 1,
+      "ok": true,
+      "guess": false,
+      "hintsUsed": 0
+    }
+  },
+  "notes": [
+    {
+      "id": "ask-1796263846162-pupa",
+      "ts": "2026-12-03 10:10",
+      "passage": "Why Micro-Breaks Beat Marathon Studying",
+      "kind": "question",
+      "color": "疑问",
+      "quote": "In terms of",
+      "question": "什么意思"
+    },
+    {
+      "id": "hl-1796263523825-diah",
+      "ts": "2026-12-03 10:05",
+      "passage": "Why Micro-Breaks Beat Marathon Studying",
+      "kind": "highlight",
+      "color": "重点",
+      "quote": "mental exhaustion.",
+      "question": ""
+    }
+  ]
+}

@@ -1,0 +1,1392 @@
+{
+  "id": "knowledge-economics-006",
+  "title": "Why Trade Can Make the Pie Bigger",
+  "level": "经济学 · 第 06 课",
+  "subtitle": "消费者剩余 · 比较优势 · 交换的收益与分配",
+  "knowledgeCourse": "economics",
+  "exam": {
+    "type": "other"
+  },
+  "source": {
+    "kind": "original",
+    "materialLabel": "AI 原创经济学精读 · 第 06 课",
+    "passageLabel": "经济学 · 微观直觉 · 第 06 课",
+    "publisher": "AI 原创讲解；参考 OpenStax《Principles of Economics 3e》",
+    "library": [
+      {
+        "label": "OpenStax · Principles of Economics 3e · 2.2 The Production Possibilities Frontier and Social Choices",
+        "url": "https://openstax.org/books/principles-economics-3e/pages/2-2-the-production-possibilities-frontier-and-social-choices"
+      },
+      {
+        "label": "OpenStax · Principles of Economics 3e · 3.5 Demand, Supply, and Efficiency",
+        "url": "https://openstax.org/books/principles-economics-3e/pages/3-5-demand-supply-and-efficiency"
+      }
+    ],
+    "setNumberNote": "正文、翻译和解析为 AI 原创。二手书、Alice与Bo及全部数字均为说明概念而构造的假设，不是实证数据。来源分别核对比较优势与消费者剩余的定义；比较优势并不保证贸易收益的公平分配。"
+  },
+  "paragraphs": [
+    {
+      "label": "P1",
+      "sentences": [
+        {
+          "sid": "p1s1",
+          "html": "Imagine you find a used textbook that you would happily pay 80 yuan for, but the seller asks for only 50."
+        },
+        {
+          "sid": "p1s2",
+          "html": "If you buy it for 50 yuan, you gain 30 yuan of consumer surplus: the difference between your willingness to pay and the price you actually pay."
+        },
+        {
+          "sid": "p1s3",
+          "html": "The seller may benefit too, if 50 yuan is more than the least they would accept for the book."
+        },
+        {
+          "sid": "p1s4",
+          "html": "A voluntary exchange can therefore leave both sides better off, even though the buyer and seller value the same book differently."
+        }
+      ]
+    },
+    {
+      "label": "P2",
+      "sentences": [
+        {
+          "sid": "p2s1",
+          "html": "Now consider another made-up example: two neighbors, Alice and Bo, each have one hour to make bread and jam."
+        },
+        {
+          "sid": "p2s2",
+          "html": "In one hour, Alice can make six loaves of bread or three jars of jam; Bo can make four loaves or one jar."
+        },
+        {
+          "sid": "p2s3",
+          "html": "Assume their production rates stay constant, goods can be divided, and neither has extra time or production costs."
+        },
+        {
+          "sid": "p2s4",
+          "html": "Alice is faster at both tasks, so she has an absolute advantage in both goods."
+        },
+        {
+          "sid": "p2s5",
+          "html": "But being faster at everything does not mean she should make everything for herself."
+        }
+      ]
+    },
+    {
+      "label": "P3",
+      "sentences": [
+        {
+          "sid": "p3s1",
+          "html": "For Alice, making one more jar takes one third of an hour, time she could have used to make two loaves."
+        },
+        {
+          "sid": "p3s2",
+          "html": "For Bo, making one jar takes an hour and means giving up four loaves."
+        },
+        {
+          "sid": "p3s3",
+          "html": "Alice gives up fewer loaves per jar, so her opportunity cost of jam is lower: she has a comparative advantage in jam."
+        },
+        {
+          "sid": "p3s4",
+          "html": "Looking the other way around, Alice gives up half a jar for each loaf, while Bo gives up only one quarter of a jar."
+        },
+        {
+          "sid": "p3s5",
+          "html": "Bo therefore has the comparative advantage in bread, although Alice can bake more loaves per hour."
+        }
+      ]
+    },
+    {
+      "label": "P4",
+      "sentences": [
+        {
+          "sid": "p4s1",
+          "html": "Suppose both neighbors initially split their hour equally between the two tasks."
+        },
+        {
+          "sid": "p4s2",
+          "html": "Alice then has three loaves and one and a half jars, while Bo has two loaves and half a jar."
+        },
+        {
+          "sid": "p4s3",
+          "html": "Together, they have five loaves and two jars."
+        },
+        {
+          "sid": "p4s4",
+          "html": "Now let Bo spend the whole hour on bread, while Alice spends ten minutes on bread and fifty minutes on jam."
+        },
+        {
+          "sid": "p4s5",
+          "html": "They now make five loaves and two and a half jars in total: the same amount of bread and an extra half jar of jam."
+        }
+      ]
+    },
+    {
+      "label": "P5",
+      "sentences": [
+        {
+          "sid": "p5s1",
+          "html": "More total output does not automatically make both neighbors better off: they still need to agree on how to share it."
+        },
+        {
+          "sid": "p5s2",
+          "html": "For example, Alice could give Bo three quarters of a jar in exchange for two loaves."
+        },
+        {
+          "sid": "p5s3",
+          "html": "After the trade, Alice has three loaves and one and three quarters of a jar, while Bo has two loaves and three quarters of a jar."
+        },
+        {
+          "sid": "p5s4",
+          "html": "Compared with their starting bundles, each has the same bread and an extra quarter jar of jam."
+        },
+        {
+          "sid": "p5s5",
+          "html": "At this exchange rate, one jar is worth two and two thirds loaves, which lies between Alice's cost of two loaves and Bo's cost of four."
+        }
+      ]
+    },
+    {
+      "label": "P6",
+      "sentences": [
+        {
+          "sid": "p6s1",
+          "html": "This example connects two ideas: consumer surplus describes a buyer's gain from a particular purchase, while comparative advantage explains why specialization can create more to exchange."
+        },
+        {
+          "sid": "p6s2",
+          "html": "They are not the same measure, and the jam example does not give either neighbor's willingness to pay in money."
+        },
+        {
+          "sid": "p6s3",
+          "html": "Real exchange also has transport costs, bargaining power, and effects on people outside the deal."
+        },
+        {
+          "sid": "p6s4",
+          "html": "A country can gain overall from trade while some workers or communities lose jobs or income, especially when moving to a new industry is difficult."
+        },
+        {
+          "sid": "p6s5",
+          "html": "Comparative advantage shows a potential gain under stated assumptions; it does not tell us by itself whether the gains are shared fairly or outweigh every social cost."
+        }
+      ]
+    }
+  ],
+  "questions": [],
+  "sentenceAnalysis": {
+    "p1s1": {
+      "translation": "假设你找到一本二手教材，你愿意为它支付80元，但卖家只要50元。",
+      "readingSteps": [
+        {
+          "role": "祈使句 · 引入假设",
+          "en": "Imagine you find a used textbook",
+          "zh": "假设你找到一本二手教材"
+        },
+        {
+          "role": "定语从句 · 修饰教材",
+          "en": "that you would happily pay 80 yuan for",
+          "zh": "你愿意为它支付80元"
+        },
+        {
+          "role": "转折分句",
+          "en": "but the seller asks for only 50",
+          "zh": "但卖家只要50元"
+        }
+      ],
+      "vocab": [],
+      "phrases": [
+        {
+          "en": "pay 80 yuan for",
+          "zh": "花80元购买",
+          "note": "pay 金额 for 商品，for 后的书由关系代词 that 代指。"
+        },
+        {
+          "en": "asks for",
+          "zh": "要价",
+          "note": "卖家提出的售价，和买家愿意支付的上限不同。"
+        }
+      ],
+      "grammar": [
+        {
+          "label": "定语从句与介词后置",
+          "focus": "you would happily pay 80 yuan for",
+          "body": "主干是 you find a used textbook；that 引出定语从句修饰 textbook，在从句中作介词 for 的宾语。pay 80 yuan for the textbook 是“花80元买书”，for 留在句末，不能误作书主动付钱。"
+        }
+      ],
+      "plainExplain": "先给这本旧书设定你的最高愿付价，再给出卖家开出的价格。两个数不同，下一句才有计算交易收益的基础。"
+    },
+    "p1s2": {
+      "translation": "如果你以50元买下它，你获得30元的消费者剩余：即你的最高愿付价格与实际支付价格的差额。",
+      "plainExplain": "你心里最多愿意付80元，实际只付50元，差出的30元就是消费者剩余。它描述买家的主观获益，并不是账户里多收到30元。",
+      "readingSteps": [
+        {
+          "role": "条件从句",
+          "en": "If you buy it for 50 yuan",
+          "zh": "如果你以50元买下它"
+        },
+        {
+          "role": "主句",
+          "en": "you gain 30 yuan of consumer surplus",
+          "zh": "你获得30元的消费者剩余"
+        },
+        {
+          "role": "同位语 · 解释剩余",
+          "en": "the difference between your willingness to pay and the price you actually pay",
+          "zh": "即你的愿付价格与实际支付价格的差额"
+        }
+      ],
+      "vocab": [],
+      "phrases": [
+        {
+          "en": "consumer surplus",
+          "zh": "消费者剩余",
+          "note": "买家愿付上限与实际支付价格的差额，不是卖家退回的现金。"
+        },
+        {
+          "en": "willingness to pay",
+          "zh": "支付意愿上限",
+          "note": "willingness 后的不定式说明愿意做什么。"
+        },
+        {
+          "en": "the difference between",
+          "zh": "两者之间的差额",
+          "note": "沿 between ... and ... 找到两个比较对象。"
+        },
+        {
+          "en": "buy it for 50 yuan",
+          "zh": "花50元买下它",
+          "note": "it 指前句的二手教材。"
+        }
+      ],
+      "grammar": [
+        {
+          "label": "条件句、同位解释与定语从句",
+          "focus": "the difference between your willingness to pay and the price you actually pay",
+          "body": "If 引导买入条件，主句是 you gain 30 yuan；冒号后的 difference 解释 consumer surplus。between 连接愿付上限和实际价格；price 后省略关系代词 that，you actually pay 修饰 price。"
+        }
+      ]
+    },
+    "p1s3": {
+      "translation": "卖家也可能受益，如果50元高于卖家愿意接受的最低价格。",
+      "readingSteps": [
+        {
+          "role": "主句",
+          "en": "The seller may benefit too",
+          "zh": "卖家也可能受益"
+        },
+        {
+          "role": "条件从句",
+          "en": "if 50 yuan is more than the least they would accept for the book",
+          "zh": "如果50元高于卖家愿意为这本书接受的最低价格"
+        }
+      ],
+      "vocab": [],
+      "phrases": [
+        {
+          "en": "benefit too",
+          "zh": "也能受益",
+          "note": "too 表示卖家也可能受益，并非只有买家获益。"
+        },
+        {
+          "en": "accept for the book",
+          "zh": "卖书愿意接受的价格",
+          "note": "for 后是卖出的物品，accept 的宾语是前面的最低金额。"
+        }
+      ],
+      "grammar": [
+        {
+          "label": "条件句与省略关系词",
+          "focus": "the least they would accept for the book",
+          "body": "主句 The seller may benefit too 用 may 表示可能而非必然；if 引出条件。the least 指最低金额，后面的 they would accept for the book 是省略关系词的定语从句，修饰这一最低额。"
+        }
+      ],
+      "plainExplain": "买家觉得值不值和卖家愿不愿卖是两套标准。如果卖家的最低可接受价格低于50元，卖家也会从这次交易受益。"
+    },
+    "p1s4": {
+      "translation": "因此，即使买卖双方对同一本书的估值不同，自愿交换仍可能让双方都受益。",
+      "plainExplain": "双方对书的估值不必相同，只要成交价让各自都觉得合算，交易就可能发生。这是对前面买家与卖家两种收益的归纳，不等于收益一定平分。",
+      "readingSteps": [
+        {
+          "role": "主句",
+          "en": "A voluntary exchange can therefore leave both sides better off",
+          "zh": "因此自愿交换可以让双方都受益"
+        },
+        {
+          "role": "让步从句",
+          "en": "even though the buyer and seller value the same book differently",
+          "zh": "即使买卖双方对同一本书的估值不同"
+        }
+      ],
+      "vocab": [],
+      "phrases": [
+        {
+          "en": "voluntary exchange",
+          "zh": "自愿交换",
+          "note": "双方自愿同意的交换，不保证分配公平。"
+        },
+        {
+          "en": "better off",
+          "zh": "处境更好",
+          "note": "这里指各自按自己的估值判断有所受益。"
+        },
+        {
+          "en": "even though",
+          "zh": "即使；尽管",
+          "note": "引导让步条件，不表示因为。"
+        }
+      ],
+      "grammar": [
+        {
+          "label": "使役结构与让步从句",
+          "focus": "leave both sides better off",
+          "body": "主干是 A voluntary exchange can leave both sides better off；leave + 宾语 + 形容词补足语表示使双方处于更好的状态。even though 引导让步，不改变双方可能受益这一结论。"
+        }
+      ]
+    },
+    "p2s1": {
+      "translation": "再来看一个虚构例子：两位邻居Alice和Bo各有一小时制作面包和果酱。",
+      "readingSteps": [
+        {
+          "role": "祈使句 · 引入例子",
+          "en": "Now consider another made-up example",
+          "zh": "再来看一个虚构例子"
+        },
+        {
+          "role": "同位解释",
+          "en": "two neighbors, Alice and Bo, each have one hour to make bread and jam",
+          "zh": "两位邻居Alice和Bo各有一小时制作面包和果酱"
+        }
+      ],
+      "vocab": [],
+      "phrases": [
+        {
+          "en": "made-up example",
+          "zh": "虚构的例子",
+          "note": "表示为解释而设计，不是实地观察结果。"
+        },
+        {
+          "en": "one hour to make",
+          "zh": "用于制作的一小时",
+          "note": "to make 说明这段时间用于做什么。"
+        }
+      ],
+      "grammar": [
+        {
+          "label": "同位语与 each 的作用",
+          "focus": "two neighbors, Alice and Bo, each have one hour",
+          "body": "主句是祈使句 consider another made-up example；冒号后另用完整分句展开例子。Alice and Bo 是 two neighbors 的同位语，each 表示每人各有一小时，不是两人共享一小时。"
+        }
+      ],
+      "plainExplain": "前面用买书解释一次交易的好处；这里换成两位邻居生产食物，准备讨论分工。两人每人都有一小时，不是共用一小时。"
+    },
+    "p2s2": {
+      "translation": "一小时内，Alice可以做六个面包或三罐果酱；Bo可以做四个面包或一罐果酱。",
+      "plainExplain": "这些数字是假设的每小时产能：每人的一个小时可以全部用来做面包，也可以全部用来做果酱。不能把两种最大产量直接相加。",
+      "readingSteps": [
+        {
+          "role": "时间状语",
+          "en": "In one hour",
+          "zh": "一小时内"
+        },
+        {
+          "role": "第一分句",
+          "en": "Alice can make six loaves of bread or three jars of jam",
+          "zh": "Alice可以做六个面包或三罐果酱"
+        },
+        {
+          "role": "第二分句",
+          "en": "Bo can make four loaves or one jar",
+          "zh": "Bo可以做四个面包或一罐果酱"
+        }
+      ],
+      "vocab": [
+        {
+          "word": "or",
+          "pos": "",
+          "zh": "两种完整用时方案择一。）",
+          "note": ""
+        }
+      ],
+      "phrases": [
+        {
+          "en": "loaves of bread",
+          "zh": "若干个面包",
+          "note": "loaves 是 loaf 的复数，of bread 说明计数物。"
+        },
+        {
+          "en": "jars of jam",
+          "zh": "若干罐果酱（jar 是容器单位",
+          "note": ""
+        }
+      ],
+      "grammar": [
+        {
+          "label": "并列选择与分号连接",
+          "focus": "six loaves of bread or three jars of jam",
+          "body": "In one hour 是两个分句共同的时间条件；分号连接 Alice 和 Bo 的产能。or 表示同一小时全部用于其中一种产品时的两种可能，不是两个产量可以同时完成。"
+        }
+      ]
+    },
+    "p2s3": {
+      "translation": "假定他们的生产速度不变，产品可以分割，两人都没有额外时间或生产成本。",
+      "readingSteps": [
+        {
+          "role": "祈使句 · 假设一",
+          "en": "Assume their production rates stay constant",
+          "zh": "假定他们的生产速度不变"
+        },
+        {
+          "role": "假设二",
+          "en": "goods can be divided",
+          "zh": "产品可以分割"
+        },
+        {
+          "role": "假设三",
+          "en": "and neither has extra time or production costs",
+          "zh": "两人都没有额外时间或生产成本"
+        }
+      ],
+      "vocab": [],
+      "phrases": [
+        {
+          "en": "production rates",
+          "zh": "生产速度",
+          "note": "指每单位时间的产出，后文假定保持不变。"
+        },
+        {
+          "en": "stay constant",
+          "zh": "保持不变",
+          "note": "stay 是系动词，constant 描述状态。"
+        },
+        {
+          "en": "production costs",
+          "zh": "生产成本",
+          "note": "这里假设除所占时间外没有额外生产成本。"
+        }
+      ],
+      "grammar": [
+        {
+          "label": "并列宾语从句与 neither",
+          "focus": "neither has extra time or production costs",
+          "body": "Assume 后依次列出三个假设分句，前两处省略引导词 that。最后的 neither 指 Alice 和 Bo 两人都不；has 与 neither 的单数形式搭配，or 用于否定范围内连接额外时间和生产成本。"
+        }
+      ],
+      "plainExplain": "作者先把模型的条件说清：速度固定、产品可分割，也没有额外时间或生产费用。这样后面按比例计算半小时和十分钟的产出才有依据。"
+    },
+    "p2s4": {
+      "translation": "Alice做两样东西都更快，因此她在两种产品上都具有绝对优势。",
+      "plainExplain": "一小时的假设数据中，Alice 做面包和果酱都比 Bo 多，所以她两项都有绝对优势。接下来会看到，绝对优势不等于应该由她包办所有生产。",
+      "readingSteps": [
+        {
+          "role": "原因分句",
+          "en": "Alice is faster at both tasks",
+          "zh": "Alice做两样东西都更快"
+        },
+        {
+          "role": "结果分句",
+          "en": "so she has an absolute advantage in both goods",
+          "zh": "因此她在两种产品上都具有绝对优势"
+        }
+      ],
+      "vocab": [],
+      "phrases": [
+        {
+          "en": "absolute advantage",
+          "zh": "绝对优势",
+          "note": "在相同时间里产出更多；不是机会成本较低的比较优势。"
+        },
+        {
+          "en": "faster at both tasks",
+          "zh": "两项任务都做得更快",
+          "note": "both 指面包和果酱两项，at 引出擅长或表现的活动。"
+        }
+      ],
+      "grammar": [
+        {
+          "label": "结果并列句与代词指代",
+          "focus": "so she has an absolute advantage in both goods",
+          "body": "两个完整分句用 so 连接，前句 Alice 做两项都更快是原因，后句 she 指 Alice 并给这一事实命名。absolute advantage in both goods 中 in 后指出优势适用的两种产品。"
+        }
+      ]
+    },
+    "p2s5": {
+      "translation": "但样样做得更快，并不意味着她应该自己生产所有东西。",
+      "readingSteps": [
+        {
+          "role": "动名词作主语",
+          "en": "But being faster at everything",
+          "zh": "但样样做得更快"
+        },
+        {
+          "role": "谓语及宾语从句",
+          "en": "does not mean she should make everything for herself",
+          "zh": "并不意味着她应该自己生产所有东西"
+        }
+      ],
+      "vocab": [],
+      "phrases": [
+        {
+          "en": "being faster at",
+          "zh": "做某事速度更快",
+          "note": "at 后引出比较的活动范围。"
+        },
+        {
+          "en": "for herself",
+          "zh": "为她自己",
+          "note": "这里指由 Alice 自己供应自己的全部需要。"
+        }
+      ],
+      "grammar": [
+        {
+          "label": "动名词主语与宾语从句",
+          "focus": "being faster at everything does not mean she should make everything for herself",
+          "body": "being faster at everything 整体作主语，谓语是 does not mean；后面省略 that 的宾语从句说明“不意味着什么”。should 表建议，for herself 表示她为自己而做，不是单纯强调动作由她亲手完成。"
+        }
+      ],
+      "plainExplain": "虽然 Alice 两项都快，也不能直接推出她应该自给自足。下一段要比较每多生产一样东西所放弃的另一样东西，而不只比较速度。"
+    },
+    "p3s1": {
+      "translation": "对Alice来说，多做一罐果酱需要三分之一小时，这段时间原本可以用来做两个面包。",
+      "readingSteps": [
+        {
+          "role": "视角状语",
+          "en": "For Alice",
+          "zh": "对Alice来说"
+        },
+        {
+          "role": "主句",
+          "en": "making one more jar takes one third of an hour",
+          "zh": "多做一罐果酱需要三分之一小时"
+        },
+        {
+          "role": "同位语 · 说明放弃的选择",
+          "en": "time she could have used to make two loaves",
+          "zh": "这段时间原本可以用来做两个面包"
+        }
+      ],
+      "vocab": [],
+      "phrases": [
+        {
+          "en": "one third of an hour",
+          "zh": "三分之一小时",
+          "note": "即20分钟；按 Alice 每小时6个面包可做2个。"
+        },
+        {
+          "en": "could have used",
+          "zh": "本来可以用来",
+          "note": "说明未选的替代用途，不是已经发生的动作。"
+        }
+      ],
+      "grammar": [
+        {
+          "label": "同位语、关系词省略与反事实",
+          "focus": "time she could have used to make two loaves",
+          "body": "making one more jar 是动名词主语，takes 是谓语；逗号后的 time 对三分之一小时作补充说明。time 后省略作 use 宾语的 that，could have used 表示本来可以用于另一选择，不是说两个面包已经做出来。"
+        }
+      ],
+      "plainExplain": "Alice 每小时能做三罐果酱，所以一罐需要20分钟；同样20分钟也能做两个面包。选了果酱，就放弃这两个面包。"
+    },
+    "p3s2": {
+      "translation": "对Bo来说，做一罐果酱需要一小时，意味着放弃四个面包。",
+      "readingSteps": [
+        {
+          "role": "视角状语",
+          "en": "For Bo",
+          "zh": "对Bo来说"
+        },
+        {
+          "role": "主句",
+          "en": "making one jar takes an hour and means giving up four loaves",
+          "zh": "做一罐果酱需要一小时，意味着放弃四个面包"
+        }
+      ],
+      "vocab": [],
+      "phrases": [
+        {
+          "en": "giving up",
+          "zh": "放弃",
+          "note": "这里放弃的是本可生产的面包，不是已有成品。"
+        },
+        {
+          "en": "takes an hour",
+          "zh": "需要一小时",
+          "note": "take 表示耗费时间，主语是做一罐果酱这件事。"
+        }
+      ],
+      "grammar": [
+        {
+          "label": "并列谓语与动名词宾语",
+          "focus": "means giving up four loaves",
+          "body": "主语是 making one jar；takes an hour 与 means giving up four loaves 共用这一主语。mean 在这里表示“意味着”，其后的 giving up 是动名词，不表示 Bo 已经放弃了某四个现成面包。"
+        }
+      ],
+      "plainExplain": "Bo 需要整整一小时才能做一罐果酱。由于同一小时原本能做四个面包，他做一罐果酱的机会成本就是四个面包。"
+    },
+    "p3s3": {
+      "translation": "Alice每做一罐果酱放弃的面包更少，因此她制作果酱的机会成本更低：她在果酱上具有比较优势。",
+      "plainExplain": "一罐果酱让 Alice 放弃两个面包，却让 Bo 放弃四个。她放弃得更少，因此在果酱生产上有比较优势，而不是因为她两项都做得快。",
+      "readingSteps": [
+        {
+          "role": "原因分句",
+          "en": "Alice gives up fewer loaves per jar",
+          "zh": "Alice每做一罐果酱放弃的面包更少"
+        },
+        {
+          "role": "结果分句",
+          "en": "so her opportunity cost of jam is lower",
+          "zh": "因此她制作果酱的机会成本更低"
+        },
+        {
+          "role": "解释结论",
+          "en": "she has a comparative advantage in jam",
+          "zh": "她在果酱上具有比较优势"
+        }
+      ],
+      "vocab": [],
+      "phrases": [
+        {
+          "en": "gives up",
+          "zh": "放弃",
+          "note": "这里指为了多做果酱而少做面包。"
+        },
+        {
+          "en": "opportunity cost",
+          "zh": "机会成本",
+          "note": "多做一罐果酱时放弃的面包数量。"
+        },
+        {
+          "en": "comparative advantage",
+          "zh": "比较优势",
+          "note": "由相对较低的机会成本确定，不等于生产速度最快。"
+        },
+        {
+          "en": "per jar",
+          "zh": "每罐",
+          "note": "规定比较单位，避免把不同数量的成本直接比较。"
+        }
+      ],
+      "grammar": [
+        {
+          "label": "并列结果与冒号结论",
+          "focus": "her opportunity cost of jam is lower",
+          "body": "第一分句 Alice gives up fewer loaves per jar 是比较依据，so 引出机会成本较低的结论；冒号后再用完整分句为这一关系命名。her 回指 Alice，不可把 lower 理解成出售价格更低。"
+        }
+      ]
+    },
+    "p3s4": {
+      "translation": "反过来看，Alice每做一个面包要放弃半罐果酱，而Bo只放弃四分之一罐。",
+      "readingSteps": [
+        {
+          "role": "视角状语",
+          "en": "Looking the other way around",
+          "zh": "反过来看"
+        },
+        {
+          "role": "第一分句",
+          "en": "Alice gives up half a jar for each loaf",
+          "zh": "Alice每做一个面包要放弃半罐果酱"
+        },
+        {
+          "role": "对比分句",
+          "en": "while Bo gives up only one quarter of a jar",
+          "zh": "而Bo只放弃四分之一罐"
+        }
+      ],
+      "vocab": [],
+      "phrases": [
+        {
+          "en": "Looking the other way around",
+          "zh": "换个方向看",
+          "note": "把比较单位从一罐果酱改成一个面包。"
+        },
+        {
+          "en": "gives up",
+          "zh": "放弃",
+          "note": "此处放弃的东西从面包换成了果酱。"
+        },
+        {
+          "en": "one quarter of a jar",
+          "zh": "四分之一罐",
+          "note": "quarter 是四分之一，of 后说明整体单位。"
+        }
+      ],
+      "grammar": [
+        {
+          "label": "对比连词与分数单位",
+          "focus": "while Bo gives up only one quarter of a jar",
+          "body": "Looking the other way around 是句首现在分词短语，提醒切换比较方向；while 连接 Alice 与 Bo 两个分句，表示对照而非强调同时发生。only 限定 Bo 放弃的数量，a jar 在此指一罐果酱。"
+        }
+      ],
+      "plainExplain": "上一句拿果酱当单位，现在反过来算一个面包。Alice 少做半罐果酱，Bo 只少做四分之一罐，所以面包的机会成本是 Bo 更低。"
+    },
+    "p3s5": {
+      "translation": "因此Bo在面包上具有比较优势，尽管Alice每小时能烤出更多面包。",
+      "readingSteps": [
+        {
+          "role": "主句",
+          "en": "Bo therefore has the comparative advantage in bread",
+          "zh": "因此Bo在面包上具有比较优势"
+        },
+        {
+          "role": "让步从句",
+          "en": "although Alice can bake more loaves per hour",
+          "zh": "尽管Alice每小时能烤出更多面包"
+        }
+      ],
+      "vocab": [],
+      "phrases": [
+        {
+          "en": "comparative advantage in bread",
+          "zh": "面包生产的比较优势",
+          "note": "in bread 指优势适用的产品。"
+        },
+        {
+          "en": "per hour",
+          "zh": "每小时",
+          "note": "这是产量比较的时间单位，与机会成本的计量方式不同。"
+        }
+      ],
+      "grammar": [
+        {
+          "label": "让步从句与情态动词",
+          "focus": "although Alice can bake more loaves per hour",
+          "body": "主句是 Bo has the comparative advantage in bread；therefore 表明结论来自上一句的成本对比。although 引出让步事实：Alice 每小时能做更多，但 can 表示产能，不足以反驳 Bo 的较低机会成本。"
+        }
+      ],
+      "plainExplain": "Bo 一小时做的面包确实比 Alice 少，但每做一个面包所放弃的果酱也更少。因此绝对速度较慢，仍然可能有比较优势。"
+    },
+    "p4s1": {
+      "translation": "假设起初两位邻居都将一小时平均分给两项工作。",
+      "readingSteps": [
+        {
+          "role": "祈使句 · 引入假设",
+          "en": "Suppose both neighbors initially split their hour equally",
+          "zh": "假设起初两位邻居都将一小时平均分配"
+        },
+        {
+          "role": "介词短语",
+          "en": "between the two tasks",
+          "zh": "给两项工作"
+        }
+      ],
+      "vocab": [
+        {
+          "word": "initially",
+          "pos": "",
+          "zh": "起初",
+          "note": "标记分工前的基准情况。"
+        }
+      ],
+      "phrases": [
+        {
+          "en": "split their hour equally between",
+          "zh": "把……分配给两项",
+          "note": "这里各自把一小时分成两个30分钟，不是两人共享一小时。"
+        }
+      ],
+      "grammar": [
+        {
+          "label": "祈使句中的假设与搭配",
+          "focus": "split their hour equally between the two tasks",
+          "body": "Suppose 后接省略 that 的完整分句作为假设内容；主语 both neighbors 指两人各自，their hour 指各自的一小时。split A between B 表示把 A 分给两个用途，equally 说明均分。"
+        }
+      ],
+      "plainExplain": "接下来先设一个分工前的基准：两人各用半小时做面包、半小时做果酱。后面才能拿新安排和这个起点比较。"
+    },
+    "p4s2": {
+      "translation": "那么Alice有三个面包和一罐半果酱，Bo有两个面包和半罐果酱。",
+      "readingSteps": [
+        {
+          "role": "第一分句",
+          "en": "Alice then has three loaves and one and a half jars",
+          "zh": "那么Alice有三个面包和一罐半果酱"
+        },
+        {
+          "role": "对比分句",
+          "en": "while Bo has two loaves and half a jar",
+          "zh": "而Bo有两个面包和半罐果酱"
+        }
+      ],
+      "vocab": [],
+      "phrases": [
+        {
+          "en": "one and a half jars",
+          "zh": "一罐半",
+          "note": "整数一加上半罐，合计1.5罐。"
+        },
+        {
+          "en": "half a jar",
+          "zh": "半罐",
+          "note": "依据每人的半小时产能计算。"
+        }
+      ],
+      "grammar": [
+        {
+          "label": "对比分句与数量表达",
+          "focus": "while Bo has two loaves and half a jar",
+          "body": "while 连接两个完整分句，前后对照 Alice 与 Bo 的产出；then 表示在前句假设成立时的结果。one and a half jars 是一又二分之一罐，half a jar 是半罐，不能漏掉整数部分。"
+        }
+      ],
+      "plainExplain": "两人都把一小时对半分：Alice 得到3个面包和1.5罐果酱，Bo 得到2个面包和0.5罐果酱。这是调整分工之前的个人产量。"
+    },
+    "p4s3": {
+      "translation": "两人合起来有五个面包和两罐果酱。",
+      "readingSteps": [
+        {
+          "role": "句首合计状语",
+          "en": "Together,",
+          "zh": "两人合起来"
+        },
+        {
+          "role": "主句主语和谓语",
+          "en": "they have",
+          "zh": "他们有"
+        },
+        {
+          "role": "并列宾语",
+          "en": "five loaves and two jars.",
+          "zh": "五个面包和两罐果酱"
+        }
+      ],
+      "vocab": [
+        {
+          "word": "Together",
+          "pos": "",
+          "zh": "合在一起",
+          "note": "将两人的产量相加。"
+        }
+      ],
+      "phrases": [
+        {
+          "en": "five loaves and two jars",
+          "zh": "五个面包和两罐果酱",
+          "note": "分别合计两种产品，不能把单位不同的数字混加。"
+        }
+      ],
+      "grammar": [
+        {
+          "label": "主语与合计状语",
+          "focus": "they have five loaves and two jars",
+          "body": "Together 位于句首作状语，表示把两人的产量合在一起；they 指 Alice 和 Bo，have 后并列面包与果酱两个数量。这是总量，不是说每个人都各有这些。"
+        }
+      ],
+      "plainExplain": "把上句两人的产量分别相加，面包是3加2，果酱是1.5加0.5。这组总量是后面衡量分工是否增产的基准。"
+    },
+    "p4s4": {
+      "translation": "现在让Bo用整整一小时做面包，Alice用十分钟做面包、五十分钟做果酱。",
+      "readingSteps": [
+        {
+          "role": "祈使句 · 第一种安排",
+          "en": "Now let Bo spend the whole hour on bread",
+          "zh": "现在让Bo用整整一小时做面包"
+        },
+        {
+          "role": "对比分句",
+          "en": "while Alice spends ten minutes on bread and fifty minutes on jam",
+          "zh": "而Alice用十分钟做面包、五十分钟做果酱"
+        }
+      ],
+      "vocab": [],
+      "phrases": [
+        {
+          "en": "spend the whole hour on",
+          "zh": "把时间花在……上",
+          "note": "spend 后是时间，on 后是活动或产品。"
+        },
+        {
+          "en": "the whole hour",
+          "zh": "整整一小时",
+          "note": "Bo 全部用来做面包，不再做果酱。"
+        }
+      ],
+      "grammar": [
+        {
+          "label": "使役结构与对比省略",
+          "focus": "let Bo spend the whole hour on bread",
+          "body": "let 后接 Bo 加动词原形 spend，表示假设让 Bo 这样安排时间；while 引出与之对照的 Alice。第二分句的 and 连接两个用时部分，fifty minutes 前省略重复的 spends。"
+        }
+      ],
+      "plainExplain": "现在按各自的比较优势重新分配：Bo 全做面包，Alice 把大部分时间用于果酱。这里仍然每人只有一小时，没有额外投入时间。"
+    },
+    "p4s5": {
+      "translation": "现在他们总共生产五个面包和两罐半果酱：面包数量相同，果酱多出半罐。",
+      "plainExplain": "Bo 做出4个面包，Alice 做出1个面包和2.5罐果酱。总面包仍是5个，果酱由2罐增至2.5罐，增产来自重新分工。",
+      "readingSteps": [
+        {
+          "role": "主句",
+          "en": "They now make five loaves and two and a half jars in total",
+          "zh": "现在他们总共生产五个面包和两罐半果酱"
+        },
+        {
+          "role": "同位语 · 比较总产量",
+          "en": "the same amount of bread and an extra half jar of jam",
+          "zh": "面包数量相同，果酱多出半罐"
+        }
+      ],
+      "vocab": [],
+      "phrases": [
+        {
+          "en": "in total",
+          "zh": "总共；合计",
+          "note": "把两人的产量相加，不表示每人都有这么多。"
+        },
+        {
+          "en": "the same amount of",
+          "zh": "数量相同的",
+          "note": "比较的是分工前后的面包总量。"
+        },
+        {
+          "en": "an extra half jar",
+          "zh": "额外半罐",
+          "note": "与先前两罐总量相比多出的部分。"
+        }
+      ],
+      "grammar": [
+        {
+          "label": "冒号后的比较与数量限定",
+          "focus": "the same amount of bread and an extra half jar of jam",
+          "body": "主句 They now make ... in total 给出分工后总量；冒号后的名词短语是对这个总量与原先相比的说明，不是再次生产。same 和 extra 分别限定面包未变与果酱新增半罐。"
+        }
+      ]
+    },
+    "p5s1": {
+      "translation": "总产出增加并不会自动让两位邻居都受益：他们仍需商定如何分配。",
+      "readingSteps": [
+        {
+          "role": "主句",
+          "en": "More total output does not automatically make both neighbors better off",
+          "zh": "总产出增加并不会自动让两位邻居都受益"
+        },
+        {
+          "role": "解释分句",
+          "en": "they still need to agree on how to share it",
+          "zh": "他们仍需商定如何分配"
+        }
+      ],
+      "vocab": [],
+      "phrases": [
+        {
+          "en": "better off",
+          "zh": "处境更好",
+          "note": "与原先各自的获得量比较，不只看总产量。"
+        },
+        {
+          "en": "agree on",
+          "zh": "就……达成一致",
+          "note": "on 后接分配方案 how to share it。"
+        },
+        {
+          "en": "share it",
+          "zh": "分配它",
+          "note": "it 指产出的产品，不是分配一小时。"
+        }
+      ],
+      "grammar": [
+        {
+          "label": "宾语补足语与间接疑问结构",
+          "focus": "they still need to agree on how to share it",
+          "body": "主句是 More total output does not automatically make both neighbors better off；make + 宾语 + 补足语表示使双方处境更好。冒号后解释原因，how to share it 是 agree on 的内容，it 指新增分工后的总产出。"
+        }
+      ],
+      "plainExplain": "多了半罐果酱只是总量上的进步；如果分配结果让一人得到更少，不能说两人都受益。双方还得通过交换确定各自拿到多少。"
+    },
+    "p5s2": {
+      "translation": "例如，Alice可以给Bo四分之三罐果酱，换取两个面包。",
+      "readingSteps": [
+        {
+          "role": "主句",
+          "en": "For example, Alice could give Bo three quarters of a jar",
+          "zh": "例如Alice可以给Bo四分之三罐果酱"
+        },
+        {
+          "role": "介词短语 · 交换条件",
+          "en": "in exchange for two loaves",
+          "zh": "换取两个面包"
+        }
+      ],
+      "vocab": [],
+      "phrases": [
+        {
+          "en": "in exchange for",
+          "zh": "作为……的交换",
+          "note": "for 后是换回的东西，即两个面包。"
+        },
+        {
+          "en": "three quarters of a jar",
+          "zh": "四分之三罐",
+          "note": "是 Alice 给 Bo 的果酱数量。"
+        }
+      ],
+      "grammar": [
+        {
+          "label": "双宾语与假设情态",
+          "focus": "Alice could give Bo three quarters of a jar",
+          "body": "give Bo three quarters of a jar 是 give + 人 + 物双宾语结构，Bo 是接收者；could 表示一种可能的假设安排，不是已经成交。in exchange for 引出 Alice 换回的两条面包。"
+        }
+      ],
+      "plainExplain": "这是一种可行分配方案：Alice 付出0.75罐果酱，从 Bo 那里得到两个面包。下一句会把这笔交换算进两人的最终收获。"
+    },
+    "p5s3": {
+      "translation": "交易后，Alice有三个面包和一又四分之三罐果酱，Bo有两个面包和四分之三罐果酱。",
+      "readingSteps": [
+        {
+          "role": "时间状语",
+          "en": "After the trade",
+          "zh": "交易后"
+        },
+        {
+          "role": "第一分句",
+          "en": "Alice has three loaves and one and three quarters of a jar",
+          "zh": "Alice有三个面包和一又四分之三罐果酱"
+        },
+        {
+          "role": "对比分句",
+          "en": "while Bo has two loaves and three quarters of a jar",
+          "zh": "而Bo有两个面包和四分之三罐果酱"
+        }
+      ],
+      "vocab": [],
+      "phrases": [
+        {
+          "en": "after the trade",
+          "zh": "交易之后",
+          "note": "所列数量是交换完成后的持有量。"
+        },
+        {
+          "en": "one and three quarters",
+          "zh": "一又四分之三",
+          "note": "即1.75，注意不能漏掉前面的整数一。"
+        }
+      ],
+      "grammar": [
+        {
+          "label": "对照句与带分数的数量短语",
+          "focus": "while Bo has two loaves and three quarters of a jar",
+          "body": "After the trade 给两分句共同设定时间；while 对照 Alice 与 Bo 交易后的持有量。one and three quarters of a jar 是1.75罐；后面的 three quarters of a jar 是0.75罐。"
+        }
+      ],
+      "plainExplain": "分工后 Alice 原有1个面包和2.5罐果酱，拿出0.75罐换来2个面包；Bo 则从4个面包拿出2个换得0.75罐。加减后得到这里的两组数字。"
+    },
+    "p5s4": {
+      "translation": "与各自起初拥有的组合相比，两人得到的面包数量不变，果酱各多了四分之一罐。",
+      "plainExplain": "Alice 原先是3个面包和1.5罐，Bo 原先是2个面包和0.5罐。交换后两人的面包都没变，但果酱各多0.25罐，所以这个例子里双方都获益。",
+      "readingSteps": [
+        {
+          "role": "比较状语",
+          "en": "Compared with their starting bundles",
+          "zh": "与各自起初拥有的组合相比"
+        },
+        {
+          "role": "主句",
+          "en": "each has the same bread and an extra quarter jar of jam",
+          "zh": "两人得到的面包数量不变，果酱各多了四分之一罐"
+        }
+      ],
+      "vocab": [],
+      "phrases": [
+        {
+          "en": "compared with",
+          "zh": "与……相比",
+          "note": "比较对象是各自的起始组合，不是两人的组合互相比。"
+        },
+        {
+          "en": "starting bundles",
+          "zh": "起始产品组合",
+          "note": "指原来各自持有的面包与果酱数量。"
+        },
+        {
+          "en": "an extra quarter jar",
+          "zh": "额外四分之一罐",
+          "note": "比较基准为每个人交易前、最初的组合。"
+        }
+      ],
+      "grammar": [
+        {
+          "label": "过去分词比较状语与 each",
+          "focus": "Compared with their starting bundles",
+          "body": "Compared with ... 是句首比较状语，把现在的结果与两人各自最初的产品组合相比；主句 each 指 Alice 和 Bo 中的每一位，谓语 has 用单数。same 和 extra 说明面包数量不变、果酱增加。"
+        }
+      ]
+    },
+    "p5s5": {
+      "translation": "按这个交换比例，一罐果酱值两个又三分之二个面包，介于Alice的两个面包的成本和Bo的四个面包的成本之间。",
+      "plainExplain": "0.75罐果酱换2个面包，换算成1罐是2除以0.75，即2又2/3个面包。这个比例高于 Alice 每罐2个面包的成本，又低于 Bo 每罐4个的成本。",
+      "readingSteps": [
+        {
+          "role": "条件状语",
+          "en": "At this exchange rate",
+          "zh": "按这个交换比例"
+        },
+        {
+          "role": "主句",
+          "en": "one jar is worth two and two thirds loaves",
+          "zh": "一罐果酱值两个又三分之二个面包"
+        },
+        {
+          "role": "非限定性定语从句",
+          "en": "which lies between Alice's cost of two loaves and Bo's cost of four",
+          "zh": "这介于Alice的两个面包的成本和Bo的四个面包的成本之间"
+        }
+      ],
+      "vocab": [],
+      "phrases": [
+        {
+          "en": "exchange rate",
+          "zh": "交换比率",
+          "note": "此处是果酱和面包的交换比例，不是货币汇率。"
+        },
+        {
+          "en": "is worth",
+          "zh": "价值相当于",
+          "note": "一罐果酱在此次交易中可换多少面包。"
+        },
+        {
+          "en": "lies between Alice's cost of two loaves and Bo's cost of four",
+          "zh": "位于……与……之间",
+          "note": "两端分别是 Alice 和 Bo 做一罐果酱放弃的面包数量。"
+        }
+      ],
+      "grammar": [
+        {
+          "label": "非限定性定语从句与省略",
+          "focus": "which lies between Alice's cost of two loaves and Bo's cost of four",
+          "body": "which 引出非限定性定语从句，指前面一罐果酱换二又三分之二个面包这一交换比率。between ... and ... 给出两端；Bo's cost of four 中 four 后省略 loaves，避免重复。"
+        }
+      ]
+    },
+    "p6s1": {
+      "translation": "这个例子将两个概念联系起来：消费者剩余描述买家从某一笔购买中获得的收益，而比较优势解释专业化为何能创造更多可供交换的东西。",
+      "plainExplain": "旧书例子用买家的愿付价减成交价，衡量一次购买带来的好处；面包果酱例子则展示按较低机会成本分工如何增加总产出。两者相关，但计算对象不同。",
+      "readingSteps": [
+        {
+          "role": "主句",
+          "en": "This example connects two ideas",
+          "zh": "这个例子将两个概念联系起来"
+        },
+        {
+          "role": "第一分句",
+          "en": "consumer surplus describes a buyer's gain from a particular purchase",
+          "zh": "消费者剩余描述买家从某一笔购买中获得的收益"
+        },
+        {
+          "role": "对比分句",
+          "en": "while comparative advantage explains why specialization can create more to exchange",
+          "zh": "而比较优势解释专业化为何能创造更多可供交换的东西"
+        }
+      ],
+      "vocab": [],
+      "phrases": [
+        {
+          "en": "consumer surplus",
+          "zh": "消费者剩余",
+          "note": "买家的最高愿付价减去成交价。"
+        },
+        {
+          "en": "comparative advantage",
+          "zh": "比较优势",
+          "note": "以较低机会成本生产某种产品的优势。"
+        },
+        {
+          "en": "gain from",
+          "zh": "从……获得的收益",
+          "note": "from 后标明收益来源。"
+        },
+        {
+          "en": "more to exchange",
+          "zh": "更多可供交换的东西",
+          "note": "to exchange 说明 more 的用途。"
+        }
+      ],
+      "grammar": [
+        {
+          "label": "冒号展开、对比分句与 why 从句",
+          "focus": "while comparative advantage explains why specialization can create more to exchange",
+          "body": "冒号前 This example connects two ideas 是总领；冒号后两个分句分别解释两个概念，while 表对照。explains 后的 why 从句说明专业化为何增加可交换产出；to exchange 修饰 more，表示可供交换。"
+        }
+      ]
+    },
+    "p6s2": {
+      "translation": "它们不是同一种衡量方式，而且果酱例子没有给出任何一位邻居用金钱表示的最高愿付价格。",
+      "readingSteps": [
+        {
+          "role": "第一分句",
+          "en": "They are not the same measure",
+          "zh": "它们不是同一种衡量方式"
+        },
+        {
+          "role": "并列分句",
+          "en": "and the jam example does not give either neighbor's willingness to pay in money",
+          "zh": "而且果酱例子没有给出任何一位邻居用金钱表示的最高愿付价格"
+        }
+      ],
+      "vocab": [],
+      "phrases": [
+        {
+          "en": "willingness to pay",
+          "zh": "最高支付意愿",
+          "note": "这里专指以货币计量的最高愿付金额。"
+        },
+        {
+          "en": "the same measure",
+          "zh": "同一种衡量方式",
+          "note": "指两种概念衡量的对象不同。"
+        },
+        {
+          "en": "in money",
+          "zh": "以货币表示",
+          "note": "这里没有给出人民币估值，不能直接算货币消费者剩余。"
+        }
+      ],
+      "grammar": [
+        {
+          "label": "并列句、否定范围与指代",
+          "focus": "either neighbor's willingness to pay in money",
+          "body": "They 指消费者剩余和比较优势两种概念；and 后接另一完整分句。does not give either neighbor's ... 表示没有给出两位中任何一人的货币愿付价格；in money 限定估值的计量形式。"
+        }
+      ],
+      "plainExplain": "果酱例子列出了面包和果酱的交换比，但没有告诉我们两人愿意付多少元购买。因而不能把多出的果酱直接说成算出了多少元的消费者剩余。"
+    },
+    "p6s3": {
+      "translation": "现实中的交换还涉及运输成本、议价能力，以及对交易之外的人的影响。",
+      "readingSteps": [
+        {
+          "role": "主句主干",
+          "en": "Real exchange also has",
+          "zh": "现实中的交换还涉及"
+        },
+        {
+          "role": "并列宾语",
+          "en": "transport costs, bargaining power,",
+          "zh": "运输成本、议价能力，"
+        },
+        {
+          "role": "并列宾语及后置修饰",
+          "en": "and effects on people outside the deal.",
+          "zh": "以及对交易之外的人的影响"
+        }
+      ],
+      "vocab": [],
+      "phrases": [
+        {
+          "en": "transport costs",
+          "zh": "运输成本",
+          "note": "现实交易可能为搬运和配送支付成本。"
+        },
+        {
+          "en": "bargaining power",
+          "zh": "议价能力",
+          "note": "影响交易双方如何分配收益。"
+        },
+        {
+          "en": "effects on",
+          "zh": "对……的影响",
+          "note": "on 后指出受影响对象，这里还包括交易之外的人。"
+        }
+      ],
+      "grammar": [
+        {
+          "label": "并列宾语与后置修饰",
+          "focus": "effects on people outside the deal",
+          "body": "主句为 Real exchange also has ...；has 后并列 transport costs、bargaining power 和 effects 三项。on people 表示影响对象，outside the deal 修饰 people，即交易双方之外的人。"
+        }
+      ],
+      "plainExplain": "前面的模型省略了很多现实因素：运货要花钱，双方谈判能力可能不同，旁人也可能受到影响。分析真实交易时，这些都可能改变净收益或分配。"
+    },
+    "p6s4": {
+      "translation": "一个国家可能总体上从贸易中获益，同时一些工人或社区却失去工作或收入，尤其是在转入新行业很困难的时候。",
+      "plainExplain": "全国总收益可能增加，但部分工人仍可能失去工作或收入。换行业需要时间和技能，所以不能把总体获益等同于每个人都自动得到补偿。",
+      "readingSteps": [
+        {
+          "role": "主句",
+          "en": "A country can gain overall from trade",
+          "zh": "一个国家可能总体上从贸易中获益"
+        },
+        {
+          "role": "对比分句",
+          "en": "while some workers or communities lose jobs or income",
+          "zh": "同时一些工人或社区却失去工作或收入"
+        },
+        {
+          "role": "条件说明",
+          "en": "especially when moving to a new industry is difficult",
+          "zh": "尤其是在转入新行业很困难的时候"
+        }
+      ],
+      "vocab": [],
+      "phrases": [
+        {
+          "en": "gain overall from trade",
+          "zh": "从贸易中获益",
+          "note": "gain 可能是总体收益，不能推断每个个体都获益。"
+        },
+        {
+          "en": "moving to a new industry",
+          "zh": "转入新行业",
+          "note": "moving 在从句中作主语。"
+        },
+        {
+          "en": "especially when",
+          "zh": "尤其当……时",
+          "note": "突出转行困难的情况，不表示只有此时才可能出现损失。"
+        }
+      ],
+      "grammar": [
+        {
+          "label": "对比、时间条件与动名词主语",
+          "focus": "especially when moving to a new industry is difficult",
+          "body": "while 连接国家总体获益与部分人受损两个分句，呈现可以同时存在的对照。especially when 引出尤其突出的情形；从句内 moving to a new industry 是整体主语，is difficult 是系表结构。"
+        }
+      ]
+    },
+    "p6s5": {
+      "translation": "比较优势说明，在给定假设下可能存在收益；但它本身不能告诉我们收益分配是否公平，也不能说明收益是否超过所有社会成本。",
+      "readingSteps": [
+        {
+          "role": "第一分句",
+          "en": "Comparative advantage shows a potential gain under stated assumptions",
+          "zh": "比较优势说明，在给定假设下可能存在收益"
+        },
+        {
+          "role": "第二分句主干",
+          "en": "it does not tell us by itself",
+          "zh": "但它本身不能告诉我们"
+        },
+        {
+          "role": "宾语从句",
+          "en": "whether the gains are shared fairly or outweigh every social cost",
+          "zh": "收益分配是否公平，或收益是否超过所有社会成本"
+        }
+      ],
+      "vocab": [],
+      "phrases": [
+        {
+          "en": "under stated assumptions",
+          "zh": "在所述假设下",
+          "note": "限定模型结论成立的条件。"
+        },
+        {
+          "en": "by itself",
+          "zh": "仅凭它本身",
+          "note": "表示还需要其他证据，不代表该理论毫无用途。"
+        },
+        {
+          "en": "outweigh every social cost",
+          "zh": "超过所有社会成本",
+          "note": "every 限定成本范围；这里是能否判断，而非已经比较完毕。"
+        }
+      ],
+      "grammar": [
+        {
+          "label": "并列谓语、间接疑问与否定范围",
+          "focus": "whether the gains are shared fairly or outweigh every social cost",
+          "body": "分号连接两个完整分句；it 指比较优势这一概念。whether 引导 tell us 的间接疑问，从句中 the gains 既是 are shared 的主语，也是 outweigh 的主语；does not tell us 是否定“不能据此判断”，并非断言分配不公或成本一定更大。"
+        }
+      ],
+      "plainExplain": "比较优势说明在模型条件下可能产生总收益，却不能单独回答收益分给谁、现实中有哪些额外成本。要评估具体政策，还需要调查分配和社会影响。"
+    }
+  },
+  "queued": true,
+  "answers": {},
+  "notes": [],
+  "addedAt": "2026-12-10T17:44:52.212007+08:00"
+}

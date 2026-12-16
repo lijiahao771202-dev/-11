@@ -1,0 +1,1262 @@
+{
+  "id": "ielts-19-academic-test-1-passage-3",
+  "title": "The persistence and peril of misinformation",
+  "level": "IELTS Academic · 剑桥雅思 19",
+  "subtitle": "Test 1 · Passage 3 · 第 27–30、37–40 题",
+  "exam": {
+    "type": "IELTS",
+    "set": 1,
+    "passage": 3
+  },
+  "source": {
+    "kind": "past-paper",
+    "materialLabel": "《剑桥雅思 19》A 类 · Test 1 · Passage 3",
+    "questionRange": "第 27–30、37–40 题",
+    "publicationYear": 2024,
+    "url": "https://shop.cambridge.org/english/product/2700241558",
+    "pdfUrl": "https://heucice.hrbeu.edu.cn/__local/1/4B/94/5CE35126773B4ACAE92830665BF_32A1B380_2394ACA.pdf#page=27",
+    "answerUrl": "https://heucice.hrbeu.edu.cn/__local/1/4B/94/5CE35126773B4ACAE92830665BF_32A1B380_2394ACA.pdf#page=123",
+    "publisher": "Cambridge University Press & Assessment · 2024 年出版，考期未注明",
+    "answerPage": 121,
+    "setNumberNote": "原卷为第 27–40 题。站内可做第 27–30、37–40 题，其余题目见原卷。"
+  },
+  "paragraphs": [
+    {
+      "label": "导语",
+      "sentences": [
+        {
+          "sid": "p1s1",
+          "html": "Brian Southwell looks at how human brains verify information and discusses some of the challenges of battling widespread falsehoods"
+        }
+      ]
+    },
+    {
+      "label": "P1",
+      "sentences": [
+        {
+          "sid": "p2s1",
+          "html": "Misinformation – both deliberately promoted and accidentally shared – is perhaps an inevitable part of the world in which we live, but it is not a new problem."
+        },
+        {
+          "sid": "p2s2",
+          "html": "People likely have lied to one another for roughly as long as verbal communication has existed."
+        },
+        {
+          "sid": "p2s3",
+          "html": "Deceiving others can offer an apparent opportunity to gain strategic advantage, to motivate others to action, or even to protect interpersonal bonds."
+        },
+        {
+          "sid": "p2s4",
+          "html": "Moreover, people inadvertently have been sharing inaccurate information with one another for thousands of years."
+        }
+      ]
+    },
+    {
+      "label": "P2",
+      "sentences": [
+        {
+          "sid": "p3s1",
+          "html": "However, we currently live in an era in which technology enables information to reach large audiences distributed across the globe, and thus the potential for immediate and widespread effects from misinformation now looms larger than in the past."
+        },
+        {
+          "sid": "p3s2",
+          "html": "Yet the means to correct misinformation might, over time, be found in those same patterns of mass communication and of the facilitated spread of information."
+        }
+      ]
+    },
+    {
+      "label": "P3",
+      "sentences": [
+        {
+          "sid": "p4s1",
+          "html": "The main worry regarding misinformation is its potential to unduly influence attitudes and behavior, leading people to think and act differently than they would if they were correctly informed, as suggested by the research teams of Stephan Lewandowsky of the University of Bristol and Elizabeth Marsh of Duke University, among others."
+        },
+        {
+          "sid": "p4s2",
+          "html": "In other words, we worry that misinformation might lead people to hold misperceptions (or false beliefs) and that these misperceptions, especially when they occur among large groups of people, may have detrimental, downstream consequences for health, social harmony, and the political climate."
+        }
+      ]
+    },
+    {
+      "label": "P4",
+      "sentences": [
+        {
+          "sid": "p5s1",
+          "html": "At least three observations related to misinformation in the contemporary mass-media environment warrant the attention of researchers, policy makers, and really everyone who watches television, listens to the radio, or reads information online."
+        },
+        {
+          "sid": "p5s2",
+          "html": "First of all, people who encounter misinformation tend to believe it, at least initially."
+        },
+        {
+          "sid": "p5s3",
+          "html": "Secondly, electronic and print media often do not block many types of misinformation before it appears in content available to large audiences."
+        },
+        {
+          "sid": "p5s4",
+          "html": "Thirdly, countering misinformation once it has enjoyed wide exposure can be a resource-intensive effort."
+        }
+      ]
+    },
+    {
+      "label": "P5",
+      "sentences": [
+        {
+          "sid": "p6s1",
+          "html": "Knowing what happens when people initially encounter misinformation holds tremendous importance for estimating the potential for subsequent problems."
+        },
+        {
+          "sid": "p6s2",
+          "html": "Although it is fairly routine for individuals to come across information that is false, the question of exactly how – and when – we mentally label information as true or false has garnered philosophical debate."
+        },
+        {
+          "sid": "p6s3",
+          "html": "The dilemma is neatly summarized by a contrast between how the 17th-century philosophers René Descartes and Baruch Spinoza described human information engagement, with conflicting predictions that only recently have been empirically tested in robust ways."
+        },
+        {
+          "sid": "p6s4",
+          "html": "Descartes argued that a person only accepts or rejects information after considering its truth or falsehood; Spinoza argued that people accept all encountered information (or misinformation) by default and then subsequently verify or reject it through a separate cognitive process."
+        },
+        {
+          "sid": "p6s5",
+          "html": "In recent decades, empirical evidence from the research teams of Erik Asp of the University of Chicago and Daniel Gilbert at Harvard University, among others, has supported Spinoza’s account: people appear to encode all new information as if it were true, even if only momentarily, and later tag the information as being either true or false, a pattern that seems consistent with the observation that mental resources for skepticism physically reside in a different part of the brain than the resources used in perceiving and encoding."
+        }
+      ]
+    },
+    {
+      "label": "P6",
+      "sentences": [
+        {
+          "sid": "p7s1",
+          "html": "What about our second observation that misinformation often can appear in electronic or print media without being preemptively blocked?"
+        },
+        {
+          "sid": "p7s2",
+          "html": "In support of this, one might consider the nature of regulatory structures in the United States: regulatory agencies here tend to focus on post hoc detection of broadcast information."
+        },
+        {
+          "sid": "p7s3",
+          "html": "Organizations such as the Food and Drug Administration (FDA) offer considerable monitoring and notification functions, but these roles typically do not involve preemptive censoring."
+        },
+        {
+          "sid": "p7s4",
+          "html": "The FDA oversees direct-to-consumer prescription drug advertising, for example, and has developed mechanisms such as the ‘Bad Ad’ program, through which people can report advertising in apparent violation of FDA guidelines on drug risks."
+        },
+        {
+          "sid": "p7s5",
+          "html": "Such programs, although laudable and useful, do not keep false advertising off the airwaves."
+        },
+        {
+          "sid": "p7s6",
+          "html": "In addition, even misinformation that is successfully corrected can continue to affect attitudes."
+        }
+      ]
+    },
+    {
+      "label": "P7",
+      "sentences": [
+        {
+          "sid": "p8s1",
+          "html": "This leads us to our third observation: a campaign to correct misinformation, even if rhetorically compelling, requires resources and planning to accomplish necessary reach and frequency."
+        },
+        {
+          "sid": "p8s2",
+          "html": "For corrective campaigns to be persuasive, audiences need to be able to comprehend them, which requires either effort to frame messages in ways that are accessible or effort to educate and sensitize audiences to the possibility of misinformation."
+        },
+        {
+          "sid": "p8s3",
+          "html": "That some audiences might be unaware of the potential for misinformation also suggests the utility of media literacy efforts as early as elementary school."
+        },
+        {
+          "sid": "p8s4",
+          "html": "Even with journalists and scholars pointing to the phenomenon of ‘fake news’, people do not distinguish between demonstrably false stories and those based in fact when scanning and processing written information."
+        }
+      ]
+    },
+    {
+      "label": "P8",
+      "sentences": [
+        {
+          "sid": "p9s1",
+          "html": "We live at a time when widespread misinformation is common."
+        },
+        {
+          "sid": "p9s2",
+          "html": "Yet at this time many people also are passionately developing potential solutions and remedies."
+        },
+        {
+          "sid": "p9s3",
+          "html": "The journey forward undoubtedly will be a long and arduous one."
+        },
+        {
+          "sid": "p9s4",
+          "html": "Future remedies will require not only continued theoretical consideration but also the development and maintenance of consistent monitoring tools and a recognition among fellow members of society that claims which find prominence in the media that are insufficiently based in scientific consensus and social reality should be countered."
+        },
+        {
+          "sid": "p9s5",
+          "html": "Misinformation arises as a result of human fallibility and human information needs."
+        },
+        {
+          "sid": "p9s6",
+          "html": "To overcome the worst effects of the phenomenon, we will need coordinated efforts over time, rather than any singular one-time panacea we could hope to offer."
+        }
+      ]
+    }
+  ],
+  "questions": [
+    {
+      "number": 27,
+      "prompt": "What point does the writer make about misinformation in the first paragraph?",
+      "promptZh": "关于错误信息，作者在第一段提出了什么观点？",
+      "options": [
+        "A. Misinformation is a relatively recent phenomenon.",
+        "B. Some people find it easy to identify misinformation.",
+        "C. Misinformation changes as it is passed from one person to another.",
+        "D. There may be a number of reasons for the spread of misinformation."
+      ],
+      "optionsZh": [
+        "错误信息相对来说是近年才有的现象。",
+        "一些人觉得错误信息很容易识别。",
+        "错误信息在不同人之间传递时会变化。",
+        "错误信息的传播可能有多种原因。"
+      ],
+      "answerIndex": 3,
+      "evidenceSid": "p2s3",
+      "cat": "单项选择",
+      "pill": "单项选择",
+      "hints": [
+        {
+          "title": "回到原文",
+          "body": "看看该段举出的数种有意或无意传播的情形。"
+        }
+      ],
+      "explain": "作者列举谋求优势、促人行动、维护人际关系及无意转发，归纳起来就是传播原因有多种。首句还明确说这是由来已久的问题。"
+    },
+    {
+      "number": 28,
+      "prompt": "What does the writer say about the role of technology?",
+      "promptZh": "作者怎样描述技术发挥的作用？",
+      "options": [
+        "A. It may at some point provide us with a solution to misinformation.",
+        "B. It could fundamentally alter the way in which people regard information.",
+        "C. It has changed the way in which organisations use misinformation.",
+        "D. It has made it easier for people to check whether information is accurate."
+      ],
+      "optionsZh": [
+        "它可能在未来某个时候帮我们找出解决错误信息问题的办法。",
+        "它可能从根本上改变人们看待信息的方式。",
+        "它改变了机构使用错误信息的方式。",
+        "它让人们更容易核查信息是否准确。"
+      ],
+      "answerIndex": 0,
+      "evidenceSid": "p3s2",
+      "cat": "单项选择",
+      "pill": "单项选择",
+      "hints": [
+        {
+          "title": "回到原文",
+          "body": "读完技术让信息传得更快以后，继续读 Yet 引出的意思。"
+        }
+      ],
+      "explain": "同样的大众传播机制以后可能帮助纠正错误信息。原文用 might 表示可能性，题目用 may 复述。"
+    },
+    {
+      "number": 29,
+      "prompt": "What is the writer doing in the fourth paragraph?",
+      "promptZh": "作者在第四个正文段落里在做什么？",
+      "options": [
+        "A. comparing the different opinions people have of misinformation",
+        "B. explaining how the effects of misinformation have changed over time",
+        "C. outlining which issues connected with misinformation are significant today",
+        "D. describing the attitude of policy makers towards misinformation in the media"
+      ],
+      "optionsZh": [
+        "比较人们对错误信息的不同看法。",
+        "解释错误信息的影响如何随时间改变。",
+        "概述当下与错误信息有关的重要问题。",
+        "描述决策者对媒体中错误信息的态度。"
+      ],
+      "answerIndex": 2,
+      "evidenceSid": "p5s1",
+      "cat": "单项选择",
+      "pill": "单项选择",
+      "hints": [
+        {
+          "title": "回到原文",
+          "body": "略过导语，数正文段落。看看该段怎样组织后面三句话。"
+        }
+      ],
+      "explain": "第四个正文段先提出三点值得关注的观察，再分别概括人们容易先相信、媒体往往不事先拦截、传播后很难纠正。"
+    },
+    {
+      "number": 30,
+      "prompt": "What point does the writer make about regulation in the USA?",
+      "promptZh": "作者对美国的监管提出了什么观点？",
+      "options": [
+        "A. The guidelines issued by the FDA need to be simplified.",
+        "B. Regulation does not affect people’s opinions of new prescription drugs.",
+        "C. The USA has more regulatory bodies than most other countries.",
+        "D. Regulation fails to prevent misinformation from appearing in the media."
+      ],
+      "optionsZh": [
+        "美国食品药品监督管理局发布的指引需要简化。",
+        "监管不会影响人们对新处方药的看法。",
+        "美国的监管机构比多数其他国家多。",
+        "监管未能阻止错误信息出现在媒体上。"
+      ],
+      "answerIndex": 3,
+      "evidenceSid": "p7s5",
+      "cat": "单项选择",
+      "pill": "单项选择",
+      "hints": [
+        {
+          "title": "回到原文",
+          "body": "读 post hoc 周围的句子，比较事前拦截与事后处理。"
+        }
+      ],
+      "explain": "FDA 这类机构虽监控并接报，但主要事后采取措施，没能阻止错误广告先在媒体播出。"
+    },
+    {
+      "number": 37,
+      "prompt": "Campaigns designed to correct misinformation will fail to achieve their purpose if people are unable to understand them.",
+      "promptZh": "如果人们看不懂旨在纠正错误信息的宣传活动，这些活动就达不到目的。",
+      "options": [
+        "YES",
+        "NO",
+        "NOT GIVEN"
+      ],
+      "optionsZh": [
+        "符合作者的观点",
+        "与作者的观点相反",
+        "原文未给出判断所需的信息"
+      ],
+      "answerIndex": 0,
+      "evidenceSid": "p8s2",
+      "cat": "作者观点判断",
+      "pill": "作者观点判断",
+      "hints": [
+        {
+          "title": "回到原文",
+          "body": "找有效的纠错活动需要满足什么条件。"
+        }
+      ],
+      "explain": "作者说纠错活动要有说服力，受众需要能理解它。这与题干用反向条件表达的意思一致。"
+    },
+    {
+      "number": 38,
+      "prompt": "Attempts to teach elementary school students about misinformation have been opposed.",
+      "promptZh": "曾有人反对教小学生识别错误信息。",
+      "options": [
+        "YES",
+        "NO",
+        "NOT GIVEN"
+      ],
+      "optionsZh": [
+        "符合作者的观点",
+        "与作者的观点相反",
+        "原文未给出判断所需的信息"
+      ],
+      "answerIndex": 2,
+      "evidenceSid": "p8s3",
+      "cat": "作者观点判断",
+      "pill": "作者观点判断",
+      "hints": [
+        {
+          "title": "回到原文",
+          "body": "注意“建议开始教学”和“有人反对教学”是两项不同的信息。"
+        }
+      ],
+      "explain": "作者指出从小学开始做媒体素养教育有帮助，没提到相关教学有没有遭到反对。"
+    },
+    {
+      "number": 39,
+      "prompt": "It may be possible to overcome the problem of misinformation in a relatively short period.",
+      "promptZh": "我们或许可以在相对短的时间内解决错误信息问题。",
+      "options": [
+        "YES",
+        "NO",
+        "NOT GIVEN"
+      ],
+      "optionsZh": [
+        "符合作者的观点",
+        "与作者的观点相反",
+        "原文未给出判断所需的信息"
+      ],
+      "answerIndex": 1,
+      "evidenceSid": "p9s3",
+      "cat": "作者观点判断",
+      "pill": "作者观点判断",
+      "hints": [
+        {
+          "title": "回到原文",
+          "body": "找作者对解决问题所需时间的判断。"
+        }
+      ],
+      "explain": "作者认为过程漫长而艰难，也需要长期协调行动。题干的短期解决与此冲突。"
+    },
+    {
+      "number": 40,
+      "prompt": "The need to keep up with new information is hugely exaggerated in today’s world.",
+      "promptZh": "当今社会，人们极大地夸大了及时了解新信息的必要性。",
+      "options": [
+        "YES",
+        "NO",
+        "NOT GIVEN"
+      ],
+      "optionsZh": [
+        "符合作者的观点",
+        "与作者的观点相反",
+        "原文未给出判断所需的信息"
+      ],
+      "answerIndex": 2,
+      "evidenceSid": "p9s5",
+      "cat": "作者观点判断",
+      "pill": "作者观点判断",
+      "hints": [
+        {
+          "title": "回到原文",
+          "body": "查正文有没有对“必须及时掌握新信息”的程度下判断。"
+        }
+      ],
+      "explain": "文章说人的信息需求是错误信息产生的原因之一，并未说保持信息更新的重要性被夸大。"
+    }
+  ],
+  "sentenceAnalysis": {
+    "p1s1": {
+      "translation": "布赖恩·索思韦尔探讨人脑如何验证信息，以及应对广泛传播的不实信息会遇到哪些挑战。",
+      "readingSteps": [
+        {
+          "en": "looks at how human brains verify information",
+          "zh": "考察人脑怎样核实信息"
+        },
+        {
+          "en": "the challenges of battling widespread falsehoods",
+          "zh": "对抗广泛传播的不实信息遇到的挑战"
+        }
+      ],
+      "grammar": [
+        {
+          "label": "用法",
+          "focus": "looks at how human brains verify information",
+          "body": "look at 指研究，how 从句作 at 的宾语。"
+        },
+        {
+          "label": "用法",
+          "focus": "the challenges of battling widespread falsehoods",
+          "body": "of 后接动名词，说明困难出现在什么活动中。"
+        }
+      ]
+    },
+    "p2s1": {
+      "translation": "有意散布和无意分享的错误信息也许是我们生活中难以避免的一部分，这个问题由来已久。",
+      "readingSteps": [
+        {
+          "en": "both deliberately promoted and accidentally shared",
+          "zh": "既有被蓄意散布的，也有被无意分享的"
+        }
+      ],
+      "grammar": [
+        {
+          "label": "用法",
+          "focus": "both deliberately promoted and accidentally shared",
+          "body": "both A and B 并列两个被动分词短语，共同修饰 misinformation。"
+        }
+      ]
+    },
+    "p2s2": {
+      "translation": "大概从有口头语言开始，人们就一直会互相说谎。",
+      "readingSteps": [
+        {
+          "en": "for roughly as long as verbal communication has existed",
+          "zh": "其时间大约和口头交流存在的时间一样长"
+        }
+      ],
+      "grammar": [
+        {
+          "label": "用法",
+          "focus": "for roughly as long as verbal communication has existed",
+          "body": "for 表持续时长，第一个 as 和第二个 as 构成等比。"
+        }
+      ]
+    },
+    "p2s3": {
+      "translation": "欺骗别人看似给人一个机会，可以取得策略上的优势、促使别人行动，甚至维护人际关系。",
+      "readingSteps": [
+        {
+          "en": "an apparent opportunity",
+          "zh": "一个看似存在的机会"
+        },
+        {
+          "en": "to gain strategic advantage, to motivate others to action, or even to protect interpersonal bonds",
+          "zh": "以取得策略优势、促人行动，甚至维护人际关系"
+        }
+      ],
+      "grammar": [
+        {
+          "label": "用法",
+          "focus": "an apparent opportunity",
+          "body": "apparent 这里表示看起来是如此。"
+        },
+        {
+          "label": "用法",
+          "focus": "to gain strategic advantage, to motivate others to action, or even to protect interpersonal bonds",
+          "body": "三个不定式并列，都说明这种机会被用来做什么。"
+        }
+      ]
+    },
+    "p2s4": {
+      "translation": "此外，几千年来人们也一直在无意中互相传递不准确信息。",
+      "readingSteps": [
+        {
+          "en": "inadvertently have been sharing",
+          "zh": "一直在无意中分享"
+        }
+      ],
+      "grammar": [
+        {
+          "label": "用法",
+          "focus": "inadvertently have been sharing",
+          "body": "inadvertently 表无意而为，完成进行时强调长期持续。"
+        }
+      ]
+    },
+    "p3s1": {
+      "translation": "不过，在今天这个时代，技术能把信息传播给全球大量受众，因此错误信息迅速造成广泛影响的可能性比过去更令人担忧。",
+      "readingSteps": [
+        {
+          "en": "technology enables information to reach large audiences",
+          "zh": "技术使信息能传到大量受众那里"
+        },
+        {
+          "en": "the potential for immediate and widespread effects from misinformation",
+          "zh": "错误信息立刻造成广泛影响的可能性"
+        },
+        {
+          "en": "looms larger than in the past",
+          "zh": "比过去显得更大、更令人担忧"
+        }
+      ],
+      "grammar": [
+        {
+          "label": "用法",
+          "focus": "technology enables information to reach large audiences",
+          "body": "enable A to do 指使 A 能做某事。"
+        },
+        {
+          "label": "用法",
+          "focus": "the potential for immediate and widespread effects from misinformation",
+          "body": "for 引出前景，from 引出影响的来源。"
+        },
+        {
+          "label": "用法",
+          "focus": "looms larger than in the past",
+          "body": "loom 描述威胁显得越来越大。"
+        }
+      ]
+    },
+    "p3s2": {
+      "translation": "不过，长远来看，纠正错误信息的办法或许也能从同样的大众传播和快速传递信息的方式中找到。",
+      "readingSteps": [
+        {
+          "en": "the means to correct misinformation",
+          "zh": "用来纠正错误信息的手段"
+        },
+        {
+          "en": "in those same patterns of mass communication",
+          "zh": "在那些同样的大众传播方式里"
+        }
+      ],
+      "grammar": [
+        {
+          "label": "用法",
+          "focus": "the means to correct misinformation",
+          "body": "means 在这里是手段的意思。"
+        },
+        {
+          "label": "用法",
+          "focus": "in those same patterns of mass communication",
+          "body": "those same 回指前句能让信息传遍各地的机制。"
+        }
+      ]
+    },
+    "p4s1": {
+      "translation": "对于错误信息，最令人担心的是它可能不当地影响人的态度和行为，让人采取和掌握正确消息时不同的想法与行动。利万多夫斯基和马什等人的团队得出了类似看法。",
+      "readingSteps": [
+        {
+          "en": "its potential to unduly influence attitudes and behavior",
+          "zh": "它可能过度影响人的态度和行为"
+        },
+        {
+          "en": "differently than they would if they were correctly informed",
+          "zh": "不同于获得正确信息时本会有的想法和行为"
+        },
+        {
+          "en": "as suggested by the research teams",
+          "zh": "正如研究团队所指出的那样"
+        }
+      ],
+      "grammar": [
+        {
+          "label": "用法",
+          "focus": "its potential to unduly influence attitudes and behavior",
+          "body": "its 指错误信息，unduly 表程度不恰当。"
+        },
+        {
+          "label": "用法",
+          "focus": "differently than they would if they were correctly informed",
+          "body": "would 后省略 think and act，if 从句设想另一种情况。"
+        },
+        {
+          "label": "用法",
+          "focus": "as suggested by the research teams",
+          "body": "as 用来衔接研究依据。"
+        }
+      ]
+    },
+    "p4s2": {
+      "translation": "换句话说，我们担心错误信息可能让人形成错误观念，而这些观念一旦在大群体中出现，就可能给健康、社会和谐和政治环境带来后续危害。",
+      "readingSteps": [
+        {
+          "en": "lead people to hold misperceptions",
+          "zh": "使人产生错误认知"
+        },
+        {
+          "en": "may have detrimental, downstream consequences",
+          "zh": "可能造成有害的后续影响"
+        }
+      ],
+      "grammar": [
+        {
+          "label": "用法",
+          "focus": "lead people to hold misperceptions",
+          "body": "lead + 宾语 + to do 说明一件事促成另一件事。"
+        },
+        {
+          "label": "用法",
+          "focus": "may have detrimental, downstream consequences",
+          "body": "downstream 在这里借指后来陆续发生的影响。"
+        }
+      ]
+    },
+    "p5s1": {
+      "translation": "当代大众媒体环境中，有关错误信息的观察至少有三点值得研究者、决策者以及所有看电视、听广播或网读的人重视。",
+      "readingSteps": [
+        {
+          "en": "observations related to misinformation",
+          "zh": "与错误信息有关的观察"
+        },
+        {
+          "en": "warrant the attention of",
+          "zh": "值得……给予重视"
+        }
+      ],
+      "grammar": [
+        {
+          "label": "用法",
+          "focus": "observations related to misinformation",
+          "body": "related to 后置修饰 observations。"
+        },
+        {
+          "label": "用法",
+          "focus": "warrant the attention of",
+          "body": "warrant 表示足以成为某种行动的理由。"
+        }
+      ]
+    },
+    "p5s2": {
+      "translation": "首先，遇到错误信息的人往往会信，至少一开始是这样。",
+      "readingSteps": [
+        {
+          "en": "tend to believe it, at least initially",
+          "zh": "通常会相信它，至少最初如此"
+        }
+      ],
+      "grammar": [
+        {
+          "label": "用法",
+          "focus": "tend to believe it, at least initially",
+          "body": "tend to 表倾向；it 指错误信息。"
+        }
+      ]
+    },
+    "p5s3": {
+      "translation": "其次，电子媒体和印刷媒体常常没能在各类错误信息出现在面向大众的内容之前将其拦下。",
+      "readingSteps": [
+        {
+          "en": "before it appears in content available to large audiences",
+          "zh": "在它出现在大众可接触的内容之前"
+        }
+      ],
+      "grammar": [
+        {
+          "label": "用法",
+          "focus": "before it appears in content available to large audiences",
+          "body": "available to 后置修饰 content，it 指这些错误信息。"
+        }
+      ]
+    },
+    "p5s4": {
+      "translation": "第三，错误信息一旦广泛曝光，再反制它往往要投入大量资源。",
+      "readingSteps": [
+        {
+          "en": "countering misinformation once it has enjoyed wide exposure",
+          "zh": "错误信息已广泛传播后再反制它"
+        },
+        {
+          "en": "a resource-intensive effort",
+          "zh": "需要大量资源的工作"
+        }
+      ],
+      "grammar": [
+        {
+          "label": "用法",
+          "focus": "countering misinformation once it has enjoyed wide exposure",
+          "body": "countering 作全句主语，once 引出时间条件，enjoyed 在这里指获得了曝光。"
+        },
+        {
+          "label": "用法",
+          "focus": "a resource-intensive effort",
+          "body": "形容词 resource-intensive 强调资源投入量。"
+        }
+      ]
+    },
+    "p6s1": {
+      "translation": "了解人最初接触错误信息时会怎样，对估计接下来出问题的可能性至关重要。",
+      "readingSteps": [
+        {
+          "en": "Knowing what happens",
+          "zh": "知道会发生什么"
+        },
+        {
+          "en": "holds tremendous importance for estimating",
+          "zh": "对于估计……有重大意义"
+        }
+      ],
+      "grammar": [
+        {
+          "label": "用法",
+          "focus": "Knowing what happens",
+          "body": "动名词短语作主语，what 从句嵌套其中。"
+        },
+        {
+          "label": "用法",
+          "focus": "holds tremendous importance for estimating",
+          "body": "for 交代判断的用途。"
+        }
+      ]
+    },
+    "p6s2": {
+      "translation": "虽然人们经常碰到假信息，但我们在脑中究竟怎样、何时判定信息真假，已引起哲学争论。",
+      "readingSteps": [
+        {
+          "en": "come across information that is false",
+          "zh": "偶然碰到不实信息"
+        },
+        {
+          "en": "label information as true or false",
+          "zh": "把信息判为真或假"
+        },
+        {
+          "en": "has garnered philosophical debate",
+          "zh": "已经引起哲学争论"
+        }
+      ],
+      "grammar": [
+        {
+          "label": "用法",
+          "focus": "come across information that is false",
+          "body": "come across 表示碰见，that 修饰 information。"
+        },
+        {
+          "label": "用法",
+          "focus": "label information as true or false",
+          "body": "label A as B 表示给 A 加上 B 这样的判断。"
+        },
+        {
+          "label": "用法",
+          "focus": "has garnered philosophical debate",
+          "body": "garner 在此指引来某种反应。"
+        }
+      ]
+    },
+    "p6s3": {
+      "translation": "把十七世纪的笛卡尔和斯宾诺莎对人类如何处理信息的看法一对照，就能说明这个两难问题。他们提出了不同预测，直到最近才有可靠的实证研究加以检验。",
+      "readingSteps": [
+        {
+          "en": "is neatly summarized by a contrast",
+          "zh": "可以通过一次对照清楚概括"
+        },
+        {
+          "en": "only recently have been empirically tested in robust ways",
+          "zh": "到最近才用严谨办法做实证检验"
+        }
+      ],
+      "grammar": [
+        {
+          "label": "用法",
+          "focus": "is neatly summarized by a contrast",
+          "body": "被动语态，by 引出方法。"
+        },
+        {
+          "label": "用法",
+          "focus": "only recently have been empirically tested in robust ways",
+          "body": "only recently 限定研究发生时间，empirically 指基于观察或实验。"
+        }
+      ]
+    },
+    "p6s4": {
+      "translation": "笛卡尔认为，人先考虑信息是真是假，再决定是否接受。斯宾诺莎认为，人会默认接受遇到的所有信息，再通过单独的认知过程验证或否定。",
+      "readingSteps": [
+        {
+          "en": "after considering its truth or falsehood",
+          "zh": "在考虑其真假以后"
+        },
+        {
+          "en": "by default",
+          "zh": "在默认情况下"
+        },
+        {
+          "en": "through a separate cognitive process",
+          "zh": "通过另一个认知过程"
+        }
+      ],
+      "grammar": [
+        {
+          "label": "用法",
+          "focus": "after considering its truth or falsehood",
+          "body": "after 后接动名词，its 指信息。"
+        },
+        {
+          "label": "用法",
+          "focus": "by default",
+          "body": "没有进一步判断就先接受。"
+        },
+        {
+          "label": "用法",
+          "focus": "through a separate cognitive process",
+          "body": "through 引出验证或拒绝依靠的过程。"
+        }
+      ]
+    },
+    "p6s5": {
+      "translation": "近几十年的实证材料支持斯宾诺莎的解释：人似乎先把新信息当作真的编码，随后才标出真假，哪怕中间只隔一瞬。这与负责怀疑和负责感知、编码的资源分属脑内不同区域的观察相符。",
+      "readingSteps": [
+        {
+          "en": "as if it were true, even if only momentarily",
+          "zh": "仿佛它是真的，哪怕只有片刻"
+        },
+        {
+          "en": "later tag the information as being either true or false",
+          "zh": "之后才把信息标成真或假"
+        },
+        {
+          "en": "a pattern that seems consistent with the observation",
+          "zh": "一种似乎与该观察相符的模式"
+        }
+      ],
+      "grammar": [
+        {
+          "label": "用法",
+          "focus": "as if it were true, even if only momentarily",
+          "body": "as if 说明人怎么初步处理，even if 交代最低限度。"
+        },
+        {
+          "label": "用法",
+          "focus": "later tag the information as being either true or false",
+          "body": "tag A as B 中的 either…or…列出两种标记。"
+        },
+        {
+          "label": "用法",
+          "focus": "a pattern that seems consistent with the observation",
+          "body": "pattern 概括先接受、再判断的顺序。"
+        }
+      ]
+    },
+    "p7s1": {
+      "translation": "我们第二点观察又如何，即错误信息常常可以不被事前拦截就出现在电子或印刷媒体上？",
+      "readingSteps": [
+        {
+          "en": "without being preemptively blocked",
+          "zh": "未被提前拦截"
+        }
+      ],
+      "grammar": [
+        {
+          "label": "用法",
+          "focus": "without being preemptively blocked",
+          "body": "without 后接动名词的被动形式，preemptively 意为预先。"
+        }
+      ]
+    },
+    "p7s2": {
+      "translation": "可以从美国监管架构来印证这一点。这里的监管机构倾向于在信息播出后再发现问题。",
+      "readingSteps": [
+        {
+          "en": "In support of this",
+          "zh": "作为对这一点的支持"
+        },
+        {
+          "en": "focus on post hoc detection",
+          "zh": "把重点放在事后发现"
+        }
+      ],
+      "grammar": [
+        {
+          "label": "用法",
+          "focus": "In support of this",
+          "body": "this 指前一句关于缺少事前拦截的陈述。"
+        },
+        {
+          "label": "用法",
+          "focus": "focus on post hoc detection",
+          "body": "post hoc 的意思是事情发生之后。"
+        }
+      ]
+    },
+    "p7s3": {
+      "translation": "美国食品药品监督管理局等机构承担大量监测和通知工作，但这些职能通常不涉及事前审查。",
+      "readingSteps": [
+        {
+          "en": "monitoring and notification functions",
+          "zh": "监测及通知职能"
+        },
+        {
+          "en": "do not involve preemptive censoring",
+          "zh": "不涉及预先审查"
+        }
+      ],
+      "grammar": [
+        {
+          "label": "用法",
+          "focus": "monitoring and notification functions",
+          "body": "functions 指机构的职责。"
+        },
+        {
+          "label": "用法",
+          "focus": "do not involve preemptive censoring",
+          "body": "involve 后接动名词表示包含某个工作环节。"
+        }
+      ]
+    },
+    "p7s4": {
+      "translation": "例如，FDA 监管直接面向消费者的处方药广告，制定了 Bad Ad 等机制，让公众可举报看似违反 FDA 药品风险规定的广告。",
+      "readingSteps": [
+        {
+          "en": "direct-to-consumer prescription drug advertising",
+          "zh": "直接面向消费者的处方药广告"
+        },
+        {
+          "en": "through which people can report advertising",
+          "zh": "人们可以通过它举报广告"
+        },
+        {
+          "en": "in apparent violation of",
+          "zh": "看起来违反了……"
+        }
+      ],
+      "grammar": [
+        {
+          "label": "用法",
+          "focus": "direct-to-consumer prescription drug advertising",
+          "body": "direct-to-consumer 作为一个整体修饰广告。"
+        },
+        {
+          "label": "用法",
+          "focus": "through which people can report advertising",
+          "body": "which 指这些机制，through 说明使用的渠道。"
+        },
+        {
+          "label": "用法",
+          "focus": "in apparent violation of",
+          "body": "in violation of 表示违反规则，apparent 留有判断余地。"
+        }
+      ]
+    },
+    "p7s5": {
+      "translation": "这些项目虽然值得肯定，也确实有用，却不能使虚假广告免于播出。",
+      "readingSteps": [
+        {
+          "en": "although laudable and useful",
+          "zh": "虽值得肯定也很实用"
+        },
+        {
+          "en": "keep false advertising off the airwaves",
+          "zh": "防止虚假广告通过广播媒体播出"
+        }
+      ],
+      "grammar": [
+        {
+          "label": "用法",
+          "focus": "although laudable and useful",
+          "body": "省略了主语 such programs 和系动词 are。"
+        },
+        {
+          "label": "用法",
+          "focus": "keep false advertising off the airwaves",
+          "body": "keep A off B 表示让 A 不出现在 B 上。"
+        }
+      ]
+    },
+    "p7s6": {
+      "translation": "此外，即使已成功纠正的错误信息，也可能继续影响人的态度。",
+      "readingSteps": [
+        {
+          "en": "even misinformation that is successfully corrected",
+          "zh": "即使已被成功纠正的错误信息"
+        }
+      ],
+      "grammar": [
+        {
+          "label": "用法",
+          "focus": "even misinformation that is successfully corrected",
+          "body": "that 从句限定错误信息这个范围，even 强调令人意外的情况。"
+        }
+      ]
+    },
+    "p8s1": {
+      "translation": "这就引到了第三点。纠正错误信息的活动即使表达很有说服力，也要投入资源并做规划，才能覆盖必要的受众，并达到所需的传播频次。",
+      "readingSteps": [
+        {
+          "en": "even if rhetorically compelling",
+          "zh": "即使措辞十分有说服力"
+        },
+        {
+          "en": "to accomplish necessary reach and frequency",
+          "zh": "达到所需的覆盖范围和频次"
+        }
+      ],
+      "grammar": [
+        {
+          "label": "用法",
+          "focus": "even if rhetorically compelling",
+          "body": "省略了 it is，it 指纠错活动。"
+        },
+        {
+          "label": "用法",
+          "focus": "to accomplish necessary reach and frequency",
+          "body": "reach 指触达多少人，frequency 指信息出现多少次。"
+        }
+      ]
+    },
+    "p8s2": {
+      "translation": "要让纠错活动有说服力，受众必须看得懂。为此要么把信息表述得易于理解，要么教育受众，让他们警觉错误信息可能出现。",
+      "readingSteps": [
+        {
+          "en": "For corrective campaigns to be persuasive",
+          "zh": "要让纠错活动具有说服力"
+        },
+        {
+          "en": "frame messages in ways that are accessible",
+          "zh": "用易懂的方式表达信息"
+        },
+        {
+          "en": "sensitize audiences to the possibility of misinformation",
+          "zh": "使受众对错误信息可能出现保持警觉"
+        }
+      ],
+      "grammar": [
+        {
+          "label": "用法",
+          "focus": "For corrective campaigns to be persuasive",
+          "body": "for + 名词 + 不定式，说明后文成立的目标。"
+        },
+        {
+          "label": "用法",
+          "focus": "frame messages in ways that are accessible",
+          "body": "frame 这里指组织和表达。"
+        },
+        {
+          "label": "用法",
+          "focus": "sensitize audiences to the possibility of misinformation",
+          "body": "sensitize A to B 表示提高 A 对 B 的敏感度。"
+        }
+      ]
+    },
+    "p8s3": {
+      "translation": "一些受众可能没意识到错误信息的风险，这也说明早在小学开展媒体素养教育就有用。",
+      "readingSteps": [
+        {
+          "en": "That some audiences might be unaware",
+          "zh": "一些受众可能没有意识到……这件事"
+        },
+        {
+          "en": "as early as elementary school",
+          "zh": "早在小学阶段"
+        }
+      ],
+      "grammar": [
+        {
+          "label": "用法",
+          "focus": "That some audiences might be unaware",
+          "body": "句首 that 引导主语从句，谓语是 suggests。"
+        },
+        {
+          "label": "用法",
+          "focus": "as early as elementary school",
+          "body": "as early as 强调可从很早的阶段开始。"
+        }
+      ]
+    },
+    "p8s4": {
+      "translation": "即使记者和学者已经指出假新闻现象，人们在浏览、处理书面信息时仍不会区分确凿虚假的故事和基于事实的故事。",
+      "readingSteps": [
+        {
+          "en": "Even with journalists and scholars pointing to",
+          "zh": "即便记者和学者已经指出……"
+        },
+        {
+          "en": "those based in fact",
+          "zh": "那些以事实为依据的故事"
+        }
+      ],
+      "grammar": [
+        {
+          "label": "用法",
+          "focus": "Even with journalists and scholars pointing to",
+          "body": "with + 名词 + 分词构成背景，even 表让步。"
+        },
+        {
+          "label": "用法",
+          "focus": "those based in fact",
+          "body": "those 代 stories。"
+        }
+      ]
+    },
+    "p9s1": {
+      "translation": "我们生活在错误信息广泛流传的时代。",
+      "readingSteps": [
+        {
+          "en": "a time when widespread misinformation is common",
+          "zh": "错误信息广泛流传的时代"
+        }
+      ],
+      "grammar": [
+        {
+          "label": "用法",
+          "focus": "a time when widespread misinformation is common",
+          "body": "when 引导修饰 a time 的定语从句。"
+        }
+      ]
+    },
+    "p9s2": {
+      "translation": "同时，很多人也在热切地寻找可能的解决办法和补救措施。",
+      "readingSteps": [
+        {
+          "en": "are passionately developing potential solutions",
+          "zh": "正在积极开发可能的解决办法"
+        }
+      ],
+      "grammar": [
+        {
+          "label": "用法",
+          "focus": "are passionately developing potential solutions",
+          "body": "进行时表现正在付出的努力。"
+        }
+      ]
+    },
+    "p9s3": {
+      "translation": "前面的道路肯定漫长而艰难。",
+      "readingSteps": [
+        {
+          "en": "a long and arduous one",
+          "zh": "一条漫长艰辛的道路"
+        }
+      ],
+      "grammar": [
+        {
+          "label": "用法",
+          "focus": "a long and arduous one",
+          "body": "one 替代 journey，arduous 指辛苦费力。"
+        }
+      ]
+    },
+    "p9s4": {
+      "translation": "未来的对策需要继续做理论研究，也需要开发并维护持续监测的工具。社会成员还要认识到，媒体上受到瞩目却缺乏科学共识和社会现实支撑的主张，需要予以反驳。",
+      "readingSteps": [
+        {
+          "en": "not only continued theoretical consideration but also the development and maintenance",
+          "zh": "既继续做理论思考，也开发和维护工具"
+        },
+        {
+          "en": "a recognition among fellow members of society",
+          "zh": "社会其他成员的一种认识"
+        },
+        {
+          "en": "claims which find prominence in the media",
+          "zh": "在媒体上获得突出关注的主张"
+        }
+      ],
+      "grammar": [
+        {
+          "label": "用法",
+          "focus": "not only continued theoretical consideration but also the development and maintenance",
+          "body": "not only…but also…并列 require 的宾语。"
+        },
+        {
+          "label": "用法",
+          "focus": "a recognition among fellow members of society",
+          "body": "后接 that 从句，交代需要认识到什么。"
+        },
+        {
+          "label": "用法",
+          "focus": "claims which find prominence in the media",
+          "body": "which 修饰 claims。后续 that 也修饰这些主张，直到 should be countered 才到该从句的谓语。"
+        }
+      ]
+    },
+    "p9s5": {
+      "translation": "错误信息来自人的易错性，也来自人对信息的需求。",
+      "readingSteps": [
+        {
+          "en": "arises as a result of",
+          "zh": "是由于……而产生的"
+        }
+      ],
+      "grammar": [
+        {
+          "label": "用法",
+          "focus": "arises as a result of",
+          "body": "arise 指发生，as a result of 引出原因。"
+        }
+      ]
+    },
+    "p9s6": {
+      "translation": "要减轻这个现象最严重的影响，我们需要长期协作。任何一次性的万能办法都难以解决问题。",
+      "readingSteps": [
+        {
+          "en": "To overcome the worst effects of the phenomenon",
+          "zh": "为了克服这种现象最严重的影响"
+        },
+        {
+          "en": "coordinated efforts over time",
+          "zh": "长期协调一致的努力"
+        },
+        {
+          "en": "any singular one-time panacea",
+          "zh": "任何单次就能解决一切的办法"
+        }
+      ],
+      "grammar": [
+        {
+          "label": "用法",
+          "focus": "To overcome the worst effects of the phenomenon",
+          "body": "句首不定式说明目标，phenomenon 指错误信息。"
+        },
+        {
+          "label": "用法",
+          "focus": "coordinated efforts over time",
+          "body": "over time 表一段时期内持续推进。"
+        },
+        {
+          "label": "用法",
+          "focus": "any singular one-time panacea",
+          "body": "panacea 指包治所有问题的万能办法。"
+        }
+      ]
+    }
+  },
+  "queued": true,
+  "answers": {},
+  "notes": [],
+  "addedAt": "2026-12-07T23:35:41.028733+08:00"
+}

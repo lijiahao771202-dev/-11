@@ -1,0 +1,273 @@
+{
+  "id": "cet4-library-of-things-20261203",
+  "title": "The Library That Lends More Than Books",
+  "level": "CET-4 仔细阅读 · 进阶篇",
+  "subtitle": "约 220 词 · 4 段 · 5 题",
+  "paragraphs": [
+    {
+      "label": "P1",
+      "sentences": [
+        {
+          "sid": "s1",
+          "html": "On a rainy Friday, Maya needed a drill to fix a loose shelf in her apartment."
+        },
+        {
+          "sid": "s2",
+          "html": "Buying one for a ten-minute job seemed wasteful, so she visited a “library of things” near campus."
+        },
+        {
+          "sid": "s3",
+          "html": "There, members borrow tools, cameras and board games for a week, much as they borrow books."
+        }
+      ]
+    },
+    {
+      "label": "P2",
+      "sentences": [
+        {
+          "sid": "s4",
+          "html": "The idea grew out of a student survey: many useful objects spent most of their lives in cupboards."
+        },
+        {
+          "sid": "s5",
+          "html": "Even though the project began with only two shelves, it now lends more than 150 items."
+        },
+        {
+          "sid": "s6",
+          "html": "In terms of cost, borrowing can save students money, but the organizers say the real aim is to help people share what they already have."
+        }
+      ]
+    },
+    {
+      "label": "P3",
+      "sentences": [
+        {
+          "sid": "s7",
+          "html": "Sharing, however, requires careful work."
+        },
+        {
+          "sid": "s8",
+          "html": "Volunteers check each returned item thoroughly, especially electrical tools."
+        },
+        {
+          "sid": "s9",
+          "html": "Some first-time borrowers find it difficult to trust an object they have not bought themselves."
+        },
+        {
+          "sid": "s10",
+          "html": "Short safety lessons and clear instructions have helped, but a lack of trained volunteers still limits the library’s opening hours."
+        }
+      ]
+    },
+    {
+      "label": "P4",
+      "sentences": [
+        {
+          "sid": "s11",
+          "html": "In spite of these limits, the library has changed how some members think about ownership."
+        },
+        {
+          "sid": "s12",
+          "html": "Maya first came only for a drill; a week later, she returned to help repair a broken lamp."
+        },
+        {
+          "sid": "s13",
+          "html": "She had thought of borrowing as a way to avoid spending money."
+        },
+        {
+          "sid": "s14",
+          "html": "Now she also sees it as a way to learn from others and waste less."
+        }
+      ]
+    }
+  ],
+  "questions": [
+    {
+      "cat": "四级阅读 · 细节推断",
+      "pill": "Q1 · 调查信息",
+      "evidenceSid": "s4",
+      "prompt": "What did the student survey suggest?",
+      "options": [
+        "A. Students needed larger cupboards for their books.",
+        "B. Many useful objects were unused for much of the time.",
+        "C. Most students preferred to buy electrical tools.",
+        "D. Repairing household items usually took a whole week."
+      ],
+      "answerIndex": 1,
+      "hints": [
+        {
+          "title": "提示 1 · 定位",
+          "body": "调查结果出现在 P2 第一行，留意冒号后的内容。"
+        },
+        {
+          "title": "提示 2 · 同义转换",
+          "body": "spent most of their lives in cupboards 指物品大部分时间闲置。"
+        }
+      ],
+      "explain": "P2 的调查发现许多有用的物品大部分时间待在橱柜里，也就是经常闲置。",
+      "tip": "把具体画面“放在橱柜里”转成概括含义“很少使用”。"
+    },
+    {
+      "cat": "四级阅读 · 语篇信号词",
+      "pill": "Q2 · 表达作用",
+      "evidenceSid": "s6",
+      "prompt": "What does “In terms of cost” do in Paragraph 2?",
+      "options": [
+        "A. It gives the reason the survey was conducted.",
+        "B. It limits the discussion to the financial aspect of borrowing.",
+        "C. It states a condition that members must meet.",
+        "D. It says that saving money is the library’s only goal."
+      ],
+      "answerIndex": 1,
+      "hints": [
+        {
+          "title": "提示 1 · 结构",
+          "body": "这句话先谈 cost，后面再说 real aim，比较两个层面。"
+        },
+        {
+          "title": "提示 2 · 中文意思",
+          "body": "In terms of cost 可以先译成“就费用而言”。"
+        }
+      ],
+      "explain": "In terms of cost 把讨论范围限定在费用这个维度；后半句再转到组织者认为更重要的目标。",
+      "tip": "In terms of + 名词：就某个方面而言，不直接表示原因。"
+    },
+    {
+      "cat": "四级阅读 · 因果细节",
+      "pill": "Q3 · 原因定位",
+      "evidenceSid": "s10",
+      "prompt": "What currently limits the library’s opening hours?",
+      "options": [
+        "A. There are not enough trained volunteers.",
+        "B. Students refuse to take safety lessons.",
+        "C. Electrical tools cost too much to repair.",
+        "D. The student survey has not been completed."
+      ],
+      "answerIndex": 0,
+      "hints": [
+        {
+          "title": "提示 1 · 定位",
+          "body": "看 P3 最后一句的主语。"
+        },
+        {
+          "title": "提示 2 · 词组",
+          "body": "a lack of... 表示“缺少……”。"
+        }
+      ],
+      "explain": "P3 明确说 a lack of trained volunteers 限制了开放时间。",
+      "tip": "先找 limits 的主语，再判断真正的限制因素。"
+    },
+    {
+      "cat": "四级阅读 · 长句释义",
+      "pill": "Q4 · 句意改写",
+      "evidenceSid": "s9",
+      "prompt": "What does the sentence about first-time borrowers mean?",
+      "options": [
+        "A. Some new borrowers struggle to trust an item they do not own.",
+        "B. New borrowers think the volunteers are difficult to work with.",
+        "C. Most borrowers buy an item before they can trust it.",
+        "D. Volunteers find it difficult to borrow from the library."
+      ],
+      "answerIndex": 0,
+      "hints": [
+        {
+          "title": "提示 1 · 抓主语",
+          "body": "谁觉得困难？先找 Some first-time borrowers。"
+        },
+        {
+          "title": "提示 2 · 结构",
+          "body": "find it difficult to do = 觉得做某事很困难；it 指代后面的 to do。"
+        }
+      ],
+      "explain": "句子的主语是一些初次借用者；他们觉得信任并非自己购买的物品有困难。",
+      "tip": "读 find it + 形容词 + to do 时，先找“谁觉得”，再找“做什么”。"
+    },
+    {
+      "cat": "四级阅读 · 句意推断",
+      "pill": "Q5 · 结尾推断",
+      "evidenceSid": "s14",
+      "prompt": "What does Maya’s return to the library suggest?",
+      "options": [
+        "A. She regretted borrowing the drill because it was broken.",
+        "B. She decided that only owning tools could save money.",
+        "C. Borrowing helped her discover the value of repairing and sharing.",
+        "D. She became responsible for checking every electrical tool."
+      ],
+      "answerIndex": 2,
+      "hints": [
+        {
+          "title": "提示 1 · 前后变化",
+          "body": "对比她第一次来时的目的和最后一句的看法。"
+        },
+        {
+          "title": "提示 2 · 关键信息",
+          "body": "最后一句提到 learn from others 和 waste less。"
+        }
+      ],
+      "explain": "她最初只是想省钱借电钻，后来主动帮忙修灯，并开始看重向别人学习和减少浪费。",
+      "tip": "结尾人物态度的变化，常用来呈现文章的深层观点。"
+    }
+  ],
+  "zhSummary": [
+    {
+      "label": "P1",
+      "text": "玛雅为了修架子，需要短暂使用电钻，于是去了可以借工具等物品的图书馆。"
+    },
+    {
+      "label": "P2",
+      "text": "学生调查发现许多物品长期闲置；项目逐渐扩展，省钱之外也希望推动共享。"
+    },
+    {
+      "label": "P3",
+      "text": "共享需要仔细检查、安全指导和受过训练的志愿者；人手不足限制了开放时间。"
+    },
+    {
+      "label": "P4",
+      "text": "玛雅从单纯省钱，转向参与修理、向别人学习并减少浪费。"
+    }
+  ],
+  "answers": {
+    "0": {
+      "chosenIdx": 1,
+      "ok": true,
+      "guess": false,
+      "hintsUsed": 1
+    },
+    "1": {
+      "chosenIdx": 3,
+      "ok": false,
+      "guess": false,
+      "hintsUsed": 1
+    },
+    "2": {
+      "chosenIdx": 0,
+      "ok": true,
+      "guess": false,
+      "hintsUsed": 0
+    },
+    "3": {
+      "chosenIdx": 0,
+      "ok": true,
+      "guess": false,
+      "hintsUsed": 0
+    },
+    "4": {
+      "chosenIdx": 2,
+      "ok": true,
+      "guess": false,
+      "hintsUsed": 0
+    }
+  },
+  "notes": [
+    {
+      "id": "ask-40dac73721fb",
+      "ts": "2026-12-03 13:49",
+      "passage": "The Library That Lends More Than Books",
+      "kind": "question",
+      "color": "疑问",
+      "quote": "grew out of",
+      "question": "什么意思"
+    }
+  ],
+  "finishedLogged": true
+}

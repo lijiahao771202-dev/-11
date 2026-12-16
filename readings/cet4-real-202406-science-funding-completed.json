@@ -1,0 +1,553 @@
+{
+  "id": "cet4-real-202406-science-funding-html",
+  "title": "2024年6月四级真题 · 科学研究的经费来源",
+  "level": "CET-4 · 2024 年 6 月真题",
+  "subtitle": "Section C · Passage Two · 第 51—55 题 · 来源页标第 2 套",
+  "source": {
+    "liveUrl": "https://eol.nju.edu.cn/cet4/papers/202406-2.html",
+    "passageIndex": 1,
+    "passageLabel": "Passage Two",
+    "examLabel": "2024 年 6 月",
+    "publisher": "南京大学在线真题资料页",
+    "sourceSet": 2
+  },
+  "paragraphs": [],
+  "questions": [
+    {
+      "number": 51,
+      "cat": "四级真题阅读 · 2024年6月 · 科研经费",
+      "pill": "原卷第 51 题",
+      "prompt": "原题动态载入",
+      "options": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "answerIndex": 3,
+      "evidenceNeedle": "Funding for science",
+      "hints": [
+        {
+          "title": "提示 1 · 定位",
+          "body": "通读首尾段，找反复出现的话题。"
+        },
+        {
+          "title": "提示 2 · 辨别",
+          "body": "区分作者主要讨论的对象与文中提到的背景或结果。"
+        }
+      ],
+      "explain": "全文围绕科研由谁资助、资助方式的变化及其对研究的影响展开，因此主旨是科研经费。",
+      "tip": "真题原文与原题；提示和中文解析由 AI 补充。"
+    },
+    {
+      "number": 52,
+      "cat": "四级真题阅读 · 2024年6月 · 科研经费",
+      "pill": "原卷第 52 题",
+      "prompt": "原题动态载入",
+      "options": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "answerIndex": 1,
+      "evidenceNeedle": "but birdwatchers",
+      "hints": [
+        {
+          "title": "提示 1 · 定位",
+          "body": "定位观鸟者和岩石收集者所在的句子。"
+        },
+        {
+          "title": "提示 2 · 辨别",
+          "body": "留意前后对比：昂贵的研究与个人也能开展的研究。"
+        }
+      ],
+      "explain": "原文用这些人说明预算有限也能开展真正的研究；其他选项添加了原文未说明的限制。",
+      "tip": "真题原文与原题；提示和中文解析由 AI 补充。"
+    },
+    {
+      "number": 53,
+      "cat": "四级真题阅读 · 2024年6月 · 科研经费",
+      "pill": "原卷第 53 题",
+      "prompt": "原题动态载入",
+      "options": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "answerIndex": 0,
+      "evidenceNeedle": "all scientific studies",
+      "hints": [
+        {
+          "title": "提示 1 · 定位",
+          "body": "定位理想世界与现实世界的对照。"
+        },
+        {
+          "title": "提示 2 · 辨别",
+          "body": "题目问理想状态，别把现实中的资金安排当成必要条件。"
+        }
+      ],
+      "explain": "作者认为理想世界里的研究完全客观，也就是不带偏见。客观是结果要求，独立资助并非该句的表述。",
+      "tip": "真题原文与原题；提示和中文解析由 AI 补充。"
+    },
+    {
+      "number": 54,
+      "cat": "四级真题阅读 · 2024年6月 · 科研经费",
+      "pill": "原卷第 54 题",
+      "prompt": "原题动态载入",
+      "options": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "answerIndex": 2,
+      "evidenceNeedle": "These groups provide",
+      "hints": [
+        {
+          "title": "提示 1 · 定位",
+          "body": "找到作者明确评价企业和利益团体的句子。"
+        },
+        {
+          "title": "提示 2 · 辨别",
+          "body": "注意先提问、随后否定的论述，不要据此前的风险说明推断作者全盘否定资助。"
+        }
+      ],
+      "explain": "作者明确肯定这些团体为科研提供极有价值的资金；不能只抓潜在偏差而忽略转折后的肯定。",
+      "tip": "真题原文与原题；提示和中文解析由 AI 补充。"
+    },
+    {
+      "number": 55,
+      "cat": "四级真题阅读 · 2024年6月 · 科研经费",
+      "pill": "原卷第 55 题",
+      "prompt": "原题动态载入",
+      "options": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "answerIndex": 2,
+      "evidenceNeedle": "it pays to examine",
+      "hints": [
+        {
+          "title": "提示 1 · 定位",
+          "body": "定位最后一段作者给读者的建议。"
+        },
+        {
+          "title": "提示 2 · 辨别",
+          "body": "区分读者核查研究的建议与科学自身纠错的过程。"
+        }
+      ],
+      "explain": "作者建议额外审慎地考察此类研究，并与独立研究及其他科学家的意见对照，以检验可信度。",
+      "tip": "真题原文与原题；提示和中文解析由 AI 补充。"
+    }
+  ],
+  "answers": {
+    "0": {
+      "chosenIdx": 3,
+      "ok": true,
+      "guess": false,
+      "hintsUsed": 0
+    },
+    "1": {
+      "chosenIdx": 0,
+      "ok": false,
+      "guess": false,
+      "hintsUsed": 0
+    },
+    "2": {
+      "chosenIdx": 0,
+      "ok": true,
+      "guess": false,
+      "hintsUsed": 0
+    },
+    "3": {
+      "chosenIdx": 2,
+      "ok": true,
+      "guess": false,
+      "hintsUsed": 0
+    },
+    "4": {
+      "chosenIdx": 1,
+      "ok": false,
+      "guess": false,
+      "hintsUsed": 0
+    }
+  },
+  "notes": [],
+  "zhSummary": [],
+  "finishedLogged": true,
+  "sentenceAnalysis": {
+    "real-s16": {
+      "translation": "那么，我们该如何看待这一切呢？",
+      "grammar": [
+        {
+          "label": "句子主干",
+          "body": "疑问词＋情态动词＋主语＋动词：这里问“我们应该怎么看”。"
+        },
+        {
+          "label": "固定表达",
+          "body": "make of 表示理解、看待；all this 指前文提到的资助可能带来研究偏差的情况。"
+        }
+      ]
+    },
+    "real-s17": {
+      "translation": "我们应该忽略由企业或特殊利益团体资助的任何研究吗？",
+      "grammar": [
+        {
+          "label": "一般疑问句",
+          "body": "should 放到主语 we 前；ignore 后接宾语 research。"
+        },
+        {
+          "label": "后置修饰",
+          "body": "funded by… 是过去分词短语，修饰 research，说明研究由谁资助；研究是被资助的，所以用过去分词。"
+        },
+        {
+          "label": "并列关系",
+          "body": "or 连接两个资助方：企业与特殊利益团体。"
+        }
+      ]
+    },
+    "real-s18": {
+      "translation": "当然不应该。",
+      "grammar": [
+        {
+          "label": "省略回答",
+          "body": "承接上句“是否应该忽略”的提问，省去了重复内容，明确否定这种做法。"
+        }
+      ]
+    },
+    "real-s19": {
+      "translation": "这些团体为科学研究提供极有价值的资金。",
+      "grammar": [
+        {
+          "label": "主谓宾",
+          "body": "这些团体是主语，provide 是谓语，资金是宾语。"
+        },
+        {
+          "label": "搭配",
+          "body": "provide A for B：为 B 提供 A；for 后面是资金支持的用途。"
+        },
+        {
+          "label": "词义",
+          "body": "invaluable 是极有价值的，并非“没有价值的”；funding 表示资金支持，是不可数名词。"
+        }
+      ]
+    },
+    "real-s20": {
+      "translation": "此外，科学研究中已设有许多保障措施，用来发现那些影响研究结果的偏差情况。",
+      "grammar": [
+        {
+          "label": "主干",
+          "body": "science＋has＋many safeguards：科学研究有许多保障措施。"
+        },
+        {
+          "label": "状态",
+          "body": "in place 表示已经建立、落实到位，说明措施已经存在并能发挥作用。"
+        },
+        {
+          "label": "目的",
+          "body": "to catch… 是不定式，说明设立这些措施的目的：发现或查出偏差。"
+        },
+        {
+          "label": "定语从句",
+          "body": "that 引导的从句修饰前面的偏差情况，说明它们会影响研究结果；that 在从句中作主语。"
+        }
+      ]
+    },
+    "real-s21": {
+      "translation": "最终，随着科学的发展，误导性的结果会得到纠正；不过，这个过程需要时间。",
+      "grammar": [
+        {
+          "label": "被动语态",
+          "body": "will＋be＋过去分词，表示将会被纠正；结果是被纠正的对象。"
+        },
+        {
+          "label": "时间从句",
+          "body": "as 在这里表示“随着”，不是“因为”；强调科学发展的过程中会逐渐纠错。"
+        },
+        {
+          "label": "转折",
+          "body": "分号连接前后两部分，however 引出转折。this process 指前面纠正误导性结果的过程。"
+        }
+      ]
+    },
+    "real-s22": {
+      "translation": "与此同时，对由行业或特殊利益团体资助的研究，多加审慎地检查是值得的。",
+      "grammar": [
+        {
+          "label": "核心句型",
+          "body": "it pays to do…：做某事值得、会有益处。it 是形式主语，后面的不定式说明值得做的事情。这里不是说要付费。"
+        },
+        {
+          "label": "宾语及修饰",
+          "body": "examine 的宾语是 studies；funded by… 后置修饰 studies，说明研究由谁资助。"
+        },
+        {
+          "label": "方式状语",
+          "body": "with extra care 修饰检查这个动作，表示格外仔细、更加审慎地检查。"
+        }
+      ]
+    },
+    "real-s23": {
+      "translation": "这些结果是否与其他获得独立资助的研究一致？",
+      "grammar": [
+        {
+          "label": "疑问句语序",
+          "body": "原本是“结果＋are＋一致”，提问时把 are 提到主语前面。"
+        },
+        {
+          "label": "搭配",
+          "body": "be consistent with…：与……一致。"
+        },
+        {
+          "label": "词语修饰",
+          "body": "independently 修饰 funded：资金来源是独立的；这两个词一起修饰 studies。"
+        }
+      ]
+    },
+    "real-s24": {
+      "translation": "其他科学家对这项研究有什么看法？",
+      "grammar": [
+        {
+          "label": "疑问句结构",
+          "body": "What 是“说的内容”；do 帮助构成疑问句，other scientists 是主语。"
+        },
+        {
+          "label": "容易误读",
+          "body": "have something to say about… 表示对某事有话说、有看法。这里不要把 have to 单独读成“必须”。"
+        }
+      ]
+    },
+    "real-s25": {
+      "translation": "稍加检查，就能在识别与资金来源相关的偏差方面起到很大作用。",
+      "grammar": [
+        {
+          "label": "主谓结构",
+          "body": "A little examination 是主语；can 后接动词原形 go。examination 这里指检查、审视。"
+        },
+        {
+          "label": "固定表达",
+          "body": "go a long way 表示起很大作用，放在这里说明少量审视也有很大帮助。"
+        },
+        {
+          "label": "介词后的形式",
+          "body": "towards 是介词，后面接动名词 identifying；它的宾语是 bias。"
+        },
+        {
+          "label": "后置修饰",
+          "body": "associated with… 是过去分词短语，修饰 bias，意思是与资助来源有关的偏差。"
+        }
+      ]
+    },
+    "real-s1": {
+      "translation": "如今，大多数科学研究由政府拨款、开展研发的企业以及非营利基金会提供资金。",
+      "grammar": [
+        {
+          "label": "主干与被动",
+          "body": "主语是大多数科学研究；is funded 是一般现在时的被动语态，表示“得到资助”。"
+        },
+        {
+          "label": "三个并列来源",
+          "body": "by 后并列三类资助方：政府拨款、企业、基金会。企业后面的现在分词短语说明这些企业正在开展研发。"
+        }
+      ]
+    },
+    "real-s2": {
+      "translation": "作为社会整体，我们受益于这些科学研究，也为它们承担了一部分费用。",
+      "grammar": [
+        {
+          "label": "句子主干",
+          "body": "we 后有两个由 but 连接的动作：获得益处，以及帮助承担费用。but 提醒读者注意受益之外的另一面。"
+        },
+        {
+          "label": "指代与搭配",
+          "body": "it 指前面的科学研究；pay for 表示为某物付费，help 后可接省略 to 的动词原形。"
+        }
+      ]
+    },
+    "real-s3": {
+      "translation": "你通过缴税、购买产品和服务，以及捐款，间接支持着科学研究。",
+      "grammar": [
+        {
+          "label": "主谓宾",
+          "body": "你是主语，support 是谓语，science 是宾语；indirectly 修饰支持这个动作，表示间接地。"
+        },
+        {
+          "label": "介词与并列",
+          "body": "through 表示通过某种途径，后面列出三类支出。每类名词后都有省略关系代词的定语从句，分别说明你缴纳的税、购买的商品服务和作出的捐款。"
+        }
+      ]
+    },
+    "real-s4": {
+      "translation": "科研经费的来源随时代发生了变化。",
+      "grammar": [
+        {
+          "label": "时态",
+          "body": "has changed 是现在完成时，表示此前发生的变化与当前情况有关。"
+        },
+        {
+          "label": "主语与介词",
+          "body": "Funding 是主语，for science 说明用途；with the times 表示随着时代变化。"
+        }
+      ]
+    },
+    "real-s5": {
+      "translation": "从历史上看，科学研究主要依靠私人资助、教会赞助，或研究者自行出资。",
+      "grammar": [
+        {
+          "label": "时态和语态",
+          "body": "has been supported 是现在完成时的被动语态，表示迄今受到过的支持；largely 修饰支持的程度。"
+        },
+        {
+          "label": "途径",
+          "body": "through 后列出资助方式。最后一项以 paying 的动名词形式表达“自己出钱研究”这一做法。"
+        }
+      ]
+    },
+    "real-s6": {
+      "translation": "如今，研究者往往同时获得来自不同政府机构、研究机构和基金会的资助。",
+      "grammar": [
+        {
+          "label": "核心结构",
+          "body": "be likely to do 表示很可能做某事；后面的不定式采用被动形式，表示研究者很可能受到资助。"
+        },
+        {
+          "label": "层层修饰",
+          "body": "by 后说明资助来源；a mix 表示多种来源的组合，from 后列出拨款来自哪些机构。"
+        }
+      ]
+    },
+    "real-s7": {
+      "translation": "另一些研究由私营企业资助。",
+      "grammar": [
+        {
+          "label": "一般现在时被动",
+          "body": "research 是不可数名词，用 is；funded 表示被资助，by 后说明资助者。"
+        },
+        {
+          "label": "范围",
+          "body": "Other 表示其他的、另一些，与前面提到的资助方式形成补充。"
+        }
+      ]
+    },
+    "real-s8": {
+      "translation": "这种企业赞助在某些领域十分普遍。",
+      "grammar": [
+        {
+          "label": "主系表",
+          "body": "企业赞助是主语，is 是系动词，widespread 是形容词表语，表示普遍存在。"
+        },
+        {
+          "label": "指代和范围",
+          "body": "Such 回指前面提到的私营企业资助；末尾的介词短语限定为某些领域。"
+        }
+      ]
+    },
+    "real-s9": {
+      "translation": "美国医学领域近四分之三的临床试验由私营企业支付费用。",
+      "grammar": [
+        {
+          "label": "数量主语",
+          "body": "主语中心是复数的临床试验，因此用 are；百分比说明这一群体中的占比。"
+        },
+        {
+          "label": "被动搭配",
+          "body": "pay for 是固定搭配，变成被动语态时保留 for，意思是费用由企业承担。"
+        }
+      ]
+    },
+    "real-s10": {
+      "translation": "当然，如今仍有一些研究者自掏腰包开展小规模研究。",
+      "grammar": [
+        {
+          "label": "主谓宾",
+          "body": "研究者是主语；fund 在这里用作动词“资助”，小规模研究是宾语。"
+        },
+        {
+          "label": "状语",
+          "body": "today 表示时间，still 表示仍然；末尾的介词短语表示从自己的口袋出钱，也就是自掏腰包。"
+        }
+      ]
+    },
+    "real-s11": {
+      "translation": "我们大多数人无力把核研究当作个人爱好来做，但观鸟者、岩石收集者等人可以用有限的预算开展真正的研究。",
+      "grammar": [
+        {
+          "label": "对比结构",
+          "body": "but 连接两个完整分句，对比昂贵的核研究与个人可开展的研究。"
+        },
+        {
+          "label": "固定句型",
+          "body": "cannot afford to do 表示负担不起做某事；后面的 as 说明把核研究当作私人爱好。"
+        },
+        {
+          "label": "方式",
+          "body": "on a limited budget 表示在有限预算下，不能理解成完全不需要经费。"
+        }
+      ]
+    },
+    "real-s12": {
+      "translation": "在理想世界里，钱不会成为问题，所有科学研究都会完全客观。",
+      "grammar": [
+        {
+          "label": "假设语气",
+          "body": "这是对理想情境的设想；would 在此表达假设下的情况，不能简单当作过去将来时。"
+        },
+        {
+          "label": "两个分句",
+          "body": "破折号后补充说明理想情境下研究会是什么样；matter 是动词“重要、产生影响”，objective 是“客观的”。"
+        }
+      ]
+    },
+    "real-s13": {
+      "translation": "但在现实世界中，经费来源可能带来偏差。",
+      "grammar": [
+        {
+          "label": "主谓宾",
+          "body": "funding 是主语；may 后接动词原形 introduce；biases 是宾语，表示偏见或研究偏差。"
+        },
+        {
+          "label": "逻辑",
+          "body": "But 将现实与上一句的理想状态对照；may 表示可能性，没有断言所有资助都会造成偏差。"
+        }
+      ]
+    },
+    "real-s14": {
+      "translation": "由制药行业资助的药物研究，比政府拨款或慈善组织资助的研究，更可能最终得出有利于所研究药物的结果。",
+      "grammar": [
+        {
+          "label": "长主语",
+          "body": "主语中心是药物研究，后面的过去分词短语说明它受到制药行业资助；研究是被资助者。"
+        },
+        {
+          "label": "比较结构",
+          "body": "核心是 more likely…than…，比较两类研究得出某种结果的可能性。than 后的 studies 指另一类研究。"
+        },
+        {
+          "label": "动词形式",
+          "body": "be likely to 后接原形；end up 后接动名词，表示最终出现的结果。favor 在这里表示结果偏向、有利于某种药物。"
+        },
+        {
+          "label": "后置修饰",
+          "body": "药物后面的介词短语说明它是正在被考察的对象；比较项后还有过去分词短语，说明其资金来源。"
+        }
+      ]
+    },
+    "real-s15": {
+      "translation": "同样，由食品行业资助的营养研究，比独立资助的研究，更可能最终得出有利于所研究食品的结果。",
+      "grammar": [
+        {
+          "label": "沿用比较框架",
+          "body": "与上一句并列举例：比较行业资助的研究与独立资助的研究，核心仍是更可能出现某种结果。"
+        },
+        {
+          "label": "修饰关系",
+          "body": "主语后面的过去分词短语交代食品行业资助；independently 修饰 funded，表示独立资助，而不是把研究者称为独立的人。"
+        }
+      ]
+    }
+  }
+}

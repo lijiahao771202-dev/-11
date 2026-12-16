@@ -1,0 +1,708 @@
+{
+  "categories": {
+    "词性辨析": {
+      "attempts": 8,
+      "correct": 4,
+      "misses": 4,
+      "streak": 1,
+      "hints": 0,
+      "last_at": "2026-11-25 22:32",
+      "next_review": "2026-11-26",
+      "status": "复习中"
+    },
+    "语篇信号词": {
+      "attempts": 1,
+      "correct": 1,
+      "misses": 0,
+      "streak": 1,
+      "hints": 0,
+      "last_at": "2026-11-25 22:23",
+      "next_review": "2026-11-26",
+      "status": "复习中"
+    },
+    "借逻辑词定位细节": {
+      "attempts": 2,
+      "correct": 2,
+      "misses": 0,
+      "streak": 2,
+      "hints": 0,
+      "last_at": "2026-11-25 22:31",
+      "next_review": "2026-11-28",
+      "status": "复习中"
+    },
+    "借逻辑词抓结论": {
+      "attempts": 1,
+      "correct": 1,
+      "misses": 0,
+      "streak": 1,
+      "hints": 1,
+      "last_at": "2026-11-25 22:25",
+      "next_review": "2026-11-26",
+      "status": "复习中"
+    },
+    "利弊让步转折 vs 因果 (Despite vs Because of)": {
+      "attempts": 1,
+      "correct": 1,
+      "misses": 0,
+      "streak": 1,
+      "hints": 0,
+      "last_at": "2026-11-25 22:28",
+      "next_review": "2026-11-26",
+      "status": "复习中"
+    },
+    "阅读长句拆解：find it + adj. + to do": {
+      "attempts": 1,
+      "correct": 1,
+      "misses": 0,
+      "streak": 1,
+      "hints": 0,
+      "last_at": "2026-11-25 22:29",
+      "next_review": "2026-11-26",
+      "status": "复习中"
+    },
+    "双连词避坑": {
+      "attempts": 1,
+      "correct": 1,
+      "misses": 0,
+      "streak": 1,
+      "hints": 0,
+      "last_at": "2026-11-25 22:33",
+      "next_review": "2026-11-26",
+      "status": "复习中"
+    },
+    "标点排雷": {
+      "attempts": 1,
+      "correct": 1,
+      "misses": 0,
+      "streak": 1,
+      "hints": 0,
+      "last_at": "2026-11-25 22:33",
+      "next_review": "2026-11-26",
+      "status": "复习中"
+    },
+    "综合排雷": {
+      "attempts": 2,
+      "correct": 1,
+      "misses": 1,
+      "streak": 0,
+      "hints": 0,
+      "last_at": "2026-11-25 22:54",
+      "next_review": "2026-11-26",
+      "status": "待巩固"
+    },
+    "马甲词词性混淆 (Even though vs In spite of)": {
+      "attempts": 7,
+      "correct": 2,
+      "misses": 5,
+      "streak": 1,
+      "hints": 1,
+      "last_at": "2026-11-25 22:53",
+      "next_review": "2026-11-26",
+      "status": "复习中"
+    },
+    "形近词混淆 (though/thought/through/thorough)": {
+      "attempts": 6,
+      "correct": 6,
+      "misses": 0,
+      "streak": 6,
+      "hints": 0,
+      "last_at": "2026-11-25 22:46",
+      "next_review": "2026-12-09",
+      "status": "已拿下"
+    },
+    "拼写 · 逻辑关系词": {
+      "attempts": 27,
+      "correct": 20,
+      "misses": 7,
+      "streak": 0,
+      "hints": 0,
+      "last_at": "2026-11-25 22:58",
+      "next_review": "2026-11-26",
+      "status": "待巩固"
+    },
+    "拼写 · 多词逻辑短语": {
+      "attempts": 20,
+      "correct": 13,
+      "misses": 7,
+      "streak": 6,
+      "hints": 0,
+      "last_at": "2026-11-25 23:07",
+      "next_review": "2026-12-09",
+      "status": "已拿下"
+    },
+    "四级阅读 · 细节理解": {
+      "attempts": 1,
+      "correct": 1,
+      "misses": 0,
+      "streak": 1,
+      "hints": 0,
+      "last_at": "2026-12-03 09:34",
+      "next_review": "2026-12-04",
+      "status": "复习中"
+    },
+    "四级阅读 · 实验对比": {
+      "attempts": 1,
+      "correct": 1,
+      "misses": 0,
+      "streak": 1,
+      "hints": 0,
+      "last_at": "2026-12-03 09:36",
+      "next_review": "2026-12-04",
+      "status": "复习中"
+    },
+    "四级阅读 · 句意推断": {
+      "attempts": 2,
+      "correct": 2,
+      "misses": 0,
+      "streak": 2,
+      "hints": 0,
+      "last_at": "2026-12-03 14:23",
+      "next_review": "2026-12-06",
+      "status": "复习中"
+    },
+    "四级阅读 · 正面观点": {
+      "attempts": 1,
+      "correct": 1,
+      "misses": 0,
+      "streak": 1,
+      "hints": 0,
+      "last_at": "2026-12-03 09:40",
+      "next_review": "2026-12-04",
+      "status": "复习中"
+    },
+    "四级阅读 · 主旨建议": {
+      "attempts": 2,
+      "correct": 2,
+      "misses": 0,
+      "streak": 2,
+      "hints": 0,
+      "last_at": "2026-12-03 10:12",
+      "next_review": "2026-12-06",
+      "status": "复习中"
+    },
+    "四级阅读 · 因果细节": {
+      "attempts": 2,
+      "correct": 2,
+      "misses": 0,
+      "streak": 2,
+      "hints": 0,
+      "last_at": "2026-12-03 14:21",
+      "next_review": "2026-12-06",
+      "status": "复习中"
+    },
+    "四级阅读 · 句意/词义推断": {
+      "attempts": 1,
+      "correct": 1,
+      "misses": 0,
+      "streak": 1,
+      "hints": 0,
+      "last_at": "2026-12-03 10:07",
+      "next_review": "2026-12-04",
+      "status": "复习中"
+    },
+    "四级阅读 · 对比分析": {
+      "attempts": 1,
+      "correct": 1,
+      "misses": 0,
+      "streak": 1,
+      "hints": 0,
+      "last_at": "2026-12-03 10:09",
+      "next_review": "2026-12-04",
+      "status": "复习中"
+    },
+    "四级阅读 · 词汇辨析": {
+      "attempts": 1,
+      "correct": 1,
+      "misses": 0,
+      "streak": 1,
+      "hints": 0,
+      "last_at": "2026-12-03 10:12",
+      "next_review": "2026-12-04",
+      "status": "复习中"
+    },
+    "四级阅读 · 细节推断": {
+      "attempts": 1,
+      "correct": 1,
+      "misses": 0,
+      "streak": 1,
+      "hints": 1,
+      "last_at": "2026-12-03 13:40",
+      "next_review": "2026-12-04",
+      "status": "复习中"
+    },
+    "四级阅读 · 语篇信号词": {
+      "attempts": 1,
+      "correct": 0,
+      "misses": 1,
+      "streak": 0,
+      "hints": 1,
+      "last_at": "2026-12-03 13:45",
+      "next_review": "2026-12-04",
+      "status": "待巩固"
+    },
+    "四级阅读 · 长句释义": {
+      "attempts": 1,
+      "correct": 1,
+      "misses": 0,
+      "streak": 1,
+      "hints": 0,
+      "last_at": "2026-12-03 14:21",
+      "next_review": "2026-12-04",
+      "status": "复习中"
+    },
+    "四级真题阅读 · 2024年6月 · 意志力与习惯": {
+      "attempts": 5,
+      "correct": 2,
+      "misses": 3,
+      "streak": 2,
+      "hints": 3,
+      "last_at": "2026-12-03 15:20",
+      "next_review": "2026-12-06",
+      "status": "复习中"
+    },
+    "四级真题阅读 · 2024年6月 · 科研经费": {
+      "attempts": 5,
+      "correct": 3,
+      "misses": 2,
+      "streak": 0,
+      "hints": 0,
+      "last_at": "2026-12-03 15:59",
+      "next_review": "2026-12-04",
+      "status": "待巩固"
+    },
+    "四级真题阅读 · 2024年6月第3套 · 时尚规则与社会地位": {
+      "attempts": 5,
+      "correct": 3,
+      "misses": 2,
+      "streak": 2,
+      "hints": 0,
+      "last_at": "2026-12-03 22:00",
+      "next_review": "2026-12-06",
+      "status": "复习中"
+    },
+    "四级真题阅读 · 2024年6月第3套 · 职场说服与沟通": {
+      "attempts": 5,
+      "correct": 1,
+      "misses": 4,
+      "streak": 0,
+      "hints": 0,
+      "last_at": "2026-12-04 16:01",
+      "next_review": "2026-12-05",
+      "status": "待巩固"
+    },
+    "四级真题阅读 · 2024年6月第1套 · 自我价值": {
+      "attempts": 5,
+      "correct": 2,
+      "misses": 3,
+      "streak": 0,
+      "hints": 0,
+      "last_at": "2026-12-04 17:41",
+      "next_review": "2026-12-05",
+      "status": "待巩固"
+    },
+    "四级真题阅读 · 2024年12月第1套 · 人与自然的联系": {
+      "attempts": 5,
+      "correct": 3,
+      "misses": 2,
+      "streak": 0,
+      "hints": 0,
+      "last_at": "2026-12-04 23:00",
+      "next_review": "2026-12-05",
+      "status": "待巩固"
+    },
+    "四级真题阅读 · 2024年12月第1套 · 美国工程领域的女性": {
+      "attempts": 5,
+      "correct": 3,
+      "misses": 2,
+      "streak": 2,
+      "hints": 0,
+      "last_at": "2026-12-04 23:49",
+      "next_review": "2026-12-07",
+      "status": "复习中"
+    },
+    "四级真题阅读 · 2023年12月第2套 · 竞争与决策": {
+      "attempts": 5,
+      "correct": 1,
+      "misses": 4,
+      "streak": 0,
+      "hints": 0,
+      "last_at": "2026-12-05 00:34",
+      "next_review": "2026-12-06",
+      "status": "待巩固"
+    },
+    "四级真题阅读 · 2024年12月第2套 · 大学生理财教育": {
+      "attempts": 5,
+      "correct": 2,
+      "misses": 3,
+      "streak": 0,
+      "hints": 0,
+      "last_at": "2026-12-05 15:21",
+      "next_review": "2026-12-06",
+      "status": "待巩固"
+    },
+    "四级真题阅读 · 2024年12月第2套 · 巧克力与全球变暖": {
+      "attempts": 5,
+      "correct": 4,
+      "misses": 1,
+      "streak": 1,
+      "hints": 1,
+      "last_at": "2026-12-05 16:15",
+      "next_review": "2026-12-06",
+      "status": "复习中"
+    },
+    "四级真题阅读 · 2023年12月第1套 · 忙碌文化": {
+      "attempts": 5,
+      "correct": 2,
+      "misses": 3,
+      "streak": 0,
+      "hints": 0,
+      "last_at": "2026-12-06 14:56",
+      "next_review": "2026-12-07",
+      "status": "待巩固"
+    },
+    "四级真题阅读 · 2023年12月第1套 · 性别与机票价格": {
+      "attempts": 6,
+      "correct": 4,
+      "misses": 2,
+      "streak": 2,
+      "hints": 0,
+      "last_at": "2026-12-06 16:30",
+      "next_review": "2026-12-09",
+      "status": "复习中"
+    },
+    "British Council A2 听力 · Changing a meeting time": {
+      "attempts": 9,
+      "correct": 4,
+      "misses": 5,
+      "streak": 0,
+      "hints": 0,
+      "last_at": "2026-12-07 22:58",
+      "next_review": "2026-12-08",
+      "status": "待巩固"
+    },
+    "细节理解": {
+      "attempts": 4,
+      "correct": 3,
+      "misses": 1,
+      "streak": 1,
+      "hints": 0,
+      "last_at": "2026-12-07 16:27",
+      "next_review": "2026-12-08",
+      "status": "复习中"
+    },
+    "指代与推断": {
+      "attempts": 1,
+      "correct": 1,
+      "misses": 0,
+      "streak": 1,
+      "hints": 0,
+      "last_at": "2026-12-07 15:55",
+      "next_review": "2026-12-08",
+      "status": "复习中"
+    },
+    "作者观点": {
+      "attempts": 1,
+      "correct": 1,
+      "misses": 0,
+      "streak": 1,
+      "hints": 0,
+      "last_at": "2026-12-07 16:05",
+      "next_review": "2026-12-08",
+      "status": "复习中"
+    },
+    "因果细节": {
+      "attempts": 1,
+      "correct": 1,
+      "misses": 0,
+      "streak": 1,
+      "hints": 0,
+      "last_at": "2026-12-07 16:32",
+      "next_review": "2026-12-08",
+      "status": "复习中"
+    },
+    "词义与主旨": {
+      "attempts": 1,
+      "correct": 1,
+      "misses": 0,
+      "streak": 1,
+      "hints": 0,
+      "last_at": "2026-12-07 16:35",
+      "next_review": "2026-12-08",
+      "status": "复习中"
+    },
+    "观点推断": {
+      "attempts": 1,
+      "correct": 1,
+      "misses": 0,
+      "streak": 1,
+      "hints": 0,
+      "last_at": "2026-12-07 16:37",
+      "next_review": "2026-12-08",
+      "status": "复习中"
+    },
+    "作者主张": {
+      "attempts": 1,
+      "correct": 1,
+      "misses": 0,
+      "streak": 1,
+      "hints": 0,
+      "last_at": "2026-12-07 16:38",
+      "next_review": "2026-12-08",
+      "status": "复习中"
+    },
+    "四级真题阅读 · 多任务处理": {
+      "attempts": 6,
+      "correct": 3,
+      "misses": 3,
+      "streak": 0,
+      "hints": 0,
+      "last_at": "2026-12-07 17:11",
+      "next_review": "2026-12-08",
+      "status": "待巩固"
+    },
+    "四级真题阅读 · 2024年12月第3套": {
+      "attempts": 10,
+      "correct": 7,
+      "misses": 3,
+      "streak": 0,
+      "hints": 0,
+      "last_at": "2026-12-07 22:58",
+      "next_review": "2026-12-08",
+      "status": "待巩固"
+    },
+    "阅读主旨": {
+      "attempts": 1,
+      "correct": 1,
+      "misses": 0,
+      "streak": 1,
+      "hints": 0,
+      "last_at": "2026-12-08 00:28",
+      "next_review": "2026-12-09",
+      "status": "复习中"
+    }
+  },
+  "recent_misses": [
+    {
+      "ts": "2026-12-07 22:58",
+      "cat": "British Council A2 听力 · Changing a meeting time",
+      "prompt": "Telling the other people",
+      "chosen": "a. Lucy will tell the others about the time change.",
+      "answer": "c. Anna will tell the others about the time change.",
+      "rule": "",
+      "hintsUsed": 0
+    },
+    {
+      "ts": "2026-12-07 22:58",
+      "cat": "British Council A2 听力 · Changing a meeting time",
+      "prompt": "Lucy’s presentation",
+      "chosen": "c. Lucy isn’t ready to give her presentation.",
+      "answer": "b. Lucy is looking forward to her presentation.",
+      "rule": "",
+      "hintsUsed": 0
+    },
+    {
+      "ts": "2026-12-07 22:58",
+      "cat": "四级真题阅读 · 2024年12月第3套",
+      "prompt": "What should people take into consideration in deciding on the most preferable protein inta",
+      "chosen": "C) How much protein they consume and what their body weight is.",
+      "answer": "B) How old they are and what activities they do.",
+      "rule": "",
+      "hintsUsed": 0
+    },
+    {
+      "ts": "2026-12-07 20:22",
+      "cat": "四级真题阅读 · 2024年12月第3套",
+      "prompt": "What does the author imply people in developed countries should do to keep healthy?",
+      "chosen": "C) Consume enough protein daily.",
+      "answer": "A) Enjoy natural food.",
+      "rule": "",
+      "hintsUsed": 0
+    },
+    {
+      "ts": "2026-12-07 20:13",
+      "cat": "四级真题阅读 · 2024年12月第3套",
+      "prompt": "What do we learn about publicity over protein in America?",
+      "chosen": "C) It has raised a lot of health concerns among the public.",
+      "answer": "A) It has helped to create the myth of protein deficiency.",
+      "rule": "",
+      "hintsUsed": 0
+    },
+    {
+      "ts": "2026-12-07 17:11",
+      "cat": "四级真题阅读 · 多任务处理",
+      "prompt": "What does the author imply we should do if we have to focus on some task and do it well?",
+      "chosen": "A) Work in a flexible way.",
+      "answer": "C) Avoid multitasking.",
+      "rule": "",
+      "hintsUsed": 0
+    },
+    {
+      "ts": "2026-12-07 17:08",
+      "cat": "四级真题阅读 · 多任务处理",
+      "prompt": "How does the business world view multitasking?",
+      "chosen": "B) It is an adaptable capability required of all workers.",
+      "answer": "D) It is a desirable ability that can be developed.",
+      "rule": "",
+      "hintsUsed": 0
+    },
+    {
+      "ts": "2026-12-07 16:59",
+      "cat": "四级真题阅读 · 多任务处理",
+      "prompt": "What does a “multitasker” originally refer to?",
+      "chosen": "C) A sophisticated technology doing several tasks effectively at once.",
+      "answer": "A) An operating system capable of doing several tasks at once.",
+      "rule": "",
+      "hintsUsed": 0
+    },
+    {
+      "ts": "2026-12-07 16:01",
+      "cat": "细节理解",
+      "prompt": "How do the most ambitious entrepreneurs regard failure in their endeavor?",
+      "chosen": "D) It will result in a slow recovery.",
+      "answer": "C) It means the end of their career.",
+      "rule": "",
+      "hintsUsed": 0
+    },
+    {
+      "ts": "2026-12-06 17:44",
+      "cat": "British Council A2 听力 · Changing a meeting time",
+      "prompt": "The agenda",
+      "chosen": "b. Anna is sending the agenda now.",
+      "answer": "a. Anna has already sent the agenda.",
+      "rule": "",
+      "hintsUsed": 0
+    },
+    {
+      "ts": "2026-12-06 17:43",
+      "cat": "British Council A2 听力 · Changing a meeting time",
+      "prompt": "Moving the meeting",
+      "chosen": "c. Lucy wants to postpone the meeting.",
+      "answer": "b. Lucy wants to bring the meeting forward.",
+      "rule": "",
+      "hintsUsed": 0
+    },
+    {
+      "ts": "2026-12-06 17:43",
+      "cat": "British Council A2 听力 · Changing a meeting time",
+      "prompt": "Moving the meeting",
+      "chosen": "c. Lucy wants to postpone the meeting.",
+      "answer": "b. Lucy wants to bring the meeting forward.",
+      "rule": "",
+      "hintsUsed": 0
+    },
+    {
+      "ts": "2026-12-06 16:24",
+      "cat": "四级真题阅读 · 2023年12月第1套 · 性别与机票价格",
+      "prompt": "What happened when the negative reciprocity variable was taken into account?",
+      "chosen": "D) The gender gap tended to narrow to a significant degree.",
+      "answer": "C) The gender difference in airfare expenses no longer existed.",
+      "rule": "",
+      "hintsUsed": 0
+    },
+    {
+      "ts": "2026-12-06 16:20",
+      "cat": "四级真题阅读 · 2023年12月第1套 · 性别与机票价格",
+      "prompt": "What did the researchers want to determine by testing a variety of possible explanations?",
+      "chosen": "A) What made male frequent travelers book air tickets late.",
+      "answer": "D) What accounted for the gender gap in airfares.",
+      "rule": "",
+      "hintsUsed": 0
+    },
+    {
+      "ts": "2026-12-06 14:56",
+      "cat": "四级真题阅读 · 2023年12月第1套 · 忙碌文化",
+      "prompt": "Why did the author and his colleagues launch the Out of Office Email Generator?",
+      "chosen": "A) To enable busy employees to spend less time checking emails.",
+      "answer": "B) To ensure employees as well as employers truly have time off.",
+      "rule": "",
+      "hintsUsed": 0
+    }
+  ],
+  "total_answered": 190,
+  "total_correct": 122,
+  "recent_notes": [
+    {
+      "ts": "2026-12-03 13:49",
+      "passage": "The Library That Lends More Than Books",
+      "kind": "question",
+      "color": "疑问",
+      "quote": "grew out of",
+      "question": "什么意思"
+    },
+    {
+      "id": "ask-1796263846162-pupa",
+      "ts": "2026-12-03 10:10",
+      "passage": "Why Micro-Breaks Beat Marathon Studying",
+      "kind": "question",
+      "color": "疑问",
+      "quote": "In terms of",
+      "question": "什么意思"
+    },
+    {
+      "id": "hl-1796263523825-diah",
+      "ts": "2026-12-03 10:05",
+      "passage": "Why Micro-Breaks Beat Marathon Studying",
+      "kind": "highlight",
+      "color": "重点",
+      "quote": "mental exhaustion.",
+      "question": ""
+    },
+    {
+      "id": "ask-1796263139253-ifa7",
+      "ts": "2026-12-03 09:58",
+      "passage": "AI Study Assistants: Tutor or Shortcut?",
+      "kind": "question",
+      "color": "疑问",
+      "quote": "In terms of long-term",
+      "question": "什么意思"
+    },
+    {
+      "ts": "2026-12-03 09:58",
+      "passage": "CET-4 阅读 · AI Study Assistants",
+      "kind": "question",
+      "color": "疑问",
+      "quote": "n terms of long-term",
+      "question": "这里的逻辑关系词/表达为什么这么用？"
+    },
+    {
+      "ts": "2026-12-03 09:54",
+      "passage": "CET-4 阅读 · AI Study Assistants",
+      "kind": "question",
+      "color": "疑问",
+      "quote": "great deal of time, educators are increasingly concerned about wheth",
+      "question": "这里的逻辑关系词/表达为什么这么用？"
+    },
+    {
+      "ts": "2026-12-03 09:53",
+      "passage": "CET-4 阅读 · AI Study Assistants",
+      "kind": "question",
+      "color": "疑问",
+      "quote": "n terms of long-term",
+      "question": "什么意思"
+    },
+    {
+      "ts": "2026-12-03 09:45",
+      "passage": "CET-4 阅读 · AI Study Assistants",
+      "kind": "question",
+      "color": "疑问",
+      "quote": "In terms of long-term",
+      "question": "什么呢意思"
+    },
+    {
+      "ts": "2026-12-03 09:44",
+      "passage": "CET-4 阅读 · AI Study Assistants",
+      "kind": "question",
+      "color": "疑问",
+      "quote": "n terms of long-term academic growth, t",
+      "question": "什么意思？"
+    },
+    {
+      "ts": "2026-12-03 09:43",
+      "passage": "CET-4 阅读 · AI Study Assistants",
+      "kind": "highlight",
+      "color": "重点",
+      "quote": "or university students today, artificial intelligence has quickly become an everyda",
+      "question": ""
+    }
+  ]
+}

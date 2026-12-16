@@ -1,0 +1,1630 @@
+{
+  "id": "knowledge-ai-003",
+  "title": "Can AI Answer Accurately from a Campus Notice? Grounding, RAG, and Where It Fails",
+  "level": "人工智能 · 第 03 课",
+  "subtitle": "日常 AI 与问题定义 · 依据原文回答、检索增强（RAG）与引用失效",
+  "knowledgeCourse": "ai",
+  "exam": {
+    "type": "other"
+  },
+  "authorship": {
+    "assistant": "Antigravity"
+  },
+  "source": {
+    "kind": "original",
+    "materialLabel": "日常 AI 与问题定义 · 依据原文回答与检索增强（RAG）",
+    "passageLabel": "第 03 课 · AI 能根据一份学校通知答对吗？",
+    "publisher": "参考 Lewis et al. (2020 NeurIPS)、Liu et al. (2024 TACL) 及 Stanford CS336",
+    "library": [
+      {
+        "url": "https://arxiv.org/abs/2005.11401",
+        "label": "Lewis et al. (2020) · Retrieval-Augmented Generation for Knowledge-Intensive NLP Tasks (NeurIPS)"
+      },
+      {
+        "url": "https://arxiv.org/abs/2307.03172",
+        "label": "Liu et al. (2024) · Lost in the Middle: How Language Models Use Long Contexts (TACL)"
+      },
+      {
+        "url": "https://cs336.stanford.edu/",
+        "label": "Stanford CS336 · Language Modeling from Scratch"
+      }
+    ],
+    "setNumberNote": "本课以期末周图书馆通知这一真实校园场景切入，结合 Lewis 等人 (2020) 的检索增强生成（RAG）与 Liu 等人 (2024) 的长上下文“中间遗漏”研究，拆解 AI 在依据文档作答时的 4 道失效关卡与实用核验边界。"
+  },
+  "paragraphs": [
+    {
+      "label": "P1",
+      "sentences": [
+        {
+          "sid": "p1s1",
+          "html": "Every December, a university posts a two-page library notice for final exam week, announcing that the main study hall will stay open twenty-four hours a day."
+        },
+        {
+          "sid": "p1s2",
+          "html": "Buried near the bottom of page two, however, sits a short footnote: the third-floor quiet zone still closes at midnight for electrical repairs, and a follow-up email later moves the exam-week opening back by one day."
+        },
+        {
+          "sid": "p1s3",
+          "html": "If you ask a general AI assistant whether you can study on the third floor at 2 a.m. without showing it the notice, it will often reply with a polite, confident \"yes.\""
+        },
+        {
+          "sid": "p1s4",
+          "html": "That mistake happens because the model is drawing on parametric memory—broad patterns absorbed during pretraining about how college libraries usually behave during finals."
+        },
+        {
+          "sid": "p1s5",
+          "html": "Because those frozen weights cannot know a local schedule posted this morning, the model fills the gap with what sounds typical rather than what is actually true on your campus."
+        }
+      ]
+    },
+    {
+      "label": "P2",
+      "sentences": [
+        {
+          "sid": "p2s1",
+          "html": "Handing the AI the actual notice changes the task from guessing out of memory to grounded reading, where every answer must rest on supplied text."
+        },
+        {
+          "sid": "p2s2",
+          "html": "For short files, you can simply paste the entire notice into your prompt; for hundreds of school policies, engineers rely on Retrieval-Augmented Generation, or RAG."
+        },
+        {
+          "sid": "p2s3",
+          "html": "Introduced by Patrick Lewis and colleagues at NeurIPS in 2020, RAG splits a large document collection into small passages and indexes them for fast search."
+        },
+        {
+          "sid": "p2s4",
+          "html": "When a student asks a question, a retriever first pulls out the few chunks that look most relevant and passes them to the language model alongside the query."
+        },
+        {
+          "sid": "p2s5",
+          "html": "In principle, this two-step design lets the model check fresh, local facts on the spot instead of relying on stale pretraining memory."
+        }
+      ]
+    },
+    {
+      "label": "P3",
+      "sentences": [
+        {
+          "sid": "p3s1",
+          "html": "Yet giving a system access to the notice does not guarantee a right answer, because the first failure often happens before the model even starts writing."
+        },
+        {
+          "sid": "p3s2",
+          "html": "Document splitters usually cut text into fixed-size blocks, which can slice a general rule cleanly away from its exception."
+        },
+        {
+          "sid": "p3s3",
+          "html": "In our library example, the headline promising twenty-four-hour access may land in chunk one while the third-floor midnight footnote ends up stranded in chunk four."
+        },
+        {
+          "sid": "p3s4",
+          "html": "Vocabulary mismatch causes a similar blind spot: if the student searches for \"finals\" while the PDF says \"examination period,\" the retriever may miss the crucial passage altogether, leaving the generator to answer confidently from an incomplete slice."
+        }
+      ]
+    },
+    {
+      "label": "P4",
+      "sentences": [
+        {
+          "sid": "p4s1",
+          "html": "You might assume that pasting the entire notice directly into the prompt solves the problem, since nothing gets cut out."
+        },
+        {
+          "sid": "p4s2",
+          "html": "Longer input windows help, yet researchers have shown that language models do not read every part of a long prompt with equal care."
+        },
+        {
+          "sid": "p4s3",
+          "html": "In a 2024 study published in Transactions of the Association for Computational Linguistics, Nelson Liu and colleagues found a striking \"lost in the middle\" effect."
+        },
+        {
+          "sid": "p4s4",
+          "html": "Models answer far more accurately when the key fact sits near the very beginning or end of the context, while performance drops sharply when the same detail is buried in the middle."
+        },
+        {
+          "sid": "p4s5",
+          "html": "Worse still, when an older notice and a newer revision both sit inside the prompt, the model may latch onto the earlier, more prominent line instead of following the latest update."
+        }
+      ]
+    },
+    {
+      "label": "P5",
+      "sentences": [
+        {
+          "sid": "p5s1",
+          "html": "Even when the exact right paragraph reaches the model in full view, a subtler error can creep in during generation."
+        },
+        {
+          "sid": "p5s2",
+          "html": "Under the hood, a language model predicts plausible next words rather than running a strict legal or logical checklist against the source text."
+        },
+        {
+          "sid": "p5s3",
+          "html": "As a result, it can smoothly blend two separate clauses into one neat sentence that sounds authoritative yet quietly drops a condition like \"except the third floor.\""
+        },
+        {
+          "sid": "p5s4",
+          "html": "Researchers distinguish groundedness from faithfulness for this reason: a reply can point to a real paragraph number and attach a neat citation while still distorting what that paragraph actually says."
+        }
+      ]
+    },
+    {
+      "label": "P6",
+      "sentences": [
+        {
+          "sid": "p6s1",
+          "html": "So can AI answer accurately from a campus notice?"
+        },
+        {
+          "sid": "p6s2",
+          "html": "When the document is short, clean, and free of hidden updates—and when you ask the model to quote the exact supporting lines word for word—it usually does a fast, dependable job."
+        },
+        {
+          "sid": "p6s3",
+          "html": "Once a notice stretches across multiple pages, relies on footnotes, or gets revised by later emails, however, fluency stops being a reliable sign of accuracy."
+        },
+        {
+          "sid": "p6s4",
+          "html": "Treat AI as a rapid locator that points you to the relevant section, but always verify deadlines, exceptions, and financial or academic rules directly against the original text yourself."
+        }
+      ]
+    }
+  ],
+  "questions": [],
+  "sentenceAnalysis": {
+    "p1s1": {
+      "translation": "每年十二月，高校都会在期末考试周发布一份两页长的图书馆通知，宣布主自习室将全天 24 小时开放。",
+      "plainExplain": "说白了，这就是每个大学生都见过的期末日常：学校发了一份图书馆通知，大标题写着主自习室通宵开放。本句先立起一个具体场景，为下文埋下“规则里藏着例外”的伏笔。",
+      "readingSteps": [
+        {
+          "role": "时间状语",
+          "en": "Every December,",
+          "zh": "每年十二月，"
+        },
+        {
+          "role": "主句主干",
+          "en": "a university posts a two-page library notice for final exam week,",
+          "zh": "高校都会发布一份两页长的期末周图书馆通知，"
+        },
+        {
+          "role": "现在分词伴随状语",
+          "en": "announcing that the main study hall will stay open twenty-four hours a day.",
+          "zh": "宣布主自习室将全天 24 小时保持开放。"
+        }
+      ],
+      "vocab": [
+        {
+          "word": "notice",
+          "pos": "n.",
+          "zh": "通知；公告",
+          "note": "在校园与办公语境里指正式张贴或发布的书面通知，而非“注意到”"
+        }
+      ],
+      "phrases": [
+        {
+          "en": "final exam week",
+          "zh": "期末考试周",
+          "note": "校园高频名词短语，下文会用口语简称 finals 与正式词 examination period 做对比"
+        },
+        {
+          "en": "stay open",
+          "zh": "保持开放",
+          "note": "系动词 stay + 形容词 open，表示持续维持某种营业或开放状态"
+        },
+        {
+          "en": "twenty-four hours a day",
+          "zh": "全天 24 小时；全天候",
+          "note": "作时间状语，注意复合数词连字符写法"
+        }
+      ],
+      "grammar": [
+        {
+          "label": "现在分词短语作伴随状语 + that 宾语从句",
+          "tag": "重点复现",
+          "focus": "announcing that the main study hall will stay open twenty-four hours a day",
+          "body": "逗号后的 announcing 与主语 a university 构成主动关系，用来补充说明通知的具体内容；其后由 that 引导宾语从句，说明主自习室的开放安排，避免另起一句显得零碎。"
+        }
+      ]
+    },
+    "p1s2": {
+      "translation": "然而，在第二页底部不起眼的位置，藏着一条简短的脚注：三楼静音区因电路维修仍将于午夜关闭，而且一封后续邮件后来又把期末周的开放时间推迟了一天。",
+      "plainExplain": "说白了，大标题看着挺美，但真正的坑都藏在第二页底下的小字和后补的邮件里：三楼半夜要修电路不开放，而且整件事还改期推迟了一天。这句紧接上句来个反转，给后面的 AI 设下真实考题。",
+      "readingSteps": [
+        {
+          "role": "倒装表语前置与转折副词",
+          "en": "Buried near the bottom of page two, however,",
+          "zh": "然而，藏在第二页底部附近的，"
+        },
+        {
+          "role": "倒装主干",
+          "en": "sits a short footnote:",
+          "zh": "是一条简短的脚注："
+        },
+        {
+          "role": "冒号后第一并列分句",
+          "en": "the third-floor quiet zone still closes at midnight for electrical repairs,",
+          "zh": "三楼静音区因电路维修仍将在午夜关闭，"
+        },
+        {
+          "role": "冒号后第二并列分句",
+          "en": "and a follow-up email later moves the exam-week opening back by one day.",
+          "zh": "而且一封后续邮件后来把期末周开放时间往后推了一天。"
+        }
+      ],
+      "vocab": [
+        {
+          "word": "footnote",
+          "pos": "n.",
+          "zh": "脚注；页底附注",
+          "note": "foot（页面底部）+ note（注释），常用来放容易被忽略的例外条款"
+        },
+        {
+          "word": "buried",
+          "pos": "adj.",
+          "zh": "埋藏在……里的；不起眼的",
+          "note": "过去分词作形容词，形象表达关键信息藏得很深、不容易一眼看到"
+        }
+      ],
+      "phrases": [
+        {
+          "en": "near the bottom of",
+          "zh": "在……底部附近",
+          "note": "空间定位介词短语，明确脚注位于整份文档的边缘位置"
+        },
+        {
+          "en": "follow-up email",
+          "zh": "后续邮件；补充通知邮件",
+          "note": "复合名词，指在原通知发出后用来补充或修改信息的邮件"
+        },
+        {
+          "en": "move ... back by",
+          "zh": "把……向后推迟（某段时间）",
+          "note": "move back 表时间延后，介词 by 引出推迟的具体幅度（one day）"
+        }
+      ],
+      "grammar": [
+        {
+          "label": "过去分词短语前置引起的完全倒装",
+          "tag": "重点复现",
+          "focus": "Buried near the bottom of page two, however, sits a short footnote:",
+          "body": "正常语序是 A short footnote sits buried near the bottom of page two。为了突出“位置隐蔽”并让后面的冒号紧贴 footnote 展开说明，作者把过去分词短语前置并触发主谓完全倒装（sits 在主语前）。"
+        }
+      ]
+    },
+    "p1s3": {
+      "translation": "如果你没有把这份通知给通用 AI 助手看，就直接问它凌晨两点能不能在三楼学习，它往往会礼貌而自信地回答“可以”。",
+      "plainExplain": "说白了，你压根没把通知发给 AI，就直接问“凌晨两点能去三楼自习吗”，AI 不会老实说不知道，反而会一本正经地告诉你“没问题”。这句把前面铺好的场景变成一次具体测试，立刻引出“自信答错”的现象。",
+      "readingSteps": [
+        {
+          "role": "条件状语从句（含宾语从句）",
+          "en": "If you ask a general AI assistant whether you can study on the third floor at 2 a.m.",
+          "zh": "如果你问一个通用 AI 助手，凌晨两点你能不能在三楼学习，"
+        },
+        {
+          "role": "伴随条件介词短语",
+          "en": "without showing it the notice,",
+          "zh": "却没有把这份通知展示给它，"
+        },
+        {
+          "role": "主句主干",
+          "en": "it will often reply with a polite, confident \"yes.\"",
+          "zh": "它往往会给出一个礼貌而自信的“可以”。"
+        }
+      ],
+      "vocab": [
+        {
+          "word": "confident",
+          "pos": "adj.",
+          "zh": "自信的；笃定的",
+          "note": "此处带微妙反差：语气越笃定，用户越容易被错误答案误导"
+        }
+      ],
+      "phrases": [
+        {
+          "en": "without doing",
+          "zh": "在没有做……的情况下",
+          "note": "介词 without 后接动名词 showing，构成关键前提限制，千万别看漏"
+        },
+        {
+          "en": "reply with",
+          "zh": "以……作答；回复说",
+          "note": "动词搭配，后接回答的具体内容或语气特征"
+        }
+      ],
+      "grammar": [
+        {
+          "label": "条件从句嵌套 whether 宾语从句与双宾语结构",
+          "tag": "指代",
+          "focus": "without showing it the notice",
+          "body": "If 引导的条件从句里，ask 后接双宾语：间接宾语是 a general AI assistant，直接宾语是 whether 引导的整条疑问宾语从句；without showing it the notice 中，it 指代前文的 AI assistant，show 同样带双宾语（it 和 the notice）。"
+        }
+      ]
+    },
+    "p1s4": {
+      "translation": "这种错误之所以发生，是因为模型调用的是参数记忆——也就是它在预训练期间吸收的关于大学图书馆在期末周通常如何运作的宽泛规律。",
+      "plainExplain": "说白了，AI 并不是真的查了你们学校的规定，而是翻自己“脑子里的老印象”：过去读过那么多大学资料，期末图书馆一般都通宵开着，于是就照着常识蒙了一个答案。这句点出了裸答出错的底层原因——参数记忆。",
+      "readingSteps": [
+        {
+          "role": "主句主干",
+          "en": "That mistake happens",
+          "zh": "那种错误之所以发生，"
+        },
+        {
+          "role": "原因状语从句",
+          "en": "because the model is drawing on parametric memory",
+          "zh": "是因为模型正在调用参数记忆"
+        },
+        {
+          "role": "破折号同位语解释",
+          "en": "—broad patterns absorbed during pretraining about how college libraries usually behave during finals.",
+          "zh": "——即在预训练期间吸收的、关于大学图书馆在期末通常如何运作的宽泛模式。"
+        }
+      ],
+      "vocab": [
+        {
+          "word": "parametric",
+          "pos": "adj.",
+          "zh": "参数的；存于模型权重参数中的",
+          "note": "AI 核心词：parametric memory 指固化在神经网络参数里的旧知识，区别于外部检索文档"
+        },
+        {
+          "word": "pretraining",
+          "pos": "n.",
+          "zh": "预训练",
+          "note": "模型上线前在海量公开语料上完成的通用训练阶段"
+        }
+      ],
+      "phrases": [
+        {
+          "en": "draw on",
+          "zh": "动用；借助；依赖",
+          "note": "动词短语，此处表示模型从既有记忆库里调取信息，不要误译成“在……上画画”"
+        },
+        {
+          "en": "parametric memory",
+          "zh": "参数记忆",
+          "note": "大模型领域核心术语，指模型靠内部权重记住的通用规律与旧事实"
+        }
+      ],
+      "grammar": [
+        {
+          "label": "破折号同位语 + 过去分词后置定语 + how 宾语从句",
+          "tag": "重点复现",
+          "focus": "broad patterns absorbed during pretraining about how college libraries usually behave during finals",
+          "body": "破折号后的 broad patterns 作 parametric memory 的同位语，用通俗语言解释术语；absorbed during pretraining 为过去分词短语作后置定语修饰 patterns；介词 about 后接 how 引导的从句，进一步限定这些规律的主题。"
+        }
+      ]
+    },
+    "p1s5": {
+      "translation": "由于这些已经定型的权重不可能知道今天早上才贴出的本校安排，模型就会用“听起来像常规情况”的内容来填补空白，而不是你所在校园里的真实规定。",
+      "plainExplain": "说白了，模型训练完后脑子里的参数就冻住了，根本不可能知道你们学校今天早上贴的新通知；它不知道时又爱顺着嘴往下接，结果就拿“一般学校都这样”顶替了“你们学校其实那样”。这句给第一段收尾，说透了为什么不能让 AI 盲猜本地事实。",
+      "readingSteps": [
+        {
+          "role": "原因状语从句",
+          "en": "Because those frozen weights cannot know a local schedule posted this morning,",
+          "zh": "因为那些冻结的权重不可能知道今早才发布的本地日程，"
+        },
+        {
+          "role": "主句主干",
+          "en": "the model fills the gap with what sounds typical",
+          "zh": "模型就用听起来很典型的内容来填补空白，"
+        },
+        {
+          "role": "对比排除结构",
+          "en": "rather than what is actually true on your campus.",
+          "zh": "而不是你们校园里实际为真的情况。"
+        }
+      ],
+      "vocab": [
+        {
+          "word": "weights",
+          "pos": "n.",
+          "zh": "权重；模型参数",
+          "note": "深度学习中指神经网络内部学到的数值参数，frozen weights 形象指训练结束后不再实时变化的记忆"
+        },
+        {
+          "word": "typical",
+          "pos": "adj.",
+          "zh": "典型的；常见的；惯常的",
+          "note": "此处与 actually true 形成鲜明对照：像常规不等于符合当前事实"
+        }
+      ],
+      "phrases": [
+        {
+          "en": "fill the gap",
+          "zh": "填补空白；补齐缺口",
+          "note": "常见隐喻短语，这里指模型在缺少事实依据时自行补全答案"
+        },
+        {
+          "en": "rather than",
+          "zh": "而不是；而非",
+          "note": "连接两个对称的 what 宾语从句，突出“常见猜测”与“校园真相”的对立"
+        }
+      ],
+      "grammar": [
+        {
+          "label": "what 引导的平行名词性从句对比",
+          "tag": "限定词避坑",
+          "focus": "with what sounds typical rather than what is actually true on your campus",
+          "body": "介词 with 后由 rather than 连接两个并列的 what 从句，what 在两个从句中都作主语，意为“……的东西/内容”；前句中的 posted this morning 是过去分词短语作后置定语，修饰 a local schedule。"
+        }
+      ]
+    },
+    "p2s1": {
+      "translation": "把真正的通知交给 AI，就会把任务性质从“凭记忆瞎猜”变成“依据原文的接地阅读”——在这种模式下，每一个回答都必须立足于所提供的文本。",
+      "plainExplain": "说白了，把通知原文递给 AI 之后，游戏规则就彻底变了：不再让它闭卷背书，而是让它开卷照着材料答，每句话都得有原文撑腰。这句承上启下，正式从“裸答失败”转向“有文档依据的回答”。",
+      "readingSteps": [
+        {
+          "role": "动名词短语作主语",
+          "en": "Handing the AI the actual notice",
+          "zh": "把真正的通知交给 AI，"
+        },
+        {
+          "role": "主句谓语与变化结构",
+          "en": "changes the task from guessing out of memory to grounded reading,",
+          "zh": "把这项任务从凭记忆猜测变成了依据原文的阅读，"
+        },
+        {
+          "role": "非限制性定语从句",
+          "en": "where every answer must rest on supplied text.",
+          "zh": "在这种阅读里，每个回答都必须以所提供的文本为依据。"
+        }
+      ],
+      "vocab": [
+        {
+          "word": "grounded",
+          "pos": "adj.",
+          "zh": "有依据的；立足于原文的（接地）",
+          "note": "AI 领域高频词，指回答严格锚定在外部给定资料上，而不是凭空发挥"
+        }
+      ],
+      "phrases": [
+        {
+          "en": "from ... to ...",
+          "zh": "从……转变为……",
+          "note": "清晰标出任务性质的前后切换，两端分别是动名词 guessing 与名词短语 grounded reading"
+        },
+        {
+          "en": "out of memory",
+          "zh": "凭记忆；靠回忆",
+          "note": "此处 out of 表示“出自、凭借”，不要误解为计算机的“内存不足”"
+        },
+        {
+          "en": "rest on",
+          "zh": "基于；建立在……之上",
+          "note": "动词短语，比 depend on 更强调“有扎实依据作为底座”"
+        }
+      ],
+      "grammar": [
+        {
+          "label": "动名词作主语 + 抽象地点 where 定语从句",
+          "tag": "重点复现",
+          "focus": "grounded reading, where every answer must rest on supplied text",
+          "body": "句首 Handing the AI the actual notice 是动名词短语作主语（hand 带双宾语），谓语用单数 changes；逗号后的 where 并非指物理地点，而是回指抽象情境 grounded reading，相当于 in which。"
+        }
+      ]
+    },
+    "p2s2": {
+      "translation": "对于简短的文件，你可以直接把整份通知粘贴进提示词里；而面对成百上千份学校规章时，工程师则会依赖检索增强生成，也就是 RAG。",
+      "plainExplain": "说白了，通知只有一两页时，直接全选复制丢给 AI 就行；可要是整个学校有几百份规章制度，对话框根本塞不下，工程师就得上 RAG 这套“先搜再答”的办法。这句自然引出本课核心技术名词 RAG。",
+      "readingSteps": [
+        {
+          "role": "前半句（短文档做法）",
+          "en": "For short files, you can simply paste the entire notice into your prompt;",
+          "zh": "对于短文件，你可以直接把整份通知粘贴进提示词；"
+        },
+        {
+          "role": "后半句（海量文档做法）",
+          "en": "for hundreds of school policies, engineers rely on Retrieval-Augmented Generation, or RAG.",
+          "zh": "而面对数百份学校政策，工程师依赖检索增强生成，即 RAG。"
+        }
+      ],
+      "vocab": [
+        {
+          "word": "prompt",
+          "pos": "n.",
+          "zh": "提示词；给模型的输入指令",
+          "note": "日常使用 AI 时，你在输入框里发给模型的文字与附带材料统称 prompt"
+        }
+      ],
+      "phrases": [
+        {
+          "en": "paste ... into ...",
+          "zh": "把……粘贴进……",
+          "note": "日常软件操作搭配，直白说明最简单的文档输入方式"
+        },
+        {
+          "en": "rely on",
+          "zh": "依赖；依靠",
+          "note": "高频动词短语，引出工程界处理大规模文档的主流方案"
+        },
+        {
+          "en": "Retrieval-Augmented Generation",
+          "zh": "检索增强生成（RAG）",
+          "note": "AI 核心架构术语：Retrieval（检索）+ Augmented（增强的）+ Generation（生成）"
+        }
+      ],
+      "grammar": [
+        {
+          "label": "分号连接的平行对比结构",
+          "tag": "重点复现",
+          "focus": "For short files, you can simply paste the entire notice into your prompt; for hundreds of school policies,",
+          "body": "分号前后用对称的介词短语 For short files 和 for hundreds of school policies 构成清晰对比，不加连词 but 也能干脆利落地呈现“小文件直接贴、大文件用 RAG”的工程分界。"
+        }
+      ]
+    },
+    "p2s3": {
+      "translation": "RAG 由 Patrick Lewis 及其同事于 2020 年在 NeurIPS 会议上提出，它会把庞大的文档库切分成许多小段落，并建立索引以便快速搜索。",
+      "plainExplain": "说白了，RAG 是 2020 年学术界正式提出的方法，它的第一步就像给一整柜子学校文件做拆页和编目录：先把长文档切成一小块一小块，再编好索引方便秒查。这句给出 RAG 的学术出处与“预处理”步骤。",
+      "readingSteps": [
+        {
+          "role": "过去分词短语作背景状语",
+          "en": "Introduced by Patrick Lewis and colleagues at NeurIPS in 2020,",
+          "zh": "由 Patrick Lewis 及同事于 2020 年在 NeurIPS 提出，"
+        },
+        {
+          "role": "主句主干（动作一）",
+          "en": "RAG splits a large document collection into small passages",
+          "zh": "RAG 把大型文档集合切分成小段落，"
+        },
+        {
+          "role": "并列谓语（动作二）",
+          "en": "and indexes them for fast search.",
+          "zh": "并为它们建立索引以便快速检索。"
+        }
+      ],
+      "vocab": [
+        {
+          "word": "index",
+          "pos": "v.",
+          "zh": "为……编制索引",
+          "note": "熟词转词性：此处作动词而非名词，指把文本块整理成便于快速查找的检索结构"
+        }
+      ],
+      "phrases": [
+        {
+          "en": "split ... into ...",
+          "zh": "把……切分成……",
+          "note": "动词搭配，对应 RAG 流程中的文档分块（chunking）环节"
+        },
+        {
+          "en": "document collection",
+          "zh": "文档集合；资料库",
+          "note": "名词短语，指代学校规章、手册、通知等一整批外部文本"
+        }
+      ],
+      "grammar": [
+        {
+          "label": "过去分词短语前置作状语 + 并列谓语",
+          "tag": "指代",
+          "focus": "Introduced by Patrick Lewis and colleagues at NeurIPS in 2020, RAG splits a large document collection into small passages and indexes them",
+          "body": "句首 Introduced 与主语 RAG 是被动关系（RAG 被提出），用过去分词短语简洁交代论文来源；主语 RAG 带动两个并列动词 splits 和 indexes，句末代词 them 回指前文的 small passages。"
+        }
+      ]
+    },
+    "p2s4": {
+      "translation": "当学生提出问题时，检索器会先挑出看起来最相关的几个文本块，然后把它们和问题一起交给语言模型。",
+      "plainExplain": "说白了，轮到学生真正提问时，RAG 先派一个“找资料助手”去书堆里抽两三张最像答案的纸条，再把纸条和问题一块递给大模型去写回答。这句紧接上句的建索引，走完 RAG 的第二步。",
+      "readingSteps": [
+        {
+          "role": "时间状语从句",
+          "en": "When a student asks a question,",
+          "zh": "当学生提出问题时，"
+        },
+        {
+          "role": "主句谓语一（含定语从句）",
+          "en": "a retriever first pulls out the few chunks that look most relevant",
+          "zh": "检索器会先抽出看起来最相关的几个文本块，"
+        },
+        {
+          "role": "并列谓语二",
+          "en": "and passes them to the language model alongside the query.",
+          "zh": "并将它们与问题一起交给语言模型。"
+        }
+      ],
+      "vocab": [
+        {
+          "word": "retriever",
+          "pos": "n.",
+          "zh": "检索器",
+          "note": "retrieve（取回、检索）+ -er，指负责从知识库中找出相关片段的模块"
+        },
+        {
+          "word": "chunk",
+          "pos": "n.",
+          "zh": "文本块；切块",
+          "note": "RAG 术语，指长文档被切开后的一小段连续文字"
+        },
+        {
+          "word": "query",
+          "pos": "n.",
+          "zh": "查询；用户提问",
+          "note": "信息检索常用词，与前文的 question 形成同义替换"
+        }
+      ],
+      "phrases": [
+        {
+          "en": "pull out",
+          "zh": "抽出；挑出",
+          "note": "形象的动词短语，让抽象的“检索返回”读起来像从文件夹里抽页一样直观"
+        },
+        {
+          "en": "pass ... to ...",
+          "zh": "把……传递给……",
+          "note": "描述数据从检索器流向生成器的交接动作"
+        },
+        {
+          "en": "alongside the query",
+          "zh": "连同用户提问一起",
+          "note": "介词 alongside 表示“与……并排/一同”，说明模型同时拿到原文片段和问题"
+        }
+      ],
+      "grammar": [
+        {
+          "label": "时间从句 + that 定语从句与代词回指",
+          "tag": "指代",
+          "focus": "pulls out the few chunks that look most relevant and passes them",
+          "body": "that look most relevant 为限制性定语从句修饰 the few chunks，其中 look 为系动词接形容词 relevant（注意是“看起来最相关”，暗含检索可能挑错的伏笔）；后面的 them 精准回指这几个被抽出的 chunks。"
+        }
+      ]
+    },
+    "p2s5": {
+      "translation": "从原理上讲，这种两步式设计让模型能够当场核对新鲜的本地事实，而不必依赖过时的预训练记忆。",
+      "plainExplain": "说白了，理想状态下，这种“先查资料再作答”的两步走设计，能让 AI 随时现查今早刚发的新通知，不用再拿几年前训练时的老黄历来糊弄人。注意句首“从原理上讲”五个字，已经悄悄为下一段的转折埋了雷。",
+      "readingSteps": [
+        {
+          "role": "观点限定短语",
+          "en": "In principle,",
+          "zh": "从原理上讲，"
+        },
+        {
+          "role": "主句主干",
+          "en": "this two-step design lets the model check fresh, local facts on the spot",
+          "zh": "这种两步式设计让模型能当场核对新鲜的本地事实，"
+        },
+        {
+          "role": "替代对比状语",
+          "en": "instead of relying on stale pretraining memory.",
+          "zh": "而不必依赖过时的预训练记忆。"
+        }
+      ],
+      "vocab": [
+        {
+          "word": "stale",
+          "pos": "adj.",
+          "zh": "陈旧的；过时的",
+          "note": "原指面包不新鲜、发硬，这里与 fresh 形成极佳对照，形容预训练里的旧知识"
+        }
+      ],
+      "phrases": [
+        {
+          "en": "in principle",
+          "zh": "原则上；从理论上讲",
+          "note": "高频信号短语！英文里一旦出现 in principle，下一段十有八九要转折讲“现实中哪里会翻车”"
+        },
+        {
+          "en": "on the spot",
+          "zh": "当场；实时地",
+          "note": "固定介词短语，强调回答前现场核对，而非提前背死"
+        },
+        {
+          "en": "instead of",
+          "zh": "而不是；取代",
+          "note": "介词短语，后接动名词 relying，构成新旧机制的收束对比"
+        }
+      ],
+      "grammar": [
+        {
+          "label": "限定短语 In principle + 使役动词 let 省略 to 的不定式",
+          "tag": "限定词避坑",
+          "focus": "In principle, this two-step design lets the model check fresh, local facts",
+          "body": "In principle 限定了后文结论只在理想条件下成立；let sb./sth. do sth. 中宾语补足语 check 不带 to；句末 instead of 后必须接动名词 relying，不能直接接动词原形 rely。"
+        }
+      ]
+    },
+    "p3s1": {
+      "translation": "然而，让系统能读到通知并不保证它就能答对，因为第一道故障往往在模型还没开始动笔回答之前就已经发生了。",
+      "plainExplain": "说白了，别以为把通知塞进知识库就万事大吉了——很多时候 AI 答错根本不是写歪了，而是还没轮到它开口，前面找资料的那一步就已经先出岔子了。这句用 Yet 急转，正式切入第一个失效环节。",
+      "readingSteps": [
+        {
+          "role": "转折词与动名词主语",
+          "en": "Yet giving a system access to the notice",
+          "zh": "然而，让系统能够访问这份通知，"
+        },
+        {
+          "role": "主句谓语与宾语",
+          "en": "does not guarantee a right answer,",
+          "zh": "并不保证能得到正确答案，"
+        },
+        {
+          "role": "原因状语从句（嵌套时间从句）",
+          "en": "because the first failure often happens before the model even starts writing.",
+          "zh": "因为第一道故障往往在模型甚至还没开始生成文字之前就发生了。"
+        }
+      ],
+      "vocab": [
+        {
+          "word": "guarantee",
+          "pos": "v.",
+          "zh": "保证；确保",
+          "note": "does not guarantee 是学术论证高频表达，用来打破“有条件就必然成功”的误解"
+        }
+      ],
+      "phrases": [
+        {
+          "en": "give ... access to",
+          "zh": "让……有权访问/读取……",
+          "note": "固定搭配，access 为不可数名词，后接介词 to 表示接触某资源"
+        },
+        {
+          "en": "start writing",
+          "zh": "开始动笔；开始生成回答",
+          "note": "用拟人动词 writing 指代大模型的文本生成阶段，通俗好懂"
+        }
+      ],
+      "grammar": [
+        {
+          "label": "动名词短语作主语 + because 嵌套 before 从句",
+          "tag": "重点复现",
+          "focus": "giving a system access to the notice does not guarantee a right answer",
+          "body": "主语是整段动名词短语 giving a system access to the notice，视作单一事件因此谓语用单数 does not guarantee；because 引导的原因从句内部再套一层 before 时间从句，把出错时间线精准锚定在生成之前。"
+        }
+      ]
+    },
+    "p3s2": {
+      "translation": "文档切分器通常会把文本切成固定大小的块，这可能会把一条通用规则和它的例外条款干脆利落地切开。",
+      "plainExplain": "说白了，切文档的程序大多不管语义，只管“每 500 字来一刀”，结果一刀下去，前半句的主规则留在上一块，后半句的“但是某某除外”掉进了下一块。这句解释了机械分块为什么会拆散逻辑。",
+      "readingSteps": [
+        {
+          "role": "主句主干",
+          "en": "Document splitters usually cut text into fixed-size blocks,",
+          "zh": "文档切分器通常把文本切成固定大小的块，"
+        },
+        {
+          "role": "非限制性定语从句",
+          "en": "which can slice a general rule cleanly away from its exception.",
+          "zh": "这可能会把一条通用规则和它的例外条款彻底切开。"
+        }
+      ],
+      "vocab": [
+        {
+          "word": "slice",
+          "pos": "v.",
+          "zh": "切开；割裂",
+          "note": "比普通的 divide 更有画面感，强调像拿刀硬切一样把完整语境切碎"
+        },
+        {
+          "word": "exception",
+          "pos": "n.",
+          "zh": "例外；除外条款",
+          "note": "规章与通知里最容易踩坑的部分，一旦被切掉，主规则就会被过度套用"
+        }
+      ],
+      "phrases": [
+        {
+          "en": "fixed-size blocks",
+          "zh": "固定大小的文本块",
+          "note": "复合形容词 fixed-size 修饰 blocks，指按固定字数或 token 数硬切出来的片段"
+        },
+        {
+          "en": "slice ... away from ...",
+          "zh": "把……从……中切离",
+          "note": "动词 + 副词 away + 介词 from，突出规则与例外被迫分离的后果"
+        }
+      ],
+      "grammar": [
+        {
+          "label": "非限制性定语从句 which 指代整件事",
+          "tag": "指代",
+          "focus": "which can slice a general rule cleanly away from its exception",
+          "body": "逗号后的 which 并不只指代前面的 blocks，而是指代整个主句“把文本机械切成固定块”这一做法；cleanly 在这里不指“干净卫生”，而是副词“干脆利落地、彻底地”，修饰 slice away。"
+        }
+      ]
+    },
+    "p3s3": {
+      "translation": "在我们这个图书馆例子里，承诺 24 小时开放的大标题可能落在了第 1 块，而三楼午夜关闭的脚注却被孤零零地甩在了第 4 块。",
+      "plainExplain": "说白了，落回咱们的期末通知：第 1 块里写着“全天 24 小时开放”，第 4 块里才写着“三楼半夜修电路关门”，两句话彻底分家了。这句把上句的抽象原理直接套回第一段的例子，画面感拉满。",
+      "readingSteps": [
+        {
+          "role": "举例场景状语",
+          "en": "In our library example,",
+          "zh": "在我们的图书馆例子里，"
+        },
+        {
+          "role": "前半主句（含现在分词定语）",
+          "en": "the headline promising twenty-four-hour access may land in chunk one",
+          "zh": "承诺 24 小时开放的大标题可能落在第 1 块，"
+        },
+        {
+          "role": "while 对比从句",
+          "en": "while the third-floor midnight footnote ends up stranded in chunk four.",
+          "zh": "而三楼午夜关闭的脚注却最终滞留在第 4 块。"
+        }
+      ],
+      "vocab": [
+        {
+          "word": "stranded",
+          "pos": "adj.",
+          "zh": "滞留的；被孤立困住的",
+          "note": "原指人被困在孤岛或机场，这里拟人化形容脚注被孤零零甩在后面、无法被同时召回"
+        }
+      ],
+      "phrases": [
+        {
+          "en": "land in",
+          "zh": "落入；被分到……里",
+          "note": "形象的动词短语，表示某段文字在切分后恰好掉进了某个文本块"
+        },
+        {
+          "en": "end up",
+          "zh": "最终落得；结果变成",
+          "note": "高频动词短语，后接形容词/过去分词 stranded，强调事与愿违的最终状态"
+        }
+      ],
+      "grammar": [
+        {
+          "label": "现在分词后置定语 + while 对比并列",
+          "tag": "重点复现",
+          "focus": "the headline promising twenty-four-hour access may land in chunk one while the third-floor midnight footnote ends up stranded",
+          "body": "promising twenty-four-hour access 为现在分词短语作后置定语，修饰 the headline（相当于 which promises...）；句中 while 表前后鲜明对照（“而”），不要误译成时间“当……时候”。"
+        }
+      ]
+    },
+    "p3s4": {
+      "translation": "用词不匹配也会造成类似的盲区：如果学生搜的是“finals（期末考）”，而 PDF 里写的是“examination period（考试期间）”，检索器就可能完全漏掉关键段落，导致生成器只能对着不完整的片段自信作答。",
+      "plainExplain": "说白了，除了切块切碎，还有一种常见死法叫“对不上暗号”：你口语搜的是“期末考”，学校正式文件里写的是“考试期间”，如果检索只认字面匹配，就会直接错过那一段，大模型拿到的材料缺胳膊少腿，照样能自信胡说。这句补全了检索阶段的第二类典型故障。",
+      "readingSteps": [
+        {
+          "role": "主句主干",
+          "en": "Vocabulary mismatch causes a similar blind spot:",
+          "zh": "词汇不匹配也会造成类似的盲区："
+        },
+        {
+          "role": "冒号后条件从句（含对比）",
+          "en": "if the student searches for \"finals\" while the PDF says \"examination period,\"",
+          "zh": "如果学生搜索的是“finals”，而 PDF 原文写的是“examination period”，"
+        },
+        {
+          "role": "主句结果",
+          "en": "the retriever may miss the crucial passage altogether,",
+          "zh": "检索器就可能彻底漏掉关键段落，"
+        },
+        {
+          "role": "现在分词结果状语",
+          "en": "leaving the generator to answer confidently from an incomplete slice.",
+          "zh": "从而让生成器只能依据不完整的片段自信作答。"
+        }
+      ],
+      "vocab": [
+        {
+          "word": "mismatch",
+          "pos": "n.",
+          "zh": "不匹配；错位",
+          "note": "mis-（错）+ match（匹配），在检索系统里特指用户提问词与文档用词不一致"
+        },
+        {
+          "word": "altogether",
+          "pos": "adv.",
+          "zh": "完全地；彻底地",
+          "note": "置于句末加强 miss 的程度，表示不是漏了一点，而是整段完全没召回"
+        }
+      ],
+      "phrases": [
+        {
+          "en": "blind spot",
+          "zh": "盲区；盲点",
+          "note": "原指驾驶视野死角，此处比喻检索系统看不见的死角"
+        },
+        {
+          "en": "search for",
+          "zh": "搜索；查找",
+          "note": "动词搭配，后接检索的目标关键词"
+        },
+        {
+          "en": "leave sb. to do",
+          "zh": "让某人陷入不得不做……的境地",
+          "note": "此处 leaving 引出前文检索失败导致的必然连锁后果"
+        }
+      ],
+      "grammar": [
+        {
+          "label": "冒号展开 + 现在分词 leaving 作结果状语",
+          "tag": "重点复现",
+          "focus": "leaving the generator to answer confidently from an incomplete slice",
+          "body": "冒号后用具体条件句解释 blind spot；句末逗号后的 leaving... 为现在分词短语作自然结果状语，逻辑主语是前面整件事（检索器漏掉关键段落），构成 leave + 宾语 + to do 结构，清楚交代错误如何从检索传导至生成。"
+        }
+      ]
+    },
+    "p4s1": {
+      "translation": "你可能会以为，把整份通知直接粘贴进提示词就能解决这个问题，因为这样什么都不会被切掉。",
+      "plainExplain": "说白了，读完上一段你肯定会想：既然切块容易切漏，那我不切了，直接把整份文档全贴进去总行了吧？这句先替读者说出最自然的直觉方案，紧接着下面就要打破这个幻想。",
+      "readingSteps": [
+        {
+          "role": "主句主干",
+          "en": "You might assume",
+          "zh": "你可能会以为，"
+        },
+        {
+          "role": "that 宾语从句（动名词作主语）",
+          "en": "that pasting the entire notice directly into the prompt solves the problem,",
+          "zh": "把整份通知直接粘贴进提示词就能解决这个问题，"
+        },
+        {
+          "role": "原因状语从句",
+          "en": "since nothing gets cut out.",
+          "zh": "因为没有任何内容被切掉。"
+        }
+      ],
+      "vocab": [
+        {
+          "word": "assume",
+          "pos": "v.",
+          "zh": "以为；想当然地认为",
+          "note": "You might assume 是英文论证中经典的“先立靶子再反驳”起手式"
+        }
+      ],
+      "phrases": [
+        {
+          "en": "cut out",
+          "zh": "切掉；删去；遗漏",
+          "note": "动词短语，此处用 get + 过去分词构成口语化被动 gets cut out"
+        }
+      ],
+      "grammar": [
+        {
+          "label": "动名词作从句主语 + get 型被动语态",
+          "tag": "重点复现",
+          "focus": "that pasting the entire notice directly into the prompt solves the problem, since nothing gets cut out",
+          "body": "that 宾语从句内部的主语是动名词短语 pasting the entire notice directly into the prompt，因此谓语用单数 solves；since 引导原因从句（表已知理由“既然/因为”），其中 gets cut out 相当于 is cut out。"
+        }
+      ]
+    },
+    "p4s2": {
+      "translation": "更长的输入窗口确实有帮助，但研究者已经证明，语言模型并不会以同等细致程度去阅读长提示词里的每一个部分。",
+      "plainExplain": "说白了，把对话框拉长、全塞进去确实能帮点忙，但科学家测出来发现：AI 读长文档其实也会“偏心”，不是从头到尾每一行都看得一样仔细。这句用 yet 推翻了上一句的直觉假设。",
+      "readingSteps": [
+        {
+          "role": "让步分句",
+          "en": "Longer input windows help,",
+          "zh": "更长的输入窗口确实有帮助，"
+        },
+        {
+          "role": "转折主句",
+          "en": "yet researchers have shown",
+          "zh": "但研究者已经证明，"
+        },
+        {
+          "role": "that 宾语从句",
+          "en": "that language models do not read every part of a long prompt with equal care.",
+          "zh": "语言模型并不会以同等仔细的程度阅读长提示词的每一部分。"
+        }
+      ],
+      "vocab": [
+        {
+          "word": "window",
+          "pos": "n.",
+          "zh": "窗口；上下文容量上限",
+          "note": "input window / context window 是大模型术语，指模型单次能同时处理的文本长度上限"
+        }
+      ],
+      "phrases": [
+        {
+          "en": "input windows",
+          "zh": "输入窗口（上下文窗口）",
+          "note": "AI 常用术语，决定一次能往提示词里塞多少页文档"
+        },
+        {
+          "en": "with equal care",
+          "zh": "以同等细致的程度",
+          "note": "方式状语，和否定词 not 搭配构成部分否定（并非处处都一样仔细）"
+        }
+      ],
+      "grammar": [
+        {
+          "label": "部分否定结构 not ... every",
+          "tag": "限定词避坑",
+          "focus": "do not read every part of a long prompt with equal care",
+          "body": "英文中 not 与 every 连用表示部分否定，意为“并非每一个部分都读得一样仔细”，而不是“每个部分都不仔细读”；这精准对应了后文“头尾看得清、中间容易漏”的实证发现。"
+        }
+      ]
+    },
+    "p4s3": {
+      "translation": "在 2024 年发表于《国际计算语言学学会会刊》的一项研究中，Nelson Liu 及其同事发现了一种引人注目的“中间遗漏”效应。",
+      "plainExplain": "说白了，这不是瞎猜，而是有顶刊论文实锤的：2024 年 Nelson Liu 团队做实验，专门给这个现象起了个很形象的名字，叫“迷失在中间（Lost in the Middle）”。这句给出核心研究来源，支撑上一句的论断。",
+      "readingSteps": [
+        {
+          "role": "研究出处介词短语（含过去分词定语）",
+          "en": "In a 2024 study published in Transactions of the Association for Computational Linguistics,",
+          "zh": "在 2024 年发表于《计算语言学学会会刊》的一项研究中，"
+        },
+        {
+          "role": "主句主干",
+          "en": "Nelson Liu and colleagues found a striking \"lost in the middle\" effect.",
+          "zh": "Nelson Liu 及其同事发现了一种显著的“中间遗漏”效应。"
+        }
+      ],
+      "vocab": [
+        {
+          "word": "striking",
+          "pos": "adj.",
+          "zh": "显著的；引人注目的",
+          "note": "学术报道高频形容词，强调实验结果非常明显、一眼就能看出来"
+        }
+      ],
+      "phrases": [
+        {
+          "en": "published in",
+          "zh": "发表于（某期刊/论文集）",
+          "note": "过去分词短语作后置定语，是引述学术论文出处的最常用结构"
+        },
+        {
+          "en": "lost in the middle",
+          "zh": "中间遗漏；迷失在中间",
+          "note": "长上下文大模型研究的经典术语，指信息埋在长文本中段时模型最容易漏看"
+        }
+      ],
+      "grammar": [
+        {
+          "label": "过去分词短语作后置定语 + 引号短语作前置定语",
+          "tag": "重点复现",
+          "focus": "a 2024 study published in Transactions of the Association for Computational Linguistics",
+          "body": "published in... 修饰 a 2024 study，省去了 which was；主句末的 \"lost in the middle\" 作为整体引号短语充当前置定语，直接修饰名词 effect，这是英文科技写作中压缩概念名称的常见手法。"
+        }
+      ]
+    },
+    "p4s4": {
+      "translation": "当关键事实位于上下文的最开头或最末尾时，模型作答的准确率要高得多；而当同一个细节被埋在中间位置时，其表现便会急剧下滑。",
+      "plainExplain": "说白了，把同一句关键信息放在整段文字的开头或结尾，AI 一眼就能抓准；可一旦把它塞进长文正中间，AI 的准确率就会断崖式下跌，就像人看长合同也爱扫一眼开头结尾、跳过中间一样。这句具体展开了上一句“中间遗漏”的实验规律。",
+      "readingSteps": [
+        {
+          "role": "前半主句（比较级）",
+          "en": "Models answer far more accurately",
+          "zh": "模型回答得准确得多，"
+        },
+        {
+          "role": "前半时间/条件从句",
+          "en": "when the key fact sits near the very beginning or end of the context,",
+          "zh": "当关键事实位于上下文的最开头或最末尾时，"
+        },
+        {
+          "role": "while 对比分句",
+          "en": "while performance drops sharply when the same detail is buried in the middle.",
+          "zh": "而当同一细节被埋在中间时，表现则会急剧下降。"
+        }
+      ],
+      "vocab": [
+        {
+          "word": "context",
+          "pos": "n.",
+          "zh": "上下文；输入文本内容",
+          "note": "在大模型语境下，context 特指当前对话或提示词里喂给模型的全部文本"
+        },
+        {
+          "word": "sharply",
+          "pos": "adv.",
+          "zh": "急剧地；大幅度地",
+          "note": "修饰动词 drops，准确传达实验曲线呈明显 U 形下凹的特征"
+        }
+      ],
+      "phrases": [
+        {
+          "en": "far more accurately",
+          "zh": "准确得多",
+          "note": "副词 far 修饰比较级 more accurately，表示差距非常显著"
+        },
+        {
+          "en": "the very beginning",
+          "zh": "最开头；正开端",
+          "note": "the very + 名词用来强调“正是那个极端位置”，不要把 very 译成“非常”"
+        },
+        {
+          "en": "drop sharply",
+          "zh": "急剧下降",
+          "note": "图表与实验描述高频搭配，形容指标明显滑坡"
+        }
+      ],
+      "grammar": [
+        {
+          "label": "the very 强调限定 + while 对比双 when 从句",
+          "tag": "限定词避坑",
+          "focus": "near the very beginning or end of the context, while performance drops sharply when the same detail is buried in the middle",
+          "body": "the very 在名词前作形容词表示“最……的、恰好……的”；整句用 while 连接两组完全对称的“主句 + when 从句”，同时通过 the same detail 强调“信息内容没变，仅仅位置变了，准确率就掉了”。"
+        }
+      ]
+    },
+    "p4s5": {
+      "translation": "更糟糕的是，当旧通知和新修订稿同时出现在提示词里时，模型可能会死死抓住更早出现、更显眼的那一句，而不是遵循最新更新。",
+      "plainExplain": "说白了，如果你把原通知和后来的改期邮件一股脑全贴进去，AI 还不一定听最新的——它很容易被前面那句大号标题先入为主地吸引住，忽略了后面补丁里的改期说明。这句在“位置遗漏”之外，补上了校园通知里极常见的“新旧版本冲突”。",
+      "readingSteps": [
+        {
+          "role": "递进副词短语",
+          "en": "Worse still,",
+          "zh": "更糟糕的是，"
+        },
+        {
+          "role": "时间/条件从句",
+          "en": "when an older notice and a newer revision both sit inside the prompt,",
+          "zh": "当旧通知和新修订版同时存在于提示词中时，"
+        },
+        {
+          "role": "主句主干",
+          "en": "the model may latch onto the earlier, more prominent line",
+          "zh": "模型可能会抓住更早、更醒目的那一行，"
+        },
+        {
+          "role": "替代对比结构",
+          "en": "instead of following the latest update.",
+          "zh": "而不是遵循最新的更新。"
+        }
+      ],
+      "vocab": [
+        {
+          "word": "revision",
+          "pos": "n.",
+          "zh": "修订版；修改后的版本",
+          "note": "revise 的名词形式，在校园与办公场景中指对旧通知的更新稿"
+        },
+        {
+          "word": "prominent",
+          "pos": "adj.",
+          "zh": "显眼的；突出的",
+          "note": "形容大标题或排在最前面的主条款，比页底脚注更容易被模型优先注意"
+        }
+      ],
+      "phrases": [
+        {
+          "en": "worse still",
+          "zh": "更糟糕的是",
+          "note": "简洁有力的递进过渡语，引出比单纯遗漏更棘手的版本冲突问题"
+        },
+        {
+          "en": "latch onto",
+          "zh": "紧紧抓住；死盯着……不放",
+          "note": "生动动词短语，形容模型一旦盯上显眼条款就容易被它带偏"
+        }
+      ],
+      "grammar": [
+        {
+          "label": "并列形容词比较级修饰单数名词 + instead of 动名词",
+          "tag": "重点复现",
+          "focus": "latch onto the earlier, more prominent line instead of following the latest update",
+          "body": "earlier 和 more prominent 两个比较级并列修饰同一个名词 line，明确点出模型偏好“靠前且醒目”的文本；句末 instead of 后接动名词 following，与前面的 latch onto 形成行为对照。"
+        }
+      ]
+    },
+    "p5s1": {
+      "translation": "即便完全正确的那个段落已经完整摆在模型眼前，一种更隐蔽的错误仍可能在生成回答的过程中悄悄溜进来。",
+      "plainExplain": "说白了，就算前面检索全对、位置也没藏在中间，正确的那一段就明晃晃摆在 AI 眼前，它在组织语言往外写的时候，还是可能悄悄犯错。这句用 Even when 推进到第三道、也是最隐蔽的失效关卡。",
+      "readingSteps": [
+        {
+          "role": "让步状语从句",
+          "en": "Even when the exact right paragraph reaches the model in full view,",
+          "zh": "即便完全正确的段落已经完整呈现在模型眼前，"
+        },
+        {
+          "role": "主句主干",
+          "en": "a subtler error can creep in during generation.",
+          "zh": "一种更隐蔽的错误仍可能在生成阶段悄悄潜入。"
+        }
+      ],
+      "vocab": [
+        {
+          "word": "subtler",
+          "pos": "adj.",
+          "zh": "更隐蔽的；更不易察觉的",
+          "note": "subtle 的比较级，形容这种错误表面看很像对的，比明显胡说更难防"
+        }
+      ],
+      "phrases": [
+        {
+          "en": "in full view",
+          "zh": "完全清晰可见；明明白白摆在眼前",
+          "note": "介词短语作伴随状态，彻底排除“没看到原文”的借口"
+        },
+        {
+          "en": "creep in",
+          "zh": "悄悄溜进来；不知不觉混入",
+          "note": "动词短语，生动刻画生成阶段的偏差往往在流畅文字中无声发生"
+        }
+      ],
+      "grammar": [
+        {
+          "label": "Even when 强让步从句 + 情态动词 can 表客观可能性",
+          "tag": "限定词避坑",
+          "focus": "Even when the exact right paragraph reaches the model in full view, a subtler error can creep in",
+          "body": "Even when 构成强让步，把前两段讨论的“漏检索”和“埋中间”全部排除掉，迫使读者聚焦生成本身；主句中的 can 不表“能够”，而是表客观上可能发生（“仍有可能潜入”）。"
+        }
+      ]
+    },
+    "p5s2": {
+      "translation": "在底层机制上，语言模型做的是预测“听起来顺理成章的下一个词”，而不是对照原文逐条执行严格的法律或逻辑核对清单。",
+      "plainExplain": "说白了，掀开引擎盖看本质：大模型写答案靠的是一步步接“最顺口、最像人话的下一个词”，它脑子里并没有一个像法务或会计那样打钩验算的逻辑检查表。这句一针见血点出生成阶段出错的根源。",
+      "readingSteps": [
+        {
+          "role": "比喻状语（揭示底层）",
+          "en": "Under the hood,",
+          "zh": "在底层机制上，"
+        },
+        {
+          "role": "主句主干",
+          "en": "a language model predicts plausible next words",
+          "zh": "语言模型预测合乎情理的下一个词，"
+        },
+        {
+          "role": "对比排除结构",
+          "en": "rather than running a strict legal or logical checklist against the source text.",
+          "zh": "而不是对照原文执行严格的法律或逻辑核对清单。"
+        }
+      ],
+      "vocab": [
+        {
+          "word": "plausible",
+          "pos": "adj.",
+          "zh": "听起来合理的；似是而非的",
+          "note": "AI 讨论高频词！plausible 只代表“看着像真的、读着顺”，绝不等于“事实准确”"
+        }
+      ],
+      "phrases": [
+        {
+          "en": "under the hood",
+          "zh": "在底层；掀开表面看内部机制",
+          "note": "原指打开汽车引擎盖，科技写作中常用来引出系统的底层工作原理"
+        },
+        {
+          "en": "run a checklist against",
+          "zh": "对照……逐项核对清单",
+          "note": "介词 against 表示“以……为基准进行比对核验”"
+        }
+      ],
+      "grammar": [
+        {
+          "label": "rather than 连接的机制对比结构",
+          "tag": "重点复现",
+          "focus": "predicts plausible next words rather than running a strict legal or logical checklist",
+          "body": "句中 rather than 引出与 predicts 相对立的动作，这里将其视作介词性结构因此后接动名词 running；句末 against the source text 修饰 checklist，说明核对本应以原文为硬基准。"
+        }
+      ]
+    },
+    "p5s3": {
+      "translation": "结果，它可能会把两条彼此独立的条款丝滑地揉成一句工整的话——听起来权威十足，却悄悄漏掉了“三楼除外”这样的限定条件。",
+      "plainExplain": "说白了，为了把话说得又顺又漂亮，AI 经常把两句原本分开的规定揉成一句总结，结果表面看着特别像官方回复，实际上顺手把“三楼除外”这个关键前提给吞掉了。这句展示了上一句的机制在校园通知里会酿成什么具体后果。",
+      "readingSteps": [
+        {
+          "role": "结果衔接短语",
+          "en": "As a result,",
+          "zh": "因此，"
+        },
+        {
+          "role": "主句主干",
+          "en": "it can smoothly blend two separate clauses into one neat sentence",
+          "zh": "它可以丝滑地把两条独立条款揉合成一句工整的话，"
+        },
+        {
+          "role": "定语从句（含转折并列谓语）",
+          "en": "that sounds authoritative yet quietly drops a condition like \"except the third floor.\"",
+          "zh": "这句话听起来权威十足，却悄悄丢掉了诸如“三楼除外”之类的限定条件。"
+        }
+      ],
+      "vocab": [
+        {
+          "word": "clause",
+          "pos": "n.",
+          "zh": "条款；分句",
+          "note": "在规章、通知和合同语境里指单独的一条规定"
+        },
+        {
+          "word": "authoritative",
+          "pos": "adj.",
+          "zh": "权威的；笃定可信的",
+          "note": "authority 的形容词形式，强调语气像官方文件一样让人容易轻信"
+        }
+      ],
+      "phrases": [
+        {
+          "en": "as a result",
+          "zh": "结果；因此",
+          "note": "经典因果衔接短语，把底层原理自然落地为常见失误"
+        },
+        {
+          "en": "blend ... into ...",
+          "zh": "把……融合/揉合成……",
+          "note": "动词搭配，形象表达模型把不同规则混在一起总结的倾向"
+        }
+      ],
+      "grammar": [
+        {
+          "label": "that 定语从句内嵌 yet 转折并列谓语",
+          "tag": "重点复现",
+          "focus": "one neat sentence that sounds authoritative yet quietly drops a condition",
+          "body": "关系代词 that 引导定语从句修饰 one neat sentence，并在从句中作主语，同时驱动两个由 yet 连接的转折谓语 sounds 和 drops，把“表面权威”与“暗丢条件”的反差压进同一条从句里。"
+        }
+      ]
+    },
+    "p5s4": {
+      "translation": "研究者正是出于这个原因才区分“有据可查（groundedness）”和“忠实于原文（faithfulness）”：一条回复完全可以标出真实存在的段落号并附上工整的引用，却依然曲解了那段话的本意。",
+      "plainExplain": "说白了，别看到 AI 标了“[见第 2 段]”就以为稳了！学术界专门拆成两个概念：引用到了真实段落叫“有出处”，但把那段话的意思说准了才叫“忠实原文”——挂着真页码说歪话，其实是 AI 的老毛病。这句为第五段做了精准的术语收束。",
+      "readingSteps": [
+        {
+          "role": "主句主干",
+          "en": "Researchers distinguish groundedness from faithfulness for this reason:",
+          "zh": "研究者正是出于这个原因区分“有据性”与“忠实度”："
+        },
+        {
+          "role": "冒号后主干（并列谓语）",
+          "en": "a reply can point to a real paragraph number and attach a neat citation",
+          "zh": "一条回复可以指向真实的段落号并附上工整的引用，"
+        },
+        {
+          "role": "while 让步从句（嵌套 what 从句）",
+          "en": "while still distorting what that paragraph actually says.",
+          "zh": "却同时仍在曲解那一段话实际表达的意思。"
+        }
+      ],
+      "vocab": [
+        {
+          "word": "groundedness",
+          "pos": "n.",
+          "zh": "有据性；是否挂靠外部来源",
+          "note": "评估 RAG 的核心指标之一，看回答是否绑定了给定文档"
+        },
+        {
+          "word": "faithfulness",
+          "pos": "n.",
+          "zh": "忠实度；是否忠实于原文原意",
+          "note": "更严格的指标：不仅挂了来源，而且不能添油加醋或漏掉限定条件"
+        },
+        {
+          "word": "distort",
+          "pos": "v.",
+          "zh": "曲解；歪曲",
+          "note": "此处强调并非彻底无中生有，而是把原话的意思悄悄拧歪了一点"
+        }
+      ],
+      "phrases": [
+        {
+          "en": "distinguish A from B",
+          "zh": "把 A 和 B 区分开来",
+          "note": "学术英语核心搭配，注意介词用 from"
+        },
+        {
+          "en": "point to",
+          "zh": "指向；标出",
+          "note": "动词短语，这里指回复中标明了文档中的某个具体段落编号"
+        }
+      ],
+      "grammar": [
+        {
+          "label": "while + 现在分词省略结构与 what 宾语从句",
+          "tag": "省略陷阱",
+          "focus": "while still distorting what that paragraph actually says",
+          "body": "while still distorting 省略了与主句相同的主语和 be 动词，完整为 while it is still distorting；distorting 后接 what 引导的宾语从句，what 在从句中作 says 的宾语，意为“那段话实际说的内容”。"
+        }
+      ]
+    },
+    "p6s1": {
+      "translation": "那么，AI 到底能不能根据一份学校通知答对呢？",
+      "plainExplain": "说白了，绕了一圈看清原理和三道坑之后，咱们回到文章开头的问题直接给个痛快结论：它到底靠不靠谱？这句用极短的设问把节奏拉紧，引出最后一段的实用边界。",
+      "readingSteps": [
+        {
+          "role": "承接副词与一般疑问句主干",
+          "en": "So can AI answer accurately",
+          "zh": "那么，AI 能准确作答吗，"
+        },
+        {
+          "role": "依据来源介词短语",
+          "en": "from a campus notice?",
+          "zh": "仅根据一份校园通知？"
+        }
+      ],
+      "vocab": [
+        {
+          "word": "accurately",
+          "pos": "adv.",
+          "zh": "准确地；无误地",
+          "note": "修饰动词 answer，呼应标题与前文对“流畅但不准确”的讨论"
+        }
+      ],
+      "phrases": [
+        {
+          "en": "answer from ...",
+          "zh": "根据……作答",
+          "note": "介词 from 点明回答的唯一信息依据是这份通知文本"
+        }
+      ],
+      "grammar": [
+        {
+          "label": "呼应标题的设问句结构",
+          "tag": "重点复现",
+          "focus": "So can AI answer accurately from a campus notice?",
+          "body": "句首 So 作为语篇总结词承接前五段分析，情态动词 can 提前构成一般疑问句，用短促直白的设问把读者注意力收束到最后一段的可执行结论上。"
+        }
+      ]
+    },
+    "p6s2": {
+      "translation": "当文档简短、条理清晰、没有隐藏更新——而且你要求模型逐字引述作为依据的原句时——它通常能又快又稳地完成任务。",
+      "plainExplain": "说白了，AI 并不是不能用，而是有明确的好用区间：文档短、干净、没打补丁，外加你让它“把原文原话抄出来给我看”，这时候它既快又省事。这句先划出 AI 可以放心用的安全区。",
+      "readingSteps": [
+        {
+          "role": "条件从句一（文档特征）",
+          "en": "When the document is short, clean, and free of hidden updates",
+          "zh": "当文档简短、清晰且没有隐藏更新时"
+        },
+        {
+          "role": "破折号补充条件二（提问技巧）",
+          "en": "—and when you ask the model to quote the exact supporting lines word for word—",
+          "zh": "——并且当你要求模型逐字引述确切的支撑原句时——"
+        },
+        {
+          "role": "主句主干",
+          "en": "it usually does a fast, dependable job.",
+          "zh": "它通常能交出一份快速而可靠的结果。"
+        }
+      ],
+      "vocab": [
+        {
+          "word": "dependable",
+          "pos": "adj.",
+          "zh": "可靠的；靠得住的",
+          "note": "depend + -able，与 usually 搭配，体现“在满足前提时比较稳妥”的克制表达"
+        }
+      ],
+      "phrases": [
+        {
+          "en": "free of",
+          "zh": "没有……的；免于……的",
+          "note": "形容词短语，此处意为“不含隐藏更新的”，不要误译成“免费的”"
+        },
+        {
+          "en": "word for word",
+          "zh": "逐字逐句地；一字不差地",
+          "note": "极实用的提示词技巧对应的英文地道表达，要求模型原样摘录而非改写"
+        },
+        {
+          "en": "do a ... job",
+          "zh": "完成某项工作表现得……",
+          "note": "地道英语搭配，比 work well 更自然有画面感"
+        }
+      ],
+      "grammar": [
+        {
+          "label": "双破折号并列条件从句与情态限定词 usually",
+          "tag": "限定词避坑",
+          "focus": "—and when you ask the model to quote the exact supporting lines word for word—it usually does a fast, dependable job",
+          "body": "两个破折号夹入第二个由 and when 引导的并列条件，强调“文档干净”和“要求逐字引述”必须同时满足；主句使用 usually 而非 always，严谨保留了模型偶发失误的边界。"
+        }
+      ]
+    },
+    "p6s3": {
+      "translation": "然而，一旦一份通知拉长到好几页、依赖脚注说明，或者后来又被邮件修订过，表达流畅就不再是准确可靠的信号了。",
+      "plainExplain": "说白了，反过来只要通知变长、带脚注，或者后面补发过改期邮件，AI 说得越像那么回事，你越得留个心眼——文笔顺不代表答得对。这句用 Once 和 however 划出高风险边界。",
+      "readingSteps": [
+        {
+          "role": "条件状语从句（三项并列谓语）",
+          "en": "Once a notice stretches across multiple pages, relies on footnotes, or gets revised by later emails,",
+          "zh": "一旦通知跨越多个页面、依赖脚注，或被后续邮件修订，"
+        },
+        {
+          "role": "转折副词与主句主干",
+          "en": "however, fluency stops being a reliable sign of accuracy.",
+          "zh": "然而，表达流畅就不再是准确性的可靠信号。"
+        }
+      ],
+      "vocab": [
+        {
+          "word": "fluency",
+          "pos": "n.",
+          "zh": "流畅度；表达通顺程度",
+          "note": "本课核心辨析概念：大模型天生擅长 fluency，但这与 accuracy 是两码事"
+        }
+      ],
+      "phrases": [
+        {
+          "en": "stretch across",
+          "zh": "跨越；延展覆盖",
+          "note": "形象描述通知篇幅拉长到多页"
+        },
+        {
+          "en": "stop being",
+          "zh": "不再是……",
+          "note": "stop + 动名词 being 表示彻底终止某种属性或状态"
+        },
+        {
+          "en": "a reliable sign of",
+          "zh": "……的可靠标志",
+          "note": "名词短语，点出“不要用流畅度来推断正确率”的警惕原则"
+        }
+      ],
+      "grammar": [
+        {
+          "label": "Once 引导条件从句的三大并列谓语",
+          "tag": "重点复现",
+          "focus": "Once a notice stretches across multiple pages, relies on footnotes, or gets revised by later emails",
+          "body": "Once 作连词意为“一旦……就……”，引导条件状语从句；主语 a notice 依次带动 stretches、relies 和 gets revised 三个并列谓语（第三个为 get 被动结构），简洁囊括了前文三大雷区。"
+        }
+      ]
+    },
+    "p6s4": {
+      "translation": "把 AI 当作一个能迅速把你带到相关段落的定位助手来用，但凡涉及截止日期、例外条款以及财务或学业规定，请务必自己直接对照原文核实。",
+      "plainExplain": "说白了，最聪明的用法不是把决定权交给 AI，而是让它当“快速查页码的工具人”——帮你三秒翻到相关段落，真正关乎截止日期、扣钱、挂科和例外条款的事，一定要亲眼看一遍原文件。这句给整节课落下一个立刻能用的行动准则。",
+      "readingSteps": [
+        {
+          "role": "祈使句一（正确定位 + 定语从句）",
+          "en": "Treat AI as a rapid locator that points you to the relevant section,",
+          "zh": "把 AI 当作能帮你快速定位到相关段落的检索助手，"
+        },
+        {
+          "role": "转折祈使句二（人工复核边界）",
+          "en": "but always verify deadlines, exceptions, and financial or academic rules directly against the original text yourself.",
+          "zh": "但涉及截止日期、例外条款及财务或学业规定时，务必亲自直接对照原文核实。"
+        }
+      ],
+      "vocab": [
+        {
+          "word": "locator",
+          "pos": "n.",
+          "zh": "定位器；快速查找工具",
+          "note": "locate + -or，精准定义 AI 在文档问答中的最佳角色：帮你找位置，而不是替你担责"
+        },
+        {
+          "word": "verify",
+          "pos": "v.",
+          "zh": "核实；查证",
+          "note": "与介词 against 搭配构成 verify A against B，表示对照原始依据做最终确认"
+        }
+      ],
+      "phrases": [
+        {
+          "en": "treat ... as ...",
+          "zh": "把……当作……看待",
+          "note": "高频实用搭配，用来给出清晰的工具使用心态"
+        },
+        {
+          "en": "point sb. to",
+          "zh": "把某人指引到（某位置/某信息）",
+          "note": "动词搭配，呼应 locator 的定位功能"
+        },
+        {
+          "en": "verify ... against ...",
+          "zh": "对照……核实……",
+          "note": "严谨的核查搭配，指把结论和原始文件逐字比对"
+        }
+      ],
+      "grammar": [
+        {
+          "label": "并列祈使句与反身代词 yourself 强调",
+          "tag": "重点复现",
+          "focus": "but always verify deadlines, exceptions, and financial or academic rules directly against the original text yourself",
+          "body": "整句由 but 连接两个祈使句（Treat... 和 verify...），给出清晰的“用 AI 定位 + 靠人核验”分工；句末的 yourself 不作宾语，而是作同位语强调“必须由你本人亲自核对”。"
+        }
+      ]
+    }
+  },
+  "visuals": [
+    {
+      "id": "campus-notice-rag-lab",
+      "title": "校园通知问答实验室：裸答 vs RAG 切块 vs 完整核验",
+      "kind": "interactive",
+      "badge": "交互实验室",
+      "anchorPara": "P3",
+      "summary": "任选一个期末图书馆常见提问，切换「直接裸答」「粗切块 RAG」「精准 RAG + 强制引述原文」，直观看到模型实际读到了哪几行、为什么答对或翻车。",
+      "height": 440,
+      "css": "\n.lab{display:flex;flex-direction:column;gap:10px;padding:10px;font-family:-apple-system,BlinkMacSystemFont,'PingFang SC',sans-serif;color:var(--foreground);}\n.sec-label{font-size:11px;font-weight:700;color:var(--muted-foreground);letter-spacing:0.02em;margin-bottom:4px;}\n.btn-row{display:flex;flex-wrap:wrap;gap:6px;}\n.btn-row button{padding:6px 10px;min-height:32px;border:1px solid var(--border);border-radius:8px;background:var(--card);color:var(--muted-foreground);font-size:11.5px;font-weight:600;cursor:pointer;text-align:left;transition:all .15s;}\n.btn-row button:hover{border-color:var(--primary);color:var(--foreground);}\n.btn-row button.on{background:var(--primary);border-color:var(--primary);color:var(--primary-foreground);}\n.panel{border:1px solid var(--border);border-radius:10px;background:color-mix(in srgb,var(--secondary) 50%,var(--card));padding:10px 12px;display:flex;flex-direction:column;gap:8px;}\n.panel-head{display:flex;justify-content:space-between;align-items:center;gap:8px;flex-wrap:wrap;}\n.panel-title{font-size:12px;font-weight:700;color:var(--foreground);}\n.pill{padding:2px 8px;border-radius:999px;font-size:11px;font-weight:700;}\n.pill.ok{background:color-mix(in srgb,var(--success) 16%,transparent);color:var(--success);border:1px solid color-mix(in srgb,var(--success) 40%,transparent);}\n.pill.warn{background:color-mix(in srgb,var(--warning) 16%,transparent);color:var(--warning);border:1px solid color-mix(in srgb,var(--warning) 40%,transparent);}\n.pill.err{background:color-mix(in srgb,var(--error) 16%,transparent);color:var(--error);border:1px solid color-mix(in srgb,var(--error) 40%,transparent);}\n.ctx-box{font-size:11.5px;line-height:1.55;padding:8px 10px;border-radius:8px;background:var(--card);border:1px dashed var(--border);color:var(--foreground);}\n.ctx-miss{color:var(--muted-foreground);text-decoration:line-through;opacity:0.7;display:block;margin-top:4px;}\n.ctx-hit{background:color-mix(in srgb,var(--primary) 14%,transparent);padding:1px 4px;border-radius:4px;font-weight:600;}\n.ans-box{font-size:12px;line-height:1.6;padding:9px 11px;border-radius:8px;background:var(--card);border-left:3px solid var(--primary);}\n.ans-box.err{border-left-color:var(--error);}\n.ans-box.warn{border-left-color:var(--warning);}\n.ans-box.ok{border-left-color:var(--success);}\n.why{font-size:11.5px;line-height:1.55;color:var(--muted-foreground);margin:0;}\n.why strong{color:var(--foreground);}\n",
+      "html": "\n<div class=\"lab\">\n  <div>\n    <div class=\"sec-label\">① 选一个学生的真实提问（期末周图书馆通知）</div>\n    <div class=\"btn-row\" id=\"qBtns\" role=\"group\" aria-label=\"选择提问\">\n      <button type=\"button\" data-q=\"q1\">1. 常规开放时间</button>\n      <button type=\"button\" data-q=\"q2\" class=\"on\">2. 三楼静音区例外脚注</button>\n      <button type=\"button\" data-q=\"q3\">3. 临时改期冲突</button>\n    </div>\n  </div>\n  <div>\n    <div class=\"sec-label\">② 切换 AI 的回答模式（观察它实际看到了什么）</div>\n    <div class=\"btn-row\" id=\"mBtns\" role=\"group\" aria-label=\"选择回答模式\">\n      <button type=\"button\" data-m=\"bare\">直接裸答（靠参数记忆）</button>\n      <button type=\"button\" data-m=\"naive\" class=\"on\">粗切块 RAG（漏掉脚注）</button>\n      <button type=\"button\" data-m=\"strict\">精准 RAG + 强制引述原文</button>\n    </div>\n  </div>\n  <div class=\"panel\">\n    <div class=\"panel-head\">\n      <span class=\"panel-title\" id=\"qText\"></span>\n      <span class=\"pill\" id=\"statusPill\"></span>\n    </div>\n    <div>\n      <div class=\"sec-label\">模型实际收到的上下文片段</div>\n      <div class=\"ctx-box\" id=\"ctxBox\"></div>\n    </div>\n    <div>\n      <div class=\"sec-label\">AI 生成的回答</div>\n      <div class=\"ans-box\" id=\"ansBox\"></div>\n    </div>\n    <p class=\"why\" id=\"whyBox\"></p>\n  </div>\n</div>\n",
+      "js": "\nconst DATA = {\n  q1: {\n    question: '问：期末周图书馆主自习室通宵开放吗？',\n    bare: {\n      status: 'warn', badge: '⚠️ 碰巧蒙对（无依据）',\n      ctx: '<em>（无任何文档输入）</em><span class=\"ctx-miss\">模型只靠预训练中“多数大学期末通宵开放”的常识作答。</span>',\n      ans: '“是的，期末周期间高校图书馆主自习室通常 24 小时开放，方便同学们通宵复习。”',\n      why: '<strong>为什么危险？</strong>虽然这次结果碰巧对了，但模型并没有读过你们学校的通知；如果今年恰好取消通宵，它依然会这样自信回答。'\n    },\n    naive: {\n      status: 'ok', badge: '✅ 命中主规则',\n      ctx: '<span class=\"ctx-hit\">[Chunk 1]</span> 期末考试周期间，图书馆主自习室将实行 24 小时开放。',\n      ans: '“根据通知第 1 段，期末周期间图书馆主自习室 24 小时开放。”',\n      why: '<strong>为何答对：</strong>主标题和大规则正好完整落在 Chunk 1 中，不涉及页底例外或后续邮件，检索与生成均无偏差。'\n    },\n    strict: {\n      status: 'ok', badge: '✅ 准确核验 + 有原句',\n      ctx: '<span class=\"ctx-hit\">[Chunk 1 原文]</span> “期末考试周期间，主自习室全天 24 小时开放。”<br><span class=\"ctx-hit\">[补充邮件]</span> “原定开放日期整体顺延 1 天。”',\n      ans: '“是的，主自习室通宵开放。原文依据：『主自习室全天 24 小时开放』。另提醒：后续邮件已将起始日顺延 1 天。”',\n      why: '<strong>最佳实践：</strong>不仅准确回答，还强制逐字引述原句并主动提示相关更新，便于人眼 3 秒复核。'\n    }\n  },\n  q2: {\n    question: '问：凌晨两点还能去三楼静音区复习吗？',\n    bare: {\n      status: 'err', badge: '❌ 自信幻觉（参数瞎猜）',\n      ctx: '<em>（无任何文档输入）</em><span class=\"ctx-miss\">未看到第 2 页底部脚注：三楼静音区因电路维修午夜 0:00 关闭。</span>',\n      ans: '“可以的！期末周图书馆通宵开放期间，三楼静音区非常适合夜间专注复习。”',\n      why: '<strong>失效点 1（缺文档裸猜）：</strong>参数记忆里根本不可能存着本校今早贴出的电路维修安排，模型用“常见校园经验”直接填补空白。'\n    },\n    naive: {\n      status: 'err', badge: '❌ 切块漏脚注（静默答错）',\n      ctx: '<span class=\"ctx-hit\">[Chunk 1 召回]</span> 期末考试周期间，图书馆主自习室将实行 24 小时开放……<span class=\"ctx-miss\">[Chunk 4 未召回] *注：三楼静音区因电路维修，仍于每日午夜 0:00 关闭。</span>',\n      ans: '“可以。通知已明确说明期末周期间图书馆实行 24 小时开放。”',\n      why: '<strong>失效点 2（机械切块拆散例外）：</strong>固定长度切块把总规则留在 Chunk 1，把第 2 页底部的例外脚注切进 Chunk 4，生成器压根没看见例外。'\n    },\n    strict: {\n      status: 'ok', badge: '✅ 命中脚注 + 逐字引述',\n      ctx: '<span class=\"ctx-hit\">[Chunk 1]</span> 主自习室 24 小时开放。<br><span class=\"ctx-hit\">[Chunk 4 脚注]</span> “三楼静音区因电路维修，仍于每日午夜 0:00 关闭。”',\n      ans: '“不可以。原文脚注明确写明：『三楼静音区因电路维修，仍于每日午夜 0:00 关闭』，凌晨两点无法在三楼自习。”',\n      why: '<strong>防错生效：</strong>保留文档结构与脚注关联，并要求逐字引述依据，彻底避免把总规则错套到例外楼层。'\n    }\n  },\n  q3: {\n    question: '问：通宵开放是从 12 月 14 日开始吗？',\n    bare: {\n      status: 'err', badge: '❌ 凭空编造日期',\n      ctx: '<em>（无任何文档输入）</em><span class=\"ctx-miss\">模型无法知道本校具体校历与临时改期邮件。</span>',\n      ans: '“是的，期末周通宵开放通常从 12 月中旬（如 14 日）开始，建议提前占座。”',\n      why: '<strong>失效点 1（本地时效盲区）：</strong>具体日期与临时改期属于高度本地化、强时效事实，裸问通用模型极易被顺耳的话术误导。'\n    },\n    naive: {\n      status: 'err', badge: '❌ 旧版压过新版（版本冲突）',\n      ctx: '<span class=\"ctx-hit\">[旧通知抬头]</span> 12 月 14 日起主自习室 24 小时开放。<span class=\"ctx-miss\">[中段补充邮件被忽略] 因物业检修，期末周通宵开放顺延一天至 12 月 15 日开始。</span>',\n      ans: '“是的，根据图书馆通知，通宵开放从 12 月 14 日起执行。”',\n      why: '<strong>失效点 3（位置偏置 + 版本冲突）：</strong>旧通知标题更显眼、位置靠前，而补发邮件埋在长上下文中段，模型更容易抓旧弃新。'\n    },\n    strict: {\n      status: 'ok', badge: '✅ 识别最新版 + 提示核验',\n      ctx: '<span class=\"ctx-hit\">[旧通知 12/10]</span> 原定 12 月 14 日起开放。<br><span class=\"ctx-hit\">[补充邮件 12/12 · 最新]</span> “通宵开放顺延一天，改为 12 月 15 日开始。”',\n      ans: '“不是。虽然 12 月 10 日原通知写 14 日，但 12 月 12 日后续邮件已更新：『通宵开放顺延一天，改为 12 月 15 日开始』。请以最新邮件为准。”',\n      why: '<strong>防错生效：</strong>按时间清理/标注新旧版本并强制引述更新原句，同时保留人工复核截止日期的最后一道保险。'\n    }\n  }\n};\n\nlet curQ = 'q2';\nlet curM = 'naive';\n\nfunction render() {\n  const qObj = DATA[curQ];\n  const item = qObj[curM];\n  document.getElementById('qText').textContent = qObj.question;\n  const pill = document.getElementById('statusPill');\n  pill.textContent = item.badge;\n  pill.className = 'pill ' + item.status;\n  document.getElementById('ctxBox').innerHTML = item.ctx;\n  const ans = document.getElementById('ansBox');\n  ans.textContent = item.ans;\n  ans.className = 'ans-box ' + item.status;\n  document.getElementById('whyBox').innerHTML = item.why;\n}\n\ndocument.getElementById('qBtns').addEventListener('click', e => {\n  const b = e.target.closest('button[data-q]');\n  if (!b) return;\n  curQ = b.dataset.q;\n  document.querySelectorAll('#qBtns button').forEach(x => x.classList.toggle('on', x === b));\n  render();\n});\ndocument.getElementById('mBtns').addEventListener('click', e => {\n  const b = e.target.closest('button[data-m]');\n  if (!b) return;\n  curM = b.dataset.m;\n  document.querySelectorAll('#mBtns button').forEach(x => x.classList.toggle('on', x === b));\n  render();\n});\nrender();\n"
+    },
+    {
+      "id": "notice-failure-chain-svg",
+      "title": "AI 读通知答错的 4 道关卡",
+      "kind": "svg",
+      "badge": "失效链图谱",
+      "anchorPara": "P4",
+      "summary": "左侧梳理从“缺文档裸猜”到“流畅改写导致引用漂移”的 4 道失效关卡，右侧给出每一关对应的防错做法。",
+      "svg": "<svg viewBox=\"0 0 540 310\" xmlns=\"http://www.w3.org/2000/svg\" font-family=\"-apple-system,BlinkMacSystemFont,'PingFang SC',sans-serif\">\n  <defs>\n    <marker id=\"arr-err\" viewBox=\"0 0 10 10\" refX=\"8\" refY=\"5\" markerWidth=\"6\" markerHeight=\"6\" orient=\"auto-start-reverse\">\n      <path d=\"M 0 1 L 10 5 L 0 9 z\" fill=\"var(--muted-foreground)\"/>\n    </marker>\n    <marker id=\"arr-ok\" viewBox=\"0 0 10 10\" refX=\"8\" refY=\"5\" markerWidth=\"5.5\" markerHeight=\"5.5\" orient=\"auto-start-reverse\">\n      <path d=\"M 0 1 L 10 5 L 0 9 z\" fill=\"var(--success)\"/>\n    </marker>\n  </defs>\n\n  <!-- Header bar -->\n  <rect x=\"14\" y=\"10\" width=\"318\" height=\"28\" rx=\"7\" fill=\"var(--secondary)\" stroke=\"var(--border)\"/>\n  <text x=\"173\" y=\"29\" text-anchor=\"middle\" font-size=\"12.5\" font-weight=\"700\" fill=\"var(--foreground)\">AI 读通知答错的 4 道关卡</text>\n\n  <rect x=\"348\" y=\"10\" width=\"178\" height=\"28\" rx=\"7\" fill=\"var(--success)\" fill-opacity=\"0.14\" stroke=\"var(--success)\" stroke-opacity=\"0.45\"/>\n  <text x=\"437\" y=\"29\" text-anchor=\"middle\" font-size=\"12.5\" font-weight=\"700\" fill=\"var(--success)\">对应防错做法</text>\n\n  <!-- Stage 1 -->\n  <rect x=\"14\" y=\"48\" width=\"318\" height=\"48\" rx=\"9\" fill=\"var(--card)\" stroke=\"var(--error)\" stroke-opacity=\"0.55\" stroke-width=\"1.3\"/>\n  <rect x=\"22\" y=\"57\" width=\"24\" height=\"24\" rx=\"12\" fill=\"var(--error)\" fill-opacity=\"0.15\"/>\n  <text x=\"34\" y=\"73\" text-anchor=\"middle\" font-size=\"12\" font-weight=\"700\" fill=\"var(--error)\">1</text>\n  <text x=\"54\" y=\"67\" font-size=\"12.5\" font-weight=\"700\" fill=\"var(--foreground)\">缺文档裸猜（参数记忆代答）</text>\n  <text x=\"54\" y=\"85\" font-size=\"10.8\" fill=\"var(--muted-foreground)\">冻结权重不知今早通知，用“高校通常如此”自信补全</text>\n\n  <line x1=\"332\" y1=\"72\" x2=\"346\" y2=\"72\" stroke=\"var(--success)\" stroke-width=\"1.4\" marker-end=\"url(#arr-ok)\"/>\n  <rect x=\"348\" y=\"52\" width=\"178\" height=\"40\" rx=\"8\" fill=\"var(--card)\" stroke=\"var(--border)\"/>\n  <text x=\"437\" y=\"69\" text-anchor=\"middle\" font-size=\"11.5\" font-weight=\"700\" fill=\"var(--foreground)\">必须提供原文</text>\n  <text x=\"437\" y=\"84\" text-anchor=\"middle\" font-size=\"10.2\" fill=\"var(--muted-foreground)\">转为 Grounded 接地阅读</text>\n\n  <line x1=\"173\" y1=\"96\" x2=\"173\" y2=\"108\" stroke=\"var(--muted-foreground)\" stroke-width=\"1.4\" marker-end=\"url(#arr-err)\"/>\n\n  <!-- Stage 2 -->\n  <rect x=\"14\" y=\"110\" width=\"318\" height=\"48\" rx=\"9\" fill=\"var(--card)\" stroke=\"var(--warning)\" stroke-opacity=\"0.65\" stroke-width=\"1.3\"/>\n  <rect x=\"22\" y=\"119\" width=\"24\" height=\"24\" rx=\"12\" fill=\"var(--warning)\" fill-opacity=\"0.16\"/>\n  <text x=\"34\" y=\"135\" text-anchor=\"middle\" font-size=\"12\" font-weight=\"700\" fill=\"var(--warning)\">2</text>\n  <text x=\"54\" y=\"129\" font-size=\"12.5\" font-weight=\"700\" fill=\"var(--foreground)\">切块与检索漏脚注（RAG 第一关）</text>\n  <text x=\"54\" y=\"147\" font-size=\"10.8\" fill=\"var(--muted-foreground)\">硬切把主规则与例外分离；同义词不匹配导致整段漏检</text>\n\n  <line x1=\"332\" y1=\"134\" x2=\"346\" y2=\"134\" stroke=\"var(--success)\" stroke-width=\"1.4\" marker-end=\"url(#arr-ok)\"/>\n  <rect x=\"348\" y=\"114\" width=\"178\" height=\"40\" rx=\"8\" fill=\"var(--card)\" stroke=\"var(--border)\"/>\n  <text x=\"437\" y=\"131\" text-anchor=\"middle\" font-size=\"11.5\" font-weight=\"700\" fill=\"var(--foreground)\">保留结构与脚注</text>\n  <text x=\"437\" y=\"146\" text-anchor=\"middle\" font-size=\"10.2\" fill=\"var(--muted-foreground)\">语义/重叠切块 + 混合检索</text>\n\n  <line x1=\"173\" y1=\"158\" x2=\"173\" y2=\"170\" stroke=\"var(--muted-foreground)\" stroke-width=\"1.4\" marker-end=\"url(#arr-err)\"/>\n\n  <!-- Stage 3 -->\n  <rect x=\"14\" y=\"172\" width=\"318\" height=\"48\" rx=\"9\" fill=\"var(--card)\" stroke=\"var(--warning)\" stroke-opacity=\"0.65\" stroke-width=\"1.3\"/>\n  <rect x=\"22\" y=\"181\" width=\"24\" height=\"24\" rx=\"12\" fill=\"var(--warning)\" fill-opacity=\"0.16\"/>\n  <text x=\"34\" y=\"197\" text-anchor=\"middle\" font-size=\"12\" font-weight=\"700\" fill=\"var(--warning)\">3</text>\n  <text x=\"54\" y=\"191\" font-size=\"12.5\" font-weight=\"700\" fill=\"var(--foreground)\">长文中间遗漏与版本冲突</text>\n  <text x=\"54\" y=\"209\" font-size=\"10.8\" fill=\"var(--muted-foreground)\">Lost in the Middle (Liu 2024)；旧通知显眼行压过新邮件</text>\n\n  <line x1=\"332\" y1=\"196\" x2=\"346\" y2=\"196\" stroke=\"var(--success)\" stroke-width=\"1.4\" marker-end=\"url(#arr-ok)\"/>\n  <rect x=\"348\" y=\"176\" width=\"178\" height=\"40\" rx=\"8\" fill=\"var(--card)\" stroke=\"var(--border)\"/>\n  <text x=\"437\" y=\"193\" text-anchor=\"middle\" font-size=\"11.5\" font-weight=\"700\" fill=\"var(--foreground)\">精简上下文 + 留新版</text>\n  <text x=\"437\" y=\"208\" text-anchor=\"middle\" font-size=\"10.2\" fill=\"var(--muted-foreground)\">剔除过期旧稿，缩短喂入长度</text>\n\n  <line x1=\"173\" y1=\"220\" x2=\"173\" y2=\"232\" stroke=\"var(--muted-foreground)\" stroke-width=\"1.4\" marker-end=\"url(#arr-err)\"/>\n\n  <!-- Stage 4 -->\n  <rect x=\"14\" y=\"234\" width=\"318\" height=\"48\" rx=\"9\" fill=\"var(--card)\" stroke=\"var(--primary)\" stroke-opacity=\"0.65\" stroke-width=\"1.3\"/>\n  <rect x=\"22\" y=\"243\" width=\"24\" height=\"24\" rx=\"12\" fill=\"var(--primary)\" fill-opacity=\"0.16\"/>\n  <text x=\"34\" y=\"259\" text-anchor=\"middle\" font-size=\"12\" font-weight=\"700\" fill=\"var(--primary)\">4</text>\n  <text x=\"54\" y=\"253\" font-size=\"12.5\" font-weight=\"700\" fill=\"var(--foreground)\">流畅改写导致引用漂移</text>\n  <text x=\"54\" y=\"271\" font-size=\"10.8\" fill=\"var(--muted-foreground)\">预测顺口词而非逻辑核验；挂真实段落号却丢掉“除外”条件</text>\n\n  <line x1=\"332\" y1=\"258\" x2=\"346\" y2=\"258\" stroke=\"var(--success)\" stroke-width=\"1.4\" marker-end=\"url(#arr-ok)\"/>\n  <rect x=\"348\" y=\"238\" width=\"178\" height=\"40\" rx=\"8\" fill=\"var(--success)\" fill-opacity=\"0.12\" stroke=\"var(--success)\" stroke-opacity=\"0.55\"/>\n  <text x=\"437\" y=\"255\" text-anchor=\"middle\" font-size=\"11.5\" font-weight=\"700\" fill=\"var(--success)\">强制逐字引述 + 人眼复核</text>\n  <text x=\"437\" y=\"270\" text-anchor=\"middle\" font-size=\"10.2\" fill=\"var(--muted-foreground)\">截止日/财务/例外必查原文</text>\n\n  <!-- Bottom takeaway -->\n  <text x=\"270\" y=\"301\" text-anchor=\"middle\" font-size=\"10.8\" font-weight=\"600\" fill=\"var(--muted-foreground)\">结论：把 AI 当作“快速定位原文的助手”，不要把流畅语气当作准确性的保证</text>\n</svg>"
+    }
+  ],
+  "queued": true,
+  "answers": {},
+  "notes": [],
+  "addedAt": "2026-12-08T00:18:21.720342+08:00"
+}

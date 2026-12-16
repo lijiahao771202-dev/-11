@@ -1,0 +1,857 @@
+{
+  "id": "cet4-real-202412-set2-chocolate-climate",
+  "title": "2024年12月四级真题 · 巧克力与全球变暖",
+  "level": "四级 · 仔细阅读",
+  "subtitle": "第2套 · Section C · Passage Two · 第51—55题",
+  "exam": {
+    "type": "CET-4",
+    "year": 2024,
+    "month": 12,
+    "set": 2,
+    "passage": 2
+  },
+  "source": {
+    "kind": "past-paper",
+    "path": "四级真题/2024年12月CET4（三套全）/2024年12月第2套英语四级真题.pdf",
+    "answerPath": "四级真题/2024年12月CET4（三套全）/2024年12月第2套英语四级真题解析.pdf",
+    "materialLabel": "2024年12月英语四级真题第2套（本地真题与解析 PDF）",
+    "page": "Section C · Passage Two · Questions 51–55（印刷页 17–18；PDF 第 9、8 页）",
+    "setNumberNote": "套号以本地试卷标注为准。正文、题干、选项来自本地试卷；参考答案核对同套本地解析 PDF；中文翻译、提示和语法讲解为 AI 补充。"
+  },
+  "paragraphs": [
+    {
+      "label": "P1",
+      "sentences": [
+        {
+          "sid": "p1s1",
+          "html": "Chocolates save us from many things, especially emotional distress."
+        },
+        {
+          "sid": "p1s2",
+          "html": "They comfort us in times of trouble, calming down a racing heart by channelling happy calories inside us."
+        },
+        {
+          "sid": "p1s3",
+          "html": "We all have faith in chocolates to delight us in an instant!"
+        }
+      ]
+    },
+    {
+      "label": "P2",
+      "sentences": [
+        {
+          "sid": "p2s1",
+          "html": "Recently, chocolate lovers were heartbroken as scientists claimed that they can become extinct by 2050!"
+        },
+        {
+          "sid": "p2s2",
+          "html": "But hey, we have some happy news for you."
+        },
+        {
+          "sid": "p2s3",
+          "html": "Scientists can still help save chocolates from dying out!"
+        },
+        {
+          "sid": "p2s4",
+          "html": "If you are not aware as to why scientists made the statement about the death of this wonderful thing, let us tell you the facts."
+        },
+        {
+          "sid": "p2s5",
+          "html": "Chocolate trees, whose seeds are used to make chocolate, grow in the tropical plant world and require very specific weather conditions to prosper."
+        }
+      ]
+    },
+    {
+      "label": "P3",
+      "sentences": [
+        {
+          "sid": "p3s1",
+          "html": "Now, fifty percent of the world’s cocoa (可可) beans come from two countries in West Africa: Côte d’Ivoire and Ghana."
+        },
+        {
+          "sid": "p3s2",
+          "html": "Scientists believe that both of these countries will experience a 3.8°F temperature increase by 2050 due to global warming, endangering the cacao (可可树) farms in the rainforests."
+        },
+        {
+          "sid": "p3s3",
+          "html": "These farms will then have to be shifted to cooler mountainous areas, which are the natural habitat of wildlife."
+        },
+        {
+          "sid": "p3s4",
+          "html": "This will lead to some tough decisions: whether to grow chocolate or save wildlife."
+        }
+      ]
+    },
+    {
+      "label": "P4",
+      "sentences": [
+        {
+          "sid": "p4s1",
+          "html": "Unfortunately, the crisis of global warming has already had a serious negative impact on cacao farms’ yields, leading to the prices of chocolates skyrocketing."
+        }
+      ]
+    },
+    {
+      "label": "P5",
+      "sentences": [
+        {
+          "sid": "p5s1",
+          "html": "Scientists, however, are trying to find a long-term and eco-friendly solution to this problem!"
+        },
+        {
+          "sid": "p5s2",
+          "html": "They are trying to modify the species with a gene-editing technology, which will transform the seedlings into a species that survives even in a drier and warmer climate."
+        }
+      ]
+    },
+    {
+      "label": "P6",
+      "sentences": [
+        {
+          "sid": "p6s1",
+          "html": "According to a report by The Business Insider, in the University of California’s new bio-sciences building, tiny green cacao seedlings are lined up in refrigerated greenhouses for a new experiment by using a technology called CRISPR."
+        },
+        {
+          "sid": "p6s2",
+          "html": "By manipulating the DNA of plants, this technology is already being used across the world to make plants tougher and cheaper."
+        },
+        {
+          "sid": "p6s3",
+          "html": "Similarly, in this unconventional experiment, scientists will make tiny, precise changes to the DNA of the seedlings to make the cocoa crops survive in warmer and drier climates."
+        }
+      ]
+    }
+  ],
+  "questions": [
+    {
+      "number": 51,
+      "prompt": "What do people believe chocolates can do?",
+      "promptZh": "人们相信巧克力能做什么？",
+      "options": [
+        "A. Cheer them up instantly.",
+        "B. Create happy calories.",
+        "C. Conceal emotional distress.",
+        "D. Relieve them of heart trouble."
+      ],
+      "optionsZh": [
+        "立刻让他们高兴起来。",
+        "产生快乐的卡路里。",
+        "掩饰情绪上的痛苦。",
+        "缓解他们的心脏问题。"
+      ],
+      "answerIndex": 0,
+      "evidenceSid": "p1s3",
+      "pill": "同义改写",
+      "cat": "四级真题阅读 · 2024年12月第2套 · 巧克力与全球变暖",
+      "hints": [
+        {
+          "title": "先定位",
+          "body": "题干问的是人们的看法。回到第一段，找最直接表示「相信」的话。"
+        },
+        {
+          "title": "再辨析",
+          "body": "找表示效果和速度的两个词组，分别与选项比较。"
+        }
+      ],
+      "explain": "第一段末句直接说人们相信巧克力能在转瞬间使人愉快。delight us 对应 cheer them up，in an instant 对应 instantly。B 把「输送」说成「产生」；C 把缓解困扰说成掩饰；D 把情绪描述当成心脏病疗效。"
+    },
+    {
+      "number": 52,
+      "prompt": "What was scientists’ recent assertion about chocolates?",
+      "promptZh": "科学家最近对巧克力作出了什么断言？",
+      "options": [
+        "A. They could become a rare treat in the near future.",
+        "B. They could calm people down a bit in times of crisis.",
+        "C. They could prevent people from getting heartbroken.",
+        "D. They could become unavailable in less than 30 years."
+      ],
+      "optionsZh": [
+        "在不久的将来，巧克力可能会成为难得的美食。",
+        "危机发生时，巧克力可能让人稍微平静一些。",
+        "巧克力可能使人免于伤心。",
+        "不到 30 年，巧克力可能就买不到了。"
+      ],
+      "answerIndex": 3,
+      "evidenceSid": "p2s1",
+      "pill": "观点定位",
+      "cat": "四级真题阅读 · 2024年12月第2套 · 巧克力与全球变暖",
+      "hints": [
+        {
+          "title": "先定位",
+          "body": "把 assertion 当成「所声称的话」，找到科学家发言的位置。"
+        },
+        {
+          "title": "再辨析",
+          "body": "比较「少见」与「不复存在」，看哪一个保留了原话的程度。"
+        }
+      ],
+      "explain": "第二段首句说科学家声称巧克力到 2050 年可能不复存在。D 保留了「可能消失」的含义；原题按文中预测的语境写成不到 30 年。A 的「变得稀有」弱化了原文；B 和 C 把安慰作用或爱好者的情绪混到了科学家的断言中。"
+    },
+    {
+      "number": 53,
+      "prompt": "What would happen if the cacao farms were shifted to cooler mountainous areas?",
+      "promptZh": "如果把可可种植园迁往更凉爽的山区，会发生什么？",
+      "options": [
+        "A. The natural habitat of wildlife there would be ruined.",
+        "B. The cacao farmers would have a tough time to adapt.",
+        "C. The rainforests would be shrinking dramatically.",
+        "D. The quality of cocoa beans would suffer greatly."
+      ],
+      "optionsZh": [
+        "当地野生动物的自然栖息地会遭到破坏。",
+        "可可种植者会很难适应。",
+        "雨林会急剧缩小。",
+        "可可豆的品质会大幅下降。"
+      ],
+      "answerIndex": 0,
+      "evidenceSid": "p3s3",
+      "pill": "后果推断",
+      "cat": "四级真题阅读 · 2024年12月第2套 · 巧克力与全球变暖",
+      "hints": [
+        {
+          "title": "先定位",
+          "body": "题干假设种植园搬迁。找到第三段中搬去哪里的那句。"
+        },
+        {
+          "title": "再辨析",
+          "body": "连着读后一句的两难选择，看被占用的地方原来是什么。"
+        }
+      ],
+      "explain": "第三段说较凉爽的山区是野生动物栖息地，搬迁会让人面对「种可可还是保野生动物」的选择。因此 A 符合原文可推出的后果。B、C、D 分别谈种植者适应、雨林缩小和豆子品质，原文未将这些列为迁移后果。"
+    },
+    {
+      "number": 54,
+      "prompt": "What do we learn about the cacao farms in the crisis of global warming?",
+      "promptZh": "关于全球变暖危机中的可可种植园，我们了解到什么？",
+      "options": [
+        "A. They try to seek help from gene-editing scientists.",
+        "B. They decide to move to cooler mountainous areas.",
+        "C. They have suffered a lot due to a decrease in produce.",
+        "D. They have benefited by raising prices of cocoa beans."
+      ],
+      "optionsZh": [
+        "它们试图向从事基因编辑的科学家求助。",
+        "它们决定迁往更凉爽的山区。",
+        "它们因产出减少而受到很大损失。",
+        "它们通过提高可可豆价格得到了好处。"
+      ],
+      "answerIndex": 2,
+      "evidenceSid": "p4s1",
+      "pill": "因果细节",
+      "cat": "四级真题阅读 · 2024年12月第2套 · 巧克力与全球变暖",
+      "hints": [
+        {
+          "title": "先定位",
+          "body": "从题干的 crisis of global warming 找到对应段落。"
+        },
+        {
+          "title": "再辨析",
+          "body": "沿着句子找先受影响的是什么，以及后面提到的价格是因还是果。"
+        }
+      ],
+      "explain": "第四段说全球变暖已经严重影响种植园产量，并导致巧克力价格暴涨。C 把 yields 受损改述为产出下降造成损失。B 把之前的预测变成了已作决定；D 从巧克力涨价擅自推出种植园获利；A 没有原文依据。"
+    },
+    {
+      "number": 55,
+      "prompt": "What are scientists trying to do in the University of California’s new bio-sciences building?",
+      "promptZh": "在加利福尼亚大学新的生物科学楼里，科学家们正试图做什么？",
+      "options": [
+        "A. Build rows of refrigerated greenhouses for research on cacao seedlings.",
+        "B. Gene-edit cacao seedlings for them to withstand a drier, warmer climate.",
+        "C. Produce chocolates with the latest gene-editing technology.",
+        "D. Transplant the genes of tougher plants to cacao seedlings."
+      ],
+      "optionsZh": [
+        "建造一排排冷藏温室，用于研究可可幼苗。",
+        "对可可幼苗做基因编辑，使其能够耐受更干燥、更温暖的气候。",
+        "用最新的基因编辑技术制作巧克力。",
+        "把更耐受的植物的基因移植到可可幼苗上。"
+      ],
+      "answerIndex": 1,
+      "evidenceSid": "p6s3",
+      "pill": "目的定位",
+      "cat": "四级真题阅读 · 2024年12月第2套 · 巧克力与全球变暖",
+      "hints": [
+        {
+          "title": "先定位",
+          "body": "根据题干里的建筑名称定位到最后一段。"
+        },
+        {
+          "title": "再辨析",
+          "body": "把实验地点和实验目的分开读，特别留意段末的 to make …。"
+        }
+      ],
+      "explain": "末句说明研究对象是幼苗，目标是让可可作物在更暖、更干的气候中存活。B 中 withstand 对应 survive in。A 把实验设施当成目的；C 把幼苗研究说成直接生产巧克力；D 的基因移植未在原文提到。"
+    }
+  ],
+  "sentenceAnalysis": {
+    "p1s1": {
+      "translation": "巧克力能帮我们摆脱不少烦恼，尤其是情绪上的痛苦。",
+      "readingSteps": [
+        {
+          "en": "Chocolates save us from many things",
+          "zh": "巧克力能帮我们摆脱不少烦恼"
+        },
+        {
+          "en": "especially emotional distress",
+          "zh": "尤其是情绪上的痛苦"
+        }
+      ],
+      "grammar": [
+        {
+          "focus": "save us from many things",
+          "label": "save A from B",
+          "body": "把 A 从 B 中解救出来，或让 A 免受 B 之苦。这里说的是缓解困扰，不是说巧克力能治病。"
+        }
+      ]
+    },
+    "p1s2": {
+      "translation": "遇到麻烦时，巧克力会给我们安慰；作者用俏皮的说法，把这种感受比作将「快乐的卡路里」送入体内，让狂跳的心平静下来。",
+      "readingSteps": [
+        {
+          "en": "They comfort us in times of trouble",
+          "zh": "遇到麻烦时，巧克力会安慰我们"
+        },
+        {
+          "en": "calming down a racing heart",
+          "zh": "让狂跳的心平静下来"
+        },
+        {
+          "en": "by channelling happy calories inside us",
+          "zh": "通过把所谓「快乐的卡路里」送入我们体内"
+        }
+      ],
+      "grammar": [
+        {
+          "focus": "in times of trouble",
+          "label": "in times of",
+          "body": "表示「在……的时候」；trouble 在这里泛指遇到麻烦的处境。"
+        },
+        {
+          "focus": "calming down a racing heart",
+          "label": "逗号后的 -ing",
+          "body": "补充说明巧克力怎样使人感到安慰。a racing heart 是因紧张、激动等而跳得很快的心。"
+        },
+        {
+          "focus": "by channelling happy calories inside us",
+          "label": "by doing 表方式",
+          "body": "by + 动词 -ing 表示「通过做某事」；channel 作动词是「引导、输送」，happy calories 是俏皮的说法。"
+        }
+      ]
+    },
+    "p1s3": {
+      "translation": "我们都相信巧克力能让我们顿时开心起来！",
+      "readingSteps": [
+        {
+          "en": "We all have faith in chocolates",
+          "zh": "我们都相信巧克力"
+        },
+        {
+          "en": "to delight us in an instant",
+          "zh": "能让我们立刻开心起来"
+        }
+      ],
+      "grammar": [
+        {
+          "focus": "have faith in chocolates",
+          "label": "have faith in",
+          "body": "意思是「对……有信心」。后面的 to delight us 说清楚信任它能做到什么。"
+        },
+        {
+          "focus": "in an instant",
+          "label": "时间短语",
+          "body": "意思是「立刻、一瞬间」，与 instantly 等义。"
+        }
+      ]
+    },
+    "p2s1": {
+      "translation": "最近，科学家声称巧克力到 2050 年可能就不复存在，这让巧克力爱好者伤心不已！",
+      "readingSteps": [
+        {
+          "en": "Recently, chocolate lovers were heartbroken",
+          "zh": "最近，巧克力爱好者伤心不已"
+        },
+        {
+          "en": "as scientists claimed",
+          "zh": "因为科学家声称"
+        },
+        {
+          "en": "that they can become extinct by 2050",
+          "zh": "巧克力到 2050 年可能不复存在"
+        }
+      ],
+      "grammar": [
+        {
+          "focus": "as scientists claimed",
+          "label": "as 引出原因",
+          "body": "先读主干 chocolate lovers were heartbroken，再把 as 读成「因为」，说明他们难过的缘由。"
+        },
+        {
+          "focus": "they can become extinct by 2050",
+          "label": "指代与时间",
+          "body": "they 指上文的 chocolates，不指 scientists 或 lovers。by 2050 表示「最迟到 2050 年」；这是文中转述的说法。"
+        }
+      ]
+    },
+    "p2s2": {
+      "translation": "不过，听我说，我们有个好消息要告诉你。",
+      "readingSteps": [
+        {
+          "en": "But hey",
+          "zh": "不过，听我说"
+        },
+        {
+          "en": "we have some happy news for you",
+          "zh": "有个好消息要告诉你"
+        }
+      ],
+      "grammar": [
+        {
+          "focus": "But hey",
+          "label": "语气和转折",
+          "body": "But 从坏消息转到好消息；hey 是口语里的招呼，用来引起注意。"
+        }
+      ]
+    },
+    "p2s3": {
+      "translation": "科学家仍能帮助巧克力免于消失！",
+      "readingSteps": [
+        {
+          "en": "Scientists can still help",
+          "zh": "科学家仍能帮忙"
+        },
+        {
+          "en": "save chocolates from dying out",
+          "zh": "让巧克力免于消失"
+        }
+      ],
+      "grammar": [
+        {
+          "focus": "help save",
+          "label": "help + 动词原形",
+          "body": "help 后可直接接 save，也可用 help to save。"
+        },
+        {
+          "focus": "save chocolates from dying out",
+          "label": "save … from doing",
+          "body": "from 是介词，后接 -ing；die out 指某事物逐渐消失。"
+        }
+      ]
+    },
+    "p2s4": {
+      "translation": "如果你不知道科学家为什么说这种美妙的东西可能会消失，就让我们来告诉你缘由吧。",
+      "readingSteps": [
+        {
+          "en": "If you are not aware",
+          "zh": "如果你不清楚"
+        },
+        {
+          "en": "as to why scientists made the statement",
+          "zh": "科学家为什么会发表这个说法"
+        },
+        {
+          "en": "about the death of this wonderful thing",
+          "zh": "说这种美妙的东西可能会消失"
+        },
+        {
+          "en": "let us tell you the facts",
+          "zh": "就让我们告诉你缘由吧"
+        }
+      ],
+      "grammar": [
+        {
+          "focus": "as to why scientists made the statement",
+          "label": "as to 与间接疑问",
+          "body": "as to 表示「关于」；why 后是陈述语序 scientists made，不用疑问句的 did scientists make。"
+        },
+        {
+          "focus": "about the death of this wonderful thing",
+          "label": "后置修饰与指代",
+          "body": "about 短语接在 statement 后，说明说法的内容。this wonderful thing 指巧克力，death 在此借指消失。"
+        },
+        {
+          "focus": "let us tell you the facts",
+          "label": "let + 人 + 动词原形",
+          "body": "If 到逗号为止是条件；let us tell… 是主句，tell 不加 to。"
+        }
+      ]
+    },
+    "p2s5": {
+      "translation": "可可树生长在热带，需要十分特定的天气条件才能长得好；它们的种子用来制作巧克力。",
+      "readingSteps": [
+        {
+          "en": "Chocolate trees",
+          "zh": "可可树"
+        },
+        {
+          "en": "whose seeds are used to make chocolate",
+          "zh": "它们的种子被用来制作巧克力"
+        },
+        {
+          "en": "grow in the tropical plant world",
+          "zh": "生长在热带植物区"
+        },
+        {
+          "en": "and require very specific weather conditions to prosper",
+          "zh": "并需要十分特定的天气条件才能茁壮生长"
+        }
+      ],
+      "grammar": [
+        {
+          "focus": "whose seeds are used to make chocolate",
+          "label": "whose 非限制性定语从句",
+          "body": "whose seeds = the trees’ seeds。去掉逗号之间的补充说明，主干仍是 Chocolate trees grow … and require …。"
+        },
+        {
+          "focus": "are used to make chocolate",
+          "label": "be used to do",
+          "body": "这里是 use 的被动，表示「被用来做……」。be used to doing 才是「习惯于做……」。"
+        }
+      ]
+    },
+    "p3s1": {
+      "translation": "目前，全球一半的可可豆来自西非两个国家：科特迪瓦和加纳。",
+      "readingSteps": [
+        {
+          "en": "fifty percent of the world’s cocoa (可可) beans",
+          "zh": "全球百分之五十的可可豆"
+        },
+        {
+          "en": "come from two countries in West Africa",
+          "zh": "来自西非两个国家"
+        },
+        {
+          "en": "Côte d’Ivoire and Ghana",
+          "zh": "科特迪瓦和加纳"
+        }
+      ],
+      "grammar": [
+        {
+          "focus": "fifty percent of the world’s cocoa (可可) beans",
+          "label": "百分比短语",
+          "body": "先读 of 后面的量：全球可可豆；fifty percent 指其中一半。beans 是复数，所以用 come。"
+        }
+      ]
+    },
+    "p3s2": {
+      "translation": "科学家认为，由于全球变暖，到 2050 年，这两个国家的气温都会上升 3.8 华氏度，从而危及雨林里的可可种植园。",
+      "readingSteps": [
+        {
+          "en": "Scientists believe that",
+          "zh": "科学家认为"
+        },
+        {
+          "en": "both of these countries will experience a 3.8°F temperature increase by 2050",
+          "zh": "到 2050 年，这两个国家气温都会升高 3.8 华氏度"
+        },
+        {
+          "en": "due to global warming",
+          "zh": "由于全球变暖"
+        },
+        {
+          "en": "endangering the cacao (可可树) farms in the rainforests",
+          "zh": "从而危及雨林里的可可种植园"
+        }
+      ],
+      "grammar": [
+        {
+          "focus": "both of these countries",
+          "label": "指代",
+          "body": "指前一句的科特迪瓦和加纳。that 从两国气温变化讲起，引出科学家预测的内容。"
+        },
+        {
+          "focus": "due to global warming",
+          "label": "due to + 名词短语",
+          "body": "表示原因「由于全球变暖」。前面 by 2050 是到哪个时间点，二者功能不同。"
+        },
+        {
+          "focus": "endangering the cacao (可可树) farms in the rainforests",
+          "label": "-ing 说明结果",
+          "body": "前面的升温会危及种植园；endanger 是「使……处于危险中」。"
+        }
+      ]
+    },
+    "p3s3": {
+      "translation": "到那时，这些种植园将不得不迁往更凉爽的山区，而这些山区正是野生动物的自然栖息地。",
+      "readingSteps": [
+        {
+          "en": "These farms will then have to be shifted",
+          "zh": "到那时，这些种植园将不得不被迁移"
+        },
+        {
+          "en": "to cooler mountainous areas",
+          "zh": "迁往更凉爽的山区"
+        },
+        {
+          "en": "which are the natural habitat of wildlife",
+          "zh": "这些山区是野生动物的自然栖息地"
+        }
+      ],
+      "grammar": [
+        {
+          "focus": "have to be shifted",
+          "label": "不得不 + 被动",
+          "body": "have to 表示「不得不」，be shifted 是「被迁移」；then 指前文所说的升温发生之后。"
+        },
+        {
+          "focus": "which are the natural habitat of wildlife",
+          "label": "which 补充说明",
+          "body": "which 指 cooler mountainous areas。后半句点出迁移为何会影响野生动物。"
+        }
+      ]
+    },
+    "p3s4": {
+      "translation": "这就会带来一个两难的选择：是继续种可可，还是保护野生动物？",
+      "readingSteps": [
+        {
+          "en": "This will lead to some tough decisions",
+          "zh": "这会带来一些艰难的决定"
+        },
+        {
+          "en": "whether to grow chocolate or save wildlife",
+          "zh": "究竟是种可可，还是保护野生动物"
+        }
+      ],
+      "grammar": [
+        {
+          "focus": "This will lead to",
+          "label": "指代与因果",
+          "body": "This 指把种植园迁入野生动物栖息地这件事；lead to + 名词表示「导致……」。"
+        },
+        {
+          "focus": "whether to grow chocolate or save wildlife",
+          "label": "whether to do A or do B",
+          "body": "冒号后的内容解释两难在哪里；save 前省掉了重复的 to。grow chocolate 在这里是说种植生产巧克力所需的可可。"
+        }
+      ]
+    },
+    "p4s1": {
+      "translation": "不幸的是，全球变暖已经严重影响可可种植园的产量，导致巧克力价格飞涨。",
+      "readingSteps": [
+        {
+          "en": "Unfortunately",
+          "zh": "不幸的是"
+        },
+        {
+          "en": "the crisis of global warming has already had a serious negative impact",
+          "zh": "全球变暖危机已经造成严重的不利影响"
+        },
+        {
+          "en": "on cacao farms’ yields",
+          "zh": "影响的是可可种植园的产量"
+        },
+        {
+          "en": "leading to the prices of chocolates skyrocketing",
+          "zh": "从而导致巧克力价格飞涨"
+        }
+      ],
+      "grammar": [
+        {
+          "focus": "has already had a serious negative impact",
+          "label": "现在完成时和搭配",
+          "body": "has 是助动词，had 是 have 的过去分词。have an impact on 表示「对……有影响」。"
+        },
+        {
+          "focus": "the prices of chocolates skyrocketing",
+          "label": "名词 + -ing",
+          "body": "看清是 the prices（价格）在 skyrocketing（暴涨）；chocolates 只说明是什么的价格。"
+        }
+      ]
+    },
+    "p5s1": {
+      "translation": "不过，科学家正在尝试为这个问题寻找一种长久且环保的解决办法！",
+      "readingSteps": [
+        {
+          "en": "Scientists, however, are trying to find",
+          "zh": "不过，科学家正在尝试寻找"
+        },
+        {
+          "en": "a long-term and eco-friendly solution to this problem",
+          "zh": "解决这个问题的长久且环保的办法"
+        }
+      ],
+      "grammar": [
+        {
+          "focus": "however",
+          "label": "转折提示",
+          "body": "however 放在句中，两边用逗号隔开。前段写已出现的损失，这里转向应对办法。"
+        },
+        {
+          "focus": "solution to this problem",
+          "label": "solution to + 问题",
+          "body": "to 是介词，this problem 指升温使可可种植遇到的困难。"
+        }
+      ]
+    },
+    "p5s2": {
+      "translation": "他们正尝试用一种基因编辑技术改良可可树。按文中的说法，这种技术将使幼苗在更干燥、更温暖的气候中也能存活。",
+      "readingSteps": [
+        {
+          "en": "They are trying to modify the species",
+          "zh": "他们正试图改良这种植物"
+        },
+        {
+          "en": "with a gene-editing technology",
+          "zh": "使用一种基因编辑技术"
+        },
+        {
+          "en": "which will transform the seedlings into a species",
+          "zh": "这种技术会把幼苗改造成一种植物"
+        },
+        {
+          "en": "that survives even in a drier and warmer climate",
+          "zh": "这种植物即便在更干燥、更温暖的气候里也能存活"
+        }
+      ],
+      "grammar": [
+        {
+          "focus": "with a gene-editing technology",
+          "label": "with 表手段",
+          "body": "with 在这里是「用、借助」；they 指科学家，the species 指可可树。"
+        },
+        {
+          "focus": "which will transform the seedlings into a species",
+          "label": "which 补充说明技术",
+          "body": "which 指紧邻的那种技术；transform A into B 表示「把 A 改变成 B」。"
+        },
+        {
+          "focus": "that survives even in a drier and warmer climate",
+          "label": "that 定语从句",
+          "body": "that 修饰 a species，说明哪一种；even 是「即便」，加强后面气候条件的语气。"
+        }
+      ]
+    },
+    "p6s1": {
+      "translation": "据《商业内幕》报道，在加利福尼亚大学新建的生物科学楼里，冷藏温室中排列着一株株绿色的可可幼苗，供一项使用 CRISPR 技术的新实验使用。",
+      "readingSteps": [
+        {
+          "en": "According to a report by The Business Insider",
+          "zh": "据《商业内幕》的一篇报道"
+        },
+        {
+          "en": "in the University of California’s new bio-sciences building",
+          "zh": "在加利福尼亚大学新的生物科学楼里"
+        },
+        {
+          "en": "tiny green cacao seedlings are lined up in refrigerated greenhouses",
+          "zh": "绿色的可可幼苗在冷藏温室里排成一列列"
+        },
+        {
+          "en": "for a new experiment by using a technology called CRISPR",
+          "zh": "用于一项采用一种名为 CRISPR 的技术的新实验"
+        }
+      ],
+      "grammar": [
+        {
+          "focus": "According to a report by The Business Insider",
+          "label": "消息来源",
+          "body": "according to 引出信息出处；by The Business Insider 修饰 report，表示报道由谁发布。"
+        },
+        {
+          "focus": "tiny green cacao seedlings are lined up",
+          "label": "主干和被动语态",
+          "body": "先跳过开头两个地点或来源短语，主干是 seedlings are lined up（幼苗被排成行）。"
+        },
+        {
+          "focus": "a technology called CRISPR",
+          "label": "过去分词后置修饰",
+          "body": "called CRISPR 修饰 technology，相当于 that is called CRISPR。"
+        }
+      ]
+    },
+    "p6s2": {
+      "translation": "通过改变植物的 DNA，这项技术已在世界各地投入使用，用于让植物更耐受、成本更低。",
+      "readingSteps": [
+        {
+          "en": "By manipulating the DNA of plants",
+          "zh": "通过改变植物的 DNA"
+        },
+        {
+          "en": "this technology is already being used across the world",
+          "zh": "这项技术已经在全球投入使用"
+        },
+        {
+          "en": "to make plants tougher and cheaper",
+          "zh": "目的是让植物更耐受、成本更低"
+        }
+      ],
+      "grammar": [
+        {
+          "focus": "is already being used",
+          "label": "现在进行时的被动形式",
+          "body": "is being used 表示「正在被使用」；already 表示应用已经开始。"
+        },
+        {
+          "focus": "make plants tougher and cheaper",
+          "label": "make + 宾语 + 形容词",
+          "body": "plants 是宾语，tougher 和 cheaper 描述希望达到的结果。"
+        }
+      ]
+    },
+    "p6s3": {
+      "translation": "同样，在这项不同寻常的实验里，科学家将对幼苗的 DNA 做微小而精确的改动，以使可可作物能在更温暖、更干燥的气候中存活。",
+      "readingSteps": [
+        {
+          "en": "Similarly, in this unconventional experiment",
+          "zh": "同样，在这项不同寻常的实验中"
+        },
+        {
+          "en": "scientists will make tiny, precise changes to the DNA of the seedlings",
+          "zh": "科学家将对幼苗的 DNA 做细微而精确的改动"
+        },
+        {
+          "en": "to make the cocoa crops survive in warmer and drier climates",
+          "zh": "目的是让可可作物能在更温暖、更干燥的气候中存活"
+        }
+      ],
+      "grammar": [
+        {
+          "focus": "make tiny, precise changes to",
+          "label": "make changes to …",
+          "body": "意思是「对……做改动」。to 在这里是介词，后接 the DNA。"
+        },
+        {
+          "focus": "to make the cocoa crops survive",
+          "label": "目的与使役",
+          "body": "最前面的 to 引出目的；在 make + 宾语 + 动词原形 中，survive 前不用 to。"
+        }
+      ]
+    }
+  },
+  "queued": true,
+  "answers": {
+    "0": {
+      "chosenIdx": 0,
+      "ok": true,
+      "guess": false,
+      "hintsUsed": 0
+    },
+    "1": {
+      "chosenIdx": 3,
+      "ok": true,
+      "guess": false,
+      "hintsUsed": 1
+    },
+    "2": {
+      "chosenIdx": 0,
+      "ok": true,
+      "guess": false,
+      "hintsUsed": 0
+    },
+    "3": {
+      "chosenIdx": 0,
+      "ok": false,
+      "guess": false,
+      "hintsUsed": 0
+    },
+    "4": {
+      "chosenIdx": 1,
+      "ok": true,
+      "guess": false,
+      "hintsUsed": 0
+    }
+  },
+  "notes": [],
+  "completedAt": "2026-12-05T16:15:12+08:00",
+  "finishedLogged": true
+}

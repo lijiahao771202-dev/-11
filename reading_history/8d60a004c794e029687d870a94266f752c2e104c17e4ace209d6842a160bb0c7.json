@@ -1,0 +1,828 @@
+{
+  "id": "cet4-real-202412-set1-nature-html",
+  "title": "2024年12月四级真题 · 人与自然的联系",
+  "level": "CET-4",
+  "subtitle": "第1套 · Section C · Passage One · 第46—50题",
+  "queued": true,
+  "source": {
+    "liveUrl": "https://eol.nju.edu.cn/cet4/papers/202412-1.html",
+    "publisher": "南京大学在线四级资料",
+    "examLabel": "2024年12月",
+    "sourceSet": 1,
+    "passageIndex": 0,
+    "passageLabel": "Passage One",
+    "setNumberNote": "套号按南京大学在线资料标注；与懒笔记同套核对，题目参考答案一致。"
+  },
+  "paragraphs": [
+    {
+      "label": "P1",
+      "sentences": [
+        {
+          "sid": "real-s1",
+          "html": "The weakening of the human connection to nature might be good for economic growth but is bad for people."
+        },
+        {
+          "sid": "real-s2",
+          "html": "A tipping point was reached in 2020 when human-made materials—such as steel, concrete and plastic—were found to weigh more than all life on Earth."
+        },
+        {
+          "sid": "real-s3",
+          "html": "Continuing to grow concrete forests rather than real ones is shortsighted."
+        },
+        {
+          "sid": "real-s4",
+          "html": "Simply being in the nearest wood has such health benefits that the Woodland Trust successfully lobbied for it to be prescribed by doctors."
+        }
+      ]
+    },
+    {
+      "label": "P2",
+      "sentences": [
+        {
+          "sid": "real-s5",
+          "html": "Yet slipping from popular culture is the wonder and beauty of the natural world."
+        },
+        {
+          "sid": "real-s6",
+          "html": "For every three nature-related words in hit songs of the 1950s, researchers found, there was only slightly more than one 50 years later."
+        },
+        {
+          "sid": "real-s7",
+          "html": "It is not a moment too soon that teenagers will be able to take a natural history test, given that for decades children have been able to name more video game characters than wildlife species."
+        }
+      ]
+    },
+    {
+      "label": "P3",
+      "sentences": [
+        {
+          "sid": "real-s8",
+          "html": "Part of remedying this social disease would be for parliament to pass a \"right to grow\" law, allowing anyone to turn underused public spaces into vegetable and fruit gardens."
+        },
+        {
+          "sid": "real-s9",
+          "html": "The idea is for people to get back in touch with the soil—while producing food sustainably."
+        }
+      ]
+    },
+    {
+      "label": "P4",
+      "sentences": [
+        {
+          "sid": "real-s10",
+          "html": "Vegetable planting has a respectable tradition."
+        },
+        {
+          "sid": "real-s11",
+          "html": "In April 1649, locals responded to high prices and food shortages by cultivating vegetables on common land in Southern England."
+        },
+        {
+          "sid": "real-s12",
+          "html": "The practice of throwing seed bombs to turn vacant plots of land green took off in 1970s New York, and has been revived by green-thumbed social media influencers who defy local US regulations in a war on ugly spots in cities."
+        }
+      ]
+    },
+    {
+      "label": "P5",
+      "sentences": [
+        {
+          "sid": "real-s13",
+          "html": "Apart from the urgent task of providing more healthy nutrients to those who increasingly can't afford them, publicly accessible fruit and vegetable gardens connect what we eat to where it comes from—the means of production, if you will."
+        },
+        {
+          "sid": "real-s14",
+          "html": "They can make unlovely spaces lovely, and marry use and beauty as well as help promote a sense of community."
+        },
+        {
+          "sid": "real-s15",
+          "html": "Plants are also, of course, our first defence against species loss and climate change."
+        },
+        {
+          "sid": "real-s16",
+          "html": "Such planting is a small step for humanity—in the right direction."
+        }
+      ]
+    }
+  ],
+  "questions": [
+    {
+      "number": 46,
+      "pill": "段落主旨",
+      "cat": "四级真题阅读 · 2024年12月第1套 · 人与自然的联系",
+      "evidenceSid": "real-s1",
+      "hints": [
+        {
+          "title": "定位",
+          "body": "先读 P1 首句，找转折两边分别在评价什么。"
+        },
+        {
+          "title": "缩小范围",
+          "body": "用段末评价来验证观点。别让具体年份、材料例子替代主旨。"
+        }
+      ],
+      "explain": "P1 首句区分经济收益和对人的坏处，随后明确评价继续造「混凝土森林」很短视。2020 年只是例证，作者也没有否定一切人造材料。",
+      "prompt": "What does the author want to emphasise in the first paragraph?",
+      "options": [
+        "A. The year 2020 was a big turning point in human history.",
+        "B. Economic growth benefits people little in the long run.",
+        "C. It is unwise to weaken the human connection to nature.",
+        "D. It is harmful to mankind to use human-made materials."
+      ],
+      "answerIndex": 2
+    },
+    {
+      "number": 47,
+      "pill": "研究细节",
+      "cat": "四级真题阅读 · 2024年12月第1套 · 人与自然的联系",
+      "evidenceSid": "real-s6",
+      "hints": [
+        {
+          "title": "定位",
+          "body": "回到 P2 找研究者比较了什么。"
+        },
+        {
+          "title": "读比较",
+          "body": "比较的是同一类词在两个年代出现的情况。留意变化的方向。"
+        }
+      ],
+      "explain": "研究拿不同时期的热门歌曲作对比，发现自然相关词汇大幅减少，说明自然在流行文化里越来越少见。游戏角色是另一例子。",
+      "prompt": "What did researchers find about popular culture?",
+      "options": [
+        "A. It is increasingly detached from the natural world.",
+        "B. It is filled with all kinds of video game characters.",
+        "C. It is especially appealing to the taste of teenagers.",
+        "D. It is still impacted by the hit songs of the 1950s."
+      ],
+      "answerIndex": 0
+    },
+    {
+      "number": 48,
+      "pill": "作者建议",
+      "cat": "四级真题阅读 · 2024年12月第1套 · 人与自然的联系",
+      "evidenceSid": "real-s9",
+      "hints": [
+        {
+          "title": "定位",
+          "body": "读 P3，分清作者提到的政策工具和它要解决的问题。"
+        },
+        {
+          "title": "比范围",
+          "body": "看选项是否保留「谁可以做、做这件事为了什么」，留意有无过度扩大。"
+        }
+      ],
+      "explain": "种植权法允许人们在利用不足的公共空间种植果蔬。作者明说其中的目的，是重新接触土地、找回人与自然的联系；没要求所有公共空间都改成菜园。",
+      "prompt": "What does the author propose people do?",
+      "options": [
+        "A. Take measures to ensure sustainable food development.",
+        "B. Reconnect with nature through the right to grow.",
+        "C. Stand by the parliament in fighting social diseases.",
+        "D. Cover public spaces with fruit trees and vegetable plants."
+      ],
+      "answerIndex": 1
+    },
+    {
+      "number": 49,
+      "pill": "合并例证",
+      "cat": "四级真题阅读 · 2024年12月第1套 · 人与自然的联系",
+      "evidenceSid": "real-s11",
+      "hints": [
+        {
+          "title": "定位",
+          "body": "P4 有两个跨时代的例子：分别在解决什么问题？"
+        },
+        {
+          "title": "避开绝对化",
+          "body": "最早提到的例子不等于起源。另看美国例子中，参与者与法规是什么关系。"
+        }
+      ],
+      "explain": "英格兰例子说明种菜可缓解食物短缺；纽约的例子说明种植能给荒地增添绿色、改善城市环境。两处合起来指向供给与环境两种用途。",
+      "prompt": "What do we learn from the passage about vegetable planting?",
+      "options": [
+        "A. It all started in 1649 in Southern England.",
+        "B. It is protected by US government regulations.",
+        "C. It has long been used to increase food supply and improve urban landscape.",
+        "D. It has been popularised worldwide with the increasing influence of social media."
+      ],
+      "answerIndex": 2
+    },
+    {
+      "number": 50,
+      "pill": "区分作用",
+      "cat": "四级真题阅读 · 2024年12月第1套 · 人与自然的联系",
+      "evidenceSid": "real-s14",
+      "hints": [
+        {
+          "title": "定位",
+          "body": "看 P5，圈出题干要求排除的那类功能。"
+        },
+        {
+          "title": "回到原文",
+          "body": "找和空间改造、种植供给并列的第三类作用，看它是否直接关系到居民。"
+        }
+      ],
+      "explain": "作者在改善环境及实用价值之外，提到果蔬园还能培养社区归属感。原文讲植物有助于抵御物种流失与气候变化，也不是题项泛称的各种自然灾害。",
+      "prompt": "What can publicly accessible fruit and vegetable gardens do apart from their practical functions?",
+      "options": [
+        "A. Raise people's environmental awareness.",
+        "B. Add to the great variety of plant species.",
+        "C. Act as the first defence against natural disasters.",
+        "D. Enhance people's community spirit."
+      ],
+      "answerIndex": 3
+    }
+  ],
+  "sentenceAnalysis": {
+    "real-s1": {
+      "translation": "人与自然的联系变弱，或许能带来经济增长，却对人不利。",
+      "readingSteps": [
+        {
+          "zh": "人与自然的联系日渐减弱",
+          "en": "The weakening of the human connection to nature"
+        },
+        {
+          "zh": "或许有利于经济增长",
+          "en": "might be good for economic growth"
+        },
+        {
+          "zh": "却对人们不利",
+          "en": "but is bad for people"
+        }
+      ],
+      "grammar": [
+        {
+          "label": "先抓主语",
+          "body": "这里说的是「联系的减弱」这一变化。两个介词短语依次交代减弱的是什么、人与什么相联系。",
+          "focus": "The weakening of the human connection to nature"
+        },
+        {
+          "label": "转折后的立场",
+          "body": "前面用 might 保留可能性；后半句用 is 直接作判断。两个判断的主语相同。",
+          "focus": "but is bad for people"
+        }
+      ]
+    },
+    "real-s2": {
+      "translation": "2020 年出现了一个转折点：研究发现，钢材、混凝土、塑料等人造材料的总重量，已经超过地球上所有生物的总重量。",
+      "readingSteps": [
+        {
+          "zh": "2020 年达到了一个临界点",
+          "en": "A tipping point was reached in 2020"
+        },
+        {
+          "zh": "当年，人造材料",
+          "en": "when human-made materials"
+        },
+        {
+          "zh": "例如钢材、混凝土和塑料",
+          "en": "such as steel, concrete and plastic"
+        },
+        {
+          "zh": "被发现比地球上所有生物加起来还重",
+          "en": "were found to weigh more than all life on Earth"
+        }
+      ],
+      "grammar": [
+        {
+          "label": "关键转折点",
+          "body": "指事情的发展跨过关键门槛。后面的重量对比具体说明这个门槛是什么。",
+          "focus": "tipping point"
+        },
+        {
+          "label": "什么时候？",
+          "body": "引出修饰 2020 年的定语从句；破折号里的例子拿掉，从句仍有主语和谓语。",
+          "focus": "when"
+        },
+        {
+          "label": "被发现……",
+          "body": "被动结构里，后面的不定式交代研究发现的事实。称重的是人造材料；比较的是双方的总重量。",
+          "focus": "were found to weigh"
+        }
+      ]
+    },
+    "real-s3": {
+      "translation": "继续造一片片混凝土建筑、却不留真正的森林，是短视的做法。",
+      "readingSteps": [
+        {
+          "zh": "继续造混凝土森林",
+          "en": "Continuing to grow concrete forests"
+        },
+        {
+          "zh": "而非真正的森林",
+          "en": "rather than real ones"
+        },
+        {
+          "zh": "这种做法很短视",
+          "en": "is shortsighted"
+        }
+      ],
+      "grammar": [
+        {
+          "label": "比喻",
+          "body": "把密集的建筑比成森林；这里不是说种植混凝土。",
+          "focus": "concrete forests"
+        },
+        {
+          "label": "比较与替代",
+          "body": "后半边的 ones 代替复数名词 forests，形容词 real 意思是真正由树木组成的。",
+          "focus": "rather than real ones"
+        },
+        {
+          "label": "找主谓",
+          "body": "谓语是 is，前面整件事做主语。形容词指只看眼前利益、忽略后果。",
+          "focus": "is shortsighted"
+        }
+      ]
+    },
+    "real-s4": {
+      "translation": "光是在附近的林子里待一待就很有益健康，因此林地信托组织成功说服有关方面，让医生可以把这种做法开进处方。",
+      "readingSteps": [
+        {
+          "zh": "只是在附近的树林里待一待",
+          "en": "Simply being in the nearest wood"
+        },
+        {
+          "zh": "就能给健康带来很大益处",
+          "en": "has such health benefits"
+        },
+        {
+          "zh": "所以林地信托组织成功推动了这件事",
+          "en": "that the Woodland Trust successfully lobbied"
+        },
+        {
+          "zh": "让医生可以把这种做法开进处方",
+          "en": "for it to be prescribed by doctors"
+        }
+      ],
+      "grammar": [
+        {
+          "label": "一件事作主语",
+          "body": "动名词短语表示「在林子里待一待」这件事，simply 修饰「待一待」；它不是在形容树木。",
+          "focus": "Simply being in the nearest wood"
+        },
+        {
+          "label": "程度引出结果",
+          "body": "such 修饰名词短语，that 引出效果：健康收益大到足以促成后面的倡议。",
+          "focus": "such health benefits that"
+        },
+        {
+          "label": "推动某事获批",
+          "body": "lobby 表示为某种做法游说、争取。it 指在林中待一待；后面的被动不定式表示「这种做法由医生开进处方」。",
+          "focus": "lobbied for it to be prescribed by doctors"
+        }
+      ]
+    },
+    "real-s5": {
+      "translation": "可是，自然界的奇妙与美，正在从流行文化中慢慢淡出。",
+      "readingSteps": [
+        {
+          "zh": "可是，正在从流行文化淡出",
+          "en": "Yet slipping from popular culture"
+        },
+        {
+          "zh": "的是自然界的奇妙与美",
+          "en": "is the wonder and beauty of the natural world"
+        }
+      ],
+      "grammar": [
+        {
+          "label": "倒装：谁在淡出？",
+          "body": "把主语还原到前面：自然界的奇妙和美正在淡出。slipping 这里是渐渐消失，不是滑倒。",
+          "focus": "Yet slipping from popular culture"
+        },
+        {
+          "label": "承接上段并转折",
+          "body": "上段说走进自然有好处，这里转向它在文化中变得越来越不显眼。",
+          "focus": "Yet"
+        }
+      ]
+    },
+    "real-s6": {
+      "translation": "研究者发现：如果把 20 世纪 50 年代热门歌曲里的自然相关词汇量记作三份，那么 50 年后只剩一份多一点。",
+      "readingSteps": [
+        {
+          "zh": "以 20 世纪 50 年代热门歌里的三个自然类词作基准",
+          "en": "For every three nature-related words in hit songs of the 1950s"
+        },
+        {
+          "zh": "研究者发现",
+          "en": "researchers found"
+        },
+        {
+          "zh": "50 年后只剩一个多一点",
+          "en": "there was only slightly more than one 50 years later"
+        }
+      ],
+      "grammar": [
+        {
+          "label": "用比例作对照",
+          "body": "意思是「每当早期有三个，后期就只有一个多一点」，不是全体歌曲里一共只有三次。",
+          "focus": "For every three"
+        },
+        {
+          "label": "插入说明",
+          "body": "这里交代谁发现的。略过插入语，前面的比例基准和后面的存在句可直接连着读。",
+          "focus": "researchers found"
+        },
+        {
+          "label": "数量与省略",
+          "body": "one 后省略「与自然相关的词」；slightly 修饰超过的幅度，比一个多不多。",
+          "focus": "only slightly more than one"
+        }
+      ]
+    },
+    "real-s7": {
+      "translation": "青少年将有机会参加自然史考试，这个安排来得正是时候：几十年来，孩子们能叫出名字的电子游戏角色，比能叫出名字的野生物种还多。",
+      "readingSteps": [
+        {
+          "zh": "真是时候了，再早也不为过",
+          "en": "It is not a moment too soon"
+        },
+        {
+          "zh": "青少年将能参加自然史考试",
+          "en": "that teenagers will be able to take a natural history test"
+        },
+        {
+          "zh": "鉴于几十年来，孩子们能够说出名字的",
+          "en": "given that for decades children have been able to name"
+        },
+        {
+          "zh": "游戏角色比野生物种更多",
+          "en": "more video game characters than wildlife species"
+        }
+      ],
+      "grammar": [
+        {
+          "label": "固定表达",
+          "body": "和「太早了」相反，not 把 too soon 否定掉：这件好事已经等了很久，现在落实正及时。",
+          "focus": "It is not a moment too soon"
+        },
+        {
+          "label": "形式主语",
+          "body": "句首的 it 先占主语位，that 从句说明究竟什么事来得及时。",
+          "focus": "that teenagers will be able to take a natural history test"
+        },
+        {
+          "label": "鉴于……",
+          "body": "在这里给出理由，后面可直接接有主语和动词的句子。",
+          "focus": "given that"
+        },
+        {
+          "label": "比较两边",
+          "body": "比较的是孩子能说出名称的角色数与物种数；than 后不必再把「孩子能够说出名字」完整重复一次。",
+          "focus": "more video game characters than wildlife species"
+        }
+      ]
+    },
+    "real-s8": {
+      "translation": "要改善这种现象，一个办法是由议会通过《种植权》法，让任何人都能把利用不足的公共空间变成果蔬园。",
+      "readingSteps": [
+        {
+          "zh": "改善这种社会问题的一个办法",
+          "en": "Part of remedying this social disease"
+        },
+        {
+          "zh": "是由议会通过允许种植的法律",
+          "en": "would be for parliament to pass a \"right to grow\" law"
+        },
+        {
+          "zh": "让任何人都可以把……改成……",
+          "en": "allowing anyone to turn"
+        },
+        {
+          "zh": "把利用不足的公共空间改成果蔬园",
+          "en": "underused public spaces into vegetable and fruit gardens"
+        }
+      ],
+      "grammar": [
+        {
+          "label": "不是医学上的病",
+          "body": "this 指前文人们日益疏离自然。of 后用动名词，表示「解决这种状况」是要做的事。",
+          "focus": "Part of remedying this social disease"
+        },
+        {
+          "label": "是谁去通过法律？",
+          "body": "for 引入通过法律的动作执行者，to pass 是执行的动作。would 表示提出一种办法。",
+          "focus": "would be for parliament to pass"
+        },
+        {
+          "label": "法律带来的权限",
+          "body": "分词块补充说明法案会允许什么；turn A into B 是把 A 改造成 B。",
+          "focus": "allowing anyone to turn underused public spaces into vegetable and fruit gardens"
+        }
+      ]
+    },
+    "real-s9": {
+      "translation": "想法是让人们重新接触土地，同时用可持续的方式生产食物。",
+      "readingSteps": [
+        {
+          "zh": "这个构想是让人们",
+          "en": "The idea is for people"
+        },
+        {
+          "zh": "重新接触土地",
+          "en": "to get back in touch with the soil"
+        },
+        {
+          "zh": "同时以可持续的方式生产食物",
+          "en": "while producing food sustainably"
+        }
+      ],
+      "grammar": [
+        {
+          "label": "重新接触",
+          "body": "指恢复与土壤、种植的直接联系。back 表示恢复到从前的状态。",
+          "focus": "get back in touch with the"
+        },
+        {
+          "label": "省略同一个主语",
+          "body": "while 后的动作也是「人们」在做，可理解成「在他们生产食物的同时」。",
+          "focus": "while producing food sustainably"
+        }
+      ]
+    },
+    "real-s10": {
+      "translation": "种菜向来是一个值得肯定的传统。",
+      "readingSteps": [
+        {
+          "zh": "种植蔬菜",
+          "en": "Vegetable planting"
+        },
+        {
+          "zh": "是有根基、值得肯定的传统",
+          "en": "has a respectable tradition"
+        }
+      ],
+      "grammar": [
+        {
+          "label": "活动作主语",
+          "body": "中心是 planting，vegetable 说明种的是蔬菜；把两个词合起来读作一件事。",
+          "focus": "Vegetable planting"
+        },
+        {
+          "label": "评价其价值",
+          "body": "这里肯定这一传统，下一句才用历史事件说明由来。",
+          "focus": "respectable tradition"
+        }
+      ]
+    },
+    "real-s11": {
+      "translation": "1649 年 4 月，英格兰南部的居民在公用土地上种菜，以应对高物价和食物短缺。",
+      "readingSteps": [
+        {
+          "zh": "1649 年 4 月",
+          "en": "In April 1649"
+        },
+        {
+          "zh": "当地人应对高物价和缺粮",
+          "en": "locals responded to high prices and food shortages"
+        },
+        {
+          "zh": "做法是在英格兰南部的公用土地上种菜",
+          "en": "by cultivating vegetables on common land in Southern England"
+        }
+      ],
+      "grammar": [
+        {
+          "label": "所应对的问题",
+          "body": "to 后接问题或情况。后面有两项：物价高、食物短缺。",
+          "focus": "responded to"
+        },
+        {
+          "label": "怎么应对？",
+          "body": "by 加动名词交代做法；不是「由蔬菜所作」。",
+          "focus": "by cultivating vegetables"
+        },
+        {
+          "label": "公用土地",
+          "body": "common 描述土地的使用性质；这里不是「普通土地」。",
+          "focus": "common land"
+        }
+      ]
+    },
+    "real-s12": {
+      "translation": "用「种子炸弹」让空地变绿的做法，在 20 世纪 70 年代的纽约流行起来。如今，擅长园艺的社媒创作者无视美国当地规则，让这套做法再次流行，想改造城市里难看的角落。",
+      "readingSteps": [
+        {
+          "zh": "投撒种子团的做法",
+          "en": "The practice of throwing seed bombs"
+        },
+        {
+          "zh": "目的是让空置地块变绿",
+          "en": "to turn vacant plots of land green"
+        },
+        {
+          "zh": "在 20 世纪 70 年代的纽约开始流行",
+          "en": "took off in 1970s New York"
+        },
+        {
+          "zh": "后来由园艺社媒创作者带回大众视野",
+          "en": "and has been revived by green-thumbed social media influencers"
+        },
+        {
+          "zh": "他们不顾当地规定，想改造城市里难看的角落",
+          "en": "who defy local US regulations in a war on ugly spots in cities"
+        }
+      ],
+      "grammar": [
+        {
+          "label": "什么是种子炸弹？",
+          "body": "指把种子裹成团投撒出去，以便在闲置地上发芽，不涉及真正的爆炸。",
+          "focus": "seed bombs"
+        },
+        {
+          "label": "让某物变成某个样子",
+          "body": "turn 后一个宾语加表示结果的形容词 green，不用另补介词。",
+          "focus": "to turn vacant plots of land green"
+        },
+        {
+          "label": "迅速走红",
+          "body": "此处主语是一种做法，所以不是飞机起飞，也不是把衣服脱掉。",
+          "focus": "took off"
+        },
+        {
+          "label": "两个谓语共享同一主语",
+          "body": "先在当时兴起，后来又被带火。后半段是现在完成时的被动，强调做法重新流行。",
+          "focus": "and has been revived"
+        },
+        {
+          "label": "会养花种菜",
+          "body": "这个形容词指擅长园艺，不是说手指呈绿色。",
+          "focus": "green-thumbed"
+        },
+        {
+          "label": "who 指人",
+          "body": "指前面的社媒创作者，他们不顾当地规定；不是说种子违反法规。",
+          "focus": "who defy local US regulations"
+        }
+      ]
+    },
+    "real-s13": {
+      "translation": "向越来越难以负担健康饮食的人提供营养，是一项紧迫工作。开放的果蔬园还让大家知道吃的东西从哪里来，也就是看见食物如何生产出来。",
+      "readingSteps": [
+        {
+          "zh": "除了急需给人提供更多健康营养",
+          "en": "Apart from the urgent task of providing more healthy nutrients to"
+        },
+        {
+          "zh": "他们是越来越负担不起的人",
+          "en": "those who increasingly can't afford them"
+        },
+        {
+          "zh": "对公众开放的果蔬园还能把两头连起来",
+          "en": "publicly accessible fruit and vegetable gardens connect"
+        },
+        {
+          "zh": "一头是我们吃的东西，一头是它的来源",
+          "en": "what we eat to where it comes from"
+        },
+        {
+          "zh": "姑且说，就是食物的生产环节",
+          "en": "the means of production, if you will"
+        }
+      ],
+      "grammar": [
+        {
+          "label": "除了……还……",
+          "body": "句首先讲果蔬园的一项作用，后面再添一项，此处不表示排除。",
+          "focus": "Apart from"
+        },
+        {
+          "label": "两个代词别串了",
+          "body": "those 指负担吃力的人，who 修饰这些人；them 回指前面的健康营养来源。",
+          "focus": "those who increasingly can't afford them"
+        },
+        {
+          "label": "连接什么和什么？",
+          "body": "从 connect 找主句谓语。两个从句分别表示「吃的东西」和「食物的来源」，it 指食物。",
+          "focus": "connect what we eat to where it comes from"
+        },
+        {
+          "label": "作者的插话",
+          "body": "用来提醒读者这是一个借用的说法，可以译为「姑且这么说」。will 在这里不表示将来。",
+          "focus": "if you will"
+        }
+      ]
+    },
+    "real-s14": {
+      "translation": "果蔬园能把难看的地方变好看，将实用和美观结合起来，还能增强社区归属感。",
+      "readingSteps": [
+        {
+          "zh": "它们能把不美观的地方变得好看",
+          "en": "They can make unlovely spaces lovely"
+        },
+        {
+          "zh": "还把实用性与美感结合起来",
+          "en": "and marry use and beauty"
+        },
+        {
+          "zh": "并帮助增强社区归属感",
+          "en": "as well as help promote a sense of community"
+        }
+      ],
+      "grammar": [
+        {
+          "label": "使某物变得……",
+          "body": "宾语是原本不好看的地点；后一个形容词是改造结果。",
+          "focus": "make unlovely spaces lovely"
+        },
+        {
+          "label": "把两者结合",
+          "body": "marry 在这里指让实用性和审美结合。use 在此是名词。",
+          "focus": "marry use and beauty"
+        },
+        {
+          "label": "继续加作用",
+          "body": "连接语后补充第三点。a sense 表示主观感受，community 指人们对自己所在社区的联结。",
+          "focus": "as well as help promote a sense of community"
+        }
+      ]
+    },
+    "real-s15": {
+      "translation": "当然，面对物种流失和气候变化，植物也是我们最直接的第一道防线。",
+      "readingSteps": [
+        {
+          "zh": "当然，植物也是",
+          "en": "Plants are also, of course"
+        },
+        {
+          "zh": "应对物种流失与气候变化的第一道防线",
+          "en": "our first defence against species loss and climate change"
+        }
+      ],
+      "grammar": [
+        {
+          "label": "补充观点",
+          "body": "also 增补好处；of course 是插入的语气表达，略过它仍能读出主干。",
+          "focus": "are also, of course"
+        },
+        {
+          "label": "防范什么？",
+          "body": "against 后面的两项都是这道防线要应对的威胁。",
+          "focus": "first defence against species loss and climate change"
+        }
+      ]
+    },
+    "real-s16": {
+      "translation": "这样的种植对人类来说是一小步，却是朝正确方向迈出去的一步。",
+      "readingSteps": [
+        {
+          "zh": "这种种植是人类迈出的一小步",
+          "en": "Such planting is a small step for humanity"
+        },
+        {
+          "zh": "方向是对的",
+          "en": "in the right direction"
+        }
+      ],
+      "grammar": [
+        {
+          "label": "上文指代",
+          "body": "Such 指前文在公共空间种植果蔬的做法。",
+          "focus": "Such planting"
+        },
+        {
+          "label": "收束作者立场",
+          "body": "破折号后强调这一步有价值。行动规模虽小，却有助于恢复人与自然的联系。",
+          "focus": "in the right direction"
+        }
+      ]
+    }
+  },
+  "zhSummary": "从自然在生活与文化中淡出切入，提出让人们参与公共空间种植，并用历史和当代例子解释这种做法的价值。",
+  "answers": {
+    "0": {
+      "chosenIdx": 2,
+      "ok": true,
+      "guess": false,
+      "hintsUsed": 0
+    },
+    "1": {
+      "chosenIdx": 0,
+      "ok": true,
+      "guess": false,
+      "hintsUsed": 0
+    },
+    "2": {
+      "chosenIdx": 3,
+      "ok": false,
+      "guess": false,
+      "hintsUsed": 0
+    },
+    "3": {
+      "chosenIdx": 2,
+      "ok": true,
+      "guess": false,
+      "hintsUsed": 0
+    },
+    "4": {
+      "chosenIdx": 2,
+      "ok": false,
+      "guess": false,
+      "hintsUsed": 0
+    }
+  },
+  "notes": [],
+  "sourceSnapshot": true,
+  "completedAt": "2026-12-04T23:00:37+08:00",
+  "finishedLogged": true
+}

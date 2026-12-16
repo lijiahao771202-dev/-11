@@ -1,0 +1,2205 @@
+{
+  "version": 1,
+  "groups": [
+    {
+      "id": "finance",
+      "topic": "阅读场景",
+      "title": "初入大学的理财困境",
+      "anchor": "想象刚上大学就要独自管钱，作者把这种处境比作不会游泳就下海。",
+      "updated": "2026-12-14",
+      "nodes": [
+        {
+          "noteId": 1796455456735,
+          "term": "disservice",
+          "branch": "缺少准备",
+          "gloss": "损害某人的利益",
+          "relation": "不给学生理财教育就是 do them a disservice，后面没穿救生衣的比喻说明这种不利。",
+          "primary": true
+        },
+        {
+          "noteId": 1796455461781,
+          "term": "headfirst",
+          "branch": "缺少准备",
+          "gloss": "一头扎进",
+          "relation": "dive headfirst into 是一下子投入大学生活，和 life jacket 一起构成水上比喻。",
+          "primary": true
+        },
+        {
+          "noteId": 1796455473558,
+          "term": "life jacket",
+          "branch": "缺少准备",
+          "gloss": "救生衣",
+          "relation": "刚入学就一头扎进理财的海里，连 life jacket 都没有，形容缺少最基本的保障。",
+          "primary": true
+        },
+        {
+          "noteId": 1796541692490,
+          "term": "look for",
+          "branch": "怎么补上这一课",
+          "gloss": "寻找",
+          "relation": "look for information 是先去找资料，知道具体术语后才好 look it up。"
+        },
+        {
+          "noteId": 1796541692891,
+          "term": "look up",
+          "branch": "怎么补上这一课",
+          "gloss": "查阅",
+          "relation": "look for 是寻找，look up a term 是在词典中查这个术语的意思。"
+        },
+        {
+          "noteId": 1796541694790,
+          "term": "go over",
+          "branch": "把知识用起来",
+          "gloss": "复查",
+          "relation": "go over the numbers 是把数字仔细过一遍，比 look through 看得更细。"
+        }
+      ]
+    },
+    {
+      "id": "cocoa",
+      "topic": "阅读场景",
+      "title": "从可可豆到巧克力",
+      "anchor": "从吃巧克力时的安慰，想到可可减产对价格的影响。",
+      "updated": "2026-12-14",
+      "nodes": [
+        {
+          "noteId": 1796457661123,
+          "term": "racing",
+          "branch": "吃下巧克力",
+          "gloss": "心怦怦直跳",
+          "relation": "a racing heart 是需要平静下来的心，channelling 引出作者打趣的安慰方式。",
+          "primary": true
+        },
+        {
+          "noteId": 1796457671092,
+          "term": "channelling",
+          "branch": "吃下巧克力",
+          "gloss": "把……输送进去",
+          "relation": "作者把巧克力的热量说成能输送快乐的东西，用来解释如何安抚 a racing heart。",
+          "primary": true
+        },
+        {
+          "noteId": 1796458025924,
+          "term": "beans",
+          "branch": "追到原料",
+          "gloss": "可可豆",
+          "relation": "cocoa beans 是巧克力的原料，别和种植实验里的 seedlings 幼苗混淆。",
+          "primary": true
+        },
+        {
+          "noteId": 1796457768346,
+          "term": "dying out",
+          "branch": "追到原料",
+          "gloss": "逐渐消失",
+          "relation": "dying out 说的是作者担心巧克力消失，和价格 skyrocketing 是两种不同的风险。",
+          "primary": true
+        },
+        {
+          "noteId": 1796458206451,
+          "term": "skyrocketing",
+          "branch": "追到原料",
+          "gloss": "价格猛涨",
+          "relation": "可可减产，文中说巧克力价格 skyrocketing。这个词说涨得很快，不只是价格高。",
+          "primary": true
+        }
+      ]
+    },
+    {
+      "id": "seedlings",
+      "topic": "阅读场景",
+      "title": "温室里的可可幼苗",
+      "anchor": "从温室全景看到一排排幼苗，再看研究对象发生了什么变化。",
+      "updated": "2026-12-14",
+      "nodes": [
+        {
+          "noteId": 1796458439252,
+          "term": "refrigerated",
+          "branch": "看温室",
+          "gloss": "经冷却的",
+          "relation": "refrigerated 描写温室的温度，lined up 描写里面幼苗的摆放方式。",
+          "primary": true
+        },
+        {
+          "noteId": 1796458431152,
+          "term": "lined up",
+          "branch": "看温室",
+          "gloss": "排成一行",
+          "relation": "seedlings are lined up 让你看见一排排幼苗。这里是被摆好，不是自己排队。",
+          "primary": true
+        },
+        {
+          "noteId": 1796458391677,
+          "term": "seedlings",
+          "branch": "看温室",
+          "gloss": "幼苗",
+          "relation": "从 beans 的豆粒想到刚长出的 seedlings，温室里排成行的是幼苗。",
+          "primary": true
+        },
+        {
+          "noteId": 1796458462529,
+          "term": "unconventional",
+          "branch": "看变化",
+          "gloss": "非常规的",
+          "relation": "unconventional 评价实验的做法，tiny 形容改动的幅度，两词说的是不同方面。",
+          "primary": true
+        },
+        {
+          "noteId": 1796458366828,
+          "term": "manipulating",
+          "branch": "看变化",
+          "gloss": "有意调整",
+          "relation": "manipulating 说明有意作出改变，tiny 进一步说这种改动的幅度很小。",
+          "primary": true
+        },
+        {
+          "noteId": 1796458386052,
+          "term": "tiny",
+          "branch": "看变化",
+          "gloss": "微小的",
+          "relation": "tiny changes 是幅度非常小的变化，variant 则指有差异的版本或类型。",
+          "primary": true
+        },
+        {
+          "noteId": 1796461751278,
+          "term": "variant",
+          "branch": "看变化",
+          "gloss": "变体",
+          "relation": "tiny 描述差异小，variant 指与原型有差异的一种形式。变体不一定由人为调整产生。",
+          "primary": true
+        }
+      ]
+    },
+    {
+      "id": "voices",
+      "topic": "表达辨析",
+      "title": "一句话的弦外之音",
+      "anchor": "一封休假自动回复，听起来像主动休息，还是被迫离岗？",
+      "updated": "2026-12-14",
+      "nodes": [
+        {
+          "noteId": 1796539780512,
+          "term": "utterance",
+          "branch": "说了什么",
+          "gloss": "说出的话",
+          "relation": "an utterance 是一段具体话语。分析它给人的感觉时，可以用 as opposed to 对比两种理解。",
+          "primary": true
+        },
+        {
+          "noteId": 1796634224557,
+          "term": "maintain",
+          "branch": "说了什么",
+          "gloss": "坚持认为",
+          "relation": "utterance 指一句话本身，maintain that 后面才接说话人坚持的主张。"
+        },
+        {
+          "noteId": 1796539986709,
+          "term": "as opposed to",
+          "branch": "两种解读",
+          "gloss": "而不是",
+          "relation": "用 A as opposed to B 对照被迫停工和主动休假，前后两项平行。",
+          "primary": true
+        },
+        {
+          "noteId": 1796539995033,
+          "term": "be held against one's will",
+          "branch": "两种解读",
+          "gloss": "违背意愿被扣留",
+          "relation": "against one’s will 突出本人不愿意。原文把休假说成被迫离岗，和自愿休假形成反差。",
+          "primary": true
+        },
+        {
+          "noteId": 1796891735258,
+          "term": "compulsory",
+          "branch": "两种解读",
+          "gloss": "强制的",
+          "relation": "compulsory 说规则要求你做，against your will 说你本人不愿意，制度要求和个人意愿要分开。"
+        }
+      ]
+    },
+    {
+      "id": "look",
+      "topic": "短语动词",
+      "title": "look 的八种去向",
+      "anchor": "把目光放在钥匙、词典、过去和未来上，想想接下来要做什么。",
+      "updated": "2026-12-14",
+      "nodes": [
+        {
+          "noteId": 1796541692490,
+          "term": "look for",
+          "branch": "找东西或信息",
+          "gloss": "寻找",
+          "relation": "look for my keys 是到处找钥匙。look up a word 是知道要查哪个词，再去查资料。",
+          "primary": true
+        },
+        {
+          "noteId": 1796541692891,
+          "term": "look up",
+          "branch": "找东西或信息",
+          "gloss": "查资料",
+          "relation": "look up a word 是查词义，look into a problem 是调查问题的来龙去脉。",
+          "primary": true
+        },
+        {
+          "noteId": 1796541693090,
+          "term": "look into",
+          "branch": "找东西或信息",
+          "gloss": "深入调查",
+          "relation": "look through a report 可以先快速翻阅，look into a problem 则要深挖原因。",
+          "primary": true
+        },
+        {
+          "noteId": 1796541693290,
+          "term": "look through",
+          "branch": "找东西或信息",
+          "gloss": "浏览",
+          "relation": "look through the report 先通览报告，有疑点再 look into it。",
+          "primary": true
+        },
+        {
+          "noteId": 1796541692689,
+          "term": "look after",
+          "branch": "照看与警觉",
+          "gloss": "照料",
+          "relation": "look after the cat 是负责照料猫。look for the cat 则是猫不见了，到处找它。",
+          "primary": true
+        },
+        {
+          "noteId": 1796541693441,
+          "term": "look out",
+          "branch": "照看与警觉",
+          "gloss": "当心",
+          "relation": "看到车开来喊 Look out! 是即时警告。keep away from 则告诉对方该远离什么。",
+          "primary": true
+        },
+        {
+          "noteId": 1796541693591,
+          "term": "look back on",
+          "branch": "时间方向",
+          "gloss": "回顾",
+          "relation": "look back on school days 是回望过去，和 look forward to 的时间方向相反。",
+          "primary": true
+        },
+        {
+          "noteId": 1796541693790,
+          "term": "look forward to",
+          "branch": "时间方向",
+          "gloss": "期待",
+          "relation": "look forward to seeing you 指向未来。这里 to 是介词，后面用 seeing。",
+          "primary": true
+        }
+      ]
+    },
+    {
+      "id": "movement",
+      "topic": "短语动词",
+      "title": "go 和 come 的方向",
+      "anchor": "把自己放在门口，听朋友说“我回来了”和“我得回去”。",
+      "updated": "2026-12-14",
+      "nodes": [
+        {
+          "noteId": 1796541694191,
+          "term": "go out",
+          "branch": "从这里离开",
+          "gloss": "外出",
+          "relation": "go out for dinner 强调出门吃饭，go away 更强调离开这里。",
+          "primary": true
+        },
+        {
+          "noteId": 1796541694590,
+          "term": "go away",
+          "branch": "从这里离开",
+          "gloss": "走开",
+          "relation": "go away 是从这里离开，come back 是回到说话人所在的地方。",
+          "primary": true
+        },
+        {
+          "noteId": 1796541694390,
+          "term": "go back",
+          "branch": "从这里离开",
+          "gloss": "回去",
+          "relation": "go back to the office 是回办公室去，换成等你回来的人说，就是 come back。",
+          "primary": true
+        },
+        {
+          "noteId": 1796541695596,
+          "term": "come in",
+          "branch": "朝这里靠近",
+          "gloss": "进来",
+          "relation": "站在门里面招呼人 Come in，先前邀请对方来串门可以说 come over。",
+          "primary": true
+        },
+        {
+          "noteId": 1796541696250,
+          "term": "come over",
+          "branch": "朝这里靠近",
+          "gloss": "来串门",
+          "relation": "come over for dinner 是来我家吃饭。到门口，我再说 Come in。",
+          "primary": true
+        },
+        {
+          "noteId": 1796541696042,
+          "term": "come back",
+          "branch": "朝这里靠近",
+          "gloss": "回来",
+          "relation": "come back 是回到这里，go back 是回到别处，区别在说话人站在哪边。",
+          "primary": true
+        }
+      ]
+    },
+    {
+      "id": "meeting",
+      "topic": "短语动词",
+      "title": "开会时怎么提出问题",
+      "anchor": "想象会议里有人发问，大家讨论，最后提出办法。",
+      "updated": "2026-12-14",
+      "nodes": [
+        {
+          "noteId": 1796541695190,
+          "term": "go ahead",
+          "branch": "开始发言",
+          "gloss": "请继续或请开始",
+          "relation": "Go ahead and ask 是允许对方开口，go on talking 则是继续已经在做的事。"
+        },
+        {
+          "noteId": 1796541696640,
+          "term": "come up",
+          "branch": "开始发言",
+          "gloss": "话题被提起",
+          "relation": "The question came up 以问题为主语。换成人主动提，就用 bring up the question。",
+          "primary": true
+        },
+        {
+          "noteId": 1796541697241,
+          "term": "bring up",
+          "branch": "开始发言",
+          "gloss": "主动提及",
+          "relation": "I brought it up 是我主动提起。It came up 只说话题出现了，不交代谁提的。",
+          "primary": true
+        },
+        {
+          "noteId": 1796541693090,
+          "term": "look into",
+          "branch": "从调查到答案",
+          "gloss": "调查",
+          "relation": "问题 came up 之后，先 look into it 调查，再想解决办法。"
+        },
+        {
+          "noteId": 1796541705964,
+          "term": "find out",
+          "branch": "从调查到答案",
+          "gloss": "查明事实",
+          "relation": "find out why 侧重把原因弄清楚，figure out how 常突出自己动脑找办法。",
+          "primary": true
+        },
+        {
+          "noteId": 1796541706165,
+          "term": "figure out",
+          "branch": "从调查到答案",
+          "gloss": "想明白",
+          "relation": "figure out 侧重通过思考弄懂，come up with 则强调提出一个办法。",
+          "primary": true
+        },
+        {
+          "noteId": 1796541696841,
+          "term": "come up with",
+          "branch": "从调查到答案",
+          "gloss": "想出方案",
+          "relation": "A problem came up 是问题出现。We came up with a solution 才是我们想出方案。",
+          "primary": true
+        }
+      ]
+    },
+    {
+      "id": "launch",
+      "topic": "短语动词",
+      "title": "从创业到产品上市",
+      "anchor": "想象成立工作室，推出新产品，再看它带来的收入与变化。",
+      "updated": "2026-12-14",
+      "nodes": [
+        {
+          "noteId": 1796541700691,
+          "term": "set up",
+          "branch": "启动与实施",
+          "gloss": "成立",
+          "relation": "set up a company 是成立公司，set out to do 强调开始着手的目标。",
+          "primary": true
+        },
+        {
+          "noteId": 1796541701116,
+          "term": "set out",
+          "branch": "启动与实施",
+          "gloss": "着手做",
+          "relation": "set out to learn 先定下要做什么，carry out a plan 是把计划付诸行动。"
+        },
+        {
+          "noteId": 1796541702505,
+          "term": "carry out",
+          "branch": "启动与实施",
+          "gloss": "执行",
+          "relation": "carry out a survey 是实施调查，carry on doing 则强调原来的事继续下去。",
+          "primary": true
+        },
+        {
+          "noteId": 1796541697590,
+          "term": "bring out",
+          "branch": "发布与结果",
+          "gloss": "推出产品",
+          "relation": "The company brings out a phone 由公司主动推出。产品自己作主语可用 comes out。",
+          "primary": true
+        },
+        {
+          "noteId": 1796541695840,
+          "term": "come out",
+          "branch": "发布与结果",
+          "gloss": "出版或上市",
+          "relation": "Her book comes out 是书出版了。出版社主动推出这本书可以说 bring out the book。",
+          "primary": true
+        },
+        {
+          "noteId": 1796541697790,
+          "term": "bring in",
+          "branch": "发布与结果",
+          "gloss": "带来收入",
+          "relation": "bring in money 说赚进多少钱，bring about change 说促成了什么变化。",
+          "primary": true
+        },
+        {
+          "noteId": 1796541697990,
+          "term": "bring about",
+          "branch": "发布与结果",
+          "gloss": "引起变化",
+          "relation": "bring about 后面接结果，如 changes。说带来收入时常用 bring in money。",
+          "primary": true
+        }
+      ]
+    },
+    {
+      "id": "transfer",
+      "topic": "短语动词",
+      "title": "物品的去向",
+      "anchor": "在教室发资料、还书、拿走餐盘，再想想东西最后归谁。",
+      "updated": "2026-12-14",
+      "nodes": [
+        {
+          "noteId": 1796541706365,
+          "term": "take off",
+          "branch": "拿走与带回",
+          "gloss": "脱掉或摘下",
+          "relation": "take off your shoes 是让鞋离开脚。take away the shoes 才是把鞋从这里拿走。",
+          "primary": true
+        },
+        {
+          "noteId": 1796541706514,
+          "term": "take away",
+          "branch": "拿走与带回",
+          "gloss": "拿走",
+          "relation": "take away the plates 把盘子从桌上拿走，bring them back 又把它们带回来。",
+          "primary": true
+        },
+        {
+          "noteId": 1796541697390,
+          "term": "bring back",
+          "branch": "拿走与带回",
+          "gloss": "带回来",
+          "relation": "bring back the book 强调带回这里，give it back 更强调还给原主。",
+          "primary": true
+        },
+        {
+          "noteId": 1796541698190,
+          "term": "give back",
+          "branch": "拿走与带回",
+          "gloss": "归还",
+          "relation": "give back 是把借来的东西还给原主。give away 则可能是把自己的东西送人。",
+          "primary": true
+        },
+        {
+          "noteId": 1796541698398,
+          "term": "give away",
+          "branch": "分发与领取",
+          "gloss": "赠送",
+          "relation": "give away old clothes 说无偿送掉。give out worksheets 说分发给一群人。"
+        },
+        {
+          "noteId": 1796541698591,
+          "term": "give out",
+          "branch": "分发与领取",
+          "gloss": "分发",
+          "relation": "老师 give out worksheets 是发下去，学生 hand in homework 则是交上去。"
+        },
+        {
+          "noteId": 1796721918995,
+          "term": "pick up",
+          "branch": "分发与领取",
+          "gloss": "领取",
+          "relation": "老师让你 pick up a workbook，是你去领取。老师逐一发给学生则用 give out。"
+        }
+      ]
+    },
+    {
+      "id": "persistence",
+      "topic": "短语动词",
+      "title": "坚持、跟上与放弃",
+      "anchor": "想象每天练英语，分清继续做、维持水平和跟上别人。",
+      "updated": "2026-12-14",
+      "nodes": [
+        {
+          "noteId": 1796541693991,
+          "term": "go on",
+          "branch": "继续手上的事",
+          "gloss": "继续",
+          "relation": "go on reading 是接着读，和 carry on reading 接近。go ahead 可以在还没开始时表示许可。",
+          "primary": true
+        },
+        {
+          "noteId": 1796541702743,
+          "term": "carry on",
+          "branch": "继续手上的事",
+          "gloss": "继续进行",
+          "relation": "carry on working 是接着工作，carry out a task 是执行一项任务。",
+          "primary": true
+        },
+        {
+          "noteId": 1796541698992,
+          "term": "keep on",
+          "branch": "继续手上的事",
+          "gloss": "持续做",
+          "relation": "keep on practising 强调反复练下去，keep up the good work 是保持已经有的好表现。",
+          "primary": true
+        },
+        {
+          "noteId": 1796541699192,
+          "term": "keep up",
+          "branch": "参照谁的速度",
+          "gloss": "保持水平",
+          "relation": "keep up the good work 是保持自己的表现。后面要带跟随的对象，用 keep up with。",
+          "primary": true
+        },
+        {
+          "noteId": 1796541699341,
+          "term": "keep up with",
+          "branch": "参照谁的速度",
+          "gloss": "跟上",
+          "relation": "keep up with my friends 需要有参照对象。只鼓励保持下去，可以说 Keep it up!",
+          "primary": true
+        },
+        {
+          "noteId": 1796541705765,
+          "term": "give up",
+          "branch": "停止的原因",
+          "gloss": "放弃尝试",
+          "relation": "give up doing 是停止尝试，give in to pressure 则是顶不住压力而让步。"
+        },
+        {
+          "noteId": 1796541698793,
+          "term": "give in",
+          "branch": "停止的原因",
+          "gloss": "屈服或让步",
+          "relation": "give in to pressure 是向压力让步。give up a plan 才是放弃计划本身。"
+        },
+        {
+          "noteId": 1796624746374,
+          "term": "stick / stick to",
+          "branch": "停止的原因",
+          "gloss": "坚持与持续",
+          "relation": "人 stick to a plan 是坚持计划，习惯 sticks 是习惯本身持续下来。"
+        }
+      ]
+    },
+    {
+      "id": "break",
+      "topic": "短语动词",
+      "title": "break 之后发生了什么",
+      "anchor": "先看主语是车、人还是火灾，再判断有没有接地点。",
+      "updated": "2026-12-14",
+      "nodes": [
+        {
+          "noteId": 1796541699691,
+          "term": "break down",
+          "branch": "原有状态中断",
+          "gloss": "出故障",
+          "relation": "车坏了用 break down，两个人分手用 break up，先看什么东西出了问题。",
+          "primary": true
+        },
+        {
+          "noteId": 1796541699891,
+          "term": "break up",
+          "branch": "原有状态中断",
+          "gloss": "分手",
+          "relation": "They broke up 说恋爱关系结束。The car broke down 则是机器停止工作。",
+          "primary": true
+        },
+        {
+          "noteId": 1796541700091,
+          "term": "break out",
+          "branch": "原有状态中断",
+          "gloss": "突然爆发",
+          "relation": "A fire broke out 说火灾突然发生。Someone broke in 说有人闯入。",
+          "primary": true
+        },
+        {
+          "noteId": 1796541700290,
+          "term": "break in",
+          "branch": "说不说地点",
+          "gloss": "强行闯入",
+          "relation": "只说有人闯入用 Someone broke in。要把地点接在后面，改用 broke into the house。",
+          "primary": true
+        },
+        {
+          "noteId": 1796541700490,
+          "term": "break into",
+          "branch": "说不说地点",
+          "gloss": "闯入某处",
+          "relation": "break into 后直接接地点，如 a house。地点不说出来时可用 break in。",
+          "primary": true
+        }
+      ]
+    },
+    {
+      "id": "journey",
+      "topic": "日常场景",
+      "title": "从出门到退房",
+      "anchor": "把一次旅程拆成出发、到站、入住和离开。",
+      "updated": "2026-12-14",
+      "nodes": [
+        {
+          "noteId": 1796541700919,
+          "term": "set off",
+          "branch": "上路",
+          "gloss": "动身",
+          "relation": "set off for the airport 是朝机场出发。set out to do 则强调着手做什么。",
+          "primary": true
+        },
+        {
+          "noteId": 1796541705365,
+          "term": "drop off",
+          "branch": "上路",
+          "gloss": "顺路送到",
+          "relation": "drop me off at the station 是把我送到车站后离开。代词 me 放在中间。",
+          "primary": true
+        },
+        {
+          "noteId": 1796541701945,
+          "term": "run into",
+          "branch": "上路",
+          "gloss": "偶遇某人",
+          "relation": "run into an old friend 是意外遇见人，come across an old photo 是偶然发现旧物。"
+        },
+        {
+          "noteId": 1796541696441,
+          "term": "come across",
+          "branch": "上路",
+          "gloss": "偶然碰到",
+          "relation": "come across 既可偶遇人也可偶然发现东西。找钥匙时主动寻找用 look for。",
+          "primary": true
+        },
+        {
+          "noteId": 1796541704167,
+          "term": "check in",
+          "branch": "住店",
+          "gloss": "办理入住",
+          "relation": "到酒店先 check in，离开前再 check out。时间方向正好相反。",
+          "primary": true
+        },
+        {
+          "noteId": 1796541704365,
+          "term": "check out",
+          "branch": "住店",
+          "gloss": "办理退房",
+          "relation": "check out before noon 是中午前退房。check in 是到店登记入住。",
+          "primary": true
+        }
+      ]
+    },
+    {
+      "id": "road",
+      "topic": "日常场景",
+      "title": "路上的警告与反应",
+      "anchor": "听到警报后，有人避开危险，有人却对反复提醒感到厌烦。",
+      "updated": "2026-12-14",
+      "nodes": [
+        {
+          "noteId": 1796541693441,
+          "term": "look out",
+          "branch": "发出提醒",
+          "gloss": "小心",
+          "relation": "Look out! 是立即提醒危险。Keep away from the edge 还指出要远离的位置。"
+        },
+        {
+          "noteId": 1796541699490,
+          "term": "keep away from",
+          "branch": "发出提醒",
+          "gloss": "远离",
+          "relation": "keep away from the edge 强调保持距离，run away 则是已经跑开了。",
+          "primary": true
+        },
+        {
+          "noteId": 1796541701744,
+          "term": "run away",
+          "branch": "发出提醒",
+          "gloss": "逃跑",
+          "relation": "run away 是跑离现场。run into a friend 在另一张卡里却是偶然遇见朋友。"
+        },
+        {
+          "noteId": 1796637071250,
+          "term": "error-proof",
+          "branch": "为什么会出错",
+          "gloss": "能防错的",
+          "relation": "far from error-proof 表示远不能保证不出错，annoyed 的驾驶者可能忽略警告。",
+          "primary": true
+        },
+        {
+          "noteId": 1796637354205,
+          "term": "annoyed",
+          "branch": "为什么会出错",
+          "gloss": "感到烦躁的",
+          "relation": "提示太多使人 annoyed，结果可能忽视警告，这解释了系统为何未必 error-proof。",
+          "primary": true
+        },
+        {
+          "noteId": 1796541702290,
+          "term": "run over",
+          "branch": "为什么会出错",
+          "gloss": "车轮碾过",
+          "relation": "run over a toy 描述车轮压过玩具。run into a friend 在你的例句中是偶遇。"
+        }
+      ]
+    },
+    {
+      "id": "forms",
+      "topic": "日常场景",
+      "title": "填表、提交与核查",
+      "anchor": "想象报名前拿出便签，抄下地址，填好表格再交出去。",
+      "updated": "2026-12-14",
+      "nodes": [
+        {
+          "noteId": 1796541703565,
+          "term": "write down",
+          "branch": "信息进表格",
+          "gloss": "记下来",
+          "relation": "write down an address 只要求记下来，fill in an address 还要填进指定的栏位。",
+          "primary": true
+        },
+        {
+          "noteId": 1796541703367,
+          "term": "fill in",
+          "branch": "信息进表格",
+          "gloss": "填写",
+          "relation": "fill in a form 把表填好，hand it in 才是把它交上去。",
+          "primary": true
+        },
+        {
+          "noteId": 1796541703165,
+          "term": "hand in",
+          "branch": "信息进表格",
+          "gloss": "上交",
+          "relation": "hand in homework 是你交上去，give out worksheets 是老师发下来。",
+          "primary": true
+        },
+        {
+          "noteId": 1796541694790,
+          "term": "go over",
+          "branch": "提交前核对",
+          "gloss": "仔细核对",
+          "relation": "交之前 go over the answers 是仔细检查，leave out a step 是跳过某个步骤。"
+        },
+        {
+          "noteId": 1796893607527,
+          "term": "leave out",
+          "branch": "提交前核对",
+          "gloss": "省略或漏掉",
+          "relation": "leave out careful checking 就是省掉核查。要补上这步，可以 go over the answers。",
+          "primary": true
+        },
+        {
+          "noteId": 1796891735258,
+          "term": "compulsory",
+          "branch": "提交前核对",
+          "gloss": "强制的",
+          "relation": "compulsory 本身表示必须做。填表时看见这个词，就知道这一项不能随便 leave out。",
+          "primary": true
+        }
+      ]
+    },
+    {
+      "id": "plans",
+      "topic": "日常场景",
+      "title": "一通电话改约时间",
+      "anchor": "电话里先请对方稍等，再决定会议照常、延期还是取消。",
+      "updated": "2026-12-14",
+      "nodes": [
+        {
+          "noteId": 1796541705165,
+          "term": "hold on",
+          "branch": "电话两端",
+          "gloss": "稍等",
+          "relation": "Hold on 是请对方别挂断，hang up 才是结束这通电话。",
+          "primary": true
+        },
+        {
+          "noteId": 1796541704567,
+          "term": "hang up",
+          "branch": "电话两端",
+          "gloss": "挂断电话",
+          "relation": "hang up 结束当前通话，call back 是稍后再打回来。",
+          "primary": true
+        },
+        {
+          "noteId": 1796541704766,
+          "term": "call back",
+          "branch": "电话两端",
+          "gloss": "回电话",
+          "relation": "call you back 是给你回电话，call off the meeting 是取消会议，听清最后的小词。",
+          "primary": true
+        },
+        {
+          "noteId": 1796461753899,
+          "term": "take place",
+          "branch": "安排的去向",
+          "gloss": "举行或发生",
+          "relation": "The meeting takes place 说会议举行。安排改变时看是 put off 还是 call off。",
+          "primary": true
+        },
+        {
+          "noteId": 1796541705565,
+          "term": "put off",
+          "branch": "安排的去向",
+          "gloss": "推迟",
+          "relation": "put off the meeting until Friday 还会开，只是推到周五。call off 才是取消这次会议。",
+          "primary": true
+        },
+        {
+          "noteId": 1796541704965,
+          "term": "call off",
+          "branch": "安排的去向",
+          "gloss": "取消",
+          "relation": "call off the match 是取消这场比赛。put it off 仍打算换个时间举行。",
+          "primary": true
+        },
+        {
+          "noteId": 1796541701547,
+          "term": "set back",
+          "branch": "安排的去向",
+          "gloss": "使进度推迟",
+          "relation": "The rain set us back 是外因拖慢进度。We put it off 是我们主动决定延期。"
+        }
+      ]
+    },
+    {
+      "id": "sleep",
+      "topic": "日常场景",
+      "title": "从熬夜到闹钟响",
+      "anchor": "想象昨晚赶稿太迟，早上七点闹钟响了，人却还很困。",
+      "updated": "2026-12-14",
+      "nodes": [
+        {
+          "noteId": 1796541703965,
+          "term": "stay up",
+          "branch": "前一晚",
+          "gloss": "熬夜",
+          "relation": "stay up late 说很晚还没睡，sleep-deprived 描述缺觉后的状态。",
+          "primary": true
+        },
+        {
+          "noteId": 1796624738725,
+          "term": "sleep-deprived",
+          "branch": "前一晚",
+          "gloss": "睡眠不足的",
+          "relation": "连续 stay up 写小说，第二天可能感到 sleep-deprived。一个是行为，一个是状态。",
+          "primary": true
+        },
+        {
+          "noteId": 1796541695340,
+          "term": "go off",
+          "branch": "早晨",
+          "gloss": "闹钟响起",
+          "relation": "The alarm goes off 是闹钟响，I wake up 才是人醒。两件事不一定同时发生。",
+          "primary": true
+        },
+        {
+          "noteId": 1796541703766,
+          "term": "wake up",
+          "branch": "早晨",
+          "gloss": "醒来",
+          "relation": "人 wake up，闹钟 goes off。wake someone up 则表示叫醒某人。",
+          "primary": true
+        },
+        {
+          "noteId": 1796541697040,
+          "term": "come down with",
+          "branch": "描述不舒服",
+          "gloss": "开始生病",
+          "relation": "come down with a cold 是开始患感冒，sleep-deprived 只说明缺觉，两者不能相互推出。",
+          "primary": true
+        },
+        {
+          "noteId": 1796541692689,
+          "term": "look after",
+          "branch": "描述不舒服",
+          "gloss": "照料",
+          "relation": "朋友 come down with a cold 后，你可以 look after them，表示在生病期间照顾他们。"
+        }
+      ]
+    },
+    {
+      "id": "habits",
+      "topic": "TED",
+      "title": "摆脱一成不变的生活",
+      "anchor": "回想 Matt Cutts 的三十天挑战，从整天坐在电脑前到骑车上班。",
+      "updated": "2026-12-14",
+      "nodes": [
+        {
+          "noteId": 1796623067839,
+          "term": "rut",
+          "branch": "原来的生活",
+          "gloss": "老套路",
+          "relation": "rut 是困住人的老套路。把它放进 stuck in a rut，就能描述自己卡在这种状态里。",
+          "primary": true
+        },
+        {
+          "noteId": 1796624698347,
+          "term": "stuck in a rut",
+          "branch": "原来的生活",
+          "gloss": "陷入一成不变的生活",
+          "relation": "rut 是老套路，stuck 说明被困住。想讲改变前后，可以接 go from A to B。",
+          "primary": true
+        },
+        {
+          "noteId": 1796624730887,
+          "term": "desk-dwelling computer nerd",
+          "branch": "原来的生活",
+          "gloss": "整天坐在电脑前的电脑迷",
+          "relation": "讲者用这个身份填入 go from A to B 的 A，B 则是骑车上班的人。",
+          "primary": true
+        },
+        {
+          "noteId": 1796624726405,
+          "term": "go from A to B",
+          "branch": "动手改变",
+          "gloss": "从 A 变成 B",
+          "relation": "from 后放原来的样子，to 后放新样子。想想从电脑迷到骑车上班的转变。",
+          "primary": true
+        },
+        {
+          "noteId": 1796624722479,
+          "term": "subtract A from B",
+          "branch": "动手改变",
+          "gloss": "从 B 中去掉 A",
+          "relation": "subtract a habit from your life 是从生活里减掉习惯。和 go from A to B 对照，看清 from 后放什么。",
+          "primary": true
+        },
+        {
+          "noteId": 1796624735137,
+          "term": "from scratch",
+          "branch": "动手改变",
+          "gloss": "从零开始",
+          "relation": "from scratch 指没有现成的基础，譬如从白纸写起。go from A to B 则明确说出前后两种状态。",
+          "primary": true
+        },
+        {
+          "noteId": 1796624703707,
+          "term": "turn out",
+          "branch": "看结果",
+          "gloss": "结果发现",
+          "relation": "It turns out 接发现的事实。讲者用它引出在生活里增加或减去一种习惯的体验。",
+          "primary": true
+        },
+        {
+          "noteId": 1796624741381,
+          "term": "a ton of fun / for fun",
+          "branch": "看结果",
+          "gloss": "很好玩与为了好玩",
+          "relation": "a ton of fun 评价活动有多好玩，for fun 解释为什么骑车上班。",
+          "primary": true
+        },
+        {
+          "noteId": 1796624746374,
+          "term": "stick / stick to",
+          "branch": "看结果",
+          "gloss": "习惯持续与人坚持",
+          "relation": "习惯作主语说 The habit sticks，人作主语说 I stick to the plan。先看谁在坚持。",
+          "primary": true
+        }
+      ]
+    },
+    {
+      "id": "quantity",
+      "topic": "表达辨析",
+      "title": "够不够与还剩多少",
+      "anchor": "想象几个人赶着交作业，先数人，再看还剩多少时间。",
+      "updated": "2026-12-14",
+      "nodes": [
+        {
+          "noteId": 1796624707484,
+          "term": "few / a few",
+          "branch": "看名词",
+          "gloss": "几乎没人或还有几人",
+          "relation": "few people 和 a few people 都数人。换成不可数的时间，改用 little 和 a little。",
+          "primary": true
+        },
+        {
+          "noteId": 1796624714129,
+          "term": "little / a little",
+          "branch": "看名词",
+          "gloss": "几乎没时间或还有一点",
+          "relation": "little time 听起来不够，a little time 还有一点。人可以数，所以换成 few 或 a few。",
+          "primary": true
+        },
+        {
+          "noteId": 1796541701318,
+          "term": "set aside",
+          "branch": "看消耗",
+          "gloss": "留出",
+          "relation": "set aside twenty minutes 先给阅读留出时间，阅读本身又会 use up 一部分时间。"
+        },
+        {
+          "noteId": 1796888411096,
+          "term": "uses up",
+          "branch": "看消耗",
+          "gloss": "用掉",
+          "relation": "The workshop uses up time 以活动为主语。We run out of time 以时间耗尽的人为主语。"
+        },
+        {
+          "noteId": 1796541702091,
+          "term": "run out of",
+          "branch": "看消耗",
+          "gloss": "用完",
+          "relation": "a little time left 表示还有一点时间。run out of time 则表示可用时间已耗尽。"
+        }
+      ]
+    },
+    {
+      "id": "ambition",
+      "topic": "阅读场景",
+      "title": "勤奋、野心与转向",
+      "anchor": "想象创业者推进一项计划，遇到新情况时要判断坚持还是转向。",
+      "updated": "2026-12-14",
+      "nodes": [
+        {
+          "noteId": 1796629628541,
+          "term": "entrepreneurial",
+          "branch": "投入与回报",
+          "gloss": "创业的",
+          "relation": "entrepreneurial community 指创业群体，industriousness 指一个人肯下功夫的品质。",
+          "primary": true
+        },
+        {
+          "noteId": 1796632241781,
+          "term": "industriousness",
+          "branch": "投入与回报",
+          "gloss": "勤奋",
+          "relation": "industriousness 说勤勉，stubbornness 说固执。都能表现为不放弃，评价却很不同。",
+          "primary": true
+        },
+        {
+          "noteId": 1796630600591,
+          "term": "materialistically",
+          "branch": "投入与回报",
+          "gloss": "在物质层面",
+          "relation": "materialistically successful 限定了成功的衡量角度，不能直接推出某人有多勤奋。",
+          "primary": true
+        },
+        {
+          "noteId": 1796630706094,
+          "term": "stubbornness",
+          "branch": "坚持的代价",
+          "gloss": "固执",
+          "relation": "industriousness 是肯努力，stubbornness 是明知情况变了也不愿意调整。",
+          "primary": true
+        },
+        {
+          "noteId": 1796630377442,
+          "term": "disastrous",
+          "branch": "坚持的代价",
+          "gloss": "后果严重的",
+          "relation": "把失败看成 disastrous，可能让人害怕偏离计划。a departure 本身只说明有变化。",
+          "primary": true
+        },
+        {
+          "noteId": 1796630249921,
+          "term": "straying",
+          "branch": "同一动作的两种说法",
+          "gloss": "偏离",
+          "relation": "straying from the plan 以动作来讲偏离，a departure from the plan 把它说成一件事。",
+          "primary": true
+        },
+        {
+          "noteId": 1796630521392,
+          "term": "departure",
+          "branch": "同一动作的两种说法",
+          "gloss": "背离",
+          "relation": "a departure from 指与原计划有出入。用动词表达同一层意思可以说 stray from。",
+          "primary": true
+        }
+      ]
+    },
+    {
+      "id": "housing",
+      "topic": "阅读场景",
+      "title": "谁享用城市的便利设施",
+      "anchor": "对比一户人家的私人泳池和许多人共用的市政泳池。",
+      "updated": "2026-12-14",
+      "nodes": [
+        {
+          "noteId": 1796632149828,
+          "term": "single-family home",
+          "branch": "住的地方",
+          "gloss": "单户住宅",
+          "relation": "single-family home 描述供谁居住，amenities 描述房子或周边有哪些便利设施。",
+          "primary": true
+        },
+        {
+          "noteId": 1796631799588,
+          "term": "amenities",
+          "branch": "住的地方",
+          "gloss": "便利设施",
+          "relation": "泳池可以是私人住宅的 amenity，也可以是市政府提供的 municipal pool。",
+          "primary": true
+        },
+        {
+          "noteId": 1796632292931,
+          "term": "municipal",
+          "branch": "住的地方",
+          "gloss": "市政的",
+          "relation": "municipal 指城市政府管理或提供。与私人住宅里的设施对比，先问谁在管理。",
+          "primary": true
+        },
+        {
+          "noteId": 1796632462380,
+          "term": "affluent",
+          "branch": "分配与评价",
+          "gloss": "富裕的",
+          "relation": "the affluent 指富人这一群体。原文追问他们买得起的设施与其他人能使用的设施有何差异。",
+          "primary": true
+        },
+        {
+          "noteId": 1796632403084,
+          "term": "ethical",
+          "branch": "分配与评价",
+          "gloss": "伦理上的",
+          "relation": "设施给谁使用是分配问题，追问这种分配公不公平，就进入 ethical questions。",
+          "primary": true
+        },
+        {
+          "noteId": 1796632241781,
+          "term": "industriousness",
+          "branch": "分配与评价",
+          "gloss": "勤奋",
+          "relation": "说大房子是对 industriousness 的回报，是对分配是否公平的一种看法，不能由富裕反推勤奋。"
+        }
+      ]
+    },
+    {
+      "id": "nutrition",
+      "topic": "阅读场景",
+      "title": "饮食热点与真实需要",
+      "anchor": "看到巧克力或高蛋白食品的广告，分清口味、关注度和实际需要。",
+      "updated": "2026-12-14",
+      "nodes": [
+        {
+          "noteId": 1796645613430,
+          "term": "deficiency",
+          "branch": "个人需要",
+          "gloss": "营养素缺乏",
+          "relation": "protein deficiency 说摄入不足。dedicated athlete 可能需要更多蛋白质，却不等于已经缺乏。",
+          "primary": true
+        },
+        {
+          "noteId": 1796645881687,
+          "term": "dedicated",
+          "branch": "个人需要",
+          "gloss": "投入训练的",
+          "relation": "dedicated athlete 是训练投入的运动员。是否有 deficiency 要另看实际摄入和需要。",
+          "primary": true
+        },
+        {
+          "noteId": 1796645950585,
+          "term": "in turns",
+          "branch": "轮流成为焦点",
+          "gloss": "轮流地",
+          "relation": "in turns 说脂肪和糖先后受到批评，spotlight 指各时期大家关注的焦点。",
+          "primary": true
+        },
+        {
+          "noteId": 1796646050258,
+          "term": "spotlight",
+          "branch": "轮流成为焦点",
+          "gloss": "关注焦点",
+          "relation": "in the spotlight 是处在焦点。关注度高不等于人们真有某种营养 deficiency。",
+          "primary": true
+        },
+        {
+          "noteId": 1796457671092,
+          "term": "channelling",
+          "branch": "轮流成为焦点",
+          "gloss": "输送",
+          "relation": "channelling happy calories 是把热量说成能传递快乐的俏皮表达。和 protein deficiency 这种营养判断分开理解。"
+        }
+      ]
+    },
+    {
+      "id": "mail",
+      "topic": "人工智能",
+      "title": "垃圾邮件过滤器",
+      "anchor": "一封承诺免费奖品的邮件，和老师通知领取免费练习册的邮件，都可能写着 free。",
+      "updated": "2026-12-14",
+      "nodes": [
+        {
+          "noteId": 1796721819571,
+          "term": "prizes",
+          "branch": "相同线索",
+          "gloss": "奖品",
+          "relation": "free prizes 可能是垃圾邮件的诱饵，但看到 free 也可能只是老师通知领取资料。",
+          "primary": true
+        },
+        {
+          "noteId": 1796721918995,
+          "term": "pick up",
+          "branch": "相同线索",
+          "gloss": "去领取",
+          "relation": "pick up your free workbook 是正常通知。和 free prizes 放在一起，能看出只凭 free 判断的风险。",
+          "primary": true
+        },
+        {
+          "noteId": 1796723062155,
+          "term": "newsletter",
+          "branch": "相同线索",
+          "gloss": "定期简报",
+          "relation": "学校 newsletter 的标题可以每周重复，所以和 free 一样，重复也不能单独判定 spam。",
+          "primary": true
+        },
+        {
+          "noteId": 1796722119170,
+          "term": "assigned",
+          "branch": "判断过程",
+          "gloss": "赋予分数",
+          "relation": "The model has assigned a score 是模型已给邮件打分。之后才用 cutoff 决定邮件的去向。",
+          "primary": true
+        },
+        {
+          "noteId": 1796722205794,
+          "term": "cutoff",
+          "branch": "判断过程",
+          "gloss": "分数阈值",
+          "relation": "assigned score 是这封邮件得到的分，cutoff 是用来比较的线，两者别混。",
+          "primary": true
+        },
+        {
+          "noteId": 1796721598082,
+          "term": "spam",
+          "branch": "可能分错",
+          "gloss": "垃圾邮件",
+          "relation": "老师的正常通知进了 spam folder 是误报。放过一封真正的 scam 邮件则是漏报。",
+          "primary": true
+        },
+        {
+          "noteId": 1796721965386,
+          "term": "scam",
+          "branch": "可能分错",
+          "gloss": "骗局",
+          "relation": "spam 强调不想收到的垃圾信息，scam 强调骗人。垃圾邮件不一定都是骗局。",
+          "primary": true
+        }
+      ]
+    },
+    {
+      "id": "prediction",
+      "topic": "人工智能",
+      "title": "续写时能猜到什么",
+      "anchor": "杯子落在瓷砖上，和抛硬币得到随机序列，哪一种接下来更容易猜？",
+      "updated": "2026-12-14",
+      "nodes": [
+        {
+          "noteId": 1796723649098,
+          "term": "punctuation",
+          "branch": "预测对象",
+          "gloss": "标点符号",
+          "relation": "一个标点也可能是模型处理的单位。continuation 则是这些单位接成的后续文字。",
+          "primary": true
+        },
+        {
+          "noteId": 1796724417971,
+          "term": "continuation",
+          "branch": "预测对象",
+          "gloss": "后续文字",
+          "relation": "看过杯子落地的上文，shattered 就是一种很自然的 continuation。",
+          "primary": true
+        },
+        {
+          "noteId": 1796732348940,
+          "term": "shattered",
+          "branch": "对照场景",
+          "gloss": "摔碎了",
+          "relation": "玻璃杯落地后可以接 shattered。换成谈判中的 shatter ties，就从实物破碎转到关系破裂。",
+          "primary": true
+        },
+        {
+          "noteId": 1796731403378,
+          "term": "flips",
+          "branch": "对照场景",
+          "gloss": "抛掷硬币",
+          "relation": "独立的公平硬币抛掷没有杯子落地那样的语境线索，前几次结果不能预测下一次。",
+          "primary": true
+        },
+        {
+          "noteId": 1796732461840,
+          "term": "revealing",
+          "branch": "怎么检验",
+          "gloss": "有说明力的",
+          "relation": "把杯子换成别的物品，再看模型会不会改变 continuation，这样的测试更 revealing。",
+          "primary": true
+        }
+      ]
+    },
+    {
+      "id": "brass",
+      "topic": "谈判心理学",
+      "title": "黄铜盘子如何议价",
+      "anchor": "二手店里，顾客指着凹痕压价，店主指着雕纹解释为什么值钱。",
+      "updated": "2026-12-14",
+      "nodes": [
+        {
+          "noteId": 1796732626789,
+          "term": "brass",
+          "branch": "同一个盘子",
+          "gloss": "黄铜",
+          "relation": "brass 说材质，dented 说损伤，engraving 说盘子表面的雕纹。",
+          "primary": true
+        },
+        {
+          "noteId": 1796732644713,
+          "term": "dented",
+          "branch": "同一个盘子",
+          "gloss": "有凹痕的",
+          "relation": "顾客拿凹痕解释为什么出价低，店主则用 engraving 强调盘子的价值。",
+          "primary": true
+        },
+        {
+          "noteId": 1796732794314,
+          "term": "engraving",
+          "branch": "同一个盘子",
+          "gloss": "雕纹",
+          "relation": "engraving 是店主强调的工艺，dented 是买方指出的瑕疵。同一件东西，两种估价依据。",
+          "primary": true
+        },
+        {
+          "noteId": 1796732660516,
+          "term": "bid",
+          "branch": "报价来回",
+          "gloss": "一次出价",
+          "relation": "a bid 是某一方给出的价。trade offers 则是双方来回报价的过程。",
+          "primary": true
+        },
+        {
+          "noteId": 1796733028292,
+          "term": "trade offers",
+          "branch": "报价来回",
+          "gloss": "来回出价",
+          "relation": "trade offers 中的 trade 表示交换。每轮可以修改自己的 bid，并作出 concessions。",
+          "primary": true
+        },
+        {
+          "noteId": 1796802367647,
+          "term": "concessions",
+          "branch": "报价来回",
+          "gloss": "让步",
+          "relation": "报价朝对方靠近就是一种 concession。双方各让一半才是 splitting the difference。",
+          "primary": true
+        },
+        {
+          "noteId": 1796733223892,
+          "term": "eventual",
+          "branch": "报价来回",
+          "gloss": "最终的",
+          "relation": "起初的 bid 是一个起点，eventual outcome 是谈完后才知道的最终结果。",
+          "primary": true
+        }
+      ]
+    },
+    {
+      "id": "rounds",
+      "topic": "谈判心理学",
+      "title": "谈判为何越拖越久",
+      "anchor": "想象双方一直在争每年核查几次，每一次改口都要重新讨论。",
+      "updated": "2026-12-14",
+      "nodes": [
+        {
+          "noteId": 1796800247880,
+          "term": "on-site",
+          "branch": "每轮要决定什么",
+          "gloss": "现场的",
+          "relation": "on-site inspections 说在哪里核查。双方卡住的是核查次数，数目谈拢也还要讲清细节。",
+          "primary": true
+        },
+        {
+          "noteId": 1796807395352,
+          "term": "separate",
+          "branch": "每轮要决定什么",
+          "gloss": "单独的",
+          "relation": "每个报价、拒绝或让步都是一个 separate decision，决定越多，过程越 demanding。",
+          "primary": true
+        },
+        {
+          "noteId": 1796807433653,
+          "term": "demanding",
+          "branch": "每轮要决定什么",
+          "gloss": "费心费力的",
+          "relation": "一轮又一轮做 separate decisions 很 demanding，这里描述任务费力。",
+          "primary": true
+        },
+        {
+          "noteId": 1796807655154,
+          "term": "stonewalling",
+          "branch": "拖延与后果",
+          "gloss": "拒绝配合",
+          "relation": "stonewalling 是不回应、不配合的做法。对方因此可能变得 resentful。",
+          "primary": true
+        },
+        {
+          "noteId": 1796802391941,
+          "term": "resentful",
+          "branch": "拖延与后果",
+          "gloss": "心怀怨气的",
+          "relation": "人会因反复被拖延而 resentful，积累的怨气又可能 strain ties。",
+          "primary": true
+        },
+        {
+          "noteId": 1796806636742,
+          "term": "end in",
+          "branch": "拖延与后果",
+          "gloss": "以……告终",
+          "relation": "end in 后接结果名词，既可接 agreement，也可接 breakdown。谈得久不保证谈得成。",
+          "primary": true
+        }
+      ]
+    },
+    {
+      "id": "ties",
+      "topic": "谈判心理学",
+      "title": "从分歧到关系破裂",
+      "anchor": "想象两位老搭档吵了一架，比较关系完好、紧张与破裂这三种程度。",
+      "updated": "2026-12-14",
+      "nodes": [
+        {
+          "noteId": 1796827866824,
+          "term": "adversaries",
+          "branch": "冲突双方",
+          "gloss": "对手",
+          "relation": "adversaries 指对立的人，confrontation 指他们之间的对抗。",
+          "primary": true
+        },
+        {
+          "noteId": 1796827955795,
+          "term": "confrontation",
+          "branch": "冲突双方",
+          "gloss": "正面对抗",
+          "relation": "avoid confrontation 是避免正面对抗。a clash 则可用来数某一次冲突。",
+          "primary": true
+        },
+        {
+          "noteId": 1796809266894,
+          "term": "clash",
+          "branch": "冲突双方",
+          "gloss": "一次冲突",
+          "relation": "one clash 指一次争执。它可能 strain ties，却未必会让关系彻底破裂。",
+          "primary": true
+        },
+        {
+          "noteId": 1796733316742,
+          "term": "intact",
+          "branch": "关系有多严重",
+          "gloss": "完好无损的",
+          "relation": "leave ties intact 是让关系保持完好，和 strain 或 shatter ties 对照着记。",
+          "primary": true
+        },
+        {
+          "noteId": 1796809169823,
+          "term": "strain",
+          "branch": "关系有多严重",
+          "gloss": "使关系紧张",
+          "relation": "strain ties 是让关系承受压力，仍有修复空间。shatter ties 的程度更重。",
+          "primary": true
+        },
+        {
+          "noteId": 1796809172193,
+          "term": "shatter",
+          "branch": "关系有多严重",
+          "gloss": "使关系破裂",
+          "relation": "从玻璃杯 shattered 想到 shatter ties。比 strain ties 更重，关系可能已经破裂。",
+          "primary": true
+        },
+        {
+          "noteId": 1796732348940,
+          "term": "shattered",
+          "branch": "关系有多严重",
+          "gloss": "玻璃摔碎",
+          "relation": "杯子 shattered 是实物摔碎，shatter ties 则把破碎的画面用在关系上。"
+        }
+      ]
+    },
+    {
+      "id": "coalitions",
+      "topic": "谈判心理学",
+      "title": "多人协商与结盟",
+      "anchor": "想象几个班先各自统一意见，再派代表一起讨论活动时间。",
+      "updated": "2026-12-14",
+      "nodes": [
+        {
+          "noteId": 1796810016496,
+          "term": "coalitions",
+          "branch": "人怎么站队",
+          "gloss": "联盟",
+          "relation": "coalition 强调为了目标联合起来。bloc 侧重在某个议题上采取共同立场的阵营。",
+          "primary": true
+        },
+        {
+          "noteId": 1796810048827,
+          "term": "blocs",
+          "branch": "人怎么站队",
+          "gloss": "阵营",
+          "relation": "bloc 强调一起行动的集团。coalition 的成员即使站到一起，内部仍可能有分歧。",
+          "primary": true
+        },
+        {
+          "noteId": 1796810193303,
+          "term": "competing",
+          "branch": "人怎么站队",
+          "gloss": "相互冲突的",
+          "relation": "competing priorities 是各个目标在争优先级，解释了联盟内部为什么也难统一意见。",
+          "primary": true
+        },
+        {
+          "noteId": 1796810345328,
+          "term": "altering",
+          "branch": "协调的代价",
+          "gloss": "改变立场",
+          "relation": "altering a position 需要协调内部不同优先事项，代表未必能当场改口。",
+          "primary": true
+        },
+        {
+          "noteId": 1796810422980,
+          "term": "multiplies",
+          "branch": "协调的代价",
+          "gloss": "使成倍增加",
+          "relation": "multiplies 表示多方审批放大拖延，强调困难加重，不是在给出精确倍数。",
+          "primary": true
+        },
+        {
+          "noteId": 1796809507947,
+          "term": "drawbacks",
+          "branch": "协调的代价",
+          "gloss": "不利之处",
+          "relation": "drawbacks 是概括词。改立场更难、等待更久，都是多人按立场谈判的弊端。",
+          "primary": true
+        }
+      ]
+    },
+    {
+      "id": "backwards",
+      "topic": "博弈心理学",
+      "title": "蜈蚣博弈与倒推",
+      "anchor": "设想两人轮流决定拿钱还是继续，先看最后一位会怎么选。",
+      "updated": "2026-12-14",
+      "nodes": [
+        {
+          "noteId": 1796823223716,
+          "term": "centipede",
+          "branch": "游戏怎么走",
+          "gloss": "蜈蚣博弈中的蜈蚣",
+          "relation": "Centipede Game 是两人轮流行动的例子，分析它时可以用 backward induction。",
+          "primary": true
+        },
+        {
+          "noteId": 1796645950585,
+          "term": "in turns",
+          "branch": "游戏怎么走",
+          "gloss": "轮流地",
+          "relation": "两人轮流行动可以说 take turns。对照原卡的 in turns，再看 simultaneously 表示同时。"
+        },
+        {
+          "noteId": 1796824426965,
+          "term": "payoff",
+          "branch": "游戏怎么走",
+          "gloss": "收益",
+          "relation": "每一步拿走或继续都有对应的 payoff。倒推时先看最后行动的人更喜欢哪个结果。"
+        },
+        {
+          "noteId": 1796823563706,
+          "term": "induction",
+          "branch": "从后往前想",
+          "gloss": "逆向归纳中的归纳",
+          "relation": "backward induction 从末步的收益开始反推，能帮你 spot 没有可信度的威胁。",
+          "primary": true
+        },
+        {
+          "noteId": 1796823379656,
+          "term": "invites",
+          "branch": "从后往前想",
+          "gloss": "给……可乘之机",
+          "relation": "waiting invites … 说等待给了对方先拿钱的机会。它说明为什么要先推想对方下一步。",
+          "primary": true
+        },
+        {
+          "noteId": 1796823659683,
+          "term": "spot",
+          "branch": "从后往前想",
+          "gloss": "识别出来",
+          "relation": "spot empty threats 是识破空头威胁。用 backward induction 追问到时对方真的愿意这样做吗？",
+          "primary": true
+        }
+      ]
+    },
+    {
+      "id": "equilibrium",
+      "topic": "博弈心理学",
+      "title": "为什么谁都不愿先动",
+      "anchor": "想象两家店都想选好位置，先固定对方的位置，再看自己换地方是否更赚。",
+      "updated": "2026-12-14",
+      "nodes": [
+        {
+          "noteId": 1796824426965,
+          "term": "payoff",
+          "branch": "单独改变",
+          "gloss": "收益",
+          "relation": "payoff 指策略组合下得到的结果。判断均衡时要看单方面改变能否提高自己的收益。",
+          "primary": true
+        },
+        {
+          "noteId": 1796825265998,
+          "term": "unilateral",
+          "branch": "单独改变",
+          "gloss": "单方面的",
+          "relation": "unilateral change 只改一方的策略。如果没人能靠这样做提高 payoff，就满足均衡条件。",
+          "primary": true
+        },
+        {
+          "noteId": 1796824660215,
+          "term": "simultaneously",
+          "branch": "所有人同时满足",
+          "gloss": "同时地",
+          "relation": "这里 simultaneously 指各方的选择同时是最佳回应，并不要求所有人同一秒作决定。",
+          "primary": true
+        },
+        {
+          "noteId": 1796824554014,
+          "term": "equilibrium",
+          "branch": "所有人同时满足",
+          "gloss": "纳什均衡",
+          "relation": "在 Nash equilibrium 下，给定别人策略，任何一方单独改都不能提高收益。它未必对大家最好。",
+          "primary": true
+        },
+        {
+          "noteId": 1796825648053,
+          "term": "standoff",
+          "branch": "所有人同时满足",
+          "gloss": "僵局",
+          "relation": "standoff 描述谁都不愿先动的局面。equilibrium 能解释一些僵局，但均衡并不总是僵局。",
+          "primary": true
+        }
+      ]
+    },
+    {
+      "id": "principled",
+      "topic": "谈判心理学",
+      "title": "从折中到共同获益",
+      "anchor": "想到《麦琪的礼物》里用表换来的梳子，先问对方真正需要什么。",
+      "updated": "2026-12-14",
+      "nodes": [
+        {
+          "noteId": 1796828117894,
+          "term": "combs",
+          "branch": "好心也会办坏事",
+          "gloss": "梳子",
+          "relation": "妻子已卖掉长发，丈夫送的 combs 暂时用不上。这提醒我们好意也可能忽略真实需要。",
+          "primary": true
+        },
+        {
+          "noteId": 1796828132271,
+          "term": "sloppy",
+          "branch": "好心也会办坏事",
+          "gloss": "草率的",
+          "relation": "a sloppy deal 说协议欠考虑。就像梳子的故事里，双方出发点都好，却没对上彼此需要。",
+          "primary": true
+        },
+        {
+          "noteId": 1796828892229,
+          "term": "splitting the difference",
+          "branch": "好心也会办坏事",
+          "gloss": "各让一半",
+          "relation": "splitting the difference 是取折中值。on the merits 则要求看事实和理由，中点不一定合理。",
+          "primary": true
+        },
+        {
+          "noteId": 1796828693126,
+          "term": "on the merits",
+          "branch": "看事实与利益",
+          "gloss": "就事论事",
+          "relation": "on the merits 是根据事情本身的理由判断。价格取中间值只是一种做法，不自动等于公平。",
+          "primary": true
+        },
+        {
+          "noteId": 1796828974176,
+          "term": "stakes",
+          "branch": "看事实与利益",
+          "gloss": "利害关系",
+          "relation": "high stakes 说输赢牵涉的利益很大。压力大时，更需要想出对双方都有利的方案。",
+          "primary": true
+        },
+        {
+          "noteId": 1796829247403,
+          "term": "advantageous",
+          "branch": "看事实与利益",
+          "gloss": "有利的",
+          "relation": "mutually advantageous 说双方都有好处。双方因此可能达成 consensus，但两词不是同义词。",
+          "primary": true
+        },
+        {
+          "noteId": 1796829265058,
+          "term": "consensus",
+          "branch": "怎样谈成",
+          "gloss": "共识",
+          "relation": "reach a consensus 说达成什么，amicably 说明以怎样的态度达成。",
+          "primary": true
+        },
+        {
+          "noteId": 1796829270282,
+          "term": "amicably",
+          "branch": "怎样谈成",
+          "gloss": "友好地",
+          "relation": "amicably 修饰达成共识的方式。友好与就事论事可以同时做到。",
+          "primary": true
+        },
+        {
+          "noteId": 1796829286554,
+          "term": "transactional",
+          "branch": "怎样谈成",
+          "gloss": "与交易有关的",
+          "relation": "transactional costs 包括为了达成共识而投入的时间与沟通成本，要和协议本身的价格分开。",
+          "primary": true
+        }
+      ]
+    },
+    {
+      "id": "choice",
+      "topic": "经济学",
+      "title": "时间冲突与选择成本",
+      "anchor": "研习班和兼职撞了时间。先排出自己最想做的两件事，再问选第一件要放弃什么。",
+      "updated": "2026-12-14",
+      "nodes": [
+        {
+          "noteId": 1796886726212,
+          "term": "workshop",
+          "branch": "为什么需要选",
+          "gloss": "研习班",
+          "relation": "workshop 在这里是一场学习活动。它和兼职时间 overlap，才产生二选一的难题。",
+          "primary": true
+        },
+        {
+          "noteId": 1796887661725,
+          "term": "overlap",
+          "branch": "为什么需要选",
+          "gloss": "时间重叠",
+          "relation": "两项活动 overlap，是时间表有交集。因为同一时间不能两边都去，你得给它们排序。",
+          "primary": true
+        },
+        {
+          "noteId": 1796888411096,
+          "term": "uses up",
+          "branch": "为什么需要选",
+          "gloss": "耗掉",
+          "relation": "参加研习班 uses up 时间。用了这段时间，能选的其他活动就变少了。",
+          "primary": true
+        },
+        {
+          "noteId": 1796888044318,
+          "term": "ranks",
+          "branch": "今天还能选什么",
+          "gloss": "为选项排序",
+          "relation": "ranks 是动词。排完序再问哪一项是没选的最佳替代，才能看清 sacrifice。",
+          "primary": true
+        },
+        {
+          "noteId": 1796888154740,
+          "term": "sacrifice",
+          "branch": "今天还能选什么",
+          "gloss": "舍弃的东西",
+          "relation": "sacrifice 指选择时舍弃的东西。机会成本看放弃的最佳选项的价值，别把所有备选加起来。",
+          "primary": true
+        },
+        {
+          "noteId": 1796890879657,
+          "term": "sunk cost",
+          "branch": "今天还能选什么",
+          "gloss": "沉没成本",
+          "relation": "已买且无法退转的票款是 sunk cost。今晚还能做什么，才决定现在去看电影会放弃什么。",
+          "primary": true
+        },
+        {
+          "noteId": 1796889203109,
+          "term": "pretending",
+          "branch": "今天还能选什么",
+          "gloss": "假装",
+          "relation": "without pretending 指排序时承认自己不能预知全部结果。比较选项不等于能精确预言未来。",
+          "primary": true
+        }
+      ]
+    },
+    {
+      "id": "stories",
+      "topic": "表达辨析",
+      "title": "虚构、假装与漏说",
+      "anchor": "想象有人用一个例子解释规则，分清“例子是编的”和“这个人在装”。",
+      "updated": "2026-12-14",
+      "nodes": [
+        {
+          "noteId": 1796541702966,
+          "term": "make up",
+          "branch": "编出一个故事",
+          "gloss": "编造",
+          "relation": "make up an excuse 讲编造的动作。a made-up excuse 用连字符把它变成形容词。",
+          "primary": true
+        },
+        {
+          "noteId": 1796893480269,
+          "term": "made-up",
+          "branch": "编出一个故事",
+          "gloss": "虚构的",
+          "relation": "a made-up example 是虚构的例子，来自 make up an example。教学举例也可以是虚构的。",
+          "primary": true
+        },
+        {
+          "noteId": 1796889203109,
+          "term": "pretending",
+          "branch": "编出一个故事",
+          "gloss": "假装",
+          "relation": "pretend to know 是装作知道。make up a story 则是编出一段故事，宾语不同。"
+        },
+        {
+          "noteId": 1796893607527,
+          "term": "leave out",
+          "branch": "检查说法",
+          "gloss": "遗漏",
+          "relation": "leave out a detail 是少说一处细节，make up a detail 却是加进虚构的内容。"
+        },
+        {
+          "noteId": 1796541705964,
+          "term": "find out",
+          "branch": "检查说法",
+          "gloss": "查明",
+          "relation": "听到一个说法，可以 find out what happened，弄清哪些是事实，哪些是 made-up details。"
+        }
+      ]
+    },
+    {
+      "id": "prices",
+      "topic": "经济学",
+      "title": "雨伞摊上的供需与价格",
+      "anchor": "车站突然下大雨。先想买伞的人变多了，再区分价格变动和购买量对价格的反应。",
+      "updated": "2026-12-14",
+      "nodes": [
+        {
+          "noteId": 1796896660107,
+          "term": "downpour",
+          "branch": "外部变化",
+          "gloss": "倾盆大雨",
+          "relation": "downpour 让更多人想买伞，是需求变化的原因。elasticity 则问价格变了，购买量反应多大。",
+          "primary": true
+        },
+        {
+          "noteId": 1796458206451,
+          "term": "skyrocketing",
+          "branch": "外部变化",
+          "gloss": "价格急升",
+          "relation": "巧克力的例子是减产带来价格猛涨。雨伞的例子从需求增加讲起，两条路径都可能推高价格。"
+        },
+        {
+          "noteId": 1796897440940,
+          "term": "surplus",
+          "branch": "供求一起看",
+          "gloss": "供给过剩",
+          "relation": "在当前价格下，愿意卖的伞比愿意买的多，留下 surplus。它和雨中抢购是两种情形。",
+          "primary": true
+        },
+        {
+          "noteId": 1796898069377,
+          "term": "offset",
+          "branch": "供求一起看",
+          "gloss": "抵消",
+          "relation": "需求增加可能推高价格，供给增加可能压低价格，两种影响可以相互 offset。",
+          "primary": true
+        },
+        {
+          "noteId": 1796898719439,
+          "term": "elasticity",
+          "branch": "变化有多大",
+          "gloss": "需求价格弹性",
+          "relation": "elasticity 在这里看价格变化百分之一时，需求量相应变化百分之几。它衡量反应程度。",
+          "primary": true
+        },
+        {
+          "noteId": 1796544943353,
+          "term": "statistical",
+          "branch": "变化有多大",
+          "gloss": "统计的",
+          "relation": "比较机票价格可以用 statistical techniques。估算需求弹性时也要分清价格与其他因素的影响。"
+        }
+      ]
+    },
+    {
+      "id": "run",
+      "topic": "短语动词",
+      "title": "run 后面发生了什么",
+      "anchor": "同样以 run 开头，看后面接的是朋友、时间，还是路上的玩具。",
+      "updated": "2026-12-14",
+      "nodes": [
+        {
+          "noteId": 1796541701744,
+          "term": "run away",
+          "branch": "人和物的位置",
+          "gloss": "跑开",
+          "relation": "run away 是往远处跑开，run into an old friend 在原卡里却指意外相遇。",
+          "primary": true
+        },
+        {
+          "noteId": 1796541701945,
+          "term": "run into",
+          "branch": "人和物的位置",
+          "gloss": "偶遇",
+          "relation": "run into a friend 是偶遇朋友。come across 也可以说偶遇，还可以说偶然发现旧东西。",
+          "primary": true
+        },
+        {
+          "noteId": 1796541702290,
+          "term": "run over",
+          "branch": "人和物的位置",
+          "gloss": "碾过",
+          "relation": "run over a toy 是车轮从玩具上压过去。换成 run into a friend，原卡语境是偶遇。",
+          "primary": true
+        },
+        {
+          "noteId": 1796541702091,
+          "term": "run out of",
+          "branch": "剩余的资源",
+          "gloss": "耗尽",
+          "relation": "run out of time 是时间用完了。这里的 run 不表示用脚跑。",
+          "primary": true
+        },
+        {
+          "noteId": 1796888411096,
+          "term": "uses up",
+          "branch": "剩余的资源",
+          "gloss": "耗掉",
+          "relation": "The task uses up time 关注任务消耗时间，we run out of time 关注我们已经没时间。"
+        }
+      ]
+    },
+    {
+      "id": "proof",
+      "topic": "表达辨析",
+      "title": "主张、举证与检验",
+      "anchor": "听到一个结论时，分清有人提出主张、拿出数据和做出有效检验。",
+      "updated": "2026-12-14",
+      "nodes": [
+        {
+          "noteId": 1796634224557,
+          "term": "maintain",
+          "branch": "提出主张",
+          "gloss": "坚持认为",
+          "relation": "maintain that 后面是某人坚持的看法。要判断它靠不靠谱，还要看证据。",
+          "primary": true
+        },
+        {
+          "noteId": 1796889203109,
+          "term": "pretending",
+          "branch": "提出主张",
+          "gloss": "假装",
+          "relation": "maintain that 表达坚持的主张，pretend to know 却指装作知道。坚持己见未必是在假装。"
+        },
+        {
+          "noteId": 1796544943353,
+          "term": "statistical",
+          "branch": "用证据检查",
+          "gloss": "统计的",
+          "relation": "statistical technique 说明分析采用的方法。方法是否合适，要看想检验的问题。",
+          "primary": true
+        },
+        {
+          "noteId": 1796732461840,
+          "term": "revealing",
+          "branch": "用证据检查",
+          "gloss": "能揭示实情的",
+          "relation": "revealing 评价一个测试能说明多少问题。即使用了统计方法，也要看测试能否区分不同解释。"
+        },
+        {
+          "noteId": 1796637071250,
+          "term": "error-proof",
+          "branch": "用证据检查",
+          "gloss": "能防错的",
+          "relation": "error-proof 是很强的判断。一次很能说明问题的测试能找出漏洞，却不能保证以后永远不出错。"
+        }
+      ]
+    },
+    {
+      "id": "go",
+      "topic": "短语动词",
+      "title": "go 的动作和经历",
+      "anchor": "同一个 go，先看后面跟的是地方、动作、经历，还是作主语的闹钟。",
+      "updated": "2026-12-14",
+      "nodes": [
+        {
+          "noteId": 1796541694191,
+          "term": "go out",
+          "branch": "位置变化",
+          "gloss": "外出",
+          "relation": "go out for dinner 是出门吃饭，go back to the office 是回到办公室。"
+        },
+        {
+          "noteId": 1796541694390,
+          "term": "go back",
+          "branch": "位置变化",
+          "gloss": "回去",
+          "relation": "go back 强调返回某处，go away 更在意离开眼前这个地方。"
+        },
+        {
+          "noteId": 1796541694590,
+          "term": "go away",
+          "branch": "位置变化",
+          "gloss": "离开",
+          "relation": "go away 是离开这里，go out 常用于出去吃饭或参加活动。"
+        },
+        {
+          "noteId": 1796541695190,
+          "term": "go ahead",
+          "branch": "动作何时发生",
+          "gloss": "请开始",
+          "relation": "Go ahead and ask 让对方放心提问，go on asking 则表示继续问。",
+          "primary": true
+        },
+        {
+          "noteId": 1796541693991,
+          "term": "go on",
+          "branch": "动作何时发生",
+          "gloss": "继续做",
+          "relation": "go on reading 是接着读。go ahead 更常用来给对方许可，让对方开始。"
+        },
+        {
+          "noteId": 1796541695340,
+          "term": "go off",
+          "branch": "动作何时发生",
+          "gloss": "闹钟响",
+          "relation": "an alarm goes off 是警报响起。说人外出用 go out，别只按方向猜 off。"
+        },
+        {
+          "noteId": 1796541694790,
+          "term": "go over",
+          "branch": "仔细看与亲身经历",
+          "gloss": "复查",
+          "relation": "go over the answers 是检查答案。go through a difficult time 则是亲身经历困难。",
+          "primary": true
+        },
+        {
+          "noteId": 1796541694989,
+          "term": "go through",
+          "branch": "仔细看与亲身经历",
+          "gloss": "经历",
+          "relation": "go through a difficult time 是经历一段艰难时期。go over the answers 是回头检查答案。",
+          "primary": true
+        }
+      ]
+    },
+    {
+      "id": "set",
+      "topic": "短语动词",
+      "title": "set 的五个场景",
+      "anchor": "筹备一次活动，先成立小组、定下目标、留出时间，然后出发。",
+      "updated": "2026-12-14",
+      "nodes": [
+        {
+          "noteId": 1796541700691,
+          "term": "set up",
+          "branch": "开始准备",
+          "gloss": "组建",
+          "relation": "set up a team 是把团队组建起来。set out to do 则说打算着手完成的事。"
+        },
+        {
+          "noteId": 1796541701116,
+          "term": "set out",
+          "branch": "开始准备",
+          "gloss": "着手做",
+          "relation": "set out to learn 后接目标。set off for the airport 后接出发要去的地方。",
+          "primary": true
+        },
+        {
+          "noteId": 1796541701318,
+          "term": "set aside",
+          "branch": "开始准备",
+          "gloss": "预留",
+          "relation": "set aside time 是主动留出时间。a delay sets us back 则是意外让进度落后。",
+          "primary": true
+        },
+        {
+          "noteId": 1796541700919,
+          "term": "set off",
+          "branch": "进展和意外",
+          "gloss": "出发",
+          "relation": "set off for a place 说动身去某地。set out to do something 说着手做一件事。"
+        },
+        {
+          "noteId": 1796541701547,
+          "term": "set back",
+          "branch": "进展和意外",
+          "gloss": "拖慢",
+          "relation": "A storm set us back a day 说风暴耽误了一天。set aside a day 则是主动留出一天。",
+          "primary": true
+        }
+      ]
+    },
+    {
+      "id": "give",
+      "topic": "短语动词",
+      "title": "give 的对象和去向",
+      "anchor": "先问有没有东西从手里给出去，再判断是不是在说让步或放弃。",
+      "updated": "2026-12-14",
+      "nodes": [
+        {
+          "noteId": 1796541698190,
+          "term": "give back",
+          "branch": "东西交给谁",
+          "gloss": "归还",
+          "relation": "give it back 是把东西还给原主，give it away 是把东西送给别人。"
+        },
+        {
+          "noteId": 1796541698398,
+          "term": "give away",
+          "branch": "东西交给谁",
+          "gloss": "赠送",
+          "relation": "give away 强调无偿送出。give out 更强调给很多人分发。",
+          "primary": true
+        },
+        {
+          "noteId": 1796541698591,
+          "term": "give out",
+          "branch": "东西交给谁",
+          "gloss": "分发",
+          "relation": "give out worksheets 是把讲义一份份发下去。give back 则说把借来的东西还回去。",
+          "primary": true
+        },
+        {
+          "noteId": 1796541698793,
+          "term": "give in",
+          "branch": "改变自己的决定",
+          "gloss": "让步",
+          "relation": "give in to pressure 是向压力低头。give up trying 是停止尝试。",
+          "primary": true
+        },
+        {
+          "noteId": 1796541705765,
+          "term": "give up",
+          "branch": "改变自己的决定",
+          "gloss": "放弃",
+          "relation": "give up 后可以接名词或 doing。向某人或压力让步用 give in to。",
+          "primary": true
+        }
+      ]
+    }
+  ]
+}

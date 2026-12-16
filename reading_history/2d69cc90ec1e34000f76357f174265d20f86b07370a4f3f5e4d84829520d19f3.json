@@ -1,0 +1,944 @@
+{
+  "id": "cet4-real-202306-set1-housing-ethics",
+  "title": "2023年6月四级真题 · 大房屋与住房公平",
+  "level": "CET-4 真题阅读",
+  "subtitle": "第1套 · Section C · Passage One · 第46—50题",
+  "exam": {
+    "type": "CET-4",
+    "year": 2023,
+    "month": 6,
+    "set": 1,
+    "passage": 1
+  },
+  "source": {
+    "kind": "past-paper",
+    "path": "四级真题/2023年6月CET4/2023年6月大学英语四级考试真题 卷1 .pdf",
+    "answerPath": "四级真题/2023年6月CET4/2023年6月大学英语四级考试答案及解析 卷1 .pdf",
+    "materialLabel": "2023年6月四级真题第1套（本地原卷与答案解析）",
+    "page": "原卷印刷第6—7页，Section C Passage One；答案解析 PDF 第11—12页",
+    "notes": "正文去除试卷中 abound、amenities 后附带的中文词义注释，仅保留英文原文；将 PDF 文本抽取中 1970was 的漏空格修正为 1970 was。"
+  },
+  "paragraphs": [
+    {
+      "label": "P1",
+      "sentences": [
+        {
+          "sid": "p1s1",
+          "html": "The United States is facing a housing crisis: Affordable housing is inadequate, while luxury homes abound, and homelessness remains a persistent problem."
+        },
+        {
+          "sid": "p1s2",
+          "html": "Despite this, popular culture and the housing industry market happiness as living with both more space and more amenities."
+        },
+        {
+          "sid": "p1s3",
+          "html": "Big houses are advertised as a reward for hard work and diligence, turning housing from a basic necessity into a luxury."
+        }
+      ]
+    },
+    {
+      "label": "P2",
+      "sentences": [
+        {
+          "sid": "p2s1",
+          "html": "This is reflected in our homes."
+        },
+        {
+          "sid": "p2s2",
+          "html": "The average single-family home built in the United States before 1970 was less than 1,500 square feet in size."
+        },
+        {
+          "sid": "p2s3",
+          "html": "By 2016, the average size of a new, single-family home was 2,422 square feet."
+        },
+        {
+          "sid": "p2s4",
+          "html": "What's more, homes built in the 2000s were more likely than earlier models to have more of all types of spaces: bedrooms, bathrooms, living rooms, dining rooms, recreation rooms and garages."
+        }
+      ]
+    },
+    {
+      "label": "P3",
+      "sentences": [
+        {
+          "sid": "p3s1",
+          "html": "There are consequences of living big."
+        },
+        {
+          "sid": "p3s2",
+          "html": "As middle-class houses have grown larger, two things have happened."
+        },
+        {
+          "sid": "p3s3",
+          "html": "First, large houses take time to maintain, so cleaners and other low-wage service workers are required to keep these houses in order."
+        },
+        {
+          "sid": "p3s4",
+          "html": "Second, once-public spaces, where people from diverse backgrounds used to come together, have increasingly become privatized, leading to a reduction in the number of public facilities available to all, and a reduced quality of life for many."
+        },
+        {
+          "sid": "p3s5",
+          "html": "Take swimming pools."
+        },
+        {
+          "sid": "p3s6",
+          "html": "While in 1950, only 2,500 U.S. families owned pools, by 1999 this number was 4 million."
+        },
+        {
+          "sid": "p3s7",
+          "html": "At the same time, public municipal pools were often closed, leaving low-income people nowhere to swim."
+        }
+      ]
+    },
+    {
+      "label": "P4",
+      "sentences": [
+        {
+          "sid": "p4s1",
+          "html": "The trend for bigger housing thus poses ethical questions."
+        },
+        {
+          "sid": "p4s2",
+          "html": "Should Americans accept a system in which the middle and upper classes enjoy a luxurious lifestyle, using the low-wage labor of others?"
+        },
+        {
+          "sid": "p4s3",
+          "html": "Are we willing to accept a system in which an increase in amenities purchased by the affluent means a reduction in amenities for the poor?"
+        }
+      ]
+    },
+    {
+      "label": "P5",
+      "sentences": [
+        {
+          "sid": "p5s1",
+          "html": "I believe neither is acceptable."
+        },
+        {
+          "sid": "p5s2",
+          "html": "We must change the way we think: living well does not need to mean having more private spaces; instead, it could mean having more public spaces."
+        },
+        {
+          "sid": "p5s3",
+          "html": "A better goal than building bigger houses for some is to create more publicly accessible spaces and amenities for all."
+        }
+      ]
+    }
+  ],
+  "questions": [
+    {
+      "number": 46,
+      "prompt": "What are big houses promoted to be in the United States?",
+      "promptZh": "在美国，大房子被宣传成什么？",
+      "options": [
+        "A) A luxury for the homeless.",
+        "B) A reward for industriousness.",
+        "C) An abundant source of comforts.",
+        "D) An absolute necessity for happiness."
+      ],
+      "optionsZh": [
+        "无家可归者的一种奢侈品。",
+        "勤奋工作的一种回报。",
+        "舒适享受的丰富来源。",
+        "获得幸福的绝对必需品。"
+      ],
+      "answerIndex": 1,
+      "evidenceSid": "p1s3",
+      "cat": "细节理解",
+      "pill": "定位同义改写",
+      "hints": [
+        {
+          "title": "定位原文",
+          "body": "题干问大房子被宣传成什么。回到首段，找 Big houses are advertised as 后面的内容。"
+        },
+        {
+          "title": "辨认改写",
+          "body": "原文的 hard work and diligence 与选项中的哪个词表达“勤奋工作”？"
+        }
+      ],
+      "explain": "答案是 B。原文说大房子被宣传为对 hard work and diligence（努力工作与勤奋）的奖励，reward 对应 are advertised as a reward。A、C、D 都把文章讨论的奢侈生活或幸福观改写成了原文没有说的对象。"
+    },
+    {
+      "number": 47,
+      "prompt": "What is one of the consequences of living big?",
+      "promptZh": "大房子、大空间式生活带来的后果之一是什么？",
+      "options": [
+        "A) Many Americans' quality of life has become lower.",
+        "B) People from diverse backgrounds no longer socialize.",
+        "C) People no longer have access to public swimming pools.",
+        "D) Many Americans' private life has been negatively affected."
+      ],
+      "optionsZh": [
+        "许多美国人的生活质量下降了。",
+        "不同背景的人不再社交。",
+        "人们再也无法使用公共游泳池。",
+        "许多美国人的私人生活受到了负面影响。"
+      ],
+      "answerIndex": 0,
+      "evidenceSid": "p3s4",
+      "cat": "因果细节",
+      "pill": "区分原文范围",
+      "hints": [
+        {
+          "title": "找后果",
+          "body": "看第三段介绍第二个后果的长句，尤其留意句末作者明确说受到影响的是什么。"
+        },
+        {
+          "title": "留意程度",
+          "body": "比较原文的 reduced quality of life for many 和选项中的 many Americans' quality of life has become lower。不要把举例误当成绝对结论。"
+        }
+      ],
+      "explain": "答案是 A。原文指出公共设施减少，并使 many 的生活质量降低，直接对应 A。B 把“曾经聚到一起的公共空间日益私有化”夸大成不同背景的人完全不再交往；C 也过度绝对化，原文说公共泳池 often closed，并非所有人再也无法进入任何公共泳池；D 则把生活质量错误地说成私人生活。"
+    },
+    {
+      "number": 48,
+      "prompt": "What questions arise from living big?",
+      "promptZh": "大房屋生活方式会引发什么问题？",
+      "options": [
+        "A) Questions related to moral principles.",
+        "B) Questions having to do with labor cost.",
+        "C) Questions about what lifestyle to promote.",
+        "D) Questions concerning housing development."
+      ],
+      "optionsZh": [
+        "与道德原则有关的问题。",
+        "与劳动力成本有关的问题。",
+        "关于应该倡导何种生活方式的问题。",
+        "有关住房开发的问题。"
+      ],
+      "answerIndex": 0,
+      "evidenceSid": "p4s1",
+      "cat": "词义与主旨",
+      "pill": "ethical 的语境义",
+      "hints": [
+        {
+          "title": "看关键词",
+          "body": "题目对应第四段首句的 ethical questions。结合后面两个 Should / Are we willing to accept 的问题判断讨论的性质。"
+        },
+        {
+          "title": "辨析 ethical",
+          "body": "ethical 在这里不是泛指住房或成本问题，而是追问一种社会安排是否可以接受。"
+        }
+      ],
+      "explain": "答案是 A。ethical questions 指涉及道德原则、正当性的问题。作者接着追问：是否应接受中上阶层享受奢华、而低薪劳动者承担维护工作？富人获得更多设施是否意味着穷人失去设施？这些都是公平与正当性问题。"
+    },
+    {
+      "number": 49,
+      "prompt": "What kind of social system does the author think is unacceptable?",
+      "promptZh": "作者认为哪一种社会制度不可接受？",
+      "options": [
+        "A) One in which the wealthy exploit the low-wage laborers building their houses.",
+        "B) One in which the rich purchase amenities at an increasingly unjustifiable price.",
+        "C) One in which the upper classes deprive the lower classes of affordable housing.",
+        "D) One in which the affluent enjoy a more comfortable life at the expense of the poor."
+      ],
+      "optionsZh": [
+        "富人剥削为他们建造房屋的低薪劳动者的制度。",
+        "富人以越来越不合理的价格购买便利设施的制度。",
+        "上层阶级剥夺下层阶级获得可负担住房机会的制度。",
+        "富人以穷人的利益受损为代价，过上更舒适生活的制度。"
+      ],
+      "answerIndex": 3,
+      "evidenceSid": "p4s3",
+      "cat": "观点推断",
+      "pill": "综合两问",
+      "hints": [
+        {
+          "title": "先看态度",
+          "body": "第五段的 neither is acceptable 回答了第四段提出的两种社会安排。先找出两种安排共同涉及的群体关系。"
+        },
+        {
+          "title": "核对选项范围",
+          "body": "作者批评的是富人享有更多设施、穷人可用的设施反而减少这一整体结果。哪些选项完整表达了这种代价关系？"
+        }
+      ],
+      "explain": "答案是 D。作者反对的是一种让富人生活更舒适、同时让穷人承担代价的制度。A 把原文“需要低薪服务人员维护豪宅”扩大成剥削建房工人；B 的价格问题、C 的可负担住房问题都不是文章提出的核心。"
+    },
+    {
+      "number": 50,
+      "prompt": "What does the author advocate for people to live well?",
+      "promptZh": "作者主张人们怎样才能生活得更好？",
+      "options": [
+        "A) Finding ways to turn private spaces into public ones.",
+        "B) Building more houses affordable to those less affluent.",
+        "C) More public spaces created for everyone to enjoy.",
+        "D) All amenities made accessible to the rich and the poor alike."
+      ],
+      "optionsZh": [
+        "想办法把私人空间转变为公共空间。",
+        "为不那么富裕的人建造更多负担得起的房屋。",
+        "创造更多供所有人享用的公共空间。",
+        "让富人和穷人都能使用所有便利设施。"
+      ],
+      "answerIndex": 2,
+      "evidenceSid": "p5s3",
+      "cat": "作者主张",
+      "pill": "对应结论句",
+      "hints": [
+        {
+          "title": "读结尾",
+          "body": "作者先重新解释 living well，再用 A better goal than ... is to ... 明确提出更好的目标。"
+        },
+        {
+          "title": "比较主张",
+          "body": "重点看作者主张增加的是 private spaces 还是 publicly accessible spaces。选项需保留“为所有人”的范围。"
+        }
+      ],
+      "explain": "答案是 C。结尾建议为所有人创造更多公众可以使用的空间和设施，more publicly accessible spaces and amenities for all 与 C 最贴合。A 说把私人空间改成公共空间，文章没有提出这个改造方式；B 转成了住房供应；D 把“公共可使用”扩大为所有设施都须对两类群体开放。"
+    }
+  ],
+  "sentenceAnalysis": {
+    "p1s1": {
+      "translation": "美国正面临住房危机：可负担住房供给不足，豪宅却大量存在，无家可归问题也一直没有解决。",
+      "readingSteps": [
+        {
+          "en": "The United States is facing a housing crisis",
+          "zh": "美国正面临一场住房危机"
+        },
+        {
+          "en": "Affordable housing is inadequate",
+          "zh": "可负担住房供给不足"
+        },
+        {
+          "en": "while luxury homes abound",
+          "zh": "而豪宅却很多"
+        },
+        {
+          "en": "and homelessness remains a persistent problem",
+          "zh": "无家可归问题仍持续存在"
+        }
+      ],
+      "grammar": [
+        {
+          "focus": "is facing",
+          "label": "现在进行时",
+          "body": "主干是 The United States is facing a housing crisis。现在进行时强调美国当前正在经历这一问题。冒号后用三个并列事实解释危机：可负担住房不足、豪宅充裕、无家可归问题持续。"
+        },
+        {
+          "focus": "while luxury homes abound",
+          "label": "while 表对比",
+          "body": "while 在这里连接对照情况，表示“而、与此同时”，不是“当……时”。abound 是“充足、大量存在”。"
+        },
+        {
+          "focus": "remains a persistent problem",
+          "label": "持续状态",
+          "body": "remain + 名词/形容词表示“仍然是……/保持……状态”。persistent 强调问题长期存在、反复出现。"
+        }
+      ]
+    },
+    "p1s2": {
+      "translation": "尽管存在这些问题，流行文化和住房行业仍把幸福描绘成拥有更大的空间和更多的便利设施。",
+      "readingSteps": [
+        {
+          "en": "Despite this",
+          "zh": "尽管存在上述住房问题"
+        },
+        {
+          "en": "popular culture and the housing industry",
+          "zh": "流行文化和住房行业"
+        },
+        {
+          "en": "market happiness as",
+          "zh": "把幸福包装、推销成"
+        },
+        {
+          "en": "living with both more space and more amenities",
+          "zh": "生活在拥有更大空间和更多便利设施的环境中"
+        }
+      ],
+      "grammar": [
+        {
+          "focus": "Despite this",
+          "label": "Despite + 名词",
+          "body": "Despite 是介词，后接名词 this，表示“尽管有这件事”。注意它与 even though 的区别：even though 后面接完整句子。"
+        },
+        {
+          "focus": "market happiness as",
+          "label": "market A as B",
+          "body": "market 在这里作动词，意为“推销、包装”。market A as B 就是“把 A 宣传成 B”。"
+        },
+        {
+          "focus": "both more space and more amenities",
+          "label": "both ... and ...",
+          "body": "both ... and ... 并列两个内容：更多空间与更多便利设施。living 在这里是动名词短语，说明被宣传的幸福生活是什么样。"
+        }
+      ]
+    },
+    "p1s3": {
+      "translation": "大房子被宣传成努力工作、勤奋付出的回报，这使住房从一种基本必需品变成了奢侈品。",
+      "readingSteps": [
+        {
+          "en": "Big houses are advertised as a reward",
+          "zh": "大房子被宣传成一种回报"
+        },
+        {
+          "en": "for hard work and diligence",
+          "zh": "回报给努力工作和勤奋付出的人"
+        },
+        {
+          "en": "turning housing from a basic necessity into a luxury",
+          "zh": "从而把住房从基本必需品变成奢侈品"
+        }
+      ],
+      "grammar": [
+        {
+          "focus": "are advertised as a reward",
+          "label": "被动语态 + as",
+          "body": "主语 Big houses 与 advertise 是被动关系：大房子被宣传成……。as 后接身份或性质，表示“作为、被说成”。"
+        },
+        {
+          "focus": "turning housing",
+          "label": "逗号 + 动词 ing",
+          "body": "turning 是现在分词短语，补充说明前面这种宣传造成的结果，可理解为“从而使住房……”。"
+        },
+        {
+          "focus": "from a basic necessity into a luxury",
+          "label": "from A into B",
+          "body": "表示从 A 转变为 B。housing 是“住房”这一整体概念；作者指出它被重新包装成奢侈品。"
+        }
+      ]
+    },
+    "p2s1": {
+      "translation": "这种观念也体现在我们的住宅里。",
+      "readingSteps": [
+        {
+          "en": "This is reflected",
+          "zh": "这种情况得到了体现"
+        },
+        {
+          "en": "in our homes",
+          "zh": "体现在我们的住宅中"
+        }
+      ],
+      "grammar": [
+        {
+          "focus": "is reflected",
+          "label": "被动语态",
+          "body": "This 指前文把幸福与更多空间、更多设施联系起来的观念。reflect 在这里是“反映、体现”，被动形式表示这种观念在住宅中显现出来。"
+        }
+      ]
+    },
+    "p2s2": {
+      "translation": "1970 年以前在美国建造的独栋住宅，平均面积不足 1,500 平方英尺。",
+      "readingSteps": [
+        {
+          "en": "The average single-family home",
+          "zh": "平均而言，一套独栋住宅"
+        },
+        {
+          "en": "built in the United States before 1970",
+          "zh": "在 1970 年以前于美国建造的"
+        },
+        {
+          "en": "was less than 1,500 square feet in size",
+          "zh": "面积不足 1,500 平方英尺"
+        }
+      ],
+      "grammar": [
+        {
+          "focus": "built in the United States before 1970",
+          "label": "过去分词作后置定语",
+          "body": "built 短语修饰 home，可还原为 which was built。主干是 The average home was less than ...。"
+        },
+        {
+          "focus": "less than 1,500 square feet in size",
+          "label": "面积表达",
+          "body": "less than 表示“不足、少于”；in size 补充说明所说数字是面积大小。square foot 是面积单位，复数形式为 square feet。"
+        }
+      ]
+    },
+    "p2s3": {
+      "translation": "到 2016 年，新建独栋住宅的平均面积已经达到 2,422 平方英尺。",
+      "readingSteps": [
+        {
+          "en": "By 2016",
+          "zh": "到 2016 年时"
+        },
+        {
+          "en": "the average size of a new, single-family home",
+          "zh": "新建独栋住宅的平均面积"
+        },
+        {
+          "en": "was 2,422 square feet",
+          "zh": "为 2,422 平方英尺"
+        }
+      ],
+      "grammar": [
+        {
+          "focus": "By 2016",
+          "label": "by + 时间",
+          "body": "by 表示“不迟于……、到……为止”，引出一个截止时间。这里与上一句构成面积数据的前后对比。"
+        },
+        {
+          "focus": "the average size of a new, single-family home",
+          "label": "of 短语修饰",
+          "body": "中心词是 size；of a new, single-family home 说明“什么东西的面积”。single-family home 指独栋住宅。"
+        }
+      ]
+    },
+    "p2s4": {
+      "translation": "此外，2000 年代建造的住宅比早期住宅更可能拥有各种类型的更多空间：卧室、浴室、起居室、餐厅、娱乐室和车库。",
+      "readingSteps": [
+        {
+          "en": "What's more",
+          "zh": "此外、更重要的是"
+        },
+        {
+          "en": "homes built in the 2000s",
+          "zh": "在 2000 年代建造的住宅"
+        },
+        {
+          "en": "were more likely than earlier models to have",
+          "zh": "比早期住宅更可能拥有"
+        },
+        {
+          "en": "more of all types of spaces",
+          "zh": "各种类型的空间也更多"
+        },
+        {
+          "en": "bedrooms, bathrooms, living rooms, dining rooms, recreation rooms and garages",
+          "zh": "卧室、浴室、起居室、餐厅、娱乐室和车库"
+        }
+      ],
+      "grammar": [
+        {
+          "focus": "homes built in the 2000s",
+          "label": "过去分词短语",
+          "body": "built in the 2000s 后置修饰 homes，意思是“在 2000 年代建造的住宅”。"
+        },
+        {
+          "focus": "more likely than earlier models to have",
+          "label": "be likely to do 比较结构",
+          "body": "be likely to have 表示“很可能拥有”；more likely than ... 是比较级，比较新旧住宅拥有更多空间的可能性。"
+        },
+        {
+          "focus": "more of all types of spaces",
+          "label": "冒号引出举例",
+          "body": "冒号后的六种房间是对 all types of spaces 的具体展开。more 修饰可数名词 spaces，表示这些空间的种类或数量更多。"
+        }
+      ]
+    },
+    "p3s1": {
+      "translation": "大房子式生活会带来后果。",
+      "readingSteps": [
+        {
+          "en": "There are consequences",
+          "zh": "会产生一些后果"
+        },
+        {
+          "en": "of living big",
+          "zh": "这些后果来自住得更大、更宽敞"
+        }
+      ],
+      "grammar": [
+        {
+          "focus": "There are consequences",
+          "label": "There be 存在句",
+          "body": "There are 用来引出“存在/出现”的事物。of living big 说明后果的来源；living 是动名词，big 在口语化表达里指住大房子、过宽敞生活。"
+        }
+      ]
+    },
+    "p3s2": {
+      "translation": "随着中产阶级住宅变得越来越大，发生了两件事。",
+      "readingSteps": [
+        {
+          "en": "As middle-class houses have grown larger",
+          "zh": "随着中产阶级住宅不断变大"
+        },
+        {
+          "en": "two things have happened",
+          "zh": "出现了两种后果"
+        }
+      ],
+      "grammar": [
+        {
+          "focus": "As middle-class houses have grown larger",
+          "label": "as 表示伴随变化",
+          "body": "as 在这里表示“随着”，不是“因为”或“作为”。现在完成时 have grown 强调住宅面积逐渐变大的变化及其影响。"
+        },
+        {
+          "focus": "have grown larger",
+          "label": "grow + 形容词比较级",
+          "body": "grow 作系动词，意为“逐渐变得”；larger 是比较级，表示变得更大。"
+        }
+      ]
+    },
+    "p3s3": {
+      "translation": "首先，大房子需要花时间维护，因此需要清洁工和其他低薪服务人员来保持房屋整洁有序。",
+      "readingSteps": [
+        {
+          "en": "First",
+          "zh": "首先"
+        },
+        {
+          "en": "large houses take time to maintain",
+          "zh": "大房子需要花时间维护"
+        },
+        {
+          "en": "so cleaners and other low-wage service workers are required",
+          "zh": "所以需要清洁工和其他低薪服务人员"
+        },
+        {
+          "en": "to keep these houses in order",
+          "zh": "来让这些房子保持整洁有序"
+        }
+      ],
+      "grammar": [
+        {
+          "focus": "take time to maintain",
+          "label": "take time to do",
+          "body": "large houses take time to maintain 可理解为“大房子维护起来费时间”。maintain 是被维护的对象，语义上是 houses take time to be maintained 的简化表达。"
+        },
+        {
+          "focus": "are required",
+          "label": "被动语态",
+          "body": "workers are required 表示“需要这些工作人员”。so 引出由维护工作量带来的结果。"
+        },
+        {
+          "focus": "to keep these houses in order",
+          "label": "目的不定式",
+          "body": "to keep 说明雇用服务人员的目的。keep + 宾语 + 介词短语/形容词表示“使……保持某种状态”；in order 是“整齐、有序”。"
+        }
+      ]
+    },
+    "p3s4": {
+      "translation": "其次，过去属于公共空间、不同背景的人曾经在此相聚的场所，如今越来越多地被私有化；结果是人人都能使用的公共设施减少，许多人的生活质量也下降。",
+      "readingSteps": [
+        {
+          "en": "Second",
+          "zh": "其次"
+        },
+        {
+          "en": "once-public spaces",
+          "zh": "曾经属于公共领域的空间"
+        },
+        {
+          "en": "where people from diverse backgrounds used to come together",
+          "zh": "不同背景的人过去常在这里聚集"
+        },
+        {
+          "en": "have increasingly become privatized",
+          "zh": "如今日益转为私有"
+        },
+        {
+          "en": "leading to a reduction in the number of public facilities available to all",
+          "zh": "这导致人人可用的公共设施数量减少"
+        },
+        {
+          "en": "and a reduced quality of life for many",
+          "zh": "也使许多人的生活质量下降"
+        }
+      ],
+      "grammar": [
+        {
+          "focus": "where people from diverse backgrounds used to come together",
+          "label": "where 引导定语从句",
+          "body": "where 修饰 spaces，表示人们曾经在哪里相聚。used to do 表示过去常常如此，暗示现在情况已改变。"
+        },
+        {
+          "focus": "have increasingly become privatized",
+          "label": "现在完成时 + become",
+          "body": "主语 spaces 是被私有化，所以用 become privatized。increasingly 表示这种变化程度不断增加。"
+        },
+        {
+          "focus": "leading to a reduction",
+          "label": "现在分词表示结果",
+          "body": "leading to 补充说明公共空间私有化带来的后果，to 是介词，后接名词 a reduction。"
+        },
+        {
+          "focus": "available to all",
+          "label": "形容词后置修饰",
+          "body": "available to all 修饰 public facilities，意思是“人人都可以使用的公共设施”。and 连接两个结果：设施减少，以及许多人生活质量下降。"
+        }
+      ]
+    },
+    "p3s5": {
+      "translation": "以游泳池为例。",
+      "readingSteps": [
+        {
+          "en": "Take swimming pools",
+          "zh": "拿游泳池来举例"
+        }
+      ],
+      "grammar": [
+        {
+          "focus": "Take swimming pools",
+          "label": "祈使句作举例",
+          "body": "Take 在这里不是“拿走”，而是“以……为例”。作者接下来用私人泳池增多、公共泳池关闭说明公共设施减少。"
+        }
+      ]
+    },
+    "p3s6": {
+      "translation": "1950 年时只有 2,500 个美国家庭拥有游泳池；到 1999 年，这一数字已经达到 400 万。",
+      "readingSteps": [
+        {
+          "en": "While in 1950",
+          "zh": "而在 1950 年"
+        },
+        {
+          "en": "only 2,500 U.S. families owned pools",
+          "zh": "只有 2,500 个美国家庭拥有泳池"
+        },
+        {
+          "en": "by 1999 this number was 4 million",
+          "zh": "到 1999 年这个数字已达到 400 万"
+        }
+      ],
+      "grammar": [
+        {
+          "focus": "While in 1950",
+          "label": "while 引出时间对照",
+          "body": "while 在这里接近“而、相比之下”，与 by 1999 构成时间上的对比。它不是表示“当……的时候”的从属时间状语。"
+        },
+        {
+          "focus": "by 1999 this number was 4 million",
+          "label": "by 表示到某时为止",
+          "body": "this number 指拥有泳池的美国家庭数量。原文用 1950 和 1999 的数据对照，突出私人泳池增长。"
+        }
+      ]
+    },
+    "p3s7": {
+      "translation": "与此同时，公共市政泳池却经常关闭，使低收入人群无处游泳。",
+      "readingSteps": [
+        {
+          "en": "At the same time",
+          "zh": "与此同时"
+        },
+        {
+          "en": "public municipal pools were often closed",
+          "zh": "公共市政泳池却常常被关闭"
+        },
+        {
+          "en": "leaving low-income people nowhere to swim",
+          "zh": "结果低收入人群无处游泳"
+        }
+      ],
+      "grammar": [
+        {
+          "focus": "were often closed",
+          "label": "被动语态",
+          "body": "泳池是被关闭的，所以用 were closed。At the same time 将公共泳池关闭与私人泳池增多并置，形成对照。"
+        },
+        {
+          "focus": "leaving low-income people nowhere to swim",
+          "label": "现在分词表示结果",
+          "body": "leaving 引出关闭泳池造成的结果。leave + 人 + 状态/地点，表示“使某人处于……状态”；nowhere to swim 是“没有任何地方可游泳”。"
+        }
+      ]
+    },
+    "p4s1": {
+      "translation": "因此，住房越建越大的趋势提出了道德层面的疑问。",
+      "readingSteps": [
+        {
+          "en": "The trend for bigger housing",
+          "zh": "住房越来越大的趋势"
+        },
+        {
+          "en": "thus poses ethical questions",
+          "zh": "因此引发了伦理问题"
+        }
+      ],
+      "grammar": [
+        {
+          "focus": "thus poses ethical questions",
+          "label": "thus 表结果",
+          "body": "thus 表示“因此、由此”，承接前文讲到的劳动力依赖、公共空间减少等后果。pose a question/issue 是“提出、引发问题”。ethical 指与道德和公平有关的。"
+        }
+      ]
+    },
+    "p4s2": {
+      "translation": "美国人是否应该接受这样一种制度：中上阶层享受奢华生活，却要靠别人的低薪劳动来维持？",
+      "readingSteps": [
+        {
+          "en": "Should Americans accept a system",
+          "zh": "美国人应当接受这样一种制度吗"
+        },
+        {
+          "en": "in which the middle and upper classes enjoy a luxurious lifestyle",
+          "zh": "在这种制度中，中上阶层享受奢华生活"
+        },
+        {
+          "en": "using the low-wage labor of others",
+          "zh": "同时使用他人的低薪劳动"
+        }
+      ],
+      "grammar": [
+        {
+          "focus": "in which the middle and upper classes enjoy a luxurious lifestyle",
+          "label": "in which 引导定语从句",
+          "body": "which 指代 a system；in which 相当于 in the system，说明这个制度的运作方式。"
+        },
+        {
+          "focus": "using the low-wage labor of others",
+          "label": "现在分词补充说明",
+          "body": "using 的逻辑主语是前面的中上阶层，补充说明他们如何享受奢华生活。这里强调依赖低薪劳动维持生活方式。"
+        }
+      ]
+    },
+    "p4s3": {
+      "translation": "我们是否愿意接受这样一种制度：富人购买更多便利设施的同时，穷人可享有的设施却减少？",
+      "readingSteps": [
+        {
+          "en": "Are we willing to accept a system",
+          "zh": "我们愿意接受这样一种制度吗"
+        },
+        {
+          "en": "in which an increase in amenities purchased by the affluent",
+          "zh": "在这种制度中，富人购买的设施增加"
+        },
+        {
+          "en": "means a reduction in amenities for the poor",
+          "zh": "意味着穷人可享用的设施减少"
+        }
+      ],
+      "grammar": [
+        {
+          "focus": "amenities purchased by the affluent",
+          "label": "过去分词短语作后置定语",
+          "body": "purchased by the affluent 修饰 amenities，意为“富人购买的便利设施”。the affluent 是形容词名词化，指富裕人群。"
+        },
+        {
+          "focus": "means a reduction in amenities for the poor",
+          "label": "主干与对照",
+          "body": "主句骨架是 an increase means a reduction。for the poor 指这些减少的设施原本供穷人使用。作者关注的是资源增加如何伴随另一群体资源减少。"
+        }
+      ]
+    },
+    "p5s1": {
+      "translation": "我认为这两种情况都不可接受。",
+      "readingSteps": [
+        {
+          "en": "I believe",
+          "zh": "我认为"
+        },
+        {
+          "en": "neither is acceptable",
+          "zh": "两种都不能接受"
+        }
+      ],
+      "grammar": [
+        {
+          "focus": "neither is acceptable",
+          "label": "neither 表示两者都不",
+          "body": "neither 指上一段提出的两个问题/制度安排，作主语时谓语用单数 is。acceptable 是“可接受的”。"
+        }
+      ]
+    },
+    "p5s2": {
+      "translation": "我们必须改变思考方式：生活得好并不一定意味着拥有更多私人空间；相反，它也可以意味着拥有更多公共空间。",
+      "readingSteps": [
+        {
+          "en": "We must change the way we think",
+          "zh": "我们必须改变思考问题的方式"
+        },
+        {
+          "en": "living well does not need to mean",
+          "zh": "生活得好并不一定意味着"
+        },
+        {
+          "en": "having more private spaces",
+          "zh": "拥有更多私人空间"
+        },
+        {
+          "en": "instead, it could mean",
+          "zh": "相反，它也可以意味着"
+        },
+        {
+          "en": "having more public spaces",
+          "zh": "拥有更多公共空间"
+        }
+      ],
+      "grammar": [
+        {
+          "focus": "the way we think",
+          "label": "省略关系词的定语从句",
+          "body": "we think 修饰 the way，可理解为 the way (that/in which) we think，即“我们思考的方式”。"
+        },
+        {
+          "focus": "living well does not need to mean",
+          "label": "动名词作主语",
+          "body": "living well 是句子的主语；does not need to mean 表示“不一定意味着/无须意味着”。mean 后面接动名词 having。"
+        },
+        {
+          "focus": "instead, it could mean",
+          "label": "instead 引出替代观点",
+          "body": "it 指 living well。instead 表示“相反、取而代之”，could 在这里表达一种可行的重新定义，而不是过去时。"
+        }
+      ]
+    },
+    "p5s3": {
+      "translation": "比起为一部分人建造更大的房子，更好的目标是为所有人创造更多人人都能进入使用的空间和设施。",
+      "readingSteps": [
+        {
+          "en": "A better goal than building bigger houses for some",
+          "zh": "比起只为部分人建造更大的房屋，更好的目标"
+        },
+        {
+          "en": "is to create",
+          "zh": "是去创造"
+        },
+        {
+          "en": "more publicly accessible spaces and amenities",
+          "zh": "更多公众可以使用的空间和设施"
+        },
+        {
+          "en": "for all",
+          "zh": "让所有人都能享用"
+        }
+      ],
+      "grammar": [
+        {
+          "focus": "A better goal than building bigger houses for some",
+          "label": "比较结构作主语",
+          "body": "句子主语是 A better goal；than 后的 building 是动名词，作比较对象。for some 意为“只为一部分人”。"
+        },
+        {
+          "focus": "is to create",
+          "label": "be + 不定式作表语",
+          "body": "主语 goal 后接 to create 说明目标的具体内容。整句结构为 A better goal is to create ...。"
+        },
+        {
+          "focus": "publicly accessible spaces and amenities",
+          "label": "副词修饰形容词",
+          "body": "publicly 修饰 accessible，表示“公众可以使用的”。for all 进一步点明受益范围是所有人。"
+        }
+      ]
+    }
+  },
+  "queued": true,
+  "answers": {
+    "0": {
+      "chosenIdx": 1,
+      "ok": true,
+      "guess": false,
+      "hintsUsed": 0
+    },
+    "1": {
+      "chosenIdx": 0,
+      "ok": true,
+      "guess": false,
+      "hintsUsed": 0
+    },
+    "2": {
+      "chosenIdx": 0,
+      "ok": true,
+      "guess": false,
+      "hintsUsed": 0
+    },
+    "3": {
+      "chosenIdx": 3,
+      "ok": true,
+      "guess": false,
+      "hintsUsed": 0
+    },
+    "4": {
+      "chosenIdx": 2,
+      "ok": true,
+      "guess": false,
+      "hintsUsed": 0
+    }
+  },
+  "notes": [],
+  "completedAt": "2026-12-07T16:38:40+08:00",
+  "finishedLogged": true
+}

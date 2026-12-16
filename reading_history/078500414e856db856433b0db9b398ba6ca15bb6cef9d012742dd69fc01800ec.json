@@ -1,0 +1,1613 @@
+{
+  "id": "knowledge-ai-004",
+  "title": "Autocomplete, Search Engines, and Chatbots: Three Different Jobs Behind One Text Box",
+  "level": "人工智能 · 第 04 课",
+  "subtitle": "日常 AI 与问题定义 · 自动补全、搜索引擎与聊天机器人的底层分工",
+  "knowledgeCourse": "ai",
+  "exam": {
+    "type": "other"
+  },
+  "authorship": {
+    "assistant": "Antigravity"
+  },
+  "source": {
+    "kind": "original",
+    "materialLabel": "人工智能导论 · 自动补全、信息检索与大语言模型分工",
+    "passageLabel": "第 04 课 · 自动补全、搜索引擎和聊天机器人各在做什么？",
+    "publisher": "参考 Manning, Raghavan & Schütze (Introduction to Information Retrieval)、Jurafsky & Martin (Speech and Language Processing, 3rd ed.) 及 Google Search Central 官方文档",
+    "library": [
+      {
+        "url": "https://nlp.stanford.edu/IR-book/",
+        "label": "Manning, Raghavan & Schütze · Introduction to Information Retrieval (Stanford)"
+      },
+      {
+        "url": "https://web.stanford.edu/~jurafsky/slp3/",
+        "label": "Jurafsky & Martin · Speech and Language Processing (3rd ed. draft)"
+      },
+      {
+        "url": "https://developers.google.com/search/docs/fundamentals/how-search-works",
+        "label": "Google Search Central · In-Depth Guide to How Google Search Works"
+      }
+    ],
+    "setNumberNote": "本课以日常在手机输入框键入“refund policy for”这一统一场景为线索，逐层拆解自动补全（前缀树与频次统计）、搜索引擎（爬虫、倒排索引与 BM25/神经重排）以及聊天机器人（参数权重与逐 token 生成）的工程分工，并说明混合 AI 搜索中的故障定位与选工具原则。"
+  },
+  "paragraphs": [
+    {
+      "label": "P1",
+      "sentences": [
+        {
+          "sid": "p1s1",
+          "html": "Type the words \"refund policy for\" into a blank box on your phone, and three different digital tools can jump into action."
+        },
+        {
+          "sid": "p1s2",
+          "html": "A keyboard suggests the next word, a search bar lists official websites, and a chatbot writes a neat three-paragraph summary."
+        },
+        {
+          "sid": "p1s3",
+          "html": "Because all three live behind the exact same blinking cursor, people often lump them together under one vague label: \"AI.\""
+        },
+        {
+          "sid": "p1s4",
+          "html": "Under the hood, however, autocomplete, search engines, and chatbots are built to do three fundamentally different jobs: finishing your typing, finding existing pages, and composing a fresh answer."
+        }
+      ]
+    },
+    {
+      "label": "P2",
+      "sentences": [
+        {
+          "sid": "p2s1",
+          "html": "Autocomplete starts working before you even hit enter, because its sole job is to guess the rest of the phrase you are already typing."
+        },
+        {
+          "sid": "p2s2",
+          "html": "To respond in milliseconds, search bars and phone keyboards store common prefixes in fast tree-like structures called tries, then rank candidate endings by how often millions of people—or you personally—have typed them before."
+        },
+        {
+          "sid": "p2s3",
+          "html": "Modern keyboards also pair those prefix counts with lightweight language models that look at the last few words, known as n-grams, to catch context."
+        },
+        {
+          "sid": "p2s4",
+          "html": "That design saves you thousands of keystrokes every week, yet it comes with a built-in blind spot."
+        },
+        {
+          "sid": "p2s5",
+          "html": "Autocomplete measures popularity rather than truth, so it will happily finish your sentence with a viral rumor simply because thousands of people searched for it yesterday."
+        }
+      ]
+    },
+    {
+      "label": "P3",
+      "sentences": [
+        {
+          "sid": "p3s1",
+          "html": "Once you press enter in a web search engine, the job shifts from guessing your words to finding real documents that already exist online."
+        },
+        {
+          "sid": "p3s2",
+          "html": "Long before you ask anything, automated crawlers visit billions of web pages and organize them into an inverted index—a giant lookup table that maps each word to every page where it appears."
+        },
+        {
+          "sid": "p3s3",
+          "html": "As Christopher Manning, Prabhakar Raghavan, and Hinrich Schütze explain in Introduction to Information Retrieval, a search engine then scores matching pages using signals such as term relevance (like BM25), incoming links, freshness, and neural reranking."
+        },
+        {
+          "sid": "p3s4",
+          "html": "Crucially, a classic search engine does not write the answer itself; instead, it hands you a ranked list of source links."
+        },
+        {
+          "sid": "p3s5",
+          "html": "You still have to open a page and read the fine print, but you can immediately see who published the claim and when it was last updated."
+        }
+      ]
+    },
+    {
+      "label": "P4",
+      "sentences": [
+        {
+          "sid": "p4s1",
+          "html": "A large language model chatbot takes a completely different route: instead of pointing you to a stored webpage, it writes a brand-new reply on the spot."
+        },
+        {
+          "sid": "p4s2",
+          "html": "According to Daniel Jurafsky and James Martin in Speech and Language Processing, the model reads your prompt along with the conversation history and predicts the next piece of text, called a token, one step at a time."
+        },
+        {
+          "sid": "p4s3",
+          "html": "Those predictions do not come from a live database of web pages, but from statistical language patterns compressed into billions of numerical weights during training."
+        },
+        {
+          "sid": "p4s4",
+          "html": "During post-training, engineers further tune the model to produce clear, helpful, and polite prose that directly follows your instructions."
+        },
+        {
+          "sid": "p4s5",
+          "html": "That strength makes a chatbot feel like a patient tutor, yet it also explains why a standalone model can state a wrong refund deadline in confident, spotless English."
+        }
+      ]
+    },
+    {
+      "label": "P5",
+      "sentences": [
+        {
+          "sid": "p5s1",
+          "html": "Today, many \"AI search\" products blur this divide by wiring a search engine directly into a chatbot."
+        },
+        {
+          "sid": "p5s2",
+          "html": "When you ask about a 2026 airline refund rule, the retrieval half fetches live web pages first, and the language model then reads those snippets to draft a plain-language summary with citations."
+        },
+        {
+          "sid": "p5s3",
+          "html": "Even in these hybrid systems, knowing where one engine stops and the other begins still pays off when something goes wrong."
+        },
+        {
+          "sid": "p5s4",
+          "html": "If the reply cites an outdated blog post, the search half retrieved the wrong source; if the source is right but the summary quietly twists a condition, the generation half smoothed over a detail."
+        }
+      ]
+    },
+    {
+      "label": "P6",
+      "sentences": [
+        {
+          "sid": "p6s1",
+          "html": "Once you see these three pipelines clearly, choosing the right tool becomes straightforward."
+        },
+        {
+          "sid": "p6s2",
+          "html": "Rely on autocomplete when you want typing speed or a quick reminder of how people usually phrase a query."
+        },
+        {
+          "sid": "p6s3",
+          "html": "Turn to a search engine when you need verifiable facts, official policies, live prices, or primary sources you can inspect yourself."
+        },
+        {
+          "sid": "p6s4",
+          "html": "Open a chatbot when you want to brainstorm ideas, rewrite a draft, or walk through a tricky concept step by step—and whenever the stakes are real, double-check its key claims against a primary source."
+        }
+      ]
+    }
+  ],
+  "questions": [],
+  "sentenceAnalysis": {
+    "p1s1": {
+      "translation": "在手机的空白输入框里敲下“refund policy for（……的退费政策）”，三种截然不同的数字工具就会立刻开始运转。",
+      "plainExplain": "说白了，你平时在手机上随便打几个字，界面看起来差不多，但背后启动的可能是完全不同的三种程序。这是全篇的开场钩子，用一个最常见的输入动作把后面要对比的三位主角拉上台。",
+      "readingSteps": [
+        {
+          "role": "祈使句表条件",
+          "en": "Type the words \"refund policy for\" into a blank box on your phone,",
+          "zh": "在手机的空白输入框里敲下“refund policy for”，"
+        },
+        {
+          "role": "并列连词引出结果",
+          "en": "and three different digital tools can jump into action.",
+          "zh": "三种不同的数字工具就会立刻投入运转。"
+        }
+      ],
+      "vocab": [
+        {
+          "word": "refund",
+          "pos": "n.",
+          "zh": "退款；退费",
+          "note": "常与 policy、request、deadline 搭配，作动词时意为“退款”"
+        }
+      ],
+      "phrases": [
+        {
+          "en": "refund policy",
+          "zh": "退费政策；退款规则",
+          "note": "高频生活与商业术语，后常接 for + 具体服务或商品"
+        },
+        {
+          "en": "jump into action",
+          "zh": "立刻启动；迅速投入行动",
+          "note": "比 start working 更具画面感，常用来形容系统或人员迅速响应"
+        }
+      ],
+      "grammar": [
+        {
+          "label": "“祈使句 + and + 陈述句”表条件与结果",
+          "tag": "重点复现",
+          "focus": "Type the words \"refund policy for\" into a blank box on your phone, and three different digital tools can jump into action.",
+          "body": "句首动词原形 Type 引导的祈使句在这里并不是在发命令，而是等价于条件状语从句 If you type...；and 后面的分句顺势交代触发的结果，这种写法在英语科普开头里格外利落自然。"
+        }
+      ]
+    },
+    "p1s2": {
+      "translation": "输入法键盘会给出下一个词的建议，搜索栏会列出一排官方网站，而聊天机器人则会写出一份工整的三段式总结。",
+      "plainExplain": "说白了，同样敲这几个字，输入法帮你接话茬，搜索框给你甩链接，聊天机器人直接给你写小作文。这句紧承上一句，把“三种工具各自立刻干了什么”画面化地摆出来。",
+      "readingSteps": [
+        {
+          "role": "并列分句一（自动补全）",
+          "en": "A keyboard suggests the next word,",
+          "zh": "输入法键盘给出下一个词的建议，"
+        },
+        {
+          "role": "并列分句二（搜索引擎）",
+          "en": "a search bar lists official websites,",
+          "zh": "搜索栏列出官方网站，"
+        },
+        {
+          "role": "并列分句三（聊天机器人）",
+          "en": "and a chatbot writes a neat three-paragraph summary.",
+          "zh": "而聊天机器人写出一份工整的三段式总结。"
+        }
+      ],
+      "vocab": [
+        {
+          "word": "neat",
+          "pos": "adj.",
+          "zh": "工整的；条理清晰的",
+          "note": "此处不指“整洁干净”，而是形容总结结构利落、看起来很像样"
+        }
+      ],
+      "phrases": [
+        {
+          "en": "search bar",
+          "zh": "搜索栏；搜索框",
+          "note": "日常界面高频词，与 address bar（地址栏）构成同类命名"
+        },
+        {
+          "en": "three-paragraph summary",
+          "zh": "三段式总结",
+          "note": "连字符复合形容词 three-paragraph 里的 paragraph 必须用单数"
+        }
+      ],
+      "grammar": [
+        {
+          "label": "三项平行并列分句与复合形容词单数规则",
+          "tag": "限定词避坑",
+          "focus": "writes a neat three-paragraph summary",
+          "body": "整句用三个结构完全对称的主谓宾分句（suggests / lists / writes）快速对照三种输出；其中 three-paragraph 用连字符构成前置复合定语，名词 paragraph 必须保持单数，不能写成 three-paragraphs。"
+        }
+      ]
+    },
+    "p1s3": {
+      "translation": "正因为这三者都藏在同一个闪烁的光标后面，人们常常把它们笼统地归进一个模糊的标签里：“AI”。",
+      "plainExplain": "说白了，大家平时分不清这三样东西，纯粹是因为它们长着同一张脸——都是一个白框配个闪烁的光标，于是干脆统称为“AI”。这句点出日常误区的根源，为下一句拆解本质做铺垫。",
+      "readingSteps": [
+        {
+          "role": "原因状语从句",
+          "en": "Because all three live behind the exact same blinking cursor,",
+          "zh": "因为这三者都藏在完全相同的闪烁光标后面，"
+        },
+        {
+          "role": "主句主干",
+          "en": "people often lump them together under one vague label: \"AI.\"",
+          "zh": "人们常常把它们笼统地归进一个模糊的标签里：“AI”。"
+        }
+      ],
+      "vocab": [
+        {
+          "word": "cursor",
+          "pos": "n.",
+          "zh": "光标",
+          "note": "指输入框里一闪一闪的竖线，blinking cursor 即“闪烁的光标”"
+        },
+        {
+          "word": "vague",
+          "pos": "adj.",
+          "zh": "模糊的；笼统的",
+          "note": "强调边界不清、缺乏精确区分，与 precise 相对"
+        }
+      ],
+      "phrases": [
+        {
+          "en": "lump ... together",
+          "zh": "把……混为一谈；笼统归为一类",
+          "note": "常用搭配 lump A and B together under ...，带有“不加区分地硬凑一起”的意味"
+        },
+        {
+          "en": "the exact same",
+          "zh": "完全相同的；一模一样的",
+          "note": "口语与科普常用强调结构，突出外观界面毫无差别"
+        }
+      ],
+      "grammar": [
+        {
+          "label": "Because 原因从句与冒号同位语解释",
+          "tag": "指代",
+          "focus": "all three live behind the exact same blinking cursor",
+          "body": "all three 回指上句刚出场的 keyboard、search bar 和 chatbot；live behind 是拟人化动词用法，意为“藏身于……之后”；句末冒号后的 \"AI.\" 作 one vague label 的同位语，直接点出那个模糊标签是什么。"
+        }
+      ]
+    },
+    "p1s4": {
+      "translation": "然而在底层原理上，自动补全、搜索引擎和聊天机器人天生负责三件截然不同的工作：帮你把字打完、找出已经存在的网页，以及现场撰写一份全新的回答。",
+      "plainExplain": "说白了，掀开输入框的引擎盖一看，这仨干的根本不是同一行：一个帮省打字，一个帮翻资料，一个帮写文章。这句是全文的总纲句，直接预告后面第 2、3、4 段的三大核心机制。",
+      "readingSteps": [
+        {
+          "role": "隐喻状语与转折副词",
+          "en": "Under the hood, however,",
+          "zh": "然而在底层原理上，"
+        },
+        {
+          "role": "主句主干（被动语态）",
+          "en": "autocomplete, search engines, and chatbots are built to do three fundamentally different jobs:",
+          "zh": "自动补全、搜索引擎和聊天机器人被设计来承担三项根本不同的工作："
+        },
+        {
+          "role": "冒号并列动名词同位语",
+          "en": "finishing your typing, finding existing pages, and composing a fresh answer.",
+          "zh": "帮你把字打完、找出已有网页，以及撰写一份全新回答。"
+        }
+      ],
+      "vocab": [
+        {
+          "word": "fundamentally",
+          "pos": "adv.",
+          "zh": "从根本上；本质上",
+          "note": "修饰 different，强调差异不在表面功能，而在底层任务定义"
+        },
+        {
+          "word": "compose",
+          "pos": "v.",
+          "zh": "撰写；创作；拼合生成",
+          "note": "与 find（寻找现成的）形成鲜明对比，突出“从头写出新内容”"
+        }
+      ],
+      "phrases": [
+        {
+          "en": "under the hood",
+          "zh": "在底层；在内部机制上",
+          "note": "原指“汽车引擎盖下面”，科技英语里高频用来引出底层技术原理"
+        },
+        {
+          "en": "be built to do",
+          "zh": "被设计用来做……",
+          "note": "强调系统的原生工程目标，与后期临时拼凑的用途区分"
+        }
+      ],
+      "grammar": [
+        {
+          "label": "冒号引出三组平行动名词短语作同位语",
+          "tag": "重点复现",
+          "focus": "finishing your typing, finding existing pages, and composing a fresh answer",
+          "body": "冒号后的三个动名词短语（finishing... / finding... / composing...）构成并列同位语，逐一对应前文主语里的 autocomplete、search engines 和 chatbots，并具体解释 three fundamentally different jobs 的内容。"
+        }
+      ]
+    },
+    "p2s1": {
+      "translation": "还没等你按下回车键，自动补全就已经开始干活了，因为它唯一的任务就是猜出你正在敲的那句话剩下半截是什么。",
+      "plainExplain": "说白了，自动补全是在你“打字打到一半”时抢着接话的小助手，它压根不关心你想解决什么问题，只关心你接下来打算敲哪几个字。这句正式切入第一个系统——自动补全的核心任务定义。",
+      "readingSteps": [
+        {
+          "role": "主句主干",
+          "en": "Autocomplete starts working",
+          "zh": "自动补全就开始工作，"
+        },
+        {
+          "role": "时间状语从句",
+          "en": "before you even hit enter,",
+          "zh": "甚至在你按下回车键之前，"
+        },
+        {
+          "role": "原因状语从句",
+          "en": "because its sole job is to guess the rest of the phrase you are already typing.",
+          "zh": "因为它唯一的任务就是猜出你已经在敲的短语剩下部分。"
+        }
+      ],
+      "vocab": [
+        {
+          "word": "sole",
+          "pos": "adj.",
+          "zh": "唯一的；单独的",
+          "note": "作前置定语，比 only 更正式，突出任务边界非常单一"
+        }
+      ],
+      "phrases": [
+        {
+          "en": "hit enter",
+          "zh": "按回车键",
+          "note": "日常电脑操作地道表达，也可说 press enter"
+        },
+        {
+          "en": "the rest of",
+          "zh": "……的其余部分；剩下的……",
+          "note": "后接可数或不可数名词，此处指短语还没打完的后半截"
+        }
+      ],
+      "grammar": [
+        {
+          "label": "不定式作表语 + 省关系代词定语从句",
+          "tag": "省略陷阱",
+          "focus": "the rest of the phrase you are already typing",
+          "body": "原因从句中 is to guess... 是不定式短语作表语，解释 sole job 的内容；句末 the phrase 后省略了作 typing 宾语的关系代词 that/which，完整为 the phrase (that) you are already typing。"
+        }
+      ]
+    },
+    "p2s2": {
+      "translation": "为了在几毫秒内做出反应，搜索框和手机键盘会把常见前缀存进一种名叫“前缀树（trie）”的高速树状结构里，再根据几百万人——或者你个人——过去输入它们的频率，给候选结尾排个序。",
+      "plainExplain": "说白了，为什么你刚敲两个字母下拉列表就秒弹出来？因为它提前把常见开头按树枝分叉排好队，谁被大家（或者你自己）敲过的次数最多，谁就排在最前面。这句讲清自动补全“快”和“怎么排序”的底层机关。",
+      "readingSteps": [
+        {
+          "role": "目的状语（不定式）",
+          "en": "To respond in milliseconds,",
+          "zh": "为了在几毫秒内响应，"
+        },
+        {
+          "role": "主句第一谓语",
+          "en": "search bars and phone keyboards store common prefixes in fast tree-like structures called tries,",
+          "zh": "搜索栏和手机键盘把常见前缀存进叫做“前缀树”的高速树状结构中，"
+        },
+        {
+          "role": "主句第二谓语（排序依据）",
+          "en": "then rank candidate endings by how often millions of people—or you personally—have typed them before.",
+          "zh": "然后按数百万人——或你个人——此前输入它们的频率来给候选结尾排序。"
+        }
+      ],
+      "vocab": [
+        {
+          "word": "prefix",
+          "pos": "n.",
+          "zh": "前缀；开头字符序列",
+          "note": "在自动补全中指用户已经敲出的前几个字母或前几个词"
+        },
+        {
+          "word": "trie",
+          "pos": "n.",
+          "zh": "前缀树；字典树",
+          "note": "源自 retrieval，计算机科学经典数据结构，专门用来按字符前缀极速检索"
+        }
+      ],
+      "phrases": [
+        {
+          "en": "in milliseconds",
+          "zh": "在几毫秒内；极速地",
+          "note": "复数形式泛指极短的响应时间，强调几乎无延迟"
+        },
+        {
+          "en": "candidate endings",
+          "zh": "候选结尾；备选补全项",
+          "note": "candidate 在工程语境中常作定语表示“备选的、候选的”"
+        }
+      ],
+      "grammar": [
+        {
+          "label": "介词 by 引导宾语从句 + 破折号并列主语插入",
+          "tag": "长句拆解",
+          "focus": "by how often millions of people—or you personally—have typed them before",
+          "body": "主句共享主语 search bars and phone keyboards，并列两个动词 store 和 rank；介词 by 后面接的是 how often 引导的宾语从句，从句内部用双破折号插入 or you personally 与 millions of people 并列，them 指代前面的 candidate endings。"
+        }
+      ]
+    },
+    "p2s3": {
+      "translation": "现代输入法还会把这些前缀频次统计与轻量级语言模型结合起来，这类模型会查看前面刚敲过的几个词（即 n-gram），从而捕捉上下文语境。",
+      "plainExplain": "说白了，光靠死记“开头几个字”还不够聪明，现在的手机输入法还会顺带瞄一眼你前面刚打过的两三个词，猜猜你此刻在聊什么语境，好让联想更贴合。这句给上一句的前缀树机制补上现代升级版。",
+      "readingSteps": [
+        {
+          "role": "主句主干",
+          "en": "Modern keyboards also pair those prefix counts with lightweight language models",
+          "zh": "现代键盘还会把这些前缀统计与轻量级语言模型搭配起来，"
+        },
+        {
+          "role": "定语从句（说明模型做法）",
+          "en": "that look at the last few words, known as n-grams,",
+          "zh": "这些模型会查看前面几个词（称为 n-gram），"
+        },
+        {
+          "role": "目的状语",
+          "en": "to catch context.",
+          "zh": "以便捕捉上下文语境。"
+        }
+      ],
+      "vocab": [
+        {
+          "word": "lightweight",
+          "pos": "adj.",
+          "zh": "轻量级的；占用资源小的",
+          "note": "技术语境中指体积小、算得快、能直接跑在手机本地的模型"
+        },
+        {
+          "word": "n-gram",
+          "pos": "n.",
+          "zh": "n 元语法；连续的 n 个词片段",
+          "note": "NLP 基础概念，比如连续 2 个词叫 bigram，连续 3 个词叫 trigram"
+        }
+      ],
+      "phrases": [
+        {
+          "en": "pair A with B",
+          "zh": "把 A 与 B 搭配结合",
+          "note": "比 combine 更强调两者互补配合使用"
+        },
+        {
+          "en": "known as",
+          "zh": "被称为；叫做",
+          "note": "过去分词短语作插入定语，用来给前面的概念补充专业名称"
+        }
+      ],
+      "grammar": [
+        {
+          "label": "that 定语从句嵌套过去分词短语 known as",
+          "tag": "修饰边界",
+          "focus": "that look at the last few words, known as n-grams, to catch context",
+          "body": "that 引导限定性定语从句修饰 lightweight language models；逗号间的 known as n-grams 是过去分词短语作后置定语，补充说明 the last few words 的术语名称；末尾不定式 to catch context 表示模型这样做的目的。"
+        }
+      ]
+    },
+    "p2s4": {
+      "translation": "这种设计每周能帮你省下成千上万次按键，但它也自带一个天生的盲区。",
+      "plainExplain": "说白了，省事归省事，可这种靠“大家平时怎么打”来猜词的机制天生有个硬伤。这句是个承上启下的转折过渡句，把话题从自动补全的优点拉到它的致命局限。",
+      "readingSteps": [
+        {
+          "role": "前半句（肯定优势）",
+          "en": "That design saves you thousands of keystrokes every week,",
+          "zh": "这种设计每周为你省下数千次击键，"
+        },
+        {
+          "role": "转折并列句（引出局限）",
+          "en": "yet it comes with a built-in blind spot.",
+          "zh": "但它伴随着一个与生俱来的盲区。"
+        }
+      ],
+      "vocab": [
+        {
+          "word": "keystroke",
+          "pos": "n.",
+          "zh": "击键；按键一次",
+          "note": "合成词 key + stroke，衡量打字工作量的直观单位"
+        },
+        {
+          "word": "built-in",
+          "pos": "adj.",
+          "zh": "内置的；与生俱来的",
+          "note": "此处引申为“机制自带、不是偶发 bug”"
+        }
+      ],
+      "phrases": [
+        {
+          "en": "come with",
+          "zh": "附带；伴随着",
+          "note": "常用来引出某种设计顺带产生的代价、限制或特性"
+        },
+        {
+          "en": "blind spot",
+          "zh": "盲区；盲点",
+          "note": "原指驾驶视野死角，喻指系统根本无法察觉的判断维度"
+        }
+      ],
+      "grammar": [
+        {
+          "label": "双宾语动词 save 与 yet 转折并列句",
+          "tag": "重点复现",
+          "focus": "saves you thousands of keystrokes every week, yet it comes with a built-in blind spot",
+          "body": "save sb. sth. 是典型双宾语结构（为你省下数千次击键）；并列连词 yet 引导语义转折，作用类似 but 但语气温和紧凑；代词 it 回指主句主语 That design。"
+        }
+      ]
+    },
+    "p2s5": {
+      "translation": "自动补全衡量的是流行度而不是真假，所以只要昨天有几千个人搜过一条爆火的谣言，它就会毫不犹豫地拿这条谣言来帮你把句子补全。",
+      "plainExplain": "说白了，自动补全只管“热不热门”，不管“对不对”——哪怕是条假新闻，只要昨天全网都在搜，你一打开头它照样积极往你脸上推。这句用具体例子把上句说的“盲区”彻底坐实。",
+      "readingSteps": [
+        {
+          "role": "原因分句（核心对比）",
+          "en": "Autocomplete measures popularity rather than truth,",
+          "zh": "自动补全衡量的是流行度而非真假，"
+        },
+        {
+          "role": "结果分句主干",
+          "en": "so it will happily finish your sentence with a viral rumor",
+          "zh": "因此它会乐呵呵地用一条疯传的谣言帮你补全句子，"
+        },
+        {
+          "role": "原因状语从句",
+          "en": "simply because thousands of people searched for it yesterday.",
+          "zh": "仅仅因为昨天有数千人搜索过它。"
+        }
+      ],
+      "vocab": [
+        {
+          "word": "viral",
+          "pos": "adj.",
+          "zh": "病毒式传播的；全网疯传的",
+          "note": "由 virus 派生，在互联网语境里常修饰 rumor、video、post"
+        },
+        {
+          "word": "rumor",
+          "pos": "n.",
+          "zh": "谣言；传闻",
+          "note": "美式拼写为 rumor，英式为 rumour"
+        }
+      ],
+      "phrases": [
+        {
+          "en": "rather than",
+          "zh": "而不是；而非",
+          "note": "直接连接两个对比名词 popularity 和 truth，清晰划定机制边界"
+        },
+        {
+          "en": "search for",
+          "zh": "搜索；查找",
+          "note": "search 作不及物动词表“查找某物”时须搭配介词 for"
+        }
+      ],
+      "grammar": [
+        {
+          "label": "so 因果并列句 + simply because 原因从句",
+          "tag": "指代",
+          "focus": "it will happily finish your sentence with a viral rumor simply because thousands of people searched for it",
+          "body": "句中两个 it 指代对象不同，阅读时务必区分：第一个 it 回指主语 Autocomplete，而句末 searched for it 中的 it 回指刚出现的 a viral rumor；副词 happily 拟人化地强调系统毫无真假判断意识。"
+        }
+      ]
+    },
+    "p3s1": {
+      "translation": "一旦你在网页搜索引擎里按下回车，系统的任务就从“猜你要打什么字”，切换成了“找出网上已经存在的真实文档”。",
+      "plainExplain": "说白了，按下回车那一刻，接棒的就不再是猜词助手，而是资料管理员——它不去瞎猜你想说什么，而是去库里把现成的真实网页给你翻出来。这句顺滑过渡到第二个系统：搜索引擎。",
+      "readingSteps": [
+        {
+          "role": "时间条件从句",
+          "en": "Once you press enter in a web search engine,",
+          "zh": "一旦你在网页搜索引擎里按下回车，"
+        },
+        {
+          "role": "主句主干（任务切换）",
+          "en": "the job shifts from guessing your words to finding real documents",
+          "zh": "任务就从猜测你的用词转变为寻找真实文档，"
+        },
+        {
+          "role": "定语从句",
+          "en": "that already exist online.",
+          "zh": "即那些已经存在于网上的文档。"
+        }
+      ],
+      "vocab": [
+        {
+          "word": "shift",
+          "pos": "v.",
+          "zh": "转移；切换",
+          "note": "常构成 shift from A to B，用来精准对比前后两阶段的任务变化"
+        }
+      ],
+      "phrases": [
+        {
+          "en": "shift from A to B",
+          "zh": "从 A 切换到 B",
+          "note": "注意 from 和 to 均为介词，后面接动名词 guessing 和 finding"
+        },
+        {
+          "en": "web search engine",
+          "zh": "网页搜索引擎",
+          "note": "完整术语，区分于站内搜索或本地文件搜索"
+        }
+      ],
+      "grammar": [
+        {
+          "label": "Once 引导时间状语从句与 from ... to ... 动名词平行",
+          "tag": "重点复现",
+          "focus": "shifts from guessing your words to finding real documents that already exist online",
+          "body": "连词 Once 意为“一旦……就……”，精准切分自动补全与搜索的触发边界；介词结构 from A to B 里的 to 不是不定式符号，因此后接动名词 finding；末尾 that 引导定语从句修饰 real documents。"
+        }
+      ]
+    },
+    "p3s2": {
+      "translation": "早在你提问之前很久，自动爬虫就已经访问了数十亿张网页，并把它们整理进一张“倒排索引”——也就是一张庞大的速查表，把每个词都映射到包含它的每一张网页上。",
+      "plainExplain": "说白了，搜索引擎之所以一秒内就能搜遍全网，并不是等你回车了才现去翻网页，而是早就派爬虫把全网抄了一遍，像书本末尾的索引页那样提前按词建好了“词→网页”对照表。这句拆解搜索引擎的第一步：离线建库。",
+      "readingSteps": [
+        {
+          "role": "时间状语从句",
+          "en": "Long before you ask anything,",
+          "zh": "早在你提出任何问题之前，"
+        },
+        {
+          "role": "主句主干",
+          "en": "automated crawlers visit billions of web pages and organize them into an inverted index",
+          "zh": "自动爬虫就会访问数十亿网页，并把它们整理进倒排索引中——"
+        },
+        {
+          "role": "破折号同位语 + 定语从句",
+          "en": "—a giant lookup table that maps each word to every page where it appears.",
+          "zh": "一张把每个词映射到它所出现的每一张网页的巨型速查表。"
+        }
+      ],
+      "vocab": [
+        {
+          "word": "crawler",
+          "pos": "n.",
+          "zh": "网络爬虫（自动抓取程序）",
+          "note": "由 crawl（爬行）派生，指顺着链接自动遍历网页的程序"
+        },
+        {
+          "word": "map",
+          "pos": "v.",
+          "zh": "映射；建立对应关系",
+          "note": "熟词僻义！此处作动词构成 map A to B，不要误译成“画地图”"
+        }
+      ],
+      "phrases": [
+        {
+          "en": "inverted index",
+          "zh": "倒排索引",
+          "note": "信息检索核心数据结构：正常索引是“文档→词”，倒排索引反过来是“词→文档列表”"
+        },
+        {
+          "en": "lookup table",
+          "zh": "速查表；查找表",
+          "note": "计算机术语，用来用通俗语言解释 inverted index 的作用"
+        }
+      ],
+      "grammar": [
+        {
+          "label": "破折号同位语嵌套两层定语从句",
+          "tag": "长句拆解",
+          "focus": "a giant lookup table that maps each word to every page where it appears",
+          "body": "破折号后是对专业术语 an inverted index 的通俗定义；第一层定语从句 that maps... 修饰 lookup table；第二层关系副词 where 引导定语从句修饰 every page，从句里的 it 指代前面的 each word。"
+        }
+      ]
+    },
+    "p3s3": {
+      "translation": "正如克里斯托弗·曼宁、普拉巴卡尔·拉加万和欣里希·许策在《信息检索导论》中所解释的，搜索引擎接着会综合词项相关性（如 BM25）、外部链入、时效性和神经重排等信号，给匹配到的网页逐一打分。",
+      "plainExplain": "说白了，找到包含你关键词的网页往往有几百万张，搜索引擎怎么决定谁排第一？它会像评委一样，从“词对不对得上、别人有没有引用它、内容新不新、语义贴不贴切”等多个维度打总分。这句引出信息检索经典教材，讲清第二步：相关性排序。",
+      "readingSteps": [
+        {
+          "role": "As 引导非限定性方式从句（引用来源）",
+          "en": "As Christopher Manning, Prabhakar Raghavan, and Hinrich Schütze explain in Introduction to Information Retrieval,",
+          "zh": "正如曼宁、拉加万与许策在《信息检索导论》中解释的那样，"
+        },
+        {
+          "role": "主句主干",
+          "en": "a search engine then scores matching pages",
+          "zh": "搜索引擎接着会给匹配到的网页打分，"
+        },
+        {
+          "role": "现在分词方式状语（列举四类信号）",
+          "en": "using signals such as term relevance (like BM25), incoming links, freshness, and neural reranking.",
+          "zh": "所用依据包括词项相关性（如 BM25）、链入链接、时效性和神经重排等信号。"
+        }
+      ],
+      "vocab": [
+        {
+          "word": "score",
+          "pos": "v.",
+          "zh": "给……打分；评分",
+          "note": "此处作及物动词，后接宾语 matching pages"
+        },
+        {
+          "word": "freshness",
+          "pos": "n.",
+          "zh": "时效性；新鲜度",
+          "note": "搜索排序专业信号，指网页发布或更新有多近"
+        }
+      ],
+      "phrases": [
+        {
+          "en": "term relevance",
+          "zh": "词项相关性",
+          "note": "衡量查询词在文档中出现的匹配程度，BM25 是其经典打分算法"
+        },
+        {
+          "en": "incoming links",
+          "zh": "链入链接；外部指向链接",
+          "note": "其他网页指向该页的链接，是网页权威度（如 PageRank）的重要信号"
+        },
+        {
+          "en": "neural reranking",
+          "zh": "神经重排",
+          "note": "现代搜索引擎在初筛后用神经网络模型对前排结果做精细语义重排序"
+        }
+      ],
+      "grammar": [
+        {
+          "label": "As 引导引用从句 + using 现在分词作方式状语",
+          "tag": "重点复现",
+          "focus": "a search engine then scores matching pages using signals such as term relevance (like BM25), incoming links, freshness, and neural reranking",
+          "body": "句首 As 引导非限定性定语/方式从句，交代后续技术说法的学术出处；主句动词是 scores，宾语 matching pages 后紧跟 using 引导的现在分词短语作方式状语，such as 后并列了四个名词短语作为排序信号实例。"
+        }
+      ]
+    },
+    "p3s4": {
+      "translation": "关键在于，经典的搜索引擎自己并不撰写答案；相反，它交给你的是一个排好序的来源链接列表。",
+      "plainExplain": "说白了，传统搜索引擎是个“指路人”而不是“代写员”——它只负责把最靠谱的几本书翻出来按顺序摆在你桌上，但绝不替你动笔写读后感。这句点出搜索引擎最核心的输出边界，为下一段对比聊天机器人埋下伏笔。",
+      "readingSteps": [
+        {
+          "role": "评注副词与主句一（否定界定）",
+          "en": "Crucially, a classic search engine does not write the answer itself;",
+          "zh": "关键在于，经典搜索引擎自己并不写答案；"
+        },
+        {
+          "role": "转折副词与主句二（实际输出）",
+          "en": "instead, it hands you a ranked list of source links.",
+          "zh": "相反，它递给你一份排好序的来源链接列表。"
+        }
+      ],
+      "vocab": [
+        {
+          "word": "crucially",
+          "pos": "adv.",
+          "zh": "关键在于；至关重要的是",
+          "note": "句首评注副词，提示读者接下来是区分概念的决定性特征"
+        },
+        {
+          "word": "ranked",
+          "pos": "adj.",
+          "zh": "按序排列的；排过序的",
+          "note": "过去分词作定语，强调列表不是乱序堆砌，而是经过上句打分排序的"
+        }
+      ],
+      "phrases": [
+        {
+          "en": "hand sb. sth.",
+          "zh": "把某物递给某人；交给某人",
+          "note": "用具体动词 hand 替代 give，生动表达搜索结果呈现在用户面前"
+        },
+        {
+          "en": "source links",
+          "zh": "来源链接；出处链接",
+          "note": "强调每条结果都能追溯回原始发布页面"
+        }
+      ],
+      "grammar": [
+        {
+          "label": "分号连接正反对照句 + 反身代词强调",
+          "tag": "指代",
+          "focus": "does not write the answer itself; instead, it hands you a ranked list of source links",
+          "body": "反身代词 itself 放在句末作主语 a classic search engine 的同位语，起强调作用（“它自己亲自”）；分号加副词 instead 连接前后对照，前否定“代写答案”，后肯定“交付来源列表”，层次非常清晰。"
+        }
+      ]
+    },
+    "p3s5": {
+      "translation": "你仍然得自己点开网页去读那些密密麻麻的细则，但你能一眼看清这条说法是谁发布的、以及它最近一次是什么时候更新的。",
+      "plainExplain": "说白了，用搜索引擎确实得多点两下鼠标、自己看原文，麻烦一点，但好处是每句话都有出处、有日期，真假新旧你自己就能当场验货。这句总结搜索引擎“费点力气但可核验”的取舍。",
+      "readingSteps": [
+        {
+          "role": "前半句（用户付出的代价）",
+          "en": "You still have to open a page and read the fine print,",
+          "zh": "你仍然必须点开网页并阅读细则条款，"
+        },
+        {
+          "role": "转折后半句（可核验的优势）",
+          "en": "but you can immediately see who published the claim and when it was last updated.",
+          "zh": "但你能立刻看出是谁发布了这条说法，以及它上次是什么时候更新的。"
+        }
+      ],
+      "vocab": [
+        {
+          "word": "claim",
+          "pos": "n.",
+          "zh": "说法；宣称；条款陈述",
+          "note": "中性学术与日常词，指尚未核实或需要查证的陈述"
+        }
+      ],
+      "phrases": [
+        {
+          "en": "read the fine print",
+          "zh": "细读（条款、政策里的）小字细则",
+          "note": "地道习惯表达，fine print 原指合同/退费规则底部字号很小的附加条件"
+        },
+        {
+          "en": "last updated",
+          "zh": "最近一次更新",
+          "note": "网页与官方文档常见标注，此处用于被动语态 was last updated"
+        }
+      ],
+      "grammar": [
+        {
+          "label": "see 后接两个并列特殊疑问词引导的宾语从句",
+          "tag": "重点复现",
+          "focus": "see who published the claim and when it was last updated",
+          "body": "动词 see 后用 and 并列了两个宾语从句：who published the claim（问发布者）与 when it was last updated（问更新时间）；两个从句均使用陈述语序，其中第二个从句里的 it 指代 the claim（或所在页面信息）。"
+        }
+      ]
+    },
+    "p4s1": {
+      "translation": "大语言模型聊天机器人走的是一条截然不同的路线：它不会把你引向某个存好的网页，而是当场给你现写一份全新的回复。",
+      "plainExplain": "说白了，如果搜索引擎是带你去书架找书，聊天机器人就是坐你对面现场给你现写一封回信——它不给现成网页，而是每个字都现造出来。这句正式切入第三个系统：大语言模型聊天机器人。",
+      "readingSteps": [
+        {
+          "role": "主句主干（点出差异）",
+          "en": "A large language model chatbot takes a completely different route:",
+          "zh": "大语言模型聊天机器人走了一条完全不同的路线："
+        },
+        {
+          "role": "介词短语作对比状语",
+          "en": "instead of pointing you to a stored webpage,",
+          "zh": "它不是把你指向某个已存储的网页，"
+        },
+        {
+          "role": "冒号后解释分句",
+          "en": "it writes a brand-new reply on the spot.",
+          "zh": "而是当场写出一份全新的回复。"
+        }
+      ],
+      "vocab": [
+        {
+          "word": "route",
+          "pos": "n.",
+          "zh": "路线；技术路径",
+          "note": "take a different route 是英语里非常自然的比喻，意为“采用不同做法”"
+        },
+        {
+          "word": "brand-new",
+          "pos": "adj.",
+          "zh": "全新的",
+          "note": "强调回答不是复制粘贴来的旧页面，而是实时新生成的"
+        }
+      ],
+      "phrases": [
+        {
+          "en": "instead of",
+          "zh": "而不是；取代……",
+          "note": "介词短语，后面必须接名词或动名词（pointing），不能直接接动词原形"
+        },
+        {
+          "en": "point sb. to sth.",
+          "zh": "把某人引向某物；指给某人看",
+          "note": "精准对应搜索引擎“给链接指路”的行为"
+        },
+        {
+          "en": "on the spot",
+          "zh": "当场；立刻；现场",
+          "note": "高频习语，突出回答是在收到提问后即时生成的"
+        }
+      ],
+      "grammar": [
+        {
+          "label": "冒号具体阐释 + instead of 动名词对照",
+          "tag": "重点复现",
+          "focus": "instead of pointing you to a stored webpage, it writes a brand-new reply on the spot",
+          "body": "冒号后的完整分句具体解释前文的 completely different route；介词短语 instead of 后接动名词 pointing，与主句谓语 writes 形成“指路 vs 现写”的鲜明对比。"
+        }
+      ]
+    },
+    "p4s2": {
+      "translation": "据丹尼尔·尤拉夫斯基与詹姆斯·马丁在《语音与语言处理》一书中的介绍，模型会同时读入你的提问和此前的对话历史，然后一步接一步地预测下一小块文本——也就是所谓的“词元（token）”。",
+      "plainExplain": "说白了，聊天机器人写回复时，其实是在把你的问题和前面聊过的话一起扫一遍，然后像接龙一样每次只猜下一个“词块（token）”，一个接一个拼出整段话。这句引用自然语言处理权威教材，讲清大模型的生成机制。",
+      "readingSteps": [
+        {
+          "role": "来源状语短语",
+          "en": "According to Daniel Jurafsky and James Martin in Speech and Language Processing,",
+          "zh": "根据尤拉夫斯基和马丁在《语音与语言处理》中的论述，"
+        },
+        {
+          "role": "主句第一谓语（读取输入）",
+          "en": "the model reads your prompt along with the conversation history",
+          "zh": "模型会连同对话历史一起读取你的提示词，"
+        },
+        {
+          "role": "主句第二谓语（逐个预测）",
+          "en": "and predicts the next piece of text, called a token, one step at a time.",
+          "zh": "并一步接一步地预测下一小段称为 token（词元）的文本。"
+        }
+      ],
+      "vocab": [
+        {
+          "word": "prompt",
+          "pos": "n.",
+          "zh": "提示词；输入指令",
+          "note": "在 AI 对话语境中指用户发给模型的提问或要求"
+        },
+        {
+          "word": "token",
+          "pos": "n.",
+          "zh": "词元（模型处理文本的最小切分单位）",
+          "note": "英文里一个 token 往往相当于一个常见词或词的一部分，中文里常对应 1 个词或 1–2 个字"
+        }
+      ],
+      "phrases": [
+        {
+          "en": "along with",
+          "zh": "连同；以及",
+          "note": "作伴随介词短语连接 your prompt 与 conversation history，不影响主语单复数"
+        },
+        {
+          "en": "one step at a time",
+          "zh": "一步一步地；每次一步",
+          "note": "形象说明自回归生成（逐个 token 输出）而非整段瞬间变出"
+        }
+      ],
+      "grammar": [
+        {
+          "label": "并列谓语 reads ... and predicts ... 与过去分词插入定语",
+          "tag": "修饰边界",
+          "focus": "predicts the next piece of text, called a token, one step at a time",
+          "body": "主语 the model 带动两个并列谓语动词 reads 和 predicts；宾语 the next piece of text 后由双逗号插入过去分词短语 called a token 作补充说明；末尾名词短语 one step at a time 直接作方式状语修饰 predicts。"
+        }
+      ]
+    },
+    "p4s3": {
+      "translation": "这些预测并不是从某个实时更新的网页数据库里查出来的，而是来自训练阶段被压缩进数十亿个数值权重里的统计语言规律。",
+      "plainExplain": "说白了，聊天机器人脑子里并没有存着一整个互联网的网页原件可以随时去翻，它记住的是当年“读书（训练）”时总结出来的语言套路和知识印象，全都压成了一大堆数字参数。这句彻底划清大模型与搜索引擎“存储物”的本质区别。",
+      "readingSteps": [
+        {
+          "role": "主语与否定来源",
+          "en": "Those predictions do not come from a live database of web pages,",
+          "zh": "这些预测并不来自实时网页数据库，"
+        },
+        {
+          "role": "转折肯定来源",
+          "en": "but from statistical language patterns",
+          "zh": "而是来自统计语言规律，"
+        },
+        {
+          "role": "过去分词短语作后置定语",
+          "en": "compressed into billions of numerical weights during training.",
+          "zh": "这些规律在训练期间被压缩进了数十亿个数值权重中。"
+        }
+      ],
+      "vocab": [
+        {
+          "word": "compress",
+          "pos": "v.",
+          "zh": "压缩；浓缩",
+          "note": "此处过去分词 compressed 形象表达训练把海量文本规律凝练成参数"
+        },
+        {
+          "word": "weight",
+          "pos": "n.",
+          "zh": "权重；参数",
+          "note": "熟词僻义！在神经网络中不指“重量”，指神经元连接上的可调数值参数"
+        }
+      ],
+      "phrases": [
+        {
+          "en": "not ... but ...",
+          "zh": "不是……而是……",
+          "note": "直接对比“实时网页数据库”与“参数权重里的统计规律”"
+        },
+        {
+          "en": "live database",
+          "zh": "实时数据库；在线活库",
+          "note": "live 在技术语境中常指“实时在线、持续更新的”，与训练截止的静态权重相对"
+        }
+      ],
+      "grammar": [
+        {
+          "label": "not from A, but from B 平行结构 + 过去分词后置定语",
+          "tag": "重点复现",
+          "focus": "statistical language patterns compressed into billions of numerical weights during training",
+          "body": "but 后省略了重复的 come，仅保留介词 from 与前文形成对称；compressed into... 是过去分词短语作后置定语，等价于 which were compressed into...，逻辑主语是 patterns，表示“被压缩进权重里的规律”。"
+        }
+      ]
+    },
+    "p4s4": {
+      "translation": "在后训练阶段，工程师还会进一步微调模型，让它写出清晰、有用、礼貌，并且能直接照你指令办事的文字。",
+      "plainExplain": "说白了，光靠海量阅读练出来的模型只会接着往下胡说，工程师在“后训练”阶段专门教它怎么当个有礼貌、听得懂要求的好助手，所以它聊起来才这么顺耳。这句解释聊天机器人“为什么答得这么像样”。",
+      "readingSteps": [
+        {
+          "role": "时间状语",
+          "en": "During post-training,",
+          "zh": "在后训练阶段，"
+        },
+        {
+          "role": "主句主干",
+          "en": "engineers further tune the model to produce clear, helpful, and polite prose",
+          "zh": "工程师进一步微调模型，使其产出清晰、有用且礼貌的文字，"
+        },
+        {
+          "role": "定语从句",
+          "en": "that directly follows your instructions.",
+          "zh": "这些文字能直接遵循你的指令。"
+        }
+      ],
+      "vocab": [
+        {
+          "word": "tune",
+          "pos": "v.",
+          "zh": "微调；调校",
+          "note": "原指给乐器调音，AI 领域指通过指令微调或人类反馈对齐来改善模型行为"
+        },
+        {
+          "word": "prose",
+          "pos": "n.",
+          "zh": "散文；流畅的自然语言文本",
+          "note": "在英文写作中常泛指流畅成段的普通书面文字，而非诗歌或代码"
+        }
+      ],
+      "phrases": [
+        {
+          "en": "post-training",
+          "zh": "后训练（阶段）",
+          "note": "指预训练之后的指令微调、对齐等步骤，是把基座模型变成聊天助手的关键"
+        },
+        {
+          "en": "follow instructions",
+          "zh": "遵循指令；照要求执行",
+          "note": "大模型核心能力之一，常称 instruction following"
+        }
+      ],
+      "grammar": [
+        {
+          "label": "tune sb./sth. to do 结构 + that 限定性定语从句",
+          "tag": "修饰边界",
+          "focus": "produce clear, helpful, and polite prose that directly follows your instructions",
+          "body": "动词 tune 后接不定式 to produce... 表示调校的目标结果；末尾 that 引导定语从句修饰不可数名词 prose，因此从句谓语 follows 使用第三人称单数形式。"
+        }
+      ]
+    },
+    "p4s5": {
+      "translation": "这一优势让聊天机器人用起来像一位耐心的私教，但也正好解释了为什么一个不联网的独立模型，能用自信又无懈可击的英文说出一个完全错误的退费截止日期。",
+      "plainExplain": "说白了，它把“写得通顺、语气笃定”练到了极致，但也正因如此，哪怕它根本没查到今年的退费新规，照样能用特别像真的一样的语气胡编一个日期出来。这句把聊天机器人的长处和“幻觉翻车点”一并讲透。",
+      "readingSteps": [
+        {
+          "role": "前半句（优势体验）",
+          "en": "That strength makes a chatbot feel like a patient tutor,",
+          "zh": "这一优势让聊天机器人感觉像一位耐心的私教，"
+        },
+        {
+          "role": "转折后半句主干",
+          "en": "yet it also explains",
+          "zh": "但它同时也解释了"
+        },
+        {
+          "role": "why 引导的宾语从句",
+          "en": "why a standalone model can state a wrong refund deadline in confident, spotless English.",
+          "zh": "为什么一个独立模型能用自信且毫无瑕疵的英文说出一个错误的退费截止日期。"
+        }
+      ],
+      "vocab": [
+        {
+          "word": "standalone",
+          "pos": "adj.",
+          "zh": "独立运行的；未外接工具的",
+          "note": "此处特指没有接搜索引擎或外部数据库的纯大模型"
+        },
+        {
+          "word": "spotless",
+          "pos": "adj.",
+          "zh": "毫无瑕疵的；挑不出毛病的",
+          "note": "字面义“一尘不染”，这里形容英文语法和表达极其地道，更具迷惑性"
+        }
+      ],
+      "phrases": [
+        {
+          "en": "feel like",
+          "zh": "感觉像是；用起来像",
+          "note": "感官动词 feel + 介词 like，自然引出拟人化体验"
+        },
+        {
+          "en": "refund deadline",
+          "zh": "退费截止日期",
+          "note": "呼应首段“退费政策”的主线场景，把抽象风险落到具体后果"
+        }
+      ],
+      "grammar": [
+        {
+          "label": "make + 宾语 + 动词原形（不带 to）与 why 宾语从句",
+          "tag": "重点复现",
+          "focus": "makes a chatbot feel like a patient tutor, yet it also explains why a standalone model can state a wrong refund deadline",
+          "body": "使役动词 make 后接不带 to 的动词原形 feel 作宾语补足语；后半句的 it 回指前文的 That strength；explains 后接 why 引导的宾语从句，注意从句保持正常陈述语序（a standalone model can state...）。"
+        }
+      ]
+    },
+    "p5s1": {
+      "translation": "如今，许多“AI 搜索”产品通过把搜索引擎直接接入聊天机器人，模糊了两者之间的界线。",
+      "plainExplain": "说白了，你可能会问：“不对啊，现在很多 AI 工具既能查最新网页又能帮我写总结呀？”没错，它们其实是把前面讲的第二种和第三种引擎焊在了一起。这句顺理成章把话题推进到现代混合形态。",
+      "readingSteps": [
+        {
+          "role": "时间状语与主句主干",
+          "en": "Today, many \"AI search\" products blur this divide",
+          "zh": "如今，许多“AI 搜索”产品模糊了这一界线，"
+        },
+        {
+          "role": "方式状语（by + 动名词）",
+          "en": "by wiring a search engine directly into a chatbot.",
+          "zh": "方式是把搜索引擎直接接入聊天机器人。"
+        }
+      ],
+      "vocab": [
+        {
+          "word": "blur",
+          "pos": "v.",
+          "zh": "使模糊；淡化界线",
+          "note": "常与 line、boundary、divide 搭配，表示两类事物外观上合流"
+        },
+        {
+          "word": "wire",
+          "pos": "v.",
+          "zh": "用线连接；在架构上接入",
+          "note": "熟词僻义！名词是“电线”，作动词构成 wire A into B 表示把两个模块串接起来"
+        }
+      ],
+      "phrases": [
+        {
+          "en": "blur this divide",
+          "zh": "模糊这一界线",
+          "note": "this divide 回指前两段建立的“检索网页 vs 生成回答”分水岭"
+        },
+        {
+          "en": "wire A into B",
+          "zh": "把 A 接入 B；把 A 与 B 串联",
+          "note": "非常地道的工程隐喻，直观表现混合架构的拼接方式"
+        }
+      ],
+      "grammar": [
+        {
+          "label": "介词 by + 动名词短语作方式状语",
+          "tag": "重点复现",
+          "focus": "blur this divide by wiring a search engine directly into a chatbot",
+          "body": "by 引导动名词短语 wiring... 作方式状语，精确回答“这些产品是怎么模糊界线的”；副词 directly 修饰动词 wiring，强调两者在后端被无缝串接成了一条流水线。"
+        }
+      ]
+    },
+    "p5s2": {
+      "translation": "当你询问 2026 年某家航空公司的退票规定时，负责检索的那一半会先去抓取实时网页，然后语言模型再读这些片段，起草一份带引用标注的大白话总结。",
+      "plainExplain": "说白了，AI 搜索干活分两步接力：前半段先让搜索引擎去网上抓最新网页片段，后半段再把抓回来的材料递给聊天机器人，让它替你写成通顺总结并标上出处。这句把 RAG（检索增强生成）讲成了人人都懂的接力赛。",
+      "readingSteps": [
+        {
+          "role": "时间条件从句",
+          "en": "When you ask about a 2026 airline refund rule,",
+          "zh": "当你询问 2026 年的航空公司退票规则时，"
+        },
+        {
+          "role": "并列主句一（检索环节）",
+          "en": "the retrieval half fetches live web pages first,",
+          "zh": "检索模块先抓取实时网页，"
+        },
+        {
+          "role": "并列主句二（生成环节）",
+          "en": "and the language model then reads those snippets to draft a plain-language summary with citations.",
+          "zh": "然后语言模型阅读这些片段，起草一份附带引用的大白话总结。"
+        }
+      ],
+      "vocab": [
+        {
+          "word": "snippet",
+          "pos": "n.",
+          "zh": "摘录片段；网页节选",
+          "note": "搜索引擎交给大模型阅读的通常不是整站，而是最相关的文字片段"
+        },
+        {
+          "word": "citation",
+          "pos": "n.",
+          "zh": "引用标注；出处链接",
+          "note": "指回答末尾或句中标出的参考来源链接"
+        }
+      ],
+      "phrases": [
+        {
+          "en": "retrieval half",
+          "zh": "检索模块；负责检索的那一半",
+          "note": "用 half 把混合系统清晰劈成两半，与下文的 generation half 遥相呼应"
+        },
+        {
+          "en": "plain-language summary",
+          "zh": "通俗易懂的总结；大白话摘要",
+          "note": "连字符复合定语 plain-language 指把晦涩条款改写成普通人一眼能懂的语言"
+        }
+      ],
+      "grammar": [
+        {
+          "label": "When 从句 + first / then 顺承并列句 + 不定式表目的",
+          "tag": "重点复现",
+          "focus": "the language model then reads those snippets to draft a plain-language summary with citations",
+          "body": "主句由 and 连接两个先后发生的分句（first ... then ...），清晰还原两阶段流水线；第二个分句末尾的不定式 to draft... 表示 reads those snippets 的目的，介词短语 with citations 作后置定语修饰 summary。"
+        }
+      ]
+    },
+    "p5s3": {
+      "translation": "即便在这些混合系统里，一旦结果出了差错，分清一个引擎在哪儿结束、另一个引擎从哪儿开始，依然大有用处。",
+      "plainExplain": "说白了，既然产品都帮你合二为一了，咱们干嘛还要懂底层的分工？因为一旦答案出错，只有分清两半各自干了啥，你才能一眼看出到底是谁掉的链子。这句引出理解底层边界的现实价值。",
+      "readingSteps": [
+        {
+          "role": "让步状语",
+          "en": "Even in these hybrid systems,",
+          "zh": "即便在这些混合系统里，"
+        },
+        {
+          "role": "动名词短语作主语",
+          "en": "knowing where one engine stops and the other begins",
+          "zh": "弄清一个引擎止于何处、另一个引擎始于何处，"
+        },
+        {
+          "role": "主句谓语与时间从句",
+          "en": "still pays off when something goes wrong.",
+          "zh": "在出问题时依然物有所值。"
+        }
+      ],
+      "vocab": [
+        {
+          "word": "hybrid",
+          "pos": "adj.",
+          "zh": "混合的；融合型的",
+          "note": "此处指把“搜索检索”与“模型生成”结合在一起的系统"
+        }
+      ],
+      "phrases": [
+        {
+          "en": "pay off",
+          "zh": "带来回报；派上大用场",
+          "note": "高频动词短语，此处作不及物谓语，表示花心思搞懂这件事非常值得"
+        },
+        {
+          "en": "go wrong",
+          "zh": "出差错；出问题",
+          "note": "口语与科技文都极常用的系表搭配，简洁自然"
+        }
+      ],
+      "grammar": [
+        {
+          "label": "动名词短语作主语（内嵌 where 宾语从句）",
+          "tag": "长句拆解",
+          "focus": "knowing where one engine stops and the other begins still pays off",
+          "body": "整句真正的主语是动名词短语 knowing where one engine stops and the other begins，因为表达的是单一概念，谓语动词 pays 使用第三人称单数；one ... the other ... 特指混合系统里的“检索”和“生成”这两半。"
+        }
+      ]
+    },
+    "p5s4": {
+      "translation": "如果回复引用的是一篇过时的博客文章，那是负责搜索的那一半抓错了来源；如果来源本身没错，但总结悄悄把某个条件说偏了，那是负责生成的那一半把细节给抹平改味了。",
+      "plainExplain": "说白了，遇到 AI 搜索答错，两秒钟就能定位病因：引用链接本身不靠谱，是搜索环节没找对人；链接里写得明明白白、AI 却给你总结漏了限制条件，是写作环节为了顺口把关键细节糊弄过去了。这句把上句的“有用”落地成极实用的排错法。",
+      "readingSteps": [
+        {
+          "role": "分句一（检索翻车诊断）",
+          "en": "If the reply cites an outdated blog post, the search half retrieved the wrong source;",
+          "zh": "如果回复引用了过时的博客，那是搜索模块找错了来源；"
+        },
+        {
+          "role": "分句二条件从句（来源正确但总结跑偏）",
+          "en": "if the source is right but the summary quietly twists a condition,",
+          "zh": "如果来源没错但总结悄悄曲解了某个条件，"
+        },
+        {
+          "role": "分句二主句（生成翻车诊断）",
+          "en": "the generation half smoothed over a detail.",
+          "zh": "那就是生成模块把某个细节给抹平糊弄过去了。"
+        }
+      ],
+      "vocab": [
+        {
+          "word": "outdated",
+          "pos": "adj.",
+          "zh": "过时的；陈旧的",
+          "note": "在政策、价格类查询中，过时来源是最常见的检索失误"
+        },
+        {
+          "word": "twist",
+          "pos": "v.",
+          "zh": "曲解；说偏；扭曲",
+          "note": "比 change 更精准，指原本带限制的条件被改写得失真了"
+        }
+      ],
+      "phrases": [
+        {
+          "en": "smooth over",
+          "zh": "抹平；含糊带过；粉饰",
+          "note": "极其传神的动词短语！大模型追求行文流畅，常把带例外的硬条件“顺滑地糊过去”"
+        },
+        {
+          "en": "generation half",
+          "zh": "生成模块；负责写作的那一半",
+          "note": "与前半句的 search half 形成工整对照，定位两种截然不同的故障源"
+        }
+      ],
+      "grammar": [
+        {
+          "label": "分号连接两组对称 If 条件句（故障二分法）",
+          "tag": "重点复现",
+          "focus": "If the reply cites an outdated blog post, the search half retrieved the wrong source; if the source is right but the summary quietly twists a condition, the generation half smoothed over a detail.",
+          "body": "分号左右是两组结构对称的 If 条件句：从句用一般现在时（cites / is / twists）描述你眼前看到的现象，主句用一般过去时（retrieved / smoothed over）推断刚刚在后台已经发生的故障原因，时态分工非常精准。"
+        }
+      ]
+    },
+    "p6s1": {
+      "translation": "一旦把这三条技术流水线看清楚了，选对工具就变得直截了当。",
+      "plainExplain": "说白了，原理搞明白以后，平时该点哪个框其实一点都不复杂。这句作为收尾段的总起，把全文的底层原理转化成接下来三句直接能用的选工具指南。",
+      "readingSteps": [
+        {
+          "role": "时间条件从句",
+          "en": "Once you see these three pipelines clearly,",
+          "zh": "一旦你看清了这三条流水线，"
+        },
+        {
+          "role": "主句（动名词作主语）",
+          "en": "choosing the right tool becomes straightforward.",
+          "zh": "选对工具就变得直截了当。"
+        }
+      ],
+      "vocab": [
+        {
+          "word": "pipeline",
+          "pos": "n.",
+          "zh": "流水线；处理管线",
+          "note": "工程高频词，指数据从输入到输出经过的一整套步骤"
+        },
+        {
+          "word": "straightforward",
+          "pos": "adj.",
+          "zh": "直截了当的；简单明了的",
+          "note": "常用来形容判断清晰、毫不绕弯"
+        }
+      ],
+      "phrases": [
+        {
+          "en": "choose the right tool",
+          "zh": "选对工具",
+          "note": "动名词化为 choosing the right tool 作主语，统领全段实操建议"
+        }
+      ],
+      "grammar": [
+        {
+          "label": "Once 条件从句 + 动名词短语作主语",
+          "tag": "重点复现",
+          "focus": "choosing the right tool becomes straightforward",
+          "body": "Once 引导条件时间从句；主句由动名词短语 choosing the right tool 充当主语，系动词 becomes 用单数形式，后接形容词 straightforward 作表语，句式简洁干脆。"
+        }
+      ]
+    },
+    "p6s2": {
+      "translation": "当你想要打字更快，或者想快速回想大家平时怎么措辞来搜一个问题时，就用自动补全。",
+      "plainExplain": "说白了，自动补全最适合“图快”和“找词儿”——比如一时忘了某个英文专有名词怎么拼，或者想知道别人搜这事都用什么关键词，看一眼下拉联想就行。这句给出第一个工具的最佳使用场景。",
+      "readingSteps": [
+        {
+          "role": "祈使句主干",
+          "en": "Rely on autocomplete",
+          "zh": "借助自动补全，"
+        },
+        {
+          "role": "时间条件从句（两种场景）",
+          "en": "when you want typing speed or a quick reminder of how people usually phrase a query.",
+          "zh": "当你想要打字速度，或者想快速提醒自己大家通常怎么措辞提问时。"
+        }
+      ],
+      "vocab": [
+        {
+          "word": "phrase",
+          "pos": "v.",
+          "zh": "措辞；表达",
+          "note": "熟词僻义！名词是“短语”，作动词意为“用某种说法来表达”"
+        },
+        {
+          "word": "query",
+          "pos": "n.",
+          "zh": "查询词；搜索提问",
+          "note": "信息检索领域标准词，指输入搜索框的检索语句"
+        }
+      ],
+      "phrases": [
+        {
+          "en": "rely on",
+          "zh": "依靠；借助",
+          "note": "与下两句的 Turn to、Open 构成三连祈使句建议，避免动词重复"
+        },
+        {
+          "en": "a quick reminder of",
+          "zh": "对……的快速提醒",
+          "note": "介词 of 后接 how 引导的宾语从句，自然说明提醒的内容"
+        }
+      ],
+      "grammar": [
+        {
+          "label": "祈使句 + when 从句内嵌介词宾语从句",
+          "tag": "修饰边界",
+          "focus": "a quick reminder of how people usually phrase a query",
+          "body": "主句以祈使句 Rely on... 给出行动建议；when 从句中 want 并列两个宾语（typing speed 和 a quick reminder...），其中介词 of 后面接的是 how 引导的宾语从句，注意从句用陈述语序 people usually phrase。"
+        }
+      ]
+    },
+    "p6s3": {
+      "translation": "当你需要可核验的事实、官方政策、实时价格，或者能由你自己亲自查验的一手来源时，就去找搜索引擎。",
+      "plainExplain": "说白了，凡是涉及真金白银、最新规定、机票价格或者必须看官方原话的事，别光听转述，直接上搜索引擎找一手原页面最稳。这句给出第二个工具的最佳使用场景。",
+      "readingSteps": [
+        {
+          "role": "祈使句主干",
+          "en": "Turn to a search engine",
+          "zh": "转向搜索引擎，"
+        },
+        {
+          "role": "时间条件从句（四类需求）",
+          "en": "when you need verifiable facts, official policies, live prices, or primary sources you can inspect yourself.",
+          "zh": "当你需要可核验的事实、官方政策、实时价格，或你能亲自查验的一手来源时。"
+        }
+      ],
+      "vocab": [
+        {
+          "word": "verifiable",
+          "pos": "adj.",
+          "zh": "可核验的；可查证的",
+          "note": "由 verify + -able 构成，强调能通过外部证据核实真伪"
+        },
+        {
+          "word": "inspect",
+          "pos": "v.",
+          "zh": "查验；仔细审视",
+          "note": "比 look at 更强调“亲自把关核对”"
+        }
+      ],
+      "phrases": [
+        {
+          "en": "turn to",
+          "zh": "求助于；转向使用",
+          "note": "比 use 更贴合“遇到特定需求时改用某工具”的语境"
+        },
+        {
+          "en": "primary sources",
+          "zh": "一手来源；原始出处",
+          "note": "指官方公告、原始论文、合同正文等未经二手转述的源头材料"
+        }
+      ],
+      "grammar": [
+        {
+          "label": "四项并列宾语 + 省关系代词定语从句",
+          "tag": "省略陷阱",
+          "focus": "primary sources you can inspect yourself",
+          "body": "when 从句中 need 后并列了四个名词短语；第四项 primary sources 后紧跟省略了 that/which 的定语从句 you can inspect yourself，反身代词 yourself 放在句末强调“由你自己亲自查验”。"
+        }
+      ]
+    },
+    "p6s4": {
+      "translation": "当你想头脑风暴找灵感、改写草稿，或者一步步搞懂一个棘手概念时，就打开聊天机器人——但凡事情牵涉到真实利害，别忘了拿它的关键说法去跟一手来源核对一遍。",
+      "plainExplain": "说白了，聊天机器人最擅长当陪练和文字搭子——帮你出主意、改文章、把难懂的概念掰开揉碎讲明白；可一旦牵扯到花钱、考试、健康或正式决定，记住多做一步：拿一手原文验一下核心事实。这句给全篇画上一个清晰又务实的句号。",
+      "readingSteps": [
+        {
+          "role": "祈使句与时间从句（三类优势场景）",
+          "en": "Open a chatbot when you want to brainstorm ideas, rewrite a draft, or walk through a tricky concept step by step",
+          "zh": "当你想头脑风暴、改写草稿或一步步理清棘手概念时，打开聊天机器人——"
+        },
+        {
+          "role": "破折号补充（高风险核验原则）",
+          "en": "—and whenever the stakes are real, double-check its key claims against a primary source.",
+          "zh": "而只要牵涉到真实利害，就拿它的关键说法对照一手来源复核一遍。"
+        }
+      ],
+      "vocab": [
+        {
+          "word": "brainstorm",
+          "pos": "v.",
+          "zh": "头脑风暴；集思广益找灵感",
+          "note": "既可作不及物动词，也可直接接 ideas 作宾语"
+        },
+        {
+          "word": "stakes",
+          "pos": "n.",
+          "zh": "利害关系；风险代价（常用复数）",
+          "note": "the stakes are real / high 表示“事关重大、错了真有损失”"
+        }
+      ],
+      "phrases": [
+        {
+          "en": "walk through",
+          "zh": "一步步梳理；手把手过一遍",
+          "note": "比 explain 更具互动感，很适合形容和聊天机器人一问一答学概念"
+        },
+        {
+          "en": "step by step",
+          "zh": "一步步地；循序渐进地",
+          "note": "常用方式状语，与 walk through 搭配极自然"
+        },
+        {
+          "en": "double-check A against B",
+          "zh": "对照 B 复核 A",
+          "note": "介词 against 在核对语境中表示“以 B 为基准进行比对核实”"
+        }
+      ],
+      "grammar": [
+        {
+          "label": "want to 三项平行不定式 + whenever 让步条件从句",
+          "tag": "重点复现",
+          "focus": "whenever the stakes are real, double-check its key claims against a primary source",
+          "body": "前半句 want to 后并列了三个共享 to 的动词原形（brainstorm / rewrite / walk through）；破折号后用 whenever（每当、只要）引导条件从句，主句再用祈使句 double-check... 给出安全底线，its 回指前文的 a chatbot。"
+        }
+      ]
+    }
+  },
+  "visuals": [
+    {
+      "id": "v1",
+      "title": "同一句话丢给三种系统：透视底层在干什么",
+      "kind": "interactive",
+      "badge": "流水线透视",
+      "anchorPara": "P2",
+      "summary": "切换 3 句日常输入，并对比自动补全、搜索引擎和聊天机器人各自存了什么、怎么处理、输出什么以及最容易在哪里翻车。",
+      "height": 420,
+      "css": "\n.wrap{display:flex;flex-direction:column;gap:10px;padding:10px;color:var(--foreground);font-family:-apple-system,BlinkMacSystemFont,'PingFang SC',sans-serif;}\n.hint{font-size:11.5px;color:var(--muted-foreground);margin:0;}\n.grp-label{font-size:11px;font-weight:700;color:var(--muted-foreground);margin-bottom:4px;}\n.tabs{display:flex;flex-wrap:wrap;gap:6px;}\n.tabs button{padding:6px 10px;min-height:32px;border:1px solid var(--border);border-radius:8px;background:var(--card);color:var(--foreground);font-size:12px;font-weight:600;cursor:pointer;transition:all .15s;}\n.tabs button.on{background:var(--primary);border-color:var(--primary);color:var(--primary-foreground);}\n.input-preview{display:flex;align-items:center;gap:8px;padding:8px 12px;border-radius:10px;border:1.5px solid var(--primary);background:color-mix(in srgb,var(--primary) 7%,var(--card));font-size:13px;font-weight:600;}\n.cursor-bar{display:inline-block;width:2px;height:15px;background:var(--primary);vertical-align:middle;animation:blink 1s infinite;}\n@keyframes blink{0%,49%{opacity:1;}50%,100%{opacity:0;}}\n.cards{display:grid;grid-template-columns:1fr;gap:8px;}\n.cards.multi{grid-template-columns:repeat(auto-fit,minmax(210px,1fr));}\n.card{border:1px solid var(--border);border-radius:10px;background:var(--card);padding:10px 12px;display:flex;flex-direction:column;gap:7px;}\n.card-head{display:flex;justify-content:space-between;align-items:center;gap:6px;padding-bottom:6px;border-bottom:1px solid var(--border);}\n.card-title{font-size:13.5px;font-weight:700;}\n.tag{font-size:10.5px;font-weight:700;padding:2px 7px;border-radius:999px;background:color-mix(in srgb,var(--primary) 14%,transparent);color:var(--primary);}\n.kv{display:grid;grid-template-columns:72px 1fr;gap:4px 8px;font-size:12px;line-height:1.5;}\n.k{color:var(--muted-foreground);font-weight:600;}\n.v{color:var(--foreground);}\n.out-box{padding:8px 10px;border-radius:8px;background:color-mix(in srgb,var(--secondary) 65%,var(--card));border:1px solid var(--border);font-size:12px;line-height:1.55;}\n.out-box strong{display:block;font-size:11px;color:var(--primary);margin-bottom:3px;}\n.risk-box{padding:7px 10px;border-radius:8px;border-left:3px solid var(--warning);background:color-mix(in srgb,var(--warning) 10%,transparent);font-size:11.8px;line-height:1.5;}\n.risk-box strong{color:var(--warning);}\n",
+      "html": "\n<div class=\"wrap\">\n  <p class=\"hint\">先选一句日常输入，再切换单个系统或点「三者同屏对比」，看清同一个输入框背后各自存了什么、怎么算、为什么会翻车。</p>\n  <div>\n    <div class=\"grp-label\">① 选择输入内容</div>\n    <div class=\"tabs\" id=\"queryTabs\" role=\"group\" aria-label=\"选择输入内容\">\n      <button type=\"button\" data-q=\"refund\" class=\"on\">2026 学费退费政策</button>\n      <button type=\"button\" data-q=\"sky\">为什么天空是蓝色的</button>\n      <button type=\"button\" data-q=\"coffee\">附近评分最高的咖啡</button>\n    </div>\n  </div>\n  <div class=\"input-preview\"><span style=\"color:var(--muted-foreground);font-size:11.5px;\">输入框：</span><span id=\"queryText\">2026 学费退费政策</span><span class=\"cursor-bar\"></span></div>\n  <div>\n    <div class=\"grp-label\">② 透视底层系统</div>\n    <div class=\"tabs\" id=\"sysTabs\" role=\"group\" aria-label=\"切换系统视角\">\n      <button type=\"button\" data-s=\"all\" class=\"on\">三者同屏对比</button>\n      <button type=\"button\" data-s=\"auto\">自动补全</button>\n      <button type=\"button\" data-s=\"search\">搜索引擎</button>\n      <button type=\"button\" data-s=\"chat\">聊天机器人</button>\n    </div>\n  </div>\n  <div class=\"cards multi\" id=\"cardsBox\"></div>\n</div>\n",
+      "js": "\nconst QUERIES = {\n  refund: {\n    text: '2026 学费退费政策',\n    auto: {\n      out: '下拉联想：2026 学费退费政策 <strong>最新通知</strong> / <strong>退全款条件</strong> / <strong>网传取消退费是真的吗</strong>',\n      risk: '哪怕“网传取消退费”是假消息，只要昨天搜的人够多，自动补全照样把它排进前三条。'\n    },\n    search: {\n      out: '1. 某大学财务处官网《2026 年春季退费管理办法》（更新于 2026-02）<br>2. 教育部公开政策原文 PDF 链接',\n      risk: '你必须自己点进官网细读条款小字；如果排在前面的是一篇过时营销号，仍需人工辨别发布方。'\n    },\n    chat: {\n      out: '“通常在开学前 7 天申请可全额退费，开学两周内按比例扣除手续费，具体请以学校通知为准。”',\n      risk: '若模型未联网，它可能把某所旧学校的惯例写成笃定的“7 天规定”，与你所在学校 2026 真实条款不符。'\n    }\n  },\n  sky: {\n    text: '为什么天空是蓝色的',\n    auto: {\n      out: '下拉联想：为什么天空是蓝色的 <strong>科学原理</strong> / <strong>给孩子怎么讲</strong> / <strong>而不是紫色的</strong>',\n      risk: '它只能帮你把问题补全得更顺口，本身不会给你任何物理原理或答案。'\n    },\n    search: {\n      out: '1. NASA Space Place《Why Is the Sky Blue?》科普页<br>2. 维基百科：瑞利散射（Rayleigh scattering）词条',\n      risk: '网页之间深浅不一，你可能得点开两三篇才能找到刚好适合自己水平的解释。'\n    },\n    chat: {\n      out: '“太阳光包含各种颜色，蓝光波长较短，穿过大气层时更容易被空气分子向四面八方散射（瑞利散射）……”',\n      risk: '对于经典常识这是聊天机器人的强项；但若继续追问冷门光学公式，未核验时仍可能编造推导细节。'\n    }\n  },\n  coffee: {\n    text: '附近评分最高的咖啡',\n    auto: {\n      out: '下拉联想：附近评分最高的咖啡 <strong>馆推荐</strong> / <strong>不踩雷</strong> / <strong>适合办公有插座</strong>',\n      risk: '补全只按历史搜索热度猜词，完全不知道你此刻身处哪条街或哪家店正在营业。'\n    },\n    search: {\n      out: '1. 地图卡片：A 咖啡 4.8★（营业中 · 距 320m）<br>2. 评测网站列表与实时营业时间、近期评价链接',\n      risk: '排序受商家广告、评论刷分或网页抓取延迟影响，仍需点进最新评论确认是否已停业。'\n    },\n    chat: {\n      out: '“我可以帮你按手冲、安静办公或平价外带列出挑店标准，但纯聊天模型本身看不到你当前的实时定位和今天营业状态。”',\n      risk: '不接地图/搜索工具的独立模型若硬答，极易编出一家早已倒闭或根本不在你附近的店名。'\n    }\n  }\n};\n\nconst SYSTEMS = {\n  auto: {\n    name: '自动补全',\n    badge: '回车前 · 猜词',\n    store: '常见前缀树（Trie）+ 历史查询频次 + 个人打字记录',\n    engine: '毫秒级前缀匹配 + 轻量 n-gram / 语言模型排序',\n    goal: '省击键，猜你接下来最可能敲什么词'\n  },\n  search: {\n    name: '搜索引擎',\n    badge: '回车后 · 找原文',\n    store: '爬虫提前抓取的数十亿网页 + 倒排索引（词 → 网页）',\n    engine: '词项相关性（BM25）+ 链入权威 + 时效性 + 神经重排',\n    goal: '返回可核验的真实来源链接列表'\n  },\n  chat: {\n    name: '聊天机器人（LLM）',\n    badge: '回车后 · 现写回答',\n    store: '压缩在数十亿神经网络权重里的统计语言规律（非实时网页库）',\n    engine: '读取提问与对话历史，逐个 token 预测生成 + 后训练指令对齐',\n    goal: '现场写出清晰、连贯、照你指令办事的新文本'\n  }\n};\n\nlet curQ = 'refund';\nlet curS = 'all';\nconst queryText = document.getElementById('queryText');\nconst cardsBox = document.getElementById('cardsBox');\n\nfunction render() {\n  const q = QUERIES[curQ];\n  queryText.textContent = q.text;\n  const keys = curS === 'all' ? ['auto', 'search', 'chat'] : [curS];\n  cardsBox.className = 'cards' + (keys.length > 1 ? ' multi' : '');\n  cardsBox.innerHTML = keys.map(k => {\n    const s = SYSTEMS[k];\n    const d = q[k];\n    return `\n      <div class=\"card\">\n        <div class=\"card-head\">\n          <span class=\"card-title\">${s.name}</span>\n          <span class=\"tag\">${s.badge}</span>\n        </div>\n        <div class=\"kv\">\n          <span class=\"k\">核心存储</span><span class=\"v\">${s.store}</span>\n          <span class=\"k\">内部引擎</span><span class=\"v\">${s.engine}</span>\n          <span class=\"k\">优化目标</span><span class=\"v\">${s.goal}</span>\n        </div>\n        <div class=\"out-box\"><strong>实际输出示例</strong>${d.out}</div>\n        <div class=\"risk-box\"><strong>典型翻车点：</strong>${d.risk}</div>\n      </div>\n    `;\n  }).join('');\n}\n\ndocument.getElementById('queryTabs').addEventListener('click', e => {\n  const b = e.target.closest('button[data-q]');\n  if (!b) return;\n  curQ = b.dataset.q;\n  document.querySelectorAll('#queryTabs button').forEach(x => x.classList.toggle('on', x === b));\n  render();\n});\n\ndocument.getElementById('sysTabs').addEventListener('click', e => {\n  const b = e.target.closest('button[data-s]');\n  if (!b) return;\n  curS = b.dataset.s;\n  document.querySelectorAll('#sysTabs button').forEach(x => x.classList.toggle('on', x === b));\n  render();\n});\n\nrender();\n"
+    },
+    {
+      "id": "v2",
+      "title": "同一个输入框背后的三条技术流水线",
+      "kind": "svg",
+      "badge": "三轨架构图",
+      "anchorPara": "P5",
+      "summary": "一张图看清三条技术轨道（前缀补全、倒排检索、逐词生成）的底层差异，以及现代混合 AI 搜索如何把第 2 轨接入第 3 轨。",
+      "svg": "<svg viewBox=\"0 0 540 315\" xmlns=\"http://www.w3.org/2000/svg\" font-family=\"-apple-system,BlinkMacSystemFont,'PingFang SC',sans-serif\">\n  <defs>\n    <marker id=\"arr-p\" viewBox=\"0 0 10 10\" refX=\"8\" refY=\"5\" markerWidth=\"6\" markerHeight=\"6\" orient=\"auto-start-reverse\">\n      <path d=\"M 0 1 L 10 5 L 0 9 z\" fill=\"var(--primary)\"/>\n    </marker>\n    <marker id=\"arr-m\" viewBox=\"0 0 10 10\" refX=\"8\" refY=\"5\" markerWidth=\"6\" markerHeight=\"6\" orient=\"auto-start-reverse\">\n      <path d=\"M 0 1 L 10 5 L 0 9 z\" fill=\"var(--muted-foreground)\"/>\n    </marker>\n    <marker id=\"arr-w\" viewBox=\"0 0 10 10\" refX=\"8\" refY=\"5\" markerWidth=\"6\" markerHeight=\"6\" orient=\"auto-start-reverse\">\n      <path d=\"M 0 1 L 10 5 L 0 9 z\" fill=\"var(--warning)\"/>\n    </marker>\n  </defs>\n\n  <!-- Title bar -->\n  <text x=\"270\" y=\"20\" text-anchor=\"middle\" font-size=\"13.5\" font-weight=\"700\" fill=\"var(--foreground)\">同一个输入框背后：三条独立流水线 + 混合 AI 搜索桥接</text>\n\n  <!-- Left shared input box -->\n  <rect x=\"10\" y=\"96\" width=\"76\" height=\"84\" rx=\"10\" fill=\"var(--primary)\" fill-opacity=\"0.12\" stroke=\"var(--primary)\" stroke-width=\"1.5\"/>\n  <text x=\"48\" y=\"126\" text-anchor=\"middle\" font-size=\"12\" font-weight=\"700\" fill=\"var(--primary)\">同一个</text>\n  <text x=\"48\" y=\"143\" text-anchor=\"middle\" font-size=\"12\" font-weight=\"700\" fill=\"var(--primary)\">输入框</text>\n  <text x=\"48\" y=\"163\" text-anchor=\"middle\" font-size=\"10\" fill=\"var(--muted-foreground)\">“refund…”</text>\n\n  <!-- Branches from input box -->\n  <path d=\"M 86 116 C 102 116, 102 62, 118 62\" fill=\"none\" stroke=\"var(--muted-foreground)\" stroke-width=\"1.5\" marker-end=\"url(#arr-m)\"/>\n  <line x1=\"86\" y1=\"138\" x2=\"118\" y2=\"138\" stroke=\"var(--primary)\" stroke-width=\"1.5\" marker-end=\"url(#arr-p)\"/>\n  <path d=\"M 86 160 C 102 160, 102 214, 118 214\" fill=\"none\" stroke=\"var(--primary)\" stroke-width=\"1.5\" marker-end=\"url(#arr-p)\"/>\n\n  <!-- Track 1: Autocomplete -->\n  <rect x=\"122\" y=\"36\" width=\"144\" height=\"52\" rx=\"8\" fill=\"var(--card)\" stroke=\"var(--border)\"/>\n  <text x=\"132\" y=\"54\" font-size=\"11.5\" font-weight=\"700\" fill=\"var(--foreground)\">① 自动补全（回车前）</text>\n  <text x=\"132\" y=\"70\" font-size=\"10.2\" fill=\"var(--muted-foreground)\">前缀树 Trie + 历史高频</text>\n  <text x=\"132\" y=\"82\" font-size=\"10.2\" fill=\"var(--muted-foreground)\">+ 轻量 n-gram 语境模型</text>\n\n  <line x1=\"266\" y1=\"62\" x2=\"286\" y2=\"62\" stroke=\"var(--muted-foreground)\" stroke-width=\"1.4\" marker-end=\"url(#arr-m)\"/>\n\n  <rect x=\"290\" y=\"36\" width=\"106\" height=\"52\" rx=\"8\" fill=\"var(--secondary)\" stroke=\"var(--border)\"/>\n  <text x=\"343\" y=\"56\" text-anchor=\"middle\" font-size=\"11\" font-weight=\"700\" fill=\"var(--foreground)\">目标：省击键</text>\n  <text x=\"343\" y=\"73\" text-anchor=\"middle\" font-size=\"10\" fill=\"var(--muted-foreground)\">看热度，不验真假</text>\n\n  <line x1=\"396\" y1=\"62\" x2=\"416\" y2=\"62\" stroke=\"var(--muted-foreground)\" stroke-width=\"1.4\" marker-end=\"url(#arr-m)\"/>\n\n  <rect x=\"420\" y=\"36\" width=\"110\" height=\"52\" rx=\"8\" fill=\"var(--card)\" stroke=\"var(--border)\"/>\n  <text x=\"475\" y=\"56\" text-anchor=\"middle\" font-size=\"11\" font-weight=\"700\" fill=\"var(--foreground)\">下拉候选项</text>\n  <text x=\"475\" y=\"73\" text-anchor=\"middle\" font-size=\"10\" fill=\"var(--muted-foreground)\">帮把句子敲完</text>\n\n  <!-- Track 2: Search Engine -->\n  <rect x=\"122\" y=\"112\" width=\"144\" height=\"52\" rx=\"8\" fill=\"var(--card)\" stroke=\"var(--primary)\" stroke-opacity=\"0.6\"/>\n  <text x=\"132\" y=\"130\" font-size=\"11.5\" font-weight=\"700\" fill=\"var(--primary)\">② 搜索引擎（回车后）</text>\n  <text x=\"132\" y=\"146\" font-size=\"10.2\" fill=\"var(--muted-foreground)\">爬虫建倒排索引（词→页）</text>\n  <text x=\"132\" y=\"158\" font-size=\"10.2\" fill=\"var(--muted-foreground)\">BM25 + 链接 + 时效 + 重排</text>\n\n  <line x1=\"266\" y1=\"138\" x2=\"286\" y2=\"138\" stroke=\"var(--primary)\" stroke-width=\"1.4\" marker-end=\"url(#arr-p)\"/>\n\n  <rect x=\"290\" y=\"112\" width=\"106\" height=\"52\" rx=\"8\" fill=\"var(--primary)\" fill-opacity=\"0.09\" stroke=\"var(--primary)\" stroke-opacity=\"0.4\"/>\n  <text x=\"343\" y=\"132\" text-anchor=\"middle\" font-size=\"11\" font-weight=\"700\" fill=\"var(--foreground)\">目标：找真实源</text>\n  <text x=\"343\" y=\"149\" text-anchor=\"middle\" font-size=\"10\" fill=\"var(--muted-foreground)\">不代写，只排序指路</text>\n\n  <line x1=\"396\" y1=\"138\" x2=\"416\" y2=\"138\" stroke=\"var(--primary)\" stroke-width=\"1.4\" marker-end=\"url(#arr-p)\"/>\n\n  <rect x=\"420\" y=\"112\" width=\"110\" height=\"52\" rx=\"8\" fill=\"var(--card)\" stroke=\"var(--primary)\" stroke-opacity=\"0.6\"/>\n  <text x=\"475\" y=\"132\" text-anchor=\"middle\" font-size=\"11\" font-weight=\"700\" fill=\"var(--foreground)\">排序网页链接</text>\n  <text x=\"475\" y=\"149\" text-anchor=\"middle\" font-size=\"10\" fill=\"var(--muted-foreground)\">可查出处与更新日期</text>\n\n  <!-- Track 3: Chatbot / LLM -->\n  <rect x=\"122\" y=\"188\" width=\"144\" height=\"52\" rx=\"8\" fill=\"var(--card)\" stroke=\"var(--primary)\" stroke-opacity=\"0.6\"/>\n  <text x=\"132\" y=\"206\" font-size=\"11.5\" font-weight=\"700\" fill=\"var(--primary)\">③ 聊天机器人（LLM）</text>\n  <text x=\"132\" y=\"222\" font-size=\"10.2\" fill=\"var(--muted-foreground)\">数十亿参数权重（非活库）</text>\n  <text x=\"132\" y=\"234\" font-size=\"10.2\" fill=\"var(--muted-foreground)\">逐 token 预测 + 后训练对齐</text>\n\n  <line x1=\"266\" y1=\"214\" x2=\"286\" y2=\"214\" stroke=\"var(--primary)\" stroke-width=\"1.4\" marker-end=\"url(#arr-p)\"/>\n\n  <rect x=\"290\" y=\"188\" width=\"106\" height=\"52\" rx=\"8\" fill=\"var(--primary)\" fill-opacity=\"0.09\" stroke=\"var(--primary)\" stroke-opacity=\"0.4\"/>\n  <text x=\"343\" y=\"208\" text-anchor=\"middle\" font-size=\"11\" font-weight=\"700\" fill=\"var(--foreground)\">目标：写新回答</text>\n  <text x=\"343\" y=\"225\" text-anchor=\"middle\" font-size=\"10\" fill=\"var(--muted-foreground)\">流畅听话，但会编造</text>\n\n  <line x1=\"396\" y1=\"214\" x2=\"416\" y2=\"214\" stroke=\"var(--primary)\" stroke-width=\"1.4\" marker-end=\"url(#arr-p)\"/>\n\n  <rect x=\"420\" y=\"188\" width=\"110\" height=\"52\" rx=\"8\" fill=\"var(--card)\" stroke=\"var(--primary)\" stroke-opacity=\"0.6\"/>\n  <text x=\"475\" y=\"208\" text-anchor=\"middle\" font-size=\"11\" font-weight=\"700\" fill=\"var(--foreground)\">现写的新文本</text>\n  <text x=\"475\" y=\"225\" text-anchor=\"middle\" font-size=\"10\" fill=\"var(--muted-foreground)\">适合改写、讲解、发散</text>\n\n  <!-- Hybrid AI Search Bridge (Track 2 -> Track 3) -->\n  <path d=\"M 475 164 L 475 176 L 194 176 L 194 185\" fill=\"none\" stroke=\"var(--warning)\" stroke-width=\"1.8\" stroke-dasharray=\"4 3\" marker-end=\"url(#arr-w)\"/>\n  <rect x=\"258\" y=\"167\" width=\"154\" height=\"17\" rx=\"8\" fill=\"var(--card)\" stroke=\"var(--warning)\" stroke-width=\"1\"/>\n  <text x=\"335\" y=\"179\" text-anchor=\"middle\" font-size=\"10\" font-weight=\"700\" fill=\"var(--warning)\">混合 AI 搜索：先抓网页再总结</text>\n\n  <!-- Bottom takeaway banner -->\n  <rect x=\"10\" y=\"254\" width=\"520\" height=\"50\" rx=\"10\" fill=\"var(--secondary)\" stroke=\"var(--border)\"/>\n  <text x=\"270\" y=\"274\" text-anchor=\"middle\" font-size=\"11.5\" font-weight=\"700\" fill=\"var(--foreground)\">排错与选工具心法：引用过时网页 → 检索半边出错；原文对但总结走样 → 生成半边抹平细节</text>\n  <text x=\"270\" y=\"292\" text-anchor=\"middle\" font-size=\"10.5\" fill=\"var(--muted-foreground)\">省打字用自动补全 · 查事实/价格/官方政策用搜索引擎 · 头脑风暴/改写/讲概念用聊天机器人（关键事对照一手源复核）</text>\n</svg>"
+    }
+  ],
+  "queued": true,
+  "answers": {},
+  "notes": [],
+  "addedAt": "2026-12-08T00:18:21.720478+08:00"
+}

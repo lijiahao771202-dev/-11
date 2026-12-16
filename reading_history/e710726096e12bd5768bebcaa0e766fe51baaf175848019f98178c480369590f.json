@@ -1,0 +1,1752 @@
+{
+  "id": "knowledge-game-psychology-005",
+  "title": "Why Empty Words Fail: Credible Commitments and Burning Your Bridges",
+  "level": "博弈心理学 · 第 05 课",
+  "subtitle": "策略直觉 · 可信承诺与破釜沉舟",
+  "knowledgeCourse": "game-psychology",
+  "exam": {
+    "type": "other"
+  },
+  "source": {
+    "kind": "original",
+    "materialLabel": "博弈心理学基础 · 可信承诺与自我约束",
+    "passageLabel": "第 05 课 · 策略直觉与理性博弈",
+    "publisher": "参考 Thomas Schelling (1960)《冲突的战略》与 Avinash Dixit & Barry Nalebuff 策略博弈研究",
+    "library": [
+      {
+        "url": "https://plato.stanford.edu/entries/game-theory/",
+        "label": "Stanford Encyclopedia of Philosophy · Game Theory"
+      },
+      {
+        "url": "https://plato.stanford.edu/entries/prisoner-dilemma/",
+        "label": "Stanford Encyclopedia of Philosophy · Prisoner's Dilemma"
+      }
+    ],
+    "setNumberNote": "本课承接第 02 课的逆向归纳思维，解释为何空口威胁或空头支票往往失效，以及如何通过主动限制自身退路来建立可信承诺，同时点明失去灵活性的代价。"
+  },
+  "paragraphs": [
+    {
+      "label": "P1",
+      "sentences": [
+        {
+          "sid": "p1s1",
+          "html": "Imagine a tired parent warning a child: “If you do not finish your homework, we will cancel our weekend trip.”"
+        },
+        {
+          "sid": "p1s2",
+          "html": "At first, the warning sounds strict, yet when Saturday arrives, the parent often softens because canceling the trip hurts the parent too."
+        },
+        {
+          "sid": "p1s3",
+          "html": "Using backward induction from Lesson 2, a clever child looks ahead to Saturday morning and realizes the parent will probably back down."
+        },
+        {
+          "sid": "p1s4",
+          "html": "Because the listener knows you may change your mind later, empty words alone usually fail to steer another person’s choice."
+        },
+        {
+          "sid": "p1s5",
+          "html": "Even if the parent repeats the warning three times in a firm tone, the child’s expectation does not change unless the parent’s real incentives change."
+        }
+      ]
+    },
+    {
+      "label": "P2",
+      "sentences": [
+        {
+          "sid": "p2s1",
+          "html": "In game theory, a promise or threat counts as a credible commitment only when keeping your word will still be your best option at the moment of truth."
+        },
+        {
+          "sid": "p2s2",
+          "html": "In terms of strategic power, speaking louder or sounding angry rarely makes a weak threat believable."
+        },
+        {
+          "sid": "p2s3",
+          "html": "To convince a rival or partner, you must reshape your own future incentives before the other side decides what to do."
+        },
+        {
+          "sid": "p2s4",
+          "html": "By cutting off your own escape routes or raising the penalty for backing down, you make following through the smartest move left."
+        }
+      ]
+    },
+    {
+      "label": "P3",
+      "sentences": [
+        {
+          "sid": "p3s1",
+          "html": "History offers a dramatic example through the ancient tactic of burning one’s bridges or boats after crossing into enemy territory."
+        },
+        {
+          "sid": "p3s2",
+          "html": "When an ancient general burned the boats after crossing a wide river, every soldier on the shore knew at once that retreating was no longer possible."
+        },
+        {
+          "sid": "p3s3",
+          "html": "Even though destroying your own ships looked reckless to outsiders, it sent an unmistakable message to the opposing army: these troops must fight to the very end."
+        },
+        {
+          "sid": "p3s4",
+          "html": "Facing an opponent with zero room to retreat, an enemy commander would often find it wiser to negotiate or avoid a desperate battle altogether."
+        }
+      ]
+    },
+    {
+      "label": "P4",
+      "sentences": [
+        {
+          "sid": "p4s1",
+          "html": "Modern life uses the exact same logic without dramatic battles, relying instead on deposits, contracts, and public pledges."
+        },
+        {
+          "sid": "p4s2",
+          "html": "A renter pays a non-refundable deposit, or a supplier signs a heavy late-delivery penalty, to prove that walking away will hurt its own wallet."
+        },
+        {
+          "sid": "p4s3",
+          "html": "Public promises work through a similar mechanism: once you announce a commitment in front of peers or clients, breaking it damages your reputation."
+        },
+        {
+          "sid": "p4s4",
+          "html": "In spite of the extra pressure, people often find it easier to stay disciplined when backing out carries a real cost."
+        },
+        {
+          "sid": "p4s5",
+          "html": "Whether the tool is a cash deposit or a public vow, the secret is turning a cheap promise into a binding choice."
+        }
+      ]
+    },
+    {
+      "label": "P5",
+      "sentences": [
+        {
+          "sid": "p5s1",
+          "html": "By contrast, parents and managers often fall into a trap when they issue strict rules they are unwilling to enforce."
+        },
+        {
+          "sid": "p5s2",
+          "html": "Suppose a team leader announces that late reports will receive zero credit, yet quietly accepts them every Friday to avoid an awkward argument."
+        },
+        {
+          "sid": "p5s3",
+          "html": "Each time the leader bends the rule, employees learn through direct experience that the threat is hollow."
+        },
+        {
+          "sid": "p5s4",
+          "html": "Unless the leader builds an automatic rule or removes the chance to soften later, future warnings may lose all authority."
+        }
+      ]
+    },
+    {
+      "label": "P6",
+      "sentences": [
+        {
+          "sid": "p6s1",
+          "html": "Still, locking yourself into a rigid commitment carries a serious side effect that careful strategic thinkers cannot afford to ignore."
+        },
+        {
+          "sid": "p6s2",
+          "html": "Because burning a bridge removes your exit, a rigid promise can trap you if new facts emerge or if you misjudge the other player."
+        },
+        {
+          "sid": "p6s3",
+          "html": "Before you tie your hands, you must weigh whether the gain in credibility outweighs the loss of room to maneuver."
+        },
+        {
+          "sid": "p6s4",
+          "html": "Wise strategists know both when to lock the door behind them and when to keep a spare key."
+        }
+      ]
+    }
+  ],
+  "questions": [
+    {
+      "number": 1,
+      "prompt": "Why does the parent’s threat in the first paragraph usually fail to work?",
+      "promptZh": "为什么第一段中家长的威胁通常会失效？",
+      "options": [
+        "A. The child does not understand what a weekend trip means.",
+        "B. The child expects the parent to soften later because canceling also hurts the parent.",
+        "C. The parent forgets to mention the homework deadline clearly.",
+        "D. Backward induction proves that children never care about weekend trips."
+      ],
+      "optionsZh": [
+        "孩子不明白周末出游是什么意思。",
+        "孩子料到家长事后会心软，因为取消出游对家长自己也是损失。",
+        "家长忘记把作业截止时间说清楚。",
+        "逆向归纳证明孩子从不在意周末出游。"
+      ],
+      "answerIndex": 1,
+      "evidenceSid": "p1s2",
+      "cat": "因果细节与概念关联",
+      "pill": "因果与细节",
+      "hints": [
+        {
+          "title": "结合第一段后三句",
+          "body": "注意孩子用逆向归纳往前看之后，为什么会判断家长“很可能会退让”。"
+        }
+      ],
+      "explain": "p1s2–p1s3 说明取消出游同样让家长难受，因此聪明孩子通过逆向归纳推知家长到周六很可能会心软反悔，威胁也就失去了约束力。D 把特定情形夸大为“从不在意”，属于过度绝对化。",
+      "assessment": "reading"
+    },
+    {
+      "number": 2,
+      "prompt": "According to the second paragraph, what makes a commitment truly credible?",
+      "promptZh": "根据第二段，什么才能让一项承诺或威胁真正可信？",
+      "options": [
+        "A. Speaking in a louder and angrier voice than the other player.",
+        "B. Changing your own future incentives so keeping your word becomes your best remaining choice.",
+        "C. Waiting until the other side acts before thinking about your own options.",
+        "D. Promising to stay completely flexible no matter what happens."
+      ],
+      "optionsZh": [
+        "用比对方更大声、更愤怒的语气说话。",
+        "提前改变自己未来的激励结构，使说到做到成为届时剩下的最划算选择。",
+        "等对方先行动之后，再去考虑自己的选择。",
+        "承诺无论发生什么事都保持完全灵活。"
+      ],
+      "answerIndex": 1,
+      "evidenceSid": "p2s4",
+      "cat": "核心概念定义",
+      "pill": "概念与定义",
+      "hints": [
+        {
+          "title": "核对第二段后两句",
+          "body": "看作者如何对比“提高嗓门”与“切断退路、提高反悔代价”。"
+        }
+      ],
+      "explain": "第二段明确指出，靠提高嗓门没用，关键是在对方决策前先重塑自己未来的激励——切断退路或增加反悔惩罚，让兑现承诺在事到临头时成为最明智的选择。",
+      "assessment": "reading"
+    },
+    {
+      "number": 3,
+      "prompt": "What does the example of burning one’s boats in the third paragraph show?",
+      "promptZh": "第三段中“烧毁船只（破釜沉舟）”的例子说明了什么？",
+      "options": [
+        "A. Commanders should always destroy their equipment before any battle.",
+        "B. Leaving yourself no retreat can signal determination so strongly that an enemy may prefer to avoid a fight.",
+        "C. Opposing armies usually attack harder when they see a commander acting recklessly.",
+        "D. Soldiers fight better only when they are angry at their own commander."
+      ],
+      "optionsZh": [
+        "指挥官在任何战斗前都应当毁掉自己的装备。",
+        "不给自己留退路能够发出极强的决心信号，甚至让对手更倾向于避免硬拼。",
+        "敌军看到指挥官行事鲁莽时，通常会进攻得更猛烈。",
+        "士兵只有在对自己的指挥官生气时才打得更好。"
+      ],
+      "answerIndex": 1,
+      "evidenceSid": "p3s4",
+      "cat": "例证主旨与限定词",
+      "pill": "例证与观点",
+      "hints": [
+        {
+          "title": "看第三段结尾的对手反应",
+          "body": "注意 would often find it wiser to... 说明对手在面对“毫无退路的敌人”时会怎样权衡。"
+        }
+      ],
+      "explain": "p3s3–p3s4 说明断绝退路向敌方传递了“必死一战”的清晰信号，使敌军指挥官往往觉得谈判或避战更明智。A 中的 always 违背了第六段对误判风险的提醒。",
+      "assessment": "reading"
+    },
+    {
+      "number": 4,
+      "prompt": "What warning does the author give in the last paragraph about binding yourself?",
+      "promptZh": "作者在最后一段对“把自己绑死”提出了什么警示？",
+      "options": [
+        "A. Rigid commitments can trap you if circumstances change or you misjudge your opponent.",
+        "B. Deposits and public pledges never work outside ancient warfare.",
+        "C. You should avoid making any promises because credibility has no strategic value.",
+        "D. Keeping a spare key always destroys the effect of a commitment."
+      ],
+      "optionsZh": [
+        "如果情况生变或你误判了对手，僵硬的承诺会把你自己困住。",
+        "押金和公开宣示在古代战争之外从不起作用。",
+        "你应当避免做出任何承诺，因为可信度没有策略价值。",
+        "留一把备用钥匙总会毁掉承诺的效果。"
+      ],
+      "answerIndex": 0,
+      "evidenceSid": "p6s2",
+      "cat": "限定条件与作者警示",
+      "pill": "观点与限定",
+      "hints": [
+        {
+          "title": "定位第六段副作用",
+          "body": "看 p6s2 中 if new facts emerge or if you misjudge... 带来的后果。"
+        }
+      ],
+      "explain": "最后一段提醒：破釜沉舟虽然提升可信度，但同时剥夺了回旋余地；一旦出现新情况或误判对手，死板的承诺就会反过来困住自己，因此必须权衡可信度收益与灵活性损失。",
+      "assessment": "reading"
+    },
+    {
+      "number": 5,
+      "prompt": "A freelance designer often misses her own deadlines because she can easily tell herself, “I will finish tomorrow.” She wants clients to trust her delivery dates and wants to stop procrastinating. Which step best applies the lesson of this passage?",
+      "promptZh": "一位自由职业设计师经常拖延自己的交稿日期，因为她很容易安慰自己“明天再做完”。她既想让客户信任自己的交付时间，也想改掉拖延。哪项做法最符合本课的思路？",
+      "options": [
+        "A. Tell herself silently every morning that she must try much harder next week.",
+        "B. Sign a contract with an automatic 15 percent fee discount if she delivers late, making delay costly to herself.",
+        "C. Promise clients verbally that she feels very confident about finishing early.",
+        "D. Refuse to set any delivery date at all so she can never break a promise."
+      ],
+      "optionsZh": [
+        "每天早上默默告诉自己，下周一定要更努力。",
+        "在合同中加入逾期自动减免 15% 费用的条款，让拖延给自己带来真实代价。",
+        "向客户口头保证自己对提前交稿很有信心。",
+        "干脆不设定任何交稿日期，这样就永远不会违约。"
+      ],
+      "answerIndex": 1,
+      "evidenceSid": "p4s2",
+      "cat": "概念应用 · 设计可信承诺",
+      "pill": "概念应用",
+      "hints": [
+        {
+          "title": "找能改变未来代价的机制",
+          "body": "对照第 2 段和第 4 段：哪种做法真正提高了“反悔/拖延”的成本，而不是停留在口头表态？"
+        }
+      ],
+      "explain": "A 和 C 都只是没有约束力的口头或心理表态，事到临头容易反悔；D 放弃了合作协调。B 通过自动生效的违约折扣条款改变自身未来的收益代价，把按时交稿变成对自己最划算的选择，符合可信承诺的核心机制。",
+      "assessment": "application"
+    }
+  ],
+  "sentenceAnalysis": {
+    "p1s1": {
+      "translation": "想象一位疲惫的家长警告孩子：“如果你不写完作业，我们就取消周末出游。”",
+      "readingSteps": [
+        {
+          "en": "Imagine a tired parent",
+          "zh": "想象一位疲惫的家长",
+          "role": "祈使主干"
+        },
+        {
+          "en": "warning a child",
+          "zh": "正在警告孩子",
+          "role": "宾语补足语"
+        },
+        {
+          "en": "If you do not finish your homework",
+          "zh": "如果你没写完作业",
+          "role": "条件从句"
+        },
+        {
+          "en": "we will cancel our weekend trip",
+          "zh": "我们就取消周末出游",
+          "role": "结果主句"
+        }
+      ],
+      "vocab": [
+        {
+          "word": "warn",
+          "pos": "v.",
+          "zh": "警告、告诫",
+          "note": "带出后果威胁，常接人或 that 从句"
+        },
+        {
+          "word": "cancel",
+          "pos": "v.",
+          "zh": "取消、撤回原定安排",
+          "note": "美式拼写为 canceled / canceling，英式常双写 l"
+        }
+      ],
+      "phrases": [],
+      "grammar": [
+        {
+          "label": "Imagine + 宾语 + 现在分词",
+          "focus": "Imagine a tired parent warning a child",
+          "body": "Imagine 为祈使句谓语，后接宾语 a tired parent 及现在分词短语 warning a child 作宾补，构成“想象某人正在做某事”；冒号引号内为“主将从现”的真实条件句，引出全文讨论的口头威胁。"
+        }
+      ]
+    },
+    "p1s2": {
+      "translation": "起初，这句警告听起来很严厉，但真到了周六，家长往往会心软，因为取消出游对家长自己也是种损失。",
+      "readingSteps": [
+        {
+          "en": "At first, the warning sounds strict",
+          "zh": "起初，这句警告听起来很严厉",
+          "role": "前分句主干"
+        },
+        {
+          "en": "yet when Saturday arrives",
+          "zh": "然而当周六到来时",
+          "role": "转折时间从句"
+        },
+        {
+          "en": "the parent often softens",
+          "zh": "家长往往会心软",
+          "role": "转折主干"
+        },
+        {
+          "en": "because canceling the trip hurts the parent too",
+          "zh": "因为取消出游同样会伤到家长自己",
+          "role": "原因从句"
+        }
+      ],
+      "vocab": [
+        {
+          "word": "strict",
+          "pos": "adj.",
+          "zh": "严厉的、严格的",
+          "note": "此处修饰警告的语气，与后文 softens 形成反差"
+        },
+        {
+          "word": "soften",
+          "pos": "v.",
+          "zh": "心软、立场软化",
+          "note": "熟词僻义：不是物理“变柔软”，而是放弃原先强硬惩罚"
+        }
+      ],
+      "phrases": [
+        {
+          "en": "At first",
+          "zh": "起初、一开始",
+          "note": "典型时间反转信号，常与后文的 yet / later 呼应"
+        }
+      ],
+      "grammar": [
+        {
+          "label": "转折连词 yet 与频率限定 often",
+          "tag": "限定词避坑",
+          "focus": "yet when Saturday arrives, the parent often softens",
+          "body": "yet 引出“事先严厉”与“事到临头心软”的强烈反差；often（往往、常常）表示高频倾向而非绝对每次如此，做题时切忌误判为 always。"
+        },
+        {
+          "label": "动名词短语作主语",
+          "focus": "because canceling the trip hurts the parent too",
+          "body": "canceling the trip 作为一个整体事件充当 because 原因从句的主语，因此谓语动词 hurts 必须用第三人称单数。"
+        }
+      ]
+    },
+    "p1s3": {
+      "translation": "运用第 2 课的逆向归纳法，聪明的孩子会提前想到周六早上，并意识到家长很可能会退让。",
+      "readingSteps": [
+        {
+          "en": "Using backward induction from Lesson 2",
+          "zh": "运用第 2 课的逆向归纳法",
+          "role": "方式状语"
+        },
+        {
+          "en": "a clever child looks ahead to Saturday morning",
+          "zh": "聪明的孩子向前展望到周六早上",
+          "role": "主干"
+        },
+        {
+          "en": "and realizes",
+          "zh": "并意识到",
+          "role": "并列谓语"
+        },
+        {
+          "en": "the parent will probably back down",
+          "zh": "家长很可能会退让",
+          "role": "宾语从句"
+        }
+      ],
+      "vocab": [
+        {
+          "word": "induction",
+          "pos": "n.",
+          "zh": "归纳、推理",
+          "note": "在博弈论中与 backward 连用指从终局往回倒推"
+        },
+        {
+          "word": "probably",
+          "pos": "adv.",
+          "zh": "很可能、大概率",
+          "note": "表示高概率推断而非百分之百必然"
+        }
+      ],
+      "phrases": [
+        {
+          "en": "backward induction",
+          "zh": "逆向归纳法",
+          "note": "博弈核心概念：先看未来终局对方会怎么选，再反推当下策略"
+        },
+        {
+          "en": "back down",
+          "zh": "退缩、放弃原立场",
+          "note": "口语与学术阅读高频短语，对应前文的 soften"
+        }
+      ],
+      "grammar": [
+        {
+          "label": "现在分词作方式状语",
+          "focus": "Using backward induction from Lesson 2",
+          "body": "Using... 为现在分词短语置于句首表方式，逻辑主语与主句主语 a clever child 一致；主句由 and 连接并列谓语 looks ahead to... 与 realizes...。"
+        },
+        {
+          "label": "宾语从句省略 that",
+          "tag": "省略陷阱",
+          "focus": "realizes the parent will probably back down",
+          "body": "realizes 后省略了引导词 that，完整结构为 realizes (that) the parent will probably back down；阅读时看到动词后紧跟新主语，要迅速切出宾语从句。"
+        }
+      ]
+    },
+    "p1s4": {
+      "translation": "正因为听话的一方知道你事后也许会改变主意，光靠空话通常无法左右别人的选择。",
+      "readingSteps": [
+        {
+          "en": "Because the listener knows",
+          "zh": "因为听话的一方知道",
+          "role": "原因从句"
+        },
+        {
+          "en": "you may change your mind later",
+          "zh": "你事后也许会改变主意",
+          "role": "宾语从句"
+        },
+        {
+          "en": "empty words alone usually fail to steer another person’s choice",
+          "zh": "单靠空话通常无法左右别人的选择",
+          "role": "主干"
+        }
+      ],
+      "vocab": [
+        {
+          "word": "steer",
+          "pos": "v.",
+          "zh": "引导、左右",
+          "note": "熟词僻义：本义“掌舵、驾驶”，引申为引导他人决策方向"
+        },
+        {
+          "word": "alone",
+          "pos": "adv.",
+          "zh": "单凭、仅仅",
+          "note": "放在名词 empty words 之后，强调“光靠这一项本身”"
+        }
+      ],
+      "phrases": [
+        {
+          "en": "change your mind",
+          "zh": "改变主意、事后反悔",
+          "note": "点明空口承诺失效的根源：未来可无成本反悔"
+        },
+        {
+          "en": "fail to do",
+          "zh": "未能做到、无法……",
+          "note": "比直接用 cannot 更常用于客观陈述结果失效"
+        }
+      ],
+      "grammar": [
+        {
+          "label": "情态词 may、频率词 usually 与省略 that",
+          "tag": "限定词避坑",
+          "focus": "knows you may change your mind later, empty words alone usually fail to steer",
+          "body": "knows 后省略了 that；may 表示“事后有可能反悔”，usually（通常）保留了现实中的例外空间，避免把结论说死成“永远无效”。"
+        }
+      ]
+    },
+    "p1s5": {
+      "translation": "就算家长用坚定的语气把警告重复三遍，只要家长真实的利益考量没变，孩子的预期就不会改变。",
+      "readingSteps": [
+        {
+          "en": "Even if the parent repeats the warning three times in a firm tone",
+          "zh": "就算家长用坚定的语气把警告重复三遍",
+          "role": "让步从句"
+        },
+        {
+          "en": "the child’s expectation does not change",
+          "zh": "孩子的预期并不会改变",
+          "role": "主干"
+        },
+        {
+          "en": "unless the parent’s real incentives change",
+          "zh": "除非家长真实的激励发生变化",
+          "role": "条件从句"
+        }
+      ],
+      "vocab": [
+        {
+          "word": "firm",
+          "pos": "adj.",
+          "zh": "坚定的、强硬的",
+          "note": "熟词僻义：作形容词不是“公司”，而是语气坚决不动摇"
+        },
+        {
+          "word": "expectation",
+          "pos": "n.",
+          "zh": "预期、预判",
+          "note": "博弈中指对另一方未来行动的理性预测"
+        },
+        {
+          "word": "incentive",
+          "pos": "n.",
+          "zh": "激励、利益动因",
+          "note": "决定行动者事到临头究竟选哪一边背后的真实得失"
+        }
+      ],
+      "phrases": [
+        {
+          "en": "in a firm tone",
+          "zh": "用坚定的语气",
+          "note": "方式介词短语，说明只改表面态度不改底层收益"
+        }
+      ],
+      "grammar": [
+        {
+          "label": "让步连词 Even if 与否定条件 unless",
+          "tag": "限定词避坑",
+          "focus": "unless the parent’s real incentives change",
+          "body": "Even if 引出极端假设（哪怕重复三遍、语气严厉），主句仍给出否定结果；句末 unless 相当于 if ... not（“除非……否则不”），精准点出唯一能改变预期的真实条件。"
+        }
+      ]
+    },
+    "p2s1": {
+      "translation": "在博弈论中，只有当关键时刻到来时兑现诺言依然是你的最优选择，一项承诺或威胁才算得上可信承诺。",
+      "readingSteps": [
+        {
+          "en": "In game theory",
+          "zh": "在博弈论中",
+          "role": "领域状语"
+        },
+        {
+          "en": "a promise or threat counts as a credible commitment",
+          "zh": "承诺或威胁才算得上可信承诺",
+          "role": "主干"
+        },
+        {
+          "en": "only when keeping your word will still be your best option",
+          "zh": "只有当守信依然是你最优选择时",
+          "role": "条件从句"
+        },
+        {
+          "en": "at the moment of truth",
+          "zh": "在必须兑现的紧要关头",
+          "role": "时间状语"
+        }
+      ],
+      "vocab": [
+        {
+          "word": "credible",
+          "pos": "adj.",
+          "zh": "可信的、站得住脚的",
+          "note": "区分于 creditable（值得赞扬的），博弈中特指对手信你会兑现"
+        },
+        {
+          "word": "commitment",
+          "pos": "n.",
+          "zh": "承诺、自我约束",
+          "note": "既涵盖正面许诺（promise），也涵盖负面威胁（threat）"
+        },
+        {
+          "word": "option",
+          "pos": "n.",
+          "zh": "选择、备选方案",
+          "note": "常与 best / only 搭配，指行动集合中的具体选项"
+        }
+      ],
+      "phrases": [
+        {
+          "en": "count as",
+          "zh": "算作、被视为",
+          "note": "下定义的高频动词短语，后接类别名词"
+        },
+        {
+          "en": "at the moment of truth",
+          "zh": "在见真章的关键时刻",
+          "note": "习语，指检验承诺究竟是真是假的兑现节点"
+        }
+      ],
+      "grammar": [
+        {
+          "label": "严格限定条件 only when 与动名词主语",
+          "tag": "限定词避坑",
+          "focus": "only when keeping your word will still be your best option",
+          "body": "only when 构成排他性限定（“只有当……时才算”），是本题定义的核心门槛；从句中 keeping your word 为动名词短语作主语，意为“说到做到、遵守诺言”。"
+        }
+      ]
+    },
+    "p2s2": {
+      "translation": "就策略力量而言，嗓门更大或显得生气很少能让一个脆弱的威胁变得可信。",
+      "readingSteps": [
+        {
+          "en": "In terms of strategic power",
+          "zh": "就策略力量而言",
+          "role": "话题状语"
+        },
+        {
+          "en": "speaking louder or sounding angry",
+          "zh": "说得更大声或听起来很生气",
+          "role": "动名词主语"
+        },
+        {
+          "en": "rarely makes a weak threat believable",
+          "zh": "很少能让脆弱的威胁变得可信",
+          "role": "主干谓语"
+        }
+      ],
+      "vocab": [
+        {
+          "word": "strategic",
+          "pos": "adj.",
+          "zh": "策略性的、战略上的",
+          "note": "源自 strategy，强调着眼于对手反应的博弈考量"
+        },
+        {
+          "word": "believable",
+          "pos": "adj.",
+          "zh": "可信的、令人信服的",
+          "note": "此处与 credible 近义，作 makes 的宾语补足语"
+        }
+      ],
+      "phrases": [
+        {
+          "en": "In terms of",
+          "zh": "就……而言、在……方面",
+          "note": "阅读高频话题转换信号词，读到时直接框定讨论维度"
+        }
+      ],
+      "grammar": [
+        {
+          "label": "高频信号词 In terms of",
+          "tag": "重点复现",
+          "focus": "In terms of strategic power",
+          "body": "In terms of 固定译作“就……而言 / 在……方面”，后接名词短语 strategic power 限定后文评价的角度，不要逐字直译成“在条款中”。"
+        },
+        {
+          "label": "否定频率词 rarely 与并列动名词主语",
+          "tag": "限定词避坑",
+          "focus": "speaking louder or sounding angry rarely makes a weak threat believable",
+          "body": "or 连接两个动名词短语作主语，强调整体任一方式，谓语 makes 用单数；rarely 表半否定（“很少”而非绝对“从不”）；make + 宾语 + 形容词 believable 为常见宾补结构。"
+        }
+      ]
+    },
+    "p2s3": {
+      "translation": "为了说服对手或伙伴，你必须在对方决定怎么做之前，先重塑自己未来的激励。",
+      "readingSteps": [
+        {
+          "en": "To convince a rival or partner",
+          "zh": "为了说服对手或伙伴",
+          "role": "目的状语"
+        },
+        {
+          "en": "you must reshape your own future incentives",
+          "zh": "你必须先重塑自己未来的激励",
+          "role": "主干"
+        },
+        {
+          "en": "before the other side decides what to do",
+          "zh": "在对方决定怎么做之前",
+          "role": "时间从句"
+        }
+      ],
+      "vocab": [
+        {
+          "word": "convince",
+          "pos": "v.",
+          "zh": "说服、使信服",
+          "note": "强调让对方真正相信，而非仅仅压服"
+        },
+        {
+          "word": "rival",
+          "pos": "n.",
+          "zh": "对手、竞争者",
+          "note": "与 partner（伙伴）并列，说明可信承诺既用于竞争也用于合作"
+        },
+        {
+          "word": "reshape",
+          "pos": "v.",
+          "zh": "重塑、改变结构",
+          "note": "re-（重新）+ shape（塑造），指主动改写自身未来得失"
+        }
+      ],
+      "phrases": [
+        {
+          "en": "the other side",
+          "zh": "对方、博弈的另一方",
+          "note": "指代博弈中的另一名决策者"
+        }
+      ],
+      "grammar": [
+        {
+          "label": "必要情态词 must 与时间先后顺序",
+          "tag": "限定词避坑",
+          "focus": "you must reshape your own future incentives before the other side decides what to do",
+          "body": "To convince... 为不定式作目的状语；must 点明建立可信承诺的硬性前提；before 从句锁定先后顺序（先改自己激励，对方才据此决策），句末 what to do 是“疑问词 + 不定式”作 decides 的宾语。"
+        }
+      ]
+    },
+    "p2s4": {
+      "translation": "通过切断自己的退路或提高退缩的惩罚，你会让说到做到成为剩下的最聪明选择。",
+      "readingSteps": [
+        {
+          "en": "By cutting off your own escape routes or raising the penalty for backing down",
+          "zh": "通过切断自己的退路或提高退缩的惩罚代价",
+          "role": "方式状语"
+        },
+        {
+          "en": "you make following through",
+          "zh": "你会让坚持到底",
+          "role": "主干"
+        },
+        {
+          "en": "the smartest move left",
+          "zh": "成为剩下的最明智之举",
+          "role": "宾语补足语"
+        }
+      ],
+      "vocab": [
+        {
+          "word": "penalty",
+          "pos": "n.",
+          "zh": "惩罚、违约代价",
+          "note": "既可指法律罚款，也可指博弈中反悔要付出的成本"
+        },
+        {
+          "word": "route",
+          "pos": "n.",
+          "zh": "退路、路线",
+          "note": "escape routes 字面“逃生路线”，引申为反悔时的后路"
+        }
+      ],
+      "phrases": [
+        {
+          "en": "cut off",
+          "zh": "切断、阻断",
+          "note": "by 后接并列动名词 cutting off ... or raising ..."
+        },
+        {
+          "en": "follow through",
+          "zh": "贯彻到底、说到做到",
+          "note": "常指把已宣布的计划或威胁真正执行完"
+        }
+      ],
+      "grammar": [
+        {
+          "label": "make + 动名词宾语 + 名词宾补",
+          "focus": "make following through the smartest move left",
+          "body": "following through 整个动名词短语作 make 的宾语，the smartest move left 作宾语补足语，其中过去分词 left（剩下的）作后置定语修饰 move；读长句时切勿把 following 误看作形容词。"
+        },
+        {
+          "label": "形近词 through（对比 though / thought）",
+          "tag": "形近词避坑",
+          "focus": "following through",
+          "body": "follow through 中的 through（含字母 r，表示“贯彻到底、贯穿”）注意不要与 though（虽然）或 thought（想法）混淆。"
+        }
+      ]
+    },
+    "p3s1": {
+      "translation": "历史通过“进入敌境后烧毁桥梁或船只”这一古老战术，提供了一个极具戏剧性的例子。",
+      "readingSteps": [
+        {
+          "en": "History offers a dramatic example",
+          "zh": "历史提供了一个戏剧性的例子",
+          "role": "主干"
+        },
+        {
+          "en": "through the ancient tactic",
+          "zh": "通过这一古老战术",
+          "role": "方式状语"
+        },
+        {
+          "en": "of burning one’s bridges or boats",
+          "zh": "即烧毁自己的桥梁或船只",
+          "role": "后置定语"
+        },
+        {
+          "en": "after crossing into enemy territory",
+          "zh": "在进入敌境之后",
+          "role": "时间状语"
+        }
+      ],
+      "vocab": [
+        {
+          "word": "dramatic",
+          "pos": "adj.",
+          "zh": "极具戏剧性的、引人注目的",
+          "note": "强调例子的视觉冲击力与典型性"
+        },
+        {
+          "word": "tactic",
+          "pos": "n.",
+          "zh": "战术、策略手段",
+          "note": "偏向具体可执行的招数，对应宏观的 strategy"
+        },
+        {
+          "word": "territory",
+          "pos": "n.",
+          "zh": "领土、地盘",
+          "note": "enemy territory 即敌方境内"
+        }
+      ],
+      "phrases": [
+        {
+          "en": "burn one’s bridges",
+          "zh": "破釜沉舟、自断退路",
+          "note": "英语固定习语，对应中文“破釜沉舟/过河拆桥式自绝后路”"
+        }
+      ],
+      "grammar": [
+        {
+          "label": "形近词 through（对比 though / thought）",
+          "tag": "形近词避坑",
+          "focus": "through the ancient tactic",
+          "body": "through（含字母 r，介词，意为“通过、借助”）极易与 though（虽然）和 thought（想法/思考）看混。后面的 of burning... 为同位性后置定语，具体说明 ancient tactic 的内容。"
+        }
+      ]
+    },
+    "p3s2": {
+      "translation": "当一位古代将领渡过宽阔的江河并烧毁船只后，岸上的每个士兵立刻明白，撤退已不再可能。",
+      "readingSteps": [
+        {
+          "en": "When an ancient general burned the boats after crossing a wide river",
+          "zh": "当一位古代将领渡过宽河并烧毁船只后",
+          "role": "时间从句"
+        },
+        {
+          "en": "every soldier on the shore knew at once",
+          "zh": "岸上的每个士兵立刻明白",
+          "role": "主干"
+        },
+        {
+          "en": "that retreating was no longer possible",
+          "zh": "撤退已不再可能",
+          "role": "宾语从句"
+        }
+      ],
+      "vocab": [
+        {
+          "word": "shore",
+          "pos": "n.",
+          "zh": "岸边、河岸",
+          "note": "介词短语 on the shore 作后置定语修饰 every soldier"
+        },
+        {
+          "word": "retreat",
+          "pos": "v.",
+          "zh": "撤退、后撤",
+          "note": "此处以动名词 retreating 形式充当从句主语"
+        }
+      ],
+      "phrases": [
+        {
+          "en": "at once",
+          "zh": "立刻、马上",
+          "note": "等于 immediately，强调断绝退路信号的瞬时清晰性"
+        },
+        {
+          "en": "no longer",
+          "zh": "不再",
+          "note": "置于 be 动词后、形容词前，表示过去可能而现在彻底不能"
+        }
+      ],
+      "grammar": [
+        {
+          "label": "动名词作宾语从句主语",
+          "focus": "that retreating was no longer possible",
+          "body": "that 引导宾语从句作 knew 的宾语，从句内动名词 retreating 作主语配单数过去式 was；同时注意主句主语 every soldier 后带有后置定语 on the shore，不要漏看真正谓语 knew。"
+        }
+      ]
+    },
+    "p3s3": {
+      "translation": "尽管在外人看来毁掉自己的船显得很鲁莽，但它向敌军传递了一个毫不含糊的信号：这支部队必须死战到底。",
+      "readingSteps": [
+        {
+          "en": "Even though destroying your own ships looked reckless to outsiders",
+          "zh": "尽管对外人来说毁掉自己的船显得鲁莽",
+          "role": "让步从句"
+        },
+        {
+          "en": "it sent an unmistakable message to the opposing army",
+          "zh": "它向敌军发出了毫不含糊的信号",
+          "role": "主干"
+        },
+        {
+          "en": "these troops must fight to the very end",
+          "zh": "这支部队必须战斗到最后",
+          "role": "同位解释"
+        }
+      ],
+      "vocab": [
+        {
+          "word": "reckless",
+          "pos": "adj.",
+          "zh": "鲁莽的、不计后果的",
+          "note": "常用于形容看似冒险失去理智的行为"
+        },
+        {
+          "word": "unmistakable",
+          "pos": "adj.",
+          "zh": "毫不含糊的、不会看错的",
+          "note": "un-（否定）+ mistake（误解）+ -able，指信号极其明确"
+        },
+        {
+          "word": "opposing",
+          "pos": "adj.",
+          "zh": "敌对的、对立的",
+          "note": "the opposing army 即敌军"
+        }
+      ],
+      "phrases": [
+        {
+          "en": "to the very end",
+          "zh": "直到最后一刻、死战到底",
+          "note": "very 作形容词置于名词前表强调（“最、恰恰”）"
+        }
+      ],
+      "grammar": [
+        {
+          "label": "让步连词 Even though（对比 In spite of）",
+          "tag": "重点复现",
+          "focus": "Even though destroying your own ships looked reckless to outsiders",
+          "body": "Even though 是连词，必须接完整主谓从句（主语 destroying your own ships + 系动词 looked），绝对不能换成介词短语 In spite of；主句主语 it 指代前文“毁船”这一举动。"
+        },
+        {
+          "label": "冒号同位解释与必然情态词 must",
+          "tag": "限定词避坑",
+          "focus": "these troops must fight to the very end",
+          "body": "冒号后完整句子具体解释 an unmistakable message 的内容；must 体现毫无退路之下“别无选择、只能死战”的必然逻辑。"
+        }
+      ]
+    },
+    "p3s4": {
+      "translation": "面对一个毫无撤退空间的对手，敌方将领往往会觉得选择谈判或彻底避开拼命一战更明智。",
+      "readingSteps": [
+        {
+          "en": "Facing an opponent with zero room to retreat",
+          "zh": "面对毫无撤退空间的对手",
+          "role": "条件状语"
+        },
+        {
+          "en": "an enemy commander would often find it wiser",
+          "zh": "敌方指挥官往往会觉得更明智",
+          "role": "主干"
+        },
+        {
+          "en": "to negotiate or avoid a desperate battle altogether",
+          "zh": "去谈判或干脆避开绝境一战",
+          "role": "真正宾语"
+        }
+      ],
+      "vocab": [
+        {
+          "word": "negotiate",
+          "pos": "v.",
+          "zh": "谈判、协商",
+          "note": "与 avoid 并列共用不定式符号 to"
+        },
+        {
+          "word": "desperate",
+          "pos": "adj.",
+          "zh": "拼命的、孤注一掷的",
+          "note": "绝境下的战斗代价极高，因此敌方倾向避战"
+        },
+        {
+          "word": "altogether",
+          "pos": "adv.",
+          "zh": "完全地、干脆",
+          "note": "置于句末加强 avoid 的语气，意为“干脆彻底避免”"
+        }
+      ],
+      "phrases": [
+        {
+          "en": "zero room to retreat",
+          "zh": "毫无撤退余地",
+          "note": "room 作不可数名词时常表示“空间、余地”，并非“房间”"
+        }
+      ],
+      "grammar": [
+        {
+          "label": "形式宾语 find it + adj. + to do",
+          "tag": "重点复现",
+          "focus": "would often find it wiser to negotiate or avoid a desperate battle altogether",
+          "body": "it 是形式宾语，真正的宾语是后面的并列不定式 to negotiate or avoid...，形容词比较级 wiser 作宾补；would often 表示历史情境下的常见理性反应，不等于每次必不交战。"
+        }
+      ]
+    },
+    "p4s1": {
+      "translation": "现代生活不用上演戏剧性的战役，而是依靠押金、合同和公开宣示来运用完全相同的逻辑。",
+      "readingSteps": [
+        {
+          "en": "Modern life uses the exact same logic without dramatic battles",
+          "zh": "现代生活无需戏剧性战役就用着完全相同的逻辑",
+          "role": "主干"
+        },
+        {
+          "en": "relying instead on deposits, contracts, and public pledges",
+          "zh": "转而依靠押金、合同与公开宣示",
+          "role": "方式状语"
+        }
+      ],
+      "vocab": [
+        {
+          "word": "deposit",
+          "pos": "n.",
+          "zh": "押金、定金",
+          "note": "熟词僻义：金融语境可指“存款”，租房或交易中指履约保证金"
+        },
+        {
+          "word": "pledge",
+          "pos": "n.",
+          "zh": "郑重承诺、誓言",
+          "note": "比普通 promise 更正式，带有公开承担信誉的意味"
+        }
+      ],
+      "phrases": [
+        {
+          "en": "rely on",
+          "zh": "依靠、借助",
+          "note": "中间插入副词 instead，与前文 without dramatic battles 形成替代对照"
+        }
+      ],
+      "grammar": [
+        {
+          "label": "现在分词短语作方式状语",
+          "focus": "relying instead on deposits, contracts, and public pledges",
+          "body": "逗号后的 relying... 为现在分词短语补充说明 Modern life 如何实现同一逻辑，逻辑主语仍是 Modern life；instead 精准呼应前文的 without dramatic battles。"
+        }
+      ]
+    },
+    "p4s2": {
+      "translation": "租客支付不可退还的押金，或者供应商签下高额逾期违约金，都是为了证明半途退出会伤及自己的钱包。",
+      "readingSteps": [
+        {
+          "en": "A renter pays a non-refundable deposit",
+          "zh": "租客支付不可退还的押金",
+          "role": "并列主干"
+        },
+        {
+          "en": "or a supplier signs a heavy late-delivery penalty",
+          "zh": "或者供应商签下高额逾期违约金",
+          "role": "并列主干"
+        },
+        {
+          "en": "to prove",
+          "zh": "以此证明",
+          "role": "目的状语"
+        },
+        {
+          "en": "that walking away will hurt its own wallet",
+          "zh": "半途退出会伤及自己的钱包",
+          "role": "宾语从句"
+        }
+      ],
+      "vocab": [
+        {
+          "word": "non-refundable",
+          "pos": "adj.",
+          "zh": "不可退还的",
+          "note": "前缀 non- + refund（退款）+ -able，商业合同高频词"
+        },
+        {
+          "word": "supplier",
+          "pos": "n.",
+          "zh": "供应商、供货方",
+          "note": "后文物主代词 its 就指代作为商业主体的 supplier"
+        }
+      ],
+      "phrases": [
+        {
+          "en": "walk away",
+          "zh": "抽身离开、半途反悔",
+          "note": "此处比喻单方面毁约退出交易"
+        },
+        {
+          "en": "late-delivery penalty",
+          "zh": "逾期交货违约金",
+          "note": "连字符复合形容词 late-delivery 修饰名词 penalty"
+        }
+      ],
+      "grammar": [
+        {
+          "label": "目的不定式与动名词主语",
+          "focus": "to prove that walking away will hurt its own wallet",
+          "body": "to prove... 统领前文两个由 or 并列的例子，说明签押金与违约金的共同策略目的；that 宾语从句内部由动名词短语 walking away 作主语。"
+        }
+      ]
+    },
+    "p4s3": {
+      "translation": "公开承诺通过类似的机制起作用：一旦你在同伴或客户面前宣布了一项约定，违约就会损害你的声誉。",
+      "readingSteps": [
+        {
+          "en": "Public promises work through a similar mechanism",
+          "zh": "公开承诺通过类似的机制起作用",
+          "role": "主干"
+        },
+        {
+          "en": "once you announce a commitment in front of peers or clients",
+          "zh": "一旦你在同伴或客户面前宣布约定",
+          "role": "条件从句"
+        },
+        {
+          "en": "breaking it damages your reputation",
+          "zh": "违背它就会损害你的声誉",
+          "role": "同位解释"
+        }
+      ],
+      "vocab": [
+        {
+          "word": "mechanism",
+          "pos": "n.",
+          "zh": "机制、运作原理",
+          "note": "学术说明文高频词，指背后促使结果发生的因果结构"
+        },
+        {
+          "word": "peer",
+          "pos": "n.",
+          "zh": "同伴、同行、同龄人",
+          "note": "熟词僻义：作名词不是动词“凝视”，指同一圈子的人"
+        },
+        {
+          "word": "reputation",
+          "pos": "n.",
+          "zh": "声誉、口碑",
+          "note": "社交与商业中的无形资产，用来充当违约抵押品"
+        }
+      ],
+      "phrases": [
+        {
+          "en": "in front of",
+          "zh": "当着……的面、在……面前",
+          "note": "强调“公开见证”是声誉约束生效的前提"
+        }
+      ],
+      "grammar": [
+        {
+          "label": "形近词 through（对比 though / thought）",
+          "tag": "形近词避坑",
+          "focus": "through a similar mechanism",
+          "body": "through（通过、借助，含 r）再次复现，切勿看成 though（虽然）或 thought（想法）；work 此处作不及物动词意为“起作用、生效”。"
+        },
+        {
+          "label": "动名词主语与代词指代",
+          "focus": "breaking it damages your reputation",
+          "body": "冒号后用 once 条件句展开解释；主句中 breaking it 为动名词主语（it 指代前文的 a commitment），故谓语 damages 用第三人称单数。"
+        }
+      ]
+    },
+    "p4s4": {
+      "translation": "尽管有额外的压力，但当反悔伴随着真实代价时，人们往往觉得保持自律反而更容易。",
+      "readingSteps": [
+        {
+          "en": "In spite of the extra pressure",
+          "zh": "尽管存在额外的压力",
+          "role": "让步状语"
+        },
+        {
+          "en": "people often find it easier to stay disciplined",
+          "zh": "人们往往觉得保持自律更容易",
+          "role": "主干"
+        },
+        {
+          "en": "when backing out carries a real cost",
+          "zh": "当反悔退出伴随真实代价时",
+          "role": "时间从句"
+        }
+      ],
+      "vocab": [
+        {
+          "word": "disciplined",
+          "pos": "adj.",
+          "zh": "自律的、守纪律的",
+          "note": "stay disciplined = 保持自律，系表结构"
+        }
+      ],
+      "phrases": [
+        {
+          "en": "In spite of",
+          "zh": "尽管、不管",
+          "note": "介词短语，后面只能接名词、代词或动名词，不能直接接完整句子"
+        },
+        {
+          "en": "back out",
+          "zh": "反悔、临阵退出",
+          "note": "与前文 back down 近义，此处以动名词作从句主语"
+        }
+      ],
+      "grammar": [
+        {
+          "label": "马甲词辨析 In spite of（对比 Even though）",
+          "tag": "重点复现",
+          "focus": "In spite of the extra pressure",
+          "body": "In spite of 后接名词短语 the extra pressure；对比第 3 段的 Even though 接完整从句。选词填空或改写时先看后面有没有谓语动词，就能一眼区分二者。"
+        },
+        {
+          "label": "形式宾语 find it + adj. + to do",
+          "tag": "重点复现",
+          "focus": "find it easier to stay disciplined",
+          "body": "it 是形式宾语，真正的宾语是后面的不定式 to stay disciplined，easier 作宾补；often 保留频率限定，说明这是普遍规律而非人皆如此。"
+        }
+      ]
+    },
+    "p4s5": {
+      "translation": "无论所用工具是现金押金还是公开誓言，秘诀都是把廉价的口头承诺变成有约束力的选择。",
+      "readingSteps": [
+        {
+          "en": "Whether the tool is a cash deposit or a public vow",
+          "zh": "无论工具是现金押金还是公开誓言",
+          "role": "让步从句"
+        },
+        {
+          "en": "the secret is turning a cheap promise into a binding choice",
+          "zh": "秘诀在于把廉价的承诺变成有约束力的选择",
+          "role": "主干"
+        }
+      ],
+      "vocab": [
+        {
+          "word": "vow",
+          "pos": "n.",
+          "zh": "誓言、郑重保证",
+          "note": "与前文 pledge 呼应，避免重复用词"
+        },
+        {
+          "word": "binding",
+          "pos": "adj.",
+          "zh": "有约束力的、必须遵守的",
+          "note": "熟词僻义：来自 bind（捆绑），法律与博弈中特指“具有约束力的”"
+        }
+      ],
+      "phrases": [
+        {
+          "en": "turn ... into ...",
+          "zh": "把……变成……",
+          "note": "概括前后两种机制共同实现的本质转化"
+        }
+      ],
+      "grammar": [
+        {
+          "label": "让步从句 Whether ... or ... 与动名词表语",
+          "focus": "Whether the tool is a cash deposit or a public vow, the secret is turning a cheap promise into a binding choice",
+          "body": "Whether ... or ... 引导让步状语从句，表示“无论是甲还是乙（都不影响结论）”；主句系动词 is 后的 turning... 不是进行时，而是动名词短语作表语，解释 the secret 是什么。"
+        }
+      ]
+    },
+    "p5s1": {
+      "translation": "相比之下，家长和管理者如果定下自己并不愿执行的严格规定，就常常会掉进陷阱。",
+      "readingSteps": [
+        {
+          "en": "By contrast",
+          "zh": "相比之下",
+          "role": "对比状语"
+        },
+        {
+          "en": "parents and managers often fall into a trap",
+          "zh": "家长和管理者常常掉进陷阱",
+          "role": "主干"
+        },
+        {
+          "en": "when they issue strict rules",
+          "zh": "当他们颁布严格规定时",
+          "role": "时间从句"
+        },
+        {
+          "en": "they are unwilling to enforce",
+          "zh": "他们自己又不愿去执行的",
+          "role": "定语从句"
+        }
+      ],
+      "vocab": [
+        {
+          "word": "issue",
+          "pos": "v.",
+          "zh": "颁布、发布",
+          "note": "熟词僻义：作动词指正式宣布规定或指令，而非名词“问题”"
+        },
+        {
+          "word": "enforce",
+          "pos": "v.",
+          "zh": "执行、强制落实",
+          "note": "前缀 en-（使）+ force（力量），指真正落到实处"
+        }
+      ],
+      "phrases": [
+        {
+          "en": "By contrast",
+          "zh": "相比之下",
+          "note": "段落逻辑转折信号，从正向案例切入反面陷阱"
+        },
+        {
+          "en": "fall into a trap",
+          "zh": "掉进陷阱、步入误区",
+          "note": "高频比喻搭配"
+        }
+      ],
+      "grammar": [
+        {
+          "label": "省略关系代词的定语从句",
+          "tag": "省略陷阱",
+          "focus": "strict rules they are unwilling to enforce",
+          "body": "strict rules 与 they are unwilling to enforce 之间省略了宾语关系代词 that/which（enforce 的逻辑宾语就是 strict rules）。阅读遇到“名词 + 主谓”直接相连时，要立刻识别这是后置定语从句。"
+        }
+      ]
+    },
+    "p5s2": {
+      "translation": "假设一位团队负责人宣布迟交的报告一律零分，却为了避免尴尬争执每周五都悄悄收下。",
+      "readingSteps": [
+        {
+          "en": "Suppose a team leader announces",
+          "zh": "假设一位团队负责人宣布",
+          "role": "假设主干"
+        },
+        {
+          "en": "that late reports will receive zero credit",
+          "zh": "迟交报告一律得零分",
+          "role": "宾语从句"
+        },
+        {
+          "en": "yet quietly accepts them every Friday",
+          "zh": "却每周五都悄悄收下它们",
+          "role": "转折谓语"
+        },
+        {
+          "en": "to avoid an awkward argument",
+          "zh": "为了避免尴尬的争执",
+          "role": "目的状语"
+        }
+      ],
+      "vocab": [
+        {
+          "word": "credit",
+          "pos": "n.",
+          "zh": "得分、成绩认可",
+          "note": "熟词僻义：此处不是“信用/信用卡”，在职场或学业中指考核计分"
+        },
+        {
+          "word": "awkward",
+          "pos": "adj.",
+          "zh": "尴尬的、难堪的",
+          "note": "解释负责人为何宁可妥协也不愿当场执行规定"
+        }
+      ],
+      "phrases": [
+        {
+          "en": "zero credit",
+          "zh": "零分、不予计分",
+          "note": "口头宣布的严厉惩罚"
+        }
+      ],
+      "grammar": [
+        {
+          "label": "假设引导词 Suppose 与跨从句并列谓语",
+          "focus": "announces that late reports will receive zero credit, yet quietly accepts them every Friday",
+          "body": "Suppose 引出举例假设；注意 yet 后的 accepts 并非并列在 that 从句里，而是与前面的 announces 并列，共享主语 a team leader；代词 them 指代前文的 late reports。"
+        }
+      ]
+    },
+    "p5s3": {
+      "translation": "负责人每破例一次，员工就会通过亲身经历学到：这个威胁只是空话。",
+      "readingSteps": [
+        {
+          "en": "Each time the leader bends the rule",
+          "zh": "负责人每变通一次规定",
+          "role": "时间从句"
+        },
+        {
+          "en": "employees learn through direct experience",
+          "zh": "员工就会通过亲身经历学到",
+          "role": "主干"
+        },
+        {
+          "en": "that the threat is hollow",
+          "zh": "这个威胁是空洞的",
+          "role": "宾语从句"
+        }
+      ],
+      "vocab": [
+        {
+          "word": "bend",
+          "pos": "v.",
+          "zh": "变通、放宽",
+          "note": "熟词僻义：原意“弯曲”，搭配 rule 指为了省事私下破例"
+        },
+        {
+          "word": "hollow",
+          "pos": "adj.",
+          "zh": "空洞的、虚张声势的",
+          "note": "与前文 empty words 呼应，形容不会兑现的空头威胁"
+        }
+      ],
+      "phrases": [
+        {
+          "en": "bend the rule",
+          "zh": "变通规则、私下破例",
+          "note": "固定表达，指没有严格按规矩办"
+        },
+        {
+          "en": "Each time",
+          "zh": "每当……时",
+          "note": "名词短语直接作连词引导时间从句，相当于 Whenever"
+        }
+      ],
+      "grammar": [
+        {
+          "label": "形近词 through（对比 though / thought）",
+          "tag": "形近词避坑",
+          "focus": "through direct experience",
+          "body": "through（通过、凭借）修饰 learn 的方式，切勿与 though / thought 混淆；后接的 that the threat is hollow 是 learn 的宾语从句，不要被中间的介词短语打断主谓宾联系。"
+        }
+      ]
+    },
+    "p5s4": {
+      "translation": "除非负责人建立自动执行的规则或取消事后心软的机会，否则未来的警告可能会失去一切权威。",
+      "readingSteps": [
+        {
+          "en": "Unless the leader builds an automatic rule or removes the chance to soften later",
+          "zh": "除非负责人建立自动规则或消除事后心软的机会",
+          "role": "条件从句"
+        },
+        {
+          "en": "future warnings may lose all authority",
+          "zh": "未来的警告可能会失去全部权威",
+          "role": "主干"
+        }
+      ],
+      "vocab": [
+        {
+          "word": "automatic",
+          "pos": "adj.",
+          "zh": "自动执行的、无需临场酌情的",
+          "note": "例如系统超时自动关闭提交，剥离人为放水空间"
+        },
+        {
+          "word": "authority",
+          "pos": "n.",
+          "zh": "权威、威信",
+          "note": "此处指规则与警告的公信力，而非“官方机构”"
+        }
+      ],
+      "phrases": [
+        {
+          "en": "lose all authority",
+          "zh": "失去全部威信",
+          "note": "反面说明反复破例的长期代价"
+        }
+      ],
+      "grammar": [
+        {
+          "label": "否定条件连词 Unless 与情态词 may",
+          "tag": "限定词避坑",
+          "focus": "Unless the leader builds an automatic rule or removes the chance to soften later, future warnings may lose all authority",
+          "body": "Unless 相当于 if ... not，内部由 or 连接两个并列谓语 builds ... or removes ...，其中 to soften later 作 chance 的后置定语；主句情态动词 may 保留谨慎推断语气，说明大概率后果。"
+        }
+      ]
+    },
+    "p6s1": {
+      "translation": "不过，把自己锁进僵硬的承诺也带着一个严肃的副作用，谨慎的策略思考者承受不起忽视它的代价。",
+      "readingSteps": [
+        {
+          "en": "Still",
+          "zh": "不过",
+          "role": "转折状语"
+        },
+        {
+          "en": "locking yourself into a rigid commitment",
+          "zh": "把自己锁进僵硬的承诺",
+          "role": "动名词主语"
+        },
+        {
+          "en": "carries a serious side effect",
+          "zh": "带着一个严肃的副作用",
+          "role": "主干谓语"
+        },
+        {
+          "en": "that careful strategic thinkers cannot afford to ignore",
+          "zh": "谨慎的策略思考者承受不起忽视它的代价",
+          "role": "定语从句"
+        }
+      ],
+      "vocab": [
+        {
+          "word": "rigid",
+          "pos": "adj.",
+          "zh": "僵硬的、死板不变通的",
+          "note": "在策略语境常带负面提示：过于死板会丧失应变能力"
+        },
+        {
+          "word": "carry",
+          "pos": "v.",
+          "zh": "伴随、带来",
+          "note": "熟词僻义：不是“搬运”，搭配风险或后果指“附带有……”"
+        }
+      ],
+      "phrases": [
+        {
+          "en": "side effect",
+          "zh": "副作用、连带不良后果",
+          "note": "源自医学，常引申指某项策略带来的负面代价"
+        },
+        {
+          "en": "cannot afford to",
+          "zh": "承受不起……的代价、绝不能",
+          "note": "熟词僻义：此处不是“买不起钱”，而是承担不起忽视的后果"
+        }
+      ],
+      "grammar": [
+        {
+          "label": "句首转折副词 Still 与限制性定语从句",
+          "focus": "Still, locking yourself into a rigid commitment carries a serious side effect that careful strategic thinkers cannot afford to ignore",
+          "body": "Still 位于句首加逗号表转折（“不过、话虽如此”），不是“仍然”；动名词短语 locking yourself... 作主语配单数谓语 carries；that 引导定语从句修饰 a serious side effect，并在从句中作 ignore 的宾语。"
+        }
+      ]
+    },
+    "p6s2": {
+      "translation": "因为烧断桥梁会堵死你的出口，一旦出现新情况或者你误判了对方，死板的承诺就可能会把你困住。",
+      "readingSteps": [
+        {
+          "en": "Because burning a bridge removes your exit",
+          "zh": "因为烧断桥梁会堵死你的出口",
+          "role": "原因从句"
+        },
+        {
+          "en": "a rigid promise can trap you",
+          "zh": "死板的承诺就可能困住你",
+          "role": "主干"
+        },
+        {
+          "en": "if new facts emerge or if you misjudge the other player",
+          "zh": "如果新情况出现或你误判了另一方",
+          "role": "并列条件从句"
+        }
+      ],
+      "vocab": [
+        {
+          "word": "trap",
+          "pos": "v.",
+          "zh": "困住、使陷入被动",
+          "note": "此处作动词，与前文 fall into a trap 中的名词用法呼应"
+        },
+        {
+          "word": "emerge",
+          "pos": "v.",
+          "zh": "浮现、新出现",
+          "note": "不及物动词，常搭配 facts / evidence / problems"
+        },
+        {
+          "word": "misjudge",
+          "pos": "v.",
+          "zh": "误判、看错",
+          "note": "前缀 mis-（错误地）+ judge（判断）"
+        }
+      ],
+      "phrases": [
+        {
+          "en": "burn a bridge",
+          "zh": "自断退路、破釜沉舟",
+          "note": "呼应第 3 段的军事典故，点出其反噬风险"
+        }
+      ],
+      "grammar": [
+        {
+          "label": "前因后条件结构与情态词 can",
+          "tag": "限定词避坑",
+          "focus": "a rigid promise can trap you if new facts emerge or if you misjudge the other player",
+          "body": "全句呈“原因 + 主干 + 并列条件”结构：can 表示理论上的潜在风险（“可能困住你”而非必然失败）；两个由 or 并列的 if 从句精准列出反噬触发的两种情境。"
+        }
+      ]
+    },
+    "p6s3": {
+      "translation": "在捆住自己双手之前，你必须权衡可信度的提升是否大过失去回旋余地的代价。",
+      "readingSteps": [
+        {
+          "en": "Before you tie your hands",
+          "zh": "在你捆住自己双手之前",
+          "role": "时间从句"
+        },
+        {
+          "en": "you must weigh",
+          "zh": "你必须权衡",
+          "role": "主干"
+        },
+        {
+          "en": "whether the gain in credibility outweighs the loss of room to maneuver",
+          "zh": "可信度的收益是否大过回旋余地的损失",
+          "role": "宾语从句"
+        }
+      ],
+      "vocab": [
+        {
+          "word": "weigh",
+          "pos": "v.",
+          "zh": "权衡、斟酌",
+          "note": "熟词僻义：不是“称体重”，在决策语境指比较两方利弊"
+        },
+        {
+          "word": "outweigh",
+          "pos": "v.",
+          "zh": "大过、在分量上超过",
+          "note": "out-（胜过）+ weigh，学术论证“利大于弊”核心动词"
+        },
+        {
+          "word": "maneuver",
+          "pos": "v.",
+          "zh": "灵活调整、周旋",
+          "note": "英式常拼作 manoeuvre，此处作不定式修饰 room"
+        }
+      ],
+      "phrases": [
+        {
+          "en": "tie your hands",
+          "zh": "束缚自己手脚、自我设限",
+          "note": "策略博弈中常用来比喻主动放弃未来选择权"
+        },
+        {
+          "en": "room to maneuver",
+          "zh": "回旋余地、操作空间",
+          "note": "固定表达，room 仍指“余地”"
+        }
+      ],
+      "grammar": [
+        {
+          "label": "必要情态词 must、whether 宾语从句与 A of B 倒译",
+          "tag": "限定词避坑",
+          "focus": "you must weigh whether the gain in credibility outweighs the loss of room to maneuver",
+          "body": "must 强调自我约束前不可或缺的权衡步骤；whether 引导宾语从句作 weigh 的宾语；the loss of room to maneuver 为典型 A of B 结构，顺读后需倒译为“回旋余地的损失”。"
+        }
+      ]
+    },
+    "p6s4": {
+      "translation": "明智的策略家既知道何时该把身后的门锁死，也知道何时该留一把备用钥匙。",
+      "readingSteps": [
+        {
+          "en": "Wise strategists know",
+          "zh": "明智的策略家懂得",
+          "role": "主干"
+        },
+        {
+          "en": "both when to lock the door behind them",
+          "zh": "既知道何时把身后的门锁死",
+          "role": "并列宾语"
+        },
+        {
+          "en": "and when to keep a spare key",
+          "zh": "也知道何时留一把备用钥匙",
+          "role": "并列宾语"
+        }
+      ],
+      "vocab": [
+        {
+          "word": "strategist",
+          "pos": "n.",
+          "zh": "策略家、谋略者",
+          "note": "名词后缀 -ist 表“擅长某领域的人”"
+        },
+        {
+          "word": "spare",
+          "pos": "adj.",
+          "zh": "备用的、预留的",
+          "note": "a spare key 比喻在必要时保留灵活退路"
+        }
+      ],
+      "phrases": [
+        {
+          "en": "lock the door behind",
+          "zh": "把身后的门锁死、断绝退路",
+          "note": "形象收束“建立可信承诺”的自我锁定"
+        },
+        {
+          "en": "spare key",
+          "zh": "备用钥匙、后手",
+          "note": "形象呼应“保留回旋余地”"
+        }
+      ],
+      "grammar": [
+        {
+          "label": "both ... and ... 连接并列“疑问词 + 不定式”",
+          "focus": "both when to lock the door behind them and when to keep a spare key",
+          "body": "both ... and ... 将两个“疑问词 + 不定式”结构（when to lock... 和 when to keep...）并列起来作 know 的复合宾语，用对称隐喻凝练总结“承诺可信度”与“灵活性”的平衡。"
+        }
+      ]
+    }
+  },
+  "queued": true,
+  "answers": {},
+  "notes": [],
+  "addedAt": "2026-12-09T19:04:20.676088+08:00"
+}

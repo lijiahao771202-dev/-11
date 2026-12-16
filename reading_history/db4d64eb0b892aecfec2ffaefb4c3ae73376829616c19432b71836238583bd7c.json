@@ -1,0 +1,822 @@
+{
+  "id": "cet4-real-202306-set2-supermarkets",
+  "title": "2023年6月四级真题 · 超市的起源与购物布局",
+  "level": "四级 · 仔细阅读",
+  "subtitle": "第2套 · Section C · Passage One · 第46—50题",
+  "exam": {
+    "type": "CET-4",
+    "year": 2023,
+    "month": 6,
+    "set": 2,
+    "passage": 1
+  },
+  "source": {
+    "kind": "past-paper",
+    "path": "四级真题/2023年6月CET4/2023年6月大学英语四级考试真题 卷2 .pdf",
+    "answerPath": "四级真题/2023年6月CET4/2023年6月大学英语四级考试答案及解析 卷2 .pdf",
+    "materialLabel": "本地四级真题原卷与配套参考答案 · 2023年6月第2套",
+    "page": "原卷 PDF 第6—7页，第46—50题；配套答案 PDF 第11—12页",
+    "teachingNote": "英文原文、原题和选项按本地原卷核对；中文译文、语法、提示及解题讲解由 AI 补充。答案为本地配套资料参考答案。"
+  },
+  "paragraphs": [
+    {
+      "label": "P1",
+      "sentences": [
+        {
+          "sid": "p1s1",
+          "html": "Supermarkets have long been suffering as one of the thinnest-margined businesses in existence and one of the least-looked-forward-to places to work or visit."
+        },
+        {
+          "sid": "p1s2",
+          "html": "For more than a decade, they have been under attack from e-commerce giants, blamed for making Americans fat, and accused of contributing to climate change."
+        }
+      ]
+    },
+    {
+      "label": "P2",
+      "sentences": [
+        {
+          "sid": "p2s1",
+          "html": "Supermarkets can technically be defined as giants housing 15,000 to 60,000 different products."
+        },
+        {
+          "sid": "p2s2",
+          "html": "The revolutionary idea of a self-service grocery, where people could hunt and gather food from aisles rather than asking a clerk to fetch items from behind a counter, first came about in America."
+        },
+        {
+          "sid": "p2s3",
+          "html": "There is some debate about which was the very first, but over the years a consensus has built around King Kullen Supermarket, founded in New York in 1930."
+        }
+      ]
+    },
+    {
+      "label": "P3",
+      "sentences": [
+        {
+          "sid": "p3s1",
+          "html": "For some 300 years, Americans had fed themselves from small stores and public markets."
+        },
+        {
+          "sid": "p3s2",
+          "html": "Shopping for food involved mud, noisy chickens, clouds of flies, nasty smells, bargaining, and getting short-changed."
+        },
+        {
+          "sid": "p3s3",
+          "html": "The supermarket imitated the Fordist factory, with its emphasis on efficiency and standardization, and reimagined it as a place to buy food."
+        },
+        {
+          "sid": "p3s4",
+          "html": "Supermarkets may not feel cutting-edge now, but they were a revolution in distribution at the time."
+        },
+        {
+          "sid": "p3s5",
+          "html": "They were such strange marvels that, on her first official state visit to the United States in 1957, Queen Elizabeth II insisted on an impromptu (即兴的)tour of a suburban-Maryland Giant Food."
+        }
+      ]
+    },
+    {
+      "label": "P4",
+      "sentences": [
+        {
+          "sid": "p4s1",
+          "html": "The typical supermarket layout has barely changed over the past 90 years."
+        },
+        {
+          "sid": "p4s2",
+          "html": "Most stores open with flowers, fruit and vegetables at the front as a breath of freshness to arouse our appetite."
+        },
+        {
+          "sid": "p4s3",
+          "html": "Meanwhile, they keep the milk, eggs, and other daily basics all the way back so you'll travel through as much of the store as possible, and be tempted along the way."
+        }
+      ]
+    },
+    {
+      "label": "P5",
+      "sentences": [
+        {
+          "sid": "p5s1",
+          "html": "In the early days, as the supermarket multiplied, so did our suspicion of it."
+        },
+        {
+          "sid": "p5s2",
+          "html": "We have long feared that this \"revolution in distribution\" uses corporate black magic on our appetite."
+        },
+        {
+          "sid": "p5s3",
+          "html": "The book The Hidden Persuaders, published in 1957, warned that supermarkets were putting women in a \"hypnoidal trance (催眠恍惚状态),\" causing them to wander aisles bumping into boxes and \"picking things off shelves at random.\""
+        }
+      ]
+    }
+  ],
+  "questions": [
+    {
+      "number": 46,
+      "prompt": "What problem have supermarkets been facing?",
+      "options": [
+        "A) They are actually on the way to bankruptcy.",
+        "B) They have been losing customers and profits.",
+        "C) They are forced to use e-commerce strategies.",
+        "D) They have difficulty adapting to climate change."
+      ],
+      "promptZh": "超市一直面临什么问题？",
+      "optionsZh": [
+        "它们实际上正走向破产。",
+        "它们一直在流失顾客和利润。",
+        "它们被迫采用电商策略。",
+        "它们难以适应气候变化。"
+      ],
+      "answerIndex": 1,
+      "evidenceSid": "p1s1",
+      "pill": "概括细节",
+      "cat": "四级真题阅读 · 超市的起源与购物布局 · 概括细节",
+      "hints": [
+        {
+          "title": "先定位",
+          "body": "先看首段对超市经营处境的概括。"
+        },
+        {
+          "title": "再比较",
+          "body": "区分经营压力、已经破产和受到环境批评，别扩大原文程度。"
+        }
+      ],
+      "explain": "选 B。首段的 thinnest-margined businesses 指利润微薄，under attack from e-commerce giants 指受到电商冲击；B 最能概括其经营困境。A 的走向破产、C 的被迫采用电商策略均未提及；D 把被指责加剧气候变化改成难以适应气候变化。"
+    },
+    {
+      "number": 47,
+      "prompt": "What does the passage say about the idea of a self-service grocery?",
+      "options": [
+        "A) It was put forward by King Kullen.",
+        "B) It originated in the United States.",
+        "C) It has been under constant debate.",
+        "D) It proves revolutionary even today."
+      ],
+      "promptZh": "文章对自助杂货店这一构想作了什么说明？",
+      "optionsZh": [
+        "它是金库仑提出的。",
+        "它起源于美国。",
+        "它一直处于持续的争论中。",
+        "即使在今天它也具有革命性。"
+      ],
+      "answerIndex": 1,
+      "evidenceSid": "p2s2",
+      "pill": "起源细节",
+      "cat": "四级真题阅读 · 超市的起源与购物布局 · 起源细节",
+      "hints": [
+        {
+          "title": "先定位",
+          "body": "定位第二段 self-service grocery 所在句。"
+        },
+        {
+          "title": "再比较",
+          "body": "区分构想的发源地与究竟哪家超市最早这两件事。"
+        }
+      ],
+      "explain": "选 B。first came about in America 与 originated in the United States 同义。King Kullen 是人们认定的早期超市，不等于某个叫 King Kullen 的人提出构想；争论针对哪家最早，非构想本身。D 忽略文章对当时和如今的对比。"
+    },
+    {
+      "number": 48,
+      "prompt": "What did supermarkets do by adopting the Fordist factory approach?",
+      "options": [
+        "A) They modernized traditional groceries in many ways.",
+        "B) They introduced cutting-edge layout of their stores.",
+        "C) They improved the quality of the food they sold.",
+        "D) They revolutionized the distribution of goods."
+      ],
+      "promptZh": "超市采用福特式工厂模式后做到了什么？",
+      "optionsZh": [
+        "它们从多方面使传统杂货店现代化。",
+        "它们引入了前沿的商店布局。",
+        "它们改善了所售食物的质量。",
+        "它们使商品流通发生了革命性变化。"
+      ],
+      "answerIndex": 3,
+      "evidenceSid": "p3s4",
+      "pill": "同义改写",
+      "cat": "四级真题阅读 · 超市的起源与购物布局 · 同义改写",
+      "hints": [
+        {
+          "title": "先定位",
+          "body": "看第三段 imitated the Fordist factory 后的总结。"
+        },
+        {
+          "title": "再比较",
+          "body": "把作者的评价与有关布局、食品质量的推测区分开。"
+        }
+      ],
+      "explain": "选 D。a revolution in distribution 对应 revolutionized the distribution of goods。作者强调效率与标准化带来的流通革命；A 泛化为传统杂货店多方面现代化，B、C 都不是原文结论。"
+    },
+    {
+      "number": 49,
+      "prompt": "What is the typical supermarket layout intended to do?",
+      "options": [
+        "A) Arouse customers' appetite to buy flowers, fruit and vegetables.",
+        "B) Provide customers easy access to items they want to buy.",
+        "C) Induce customers to make more unplanned purchases.",
+        "D) Enable customers to have a more enjoyable shopping experience."
+      ],
+      "promptZh": "典型的超市布局意在达到什么目的？",
+      "optionsZh": [
+        "唤起顾客购买鲜花、水果和蔬菜的欲望。",
+        "让顾客方便地拿到想买的商品。",
+        "诱导顾客增加计划外购买。",
+        "让顾客获得更愉快的购物体验。"
+      ],
+      "answerIndex": 2,
+      "evidenceSid": "p4s3",
+      "pill": "目的推断",
+      "cat": "四级真题阅读 · 超市的起源与购物布局 · 目的推断",
+      "hints": [
+        {
+          "title": "先定位",
+          "body": "看第四段为什么把牛奶和鸡蛋放在最里面。"
+        },
+        {
+          "title": "再比较",
+          "body": "留意 so 引出的结果，以及沿途经过其他商品会产生什么影响。"
+        }
+      ],
+      "explain": "选 C。必需品放在深处，让顾客尽量经过更多货架并 be tempted，即产生更多计划外购买。入口的果蔬只是布局的一部分，A 过窄；B 与故意让顾客多走路不符；D 没有对应证据。"
+    },
+    {
+      "number": 50,
+      "prompt": "What have people long feared about supermarkets?",
+      "options": [
+        "A) They use tricky strategies to promote their business.",
+        "B) They are going to replace the local groceries entirely.",
+        "C) They apply corporate black magic to the goods on display.",
+        "D) They take advantage of the weaknesses of women shoppers."
+      ],
+      "promptZh": "人们长期以来对超市有什么担忧？",
+      "optionsZh": [
+        "它们用巧妙的操纵策略促进生意。",
+        "它们会完全取代当地杂货店。",
+        "它们对陈列的商品施展企业黑魔法。",
+        "它们利用女性顾客的弱点。"
+      ],
+      "answerIndex": 0,
+      "evidenceSid": "p5s2",
+      "pill": "比喻理解",
+      "cat": "四级真题阅读 · 超市的起源与购物布局 · 比喻理解",
+      "hints": [
+        {
+          "title": "先定位",
+          "body": "定位末段 have long feared 后面的内容。"
+        },
+        {
+          "title": "再比较",
+          "body": "black magic 在这里是比喻；注意它作用于食欲，而非商品本身。"
+        }
+      ],
+      "explain": "选 A。corporate black magic on our appetite 比喻商家用不易察觉的策略操纵购买欲。B 的完全取代未提及；C 把作用对象由食欲换成商品；女性的例子说明这种操纵，但原文未明确说利用女性的弱点，D 增添了依据。"
+    }
+  ],
+  "sentenceAnalysis": {
+    "p1s1": {
+      "translation": "长期以来，超市经营艰难：它既是现存利润率最低的行业之一，也是人们最不期待去工作或光顾的场所之一。",
+      "readingSteps": [
+        {
+          "en": "Supermarkets have long been suffering",
+          "zh": "超市长期以来一直经营艰难"
+        },
+        {
+          "en": "as one of the thinnest-margined businesses in existence",
+          "zh": "作为现存利润率最低的行业之一"
+        },
+        {
+          "en": "and one of the least-looked-forward-to places to work or visit",
+          "zh": "也是最不受期待的工作或购物场所之一"
+        }
+      ],
+      "grammar": [
+        {
+          "focus": "Supermarkets have long been suffering",
+          "label": "have been doing：持续到现在",
+          "body": "主干是 Supermarkets have been suffering。long 表示长期；现在完成进行时强调困境持续至今。"
+        },
+        {
+          "focus": "as one of the thinnest-margined businesses in existence",
+          "label": "thin margin：利润微薄",
+          "body": "margin 在商业语境是利润率。thinnest-margined 是复合形容词；one of 后用复数 businesses。in existence 表示现存的。"
+        },
+        {
+          "focus": "and one of the least-looked-forward-to places to work or visit",
+          "label": "look forward to：期待",
+          "body": "least-looked-forward-to 整体修饰 places，表示最不让人期待的。末尾 to work or visit 修饰 places：去这些地方工作或光顾。"
+        }
+      ]
+    },
+    "p1s2": {
+      "translation": "十多年来，超市受到电商巨头的冲击，还被指责使美国人变胖、加剧气候变化。",
+      "readingSteps": [
+        {
+          "en": "For more than a decade",
+          "zh": "十多年来"
+        },
+        {
+          "en": "they have been under attack from e-commerce giants",
+          "zh": "它们一直受到电商巨头的冲击"
+        },
+        {
+          "en": "blamed for making Americans fat",
+          "zh": "被指责使美国人变胖"
+        },
+        {
+          "en": "and accused of contributing to climate change",
+          "zh": "并被指责加剧气候变化"
+        }
+      ],
+      "grammar": [
+        {
+          "focus": "For more than a decade",
+          "label": "decade：十年",
+          "body": "for + 一段时间说明持续时长，与后面的现在完成时 have been 呼应。"
+        },
+        {
+          "focus": "they have been under attack from e-commerce giants",
+          "label": "under attack from：受到……冲击",
+          "body": "they 指超市；giants 比喻大型企业，不是巨人。under attack 是介词短语作表语。"
+        },
+        {
+          "focus": "blamed for making Americans fat",
+          "label": "blame ... for + 动名词",
+          "body": "blamed 和后面的 accused 并列补充超市受到的指责。make + 人 + 形容词表示“使某人变得……”。"
+        },
+        {
+          "focus": "and accused of contributing to climate change",
+          "label": "accuse ... of / contribute to",
+          "body": "accuse A of B 是指责 A 做了 B；of 后用 contributing。contribute to 在此是促成、加剧，to 是介词。"
+        }
+      ]
+    },
+    "p2s1": {
+      "translation": "严格说来，超市可以定义为容纳一万五千至六万种不同商品的大型商店。",
+      "readingSteps": [
+        {
+          "en": "Supermarkets can technically be defined as giants",
+          "zh": "严格说来，超市可被定义为大型商店"
+        },
+        {
+          "en": "housing 15,000 to 60,000 different products",
+          "zh": "容纳一万五千至六万种不同商品的"
+        }
+      ],
+      "grammar": [
+        {
+          "focus": "Supermarkets can technically be defined as giants",
+          "label": "be defined as：被定义为",
+          "body": "can 后接 be defined，构成情态动词的被动语态。technically 在这里是严格按定义来说。"
+        },
+        {
+          "focus": "housing 15,000 to 60,000 different products",
+          "label": "housing：容纳",
+          "body": "house 在这里是动词，读音也不同于名词 house。现在分词 housing 后置修饰 giants，相当于 that house ...。"
+        }
+      ]
+    },
+    "p2s2": {
+      "translation": "自助杂货店这一革命性构想最早出现于美国：人们自己从货架通道挑选食物，不必请店员从柜台后取货。",
+      "readingSteps": [
+        {
+          "en": "The revolutionary idea of a self-service grocery",
+          "zh": "自助杂货店这一革命性构想"
+        },
+        {
+          "en": "where people could hunt and gather food from aisles",
+          "zh": "在那里，人们可以从货架通道自行挑选食物"
+        },
+        {
+          "en": "rather than asking a clerk to fetch items from behind a counter",
+          "zh": "而不是请店员从柜台后取商品"
+        },
+        {
+          "en": "first came about in America",
+          "zh": "最早在美国出现"
+        }
+      ],
+      "grammar": [
+        {
+          "focus": "The revolutionary idea of a self-service grocery",
+          "label": "先找主语中心词 idea",
+          "body": "整句主干是 The ... idea first came about in America。of a self-service grocery 说明是什么构想；中间 where 从句暂时跨过去。"
+        },
+        {
+          "focus": "where people could hunt and gather food from aisles",
+          "label": "where 定语从句",
+          "body": "where 修饰 self-service grocery。hunt and gather 本指狩猎采集，这里借喻自己寻找和拿取商品。aisle 是货架之间的通道。"
+        },
+        {
+          "focus": "rather than asking a clerk to fetch items from behind a counter",
+          "label": "rather than：而不是",
+          "body": "ask somebody to do something 是请某人做某事；fetch 是去取来。这里对照自助挑选和店员取货两种方式。"
+        },
+        {
+          "focus": "first came about in America",
+          "label": "come about：产生、出现",
+          "body": "这里的 came about 是句子主干谓语；about 不表示“关于”。"
+        }
+      ]
+    },
+    "p2s3": {
+      "translation": "关于哪家是第一家超市仍有争论，但多年来人们逐渐形成共识，认为是 1930 年在纽约创办的金库仑超市。",
+      "readingSteps": [
+        {
+          "en": "There is some debate about which was the very first",
+          "zh": "关于究竟哪家最早仍有争论"
+        },
+        {
+          "en": "but over the years a consensus has built around King Kullen Supermarket",
+          "zh": "但多年来共识逐渐集中到金库仑超市"
+        },
+        {
+          "en": "founded in New York in 1930",
+          "zh": "1930 年在纽约创办的"
+        }
+      ],
+      "grammar": [
+        {
+          "focus": "There is some debate about which was the very first",
+          "label": "which 从句作介词宾语",
+          "body": "about 后接 which was the very first，意思是“哪一家才是最早的”。very 在这里加强 first，意为正是、确实。"
+        },
+        {
+          "focus": "but over the years a consensus has built around King Kullen Supermarket",
+          "label": "consensus：共识",
+          "body": "has built 表示共识已经逐渐形成；around 在这里是围绕某个对象，不是地理位置。"
+        },
+        {
+          "focus": "founded in New York in 1930",
+          "label": "过去分词后置修饰",
+          "body": "founded 修饰 King Kullen Supermarket，相当于 which was founded；不是这句话的第二个谓语。"
+        }
+      ]
+    },
+    "p3s1": {
+      "translation": "此前约三百年间，美国人一直从小商店和公共市场购买食物。",
+      "readingSteps": [
+        {
+          "en": "For some 300 years",
+          "zh": "在约三百年间"
+        },
+        {
+          "en": "Americans had fed themselves from small stores and public markets",
+          "zh": "美国人从小商店和公共市场获取食物"
+        }
+      ],
+      "grammar": [
+        {
+          "focus": "For some 300 years",
+          "label": "some + 数字：大约",
+          "body": "some 在数字前表示约莫，不是“一些三百年”。"
+        },
+        {
+          "focus": "Americans had fed themselves from small stores and public markets",
+          "label": "feed oneself：养活自己、获取食物",
+          "body": "had fed 是过去完成时，表示超市兴起之前的长期情况；fed 是 feed 的过去分词。from 说明食物来源。"
+        }
+      ]
+    },
+    "p3s2": {
+      "translation": "购买食物意味着要面对泥泞、吵闹的鸡群、成群的苍蝇、难闻的气味、讨价还价，甚至被少找零钱。",
+      "readingSteps": [
+        {
+          "en": "Shopping for food",
+          "zh": "买食物这件事"
+        },
+        {
+          "en": "involved mud, noisy chickens, clouds of flies, nasty smells, bargaining",
+          "zh": "要面对泥泞、吵闹的鸡群、成群苍蝇、臭味和讨价还价"
+        },
+        {
+          "en": "and getting short-changed",
+          "zh": "以及被少找零钱"
+        }
+      ],
+      "grammar": [
+        {
+          "focus": "Shopping for food",
+          "label": "动名词短语作主语",
+          "body": "Shopping for food 整体是主语，谓语是 involved；不要把 shopping 当作进行时，前面没有 be。"
+        },
+        {
+          "focus": "involved mud, noisy chickens, clouds of flies, nasty smells, bargaining",
+          "label": "involve：涉及、伴随着",
+          "body": "后面并列列出购物时的各种麻烦。clouds of flies 形容苍蝇密集成群；bargaining 是讨价还价。"
+        },
+        {
+          "focus": "and getting short-changed",
+          "label": "get + 过去分词",
+          "body": "short-change 是少找零钱、使人吃亏。getting short-changed 是遭遇这种行为，不是把零钱换短。"
+        }
+      ]
+    },
+    "p3s3": {
+      "translation": "超市模仿了重视效率和标准化的福特式工厂，并把这种工厂模式重新构想为购买食物的场所。",
+      "readingSteps": [
+        {
+          "en": "The supermarket imitated the Fordist factory",
+          "zh": "超市模仿福特式工厂"
+        },
+        {
+          "en": "with its emphasis on efficiency and standardization",
+          "zh": "这种模式强调效率和标准化"
+        },
+        {
+          "en": "and reimagined it as a place to buy food",
+          "zh": "并将其重新构想成买食物的场所"
+        }
+      ],
+      "grammar": [
+        {
+          "focus": "The supermarket imitated the Fordist factory",
+          "label": "imitated 与 reimagined 并列",
+          "body": "主语 The supermarket 后接两个并列谓语：模仿工厂，再重新构想它。Fordist 指福特式大规模标准化生产。"
+        },
+        {
+          "focus": "with its emphasis on efficiency and standardization",
+          "label": "emphasis on：对……的重视",
+          "body": "with 短语插入补充工厂的特点；its 指前面的工厂模式。不要把这段当作第二个完整分句。"
+        },
+        {
+          "focus": "and reimagined it as a place to buy food",
+          "label": "reimagine A as B",
+          "body": "it 指福特式工厂这一模式。as 是作为；to buy food 修饰 place，说明场所的用途。"
+        }
+      ]
+    },
+    "p3s4": {
+      "translation": "如今超市或许已算不上前沿，但在当时它们是商品流通领域的一场革命。",
+      "readingSteps": [
+        {
+          "en": "Supermarkets may not feel cutting-edge now",
+          "zh": "如今超市可能不再让人觉得前沿"
+        },
+        {
+          "en": "but they were a revolution in distribution at the time",
+          "zh": "但当时它们是一场商品流通革命"
+        }
+      ],
+      "grammar": [
+        {
+          "focus": "Supermarkets may not feel cutting-edge now",
+          "label": "may not：可能不",
+          "body": "cutting-edge 是先进的、前沿的，不是切割的边缘。feel 后接形容词说明给人的印象。"
+        },
+        {
+          "focus": "but they were a revolution in distribution at the time",
+          "label": "now / at the time：今昔对比",
+          "body": "distribution 在这里是商品流通、分销，不是简单的平均分配；they 指超市。"
+        }
+      ]
+    },
+    "p3s5": {
+      "translation": "超市在当时新奇得令人惊叹，甚至伊丽莎白二世女王 1957 年首次正式访美时，都坚持临时参观马里兰州郊区的一家 Giant Food 超市。",
+      "readingSteps": [
+        {
+          "en": "They were such strange marvels that",
+          "zh": "它们是如此新奇的奇观，以至于"
+        },
+        {
+          "en": "on her first official state visit to the United States in 1957",
+          "zh": "在她 1957 年首次正式访美期间"
+        },
+        {
+          "en": "Queen Elizabeth II insisted on an impromptu (即兴的)tour",
+          "zh": "伊丽莎白二世女王坚持临时参观"
+        },
+        {
+          "en": "of a suburban-Maryland Giant Food",
+          "zh": "一家位于马里兰州郊区的 Giant Food 超市"
+        }
+      ],
+      "grammar": [
+        {
+          "focus": "They were such strange marvels that",
+          "label": "such + 名词 + that：如此……以至于",
+          "body": "such 修饰 strange marvels，that 引出结果。主干先读 They were such ... that Queen Elizabeth II insisted on ...。"
+        },
+        {
+          "focus": "on her first official state visit to the United States in 1957",
+          "label": "插入的时间背景",
+          "body": "on a visit 表示访问期间。her 指后面的女王；这一长时间短语插在 that 从句的主语前。"
+        },
+        {
+          "focus": "Queen Elizabeth II insisted on an impromptu (即兴的)tour",
+          "label": "insist on：坚持要",
+          "body": "on 是介词，后接名词 tour。impromptu 是没有预先安排的；这里是临时起意的参观。"
+        },
+        {
+          "focus": "of a suburban-Maryland Giant Food",
+          "label": "专有名称不要逐字硬译",
+          "body": "Giant Food 是超市名称；of 连接 tour 与参观对象。suburban-Maryland 说明其位置。"
+        }
+      ]
+    },
+    "p4s1": {
+      "translation": "过去九十年里，典型的超市布局几乎没有变化。",
+      "readingSteps": [
+        {
+          "en": "The typical supermarket layout",
+          "zh": "典型的超市布局"
+        },
+        {
+          "en": "has barely changed",
+          "zh": "几乎没有变化"
+        },
+        {
+          "en": "over the past 90 years",
+          "zh": "过去九十年间"
+        }
+      ],
+      "grammar": [
+        {
+          "focus": "has barely changed",
+          "label": "barely：几乎不",
+          "body": "barely 带否定意义，不是“略微明显地”。has changed 是现在完成时。"
+        },
+        {
+          "focus": "over the past 90 years",
+          "label": "over the past + 时间",
+          "body": "表示从过去延续到现在的时间范围，常与现在完成时搭配。"
+        }
+      ]
+    },
+    "p4s2": {
+      "translation": "大多数超市在入口摆放鲜花、水果和蔬菜，营造清新感，以唤起我们的食欲。",
+      "readingSteps": [
+        {
+          "en": "Most stores open with flowers, fruit and vegetables at the front",
+          "zh": "多数商店在前部陈列鲜花和果蔬"
+        },
+        {
+          "en": "as a breath of freshness",
+          "zh": "营造一股清新气息"
+        },
+        {
+          "en": "to arouse our appetite",
+          "zh": "以唤起我们的食欲"
+        }
+      ],
+      "grammar": [
+        {
+          "focus": "Most stores open with flowers, fruit and vegetables at the front",
+          "label": "open with：以……开场、起始",
+          "body": "这里从顾客进店看到的布局说起，不是指商店只有卖完鲜花才能开门。at the front 是在入口一带。"
+        },
+        {
+          "focus": "as a breath of freshness",
+          "label": "a breath of：一股……气息",
+          "body": "breath 在这里是比喻用法；as 表示作为，用来说明前部陈列带来的感受。"
+        },
+        {
+          "focus": "to arouse our appetite",
+          "label": "to do 表目的",
+          "body": "arouse 是激起、唤起。这里点明清新陈列的作用，下一句进一步说明整体布局如何诱导消费。"
+        }
+      ]
+    },
+    "p4s3": {
+      "translation": "与此同时，超市把牛奶、鸡蛋等日常必需品放在最里面，让你尽可能走遍店内，并沿途受到购物诱惑。",
+      "readingSteps": [
+        {
+          "en": "Meanwhile",
+          "zh": "与此同时"
+        },
+        {
+          "en": "they keep the milk, eggs, and other daily basics all the way back",
+          "zh": "它们把牛奶、鸡蛋等必需品放在最里面"
+        },
+        {
+          "en": "so you'll travel through as much of the store as possible",
+          "zh": "这样你就会尽可能走遍商店"
+        },
+        {
+          "en": "and be tempted along the way",
+          "zh": "并在途中受到购物诱惑"
+        }
+      ],
+      "grammar": [
+        {
+          "focus": "they keep the milk, eggs, and other daily basics all the way back",
+          "label": "keep + 宾语 + 位置",
+          "body": "keep 在此是放置。daily basics 是日常必需品；all the way back 强调商店最深处，不是把商品退回去。"
+        },
+        {
+          "focus": "so you'll travel through as much of the store as possible",
+          "label": "as much ... as possible",
+          "body": "as much of the store as possible 是尽可能大的店内范围。so 引出这种布局要达到的结果。"
+        },
+        {
+          "focus": "and be tempted along the way",
+          "label": "be tempted：受到诱惑",
+          "body": "与 travel 并列，共用前面的 you will。along the way 是沿途，指经过其他货架时增加计划外购买。"
+        }
+      ]
+    },
+    "p5s1": {
+      "translation": "早期随着超市数量增多，人们对它的怀疑也随之增加。",
+      "readingSteps": [
+        {
+          "en": "In the early days",
+          "zh": "在早期"
+        },
+        {
+          "en": "as the supermarket multiplied",
+          "zh": "随着超市数量增多"
+        },
+        {
+          "en": "so did our suspicion of it",
+          "zh": "我们对它的怀疑也增加了"
+        }
+      ],
+      "grammar": [
+        {
+          "focus": "as the supermarket multiplied",
+          "label": "as：随着",
+          "body": "multiply 在此是成倍增加、数量增多，不是做乘法。as 引导变化背景。"
+        },
+        {
+          "focus": "so did our suspicion of it",
+          "label": "so + 助动词 + 主语：也如此",
+          "body": "这是倒装，正常意思是 our suspicion also multiplied。did 替代前面的 multiplied；it 指超市，suspicion of it 是对它的怀疑。"
+        }
+      ]
+    },
+    "p5s2": {
+      "translation": "人们长期担心，这场“流通革命”会利用企业的神秘营销手段操控我们的食欲。",
+      "readingSteps": [
+        {
+          "en": "We have long feared that",
+          "zh": "我们长期担心"
+        },
+        {
+          "en": "this \"revolution in distribution\" uses corporate black magic on our appetite",
+          "zh": "这场流通革命对食欲施展企业营销魔法"
+        }
+      ],
+      "grammar": [
+        {
+          "focus": "We have long feared that",
+          "label": "fear that 引出担心的内容",
+          "body": "that 后是宾语从句，完整说明人们担心的事情。"
+        },
+        {
+          "focus": "this \"revolution in distribution\" uses corporate black magic on our appetite",
+          "label": "black magic：比喻操纵手段",
+          "body": "这里不是说真的施法，而是比喻令人难以察觉的营销操纵。on our appetite 表示作用于食欲。"
+        }
+      ]
+    },
+    "p5s3": {
+      "translation": "1957 年出版的《隐形说服者》警告说，超市使女性陷入一种“催眠恍惚状态”，让她们在通道间漫游、撞到箱子，还随意从货架上拿东西。",
+      "readingSteps": [
+        {
+          "en": "The book The Hidden Persuaders",
+          "zh": "《隐形说服者》这本书"
+        },
+        {
+          "en": "published in 1957",
+          "zh": "1957 年出版的"
+        },
+        {
+          "en": "warned that supermarkets were putting women in a \"hypnoidal trance (催眠恍惚状态),\"",
+          "zh": "警告说超市使女性陷入催眠恍惚状态"
+        },
+        {
+          "en": "causing them to wander aisles bumping into boxes",
+          "zh": "导致她们在通道间漫游、撞到箱子"
+        },
+        {
+          "en": "and \"picking things off shelves at random.\"",
+          "zh": "并随意从货架上拿商品"
+        }
+      ],
+      "grammar": [
+        {
+          "focus": "published in 1957",
+          "label": "过去分词作定语",
+          "body": "published 修饰 The book，先跨过这个插入成分找主干 The book warned that ...。"
+        },
+        {
+          "focus": "warned that supermarkets were putting women in a \"hypnoidal trance (催眠恍惚状态),\"",
+          "label": "put somebody in a state",
+          "body": "put A in B 表示使 A 进入某状态。这里是书中对超市的描述，不是作者提供的医学结论。"
+        },
+        {
+          "focus": "causing them to wander aisles bumping into boxes",
+          "label": "cause somebody to do",
+          "body": "causing 补充结果；them 指女性顾客。bumping into boxes 说明漫游时伴随的情况；bump into 是撞上。"
+        },
+        {
+          "focus": "and \"picking things off shelves at random.\"",
+          "label": "at random：随意、随机",
+          "body": "picking 与前面的 bumping 一起描述恍惚购物的行为。pick ... off shelves 是从货架上拿取；at random 不等于认真挑选。"
+        }
+      ]
+    }
+  },
+  "queued": true,
+  "answers": {},
+  "notes": [],
+  "addedAt": "2026-12-07T22:57:06.524791+08:00"
+}

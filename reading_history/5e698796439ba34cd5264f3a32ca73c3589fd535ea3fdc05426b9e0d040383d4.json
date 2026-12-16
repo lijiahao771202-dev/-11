@@ -1,0 +1,679 @@
+{
+  "id": "cet4-real-202206-set1-online-classes",
+  "title": "2022年6月四级真题 · 网课的局限",
+  "level": "四级 · 仔细阅读",
+  "subtitle": "第1套 · Section C · Passage One · 第46–50题",
+  "exam": {
+    "type": "CET-4",
+    "year": 2022,
+    "month": 6,
+    "set": 1,
+    "passage": 1
+  },
+  "source": {
+    "kind": "past-paper",
+    "path": "四级真题/2022年6月CET4/2022年6月大学英语四级考试真题 卷1 .pdf",
+    "answerPath": "四级真题/2022年6月CET4/2022年6月大学英语四级考试答案及解析 卷1 .pdf",
+    "page": "原卷 PDF 第 7–9 页",
+    "materialLabel": "2022年6月四级第1套 · 本地真题原卷",
+    "setNumberNote": "原卷 PDF 第 7–9 页。答案依据同套配套解析。"
+  },
+  "paragraphs": [
+    {
+      "label": "P1",
+      "sentences": [
+        {
+          "sid": "p1s1",
+          "html": "Online classes began to be popularized just a few decades ago."
+        },
+        {
+          "sid": "p1s2",
+          "html": "They are advertised as a way for adults to finish their education and students to learn the material at their own pace—it is far more compatible for people with busy schedules."
+        }
+      ]
+    },
+    {
+      "label": "P2",
+      "sentences": [
+        {
+          "sid": "p2s1",
+          "html": "But after being enrolled in an online course last fall semester, I came to realize online classes were merely a means to fulfil course requirements."
+        }
+      ]
+    },
+    {
+      "label": "P3",
+      "sentences": [
+        {
+          "sid": "p3s1",
+          "html": "First of all, students lack the desire to learn, and they simply complete their assignments to receive credit for a passing grade rather than genuinely engage with the course material."
+        }
+      ]
+    },
+    {
+      "label": "P4",
+      "sentences": [
+        {
+          "sid": "p4s1",
+          "html": "As online courses tend to have more than 100 students, most of the assignments are short and simple."
+        },
+        {
+          "sid": "p4s2",
+          "html": "They are not designed for students to interact with the material in depth but designed to be graded easily to accommodate such a large number of students."
+        }
+      ]
+    },
+    {
+      "label": "P5",
+      "sentences": [
+        {
+          "sid": "p5s1",
+          "html": "Perhaps the biggest disadvantage of taking an online class is the absence of face-to-face interaction between the teacher and their students."
+        },
+        {
+          "sid": "p5s2",
+          "html": "Live sessions are infrequent and are often scheduled during the middle of the day when students have to attend other classes or work."
+        },
+        {
+          "sid": "p5s3",
+          "html": "The office hours of the professor may also be during inconvenient times for many students as well."
+        },
+        {
+          "sid": "p5s4",
+          "html": "Most interaction with the professor has to be through email which is often impersonal."
+        },
+        {
+          "sid": "p5s5",
+          "html": "It is nearly impossible for students to build a relationship with their professor."
+        }
+      ]
+    },
+    {
+      "label": "P6",
+      "sentences": [
+        {
+          "sid": "p6s1",
+          "html": "There is also little interaction amongst students."
+        },
+        {
+          "sid": "p6s2",
+          "html": "It can be harder for students to create study groups and form relationships with their peers."
+        }
+      ]
+    },
+    {
+      "label": "P7",
+      "sentences": [
+        {
+          "sid": "p7s1",
+          "html": "Online classes also require either a computer or laptop and a reliable internet connection."
+        },
+        {
+          "sid": "p7s2",
+          "html": "Not all students have access to these types of resources, whether it is for financial or other reasons, and some students can be put at a disadvantage."
+        }
+      ]
+    },
+    {
+      "label": "P8",
+      "sentences": [
+        {
+          "sid": "p8s1",
+          "html": "Offering online classes certainly helps students who would otherwise not be able to attend classroom sessions."
+        },
+        {
+          "sid": "p8s2",
+          "html": "However, they fail to provide a genuine education with an emphasis on convenience rather than critical thinking."
+        },
+        {
+          "sid": "p8s3",
+          "html": "We need restructured online classes in which students can have a learning experience that will actually provide quality education."
+        }
+      ]
+    }
+  ],
+  "questions": [
+    {
+      "number": 46,
+      "prompt": "What does the author say about students enrolled in online classes?",
+      "options": [
+        "A) They can access course materials easily.",
+        "B) They are unmotivated to learn.",
+        "C) They can learn at their own pace.",
+        "D) They rarely fulfil the course requirements."
+      ],
+      "promptZh": "作者怎样评价选修网课的学生？",
+      "optionsZh": [
+        "他们能轻松获得课程资料。",
+        "他们没有学习动力。",
+        "他们可以按自己的节奏学习。",
+        "他们很少达到课程要求。"
+      ],
+      "answerIndex": 1,
+      "evidenceSid": "p3s1",
+      "cat": "网课的局限 · 细节理解",
+      "pill": "细节理解",
+      "hints": [
+        {
+          "title": "回到原文",
+          "body": "先区分第一段的宣传和作者亲自上课后的观察。"
+        }
+      ],
+      "explain": "第三段说学生 lack the desire to learn。按自己的节奏是宣传的优点，作者认为学生只是为了完成要求。"
+    },
+    {
+      "number": 47,
+      "prompt": "What does the author think of online course assignments?",
+      "options": [
+        "A) They are made convenient to mark.",
+        "B) They are meant to facilitate interaction.",
+        "C) They are based on easily accessible material.",
+        "D) They are given to accommodate students' needs."
+      ],
+      "promptZh": "作者怎样看待网课的作业？",
+      "optionsZh": [
+        "它们设计得便于批改。",
+        "它们旨在促进互动。",
+        "它们基于容易获取的材料。",
+        "布置它们是为了满足学生的需求。"
+      ],
+      "answerIndex": 0,
+      "evidenceSid": "p4s2",
+      "cat": "网课的局限 · 同义改写",
+      "pill": "同义改写",
+      "hints": [
+        {
+          "title": "回到原文",
+          "body": "找到课程人数和作业设计的关系。"
+        }
+      ],
+      "explain": "graded easily 对应 convenient to mark。容纳大批学生指便于处理人数，并未说按个人需求设计。"
+    },
+    {
+      "number": 48,
+      "prompt": "What does the author say is one disadvantage of online classes?",
+      "options": [
+        "A) They are frequently scheduled at irregular times.",
+        "B) They make professors' offices much less accessible.",
+        "C) They tend to increase professors' burden of responding to students' emails.",
+        "D) They provide little chance for students to build relationships with each other."
+      ],
+      "promptZh": "作者指出网课有什么缺点？",
+      "optionsZh": [
+        "经常安排在不固定的时段。",
+        "让人更难去教授办公室。",
+        "往往增加教授回复学生邮件的负担。",
+        "很少给学生机会彼此建立联系。"
+      ],
+      "answerIndex": 3,
+      "evidenceSid": "p6s2",
+      "cat": "网课的局限 · 细节理解",
+      "pill": "细节理解",
+      "hints": [
+        {
+          "title": "回到原文",
+          "body": "区分师生互动和同学之间互动的描述。"
+        }
+      ],
+      "explain": "第六段说学生较难组学习小组并和同伴建立联系。邮件沟通缺少人情味，文中没有讨论教授批复的工作量。"
+    },
+    {
+      "number": 49,
+      "prompt": "What problem may arise if classes go online?",
+      "options": [
+        "A) More students may find it easy to be absent from them.",
+        "B) Teachers will worry about poor internet connections.",
+        "C) Some students may have difficulty attending them.",
+        "D) Schools with limited resources will be at a disadvantage."
+      ],
+      "promptZh": "把课转到线上可能会带来什么问题？",
+      "optionsZh": [
+        "更多学生可能觉得缺课很容易。",
+        "老师会担心网络连接差。",
+        "一些学生可能很难上课。",
+        "资源有限的学校会处于劣势。"
+      ],
+      "answerIndex": 2,
+      "evidenceSid": "p7s2",
+      "cat": "网课的局限 · 推断",
+      "pill": "推断",
+      "hints": [
+        {
+          "title": "回到原文",
+          "body": "定位网课所需资源，确定谁未必能获得它们。"
+        }
+      ],
+      "explain": "电脑和网络是前提，有些学生得不到这些资源，因此难以参与。原文所说的不利对象是学生。"
+    },
+    {
+      "number": 50,
+      "prompt": "What does the author think constitutes a key part of genuine education?",
+      "options": [
+        "A) Acquisition of useful knowledge.",
+        "B) Training of real-life skills on campus.",
+        "C) Development of students' personalities.",
+        "D) Cultivation of analytical thinking ability."
+      ],
+      "promptZh": "作者认为什么是真正教育的重要组成部分？",
+      "optionsZh": [
+        "获取有用知识。",
+        "在校园训练实际生活技能。",
+        "发展学生的个性。",
+        "培养分析性思考能力。"
+      ],
+      "answerIndex": 3,
+      "evidenceSid": "p8s2",
+      "cat": "网课的局限 · 观点",
+      "pill": "观点",
+      "hints": [
+        {
+          "title": "回到原文",
+          "body": "看结尾把便利性与什么放在一起比较。"
+        }
+      ],
+      "explain": "作者认为网课过于强调便利，缺乏 critical thinking。培养分析思考能力对应作者希望教育提供的训练。"
+    }
+  ],
+  "sentenceAnalysis": {
+    "p1s1": {
+      "translation": "网课在几十年前才开始普及。",
+      "readingSteps": [
+        {
+          "en": "began to be popularized",
+          "zh": "开始普及"
+        }
+      ],
+      "grammar": [
+        {
+          "label": "用法",
+          "focus": "began to be popularized",
+          "body": "to be popularized 是不定式的被动形式，网课是被推广的对象。"
+        }
+      ]
+    },
+    "p1s2": {
+      "translation": "宣传中，网课让成年人可以完成学业，让学生可以按自己的节奏学习。对日程紧的人，它适用得多。",
+      "readingSteps": [
+        {
+          "en": "a way for adults to finish their education and students to learn",
+          "zh": "让成年人完成学业、让学生学习的一种方式"
+        },
+        {
+          "en": "at their own pace",
+          "zh": "按自己的节奏"
+        }
+      ],
+      "grammar": [
+        {
+          "label": "用法",
+          "focus": "a way for adults to finish their education and students to learn",
+          "body": "for 引出两组「人＋不定式」，分别是 adults 和 students。"
+        },
+        {
+          "label": "用法",
+          "focus": "at their own pace",
+          "body": "at 指速度或节奏，their 回指学生。"
+        }
+      ]
+    },
+    "p2s1": {
+      "translation": "但上个秋季学期修了一门网课之后，我渐渐意识到，网课只是满足课程要求的一种手段。",
+      "readingSteps": [
+        {
+          "en": "after being enrolled in",
+          "zh": "在修读……之后"
+        },
+        {
+          "en": "I came to realize",
+          "zh": "我逐渐意识到"
+        },
+        {
+          "en": "a means to fulfil course requirements",
+          "zh": "满足课程要求的手段"
+        }
+      ],
+      "grammar": [
+        {
+          "label": "用法",
+          "focus": "after being enrolled in",
+          "body": "after 后接 being enrolled 这个被动动名词结构。"
+        },
+        {
+          "label": "用法",
+          "focus": "I came to realize",
+          "body": "come to do 表示经过一段过程开始有某种认识。"
+        },
+        {
+          "label": "用法",
+          "focus": "a means to fulfil course requirements",
+          "body": "means 在这里是手段，不定式说明手段的用途。"
+        }
+      ]
+    },
+    "p3s1": {
+      "translation": "首先，学生没有学习欲望，只为拿到及格分和相应学分而完成作业，无心真正钻研课程内容。",
+      "readingSteps": [
+        {
+          "en": "to receive credit for a passing grade",
+          "zh": "为了达到及格并拿到学分"
+        },
+        {
+          "en": "rather than genuinely engage with",
+          "zh": "而非真正投入、钻研"
+        }
+      ],
+      "grammar": [
+        {
+          "label": "用法",
+          "focus": "to receive credit for a passing grade",
+          "body": "不定式表示做作业的目的。"
+        },
+        {
+          "label": "用法",
+          "focus": "rather than genuinely engage with",
+          "body": "rather than 对比两种做作业的目的，engage with 指主动接触并理解内容。"
+        }
+      ]
+    },
+    "p4s1": {
+      "translation": "由于一门网课往往有一百多人，大部分作业都短而简单。",
+      "readingSteps": [
+        {
+          "en": "As online courses tend to have",
+          "zh": "由于网课往往有"
+        }
+      ],
+      "grammar": [
+        {
+          "label": "用法",
+          "focus": "As online courses tend to have",
+          "body": "as 引出原因，tend to 表示常见倾向。"
+        }
+      ]
+    },
+    "p4s2": {
+      "translation": "这些作业的设计并不追求让学生深入钻研材料，而讲求易于批改，以应对庞大的学生人数。",
+      "readingSteps": [
+        {
+          "en": "are not designed for students to interact with the material in depth",
+          "zh": "设计目的不是让学生深入理解材料"
+        },
+        {
+          "en": "designed to be graded easily",
+          "zh": "设计得便于批改"
+        },
+        {
+          "en": "to accommodate such a large number of students",
+          "zh": "以应对这么多学生"
+        }
+      ],
+      "grammar": [
+        {
+          "label": "用法",
+          "focus": "are not designed for students to interact with the material in depth",
+          "body": "for students 给出 interact 的施事者，in depth 是深入地。"
+        },
+        {
+          "label": "用法",
+          "focus": "designed to be graded easily",
+          "body": "to be graded 是被动不定式，被批改的是作业。"
+        },
+        {
+          "label": "用法",
+          "focus": "to accommodate such a large number of students",
+          "body": "to 表目的，accommodate 在这里指让课程能容纳足够多人。"
+        }
+      ]
+    },
+    "p5s1": {
+      "translation": "网课最大的缺点或许是师生之间缺少面对面的交流。",
+      "readingSteps": [
+        {
+          "en": "the absence of face-to-face interaction",
+          "zh": "缺少面对面交流"
+        }
+      ],
+      "grammar": [
+        {
+          "label": "用法",
+          "focus": "the absence of face-to-face interaction",
+          "body": "absence 是表语的中心名词，of 说明缺少什么。"
+        }
+      ]
+    },
+    "p5s2": {
+      "translation": "直播课很少，通常又排在白天正中的时段，学生此时还得上别的课或上班。",
+      "readingSteps": [
+        {
+          "en": "are often scheduled",
+          "zh": "经常被安排"
+        },
+        {
+          "en": "when students have to attend other classes or work",
+          "zh": "学生不得不上别的课或工作的时段"
+        }
+      ],
+      "grammar": [
+        {
+          "label": "用法",
+          "focus": "are often scheduled",
+          "body": "被动语态，安排的是直播课。"
+        },
+        {
+          "label": "用法",
+          "focus": "when students have to attend other classes or work",
+          "body": "when 修饰前面的时段。"
+        }
+      ]
+    },
+    "p5s3": {
+      "translation": "教授的答疑时间对许多学生来说也可能不方便。",
+      "readingSteps": [
+        {
+          "en": "The office hours of the professor",
+          "zh": "教授的接待答疑时间"
+        }
+      ],
+      "grammar": [
+        {
+          "label": "用法",
+          "focus": "The office hours of the professor",
+          "body": "office hours 在校园指老师固定接待学生的时间。"
+        }
+      ]
+    },
+    "p5s4": {
+      "translation": "与教授的交流大多只能通过邮件，往往缺少人情味。",
+      "readingSteps": [
+        {
+          "en": "has to be through email",
+          "zh": "只能通过邮件进行"
+        },
+        {
+          "en": "which is often impersonal",
+          "zh": "而这种方式往往缺少人情味"
+        }
+      ],
+      "grammar": [
+        {
+          "label": "用法",
+          "focus": "has to be through email",
+          "body": "have to 强调客观条件限制。"
+        },
+        {
+          "label": "用法",
+          "focus": "which is often impersonal",
+          "body": "which 补充说明用邮件交流这一方式。"
+        }
+      ]
+    },
+    "p5s5": {
+      "translation": "学生几乎不可能和教授建立起联系。",
+      "readingSteps": [
+        {
+          "en": "It is nearly impossible for students to build",
+          "zh": "学生几乎不可能建立"
+        }
+      ],
+      "grammar": [
+        {
+          "label": "用法",
+          "focus": "It is nearly impossible for students to build",
+          "body": "it 是形式主语，for students to build 指明实际困难及其主体。"
+        }
+      ]
+    },
+    "p6s1": {
+      "translation": "学生之间也很少交流。",
+      "readingSteps": [
+        {
+          "en": "little interaction amongst students",
+          "zh": "学生之间几乎没有什么交流"
+        }
+      ],
+      "grammar": [
+        {
+          "label": "用法",
+          "focus": "little interaction amongst students",
+          "body": "interaction 不可数，little 强调量很少。"
+        }
+      ]
+    },
+    "p6s2": {
+      "translation": "学生更难组成学习小组，也更难和同伴建立联系。",
+      "readingSteps": [
+        {
+          "en": "to create study groups and form relationships with their peers",
+          "zh": "组成学习小组并与同伴建立联系"
+        }
+      ],
+      "grammar": [
+        {
+          "label": "用法",
+          "focus": "to create study groups and form relationships with their peers",
+          "body": "create 和 form 并列共用 to，peers 指身份相近的同学。"
+        }
+      ]
+    },
+    "p7s1": {
+      "translation": "上网课还需要电脑或笔记本电脑，以及稳定的网络连接。",
+      "readingSteps": [
+        {
+          "en": "either a computer or laptop",
+          "zh": "电脑或笔记本电脑二选一"
+        }
+      ],
+      "grammar": [
+        {
+          "label": "用法",
+          "focus": "either a computer or laptop",
+          "body": "either...or 管的是设备选择，后面加上的网络连接也必需。"
+        }
+      ]
+    },
+    "p7s2": {
+      "translation": "有些学生因经济或其他原因得不到这些资源，因此可能处于不利地位。",
+      "readingSteps": [
+        {
+          "en": "Not all students have access to",
+          "zh": "并非所有学生都能用到"
+        },
+        {
+          "en": "be put at a disadvantage",
+          "zh": "被置于不利地位"
+        }
+      ],
+      "grammar": [
+        {
+          "label": "用法",
+          "focus": "Not all students have access to",
+          "body": "not all 是部分否定，have access to 指有机会或条件使用。"
+        },
+        {
+          "label": "用法",
+          "focus": "be put at a disadvantage",
+          "body": "put 接状态短语 at a disadvantage，这里是被动。"
+        }
+      ]
+    },
+    "p8s1": {
+      "translation": "开设网课确实能帮助那些要是没有网课就无法到课堂上课的学生。",
+      "readingSteps": [
+        {
+          "en": "Offering online classes",
+          "zh": "开设网课"
+        },
+        {
+          "en": "who would otherwise not be able to",
+          "zh": "不然就无法……的人"
+        }
+      ],
+      "grammar": [
+        {
+          "label": "用法",
+          "focus": "Offering online classes",
+          "body": "动名词短语作主语。"
+        },
+        {
+          "label": "用法",
+          "focus": "who would otherwise not be able to",
+          "body": "who 修饰 students，otherwise 暗含没有网课的假设。"
+        }
+      ]
+    },
+    "p8s2": {
+      "translation": "但网课强调方便，忽视批判性思考，无法带来真正的教育。",
+      "readingSteps": [
+        {
+          "en": "fail to provide a genuine education",
+          "zh": "没能提供真正的教育"
+        },
+        {
+          "en": "with an emphasis on convenience rather than critical thinking",
+          "zh": "侧重便利而非批判性思考"
+        }
+      ],
+      "grammar": [
+        {
+          "label": "用法",
+          "focus": "fail to provide a genuine education",
+          "body": "fail to 指未能做到。"
+        },
+        {
+          "label": "用法",
+          "focus": "with an emphasis on convenience rather than critical thinking",
+          "body": "emphasis on 表示侧重对象，rather than 把两种侧重点放在一起比较。"
+        }
+      ]
+    },
+    "p8s3": {
+      "translation": "我们需要重新设计网课，使学生在其中真正获得高质量的学习体验。",
+      "readingSteps": [
+        {
+          "en": "restructured online classes",
+          "zh": "重组过的网课"
+        },
+        {
+          "en": "in which students can have a learning experience",
+          "zh": "学生可以在其中获得学习体验"
+        }
+      ],
+      "grammar": [
+        {
+          "label": "用法",
+          "focus": "restructured online classes",
+          "body": "restructured 是过去分词，修饰 online classes。"
+        },
+        {
+          "label": "用法",
+          "focus": "in which students can have a learning experience",
+          "body": "in which 等于 in those classes。"
+        }
+      ]
+    }
+  },
+  "queued": true,
+  "answers": {},
+  "notes": [],
+  "addedAt": "2026-12-07T23:53:18.285258+08:00"
+}

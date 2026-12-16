@@ -1,0 +1,621 @@
+{
+  "id": "cet4-real-202312-set2-rivalry",
+  "title": "2023年12月四级真题 · 竞争与创业决策",
+  "level": "四级 · 仔细阅读",
+  "subtitle": "第2套 · Section C · Passage One · 第46—50题",
+  "exam": {
+    "type": "CET-4",
+    "year": 2023,
+    "month": 12,
+    "set": 2,
+    "passage": 1
+  },
+  "source": {
+    "kind": "past-paper",
+    "url": "https://english-exam.lazynote.cn/cet4/sections/2023-12-2/part3-section-c-1/",
+    "pdfUrl": "https://xxgcxy.ztbu.edu.cn/attachment/sites/item/2024_11/05_17/7f8f3c8ee33536ac.pdf",
+    "answerUrl": "https://eol.nju.edu.cn/cet4/papers/202312-2.html",
+    "publisher": "高校转载原卷；懒笔记及南京大学资料参考答案",
+    "setNumberNote": "按高校原卷及两份资料标注为第2套；答案为资料参考答案。"
+  },
+  "paragraphs": [
+    {
+      "label": "P1",
+      "sentences": [
+        {
+          "sid": "real-s1",
+          "html": "Having a rival can keep you committed to achieving your goals and enhance your overall performance."
+        },
+        {
+          "sid": "real-s2",
+          "html": "But before you go out and find an entrepreneur to outcompete, it's important to understand and avoid the traps that often come with rivalry."
+        },
+        {
+          "sid": "real-s3",
+          "html": "After all, competitive rivalry can also hinder effective decision-making and increase your willingness to take risks, behaviors that can ultimately hurt your venture's success."
+        }
+      ]
+    },
+    {
+      "label": "P2",
+      "sentences": [
+        {
+          "sid": "real-s4",
+          "html": "Finding someone you're committed to outcompeting can be a great way to stay focused on your goals and push your venture to the next level."
+        },
+        {
+          "sid": "real-s5",
+          "html": "But when you're intently focused on outperforming your rivals, you may begin to develop a \"win-at-all-costs\" mentality that causes you to ignore how you achieve success."
+        },
+        {
+          "sid": "real-s6",
+          "html": "One group of researchers, for example, examined the link between rivalry and unethical behavior."
+        },
+        {
+          "sid": "real-s7",
+          "html": "They found that when people compete against their rivals, they are more willing to behave unethically to win."
+        },
+        {
+          "sid": "real-s8",
+          "html": "But such behavior may stain your reputation and strain relationships important to your success."
+        },
+        {
+          "sid": "real-s9",
+          "html": "One way to avoid this trap is to stop and reflect on what's important."
+        },
+        {
+          "sid": "real-s10",
+          "html": "While outperforming your rivals may provide short-term benefits, the loss of your integrity will have long-term consequences."
+        }
+      ]
+    },
+    {
+      "label": "P3",
+      "sentences": [
+        {
+          "sid": "real-s11",
+          "html": "One reason having a rival can enhance your venture's performance is that it creates a level of excitement that drives you to work harder."
+        },
+        {
+          "sid": "real-s12",
+          "html": "But this eagerness to win may also hurt your venture's success, particularly when it causes you to make impulsive, insensible decisions."
+        },
+        {
+          "sid": "real-s13",
+          "html": "But it's possible to avoid such costly mistakes by making a habit of engaging in critical thinking, such as considering opposing viewpoints and conducting cost-benefit analyses, especially for those decisions that are complex and can determine the future of your venture."
+        }
+      ]
+    },
+    {
+      "label": "P4",
+      "sentences": [
+        {
+          "sid": "real-s14",
+          "html": "The sense of eagerness that comes with having a rival can not only cause you to make poorer decisions, but it can also lead you to take greater risks that put your venture in peril."
+        },
+        {
+          "sid": "real-s15",
+          "html": "One way you can overcome the risk-inducing effects of rivalry that stand to endanger your venture's success is to remain attentive to your emotional state and actively monitor how such feelings are affecting your decision-making."
+        }
+      ]
+    }
+  ],
+  "questions": [
+    {
+      "number": 46,
+      "prompt": "How can competitive rivalry benefit entrepreneurs according to the passage?",
+      "options": [
+        "A. By enabling them to outcompete other entrepreneurs.",
+        "B. By enabling them to make their venture a success.",
+        "C. By helping them to reach long-term goals.",
+        "D. By helping them to stay goal-oriented."
+      ],
+      "answerIndex": 3,
+      "evidenceSid": "real-s1",
+      "cat": "四级真题阅读 · 2023年12月第2套 · 竞争与决策",
+      "pill": "主旨细节",
+      "hints": [
+        {
+          "title": "定位",
+          "body": "读第一段首句和第二段首句，找竞争带来的积极作用。"
+        },
+        {
+          "title": "概括",
+          "body": "注意原文说的是保持专注，不是保证实现目标。"
+        }
+      ],
+      "explain": "首句指出竞争对手能让人坚持实现目标，第二段也说可以保持目标专注；选项概括了保持目标导向。文章没有保证战胜对手、达成长远目标或创业成功。"
+    },
+    {
+      "number": 47,
+      "prompt": "What is one of the traps entrepreneurs may often fall into when competing with rivals?",
+      "options": [
+        "A. They may adopt strategies that are bound to ruin their venture.",
+        "B. They may resort to unethical means to outperform their rivals.",
+        "C. They may be too eager to succeed while ignoring the huge labor cost.",
+        "D. They may be intently focused on winning at the current market level."
+      ],
+      "answerIndex": 1,
+      "evidenceSid": "real-s7",
+      "cat": "四级真题阅读 · 2023年12月第2套 · 竞争与决策",
+      "pill": "研究发现",
+      "hints": [
+        {
+          "title": "定位",
+          "body": "读第二段关于研究人员发现的句子。"
+        },
+        {
+          "title": "辨析",
+          "body": "研究说的是为了赢，人们可能采用什么方式。"
+        }
+      ],
+      "explain": "第二段研究发现，人们与对手竞争时更愿意为了取胜做不道德的事。其他选项提到必然毁掉事业、巨大劳动力成本或当前市场层级，均不是该研究结论。"
+    },
+    {
+      "number": 48,
+      "prompt": "What are entrepreneurs advised to do to avoid traps that often accompany rivalry?",
+      "options": [
+        "A. Deliberate on what really matters.",
+        "B. Prioritize reaping immediate benefits.",
+        "C. Estimate the long-term consequences.",
+        "D. Reflect on what successes are achievable."
+      ],
+      "answerIndex": 0,
+      "evidenceSid": "real-s9",
+      "cat": "四级真题阅读 · 2023年12月第2套 · 竞争与决策",
+      "pill": "观点建议",
+      "hints": [
+        {
+          "title": "定位",
+          "body": "读第二段提出避免陷阱的方法的句子。"
+        },
+        {
+          "title": "辨析",
+          "body": "留意 stop and reflect 后面思考的内容。"
+        }
+      ],
+      "explain": "第二段明确建议停下来思考什么重要，并对比短期利益和长期诚信损失。思考重要事项最贴合原文；追求眼前利益与提醒相反。"
+    },
+    {
+      "number": 49,
+      "prompt": "How can entrepreneurs avoid making impulsive and insensible decisions?",
+      "options": [
+        "A. By engaging themselves in critical reasoning.",
+        "B. By developing a habit of keeping their integrity.",
+        "C. By criticizing themselves for previous poor performances.",
+        "D. By refraining from being too excited about their successes."
+      ],
+      "answerIndex": 0,
+      "evidenceSid": "real-s13",
+      "cat": "四级真题阅读 · 2023年12月第2套 · 竞争与决策",
+      "pill": "方法细节",
+      "hints": [
+        {
+          "title": "定位",
+          "body": "读第三段最后一句，找避免冲动决定的方法。"
+        },
+        {
+          "title": "辨析",
+          "body": "留意 such as 后列举的两种思考方式。"
+        }
+      ],
+      "explain": "第三段建议养成批判性思考的习惯，包括考虑相反观点和成本收益分析，以免做出冲动、不理智的决策。"
+    },
+    {
+      "number": 50,
+      "prompt": "How can entrepreneurs overcome the risk-inducing effects of rivalry?",
+      "options": [
+        "A. By paying close attention to their current performance.",
+        "B. By taking steps that stand to endanger their rivals' success.",
+        "C. By monitoring how their decision-making impacts their mentality.",
+        "D. By keeping their emotions in check to avoid making poor decisions."
+      ],
+      "answerIndex": 3,
+      "evidenceSid": "real-s15",
+      "cat": "四级真题阅读 · 2023年12月第2套 · 竞争与决策",
+      "pill": "因果推断",
+      "hints": [
+        {
+          "title": "定位",
+          "body": "读最后一段末句，找两个需要留意和观察的对象。"
+        },
+        {
+          "title": "辨析",
+          "body": "注意情绪和决策之间的影响方向。"
+        }
+      ],
+      "explain": "末段建议留意情绪并观察情绪对决策的影响。选项概括为管理情绪以避免不良决策；注意影响方向是情绪影响决策。"
+    }
+  ],
+  "sentenceAnalysis": {
+    "real-s1": {
+      "translation": "有一个竞争对手可以让你持续致力于实现目标，并提升整体表现。",
+      "readingSteps": [
+        {
+          "en": "Having a rival",
+          "zh": "有竞争对手"
+        },
+        {
+          "en": "can keep you committed to achieving your goals",
+          "zh": "能够让你持续致力于实现目标"
+        },
+        {
+          "en": "and enhance your overall performance",
+          "zh": "并提升整体表现"
+        }
+      ],
+      "grammar": [
+        {
+          "focus": "keep you committed to achieving your goals",
+          "label": "句意与语法",
+          "body": "keep + 人 + 形容词；committed to 后的 to 是介词，因此用 achieving，表示持续致力于实现目标。"
+        }
+      ]
+    },
+    "real-s2": {
+      "translation": "不过，在你去寻找一位要超越的创业者之前，重要的是了解并避开竞争常常带来的陷阱。",
+      "readingSteps": [
+        {
+          "en": "before you go out and find an entrepreneur to outcompete",
+          "zh": "在你去寻找一位要超越的创业者之前"
+        },
+        {
+          "en": "it's important to understand and avoid the traps",
+          "zh": "了解并避开陷阱很重要"
+        },
+        {
+          "en": "that often come with rivalry",
+          "zh": "这些陷阱常常伴随竞争而来"
+        }
+      ],
+      "grammar": [
+        {
+          "focus": "it's important to understand and avoid the traps",
+          "label": "句意与语法",
+          "body": "it 是形式主语，真正要做的事是后面的 to understand and avoid；that 从句说明是哪类陷阱。"
+        }
+      ]
+    },
+    "real-s3": {
+      "translation": "毕竟，竞争也可能妨碍有效决策，并增加你冒险的意愿；这些行为最终可能损害创业项目的成功。",
+      "readingSteps": [
+        {
+          "en": "competitive rivalry can also hinder effective decision-making",
+          "zh": "竞争也可能妨碍有效决策"
+        },
+        {
+          "en": "and increase your willingness to take risks",
+          "zh": "并增强你冒险的意愿"
+        },
+        {
+          "en": "behaviors that can ultimately hurt your venture's success",
+          "zh": "这些行为最终可能损害事业的成功"
+        }
+      ],
+      "grammar": [
+        {
+          "focus": "behaviors that can ultimately hurt your venture's success",
+          "label": "句意与语法",
+          "body": "behaviors 概括前面两种倾向；that 从句说明这些行为可能造成的后果。"
+        }
+      ]
+    },
+    "real-s4": {
+      "translation": "找到一个你决心超越的人，可能是让自己专注于目标并推动事业更上一层楼的好办法。",
+      "readingSteps": [
+        {
+          "en": "Finding someone you're committed to outcompeting",
+          "zh": "找到一个你决心超越的人"
+        },
+        {
+          "en": "can be a great way to stay focused on your goals",
+          "zh": "可能是让自己专注于目标的好方法"
+        },
+        {
+          "en": "and push your venture to the next level",
+          "zh": "并推动事业更上一层楼"
+        }
+      ],
+      "grammar": [
+        {
+          "focus": "Finding someone you're committed to outcompeting",
+          "label": "句意与语法",
+          "body": "Finding ... 整体作句子主语；someone 后省略了关系代词，you are committed to outcompeting 说明这个人。"
+        }
+      ]
+    },
+    "real-s5": {
+      "translation": "但当你一心想胜过对手时，你可能逐渐形成“不惜一切代价取胜”的心态，从而忽视自己是怎样取得成功的。",
+      "readingSteps": [
+        {
+          "en": "when you're intently focused on outperforming your rivals",
+          "zh": "当你一心想胜过对手时"
+        },
+        {
+          "en": "you may begin to develop a",
+          "zh": "你可能逐渐形成一种"
+        },
+        {
+          "en": "mentality that causes you to ignore how you achieve success",
+          "zh": "使你忽略成功方式的心态"
+        }
+      ],
+      "grammar": [
+        {
+          "focus": "mentality that causes you to ignore how you achieve success",
+          "label": "句意与语法",
+          "body": "that 从句修饰 mentality；how 引导宾语从句，说明被忽视的是取得成功的方式。"
+        }
+      ]
+    },
+    "real-s6": {
+      "translation": "例如，一组研究者考察了竞争与不道德行为之间的关系。",
+      "readingSteps": [
+        {
+          "en": "One group of researchers",
+          "zh": "一组研究者"
+        },
+        {
+          "en": "examined the link between rivalry and unethical behavior",
+          "zh": "考察了竞争与不道德行为之间的联系"
+        }
+      ],
+      "grammar": [
+        {
+          "focus": "the link between rivalry and unethical behavior",
+          "label": "句意与语法",
+          "body": "the link between A and B 表示 A 和 B 之间的联系。"
+        }
+      ]
+    },
+    "real-s7": {
+      "translation": "他们发现，人们与竞争对手较量时，更愿意为了获胜而做出不道德的行为。",
+      "readingSteps": [
+        {
+          "en": "They found that",
+          "zh": "他们发现"
+        },
+        {
+          "en": "when people compete against their rivals",
+          "zh": "人们与对手竞争时"
+        },
+        {
+          "en": "they are more willing to behave unethically to win",
+          "zh": "更愿意为取胜而做出不道德行为"
+        }
+      ],
+      "grammar": [
+        {
+          "focus": "when people compete against their rivals",
+          "label": "句意与语法",
+          "body": "when 引导时间状语从句；to win 表示行为的目的。"
+        }
+      ]
+    },
+    "real-s8": {
+      "translation": "但这种行为可能玷污你的声誉，并使对你的成功很重要的人际关系变得紧张。",
+      "readingSteps": [
+        {
+          "en": "such behavior may stain your reputation",
+          "zh": "这种行为可能玷污你的声誉"
+        },
+        {
+          "en": "and strain relationships important to your success",
+          "zh": "并使对你的成功很重要的人际关系变得紧张"
+        }
+      ],
+      "grammar": [
+        {
+          "focus": "relationships important to your success",
+          "label": "句意与语法",
+          "body": "important to your success 修饰 relationships，表示对成功重要的关系；strain 在此是使关系紧张。"
+        }
+      ]
+    },
+    "real-s9": {
+      "translation": "避免这个陷阱的一种方法是停下来，思考什么才是重要的。",
+      "readingSteps": [
+        {
+          "en": "One way to avoid this trap",
+          "zh": "避免这个陷阱的一种方法"
+        },
+        {
+          "en": "is to stop and reflect on what's important",
+          "zh": "是停下来思考什么才重要"
+        }
+      ],
+      "grammar": [
+        {
+          "focus": "reflect on what's important",
+          "label": "句意与语法",
+          "body": "reflect on 表示认真思考；what is important 指“重要的事情”，作 on 的宾语。"
+        }
+      ]
+    },
+    "real-s10": {
+      "translation": "虽然胜过对手可能带来短期收益，但丧失诚信会造成长期后果。",
+      "readingSteps": [
+        {
+          "en": "While outperforming your rivals may provide short-term benefits",
+          "zh": "虽然胜过对手可能带来短期收益"
+        },
+        {
+          "en": "the loss of your integrity will have long-term consequences",
+          "zh": "丧失诚信会造成长期后果"
+        }
+      ],
+      "grammar": [
+        {
+          "focus": "While outperforming your rivals may provide short-term benefits",
+          "label": "句意与语法",
+          "body": "while 在此表示让步“虽然”；outperforming ... 作从句主语。"
+        }
+      ]
+    },
+    "real-s11": {
+      "translation": "拥有竞争对手能够提升事业表现的一个原因是，它会带来一种兴奋感，促使你更加努力工作。",
+      "readingSteps": [
+        {
+          "en": "One reason having a rival can enhance your venture's performance",
+          "zh": "拥有对手能提升事业表现的一个原因"
+        },
+        {
+          "en": "is that it creates a level of excitement",
+          "zh": "是它带来一种兴奋感"
+        },
+        {
+          "en": "that drives you to work harder",
+          "zh": "这种兴奋促使你更加努力"
+        }
+      ],
+      "grammar": [
+        {
+          "focus": "is that it creates a level of excitement",
+          "label": "句意与语法",
+          "body": "is that 后面解释原因；it 指拥有竞争对手这件事，后面的 that 指兴奋感并引出其作用。"
+        }
+      ]
+    },
+    "real-s12": {
+      "translation": "但这种想赢的急切心情也可能损害事业的成功，尤其是当它导致你做出冲动、不理智的决定时。",
+      "readingSteps": [
+        {
+          "en": "this eagerness to win may also hurt your venture's success",
+          "zh": "这种想赢的急切心情也可能损害事业的成功"
+        },
+        {
+          "en": "particularly when it causes you to make impulsive, insensible decisions",
+          "zh": "尤其是当它让你做出冲动、不理智的决定时"
+        }
+      ],
+      "grammar": [
+        {
+          "focus": "particularly when it causes you to make impulsive, insensible decisions",
+          "label": "句意与语法",
+          "body": "when 从句说明尤其容易造成损害的情况；it 指前面的 eagerness。"
+        }
+      ]
+    },
+    "real-s13": {
+      "translation": "不过，养成批判性思考的习惯就有可能避免这类代价高昂的错误，例如考虑相反观点和进行成本收益分析；对于复杂且可能决定事业未来的决策尤其如此。",
+      "readingSteps": [
+        {
+          "en": "it's possible to avoid such costly mistakes",
+          "zh": "有可能避免这种代价高昂的错误"
+        },
+        {
+          "en": "by making a habit of engaging in critical thinking",
+          "zh": "通过养成批判性思考的习惯"
+        },
+        {
+          "en": "such as considering opposing viewpoints and conducting cost-benefit analyses",
+          "zh": "例如考虑相反观点并进行成本收益分析"
+        },
+        {
+          "en": "especially for those decisions that are complex and can determine the future of your venture",
+          "zh": "尤其是那些复杂且可能决定事业未来的决策"
+        }
+      ],
+      "grammar": [
+        {
+          "focus": "by making a habit of engaging in critical thinking",
+          "label": "句意与语法",
+          "body": "by + 动词 ing 表示方式；make a habit of 表示养成……的习惯，such as 后列举具体做法。"
+        }
+      ]
+    },
+    "real-s14": {
+      "translation": "有竞争对手带来的急切感不仅可能让你做出更差的决定，还可能使你承担更大的风险，让事业陷入危险。",
+      "readingSteps": [
+        {
+          "en": "The sense of eagerness that comes with having a rival",
+          "zh": "有竞争对手带来的急切感"
+        },
+        {
+          "en": "can not only cause you to make poorer decisions",
+          "zh": "不仅可能使你做出更差的决定"
+        },
+        {
+          "en": "but it can also lead you to take greater risks",
+          "zh": "还可能使你承担更大的风险"
+        },
+        {
+          "en": "that put your venture in peril",
+          "zh": "这些风险让你的事业陷入危险"
+        }
+      ],
+      "grammar": [
+        {
+          "focus": "can not only cause you to make poorer decisions",
+          "label": "句意与语法",
+          "body": "not only ... but also ... 连接两种后果；末尾 that 指代 risks。"
+        }
+      ]
+    },
+    "real-s15": {
+      "translation": "克服竞争所引发、可能危及事业成功的风险影响，一种方法是留意自己的情绪状态，并主动观察这些情绪如何影响你的决策。",
+      "readingSteps": [
+        {
+          "en": "One way you can overcome the risk-inducing effects of rivalry",
+          "zh": "你克服竞争引发风险影响的一种方法"
+        },
+        {
+          "en": "that stand to endanger your venture's success",
+          "zh": "这些影响可能危及事业的成功"
+        },
+        {
+          "en": "is to remain attentive to your emotional state",
+          "zh": "是持续留意自己的情绪状态"
+        },
+        {
+          "en": "and actively monitor how such feelings are affecting your decision-making",
+          "zh": "并主动观察这些情绪如何影响你的决策"
+        }
+      ],
+      "grammar": [
+        {
+          "focus": "that stand to endanger your venture's success",
+          "label": "句意与语法",
+          "body": "that 从句修饰 effects；stand to 表示可能会，后面 is to 引出克服影响的方法。"
+        }
+      ]
+    }
+  },
+  "queued": true,
+  "answers": {
+    "0": {
+      "chosenIdx": 0,
+      "ok": false,
+      "guess": false,
+      "hintsUsed": 0
+    },
+    "1": {
+      "chosenIdx": 1,
+      "ok": true,
+      "guess": false,
+      "hintsUsed": 0
+    },
+    "2": {
+      "chosenIdx": 2,
+      "ok": false,
+      "guess": false,
+      "hintsUsed": 0
+    },
+    "3": {
+      "chosenIdx": 1,
+      "ok": false,
+      "guess": false,
+      "hintsUsed": 0
+    },
+    "4": {
+      "chosenIdx": 2,
+      "ok": false,
+      "guess": false,
+      "hintsUsed": 0
+    }
+  },
+  "notes": [],
+  "completedAt": "2026-12-05T00:34:58+08:00",
+  "finishedLogged": true,
+  "addedAt": "2026-12-05T00:34:58.006909+08:00"
+}

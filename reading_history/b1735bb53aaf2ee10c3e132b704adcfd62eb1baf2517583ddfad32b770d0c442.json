@@ -1,0 +1,1647 @@
+{
+  "id": "knowledge-game-psychology-004",
+  "title": "Meeting Without a Word: Focal Points and Coordination Games",
+  "level": "博弈心理学 · 第 04 课",
+  "subtitle": "策略直觉 · 谢林点与协调博弈",
+  "knowledgeCourse": "game-psychology",
+  "exam": {
+    "type": "other"
+  },
+  "source": {
+    "kind": "original",
+    "materialLabel": "博弈心理学基础 · 谢林点与协调博弈",
+    "passageLabel": "第 04 课 · 策略直觉与理性博弈",
+    "publisher": "参考 Thomas C. Schelling《The Strategy of Conflict》(1960) 协调博弈与焦点实验",
+    "library": [
+      {
+        "url": "https://plato.stanford.edu/entries/game-theory/",
+        "label": "Stanford Encyclopedia of Philosophy · Game Theory"
+      },
+      {
+        "url": "https://plato.stanford.edu/entries/prisoner-dilemma/",
+        "label": "Stanford Encyclopedia of Philosophy · Prisoner's Dilemma"
+      }
+    ],
+    "setNumberNote": "本课通过 Thomas Schelling 的纽约失联会面与分 100 美元实验，解释在无法沟通的协调博弈中，人们如何依赖文化线索与对称数字形成“不约而同”的谢林点。"
+  },
+  "paragraphs": [
+    {
+      "label": "P1",
+      "sentences": [
+        {
+          "sid": "p1s1",
+          "html": "Suppose you and a friend must meet in New York City tomorrow, yet you have lost all phone contact and never agreed on a time or place."
+        },
+        {
+          "sid": "p1s2",
+          "html": "In terms of pure mathematics, every single street corner and minute of the day is an equally good match, as long as both of you pick the same one."
+        },
+        {
+          "sid": "p1s3",
+          "html": "However, when economist Thomas Schelling asked people this question in the 1950s, most respondents did not guess at random."
+        },
+        {
+          "sid": "p1s4",
+          "html": "A striking majority chose noon at the information booth clock inside Grand Central Terminal."
+        },
+        {
+          "sid": "p1s5",
+          "html": "In a city of millions, noon felt like the natural center of the day, and that famous clock was a landmark everyone could picture."
+        }
+      ]
+    },
+    {
+      "label": "P2",
+      "sentences": [
+        {
+          "sid": "p2s1",
+          "html": "Schelling explained this shared instinct through what he called a focal point, later also known as a Schelling point."
+        },
+        {
+          "sid": "p2s2",
+          "html": "In a pure coordination game, both players share the exact same goal—such as finding each other in a crowd or finishing a shared task—rather than fighting over opposite interests."
+        },
+        {
+          "sid": "p2s3",
+          "html": "When direct talk is impossible, players find it useful to look for a mental cue that stands out to both minds at the same moment."
+        },
+        {
+          "sid": "p2s4",
+          "html": "A focal point wins not because math forces it, but because shared habits, famous landmarks, or natural symmetry make it obvious."
+        }
+      ]
+    },
+    {
+      "label": "P3",
+      "sentences": [
+        {
+          "sid": "p3s1",
+          "html": "Schelling tested the same idea with a simple money puzzle between two strangers."
+        },
+        {
+          "sid": "p3s2",
+          "html": "Each person had to write down a share of one hundred dollars without talking; if their two numbers added up to one hundred or less, both got what they wrote, otherwise neither received a cent."
+        },
+        {
+          "sid": "p3s3",
+          "html": "Mathematically, sixty-forty, seventy-thirty, and ninety-one-nine are all valid solutions where no dollar is wasted."
+        },
+        {
+          "sid": "p3s4",
+          "html": "Even though an equal split is far from the only mathematical answer, almost everyone wrote fifty-fifty because symmetry feels unmistakably fair and salient."
+        },
+        {
+          "sid": "p3s5",
+          "html": "If one player guessed sixty and the other also wrote sixty, their total would exceed one hundred and both would walk away empty-handed."
+        }
+      ]
+    },
+    {
+      "label": "P4",
+      "sentences": [
+        {
+          "sid": "p4s1",
+          "html": "Focal points work because each player is trying to read what the other person expects everyone in the group to notice first."
+        },
+        {
+          "sid": "p4s2",
+          "html": "Yet what feels obvious usually depends heavily on shared culture, daily habits, and local context."
+        },
+        {
+          "sid": "p4s3",
+          "html": "A landmark that New Yorkers picked effortlessly in 1958 may mean very little to two tourists visiting from another country today."
+        },
+        {
+          "sid": "p4s4",
+          "html": "In spite of this cultural limit, people still rely heavily on prominent cues whenever formal rules or open communication channels are missing."
+        }
+      ]
+    },
+    {
+      "label": "P5",
+      "sentences": [
+        {
+          "sid": "p5s1",
+          "html": "The same hidden psychology quietly shapes everyday bargaining, contract talks, and team collaboration at work."
+        },
+        {
+          "sid": "p5s2",
+          "html": "When business partners split profits, set a team meeting on the hour, or settle on a ten-percent discount, they are leaning on round numbers as focal points."
+        },
+        {
+          "sid": "p5s3",
+          "html": "Those tidy numbers are rarely proven to be optimal, yet they help both sides stop endless haggling and save face."
+        },
+        {
+          "sid": "p5s4",
+          "html": "In a tense deadlock, pointing to an existing precedent or a clean fifty-fifty split can turn an exhausting argument into an easy agreement."
+        }
+      ]
+    },
+    {
+      "label": "P6",
+      "sentences": [
+        {
+          "sid": "p6s1",
+          "html": "Whenever two sides want to cooperate but cannot talk freely, the first practical step is to look for the most visible common reference point."
+        },
+        {
+          "sid": "p6s2",
+          "html": "At the same time, you must check carefully whether the other person actually shares the same cultural map."
+        },
+        {
+          "sid": "p6s3",
+          "html": "A clever focal point usually bridges silent gaps in expectations unless the two players come from completely different worlds."
+        },
+        {
+          "sid": "p6s4",
+          "html": "By spotting—or even deliberately creating—clear shared reference points, modern teams coordinate faster and resolve delicate negotiations with far less friction."
+        }
+      ]
+    }
+  ],
+  "questions": [
+    {
+      "number": 1,
+      "prompt": "What did Thomas Schelling’s New York City thought experiment show?",
+      "promptZh": "托马斯·谢林的纽约会面思想实验说明了什么？",
+      "options": [
+        "A. People in New York always carry maps with Grand Central Terminal marked on them.",
+        "B. Without a phone, two friends can only meet by guessing a street corner completely at random.",
+        "C. Even when math treats all matching choices as equal, people converge on a culturally prominent time and place.",
+        "D. Noon is the only hour when Grand Central Terminal is open to the public."
+      ],
+      "optionsZh": [
+        "纽约人身上总会带着标有中央车站的地图。",
+        "没有手机时，两位朋友只能完全随机猜一个街角来碰面。",
+        "即使数学上所有匹配选项一样好，人们还是会集中选出在文化上最显眼的时间和地点。",
+        "正午十二点是中央车站唯一对公众开放的时段。"
+      ],
+      "answerIndex": 2,
+      "evidenceSid": "p1s4",
+      "cat": "实验与核心概念",
+      "pill": "实验与主旨",
+      "hints": [
+        {
+          "title": "对照第 1 段第 2 句与第 4 句",
+          "body": "数学上每分钟和每个街角都平等，但大多数人选了“正午 12 点 + 中央车站问询处时钟”。"
+        }
+      ],
+      "explain": "第 1 段对比了“纯数学上所有匹配点等价”和“现实中大多数人选正午中央车站问询处”，说明人们能靠显眼线索不约而同地完成协调。B 与 did not guess at random 相反。",
+      "assessment": "reading"
+    },
+    {
+      "number": 2,
+      "prompt": "In the $100 division puzzle, why did almost everyone choose 50–50?",
+      "promptZh": "在分 100 美元的谜题里，为什么几乎所有人都写 50–50？",
+      "options": [
+        "A. Because 50–50 was the only pair of numbers that added up to 100.",
+        "B. Because players were forbidden from writing numbers like 60 and 40.",
+        "C. Because equal division stands out as fair and symmetrical when players cannot talk.",
+        "D. Because players who wrote 50–50 received a bonus from the researcher."
+      ],
+      "optionsZh": [
+        "因为 50–50 是唯一一组相加等于 100 的数字。",
+        "因为参与者被禁止写出像 60 和 40 这样的数字。",
+        "因为在无法交谈时，平分作为对称方案显得格外公平且显眼。",
+        "因为写出 50–50 的参与者会从研究者那里拿到额外奖金。"
+      ],
+      "answerIndex": 2,
+      "evidenceSid": "p3s4",
+      "cat": "因果细节",
+      "pill": "细节与因果",
+      "hints": [
+        {
+          "title": "看第 3 段第 3–4 句",
+          "body": "注意 Even though 引导的让步和 because 后面的心理原因。"
+        }
+      ],
+      "explain": "第 3 段明确指出 60–40、70–30 等在数学上同样有效，并非唯一解，但平分因对称且显得公平、显眼而成为最强谢林点。A 与 far from the only mathematical answer 相反。",
+      "assessment": "reading"
+    },
+    {
+      "number": 3,
+      "prompt": "What limitation of focal points is emphasized in the fourth paragraph?",
+      "promptZh": "第四段强调了谢林点的哪项局限？",
+      "options": [
+        "A. Focal points only work when players are arguing over money.",
+        "B. What looks obvious depends on shared culture and context, so outsiders may miss the same cue.",
+        "C. Tourists in New York always pick Grand Central Terminal more often than locals.",
+        "D. Focal points stop working completely whenever formal rules are missing."
+      ],
+      "optionsZh": [
+        "谢林点只在人们争论钱的时候才起作用。",
+        "什么看起来显眼取决于共同的文化与语境，因此局外人可能注意不到同一线索。",
+        "纽约游客选择中央车站的频率总是高于当地人。",
+        "一旦缺少正式规则，谢林点就会完全失效。"
+      ],
+      "answerIndex": 1,
+      "evidenceSid": "p4s3",
+      "cat": "限定条件与限制",
+      "pill": "观点与限定",
+      "hints": [
+        {
+          "title": "注意第 4 段转折与例子",
+          "body": "看 usually depends on shared culture and context 以及 1958 年纽约人与当今外国游客的对比。"
+        }
+      ],
+      "explain": "p4s2–p4s3 说明显眼与否取决于共同文化和背景，1958 年纽约人脱口而出的地标对今天的外国游客未必有同样意义。D 与 p4s4“缺少正式规则时人们仍高度依赖显眼线索”相反。",
+      "assessment": "reading"
+    },
+    {
+      "number": 4,
+      "prompt": "Why do negotiators often settle on round numbers such as a 10% discount or an on-the-hour meeting?",
+      "promptZh": "为什么谈判者常常落定在“打九折”或“整点开会”这类整数上？",
+      "options": [
+        "A. Round numbers serve as clear focal points that reduce haggling and help both sides agree.",
+        "B. Round numbers have been mathematically proven to maximize profits in every deal.",
+        "C. Negotiators are required by law to avoid odd percentages.",
+        "D. Round numbers guarantee that both sides share the exact same cultural background."
+      ],
+      "optionsZh": [
+        "整数能充当清晰的谢林点，减少讨价还价并帮助双方达成一致。",
+        "整数已被数学证明能在每笔交易中最大化利润。",
+        "法律要求谈判者避开带零头的百分比。",
+        "整数能保证双方拥有完全相同的文化背景。"
+      ],
+      "answerIndex": 0,
+      "evidenceSid": "p5s3",
+      "cat": "作者解释",
+      "pill": "细节与观点",
+      "hints": [
+        {
+          "title": "看第 5 段第 2–3 句",
+          "body": "原文先否定“已被证明最优”（rarely proven to be optimal），再说明它们实际起到的作用。"
+        }
+      ],
+      "explain": "第 5 段指出整数很少被证明是数学最优，但能充当清晰的参照点，帮双方停止无休止的拉扯、保住体面并快速达成一致。B 与 rarely proven to be optimal 相反。",
+      "assessment": "reading"
+    },
+    {
+      "number": 5,
+      "prompt": "Two freelancers from different cities co-create a small online course and earn $1,200, but they never discussed how to split the revenue before launch. One proposes 50–50, while the other spent extra hours editing videos. Which response best uses this lesson?",
+      "promptZh": "两位来自不同城市的自由职业者合作做了一门线上小课，赚了 1200 美元，但上线前忘了约定怎么分账。一人提议五五平分，另一人却额外花了很多时间剪辑视频。哪种回应最符合本课的思路？",
+      "options": [
+        "A. Insist that 50–50 is the only mathematically valid way to divide $1,200.",
+        "B. Stop all communication and guess what share the partner wrote down in private.",
+        "C. Recognize that 50–50 is a strong focal point, and if extra editing work matters, introduce a clear shared rule or precedent before the next project.",
+        "D. Assume the partner from another city must share the exact same unwritten expectations about editing hours."
+      ],
+      "optionsZh": [
+        "坚持认为 50–50 是数学上唯一合法的 1200 美元分法。",
+        "切断一切沟通，私下猜对方心里写的是多少比例。",
+        "认清五五平分之所以有吸引力是因为它是强谢林点；如果额外剪辑工作量很重要，应在下一轮前把清晰规则或先例摆在明面。",
+        "想当然认定来自另一座城市的搭档对剪辑工时一定有完全相同的默契预期。"
+      ],
+      "answerIndex": 2,
+      "evidenceSid": "p6s4",
+      "cat": "概念应用 · 参照点与谈判",
+      "pill": "概念应用",
+      "hints": [
+        {
+          "title": "结合第 5–6 段",
+          "body": "五五平分是最强的默认参照点，但当两人背景或投入不同时，需要主动建立清晰的共同参照点。"
+        }
+      ],
+      "explain": "在事先没约定时，50–50 会自然成为最强谢林点，但两人对剪辑付出的预期可能不同（第 4、6 段提到的文化/背景差异）。C 既看懂了 50–50 作为焦点的力量，又主动用清晰规则建立共同参照点，最符合全篇思路。",
+      "assessment": "application"
+    }
+  ],
+  "sentenceAnalysis": {
+    "p1s1": {
+      "translation": "假设你和一位朋友明天必须在纽约市见面，但你们已经失去了所有电话联系，而且从未约定过时间或地点。",
+      "readingSteps": [
+        {
+          "role": "假设主干",
+          "en": "Suppose you and a friend must meet in New York City tomorrow",
+          "zh": "假设你和一位朋友明天必须在纽约市碰面"
+        },
+        {
+          "role": "转折分句",
+          "en": "yet you have lost all phone contact",
+          "zh": "但你们已经失去了所有电话联系"
+        },
+        {
+          "role": "并列分句",
+          "en": "and never agreed on a time or place",
+          "zh": "而且从未约定过时间或地点"
+        }
+      ],
+      "vocab": [
+        {
+          "word": "suppose",
+          "pos": "v.",
+          "zh": "假设、设想",
+          "note": "置于句首引导思想实验，作用相当于 If"
+        },
+        {
+          "word": "contact",
+          "pos": "n.",
+          "zh": "联系、联络",
+          "note": "lose phone contact 指彻底断联、打不通电话"
+        }
+      ],
+      "phrases": [
+        {
+          "en": "agree on",
+          "zh": "就……达成一致、约定好",
+          "note": "固定搭配介词 on，后接双方商定的具体事项（时间、地点、价格等）"
+        }
+      ],
+      "grammar": [
+        {
+          "label": "情态词 must 设定硬目标与并列省略",
+          "tag": "限定词避坑",
+          "focus": "Suppose you and a friend must meet in New York City tomorrow, yet you have lost all phone contact and never agreed on a time or place",
+          "body": "must meet 设定了“必须会合”的刚性协调目标，紧接着 yet 转折抛出“无法联络且未事先约定”的限制；and 后省略了重复主语 you（亦可看作一般过去时 never agreed 与现在完成时 have lost 并列说明当前困境）。"
+        }
+      ]
+    },
+    "p1s2": {
+      "translation": "就纯数学而言，只要你们俩选的是同一个，一天中的每一个街角和每一分钟都是同样好的匹配。",
+      "readingSteps": [
+        {
+          "role": "范围状语",
+          "en": "In terms of pure mathematics",
+          "zh": "就纯数学而言"
+        },
+        {
+          "role": "主干",
+          "en": "every single street corner and minute of the day is an equally good match",
+          "zh": "一天里的每一个街角和每一分钟都是同样好的匹配"
+        },
+        {
+          "role": "条件从句",
+          "en": "as long as both of you pick the same one",
+          "zh": "只要你们俩选的是同一个"
+        }
+      ],
+      "vocab": [
+        {
+          "word": "pure",
+          "pos": "adj.",
+          "zh": "纯粹的、纯理论的",
+          "note": "pure mathematics 强调不掺杂人类文化与心理线索的纯数理视角"
+        },
+        {
+          "word": "match",
+          "pos": "n.",
+          "zh": "匹配、成功对接的结果",
+          "note": "熟词僻义：此处不是“比赛”或“火柴”，指两人的选择恰好重合"
+        }
+      ],
+      "phrases": [
+        {
+          "en": "In terms of",
+          "zh": "就……而言、从……角度看",
+          "note": "高频维度限定短语，切勿拆字直译成“在条款里”"
+        },
+        {
+          "en": "as long as",
+          "zh": "只要",
+          "note": "引出“所有点同等有效”的唯一前提：双方选到同一处"
+        }
+      ],
+      "grammar": [
+        {
+          "label": "高频信号词 In terms of 与 every 主谓一致",
+          "tag": "重点复现",
+          "focus": "In terms of pure mathematics, every single street corner and minute of the day is an equally good match",
+          "body": "In terms of 固定译为“就……而言”，用来切分讨论视角；主语 every single street corner and minute of the day 由 every 统领两个并列单数名词，在语法上仍作单数处理，因此谓语动词用 is 而不用 are；句尾 the same one 回指任一“地点+时间”组合。"
+        }
+      ]
+    },
+    "p1s3": {
+      "translation": "然而，当经济学家托马斯·谢林在 20 世纪 50 年代向人们提出这个问题时，大多数受访者并没有随机乱猜。",
+      "readingSteps": [
+        {
+          "role": "时间从句",
+          "en": "However, when economist Thomas Schelling asked people this question in the 1950s",
+          "zh": "然而，当经济学家托马斯·谢林在 20 世纪 50 年代问人们这个问题时"
+        },
+        {
+          "role": "主干",
+          "en": "most respondents did not guess at random",
+          "zh": "大多数受访者并没有随机乱猜"
+        }
+      ],
+      "vocab": [
+        {
+          "word": "respondent",
+          "pos": "n.",
+          "zh": "受访者、调查回答者",
+          "note": "动词 respond（回答）派生的名词，社科实验阅读高频词"
+        },
+        {
+          "word": "random",
+          "pos": "n./adj.",
+          "zh": "随机、任意",
+          "note": "在 at random 中固定构成副词短语，表示“毫无规律地乱猜”"
+        }
+      ],
+      "phrases": [
+        {
+          "en": "at random",
+          "zh": "随机地、胡乱地",
+          "note": "固定介词短语，直接与前句“数学上各点等价”形成反差"
+        }
+      ],
+      "grammar": [
+        {
+          "label": "转折信号 However 与范围限定 most",
+          "focus": "However, when economist Thomas Schelling asked people this question in the 1950s, most respondents did not guess at random",
+          "body": "句首 However 扭转前句的纯数学推论，引出真实实验结果；主语用 most respondents（大多数受访者）而非 all，精确反映实验统计特征，in the 1950s 表示“20 世纪 50 年代”。"
+        }
+      ]
+    },
+    "p1s4": {
+      "translation": "占惊人比例的多数人都不约而同地选择了正午十二点，地点就在中央车站问询处的时钟下。",
+      "readingSteps": [
+        {
+          "role": "主干",
+          "en": "A striking majority chose noon",
+          "zh": "占惊人比例的多数人选择了正午十二点"
+        },
+        {
+          "role": "地点状语",
+          "en": "at the information booth clock inside Grand Central Terminal",
+          "zh": "在中央车站问询处的时钟下"
+        }
+      ],
+      "vocab": [
+        {
+          "word": "striking",
+          "pos": "adj.",
+          "zh": "惊人的、引人注目的",
+          "note": "来自 strike（震撼／打动），修饰 majority 表比例高得令人意外，勿误译成“罢工的”"
+        },
+        {
+          "word": "majority",
+          "pos": "n.",
+          "zh": "大多数、过半群体",
+          "note": "A striking majority 指压倒性多数，强调高度趋同"
+        },
+        {
+          "word": "terminal",
+          "pos": "n.",
+          "zh": "总站、交通枢纽站",
+          "note": "熟词僻义：Grand Central Terminal 是纽约中央车站，此处非“电脑终端”或“绝症晚期的”"
+        }
+      ],
+      "phrases": [
+        {
+          "en": "information booth",
+          "zh": "问询处、服务台",
+          "note": "booth 指小亭／服务柜台，此处作定语修饰 clock"
+        }
+      ],
+      "grammar": [
+        {
+          "label": "由小到大的双层地点状语",
+          "focus": "at the information booth clock inside Grand Central Terminal",
+          "body": "英文定位习惯从小地点写到大地点：先用 at 点出具体碰面点（问询处时钟），再用 inside 标明它所在的宏大地标（中央车站）；译成中文时按从大到小顺过来更自然。"
+        }
+      ]
+    },
+    "p1s5": {
+      "translation": "在一座拥有数百万人口的城市里，正午感觉就像一天中天然的中心，而那座著名的时钟也是每个人脑海中都能浮现的地标。",
+      "readingSteps": [
+        {
+          "role": "地点状语",
+          "en": "In a city of millions",
+          "zh": "在一座数百万人口的城市里"
+        },
+        {
+          "role": "主干",
+          "en": "noon felt like the natural center of the day",
+          "zh": "正午感觉像一天中天然的中心"
+        },
+        {
+          "role": "并列分句",
+          "en": "and that famous clock was a landmark",
+          "zh": "而那座著名的时钟是一处地标"
+        },
+        {
+          "role": "定语从句",
+          "en": "everyone could picture",
+          "zh": "每个人脑中都能想到的"
+        }
+      ],
+      "vocab": [
+        {
+          "word": "landmark",
+          "pos": "n.",
+          "zh": "地标、标志性建筑",
+          "note": "也常引申为“里程碑”，本课取具体地理标志义"
+        },
+        {
+          "word": "picture",
+          "pos": "v.",
+          "zh": "在脑海中浮现、想象出",
+          "note": "熟词僻义：此处作动词紧跟情态词 could，不要只认名词“图画”"
+        }
+      ],
+      "phrases": [
+        {
+          "en": "a city of millions",
+          "zh": "数百万人口的城市",
+          "note": "of millions 作后置定语突出城市体量庞大，反衬不约而同选到同一点有多神奇"
+        },
+        {
+          "en": "feel like",
+          "zh": "感觉像是、让人觉得如同",
+          "note": "强调这是人类直觉感受而非数学定理"
+        }
+      ],
+      "grammar": [
+        {
+          "label": "省略关系代词的定语从句",
+          "tag": "省略陷阱",
+          "focus": "a landmark everyone could picture",
+          "body": "everyone could picture 紧贴在名词 a landmark 后面作定语从句，中间省略了作 picture 宾语的关系代词 that/which；遇到“名词 + 新主语 + 动词”紧挨出现时，要迅速识别出定语从句，避免把 everyone 误拆成独立句子。"
+        }
+      ]
+    },
+    "p2s1": {
+      "translation": "谢林通过他称之为“焦点”（后来也被称为“谢林点”）的概念，解释了这种共同的直觉。",
+      "readingSteps": [
+        {
+          "role": "主干",
+          "en": "Schelling explained this shared instinct",
+          "zh": "谢林解释了这种共同的直觉"
+        },
+        {
+          "role": "方式状语",
+          "en": "through what he called a focal point",
+          "zh": "通过他称之为“焦点”的概念"
+        },
+        {
+          "role": "后置定语",
+          "en": "later also known as a Schelling point",
+          "zh": "后来也被称为“谢林点”"
+        }
+      ],
+      "vocab": [
+        {
+          "word": "instinct",
+          "pos": "n.",
+          "zh": "直觉、本能倾向",
+          "note": "shared instinct 指无需沟通便彼此相通的群体直觉"
+        },
+        {
+          "word": "focal",
+          "pos": "adj.",
+          "zh": "焦点的、聚集注意力的",
+          "note": "由 focus 派生，focal point 是博弈论核心术语“焦点／谢林点”"
+        }
+      ],
+      "phrases": [
+        {
+          "en": "focal point",
+          "zh": "焦点、聚焦参照点",
+          "note": "全篇核心概念，指在缺乏沟通时双方默认会同时选中的突出选项"
+        },
+        {
+          "en": "known as",
+          "zh": "被称为、以……著称",
+          "note": "过去分词短语引导补充名称，省略了 which was"
+        }
+      ],
+      "grammar": [
+        {
+          "label": "形近词 through 与 what 介词宾语从句",
+          "tag": "重点复现",
+          "focus": "through what he called a focal point, later also known as a Schelling point",
+          "body": "through（含字母 r）为介词，意为“通过、借助”，切勿与连词 though（尽管）或 thought（想法）混淆；what he called a focal point 作 through 的宾语从句（what 作 called 宾语，a focal point 作宾补）；逗号后的 later also known as ... 补充修饰 a focal point。"
+        }
+      ]
+    },
+    "p2s2": {
+      "translation": "在纯协调博弈中，双方拥有完全相同的目标——例如在人群中找到彼此或共同完成一项任务——而不是为了相反的利益争斗。",
+      "readingSteps": [
+        {
+          "role": "范围状语",
+          "en": "In a pure coordination game",
+          "zh": "在纯协调博弈中"
+        },
+        {
+          "role": "主干",
+          "en": "both players share the exact same goal",
+          "zh": "双方拥有完全相同的目标"
+        },
+        {
+          "role": "同位举例",
+          "en": "—such as finding each other in a crowd or finishing a shared task—",
+          "zh": "——例如在人群中找到彼此或完成共同任务——"
+        },
+        {
+          "role": "对比状语",
+          "en": "rather than fighting over opposite interests",
+          "zh": "而不是为了相反的利益争斗"
+        }
+      ],
+      "vocab": [
+        {
+          "word": "coordination",
+          "pos": "n.",
+          "zh": "协调、步调一致",
+          "note": "动词 coordinate 的名词形式，指双方利益一致、难点只在“对齐选择”"
+        },
+        {
+          "word": "interest",
+          "pos": "n.",
+          "zh": "利益、利害关系",
+          "note": "熟词僻义：复数 interests 在博弈与社科文本中多指“利益”，而非“兴趣爱好”"
+        }
+      ],
+      "phrases": [
+        {
+          "en": "fight over",
+          "zh": "为……争斗、争夺",
+          "note": "over 后接争抢的对象（opposite interests 相反的利益）"
+        },
+        {
+          "en": "rather than",
+          "zh": "而不是",
+          "note": "将“合作对齐”与“利益对抗”直接对立起来"
+        }
+      ],
+      "grammar": [
+        {
+          "label": "双破折号插入举例与主干直连",
+          "focus": "both players share the exact same goal—such as finding each other in a crowd or finishing a shared task—rather than fighting over opposite interests",
+          "body": "双破折号内用 such as + 两个并列动名词（finding ... or finishing ...）具体举例解释 goal；读长句时先跳过破折号把主干与 rather than fighting ... 连起来看，立刻就能抓住纯协调博弈的本质特征。"
+        }
+      ]
+    },
+    "p2s3": {
+      "translation": "当无法直接交谈时，参与者会发现寻找一条同时在双方脑海中跳出来的心理线索很有用。",
+      "readingSteps": [
+        {
+          "role": "时间条件从句",
+          "en": "When direct talk is impossible",
+          "zh": "当无法直接交谈时"
+        },
+        {
+          "role": "主干",
+          "en": "players find it useful to look for a mental cue",
+          "zh": "参与者会觉得寻找一条心理线索很有用"
+        },
+        {
+          "role": "定语从句",
+          "en": "that stands out to both minds at the same moment",
+          "zh": "一条同时在双方脑海里显得突出的线索"
+        }
+      ],
+      "vocab": [
+        {
+          "word": "cue",
+          "pos": "n.",
+          "zh": "线索、提示信号",
+          "note": "心理学高频词，指触发共同联想的关键提示"
+        },
+        {
+          "word": "mental",
+          "pos": "adj.",
+          "zh": "心理上的、头脑中的",
+          "note": "mental cue 指无需白纸黑字、靠心智联想捕捉到的提示"
+        }
+      ],
+      "phrases": [
+        {
+          "en": "stand out",
+          "zh": "显眼、脱颖而出",
+          "note": "比喻某选项从众多平庸备选中跳脱出来"
+        },
+        {
+          "en": "at the same moment",
+          "zh": "在同一时刻、同时",
+          "note": "强调双方大脑“同步”注意到它，单方显眼无法完成协调"
+        }
+      ],
+      "grammar": [
+        {
+          "label": "形式宾语 find it + adj. + to do",
+          "tag": "重点复现",
+          "focus": "players find it useful to look for a mental cue",
+          "body": "it 为形式宾语，useful 作宾语补足语，真正的宾语是后面的不定式 to look for a mental cue；顺读时直接理解成“觉得寻找心理线索很有用”，切忌把 it 误译为某个具体物体。其后 that 定语从句精准修饰 a mental cue。"
+        }
+      ]
+    },
+    "p2s4": {
+      "translation": "焦点之所以胜出，并不是因为数学强迫如此，而是因为共同的习惯、著名地标或天然对称让它显而易见。",
+      "readingSteps": [
+        {
+          "role": "主干",
+          "en": "A focal point wins",
+          "zh": "一个焦点之所以胜出"
+        },
+        {
+          "role": "否定原因从句",
+          "en": "not because math forces it",
+          "zh": "并不是因为数学强迫它如此"
+        },
+        {
+          "role": "肯定原因从句",
+          "en": "but because shared habits, famous landmarks, or natural symmetry make it obvious",
+          "zh": "而是因为共同习惯、著名地标或天然对称让它显而易见"
+        }
+      ],
+      "vocab": [
+        {
+          "word": "symmetry",
+          "pos": "n.",
+          "zh": "对称、均等对称性",
+          "note": "既是几何对称，也是下文“50–50 平分”让人一眼相中的心理来源"
+        },
+        {
+          "word": "obvious",
+          "pos": "adj.",
+          "zh": "显而易见的、不言自明的",
+          "note": "此处作 make it obvious 中的宾语补足语"
+        }
+      ],
+      "phrases": [
+        {
+          "en": "not because ... but because ...",
+          "zh": "不是因为……而是因为……",
+          "note": "排他性因果对比句型，前半否定假原因，后半点出真原因"
+        }
+      ],
+      "grammar": [
+        {
+          "label": "因果对比结构 not because ... but because ...",
+          "focus": "not because math forces it, but because shared habits, famous landmarks, or natural symmetry make it obvious",
+          "body": "两个 because 原因从句通过 not ... but ... 形成鲜明对照，先划清与纯数学强制的界限，再并列给出心理显眼性的三大来源；make it obvious 属于“make + 宾语 + 形容词宾补”结构。"
+        }
+      ]
+    },
+    "p3s1": {
+      "translation": "谢林还在两个陌生人之间用一个简单的分钱谜题测试了同样的想法。",
+      "readingSteps": [
+        {
+          "role": "主干",
+          "en": "Schelling tested the same idea",
+          "zh": "谢林测试了同样的想法"
+        },
+        {
+          "role": "方式状语",
+          "en": "with a simple money puzzle",
+          "zh": "用一个简单的分钱谜题"
+        },
+        {
+          "role": "后置定语",
+          "en": "between two strangers",
+          "zh": "在两个陌生人之间进行的"
+        }
+      ],
+      "vocab": [
+        {
+          "word": "stranger",
+          "pos": "n.",
+          "zh": "陌生人",
+          "note": "特意强调双方素不相识，排除私人默契的干扰"
+        }
+      ],
+      "phrases": [
+        {
+          "en": "money puzzle",
+          "zh": "分钱谜题、金钱博弈题",
+          "note": "with 引出实验载体，将焦点概念从“空间会面”扩展到“利益分配”"
+        }
+      ],
+      "grammar": [
+        {
+          "label": "双介词短语交代实验工具与对象",
+          "focus": "with a simple money puzzle between two strangers",
+          "body": "with ... 作方式状语交代实验设计，其内再用 between two strangers 作后置定语修饰 puzzle，简洁点出无预先沟通、无私人关系的实验条件。"
+        }
+      ]
+    },
+    "p3s2": {
+      "translation": "每人必须在不交谈的情况下写下自己要分走一百美元中的多少；如果两人的数字相加不超过一百，双方就各自拿到所写的金额，否则两人都一分拿不到。",
+      "readingSteps": [
+        {
+          "role": "主干",
+          "en": "Each person had to write down a share of one hundred dollars without talking",
+          "zh": "每人必须在不交谈的情况下写下 100 美元中的一份"
+        },
+        {
+          "role": "条件从句",
+          "en": "if their two numbers added up to one hundred or less",
+          "zh": "如果两人的两个数字相加不超过 100"
+        },
+        {
+          "role": "结果分句",
+          "en": "both got what they wrote",
+          "zh": "双方就各自拿到自己写下的金额"
+        },
+        {
+          "role": "转折结果",
+          "en": "otherwise neither received a cent",
+          "zh": "否则两人都一分钱拿不到"
+        }
+      ],
+      "vocab": [
+        {
+          "word": "share",
+          "pos": "n.",
+          "zh": "份额、一份",
+          "note": "熟词僻义：此处作名词指“自己主张分走的那一份”，而非动词“分享”"
+        },
+        {
+          "word": "cent",
+          "pos": "n.",
+          "zh": "美分",
+          "note": "neither received a cent 意为“谁也拿不到一分钱”，强化失配惩罚"
+        }
+      ],
+      "phrases": [
+        {
+          "en": "write down",
+          "zh": "写下、记下",
+          "note": "与 without talking 搭配，说明双方只能独立暗箱出价"
+        },
+        {
+          "en": "add up to",
+          "zh": "加起来总计达到",
+          "note": "固定动词短语，后接总和上限 one hundred or less"
+        }
+      ],
+      "grammar": [
+        {
+          "label": "分号展开规则、what 从句与连词 otherwise",
+          "focus": "if their two numbers added up to one hundred or less, both got what they wrote, otherwise neither received a cent",
+          "body": "分号前交代实验操作，分号后交代收益规则：if 从句给出达标条件（总和 ≤ 100），主句中 what they wrote 为宾语从句作 got 的宾语；otherwise（否则）引出超额后果，neither 指“两者皆不”。"
+        }
+      ]
+    },
+    "p3s3": {
+      "translation": "从数学上看，60–40、70–30 和 91–9 都是没有浪费一美元的有效解。",
+      "readingSteps": [
+        {
+          "role": "视角状语",
+          "en": "Mathematically",
+          "zh": "从数学上看"
+        },
+        {
+          "role": "主干",
+          "en": "sixty-forty, seventy-thirty, and ninety-one-nine are all valid solutions",
+          "zh": "60–40、70–30 和 91–9 全都是有效解"
+        },
+        {
+          "role": "定语从句",
+          "en": "where no dollar is wasted",
+          "zh": "在这些解里没有一美元被浪费"
+        }
+      ],
+      "vocab": [
+        {
+          "word": "mathematically",
+          "pos": "adv.",
+          "zh": "从数学上看、在数学层面",
+          "note": "放句首作评注性状语，修饰整句的讨论角度"
+        },
+        {
+          "word": "valid",
+          "pos": "adj.",
+          "zh": "有效的、符合规则的",
+          "note": "在博弈语境中表示完全满足得分条件的合法方案"
+        },
+        {
+          "word": "solution",
+          "pos": "n.",
+          "zh": "解、方案",
+          "note": "与数学问题呼应，说明满足相加等于 100 的组合有无数个"
+        }
+      ],
+      "phrases": [],
+      "grammar": [
+        {
+          "label": "关系副词 where 引导抽象定语从句",
+          "focus": "valid solutions where no dollar is wasted",
+          "body": "where 不只修饰物理地点，此处指代抽象的“方案／解之中”（相当于 in which），引导定语从句修饰 solutions，说明只要加起来正好等于 100 就不存在浪费。"
+        }
+      ]
+    },
+    "p3s4": {
+      "translation": "尽管平分远非唯一的数学答案，几乎所有人都写了 50–50，因为对称让人觉得毫无疑问地公平且显眼。",
+      "readingSteps": [
+        {
+          "role": "让步从句",
+          "en": "Even though an equal split is far from the only mathematical answer",
+          "zh": "尽管平分远非唯一的数学答案"
+        },
+        {
+          "role": "主干",
+          "en": "almost everyone wrote fifty-fifty",
+          "zh": "几乎所有人都写了 50–50"
+        },
+        {
+          "role": "原因从句",
+          "en": "because symmetry feels unmistakably fair and salient",
+          "zh": "因为对称让人感到毫无疑问地公平且显眼"
+        }
+      ],
+      "vocab": [
+        {
+          "word": "split",
+          "pos": "n.",
+          "zh": "分成、分配方案",
+          "note": "an equal split 指“均分／平分”，对应动词用法“切分”"
+        },
+        {
+          "word": "unmistakably",
+          "pos": "adv.",
+          "zh": "毫无疑问地、清晰无误地",
+          "note": "un- + mistake + -ably，强调公平感直击人心、不会看错"
+        },
+        {
+          "word": "salient",
+          "pos": "adj.",
+          "zh": "突出的、显眼的",
+          "note": "认知心理学与博弈论高频词，指最先抓住注意力、鹤立鸡群的特征"
+        }
+      ],
+      "phrases": [
+        {
+          "en": "far from",
+          "zh": "远非、远远不是",
+          "note": "比 not 语气更强，强调数学上其实还有大量其他解"
+        },
+        {
+          "en": "fifty-fifty",
+          "zh": "五五平分、各半",
+          "note": "此处名词化作 wrote 的宾语，指代 50 对 50 的分配方案"
+        }
+      ],
+      "grammar": [
+        {
+          "label": "让步连词 Even though 与前因后果夹击",
+          "tag": "重点复现",
+          "focus": "Even though an equal split is far from the only mathematical answer",
+          "body": "Even though 是从属连词，后接完整主谓从句（对比第 4 段介词短语 In spite of 接名词短语）；主句用 almost everyone 精准呈现实验结果，再用 because 从句点出对称性带来的双重心理优势（fair and salient）。"
+        }
+      ]
+    },
+    "p3s5": {
+      "translation": "如果一方猜 60 而另一方也写了 60，两人的总和就会超过 100，结果双方都会空手而归。",
+      "readingSteps": [
+        {
+          "role": "条件从句",
+          "en": "If one player guessed sixty and the other also wrote sixty",
+          "zh": "如果一方猜 60 而另一方也写了 60"
+        },
+        {
+          "role": "主干",
+          "en": "their total would exceed one hundred",
+          "zh": "两人的总和就会超过 100"
+        },
+        {
+          "role": "并列结果",
+          "en": "and both would walk away empty-handed",
+          "zh": "结果双方都会空手而归"
+        }
+      ],
+      "vocab": [
+        {
+          "word": "exceed",
+          "pos": "v.",
+          "zh": "超过、超出",
+          "note": "ex-（向外）+ ceed（走），比 go over 更书面紧凑"
+        },
+        {
+          "word": "empty-handed",
+          "pos": "adj./adv.",
+          "zh": "空手地、一无所获地",
+          "note": "复合词作主语补足语／状语，生动描绘协调失败的后果"
+        }
+      ],
+      "phrases": [
+        {
+          "en": "walk away empty-handed",
+          "zh": "空手而归、两手空空地离开",
+          "note": "固定形象表达，指博弈破裂后谁都没拿到任何收益"
+        }
+      ],
+      "grammar": [
+        {
+          "label": "虚拟条件句推演失配风险",
+          "focus": "If one player guessed sixty and the other also wrote sixty, their total would exceed one hundred and both would walk away empty-handed",
+          "body": "If 从句用过去式 guessed / wrote，主句配 would exceed 与 would walk away，构成对反事实假设的虚拟推演，解释为何不对称数字极易撞车；one ... the other ... 精准对应博弈双方。"
+        }
+      ]
+    },
+    "p4s1": {
+      "translation": "焦点之所以管用，是因为每位参与者都在试图读懂对方预料群体里所有人都会最先注意到什么。",
+      "readingSteps": [
+        {
+          "role": "主干",
+          "en": "Focal points work",
+          "zh": "焦点之所以起作用"
+        },
+        {
+          "role": "原因从句",
+          "en": "because each player is trying to read",
+          "zh": "是因为每位参与者都在试图揣摩"
+        },
+        {
+          "role": "宾语从句",
+          "en": "what the other person expects everyone in the group to notice first",
+          "zh": "对方预料群体中所有人都会最先注意到什么"
+        }
+      ],
+      "vocab": [
+        {
+          "word": "work",
+          "pos": "v.",
+          "zh": "起作用、行得通",
+          "note": "熟词僻义：主语为抽象机制 focal points 时，work 意为“生效、奏效”"
+        },
+        {
+          "word": "read",
+          "pos": "v.",
+          "zh": "揣摩、读懂（心思）",
+          "note": "熟词僻义：不是“阅读文字”，而是“猜透对方心理预期”"
+        }
+      ],
+      "phrases": [
+        {
+          "en": "expect ... to do",
+          "zh": "预料／预期某人会做某事",
+          "note": "此处嵌套在 what 从句中，体现“预判对方的预判”"
+        }
+      ],
+      "grammar": [
+        {
+          "label": "多层嵌套的“高阶预期”宾语从句",
+          "tag": "长难句拆解",
+          "focus": "what the other person expects everyone in the group to notice first",
+          "body": "what 引导宾语从句作 read 的宾语；从句骨架是 the other person expects everyone (in the group) to notice what first，what 充当不定式 to notice 的宾语，一句话精准写出“我猜你觉得大家会最先看到什么”的心理嵌套。"
+        }
+      ]
+    },
+    "p4s2": {
+      "translation": "然而，什么让人觉得显而易见，通常高度取决于共同的文化、日常习惯和当地语境。",
+      "readingSteps": [
+        {
+          "role": "主语从句",
+          "en": "Yet what feels obvious",
+          "zh": "然而什么让人觉得显而易见"
+        },
+        {
+          "role": "主干",
+          "en": "usually depends heavily on shared culture, daily habits, and local context",
+          "zh": "通常高度取决于共同的文化、日常习惯和本地语境"
+        }
+      ],
+      "vocab": [
+        {
+          "word": "context",
+          "pos": "n.",
+          "zh": "语境、具体背景",
+          "note": "local context 指当地人共享的生活环境与常识背景"
+        },
+        {
+          "word": "obvious",
+          "pos": "adj.",
+          "zh": "显而易见的",
+          "note": "在系动词 feels 后作表语，说明“显眼”其实是主观文化感受"
+        }
+      ],
+      "phrases": [
+        {
+          "en": "depend heavily on",
+          "zh": "高度取决于、非常依赖",
+          "note": "副词 heavily 修饰 depend，强调文化因素的权重很大"
+        }
+      ],
+      "grammar": [
+        {
+          "label": "what 主语从句与限定副词 usually",
+          "tag": "限定词避坑",
+          "focus": "what feels obvious usually depends heavily on",
+          "body": "what feels obvious 整体作句子主语，表抽象单一概念，故谓语用单数 depends；Yet 引出焦点机制的局限，usually 保持严谨限定（“通常依赖”，并非完全没有跨文化共性）。"
+        }
+      ]
+    },
+    "p4s3": {
+      "translation": "1958 年纽约人毫不费力就能挑出的地标，对今天从另一个国家前来的两位游客而言也许意义寥寥。",
+      "readingSteps": [
+        {
+          "role": "主干",
+          "en": "A landmark",
+          "zh": "一座地标"
+        },
+        {
+          "role": "定语从句",
+          "en": "that New Yorkers picked effortlessly in 1958",
+          "zh": "1958 年纽约人毫不费力就能挑出的"
+        },
+        {
+          "role": "主句谓语",
+          "en": "may mean very little",
+          "zh": "也许意义寥寥"
+        },
+        {
+          "role": "对象状语",
+          "en": "to two tourists visiting from another country today",
+          "zh": "对今天从别国来访的两位游客而言"
+        }
+      ],
+      "vocab": [
+        {
+          "word": "effortlessly",
+          "pos": "adv.",
+          "zh": "毫不费力地、脱口而出地",
+          "note": "effort（努力）+ -less（无）+ -ly，凸显当地人对共同地标的自然默契"
+        }
+      ],
+      "phrases": [
+        {
+          "en": "mean very little to",
+          "zh": "对……几乎没有意义、没什么分量",
+          "note": "委婉否定表达，比 mean nothing 更具现实分寸感"
+        }
+      ],
+      "grammar": [
+        {
+          "label": "情态限定词 may 与前后双定语",
+          "tag": "限定词避坑",
+          "focus": "A landmark that New Yorkers picked effortlessly in 1958 may mean very little",
+          "body": "主语 A landmark 被定语从句 that New Yorkers picked effortlessly in 1958 拉长，须直接找准谓语 may mean；情态动词 may（也许）避免一刀切，句尾 visiting from another country today 为现在分词短语作后置定语修饰 tourists。"
+        }
+      ]
+    },
+    "p4s4": {
+      "translation": "尽管存在这种文化局限，但每当缺少正式规则或公开沟通渠道时，人们依然高度依赖显眼的线索。",
+      "readingSteps": [
+        {
+          "role": "让步状语",
+          "en": "In spite of this cultural limit",
+          "zh": "尽管存在这种文化局限"
+        },
+        {
+          "role": "主干",
+          "en": "people still rely heavily on prominent cues",
+          "zh": "人们依然高度依赖显眼的线索"
+        },
+        {
+          "role": "时间条件从句",
+          "en": "whenever formal rules or open communication channels are missing",
+          "zh": "每当正式规则或公开沟通渠道缺失时"
+        }
+      ],
+      "vocab": [
+        {
+          "word": "prominent",
+          "pos": "adj.",
+          "zh": "显眼的、突出的",
+          "note": "与前文 salient 为同义替换词，指在背景中格外醒目"
+        },
+        {
+          "word": "channel",
+          "pos": "n.",
+          "zh": "渠道、沟通途径",
+          "note": "熟词僻义：open communication channels 指公开畅通的沟通渠道，不是“电视频道”"
+        }
+      ],
+      "phrases": [
+        {
+          "en": "In spite of",
+          "zh": "尽管、不管",
+          "note": "介词短语，后接名词短语 this cultural limit"
+        },
+        {
+          "en": "rely heavily on",
+          "zh": "高度依赖、深深倚重",
+          "note": "与 still 配合，回扣谢林点在现实中的不可替代性"
+        }
+      ],
+      "grammar": [
+        {
+          "label": "让步介词短语 In spite of 对比 Even though",
+          "tag": "重点复现",
+          "focus": "In spite of this cultural limit",
+          "body": "In spite of 是介词短语，后只能接名词短语 this cultural limit，不可直接接从句（对照第 3 段接完整句子的连词 Even though）；句尾 whenever 引导状语从句，说明正式规则与沟通渠道缺失正是焦点发力的时机。"
+        }
+      ]
+    },
+    "p5s1": {
+      "translation": "同样的潜在心理也在悄然塑造着日常的议价、合同谈判以及职场团队协作。",
+      "readingSteps": [
+        {
+          "role": "主干",
+          "en": "The same hidden psychology quietly shapes",
+          "zh": "同样的潜在心理正悄然塑造着"
+        },
+        {
+          "role": "并列宾语",
+          "en": "everyday bargaining, contract talks, and team collaboration at work",
+          "zh": "日常议价、合同谈判与职场团队协作"
+        }
+      ],
+      "vocab": [
+        {
+          "word": "bargaining",
+          "pos": "n.",
+          "zh": "讨价还价、议价",
+          "note": "动词 bargain 的动名词形式，商业与谈判文本高频词"
+        },
+        {
+          "word": "contract",
+          "pos": "n.",
+          "zh": "合同、契约",
+          "note": "此处作定语修饰 talks（合同谈判），重音在第一音节"
+        },
+        {
+          "word": "collaboration",
+          "pos": "n.",
+          "zh": "协作、团队合作",
+          "note": "col-（共同）+ labor（劳动），强调多人协同推进工作"
+        }
+      ],
+      "phrases": [
+        {
+          "en": "at work",
+          "zh": "在职场中、在工作场合",
+          "note": "置于句尾点明应用场景从“街头与实验”转向真实职场"
+        }
+      ],
+      "grammar": [
+        {
+          "label": "抽象主语与三项并列宾语",
+          "focus": "The same hidden psychology quietly shapes everyday bargaining, contract talks, and team collaboration at work",
+          "body": "以抽象名词 The same hidden psychology 作主语、配及物动词 shapes，是英文科普与评论文章的典型凝练写法；后接三项并列名词短语作宾语，领起第 5 段全部职场实例。"
+        }
+      ]
+    },
+    "p5s2": {
+      "translation": "当商业伙伴分摊利润、把团队会议定在整点，或者谈妥打九折时，他们其实是在依靠整数作为焦点。",
+      "readingSteps": [
+        {
+          "role": "时间条件从句",
+          "en": "When business partners split profits, set a team meeting on the hour, or settle on a ten-percent discount",
+          "zh": "当商业伙伴分摊利润、把团队会定在整点，或谈妥九折优惠时"
+        },
+        {
+          "role": "主干",
+          "en": "they are leaning on round numbers as focal points",
+          "zh": "他们其实是在借用整数作为焦点"
+        }
+      ],
+      "vocab": [
+        {
+          "word": "profit",
+          "pos": "n.",
+          "zh": "利润、盈利",
+          "note": "split profits 指“分红／分摊利润”"
+        },
+        {
+          "word": "discount",
+          "pos": "n.",
+          "zh": "折扣、减价幅度",
+          "note": "a ten-percent discount 按中文习惯即“打九折（减免 10%）”，注意中英文折扣表达方向相反"
+        },
+        {
+          "word": "settle",
+          "pos": "v.",
+          "zh": "敲定、最终选定",
+          "note": "与介词 on 连用（settle on）表示经过权衡或谈判后最终定案"
+        }
+      ],
+      "phrases": [
+        {
+          "en": "on the hour",
+          "zh": "在整点（如 2:00、3:00）",
+          "note": "固定时间表达，指不带零头分钟的整点时刻"
+        },
+        {
+          "en": "lean on",
+          "zh": "依靠、借重",
+          "note": "比 rely on 更具画面感，仿佛谈判双方把整数当成省力的拐杖"
+        }
+      ],
+      "grammar": [
+        {
+          "label": "从句三连动并列与 lean on ... as ...",
+          "focus": "split profits, set a team meeting on the hour, or settle on a ten-percent discount",
+          "body": "When 从句中主语 business partners 带动 split、set、settle on 三个并列动作，连举三类常见整数锚定；主句用进行时 are leaning on 揭示背后机制，round numbers（整数）通过介词 as 直接点明其充当 focal points 的角色。"
+        }
+      ]
+    },
+    "p5s3": {
+      "translation": "那些整齐的数字极少被证明是最优解，却能帮助双方停止无休止的讨价还价并保住体面。",
+      "readingSteps": [
+        {
+          "role": "主干",
+          "en": "Those tidy numbers are rarely proven to be optimal",
+          "zh": "那些整齐的数字极少被证明是最优的"
+        },
+        {
+          "role": "转折分句",
+          "en": "yet they help both sides stop endless haggling and save face",
+          "zh": "但它们能帮双方停止无休止的拉扯并保住面子"
+        }
+      ],
+      "vocab": [
+        {
+          "word": "tidy",
+          "pos": "adj.",
+          "zh": "整齐的、利落好算的",
+          "note": "熟词僻义：修饰数字时指“规整、不带零头的”，而不只是“房间整洁”"
+        },
+        {
+          "word": "optimal",
+          "pos": "adj.",
+          "zh": "最优的、最佳的",
+          "note": "经济学与决策论高频词，指数学上收益最大化的理想值"
+        },
+        {
+          "word": "haggling",
+          "pos": "n.",
+          "zh": "讨价还价、反复拉扯",
+          "note": "比 bargaining 更带“磨磨唧唧、消耗精力”的语感"
+        }
+      ],
+      "phrases": [
+        {
+          "en": "save face",
+          "zh": "保住面子、顾全颜面",
+          "note": "借用公认整数让步显得合情合理，不至于像向对方屈服"
+        }
+      ],
+      "grammar": [
+        {
+          "label": "准否定副词 rarely 与 help 并列省 to 不定式",
+          "tag": "限定词避坑",
+          "focus": "Those tidy numbers are rarely proven to be optimal, yet they help both sides stop endless haggling and save face",
+          "body": "rarely（极少）提示整数通常缺乏最优证明（做题须防把原文改写为“已被数学证明最优”的干扰项）；yet 转折后，help both sides 同时带动 stop endless haggling 和 save face 两个省略 to 的不定式并列作宾补。"
+        }
+      ]
+    },
+    "p5s4": {
+      "translation": "在紧张的僵局里，指出一个现成先例或干脆的五五平分方案，就能把令人精疲力竭的争论变成轻松达成的一致。",
+      "readingSteps": [
+        {
+          "role": "场景状语",
+          "en": "In a tense deadlock",
+          "zh": "在紧张的僵局中"
+        },
+        {
+          "role": "动名词主语",
+          "en": "pointing to an existing precedent or a clean fifty-fifty split",
+          "zh": "指出一个现成先例或干脆的五五平分方案"
+        },
+        {
+          "role": "主干",
+          "en": "can turn an exhausting argument into an easy agreement",
+          "zh": "能把令人精疲力竭的争论变成轻松达成的一致"
+        }
+      ],
+      "vocab": [
+        {
+          "word": "deadlock",
+          "pos": "n.",
+          "zh": "僵局、死胡同",
+          "note": "dead（死）+ lock（锁），形容双方彻底卡死无法推进"
+        },
+        {
+          "word": "precedent",
+          "pos": "n.",
+          "zh": "先例、已有惯例",
+          "note": "商业与法律谈判高频词，指过去已经照办过的现成标准"
+        },
+        {
+          "word": "exhausting",
+          "pos": "adj.",
+          "zh": "令人精疲力竭的",
+          "note": "-ing 结尾修饰事物 argument，区别于修饰人的 exhausted"
+        }
+      ],
+      "phrases": [
+        {
+          "en": "point to",
+          "zh": "指出、援引",
+          "note": "此处以动名词 pointing to 开头，作全句主语"
+        },
+        {
+          "en": "turn ... into ...",
+          "zh": "把……变成……",
+          "note": "把 exhausting argument 与 easy agreement 形成鲜明前后对比"
+        }
+      ],
+      "grammar": [
+        {
+          "label": "动名词短语作主语与情感对比",
+          "focus": "pointing to an existing precedent or a clean fifty-fifty split can turn an exhausting argument into an easy agreement",
+          "body": "主语是较长的动名词短语 pointing to ...，内部用 or 并列两种实用参照点；谓语 can turn A into B 用情态词 can 表可行作用，clean 修饰 fifty-fifty split 意为“干脆利落的”。"
+        }
+      ]
+    },
+    "p6s1": {
+      "translation": "每当双方都想合作却无法自由交谈时，第一步切实可行的做法就是寻找最显眼的共同参照点。",
+      "readingSteps": [
+        {
+          "role": "时间条件从句",
+          "en": "Whenever two sides want to cooperate but cannot talk freely",
+          "zh": "每当双方想合作却无法自由交谈时"
+        },
+        {
+          "role": "主干",
+          "en": "the first practical step is to look for the most visible common reference point",
+          "zh": "第一步切实可行的做法就是寻找最显眼的共同参照点"
+        }
+      ],
+      "vocab": [
+        {
+          "word": "practical",
+          "pos": "adj.",
+          "zh": "实用的、切实可行的",
+          "note": "从理论分析转入行动建议时的常用修饰语"
+        },
+        {
+          "word": "visible",
+          "pos": "adj.",
+          "zh": "显眼的、清晰可见的",
+          "note": "此处指在双方认知里最容易一眼看见的共同线索"
+        }
+      ],
+      "phrases": [
+        {
+          "en": "common reference point",
+          "zh": "共同参照点",
+          "note": "对 focal point 的日常化同义表达，便于在现实工作中使用"
+        }
+      ],
+      "grammar": [
+        {
+          "label": "Whenever 条件时间从句与不定式作表语",
+          "focus": "the first practical step is to look for the most visible common reference point",
+          "body": "Whenever 标明该行动指南的适用条件（有合作意愿但沟通受限）；主句用 is to look for ...（不定式短语作表语）说明 step 的具体内容，行动指向清晰直接。"
+        }
+      ]
+    },
+    "p6s2": {
+      "translation": "与此同时，你必须仔细核查对方是否真的与你共享同一张文化地图。",
+      "readingSteps": [
+        {
+          "role": "过渡状语",
+          "en": "At the same time",
+          "zh": "与此同时"
+        },
+        {
+          "role": "主干",
+          "en": "you must check carefully",
+          "zh": "你必须仔细核查"
+        },
+        {
+          "role": "宾语从句",
+          "en": "whether the other person actually shares the same cultural map",
+          "zh": "对方是否真的共享同一张文化地图"
+        }
+      ],
+      "vocab": [
+        {
+          "word": "actually",
+          "pos": "adv.",
+          "zh": "实际上、真正地",
+          "note": "用来把“自己以为的默契”与“对方真实的认知”区分开"
+        }
+      ],
+      "phrases": [
+        {
+          "en": "At the same time",
+          "zh": "与此同时、同时也要",
+          "note": "引出与前句互补的谨慎提醒，防止盲目照搬自己的直觉"
+        },
+        {
+          "en": "cultural map",
+          "zh": "文化地图、共有的文化认知框架",
+          "note": "形象隐喻，回扣第 4 段“纽约地标对外国游客未必显眼”的局限"
+        }
+      ],
+      "grammar": [
+        {
+          "label": "强情态动词 must 与 whether 宾语从句",
+          "tag": "限定词避坑",
+          "focus": "you must check carefully whether the other person actually shares the same cultural map",
+          "body": "must check 用强情态动词标明这是不可跳过的前提校验；whether 引导宾语从句作 check 的宾语，提醒在依赖焦点前先确认双方背景是否一致。"
+        }
+      ]
+    },
+    "p6s3": {
+      "translation": "一个巧妙的焦点通常能弥合预期之间沉默的鸿沟，除非两位参与者来自完全不同的世界。",
+      "readingSteps": [
+        {
+          "role": "主干",
+          "en": "A clever focal point usually bridges silent gaps in expectations",
+          "zh": "一个巧妙的焦点通常能弥合预期之间沉默的鸿沟"
+        },
+        {
+          "role": "条件从句",
+          "en": "unless the two players come from completely different worlds",
+          "zh": "除非两位参与者来自完全不同的世界"
+        }
+      ],
+      "vocab": [
+        {
+          "word": "bridge",
+          "pos": "v.",
+          "zh": "弥合、架起桥梁连通",
+          "note": "熟词僻义：作动词常搭配 gap / divide，表示“跨越鸿沟、拉近分歧”"
+        },
+        {
+          "word": "gap",
+          "pos": "n.",
+          "zh": "鸿沟、落差",
+          "note": "silent gaps in expectations 指无法开口明说时双方预期之间的断层"
+        },
+        {
+          "word": "expectation",
+          "pos": "n.",
+          "zh": "预期、心理期待",
+          "note": "复数形式指博弈双方各自的揣测与判断"
+        }
+      ],
+      "phrases": [
+        {
+          "en": "come from completely different worlds",
+          "zh": "来自完全不同的世界／背景截然不同",
+          "note": "比喻双方缺乏共同文化经验与默契基础"
+        }
+      ],
+      "grammar": [
+        {
+          "label": "限定词 usually 与条件连词 unless 划定边界",
+          "tag": "限定词避坑",
+          "focus": "usually bridges silent gaps in expectations unless the two players come from completely different worlds",
+          "body": "usually 表示该机制在多数时候有效；unless（除非……否则）精确给出失效边界——如果双方背景天差地别，再巧妙的默认焦点也可能失灵。"
+        }
+      ]
+    },
+    "p6s4": {
+      "translation": "通过敏锐识别——甚至刻意创造——清晰的共同参照点，现代团队能协调得更快，并以少得多的摩擦化解微妙而棘手的谈判。",
+      "readingSteps": [
+        {
+          "role": "方式状语",
+          "en": "By spotting—or even deliberately creating—clear shared reference points",
+          "zh": "通过识别——甚至刻意创造——清晰的共同参照点"
+        },
+        {
+          "role": "主干",
+          "en": "modern teams coordinate faster",
+          "zh": "现代团队协调得更快"
+        },
+        {
+          "role": "并列谓语",
+          "en": "and resolve delicate negotiations with far less friction",
+          "zh": "并以少得多的摩擦化解微妙的谈判"
+        }
+      ],
+      "vocab": [
+        {
+          "word": "deliberately",
+          "pos": "adv.",
+          "zh": "刻意地、有意识地",
+          "note": "此处为中性偏积极义，指主动设计清晰规则，勿一律译成贬义“蓄意”"
+        },
+        {
+          "word": "delicate",
+          "pos": "adj.",
+          "zh": "微妙的、需要小心处理的",
+          "note": "熟词僻义：修饰 negotiations 指敏感棘手、稍不留神就谈崩的谈判，而非“精致脆弱的物体”"
+        },
+        {
+          "word": "friction",
+          "pos": "n.",
+          "zh": "摩擦、沟通内耗",
+          "note": "物理词“摩擦力”引申为团队协作或谈判中的阻力与扯皮"
+        }
+      ],
+      "phrases": [
+        {
+          "en": "shared reference points",
+          "zh": "共同参照点",
+          "note": "同时作 spotting 与 creating 两个动名词的共同宾语"
+        },
+        {
+          "en": "with far less friction",
+          "zh": "以少得多的摩擦",
+          "note": "far 修饰比较级 less 起强化程度的作用，意为“少得多”"
+        }
+      ],
+      "grammar": [
+        {
+          "label": "方式状语 By + 动名词夹带破折号递进",
+          "focus": "By spotting—or even deliberately creating—clear shared reference points",
+          "body": "介词 By 后由双破折号并列 spotting 与 or even deliberately creating 两个动名词，共享宾语 clear shared reference points，一层递进点出高阶用法——不仅要看懂现有谢林点，还可以主动设立共同参照点；主句 coordinate faster 与 resolve ... 并列收束全文收益。"
+        }
+      ]
+    }
+  },
+  "queued": true,
+  "answers": {},
+  "notes": [],
+  "addedAt": "2026-12-09T19:04:20.674711+08:00"
+}

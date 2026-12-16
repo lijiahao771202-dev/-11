@@ -1,0 +1,655 @@
+{
+  "id": "cet4-real-202206-set1-open-science-debate",
+  "title": "2022年6月四级真题 · 科学辩论是否应该公开",
+  "level": "四级 · 仔细阅读",
+  "subtitle": "第1套 · Section C · Passage Two · 第51–55题",
+  "exam": {
+    "type": "CET-4",
+    "year": 2022,
+    "month": 6,
+    "set": 1,
+    "passage": 2
+  },
+  "source": {
+    "kind": "past-paper",
+    "path": "四级真题/2022年6月CET4/2022年6月大学英语四级考试真题 卷1 .pdf",
+    "answerPath": "四级真题/2022年6月CET4/2022年6月大学英语四级考试答案及解析 卷1 .pdf",
+    "page": "原卷 PDF 第 9–10 页",
+    "materialLabel": "2022年6月四级第1套 · 本地真题原卷",
+    "setNumberNote": "原卷 PDF 第 9–10 页。答案依据同套配套解析。"
+  },
+  "paragraphs": [
+    {
+      "label": "P1",
+      "sentences": [
+        {
+          "sid": "p1s1",
+          "html": "In the age of the internet, there's no such thing as a private debate."
+        },
+        {
+          "sid": "p1s2",
+          "html": "But is that bad for science?"
+        },
+        {
+          "sid": "p1s3",
+          "html": "Some scientists have had concerns."
+        },
+        {
+          "sid": "p1s4",
+          "html": "When debates in any sector move beyond the halls of universities and government agencies, there's potential for information to be used incorrectly, leading to public confusion; yet, open debate can also promote communication between the scientific community and the public."
+        },
+        {
+          "sid": "p1s5",
+          "html": "Recent open debates on scientific research, health, and policy have aroused greater public attention and encouraged more diverse voices."
+        },
+        {
+          "sid": "p1s6",
+          "html": "If this trend spurs scientists to agree more quickly about the best solutions to our problems—and at the same time helps the public observe the process of scientific discourse more clearly—then this is good for everyone, including scientists."
+        }
+      ]
+    },
+    {
+      "label": "P2",
+      "sentences": [
+        {
+          "sid": "p2s1",
+          "html": "A recent debate published in The New York Times discussed the question of how quickly medicine should be developed and produced."
+        },
+        {
+          "sid": "p2s2",
+          "html": "Issues such as safety of the product and perception of the public were examined and considered."
+        },
+        {
+          "sid": "p2s3",
+          "html": "But some experts worried that such public speculation might lead people to believe that disagreement about the details meant a lack of adequate scientific consensus over the safety and efficiency of modern-day medicine."
+        }
+      ]
+    },
+    {
+      "label": "P3",
+      "sentences": [
+        {
+          "sid": "p3s1",
+          "html": "The anxiety seems misplaced."
+        },
+        {
+          "sid": "p3s2",
+          "html": "Gone are the days of going to a conference and debating scientific issues, and that's good because those gatherings were not diverse enough and excluded many important voices."
+        },
+        {
+          "sid": "p3s3",
+          "html": "These days, the public can access debates about science regardless of where they take place."
+        }
+      ]
+    },
+    {
+      "label": "P4",
+      "sentences": [
+        {
+          "sid": "p4s1",
+          "html": "For many scientists, public debate is a new frontier and it may feel like a place with few restraints or rules, but rather than avoiding such conversations, let the debates be transparent and vigorous, wherever they are held."
+        },
+        {
+          "sid": "p4s2",
+          "html": "If the public is to understand that science is an honorably self-correcting process, the idea that science is a fixed set of facts in a textbook needs to be dismissed."
+        },
+        {
+          "sid": "p4s3",
+          "html": "With the validity of science coming under attack, there's a need for scientific debates to be perceived as open and true to life."
+        },
+        {
+          "sid": "p4s4",
+          "html": "Let everyone see the noisy, messy deliberations that advance science and lead to decisions that benefit us all."
+        }
+      ]
+    }
+  ],
+  "questions": [
+    {
+      "number": 51,
+      "prompt": "What does the author think open debate can do?",
+      "options": [
+        "A) Help the public to better understand science.",
+        "B) Clear up confusion in the scientific community.",
+        "C) Settle disputes between universities and government agencies.",
+        "D) Prevent information from being used incorrectly by the public"
+      ],
+      "promptZh": "作者认为公开辩论能起什么作用？",
+      "optionsZh": [
+        "帮助公众更好地理解科学。",
+        "消除科学界的困惑。",
+        "解决大学和政府机构之间的争议。",
+        "防止公众错误使用信息。"
+      ],
+      "answerIndex": 0,
+      "evidenceSid": "p1s6",
+      "cat": "科学辩论是否应该公开 · 观点",
+      "pill": "观点",
+      "hints": [
+        {
+          "title": "回到原文",
+          "body": "首段先提担忧，找后半段提出的积极作用。"
+        }
+      ],
+      "explain": "作者说公众可以更清楚地看到科学讨论过程，因此更能理解科学。误用信息是前面提出的风险。"
+    },
+    {
+      "number": 52,
+      "prompt": "Why did a recent debate published in The New York Times arouse concerns among experts?",
+      "options": [
+        "A) It might hinder the progress in medical research.",
+        "B) It might breed public distrust in modern medicine",
+        "C) It might add to the difficulty of getting research funds",
+        "D) It might prevent medical scientists reaching consensus."
+      ],
+      "promptZh": "《纽约时报》最近刊登的一场辩论为什么引起专家担忧？",
+      "optionsZh": [
+        "它可能妨碍医学研究进展。",
+        "它可能造成公众对现代医学的不信任。",
+        "它可能让研究经费更难获得。",
+        "它可能使医学科学家无法达成共识。"
+      ],
+      "answerIndex": 1,
+      "evidenceSid": "p2s3",
+      "cat": "科学辩论是否应该公开 · 原因定位",
+      "pill": "原因定位",
+      "hints": [
+        {
+          "title": "回到原文",
+          "body": "关注专家预想公众会怎样解读细节分歧。"
+        }
+      ],
+      "explain": "专家担心公众把细节分歧误认为医学安全性和效用缺乏共识，进而不再信任现代医学。"
+    },
+    {
+      "number": 53,
+      "prompt": "Why does the author say some experts' anxiety seems misplaced?",
+      "options": [
+        "A) Debating scientific issues at a conference is now old-fashioned.",
+        "B) Diverse topics can be debated by both scientists and the public",
+        "C) Debates about science are accessible to the public anyway.",
+        "D) Scientists can voice their opinions whatever way they like"
+      ],
+      "promptZh": "作者为什么说一些专家的担忧似乎没有必要？",
+      "optionsZh": [
+        "在会议上辩论科学问题已过时。",
+        "科学家和公众都能辩论各种话题。",
+        "公众无论如何都能接触到这些科学辩论。",
+        "科学家可以用任何方式发表意见。"
+      ],
+      "answerIndex": 2,
+      "evidenceSid": "p3s3",
+      "cat": "科学辩论是否应该公开 · 逻辑理解",
+      "pill": "逻辑理解",
+      "hints": [
+        {
+          "title": "回到原文",
+          "body": "看作者说明现今科学讨论的可见性。"
+        }
+      ],
+      "explain": "第三段说不管科学辩论在哪举行，公众都能接触，原先仅在会议里讨论的方式已经改变。"
+    },
+    {
+      "number": 54,
+      "prompt": "What does the author suggest scientists do about public debate?",
+      "options": [
+        "A) Have more discussions about it.",
+        "B) Embrace it with open arms.",
+        "C) Formulate new rules for it.",
+        "D) Restrain it to a rational degree."
+      ],
+      "promptZh": "作者建议科学家如何看待公开辩论？",
+      "optionsZh": [
+        "多讨论公开辩论这件事。",
+        "积极接纳它。",
+        "为它制定新规则。",
+        "适度限制它。"
+      ],
+      "answerIndex": 1,
+      "evidenceSid": "p4s1",
+      "cat": "科学辩论是否应该公开 · 观点建议",
+      "pill": "观点建议",
+      "hints": [
+        {
+          "title": "回到原文",
+          "body": "在最后一段找作者用 let 提出的做法。"
+        }
+      ],
+      "explain": "作者建议科学家让辩论变得透明而活跃。embrace it with open arms 指欢迎、主动接纳。"
+    },
+    {
+      "number": 55,
+      "prompt": "What does the author say about science in the last paragraph?",
+      "options": [
+        "A) It is transmitted through textbooks",
+        "B) It is what proves valid and true to life.",
+        "C) It is a dynamic and self-improving process",
+        "D) It is a collection of facts and established rules."
+      ],
+      "promptZh": "作者在最后一段怎样描述科学？",
+      "optionsZh": [
+        "科学通过教科书传播。",
+        "科学就是被证实有效且符合现实的东西。",
+        "科学是一个动态的、自我完善的过程。",
+        "科学是一系列事实和既定规则。"
+      ],
+      "answerIndex": 2,
+      "evidenceSid": "p4s2",
+      "cat": "科学辩论是否应该公开 · 观点概括",
+      "pill": "观点概括",
+      "hints": [
+        {
+          "title": "回到原文",
+          "body": "识别 self-correcting 和作者希望放弃的说法。"
+        }
+      ],
+      "explain": "self-correcting process 和段尾的 advance science 指科学会通过讨论不断修正并发展。固定事实是作者反对的看法。"
+    }
+  ],
+  "sentenceAnalysis": {
+    "p1s1": {
+      "translation": "在互联网时代，没有所谓的私下辩论。",
+      "readingSteps": [
+        {
+          "en": "there's no such thing as",
+          "zh": "没有……这种事"
+        }
+      ],
+      "grammar": [
+        {
+          "label": "用法",
+          "focus": "there's no such thing as",
+          "body": "as 引出前面所说的事物。"
+        }
+      ]
+    },
+    "p1s2": {
+      "translation": "但这对科学有坏处吗？",
+      "readingSteps": [
+        {
+          "en": "is that bad for science",
+          "zh": "这对科学有坏处吗"
+        }
+      ],
+      "grammar": [
+        {
+          "label": "用法",
+          "focus": "is that bad for science",
+          "body": "that 回指辩论无法保持私密这一情况。"
+        }
+      ]
+    },
+    "p1s3": {
+      "translation": "一些科学家一直对此有所担忧。",
+      "readingSteps": [
+        {
+          "en": "have had concerns",
+          "zh": "一直有顾虑"
+        }
+      ],
+      "grammar": [
+        {
+          "label": "用法",
+          "focus": "have had concerns",
+          "body": "have had 是现在完成时，联系过去和当下。"
+        }
+      ]
+    },
+    "p1s4": {
+      "translation": "任何领域的辩论一旦超出大学和政府机构的范围，信息就有可能被误用，引起公众困惑。尽管如此，公开辩论也能促进科学界与公众交流。",
+      "readingSteps": [
+        {
+          "en": "move beyond the halls of",
+          "zh": "走出……的范围"
+        },
+        {
+          "en": "there's potential for information to be used incorrectly",
+          "zh": "信息有可能被不当使用"
+        },
+        {
+          "en": "leading to public confusion",
+          "zh": "进而引起公众困惑"
+        },
+        {
+          "en": "yet, open debate can also promote communication",
+          "zh": "但公开辩论也能促进交流"
+        }
+      ],
+      "grammar": [
+        {
+          "label": "用法",
+          "focus": "move beyond the halls of",
+          "body": "halls 指机构内部的场合。"
+        },
+        {
+          "label": "用法",
+          "focus": "there's potential for information to be used incorrectly",
+          "body": "for information to be used 是被动不定式结构，说明潜在的事。"
+        },
+        {
+          "label": "用法",
+          "focus": "leading to public confusion",
+          "body": "现在分词说明前面情况的结果。"
+        },
+        {
+          "label": "用法",
+          "focus": "yet, open debate can also promote communication",
+          "body": "yet 把句子转向公开辩论的正面作用。"
+        }
+      ]
+    },
+    "p1s5": {
+      "translation": "近期围绕科研、健康和政策的公开辩论引起了更多公众关注，也鼓励了更多不同的声音。",
+      "readingSteps": [
+        {
+          "en": "have aroused greater public attention and encouraged more diverse voices",
+          "zh": "引起更多关注并鼓励更多不同意见"
+        }
+      ],
+      "grammar": [
+        {
+          "label": "用法",
+          "focus": "have aroused greater public attention and encouraged more diverse voices",
+          "body": "aroused 和 encouraged 共用 have，voices 指发言和观点。"
+        }
+      ]
+    },
+    "p1s6": {
+      "translation": "如果这一趋势能促使科学家更快就最佳解决方案达成一致，同时让公众更清楚地看到科学讨论的过程，那么这对所有人都有好处，包括科学家。",
+      "readingSteps": [
+        {
+          "en": "spurs scientists to agree more quickly about",
+          "zh": "促使科学家更快就……达成一致"
+        },
+        {
+          "en": "at the same time helps the public observe",
+          "zh": "同时帮助公众观察"
+        },
+        {
+          "en": "then this is good for everyone",
+          "zh": "那么这对所有人有益"
+        }
+      ],
+      "grammar": [
+        {
+          "label": "用法",
+          "focus": "spurs scientists to agree more quickly about",
+          "body": "spur sb to do 表示促进某人做某事。"
+        },
+        {
+          "label": "用法",
+          "focus": "at the same time helps the public observe",
+          "body": "helps 与 spurs 并列，help 后可用不带 to 的 observe。"
+        },
+        {
+          "label": "用法",
+          "focus": "then this is good for everyone",
+          "body": "then 对应句首 if，this 指整个有利局面。"
+        }
+      ]
+    },
+    "p2s1": {
+      "translation": "《纽约时报》最近刊登的一场辩论探讨了药物研发和生产应该多快的问题。",
+      "readingSteps": [
+        {
+          "en": "A recent debate published in",
+          "zh": "最近刊在……上的一场辩论"
+        },
+        {
+          "en": "how quickly medicine should be developed and produced",
+          "zh": "药物应以多快速度研发生产"
+        }
+      ],
+      "grammar": [
+        {
+          "label": "用法",
+          "focus": "A recent debate published in",
+          "body": "过去分词短语修饰 debate。"
+        },
+        {
+          "label": "用法",
+          "focus": "how quickly medicine should be developed and produced",
+          "body": "间接问句作 question 的内容，should 后的被动形式同时管两个动作。"
+        }
+      ]
+    },
+    "p2s2": {
+      "translation": "产品安全以及公众观感等问题都纳入讨论和考虑。",
+      "readingSteps": [
+        {
+          "en": "were examined and considered",
+          "zh": "得到了审视和考虑"
+        }
+      ],
+      "grammar": [
+        {
+          "label": "用法",
+          "focus": "were examined and considered",
+          "body": "两个并列过去分词共用 were。"
+        }
+      ]
+    },
+    "p2s3": {
+      "translation": "不过，有专家担心，公众的这些猜测可能让人误以为细节上的分歧意味着科学界对现代医学的安全性和效用没有足够共识。",
+      "readingSteps": [
+        {
+          "en": "might lead people to believe that",
+          "zh": "可能使人以为……"
+        },
+        {
+          "en": "disagreement about the details meant a lack of",
+          "zh": "细节上的分歧意味着缺少……"
+        },
+        {
+          "en": "scientific consensus over",
+          "zh": "对……的科学共识"
+        }
+      ],
+      "grammar": [
+        {
+          "label": "用法",
+          "focus": "might lead people to believe that",
+          "body": "lead sb to do 表示使某人做某事。"
+        },
+        {
+          "label": "用法",
+          "focus": "disagreement about the details meant a lack of",
+          "body": "从句中的主语是 disagreement，meant 为谓语。"
+        },
+        {
+          "label": "用法",
+          "focus": "scientific consensus over",
+          "body": "over 标出达成共识的事项。"
+        }
+      ]
+    },
+    "p3s1": {
+      "translation": "这种担忧似乎用错了地方。",
+      "readingSteps": [
+        {
+          "en": "seems misplaced",
+          "zh": "似乎没必要、对象不对"
+        }
+      ],
+      "grammar": [
+        {
+          "label": "用法",
+          "focus": "seems misplaced",
+          "body": "misplaced作表语，形容担忧针对的情况不合适。"
+        }
+      ]
+    },
+    "p3s2": {
+      "translation": "那个只能去会议上争论科学问题的时代过去了。这是好事，因为那类会议参与者不够多元，还排除了很多重要意见。",
+      "readingSteps": [
+        {
+          "en": "Gone are the days of",
+          "zh": "……的日子已经过去"
+        },
+        {
+          "en": "because those gatherings were not diverse enough",
+          "zh": "因为那些聚会不够多元"
+        }
+      ],
+      "grammar": [
+        {
+          "label": "用法",
+          "focus": "Gone are the days of",
+          "body": "gone 提到句首，实际主语是 the days。"
+        },
+        {
+          "label": "用法",
+          "focus": "because those gatherings were not diverse enough",
+          "body": "because 引出作者认同变化的理由。"
+        }
+      ]
+    },
+    "p3s3": {
+      "translation": "如今，无论科学辩论在哪里举行，公众都能接触到。",
+      "readingSteps": [
+        {
+          "en": "can access debates about science",
+          "zh": "能接触到关于科学的辩论"
+        },
+        {
+          "en": "regardless of where they take place",
+          "zh": "不管在哪里举行"
+        }
+      ],
+      "grammar": [
+        {
+          "label": "用法",
+          "focus": "can access debates about science",
+          "body": "access 是动词，直接接 debates。"
+        },
+        {
+          "label": "用法",
+          "focus": "regardless of where they take place",
+          "body": "where 从句作 of 的宾语，they 指前面的 debates。"
+        }
+      ]
+    },
+    "p4s1": {
+      "translation": "对许多科学家而言，公开辩论是新的领域，似乎没有太多约束或规则。不过，无论在哪里举行，都应让讨论公开而有力度。",
+      "readingSteps": [
+        {
+          "en": "public debate is a new frontier",
+          "zh": "公开辩论是新的领域"
+        },
+        {
+          "en": "rather than avoiding such conversations",
+          "zh": "与其避开这些讨论"
+        },
+        {
+          "en": "wherever they are held",
+          "zh": "无论在哪里举行"
+        }
+      ],
+      "grammar": [
+        {
+          "label": "用法",
+          "focus": "public debate is a new frontier",
+          "body": "frontier 在这里指尚不熟悉、尚未充分探索的领域。"
+        },
+        {
+          "label": "用法",
+          "focus": "rather than avoiding such conversations",
+          "body": "rather than 接 avoiding 给出应舍弃的做法。"
+        },
+        {
+          "label": "用法",
+          "focus": "wherever they are held",
+          "body": "wherever 引出让步，代词 they 指辩论。"
+        }
+      ]
+    },
+    "p4s2": {
+      "translation": "要让公众理解科学会诚实地进行自我纠正，就需要摒弃科学只是教科书中一套固定事实的想法。",
+      "readingSteps": [
+        {
+          "en": "If the public is to understand",
+          "zh": "如果要让公众理解"
+        },
+        {
+          "en": "the idea that science is a fixed set of facts",
+          "zh": "科学是一套固定事实的看法"
+        },
+        {
+          "en": "needs to be dismissed",
+          "zh": "需要被抛弃"
+        }
+      ],
+      "grammar": [
+        {
+          "label": "用法",
+          "focus": "If the public is to understand",
+          "body": "be to do 在此表达预期要达到的目标。"
+        },
+        {
+          "label": "用法",
+          "focus": "the idea that science is a fixed set of facts",
+          "body": "that 从句说明 idea 的具体内容。"
+        },
+        {
+          "label": "用法",
+          "focus": "needs to be dismissed",
+          "body": "被动不定式表示看法需要由人们放弃。"
+        }
+      ]
+    },
+    "p4s3": {
+      "translation": "在科学的可信度遭到质疑之际，科学辩论需要让公众看出其中的开放和真实。",
+      "readingSteps": [
+        {
+          "en": "With the validity of science coming under attack",
+          "zh": "在科学有效性遭到攻击的情况下"
+        },
+        {
+          "en": "to be perceived as open and true to life",
+          "zh": "被视为公开、真实"
+        }
+      ],
+      "grammar": [
+        {
+          "label": "用法",
+          "focus": "With the validity of science coming under attack",
+          "body": "with＋名词＋ing 交代背景，come under attack 是遭受攻击。"
+        },
+        {
+          "label": "用法",
+          "focus": "to be perceived as open and true to life",
+          "body": "perceive A as B 是把 A 看成 B，这里用被动。"
+        }
+      ]
+    },
+    "p4s4": {
+      "translation": "让所有人看到这些吵闹又杂乱的讨论，它们推动科学前进，并导向对大家有益的决策。",
+      "readingSteps": [
+        {
+          "en": "Let everyone see",
+          "zh": "让大家看到"
+        },
+        {
+          "en": "that advance science and lead to decisions",
+          "zh": "推动科学并促成决策的"
+        }
+      ],
+      "grammar": [
+        {
+          "label": "用法",
+          "focus": "Let everyone see",
+          "body": "let 后跟宾语加动词原形。"
+        },
+        {
+          "label": "用法",
+          "focus": "that advance science and lead to decisions",
+          "body": "that 修饰 deliberations，两个动词并列。"
+        }
+      ]
+    }
+  },
+  "queued": true,
+  "answers": {},
+  "notes": [],
+  "addedAt": "2026-12-07T23:53:18.285533+08:00"
+}

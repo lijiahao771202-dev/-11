@@ -1,0 +1,1728 @@
+{
+  "id": "knowledge-game-psychology-003",
+  "title": "When No One Can Gain Alone: How Nash Equilibrium Locks In a Standoff",
+  "level": "博弈心理学 · 第 03 课",
+  "subtitle": "策略直觉 · 纳什均衡与最佳应对",
+  "knowledgeCourse": "game-psychology",
+  "exam": {
+    "type": "other"
+  },
+  "source": {
+    "kind": "original",
+    "materialLabel": "博弈心理学基础 · 纳什均衡与最佳应对",
+    "passageLabel": "第 03 课 · 策略直觉与理性博弈",
+    "publisher": "参考 John Nash (1950)、Harold Hotelling (1929) 选址竞争模型与行为博弈学习研究",
+    "library": [
+      {
+        "url": "https://plato.stanford.edu/entries/game-theory/",
+        "label": "Stanford Encyclopedia of Philosophy · Game Theory"
+      },
+      {
+        "url": "https://plato.stanford.edu/entries/prisoner-dilemma/",
+        "label": "Stanford Encyclopedia of Philosophy · Prisoner's Dilemma"
+      }
+    ],
+    "setNumberNote": "本课从沿街饮品店选址与靠右行驶规则引入最佳应对与纳什均衡，说明为什么均衡不等于集体最优，并点明真实玩家往往通过多轮试探才逐步稳定。"
+  },
+  "paragraphs": [
+    {
+      "label": "P1",
+      "sentences": [
+        {
+          "sid": "p1s1",
+          "html": "Imagine two rival bubble-tea shops choosing where to open along one busy commercial street full of evenly spread customers."
+        },
+        {
+          "sid": "p1s2",
+          "html": "Even though customers would walk less if the two shops spread out toward opposite ends, both owners often end up side by side right in the middle."
+        },
+        {
+          "sid": "p1s3",
+          "html": "Unlike the Prisoner’s Dilemma, many everyday games do not offer a single dominant strategy that wins no matter what the other player does."
+        },
+        {
+          "sid": "p1s4",
+          "html": "Instead, in terms of your own payoff, your best move depends directly on where the other side decides to stand."
+        }
+      ]
+    },
+    {
+      "label": "P2",
+      "sentences": [
+        {
+          "sid": "p2s1",
+          "html": "Game theorists explain this mutual lock-in through the concept of a best response and a Nash equilibrium, named after mathematician John Nash."
+        },
+        {
+          "sid": "p2s2",
+          "html": "A best response is simply the choice that gives you the highest payoff given what you expect the other player to do."
+        },
+        {
+          "sid": "p2s3",
+          "html": "When every player is simultaneously using a best response to everyone else, the game settles into a Nash equilibrium."
+        },
+        {
+          "sid": "p2s4",
+          "html": "At that point, as long as the other side does not change its move, no single player can gain anything by switching alone."
+        }
+      ]
+    },
+    {
+      "label": "P3",
+      "sentences": [
+        {
+          "sid": "p3s1",
+          "html": "The street-shop puzzle shows clearly how this trap works in practice."
+        },
+        {
+          "sid": "p3s2",
+          "html": "Suppose Shop A sits near the west end while Shop B opens in the center: Shop B captures everyone to its east plus half the middle, leaving Shop A with a smaller crowd."
+        },
+        {
+          "sid": "p3s3",
+          "html": "Naturally, Shop A shifts toward the center until both shops sit back-to-back at the exact midpoint, splitting the street fifty-fifty."
+        },
+        {
+          "sid": "p3s4",
+          "html": "Neither owner dares move away alone because stepping back would hand more customers to the rival, yet shoppers at both ends now face a much longer walk."
+        },
+        {
+          "sid": "p3s5",
+          "html": "Economist Harold Hotelling first illustrated this same pattern with two cold-drink sellers on a sunny beach who both crowd into the middle."
+        }
+      ]
+    },
+    {
+      "label": "P4",
+      "sentences": [
+        {
+          "sid": "p4s1",
+          "html": "A Nash equilibrium does not guarantee the best group outcome, and a game may even have more than one equilibrium."
+        },
+        {
+          "sid": "p4s2",
+          "html": "Think of drivers choosing whether to keep right or keep left on a two-way road."
+        },
+        {
+          "sid": "p4s3",
+          "html": "Both “everyone keeps right” and “everyone keeps left” are stable Nash equilibria, because once traffic follows one rule, switching alone causes a crash."
+        },
+        {
+          "sid": "p4s4",
+          "html": "In spite of the clear difference between safe road rules and crowded street shops, both cases stay locked in for the exact same strategic reason: unilateral change hurts."
+        },
+        {
+          "sid": "p4s5",
+          "html": "Likewise, two friends who simply want to eat together may keep returning to an ordinary restaurant rather than risk dining alone at a better place."
+        }
+      ]
+    },
+    {
+      "label": "P5",
+      "sentences": [
+        {
+          "sid": "p5s1",
+          "html": "Still, real human behavior rarely matches textbook math on the very first try."
+        },
+        {
+          "sid": "p5s2",
+          "html": "In behavioral experiments, newcomers often find it hard to predict how strangers will react on the spot, so they usually do not land on a Nash equilibrium immediately."
+        },
+        {
+          "sid": "p5s3",
+          "html": "Instead, players test different moves, watch what their rivals actually do, and adjust their choices step by step over several rounds."
+        },
+        {
+          "sid": "p5s4",
+          "html": "Only after this trial-and-error learning does the group slowly settle into a stable pattern where nobody sees a reason to move."
+        }
+      ]
+    },
+    {
+      "label": "P6",
+      "sentences": [
+        {
+          "sid": "p6s1",
+          "html": "The main lesson is that stability should never be confused with fairness or efficiency."
+        },
+        {
+          "sid": "p6s2",
+          "html": "An awkward standoff in pricing, office habits, or shop locations usually persists for years unless outside rules or shared agreements change the payoffs."
+        },
+        {
+          "sid": "p6s3",
+          "html": "Before blaming one side for refusing to budge, you must check whether moving first alone would simply punish that player."
+        },
+        {
+          "sid": "p6s4",
+          "html": "Once you spot a Nash equilibrium, you see why lasting change often requires moving together as a group rather than waiting for one brave volunteer."
+        }
+      ]
+    }
+  ],
+  "questions": [
+    {
+      "number": 1,
+      "prompt": "How does the Nash equilibrium differ from a dominant strategy as described in the passage?",
+      "promptZh": "如文中所描述的，纳什均衡与占优策略有什么区别？",
+      "options": [
+        "A. A dominant strategy only applies to drivers on two-way roads.",
+        "B. In many games there is no move that wins regardless of the rival, so your best choice depends on what the other player does.",
+        "C. A Nash equilibrium always gives every player a better group outcome than a dominant strategy.",
+        "D. A Nash equilibrium allows one player to gain extra profit by switching moves alone."
+      ],
+      "optionsZh": [
+        "占优策略只适用于双向道路上的司机。",
+        "在许多博弈里并不存在无论对手怎么选都能赢的策略，因此你的最佳选择取决于对方的做法。",
+        "纳什均衡总能给所有参与者带来比占优策略更好的集体结果。",
+        "纳什均衡允许一方通过独自改变策略而获得额外利润。"
+      ],
+      "answerIndex": 1,
+      "evidenceSid": "p1s3",
+      "cat": "概念对比",
+      "pill": "概念与对比",
+      "hints": [
+        {
+          "title": "回到第 1 段末尾与第 2 段",
+          "body": "对比 dominant strategy（no matter what the other player does）和 best response（depends directly on...）。"
+        }
+      ],
+      "explain": "第一段指出很多日常博弈并没有“无论对手怎么选都占优”的占优策略，最佳选择取决于对手站在哪；第二段进一步说明当各方都在做“最佳应对”时局势就锁定在纳什均衡。C 错在纳什均衡并不保证集体最优，D 与纳什均衡定义相反。",
+      "assessment": "reading"
+    },
+    {
+      "number": 2,
+      "prompt": "Why do the two bubble-tea shops end up side by side in the middle of the street?",
+      "promptZh": "为什么两家奶茶店最终会并排开在街道正中间？",
+      "options": [
+        "A. Customers at both ends of the street prefer walking long distances.",
+        "B. City rules forbid shops from opening near either end of the street.",
+        "C. Once both sit at the midpoint, neither owner can gain by moving away alone without losing customers to the rival.",
+        "D. Both owners agreed before opening to share the exact same rent."
+      ],
+      "optionsZh": [
+        "街道两端的顾客更喜欢走更远的路。",
+        "城市规定禁止店铺开在街道两端附近。",
+        "一旦两家都开在中点，任何一方独自离开都会把更多顾客让给对手，因此谁也不敢单方面挪动。",
+        "两位店主在开业前就约定好分摊完全相同的房租。"
+      ],
+      "answerIndex": 2,
+      "evidenceSid": "p3s4",
+      "cat": "因果细节",
+      "pill": "细节与因果",
+      "hints": [
+        {
+          "title": "看第 3 段末句",
+          "body": "留意 Neither owner dares move away alone because ... 背后的原因。"
+        }
+      ],
+      "explain": "第 3 段解释，如果一家在端点、一家在中心，端点那家客流少，只能向中心靠拢；两家都到正中平分街道后，谁独自退开都会把中间客源拱手让给对手。A 颠倒了顾客代价，B、D 原文未提及。",
+      "assessment": "reading"
+    },
+    {
+      "number": 3,
+      "prompt": "What does the fifth paragraph tell us about how real people reach a Nash equilibrium?",
+      "promptZh": "第五段关于真人如何达到纳什均衡说明了什么？",
+      "options": [
+        "A. Human players usually find the equilibrium immediately on the first round.",
+        "B. Strangers never reach any stable pattern unless a mathematician guides them.",
+        "C. Behavioral experiments show that people always ignore what their rivals do.",
+        "D. Players often need several rounds of testing and adjusting before the group settles into a stable pattern."
+      ],
+      "optionsZh": [
+        "人类玩家通常在第一轮就能立刻找到均衡。",
+        "除非有数学家指导，否则陌生人永远达不到任何稳定模式。",
+        "行为实验表明人们总是忽略对手的做法。",
+        "玩家往往需要几轮试探和调整，群体才会慢慢稳定到均衡状态。"
+      ],
+      "answerIndex": 3,
+      "evidenceSid": "p5s3",
+      "cat": "限定词与实验结论",
+      "pill": "观点与限定",
+      "hints": [
+        {
+          "title": "抓第 5 段否定与时间副词",
+          "body": "注意 rarely、usually do not ... immediately 和 over several rounds。"
+        }
+      ],
+      "explain": "p5s2–p5s4 说明新手一开始觉得很难预测别人反应，通常不会立刻落在纳什均衡，而是通过几轮尝试、观察和调整才逐渐稳定。A 与 usually do not 相反，B 中的 never 和 C 中的 always 均过度绝对。",
+      "assessment": "reading"
+    },
+    {
+      "number": 4,
+      "prompt": "According to the author, what can we conclude from the comparison between road rules and crowded street shops?",
+      "promptZh": "根据作者观点，从道路规则和扎堆开店的对比中能得出什么结论？",
+      "options": [
+        "A. A Nash equilibrium is stable because unilateral change hurts, even if the overall result is inefficient.",
+        "B. Every game has only one Nash equilibrium, which is always good for society.",
+        "C. Drivers keep right only because they want to copy bubble-tea shop owners.",
+        "D. Crowded street shops would disappear if drivers switched to keeping left."
+      ],
+      "optionsZh": [
+        "纳什均衡之所以稳定，是因为单方面改变会吃亏，即便整体结果并不高效。",
+        "每个博弈都只有一个纳什均衡，而且总是对社会有利。",
+        "司机靠右行驶只是为了模仿奶茶店店主。",
+        "如果司机改回靠左行驶，扎堆开店的现象就会消失。"
+      ],
+      "answerIndex": 0,
+      "evidenceSid": "p4s4",
+      "cat": "作者观点与推论",
+      "pill": "作者观点",
+      "hints": [
+        {
+          "title": "核对第 4 段首尾两句",
+          "body": "第 4 段同时点出“可能有多个均衡”以及“两者锁定的相同策略原因”。"
+        }
+      ],
+      "explain": "第 4 段先说纳什均衡不保证集体最优，且博弈可能有多个均衡（靠左/靠右），末句总结两者锁定的原因相同：单方面改变会受损（unilateral change hurts）。B 与 may even have more than one 相悖。",
+      "assessment": "reading"
+    },
+    {
+      "number": 5,
+      "prompt": "In a large office, everyone stays late until 8:00 p.m. just to look busy, even though everyone wants to leave at 6:00 p.m. Anyone who leaves at 6:00 p.m. alone gets labeled uncommitted. Which action best applies this lesson?",
+      "promptZh": "在一家大公司里，大家其实都想 6 点下班，却都磨蹭到晚上 8 点才走以免显得不够努力；谁要是独自 6 点先走，就会被贴上“不上心”的标签。哪种做法最符合本课的思路？",
+      "options": [
+        "A. Tell one junior employee to leave at 6:00 p.m. alone to set a moral example.",
+        "B. Assume every employee secretly enjoys working until 8:00 p.m.",
+        "C. Coordinate a shared team policy—such as turning off non-urgent messages after 6:00 p.m.—so everyone shifts together.",
+        "D. Ignore the pattern because any stable office habit must already be the most efficient one."
+      ],
+      "optionsZh": [
+        "让一位年轻员工独自 6 点先走，给大家做道德榜样。",
+        "认定每位员工其实内心都喜欢加班到晚上 8 点。",
+        "协调团队共同规则——例如 6 点后停发非紧急消息——让所有人一起切换。",
+        "不用管这种现象，因为任何稳定的办公室习惯必然已经是最有效的。"
+      ],
+      "answerIndex": 2,
+      "evidenceSid": "p6s4",
+      "cat": "概念应用 · 打破低效均衡",
+      "pill": "概念应用",
+      "hints": [
+        {
+          "title": "对照第 6 段解决思路",
+          "body": "独自先走会惩罚先动的人（unilateral change hurts），因此需要改变规则或共同切换。"
+        }
+      ],
+      "explain": "“全员磨蹭到 8 点”是典型的低效纳什均衡：没人愿意独自 6 点走而吃亏。C 通过共同规则让大家一起切换，符合第 6 段“requires moving together”与改变收益结构的思路；A 让个人独自承担惩罚，D 把稳定误当成高效。",
+      "assessment": "application"
+    }
+  ],
+  "sentenceAnalysis": {
+    "p1s1": {
+      "translation": "想象两家互为对手的奶茶店，正沿着一条顾客分布均匀的繁忙商业街选择把店开在哪里。",
+      "readingSteps": [
+        {
+          "role": "祈使主干",
+          "en": "Imagine two rival bubble-tea shops",
+          "zh": "想象两家竞争的奶茶店"
+        },
+        {
+          "role": "后置定语",
+          "en": "choosing where to open",
+          "zh": "正在选择把店开在哪里"
+        },
+        {
+          "role": "地点状语",
+          "en": "along one busy commercial street",
+          "zh": "沿着一条繁忙的商业街"
+        },
+        {
+          "role": "后置定语",
+          "en": "full of evenly spread customers",
+          "zh": "街上满是分布均匀的顾客"
+        }
+      ],
+      "vocab": [
+        {
+          "word": "rival",
+          "pos": "adj.",
+          "zh": "竞争的、互为对手的",
+          "note": "也可作名词表“竞争对手”（见第 3 段）；此处修饰 shops 交代博弈竞争关系"
+        },
+        {
+          "word": "commercial",
+          "pos": "adj.",
+          "zh": "商业的、商铺云集的",
+          "note": "商业街常用 commercial street，勿与名词 commerce（商业）混淆"
+        },
+        {
+          "word": "evenly",
+          "pos": "adv.",
+          "zh": "均匀地、平均地",
+          "note": "与过去分词 spread 搭配表示顾客在整条街上分布均匀，无天然客流中心"
+        }
+      ],
+      "phrases": [
+        {
+          "en": "where to open",
+          "zh": "开在哪里",
+          "note": "“疑问词 + 不定式”结构，作 choosing 的宾语，相当于 where they should open"
+        },
+        {
+          "en": "full of",
+          "zh": "充满、布满",
+          "note": "引导形容词短语作后置定语，直接修饰前面的 street"
+        }
+      ],
+      "grammar": [
+        {
+          "label": "双层后置定语与疑问词不定式",
+          "focus": "choosing where to open along one busy commercial street full of evenly spread customers",
+          "body": "句干为祈使句 Imagine two rival bubble-tea shops；现在分词短语 choosing where to open 作后置定语修饰 shops，说明两家店正在做选址决策；句尾形容词短语 full of evenly spread customers 再作后置定语修饰 street，把“街道顾客分布均匀”这一模型前提自然压进一句中。"
+        }
+      ]
+    },
+    "p1s2": {
+      "translation": "尽管如果两家店朝相反两端分散开，顾客本可以少走些路，但两位店主最终往往还是会紧挨着开在正中间。",
+      "readingSteps": [
+        {
+          "role": "让步从句",
+          "en": "Even though customers would walk less",
+          "zh": "尽管顾客本可以少走些路"
+        },
+        {
+          "role": "条件从句",
+          "en": "if the two shops spread out toward opposite ends",
+          "zh": "如果两家店朝相反两端分散开"
+        },
+        {
+          "role": "主干",
+          "en": "both owners often end up side by side right in the middle",
+          "zh": "两位店主最终往往紧挨着开在正中间"
+        }
+      ],
+      "vocab": [
+        {
+          "word": "opposite",
+          "pos": "adj.",
+          "zh": "相反的、相对两端的",
+          "note": "此处修饰 ends 指街道东西两头，不是抽象观点上的“反对”"
+        },
+        {
+          "word": "end",
+          "pos": "n.",
+          "zh": "端点、尽头",
+          "note": "熟词僻义：空间语境中指街道的两端，而不是时间上的“结束”"
+        }
+      ],
+      "phrases": [
+        {
+          "en": "spread out",
+          "zh": "分散开、拉开距离",
+          "note": "此处 spread 为过去式（原形与过去式同形），配合主句 would walk 构成虚拟假设"
+        },
+        {
+          "en": "end up side by side",
+          "zh": "最终落得紧挨着／并排在一起",
+          "note": "end up 表示未经预谋却自然落入某种结果；side by side 意为“并肩、紧挨着”"
+        }
+      ],
+      "grammar": [
+        {
+          "label": "让步连词 Even though 与虚拟条件嵌套",
+          "tag": "重点复现",
+          "focus": "Even though customers would walk less if the two shops spread out toward opposite ends",
+          "body": "Even though 是从属连词，必须接完整主谓从句（对比第 4 段介词短语 In spite of 接名词短语）；从句内部还嵌着 if ... spread out 虚拟条件句，用过去式 spread 配 would walk 表示“本来能少走但现实没发生”。主句 often 保留现实弹性，right in the middle 中 right 作副词表“正好、恰恰”。"
+        }
+      ]
+    },
+    "p1s3": {
+      "translation": "与囚徒困境不同，许多日常博弈并不提供一个无论对方做什么都能赢的单一占优策略。",
+      "readingSteps": [
+        {
+          "role": "对比状语",
+          "en": "Unlike the Prisoner’s Dilemma",
+          "zh": "与囚徒困境不同"
+        },
+        {
+          "role": "主干",
+          "en": "many everyday games do not offer a single dominant strategy",
+          "zh": "许多日常博弈并不提供单一占优策略"
+        },
+        {
+          "role": "定语从句",
+          "en": "that wins no matter what the other player does",
+          "zh": "即无论对方怎么做都能赢的策略"
+        }
+      ],
+      "vocab": [
+        {
+          "word": "dominant",
+          "pos": "adj.",
+          "zh": "占优的、占主导地位的",
+          "note": "博弈论核心术语 dominant strategy 指“无论对手怎么选，对自己都是最优的策略”"
+        },
+        {
+          "word": "strategy",
+          "pos": "n.",
+          "zh": "策略、行动方案",
+          "note": "在博弈语境中泛指完整选择方案，不限于军事战略"
+        }
+      ],
+      "phrases": [
+        {
+          "en": "Unlike ...",
+          "zh": "与……不同",
+          "note": "介词短语放句首，迅速把本课新模型与前课“囚徒困境”区分开"
+        },
+        {
+          "en": "no matter what",
+          "zh": "无论什么、不管怎样",
+          "note": "引导让步状语从句，相当于 whatever，强调结果不随对手变化而改变"
+        }
+      ],
+      "grammar": [
+        {
+          "label": "定语从句嵌套让步状语",
+          "focus": "that wins no matter what the other player does",
+          "body": "that 引导限制性定语从句修饰 a single dominant strategy，从句内又用 no matter what the other player does 修饰 wins，用一句话复盘了“占优策略”的严格定义；注意句首 Unlike 是介词，直接接名词短语，不能接句子。"
+        }
+      ]
+    },
+    "p1s4": {
+      "translation": "相反，就你自己的收益而言，你的最佳行动直接取决于对方决定站在哪里。",
+      "readingSteps": [
+        {
+          "role": "范围状语",
+          "en": "Instead, in terms of your own payoff",
+          "zh": "相反，就你自己的收益而言"
+        },
+        {
+          "role": "主干",
+          "en": "your best move depends directly on",
+          "zh": "你的最佳行动直接取决于"
+        },
+        {
+          "role": "宾语从句",
+          "en": "where the other side decides to stand",
+          "zh": "对方决定站在哪里"
+        }
+      ],
+      "vocab": [
+        {
+          "word": "payoff",
+          "pos": "n.",
+          "zh": "收益、回报",
+          "note": "博弈论高频词，指采取某策略后得到的最终得失，不局限于金钱"
+        },
+        {
+          "word": "move",
+          "pos": "n.",
+          "zh": "招数、行动选择",
+          "note": "熟词僻义：博弈语境中作名词指“出招/决策”，不是“搬家”"
+        }
+      ],
+      "phrases": [
+        {
+          "en": "in terms of",
+          "zh": "就……而言、在……方面",
+          "note": "高频维度限定信号词，后接名词或名词短语，切勿拆字直译成“在条款里”"
+        },
+        {
+          "en": "depend on",
+          "zh": "取决于、依赖于",
+          "note": "中间插入副词 directly（直接地），强化双方的策略联动关系"
+        }
+      ],
+      "grammar": [
+        {
+          "label": "高频信号词 in terms of",
+          "tag": "重点复现",
+          "focus": "in terms of your own payoff",
+          "body": "in terms of 固定译为“就……而言”，用来明确评价视角（此处锁定为你自己的收益）；其后接名词短语 your own payoff，读长句时看到它应立刻整体切块。"
+        },
+        {
+          "label": "介词后的 where 宾语从句",
+          "focus": "where the other side decides to stand",
+          "body": "where 引导的从句作介词 on 的宾语，保持陈述语序（the other side decides），翻译为“对方决定站在哪里”，不要误当作地点状语从句。"
+        }
+      ]
+    },
+    "p2s1": {
+      "translation": "博弈论学者通过“最佳应对”和以数学家约翰·纳什命名的“纳什均衡”这两个概念，来解释这种相互锁定。",
+      "readingSteps": [
+        {
+          "role": "主干",
+          "en": "Game theorists explain this mutual lock-in",
+          "zh": "博弈论学者解释这种相互锁定"
+        },
+        {
+          "role": "方式状语",
+          "en": "through the concept of a best response and a Nash equilibrium",
+          "zh": "通过“最佳应对”与“纳什均衡”的概念"
+        },
+        {
+          "role": "后置定语",
+          "en": "named after mathematician John Nash",
+          "zh": "（后者）以数学家约翰·纳什命名"
+        }
+      ],
+      "vocab": [
+        {
+          "word": "mutual",
+          "pos": "adj.",
+          "zh": "相互的、共同的",
+          "note": "强调双方彼此牵制，而不是单方面的处境"
+        },
+        {
+          "word": "lock-in",
+          "pos": "n.",
+          "zh": "锁定状态、僵持锁定",
+          "note": "由短语动词 lock in 转化而来的复合名词，指一旦进入便难以自行脱身的状态"
+        },
+        {
+          "word": "equilibrium",
+          "pos": "n.",
+          "zh": "均衡、平衡态",
+          "note": "拉丁词源，复数形式为第 4 段出现的 equilibria"
+        }
+      ],
+      "phrases": [
+        {
+          "en": "best response",
+          "zh": "最佳应对",
+          "note": "博弈论核心概念，指在给定对手策略的前提下使自己收益最大化的选择"
+        },
+        {
+          "en": "named after",
+          "zh": "以……命名",
+          "note": "固定被动表达，相当于 which is named after"
+        }
+      ],
+      "grammar": [
+        {
+          "label": "形近词 through 辨析与分词后置定语",
+          "tag": "重点复现",
+          "focus": "through the concept of a best response and a Nash equilibrium, named after mathematician John Nash",
+          "body": "through（含字母 r）作介词意为“通过、凭借”，引导方式状语，阅读时务必与连词 though（尽管）和名词/过去式 thought（想法/认为）区分开；逗号后的 named after ... 是过去分词短语作非限制性后置定语，修饰 a Nash equilibrium（省略了 which is）。"
+        }
+      ]
+    },
+    "p2s2": {
+      "translation": "所谓最佳应对，简而言之就是在给定你预期对方会怎么做的情况下，能带给你最高收益的那个选择。",
+      "readingSteps": [
+        {
+          "role": "主干",
+          "en": "A best response is simply the choice",
+          "zh": "最佳应对简而言之就是那个选择"
+        },
+        {
+          "role": "定语从句",
+          "en": "that gives you the highest payoff",
+          "zh": "能给你带来最高收益的选择"
+        },
+        {
+          "role": "条件状语",
+          "en": "given what you expect the other player to do",
+          "zh": "在给定你预期对方会怎么做的条件下"
+        }
+      ],
+      "vocab": [
+        {
+          "word": "simply",
+          "pos": "adv.",
+          "zh": "简而言之、其实就是",
+          "note": "在下定义句中用来化繁为简，降低术语距离感，不译为“简单地”"
+        },
+        {
+          "word": "given",
+          "pos": "prep.",
+          "zh": "考虑到、在……前提下",
+          "note": "熟词僻义：已介词化，此处不是动词“给”，而是引出推论或决策所依赖的已知前提"
+        }
+      ],
+      "phrases": [
+        {
+          "en": "expect ... to do",
+          "zh": "预期某人会做某事",
+          "note": "此处宾语为 the other player，不定式 to do 的宾语提前化为关系代词 what"
+        }
+      ],
+      "grammar": [
+        {
+          "label": "介词 given 引导前提条件与 what 从句",
+          "tag": "词性辨析",
+          "focus": "given what you expect the other player to do",
+          "body": "given 作介词意为“在给定……条件下”，其后接 what 引导的名词性从句作介词宾语；what 在从句里充当 to do 的宾语，整块说明“最高收益”不是绝对的，而是以“你对对手行动的预期”为前提。"
+        }
+      ]
+    },
+    "p2s3": {
+      "translation": "当每位参与者都在同时针对其他所有人采取最佳应对时，这场博弈就会稳定在纳什均衡上。",
+      "readingSteps": [
+        {
+          "role": "时间条件从句",
+          "en": "When every player is simultaneously using a best response to everyone else",
+          "zh": "当每位参与者同时对其他所有人采取最佳应对时"
+        },
+        {
+          "role": "主干",
+          "en": "the game settles into a Nash equilibrium",
+          "zh": "博弈就会稳定落入纳什均衡"
+        }
+      ],
+      "vocab": [
+        {
+          "word": "simultaneously",
+          "pos": "adv.",
+          "zh": "同时地、同步地",
+          "note": "精准点出各方互为最佳应对是“同时成立”的闭环，而不是一先一后"
+        },
+        {
+          "word": "settle",
+          "pos": "v.",
+          "zh": "稳定下来、落定",
+          "note": "与 into 连用表示系统进入稳定格局，区别于 settle a dispute（解决争端）"
+        }
+      ],
+      "phrases": [
+        {
+          "en": "a best response to",
+          "zh": "针对……的最佳应对",
+          "note": "名词 response 后固定搭配介词 to，标出应对的对象"
+        },
+        {
+          "en": "settle into",
+          "zh": "稳定进入、逐渐落定为",
+          "note": "形象刻画博弈结果从波动走向锁定"
+        }
+      ],
+      "grammar": [
+        {
+          "label": "时间条件从句与进行时态",
+          "focus": "When every player is simultaneously using a best response to everyone else",
+          "body": "When 引导时间状语从句，兼具“只要处于此状态”的条件意味；从句使用现在进行时 is simultaneously using，强调所有参与者在同一刻彼此锁定在最佳应对上，every player 作主语谓语用单数 is。"
+        }
+      ]
+    },
+    "p2s4": {
+      "translation": "到了那个节点，只要对方不改变自己的行动，没有任何一方能通过独自变招而占到便宜。",
+      "readingSteps": [
+        {
+          "role": "时间状语",
+          "en": "At that point",
+          "zh": "到了那个节点"
+        },
+        {
+          "role": "条件从句",
+          "en": "as long as the other side does not change its move",
+          "zh": "只要对方不改变自己的行动"
+        },
+        {
+          "role": "主干",
+          "en": "no single player can gain anything by switching alone",
+          "zh": "没有任何一方能通过独自改换策略而获利"
+        }
+      ],
+      "vocab": [
+        {
+          "word": "gain",
+          "pos": "v.",
+          "zh": "获利、占到便宜",
+          "note": "此处与 anything 搭配，在否定主语 no single player 下表示“一无所获”"
+        },
+        {
+          "word": "switch",
+          "pos": "v.",
+          "zh": "切换、改换策略",
+          "note": "指放弃当前选定的做法而改走另一条路"
+        }
+      ],
+      "phrases": [
+        {
+          "en": "At that point",
+          "zh": "到了那个节点、在那种状态下",
+          "note": "承接上句“进入纳什均衡”的状态，引出其最关键的判定标准"
+        },
+        {
+          "en": "as long as",
+          "zh": "只要",
+          "note": "引出严格前提条件：对手保持不动"
+        }
+      ],
+      "grammar": [
+        {
+          "label": "条件限定 as long as 与否定主语",
+          "tag": "限定词避坑",
+          "focus": "as long as the other side does not change its move, no single player can gain anything by switching alone",
+          "body": "as long as 限定“对方不动”的前提；主句用 no single player（没有任何单一玩家）加方式状语 by switching alone，严格界定纳什均衡禁止的是“单方面获利”，并不排除“双方一起改”能变得更好。"
+        }
+      ]
+    },
+    "p3s1": {
+      "translation": "沿街开店的谜题清楚地展示了这个陷阱在现实中是如何运作的。",
+      "readingSteps": [
+        {
+          "role": "主干",
+          "en": "The street-shop puzzle shows clearly",
+          "zh": "沿街开店的谜题清楚地展示了"
+        },
+        {
+          "role": "宾语从句",
+          "en": "how this trap works in practice",
+          "zh": "这个陷阱在实践中如何运作"
+        }
+      ],
+      "vocab": [
+        {
+          "word": "puzzle",
+          "pos": "n.",
+          "zh": "谜题、经典案例问题",
+          "note": "社科文章常用 puzzle 指代一个看似反直觉、需要理论解释的现象"
+        },
+        {
+          "word": "trap",
+          "pos": "n.",
+          "zh": "陷阱、锁定困境",
+          "note": "喻指各方理性选择却共同困住的格局"
+        }
+      ],
+      "phrases": [
+        {
+          "en": "in practice",
+          "zh": "在实践中、在现实中",
+          "note": "与纯抽象定义形成对照，引出具体选址推演"
+        }
+      ],
+      "grammar": [
+        {
+          "label": "how 引导宾语从句与副词位置",
+          "focus": "shows clearly how this trap works in practice",
+          "body": "how this trap works in practice 作 shows 的宾语从句，采用陈述语序；因宾语从句较长，副词 clearly 直接放在动词 shows 后，避免甩到句尾造成修饰对象模糊。"
+        }
+      ]
+    },
+    "p3s2": {
+      "translation": "假设 A 店开在西端附近，而 B 店开在正中央：B 店会揽走自己东边的所有顾客外加中间一半的客流，只给 A 店留下较小的人群。",
+      "readingSteps": [
+        {
+          "role": "假设从句",
+          "en": "Suppose Shop A sits near the west end",
+          "zh": "假设 A 店开在西端附近"
+        },
+        {
+          "role": "对比分句",
+          "en": "while Shop B opens in the center",
+          "zh": "而 B 店开在正中央"
+        },
+        {
+          "role": "主干",
+          "en": "Shop B captures everyone to its east plus half the middle",
+          "zh": "B 店揽走东侧所有人外加中间一半的客流"
+        },
+        {
+          "role": "结果状语",
+          "en": "leaving Shop A with a smaller crowd",
+          "zh": "只给 A 店留下更少的客群"
+        }
+      ],
+      "vocab": [
+        {
+          "word": "capture",
+          "pos": "v.",
+          "zh": "揽走、赢得（客流／份额）",
+          "note": "熟词僻义：商业语境中指吸引并占据顾客或市场份额，并非“俘获”"
+        },
+        {
+          "word": "crowd",
+          "pos": "n.",
+          "zh": "客群、人群",
+          "note": "注意与 p3s5 中作动词“挤进”的 crowd 区分词性"
+        }
+      ],
+      "phrases": [
+        {
+          "en": "to its east",
+          "zh": "在它东边的",
+          "note": "方位介词短语作后置定语修饰 everyone，指 B 店以东整段街道的顾客"
+        },
+        {
+          "en": "leave ... with",
+          "zh": "给……留下、使……只剩下",
+          "note": "此处引出客流瓜分后 A 店的不利处境"
+        }
+      ],
+      "grammar": [
+        {
+          "label": "对比连词 while 与现在分词结果状语",
+          "focus": "while Shop B opens in the center: Shop B captures everyone to its east plus half the middle, leaving Shop A with a smaller crowd",
+          "body": "句首 Suppose 相当于 If 引出假设场景，while 表示两家店位置的直接对比（“而”）；冒号后给出推演结果，句尾逗号后的 leaving Shop A with ... 是现在分词作自然结果状语，逻辑主语是前面整件事，而不是 the middle。"
+        }
+      ]
+    },
+    "p3s3": {
+      "translation": "自然地，A 店会向中心移动，直到两家店背靠背开在精确的中点，把整条街的客流五五平分。",
+      "readingSteps": [
+        {
+          "role": "主干",
+          "en": "Naturally, Shop A shifts toward the center",
+          "zh": "自然地，A 店向中心挪动"
+        },
+        {
+          "role": "时间从句",
+          "en": "until both shops sit back-to-back at the exact midpoint",
+          "zh": "直到两家店背靠背开在精确的中点"
+        },
+        {
+          "role": "结果状语",
+          "en": "splitting the street fifty-fifty",
+          "zh": "把整条街五五平分"
+        }
+      ],
+      "vocab": [
+        {
+          "word": "shift",
+          "pos": "v.",
+          "zh": "移动、转移位置",
+          "note": "强调逐步改变选址以抢占客流"
+        },
+        {
+          "word": "midpoint",
+          "pos": "n.",
+          "zh": "中点、正中央",
+          "note": "mid-（中间）+ point（点），指整条街的几何中心"
+        },
+        {
+          "word": "split",
+          "pos": "v.",
+          "zh": "平分、切分",
+          "note": "此处作动词用现在分词 splitting，表把街道客流对半切开"
+        }
+      ],
+      "phrases": [
+        {
+          "en": "back-to-back",
+          "zh": "背靠背地、紧贴着",
+          "note": "生动描绘两家竞争对手挤在同一中点毫无间隔的状态"
+        },
+        {
+          "en": "fifty-fifty",
+          "zh": "五五平分、各占一半",
+          "note": "作副词修饰 splitting，表示双方客流彻底均分"
+        }
+      ],
+      "grammar": [
+        {
+          "label": "时间终点 until 与现在分词结果状语",
+          "focus": "until both shops sit back-to-back at the exact midpoint, splitting the street fifty-fifty",
+          "body": "until 引导时间状语从句，标明 A 店持续移动的停止临界点；逗号后的 splitting the street fifty-fifty 为现在分词作结果／伴随状语，说明停在正中点后形成的均分格局。"
+        }
+      ]
+    },
+    "p3s4": {
+      "translation": "两位店主谁也不敢独自挪走，因为往后退会把更多顾客拱手让给对手，然而街道两端的顾客如今却要面对远得多的步行距离。",
+      "readingSteps": [
+        {
+          "role": "主干",
+          "en": "Neither owner dares move away alone",
+          "zh": "两位店主谁也不敢独自搬走"
+        },
+        {
+          "role": "原因从句",
+          "en": "because stepping back would hand more customers to the rival",
+          "zh": "因为往后退会把更多顾客拱手让给对手"
+        },
+        {
+          "role": "转折分句",
+          "en": "yet shoppers at both ends now face a much longer walk",
+          "zh": "然而两端的顾客如今却要走远得多的路"
+        }
+      ],
+      "vocab": [
+        {
+          "word": "hand",
+          "pos": "v.",
+          "zh": "拱手让出、交给",
+          "note": "熟词僻义：作动词搭配 to 表示白白把优势或客流送给对手"
+        },
+        {
+          "word": "rival",
+          "pos": "n.",
+          "zh": "竞争对手",
+          "note": "此处作名词（对应 p1s1 形容词用法），指另一家奶茶店"
+        }
+      ],
+      "phrases": [
+        {
+          "en": "move away",
+          "zh": "搬离、挪开",
+          "note": "此处指离开街道正中点，独自往端点撤退"
+        },
+        {
+          "en": "step back",
+          "zh": "退后、往后撤",
+          "note": "此处以动名词 stepping back 充当原因从句的主语"
+        }
+      ],
+      "grammar": [
+        {
+          "label": "动名词作主语、虚拟 would 与转折 yet",
+          "focus": "Neither owner dares move away alone because stepping back would hand more customers to the rival, yet shoppers at both ends now face a much longer walk",
+          "body": "主句 Neither owner（两位店主都不）作单数主语，dare 此处接省 to 不定式 move；原因从句用动名词短语 stepping back 作主语，配虚拟语气 would hand 说明“一旦独自退开就会吃亏”；后半句 yet 强转折，把“店主锁定”与“两端顾客被迫远行”的集体低效直接对照。"
+        }
+      ]
+    },
+    "p3s5": {
+      "translation": "经济学家哈罗德·霍特林最早用阳光沙滩上两个都挤到正中间卖冷饮的小贩，生动阐明了这同一个模式。",
+      "readingSteps": [
+        {
+          "role": "主干",
+          "en": "Economist Harold Hotelling first illustrated this same pattern",
+          "zh": "经济学家哈罗德·霍特林最早阐明了这同一模式"
+        },
+        {
+          "role": "方式状语",
+          "en": "with two cold-drink sellers on a sunny beach",
+          "zh": "借用阳光沙滩上的两个冷饮摊贩为例"
+        },
+        {
+          "role": "定语从句",
+          "en": "who both crowd into the middle",
+          "zh": "两人最终都挤到了正中间"
+        }
+      ],
+      "vocab": [
+        {
+          "word": "illustrate",
+          "pos": "v.",
+          "zh": "举例阐明、形象说明",
+          "note": "学术阅读高频词，核心义是“用具体例子讲清抽象规律”，不止是“画插图”"
+        },
+        {
+          "word": "crowd",
+          "pos": "v.",
+          "zh": "挤进、扎堆聚到",
+          "note": "熟词僻义：此处作动词（对比 p3s2 名词 crowd），形象写出两摊贩往中点挤压的动态"
+        }
+      ],
+      "phrases": [
+        {
+          "en": "crowd into",
+          "zh": "挤进、扎堆聚拢到",
+          "note": "强调原本应分散的双方不约而同挤在同一狭小区域"
+        }
+      ],
+      "grammar": [
+        {
+          "label": "隔位修饰的 who 定语从句",
+          "focus": "with two cold-drink sellers on a sunny beach who both crowd into the middle",
+          "body": "with 引出霍特林用来举例说明的模型对象；定语从句 who both crowd into the middle 跨过了地点修饰语 on a sunny beach，真正的先行词是人（two cold-drink sellers），顺读时要注意正确挂钩修饰对象。"
+        }
+      ]
+    },
+    "p4s1": {
+      "translation": "纳什均衡并不保证能带来最好的集体结果，而且一场博弈甚至可能有不止一个均衡。",
+      "readingSteps": [
+        {
+          "role": "主干",
+          "en": "A Nash equilibrium does not guarantee the best group outcome",
+          "zh": "纳什均衡并不保证最好的集体结果"
+        },
+        {
+          "role": "并列分句",
+          "en": "and a game may even have more than one equilibrium",
+          "zh": "而且一场博弈甚至可能有不止一个均衡"
+        }
+      ],
+      "vocab": [
+        {
+          "word": "guarantee",
+          "pos": "v.",
+          "zh": "保证、确保",
+          "note": "does not guarantee 仅否定“必然如此”，不等于“绝对不可能好”"
+        },
+        {
+          "word": "outcome",
+          "pos": "n.",
+          "zh": "结果、最终结局",
+          "note": "博弈论中常指各方策略交互后共同形成的最终局面"
+        }
+      ],
+      "phrases": [
+        {
+          "en": "more than one",
+          "zh": "不止一个、多个",
+          "note": "后接单数名词 equilibrium，但语义为复数，引出下文靠左／靠右双均衡例子"
+        }
+      ],
+      "grammar": [
+        {
+          "label": "限定词 may 与部分否定",
+          "tag": "限定词避坑",
+          "focus": "does not guarantee the best group outcome, and a game may even have more than one equilibrium",
+          "body": "前半句 does not guarantee 否定的是“保证最优”，并未说纳什均衡一定糟糕；后半句用情态动词 may（可能）配 even 表达“甚至可能存在多个均衡”，阅读答题时务必警惕把 may 篡改为 always 或 only one 的绝对化干扰项。"
+        }
+      ]
+    },
+    "p4s2": {
+      "translation": "想想在双向道路上选择靠右行驶还是靠左行驶的司机。",
+      "readingSteps": [
+        {
+          "role": "祈使主干",
+          "en": "Think of drivers",
+          "zh": "想想这些司机"
+        },
+        {
+          "role": "后置定语",
+          "en": "choosing whether to keep right or keep left on a two-way road",
+          "zh": "正在双向道路上选择靠右还是靠左行驶"
+        }
+      ],
+      "vocab": [
+        {
+          "word": "two-way",
+          "pos": "adj.",
+          "zh": "双向的",
+          "note": "复合形容词，修饰 road 说明对向来车必须遵循统一通行方向"
+        }
+      ],
+      "phrases": [
+        {
+          "en": "Think of",
+          "zh": "想想、以……为例",
+          "note": "常用于段落展开，把抽象结论拉回直观生活例子"
+        },
+        {
+          "en": "keep right / keep left",
+          "zh": "靠右行驶／靠左行驶",
+          "note": "交通规则固定表达，keep 在此意为“保持在某侧通行”"
+        }
+      ],
+      "grammar": [
+        {
+          "label": "现在分词作定语与 whether 不定式",
+          "focus": "choosing whether to keep right or keep left on a two-way road",
+          "body": "choosing ... 为现在分词短语作后置定语修饰 drivers；其宾语 whether to keep right or keep left 是“疑问词 + 不定式”并列结构，简洁表达二选一的协调决策。"
+        }
+      ]
+    },
+    "p4s3": {
+      "translation": "“所有人都靠右”和“所有人都靠左”都是稳定的纳什均衡，因为一旦车流遵循了其中一条规则，独自换边就会引发撞车。",
+      "readingSteps": [
+        {
+          "role": "主干",
+          "en": "Both “everyone keeps right” and “everyone keeps left” are stable Nash equilibria",
+          "zh": "“全员靠右”和“全员靠左”都是稳定的纳什均衡"
+        },
+        {
+          "role": "原因从句",
+          "en": "because once traffic follows one rule",
+          "zh": "因为一旦车流遵循了其中一条规则"
+        },
+        {
+          "role": "结果分句",
+          "en": "switching alone causes a crash",
+          "zh": "独自换边就会导致撞车"
+        }
+      ],
+      "vocab": [
+        {
+          "word": "stable",
+          "pos": "adj.",
+          "zh": "稳定的、不易被单方打破的",
+          "note": "此处呼应前文 lock-in，强调一旦成形便自我维持"
+        },
+        {
+          "word": "equilibria",
+          "pos": "n.",
+          "zh": "均衡（复数）",
+          "note": "equilibrium 的不规则拉丁复数形式，看到 -ia 结尾要立刻认出它是复数"
+        },
+        {
+          "word": "crash",
+          "pos": "n.",
+          "zh": "撞车、碰撞事故",
+          "note": "说明在交通协调博弈里，单方面偏离的代价极高"
+        }
+      ],
+      "phrases": [
+        {
+          "en": "Both ... and ...",
+          "zh": "……和……两者都",
+          "note": "将两个带引号的规则语句名词化作并列主语，故谓语用复数 are"
+        }
+      ],
+      "grammar": [
+        {
+          "label": "原因从句嵌套 once 条件与动名词主语",
+          "focus": "because once traffic follows one rule, switching alone causes a crash",
+          "body": "because 引导原因状语从句，内部先用 once 设定前提（“一旦车流遵循某条规则”），再以动名词短语 switching alone 作单数主语配 causes，精准说明为何两种相反规则都能成为稳定均衡。"
+        }
+      ]
+    },
+    "p4s4": {
+      "translation": "尽管安全的交通规则和扎堆的沿街商铺之间存在明显差异，但两种情形都出于完全相同的策略原因而保持锁定：单方面改变会吃亏。",
+      "readingSteps": [
+        {
+          "role": "让步状语",
+          "en": "In spite of the clear difference between safe road rules and crowded street shops",
+          "zh": "尽管安全交规与扎堆店铺之间存在明显差异"
+        },
+        {
+          "role": "主干",
+          "en": "both cases stay locked in for the exact same strategic reason",
+          "zh": "两种情形出于完全相同的策略原因而保持锁定"
+        },
+        {
+          "role": "同位解释",
+          "en": "unilateral change hurts",
+          "zh": "即单方面改变会吃亏"
+        }
+      ],
+      "vocab": [
+        {
+          "word": "strategic",
+          "pos": "adj.",
+          "zh": "策略上的、博弈层面的",
+          "note": "与 strategy 同源，指由各方相互牵制所决定的理性计算"
+        },
+        {
+          "word": "unilateral",
+          "pos": "adj.",
+          "zh": "单方面的、单边的",
+          "note": "uni-（单一）+ lateral（侧面），精准概括“只有一方改变而对方不动”"
+        },
+        {
+          "word": "hurt",
+          "pos": "v.",
+          "zh": "吃亏、造成损失",
+          "note": "熟词僻义：此处作不及物动词，指策略上蒙受不利后果，不限于身体疼痛"
+        }
+      ],
+      "phrases": [
+        {
+          "en": "In spite of",
+          "zh": "尽管、不管",
+          "note": "介词短语，后只能接名词短语（本句核心词为 difference），不能直接接完整句子"
+        },
+        {
+          "en": "stay locked in",
+          "zh": "保持锁定状态、持续僵持",
+          "note": "stay 作系动词接过去分词短语 locked in，表持续处于某种状态"
+        }
+      ],
+      "grammar": [
+        {
+          "label": "介词短语 In spite of 对比 Even though",
+          "tag": "重点复现",
+          "focus": "In spite of the clear difference between safe road rules and crowded street shops",
+          "body": "In spite of 是介词短语，后面只能接名词短语（the clear difference ...），绝不能像第 1 段的连词 Even though 那样直接接主谓从句。冒号后的 unilateral change hurts 是整句的点睛同位解释，直接点破前面 reason 的核心内容。"
+        }
+      ]
+    },
+    "p4s5": {
+      "translation": "同样地，两位只想一起吃饭的朋友，可能会一直回到同一家普通的餐厅，而不愿冒着独自去更好餐厅吃饭的风险。",
+      "readingSteps": [
+        {
+          "role": "类比主干",
+          "en": "Likewise, two friends",
+          "zh": "同样地，两位朋友"
+        },
+        {
+          "role": "定语从句",
+          "en": "who simply want to eat together",
+          "zh": "他们只是想一起吃饭"
+        },
+        {
+          "role": "主句谓语",
+          "en": "may keep returning to an ordinary restaurant",
+          "zh": "可能会不断回到一家普通餐厅"
+        },
+        {
+          "role": "对比状语",
+          "en": "rather than risk dining alone at a better place",
+          "zh": "而不愿冒独自去更好餐厅吃饭的风险"
+        }
+      ],
+      "vocab": [
+        {
+          "word": "likewise",
+          "pos": "adv.",
+          "zh": "同样地、类似地",
+          "note": "段落类比衔接词，提示下文又是一个结构相同的生活案例"
+        },
+        {
+          "word": "ordinary",
+          "pos": "adj.",
+          "zh": "普通的、平平无奇的",
+          "note": "与句尾 a better place 形成对比，突出均衡结果未必最优"
+        },
+        {
+          "word": "risk",
+          "pos": "v.",
+          "zh": "冒……的风险",
+          "note": "作动词后接动名词（risk dining alone），不接不定式"
+        }
+      ],
+      "phrases": [
+        {
+          "en": "keep returning to",
+          "zh": "不断回到、一再光顾",
+          "note": "keep doing 强调低效惯性的反复持续"
+        },
+        {
+          "en": "rather than",
+          "zh": "而不是、宁愿不",
+          "note": "此处连接与 keep 平行的动词原形 risk，共同承接情态动词 may"
+        }
+      ],
+      "grammar": [
+        {
+          "label": "情态词 may 与 rather than 平行结构",
+          "tag": "限定词避坑",
+          "focus": "may keep returning to an ordinary restaurant rather than risk dining alone at a better place",
+          "body": "定语从句 who simply want to eat together 插在主语 two friends 与谓语 may keep 之间；情态动词 may 表示现实中“可能”出现的协调惯性，语气留有余地；rather than 后的动词原形 risk 与 keep 平行（相当于 may keep ... rather than may risk ...），且 risk 后接动名词 dining。"
+        }
+      ]
+    },
+    "p5s1": {
+      "translation": "不过，真实的人类行为很少在最开始的第一次尝试中就符合教科书上的数学推导。",
+      "readingSteps": [
+        {
+          "role": "主干",
+          "en": "Still, real human behavior rarely matches textbook math",
+          "zh": "不过，真实人类行为很少符合教科书数学"
+        },
+        {
+          "role": "时间状语",
+          "en": "on the very first try",
+          "zh": "就在最开始的第一次尝试中"
+        }
+      ],
+      "vocab": [
+        {
+          "word": "rarely",
+          "pos": "adv.",
+          "zh": "很少、极少",
+          "note": "准否定副词，既说明一般不会一蹴而就，又不等同于绝对的 never"
+        },
+        {
+          "word": "match",
+          "pos": "v.",
+          "zh": "符合、与……吻合",
+          "note": "此处作动词，指现实行为与数学模型预测一致"
+        }
+      ],
+      "phrases": [
+        {
+          "en": "Still,",
+          "zh": "不过、尽管如此",
+          "note": "置于句首并加逗号时表温和转折，从理想模型切回真实人类实验"
+        },
+        {
+          "en": "on the very first try",
+          "zh": "就在第一次尝试时",
+          "note": "very 此处作形容词起强调作用，意为“正是、恰恰在第一次”"
+        }
+      ],
+      "grammar": [
+        {
+          "label": "转折信号 Still 与准否定副词 rarely",
+          "tag": "限定词避坑",
+          "focus": "Still, real human behavior rarely matches textbook math on the very first try",
+          "body": "句首 Still 标志段落转向行为实验的现实情况；频度副词 rarely（极少）带半否定含义，既否定了“第一轮就立刻收敛”，又保留了现实行为的弹性，不能改写为绝对的 never。"
+        }
+      ]
+    },
+    "p5s2": {
+      "translation": "在行为实验中，新手常常觉得很难当场预测陌生人会如何反应，因此他们通常不会立刻落在纳什均衡上。",
+      "readingSteps": [
+        {
+          "role": "范围状语",
+          "en": "In behavioral experiments",
+          "zh": "在行为实验中"
+        },
+        {
+          "role": "主干",
+          "en": "newcomers often find it hard to predict",
+          "zh": "新手常常觉得很难预测"
+        },
+        {
+          "role": "宾语从句",
+          "en": "how strangers will react on the spot",
+          "zh": "陌生人当场会作何反应"
+        },
+        {
+          "role": "结果分句",
+          "en": "so they usually do not land on a Nash equilibrium immediately",
+          "zh": "因此他们通常不会立刻落在纳什均衡上"
+        }
+      ],
+      "vocab": [
+        {
+          "word": "behavioral",
+          "pos": "adj.",
+          "zh": "行为的、行为实验的",
+          "note": "behavioral experiments 特指观察真实人类决策的心理学／经济学实验"
+        },
+        {
+          "word": "newcomer",
+          "pos": "n.",
+          "zh": "新手、初次入局者",
+          "note": "与经历多轮学习的老手形成对比"
+        },
+        {
+          "word": "predict",
+          "pos": "v.",
+          "zh": "预测、预判",
+          "note": "pre-（提前）+ dict（说），指提前判断对手反应"
+        }
+      ],
+      "phrases": [
+        {
+          "en": "on the spot",
+          "zh": "当场、立刻、在现场",
+          "note": "强调没有充裕时间反复推演的临场压力"
+        },
+        {
+          "en": "land on",
+          "zh": "恰好落到、达成（某结果）",
+          "note": "形象比喻群体策略最终停靠在纳什均衡上"
+        }
+      ],
+      "grammar": [
+        {
+          "label": "形式宾语 find it + adj. + to do",
+          "tag": "重点复现",
+          "focus": "find it hard to predict how strangers will react on the spot",
+          "body": "it 是形式宾语，hard 作宾语补足语，真正的宾语是后面的不定式短语 to predict how strangers will react on the spot；遇到 find it + 形容词 + to do 结构直接顺读为“觉得做某事很……”，不要把 it 译成“找到它”。"
+        },
+        {
+          "label": "限定副词 often 与 usually do not",
+          "tag": "限定词避坑",
+          "focus": "so they usually do not land on a Nash equilibrium immediately",
+          "body": "usually do not ... immediately 仅说明“通常不会立刻达到”，为下文“经过几轮调整后逐步收敛”埋下伏笔；做细节题时切忌误读为“永远达不到”。"
+        }
+      ]
+    },
+    "p5s3": {
+      "translation": "相反，参与者会试探不同的走法，观察对手实际怎么出牌，并在几轮之中一步步调整自己的选择。",
+      "readingSteps": [
+        {
+          "role": "主干",
+          "en": "Instead, players test different moves",
+          "zh": "相反，参与者会试探不同走法"
+        },
+        {
+          "role": "并列谓语",
+          "en": "watch what their rivals actually do",
+          "zh": "观察对手实际做什么"
+        },
+        {
+          "role": "并列谓语",
+          "en": "and adjust their choices step by step over several rounds",
+          "zh": "并在几轮中一步步调整自己的选择"
+        }
+      ],
+      "vocab": [
+        {
+          "word": "adjust",
+          "pos": "v.",
+          "zh": "调整、微调",
+          "note": "指根据对手实际反馈修正自己的策略"
+        },
+        {
+          "word": "round",
+          "pos": "n.",
+          "zh": "回合、轮次",
+          "note": "熟词僻义：博弈语境中指“一轮交手／一次重复实验”，不是“圆形”"
+        }
+      ],
+      "phrases": [
+        {
+          "en": "step by step",
+          "zh": "一步步地、逐步地",
+          "note": "与前句 immediately 形成鲜明对照，突出渐进学习"
+        },
+        {
+          "en": "over several rounds",
+          "zh": "经过几轮、在数个回合中",
+          "note": "介词 over 表示跨越一段时间或若干轮次的过程"
+        }
+      ],
+      "grammar": [
+        {
+          "label": "三连动词并列与 what 宾语从句",
+          "focus": "test different moves, watch what their rivals actually do, and adjust their choices step by step over several rounds",
+          "body": "主语 players 依次带动 test、watch、adjust 三个并列谓语动词，按真实时间顺序呈现“试探→观察→修正”的学习回路；其中 what their rivals actually do 作 watch 的宾语从句。"
+        }
+      ]
+    },
+    "p5s4": {
+      "translation": "只有经过这番试错学习之后，群体才会慢慢稳定到一种谁都看不到理由再动的格局。",
+      "readingSteps": [
+        {
+          "role": "强调状语",
+          "en": "Only after this trial-and-error learning",
+          "zh": "只有在这番试错学习之后"
+        },
+        {
+          "role": "倒装主干",
+          "en": "does the group slowly settle into a stable pattern",
+          "zh": "群体才会慢慢稳定到一种格局"
+        },
+        {
+          "role": "定语从句",
+          "en": "where nobody sees a reason to move",
+          "zh": "在其中没人看到需要挪动的理由"
+        }
+      ],
+      "vocab": [
+        {
+          "word": "trial-and-error",
+          "pos": "adj.",
+          "zh": "试错的、反复摸索的",
+          "note": "连字符构成的复合定语，概括前句“试探—观察—调整”的全过程"
+        },
+        {
+          "word": "pattern",
+          "pos": "n.",
+          "zh": "模式、稳定格局",
+          "note": "指群体反复交互后形成的规律性行为分布"
+        }
+      ],
+      "phrases": [
+        {
+          "en": "settle into",
+          "zh": "稳定进入、逐渐落定到",
+          "note": "再次呼应 p2s3，把行为实验重新拉回纳什均衡概念"
+        }
+      ],
+      "grammar": [
+        {
+          "label": "Only + 状语置句首引起部分倒装",
+          "tag": "倒装结构",
+          "focus": "Only after this trial-and-error learning does the group slowly settle",
+          "body": "Only 修饰时间状语置于句首起强调作用时，主句必须部分倒装，把助动词 does 提前到主语 the group 之前，实义动词 settle 还原为原形；还原正常语序即 the group slowly settles into ...。"
+        },
+        {
+          "label": "抽象地点关系副词 where",
+          "focus": "where nobody sees a reason to move",
+          "body": "where 指代抽象的“格局／局面之中”（相当于 in which），引导定语从句修饰 a stable pattern，用通俗语言再次复述纳什均衡定义。"
+        }
+      ]
+    },
+    "p6s1": {
+      "translation": "最核心的教训是，绝不应把稳定误当成公平或高效。",
+      "readingSteps": [
+        {
+          "role": "主干",
+          "en": "The main lesson is",
+          "zh": "最核心的教训是"
+        },
+        {
+          "role": "表语从句",
+          "en": "that stability should never be confused with fairness or efficiency",
+          "zh": "稳定绝不应与公平或效率混为一谈"
+        }
+      ],
+      "vocab": [
+        {
+          "word": "stability",
+          "pos": "n.",
+          "zh": "稳定性、稳态",
+          "note": "stable 的名词形式，在博弈论中仅指“无人愿单方偏离”"
+        },
+        {
+          "word": "efficiency",
+          "pos": "n.",
+          "zh": "效率、集体高效",
+          "note": "与 fairness 并列，说明一个稳定状态完全可能既不公平也不高效"
+        }
+      ],
+      "phrases": [
+        {
+          "en": "be confused with",
+          "zh": "与……混为一谈、被误当成",
+          "note": "常用被动搭配，澄清两个容易混淆的核心概念"
+        }
+      ],
+      "grammar": [
+        {
+          "label": "表语从句与强否定情态被动",
+          "tag": "限定词避坑",
+          "focus": "that stability should never be confused with fairness or efficiency",
+          "body": "that 引导表语从句，直接交代全篇主旨结论；should never be confused with 用强否定情态表达给出清晰立场——稳定性绝不等同于公平或高效。"
+        }
+      ]
+    },
+    "p6s2": {
+      "translation": "定价、职场习惯或店铺选址中的尴尬僵局通常会持续多年，除非外部规则或共同协议改变了收益结构。",
+      "readingSteps": [
+        {
+          "role": "主干",
+          "en": "An awkward standoff in pricing, office habits, or shop locations usually persists for years",
+          "zh": "定价、职场习惯或店铺选址中的尴尬僵局通常会持续多年"
+        },
+        {
+          "role": "条件从句",
+          "en": "unless outside rules or shared agreements change the payoffs",
+          "zh": "除非外部规则或共同协议改变了收益"
+        }
+      ],
+      "vocab": [
+        {
+          "word": "awkward",
+          "pos": "adj.",
+          "zh": "尴尬的、别扭低效的",
+          "note": "形容所有人都觉得难受却谁也不敢先改的僵局"
+        },
+        {
+          "word": "standoff",
+          "pos": "n.",
+          "zh": "僵局、僵持对峙",
+          "note": "呼应标题里的 Standoff，指双方互不相让又无法脱身的平衡"
+        },
+        {
+          "word": "persist",
+          "pos": "v.",
+          "zh": "持续存在、久拖不决",
+          "note": "比 continue 更强调不良状态顽固延续"
+        }
+      ],
+      "phrases": [
+        {
+          "en": "shared agreements",
+          "zh": "共同协议、集体约定",
+          "note": "与 outside rules 并列，点明打破低效均衡的两条现实路径"
+        }
+      ],
+      "grammar": [
+        {
+          "label": "限定词 usually 与条件连词 unless",
+          "tag": "限定词避坑",
+          "focus": "usually persists for years unless outside rules or shared agreements change the payoffs",
+          "body": "usually 表示普遍趋势但不绝对化；unless 意为“除非……否则”，相当于 if ... do not ...，明确指出“改变收益结构”才是打破多年僵局的必要条件。"
+        }
+      ]
+    },
+    "p6s3": {
+      "translation": "在责怪某一方不肯让步之前，你必须先核查独自率先行动是否只会惩罚那位参与者。",
+      "readingSteps": [
+        {
+          "role": "时间状语",
+          "en": "Before blaming one side for refusing to budge",
+          "zh": "在责怪某一方拒绝让步之前"
+        },
+        {
+          "role": "主干",
+          "en": "you must check",
+          "zh": "你必须先核查"
+        },
+        {
+          "role": "宾语从句",
+          "en": "whether moving first alone would simply punish that player",
+          "zh": "独自先动是否只会惩罚那位参与者"
+        }
+      ],
+      "vocab": [
+        {
+          "word": "blame",
+          "pos": "v.",
+          "zh": "责怪、归咎于",
+          "note": "常用搭配 blame sb. for doing sth.（因某事责怪某人）"
+        },
+        {
+          "word": "budge",
+          "pos": "v.",
+          "zh": "让步、挪动一步",
+          "note": "多用于否定句或 refuse to budge，生动写出“死活不肯松口／退让”"
+        },
+        {
+          "word": "punish",
+          "pos": "v.",
+          "zh": "惩罚、使吃亏",
+          "note": "此处并非法律惩罚，而是指收益结构让先动者受损"
+        }
+      ],
+      "phrases": [
+        {
+          "en": "blame ... for",
+          "zh": "因……而责怪",
+          "note": "介词 Before 后接动名词 blaming，其原因对象由 for 引出"
+        },
+        {
+          "en": "refuse to budge",
+          "zh": "拒绝让步、纹丝不动",
+          "note": "形象概括僵局中各方按兵不动的表象"
+        }
+      ],
+      "grammar": [
+        {
+          "label": "强情态动词 must 与动名词作从句主语",
+          "tag": "限定词避坑",
+          "focus": "you must check whether moving first alone would simply punish that player",
+          "body": "must 在此表示分析问题不可跳过的必要前提（先看机制，再论人品）；whether 引导宾语从句作 check 的宾语，从句内由动名词短语 moving first alone 充当主语，配虚拟语气 would simply punish 表达“若独自先改只会自己吃亏”的后果。"
+        }
+      ]
+    },
+    "p6s4": {
+      "translation": "一旦你识别出纳什均衡，就会明白持久的改变往往需要作为一个群体一起行动，而不是等待某位勇敢的志愿者先迈出一步。",
+      "readingSteps": [
+        {
+          "role": "条件时间从句",
+          "en": "Once you spot a Nash equilibrium",
+          "zh": "一旦你识别出纳什均衡"
+        },
+        {
+          "role": "主干",
+          "en": "you see",
+          "zh": "你就会明白"
+        },
+        {
+          "role": "宾语从句",
+          "en": "why lasting change often requires moving together as a group",
+          "zh": "为何持久的改变往往需要群体共同行动"
+        },
+        {
+          "role": "对比状语",
+          "en": "rather than waiting for one brave volunteer",
+          "zh": "而不是等待某位勇敢的志愿者"
+        }
+      ],
+      "vocab": [
+        {
+          "word": "spot",
+          "pos": "v.",
+          "zh": "识别出、敏锐发现",
+          "note": "熟词僻义：作动词表示“一眼认出”，区别于名词“斑点／地点”"
+        },
+        {
+          "word": "lasting",
+          "pos": "adj.",
+          "zh": "持久的、长久的",
+          "note": "修饰 change，强调不是昙花一现的冲动，而是可持续的新均衡"
+        },
+        {
+          "word": "volunteer",
+          "pos": "n.",
+          "zh": "志愿者、先出头的人",
+          "note": "此处喻指独自承担损失去打破僵局的个人"
+        }
+      ],
+      "phrases": [
+        {
+          "en": "as a group",
+          "zh": "作为一个整体、集体一道",
+          "note": "与前文 switching alone 形成收尾呼应"
+        },
+        {
+          "en": "rather than",
+          "zh": "而不是",
+          "note": "连接两个平行受 requires 支配对比的动名词短语 moving ... 与 waiting ..."
+        }
+      ],
+      "grammar": [
+        {
+          "label": "宾语从句嵌套 rather than 动名词对比",
+          "focus": "why lasting change often requires moving together as a group rather than waiting for one brave volunteer",
+          "body": "Once 引导条件时间从句；主句动词 see 意为“明白、看懂”，后接 why 引导的宾语从句；从句内 requires 后接动名词 moving together，并通过 rather than 与 waiting for ... 形成直接对比，同时用 often 保留现实弹性，自然收束全篇解法。"
+        }
+      ]
+    }
+  },
+  "queued": true,
+  "answers": {},
+  "notes": [],
+  "addedAt": "2026-12-09T19:04:20.674277+08:00"
+}

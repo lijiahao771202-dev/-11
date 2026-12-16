@@ -1,0 +1,131 @@
+{
+  "version": 1,
+  "categories": [
+    {
+      "id": "a5ebd23359fd4fd7b731dcc2e39987b7",
+      "name": "AI生成"
+    }
+  ],
+  "articles": {
+    "bc-starting-out-episode-01-they-meet": {
+      "deletedAt": "2026-12-07T22:52:17.153592+08:00"
+    },
+    "bc-a2-a-morning-briefing": {
+      "isRead": true
+    },
+    "bc-a2-invitation-to-a-party": {
+      "isRead": true
+    },
+    "bc-a2-transport-announcements": {
+      "isRead": true
+    },
+    "knowledge-ai-001": {
+      "categoryIds": [
+        "a5ebd23359fd4fd7b731dcc2e39987b7"
+      ],
+      "isRead": true
+    },
+    "knowledge-ai-002": {
+      "categoryIds": [
+        "a5ebd23359fd4fd7b731dcc2e39987b7"
+      ],
+      "isRead": true
+    },
+    "knowledge-ai-003": {
+      "categoryIds": [
+        "a5ebd23359fd4fd7b731dcc2e39987b7"
+      ],
+      "isRead": true,
+      "readAt": "2026-12-15T22:03:28+08:00"
+    },
+    "knowledge-ai-004": {
+      "categoryIds": [
+        "a5ebd23359fd4fd7b731dcc2e39987b7"
+      ],
+      "isRead": true,
+      "readAt": "2026-12-15T22:43:43+08:00"
+    },
+    "knowledge-ai-005": {
+      "categoryIds": [
+        "a5ebd23359fd4fd7b731dcc2e39987b7"
+      ],
+      "isRead": true,
+      "readAt": "2026-12-15T22:59:55+08:00"
+    },
+    "knowledge-ai-compression-intelligence": {
+      "isRead": true
+    },
+    "knowledge-game-psychology-001": {
+      "isRead": true,
+      "readAt": "2026-12-09T19:58:26+08:00"
+    },
+    "knowledge-game-psychology-002": {
+      "isRead": true,
+      "readAt": "2026-12-09T21:41:39+08:00"
+    },
+    "knowledge-game-psychology-003": {
+      "isRead": true,
+      "readAt": "2026-12-09T22:33:35+08:00"
+    },
+    "knowledge-negotiation-001-extended": {
+      "isRead": true,
+      "readAt": "2026-12-09T22:34:01+08:00"
+    },
+    "knowledge-negotiation-002": {
+      "isRead": true,
+      "readAt": "2026-12-09T22:34:09+08:00"
+    },
+    "knowledge-negotiation-003": {
+      "isRead": true,
+      "readAt": "2026-12-09T23:15:49+08:00"
+    },
+    "knowledge-economics-001": {
+      "isRead": true,
+      "readAt": "2026-12-10T16:08:46+08:00"
+    },
+    "knowledge-economics-002": {
+      "isRead": true,
+      "readAt": "2026-12-10T16:32:17+08:00"
+    },
+    "knowledge-economics-003": {
+      "isRead": true,
+      "readAt": "2026-12-10T17:18:25+08:00"
+    },
+    "knowledge-economics-004": {
+      "isRead": true,
+      "readAt": "2026-12-10T18:25:01+08:00"
+    },
+    "knowledge-economics-005": {
+      "isRead": true,
+      "readAt": "2026-12-14T20:03:33+08:00"
+    },
+    "knowledge-game-psychology-004": {
+      "isRead": true,
+      "readAt": "2026-12-14T23:09:45+08:00"
+    },
+    "knowledge-game-psychology-005": {
+      "isRead": true,
+      "readAt": "2026-12-14T23:34:36+08:00"
+    },
+    "knowledge-game-psychology-006": {
+      "isRead": true,
+      "readAt": "2026-12-14T23:52:40+08:00"
+    },
+    "knowledge-economics-006": {
+      "isRead": true,
+      "readAt": "2026-12-15T23:08:52+08:00"
+    },
+    "knowledge-game-psychology-007": {
+      "isRead": true,
+      "readAt": "2026-12-16T13:36:48+08:00"
+    },
+    "knowledge-game-psychology-008": {
+      "isRead": true,
+      "readAt": "2026-12-16T15:45:10+08:00"
+    },
+    "knowledge-economics-007": {
+      "isRead": true,
+      "readAt": "2026-12-16T18:58:38+08:00"
+    }
+  }
+}
