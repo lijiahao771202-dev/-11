@@ -1,0 +1,714 @@
+{
+  "id": "bc-a2-a-morning-briefing",
+  "title": "A morning briefing · 工作晨会",
+  "level": "其他 · British Council A2 听力",
+  "subtitle": "官方学习素材（非四级真题）· 原站录音 · Task 1 · 6题",
+  "exam": {
+    "type": "other"
+  },
+  "source": {
+    "kind": "published-practice",
+    "publisher": "British Council · LearnEnglish",
+    "materialLabel": "A2 Listening · 官方学习素材",
+    "url": "https://learnenglish.britishcouncil.org/free-resources/listening/a2/morning-briefing",
+    "pdfUrl": "https://learnenglish.britishcouncil.org/sites/podcasts/files/LearnEnglish-Listening-A2-A-morning-briefing.pdf",
+    "answerUrl": "https://learnenglish.britishcouncil.org/sites/podcasts/files/LearnEnglish-Listening-A2-A-morning-briefing.pdf#page=4",
+    "path": "output/LearnEnglish-Listening-A2-A-morning-briefing.pdf",
+    "setNumberNote": "本站接入原站 Task 1 的6道原题；Preparation 词义配对和 Task 2 信息／指令分类保留在原站。录音在线播放，需要联网；中文、提示和语法为 AI 教学补充，默认隐藏。",
+    "verifiedAt": "2026-12-06",
+    "verification": "逐项核对官方课程 Transcript 和官方 Worksheet；答案对照第4页，保留原题与选项顺序。"
+  },
+  "originalAudio": {
+    "url": "https://learnenglish.britishcouncil.org/sites/podcasts/files/LE_listening_A2_Morning_briefing.mp3",
+    "paragraph": "P1",
+    "publisher": "British Council"
+  },
+  "paragraphs": [
+    {
+      "label": "P1",
+      "sentences": [
+        {
+          "sid": "amorningbriefings1",
+          "speaker": "Manager",
+          "html": "Hi, everyone. I know you're all busy so I'll keep this briefing quick."
+        },
+        {
+          "sid": "amorningbriefings2",
+          "speaker": "Manager",
+          "html": "I have some important information about a change in the management team. As you already know, our head of department, James Watson, is leaving his position at the end of this week."
+        },
+        {
+          "sid": "amorningbriefings3",
+          "speaker": "Manager",
+          "html": "His replacement is starting at the end of the next month. In the meantime, we'll continue with our projects as usual."
+        },
+        {
+          "sid": "amorningbriefings4",
+          "speaker": "Manager",
+          "html": "I have two more quick points. Firstly, there will be some improvements made to the staff car park next month for a few weeks. It will be closed during that time."
+        },
+        {
+          "sid": "amorningbriefings5",
+          "speaker": "Manager",
+          "html": "Don't worry, we've found a solution. We can use the local church car park until our own one is ready."
+        },
+        {
+          "sid": "amorningbriefings6",
+          "speaker": "Manager",
+          "html": "If you arrive before 8.30 a.m., please use our small car park on Brown Street, and if you arrive after that, you should go directly to the church car park."
+        },
+        {
+          "sid": "amorningbriefings7",
+          "speaker": "Manager",
+          "html": "It's only a five-minute walk away."
+        },
+        {
+          "sid": "amorningbriefings8",
+          "speaker": "Manager",
+          "html": "But they need it in the evenings, so you have to leave before 6 p.m. Sorry about that – I know how much you all love working late!"
+        },
+        {
+          "sid": "amorningbriefings9",
+          "speaker": "Manager",
+          "html": "The other thing I wanted to tell you about is that the canteen has now introduced a cashless payment system. So, you can't use cash for payments any more."
+        },
+        {
+          "sid": "amorningbriefings10",
+          "speaker": "Manager",
+          "html": "You can pay directly with your smartphone or you can pay using your company ID card."
+        },
+        {
+          "sid": "amorningbriefings11",
+          "speaker": "Manager",
+          "html": "The total amount put on your company ID card comes off your salary at the end of each month."
+        },
+        {
+          "sid": "amorningbriefings12",
+          "speaker": "Manager",
+          "html": "OK. That's it? Are there any questions?"
+        }
+      ]
+    }
+  ],
+  "questions": [
+    {
+      "type": "choice",
+      "number": 1,
+      "prompt": "The briefing will be short this morning.",
+      "promptZh": "今天早上的晨会会很简短。",
+      "options": [
+        "True",
+        "False"
+      ],
+      "optionsZh": [
+        "正确",
+        "错误"
+      ],
+      "answerIndex": 0,
+      "evidenceSid": "amorningbriefings1",
+      "cat": "British Council A2 听力 · A morning briefing",
+      "pill": "原站 Task 1 · 同义改写",
+      "hints": [
+        {
+          "title": "先听什么",
+          "body": "听开场说明晨会长短的那句话。"
+        },
+        {
+          "title": "再核对",
+          "body": "keep ... quick 与 short 的意思是否一致？"
+        }
+      ],
+      "explain": "【AI 讲解；答案核对官方 Worksheet】I’ll keep this briefing quick 表示会简短地说，与题干 short 一致。"
+    },
+    {
+      "type": "choice",
+      "number": 2,
+      "prompt": "The new head of department is starting this week.",
+      "promptZh": "新部门主管本周开始上任。",
+      "options": [
+        "True",
+        "False"
+      ],
+      "optionsZh": [
+        "正确",
+        "错误"
+      ],
+      "answerIndex": 1,
+      "evidenceSid": "amorningbriefings3",
+      "cat": "British Council A2 听力 · A morning briefing",
+      "pill": "原站 Task 1 · 人物与时间配对",
+      "hints": [
+        {
+          "title": "先听什么",
+          "body": "分开记录现任离职和接任者上任的时间。"
+        },
+        {
+          "title": "再核对",
+          "body": "this week 对应哪一个动作？replacement 后又是什么时间？"
+        }
+      ],
+      "explain": "【AI 讲解；答案核对官方 Worksheet】旧主管本周末离职，新接替者在下个月底开始上任。题干把两人的时间错配了。"
+    },
+    {
+      "type": "choice",
+      "number": 3,
+      "prompt": "The car park will be closed for improvements.",
+      "promptZh": "停车场将因改造而关闭。",
+      "options": [
+        "True",
+        "False"
+      ],
+      "optionsZh": [
+        "正确",
+        "错误"
+      ],
+      "answerIndex": 0,
+      "evidenceSid": "amorningbriefings4",
+      "cat": "British Council A2 听力 · A morning briefing",
+      "pill": "原站 Task 1 · 原因与结果",
+      "hints": [
+        {
+          "title": "先听什么",
+          "body": "听 Firstly 后有关停车场的通知。"
+        },
+        {
+          "title": "再核对",
+          "body": "将 improvements 与紧随的 It will be closed 联系起来。"
+        }
+      ],
+      "explain": "【AI 讲解；答案核对官方 Worksheet】员工停车场下个月改造几周，并在此期间关闭；两句共同说明关闭的原因是改造。"
+    },
+    {
+      "type": "choice",
+      "number": 4,
+      "prompt": "If you arrive first thing in the morning, you should park on Brown Street.",
+      "promptZh": "如果你一早就到，应该把车停在 Brown Street。",
+      "options": [
+        "True",
+        "False"
+      ],
+      "optionsZh": [
+        "正确",
+        "错误"
+      ],
+      "answerIndex": 0,
+      "evidenceSid": "amorningbriefings6",
+      "cat": "British Council A2 听力 · A morning briefing",
+      "pill": "原站 Task 1 · 条件与地点配对",
+      "hints": [
+        {
+          "title": "先听什么",
+          "body": "听 before 8.30 a.m. 对应的停车地点。"
+        },
+        {
+          "title": "再核对",
+          "body": "first thing in the morning 指一早；别与稍晚到达的安排混淆。"
+        }
+      ],
+      "explain": "【AI 讲解；答案核对官方 Worksheet】8:30之前到用 Brown Street 的小停车场；较晚到达才去教堂。first thing in the morning 是一早。"
+    },
+    {
+      "type": "choice",
+      "number": 5,
+      "prompt": "There will be no parking in the church car park after 6 p.m.",
+      "promptZh": "下午6点后不能在教堂停车场停车。",
+      "options": [
+        "True",
+        "False"
+      ],
+      "optionsZh": [
+        "正确",
+        "错误"
+      ],
+      "answerIndex": 0,
+      "evidenceSid": "amorningbriefings8",
+      "cat": "British Council A2 听力 · A morning briefing",
+      "pill": "原站 Task 1 · 截止时间",
+      "hints": [
+        {
+          "title": "先听什么",
+          "body": "留意教堂晚上需要用停车场后的要求。"
+        },
+        {
+          "title": "再核对",
+          "body": "leave before 6 与 no parking after 6 在这里是否一致？"
+        }
+      ],
+      "explain": "【AI 讲解；答案核对官方 Worksheet】教堂晚上要用停车场，要求员工6点前离开，所以6点后不能继续在那里停车。"
+    },
+    {
+      "type": "choice",
+      "number": 6,
+      "prompt": "You can only pay with credit and debit cards in the canteen.",
+      "promptZh": "食堂只能用信用卡和借记卡付款。",
+      "options": [
+        "True",
+        "False"
+      ],
+      "optionsZh": [
+        "正确",
+        "错误"
+      ],
+      "answerIndex": 1,
+      "evidenceSid": "amorningbriefings10",
+      "cat": "British Council A2 听力 · A morning briefing",
+      "pill": "原站 Task 1 · 限定词 only",
+      "hints": [
+        {
+          "title": "先听什么",
+          "body": "不能只凭 cashless 就猜支付方式。"
+        },
+        {
+          "title": "再核对",
+          "body": "听后面明确列出的工具，与 credit / debit cards 对照。"
+        }
+      ],
+      "explain": "【AI 讲解；答案核对官方 Worksheet】原文列的是 smartphone 和 company ID card。无现金支付不等于只接受信用卡与借记卡，only 限定不成立。"
+    }
+  ],
+  "sentenceAnalysis": {
+    "amorningbriefings1": {
+      "translation": "大家好。我知道大家都很忙，所以这次晨会我会简短地说。",
+      "readingSteps": [
+        {
+          "en": "Hi, everyone.",
+          "zh": "大家好。"
+        },
+        {
+          "en": "I know you're all busy",
+          "zh": "我知道大家都很忙"
+        },
+        {
+          "en": "so I'll keep this briefing quick.",
+          "zh": "所以这次晨会我会简短地说。"
+        }
+      ],
+      "grammar": [
+        {
+          "focus": "I know you're all busy",
+          "label": "know 后接宾语从句",
+          "body": "省略 that，you are all busy 是知道的内容；all 放在 be 动词之后。"
+        },
+        {
+          "focus": "keep this briefing quick",
+          "label": "keep + 宾语 + 形容词",
+          "body": "keep 使某物保持某状态；quick 补充说明 briefing，意思是让晨会简短，不是让大家说话变快。"
+        }
+      ]
+    },
+    "amorningbriefings2": {
+      "translation": "我有一些有关管理团队变动的重要信息。正如大家已经知道的，我们的部门主管 James Watson 将在本周末离职。",
+      "readingSteps": [
+        {
+          "en": "I have some important information",
+          "zh": "我有一些重要信息"
+        },
+        {
+          "en": "about a change in the management team.",
+          "zh": "有关管理团队的变动。"
+        },
+        {
+          "en": "As you already know,",
+          "zh": "正如大家已经知道的，"
+        },
+        {
+          "en": "our head of department, James Watson,",
+          "zh": "我们的部门主管 James Watson"
+        },
+        {
+          "en": "is leaving his position at the end of this week.",
+          "zh": "将在本周末离职。"
+        }
+      ],
+      "grammar": [
+        {
+          "focus": "information",
+          "label": "information 是不可数名词",
+          "body": "some information 表示一些信息，不加复数 s；about... 说明信息内容。"
+        },
+        {
+          "focus": "our head of department, James Watson,",
+          "label": "同位语：职务与姓名指同一人",
+          "body": "James Watson 补充说明部门主管是谁，不是又介绍一个人。head 在这里指负责人。"
+        },
+        {
+          "focus": "is leaving his position",
+          "label": "现在进行时表示已安排的将来",
+          "body": "leave one’s position 是离职；离开的时间是 this week 末，不是接任者开始的时间。"
+        }
+      ]
+    },
+    "amorningbriefings3": {
+      "translation": "接替他的人将在下个月底开始上任。在此期间，我们将照常推进项目。",
+      "readingSteps": [
+        {
+          "en": "His replacement",
+          "zh": "接替他的人"
+        },
+        {
+          "en": "is starting at the end of the next month.",
+          "zh": "将在下个月底上任。"
+        },
+        {
+          "en": "In the meantime,",
+          "zh": "在此期间，"
+        },
+        {
+          "en": "we'll continue with our projects as usual.",
+          "zh": "我们会照常推进项目。"
+        }
+      ],
+      "grammar": [
+        {
+          "focus": "His replacement",
+          "label": "replacement：接替者",
+          "body": "replace 是替换；replacement 在这里指接替离职主管的人，不是某个替换零件。His 指 James Watson。"
+        },
+        {
+          "focus": "at the end of the next month",
+          "label": "at the end of：在……末尾",
+          "body": "接任者下个月底开始，与主管本周末离职是两个时间节点。"
+        },
+        {
+          "focus": "In the meantime",
+          "label": "in the meantime：在此期间",
+          "body": "指旧主管离职后、新主管上任前的这段时间；不是“同时马上开始”。"
+        },
+        {
+          "focus": "as usual",
+          "label": "as usual：照常",
+          "body": "继续既有项目，不因负责人暂时空缺而暂停。"
+        }
+      ]
+    },
+    "amorningbriefings4": {
+      "translation": "我还有两点简短通知。首先，下个月员工停车场会进行为期几周的改造。在此期间停车场将关闭。",
+      "readingSteps": [
+        {
+          "en": "I have two more quick points.",
+          "zh": "我还有两点简短通知。"
+        },
+        {
+          "en": "Firstly,",
+          "zh": "首先，"
+        },
+        {
+          "en": "there will be some improvements made to the staff car park",
+          "zh": "员工停车场将进行一些改造"
+        },
+        {
+          "en": "next month for a few weeks.",
+          "zh": "在下个月，持续几周。"
+        },
+        {
+          "en": "It will be closed during that time.",
+          "zh": "在此期间停车场将关闭。"
+        }
+      ],
+      "grammar": [
+        {
+          "focus": "two more",
+          "label": "数量 + more：再……个",
+          "body": "two more points 是另外两点，不是总共只说两点。"
+        },
+        {
+          "focus": "there will be some improvements made to the staff car park",
+          "label": "there be 的将来时 + 过去分词修饰",
+          "body": "主干 there will be some improvements（将有一些改造）；made to... 相当于 that will be made to...，说明改造对象。"
+        },
+        {
+          "focus": "for a few weeks",
+          "label": "for + 一段时间",
+          "body": "说明改造持续多久；next month 表示何时开始。It 指 staff car park，that time 指改造期间。"
+        }
+      ]
+    },
+    "amorningbriefings5": {
+      "translation": "别担心，我们已经找到解决办法。在自己的停车场准备好之前，可以用本地教堂的停车场。",
+      "readingSteps": [
+        {
+          "en": "Don't worry,",
+          "zh": "别担心，"
+        },
+        {
+          "en": "we've found a solution.",
+          "zh": "我们已经找到解决办法。"
+        },
+        {
+          "en": "We can use the local church car park",
+          "zh": "我们可以用本地教堂的停车场"
+        },
+        {
+          "en": "until our own one is ready.",
+          "zh": "直到自己的停车场准备好。"
+        }
+      ],
+      "grammar": [
+        {
+          "focus": "we've found",
+          "label": "have found：已经找到",
+          "body": "现在完成时强调解决办法已经有了，对当前有用；found 是 find 的过去分词。"
+        },
+        {
+          "focus": "until our own one is ready",
+          "label": "until：一直到……为止",
+          "body": "可以使用临时停车场的时间延续到自家停车场恢复；until 从句谈将来仍用现在时 is。"
+        },
+        {
+          "focus": "our own one",
+          "label": "one 替代前面的可数名词",
+          "body": "one 指 car park；own 表示自己的，避免重复 our own car park。"
+        }
+      ]
+    },
+    "amorningbriefings6": {
+      "translation": "如果你早上8点半之前到，请用 Brown Street 上的小停车场；如果在那之后到，就应该直接去教堂停车场。",
+      "readingSteps": [
+        {
+          "en": "If you arrive before 8.30 a.m.,",
+          "zh": "如果你早上8点半之前到，"
+        },
+        {
+          "en": "please use our small car park on Brown Street,",
+          "zh": "请用 Brown Street 上的小停车场，"
+        },
+        {
+          "en": "and if you arrive after that,",
+          "zh": "如果你在那之后到，"
+        },
+        {
+          "en": "you should go directly to the church car park.",
+          "zh": "就应该直接去教堂停车场。"
+        }
+      ],
+      "grammar": [
+        {
+          "focus": "If you arrive before 8.30 a.m.",
+          "label": "if 条件从句：到达时间决定地点",
+          "body": "before 是早于8:30；前半句主句用祈使句 please use...，不表示所有员工都去同一个地方。"
+        },
+        {
+          "focus": "after that",
+          "label": "that 指前面的8:30",
+          "body": "after that 是8:30之后，与 before 8.30 对照。"
+        },
+        {
+          "focus": "should go directly to",
+          "label": "should + 动词原形：应该……",
+          "body": "directly 是直接，不是先去 Brown Street 再转去教堂；要把时段和地点成对记。"
+        }
+      ]
+    },
+    "amorningbriefings7": {
+      "translation": "那里走路只需五分钟。",
+      "readingSteps": [
+        {
+          "en": "It's only",
+          "zh": "那里只需"
+        },
+        {
+          "en": "a five-minute walk away.",
+          "zh": "步行五分钟就到。"
+        }
+      ],
+      "grammar": [
+        {
+          "focus": "a five-minute walk",
+          "label": "数词 + 单数单位名词构成定语",
+          "body": "five-minute 用连字符连接、minute 不加 s，整体修饰 walk；换成 It takes five minutes 则 minutes 用复数。"
+        },
+        {
+          "focus": "away",
+          "label": "away：距离……远",
+          "body": "a five-minute walk away 表示距离，不是说只允许走五分钟；It 指教堂停车场的位置。"
+        }
+      ]
+    },
+    "amorningbriefings8": {
+      "translation": "但教堂晚上要用停车场，所以你们必须在下午6点之前离开。抱歉，我知道你们有多喜欢加班！",
+      "readingSteps": [
+        {
+          "en": "But they need it in the evenings,",
+          "zh": "但他们晚上需要用停车场，"
+        },
+        {
+          "en": "so you have to leave before 6 p.m.",
+          "zh": "所以你们必须在下午6点之前离开。"
+        },
+        {
+          "en": "Sorry about that",
+          "zh": "对此很抱歉"
+        },
+        {
+          "en": "I know how much you all love working late!",
+          "zh": "我知道你们有多喜欢加班！"
+        }
+      ],
+      "grammar": [
+        {
+          "focus": "they need it",
+          "label": "代词指向",
+          "body": "they 指教堂方面的人；it 指教堂停车场，不是员工车辆。"
+        },
+        {
+          "focus": "have to leave before 6 p.m.",
+          "label": "have to：必须；before：在……之前",
+          "body": "6 p.m. 是晚上六点这个截止点，不能解读成六点后仍可继续停。"
+        },
+        {
+          "focus": "how much you all love working late",
+          "label": "how much 引导感叹式宾语从句",
+          "body": "how much 表示程度，不是问多少钱；love 后接 doing。结合“大家喜欢加班”的夸张说法，可能带有轻松打趣意味。"
+        }
+      ]
+    },
+    "amorningbriefings9": {
+      "translation": "我还想告诉大家另一件事：食堂现在已引入无现金支付系统。所以以后不能再用现金付款了。",
+      "readingSteps": [
+        {
+          "en": "The other thing I wanted to tell you about",
+          "zh": "我还想告诉大家的另一件事"
+        },
+        {
+          "en": "is that the canteen has now introduced a cashless payment system.",
+          "zh": "是食堂现在已引入无现金支付系统。"
+        },
+        {
+          "en": "So,",
+          "zh": "所以，"
+        },
+        {
+          "en": "you can't use cash for payments any more.",
+          "zh": "不能再用现金付款了。"
+        }
+      ],
+      "grammar": [
+        {
+          "focus": "The other thing I wanted to tell you about",
+          "label": "主语内部有定语从句",
+          "body": "主语核心是 The other thing；I wanted to tell you about 省略关系代词 that，修饰 thing；about 的对象就是 thing。主干为 The other thing is that...。"
+        },
+        {
+          "focus": "is that the canteen has now introduced a cashless payment system",
+          "label": "that 表语从句",
+          "body": "is 后的 that 从句给出这件事的具体内容。has introduced 表示已引入，不是未来计划。"
+        },
+        {
+          "focus": "cashless",
+          "label": "cash + -less：无现金的",
+          "body": "-less 表示没有；cashless 不等于只能用信用卡，具体方式要继续听。"
+        },
+        {
+          "focus": "can't use cash for payments any more",
+          "label": "not ... any more：不再……",
+          "body": "否定的是现金付款，不是否定所有支付方式。"
+        }
+      ]
+    },
+    "amorningbriefings10": {
+      "translation": "可以直接用智能手机支付，也可以用公司员工卡支付。",
+      "readingSteps": [
+        {
+          "en": "You can pay directly with your smartphone",
+          "zh": "可以直接用智能手机支付"
+        },
+        {
+          "en": "or you can pay using your company ID card.",
+          "zh": "也可以用公司员工卡支付。"
+        }
+      ],
+      "grammar": [
+        {
+          "focus": "with your smartphone",
+          "label": "with：用某个工具",
+          "body": "说明付款工具是智能手机；smartphone 不是银行信用卡。"
+        },
+        {
+          "focus": "or",
+          "label": "or 连接两个可选方案",
+          "body": "两个 you can pay... 并列，告诉员工有不同支付方式，不是两种必须一起用。"
+        },
+        {
+          "focus": "using your company ID card",
+          "label": "using：用……的方式",
+          "body": "现在分词短语说明 pay 的方式；company ID card 指公司身份卡、员工卡。"
+        }
+      ]
+    },
+    "amorningbriefings11": {
+      "translation": "记在公司员工卡上的消费总额，会在每个月底从工资里扣除。",
+      "readingSteps": [
+        {
+          "en": "The total amount",
+          "zh": "总金额"
+        },
+        {
+          "en": "put on your company ID card",
+          "zh": "记在公司员工卡上的"
+        },
+        {
+          "en": "comes off your salary",
+          "zh": "会从工资里扣掉"
+        },
+        {
+          "en": "at the end of each month.",
+          "zh": "在每个月底。"
+        }
+      ],
+      "grammar": [
+        {
+          "focus": "put on your company ID card",
+          "label": "put on：记在卡上、计入卡账",
+          "body": "不是“把员工卡穿上”。这里 put 的过去分词仍是 put，短语修饰 amount，相当于 that is put on your company ID card。"
+        },
+        {
+          "focus": "The total amount",
+          "label": "句子主语的中心是 amount",
+          "body": "先跳过 put on... 这段修饰，主干是 The total amount comes off your salary；amount 是单数，所以动词用 comes。"
+        },
+        {
+          "focus": "comes off your salary",
+          "label": "come off：从……中扣除",
+          "body": "工资语境里 off 带有从总额减去的意思，不是“工资掉下来”。"
+        },
+        {
+          "focus": "at the end of each month",
+          "label": "each month：每个月",
+          "body": "这是扣款时间，不能与停车场改造的 next month 混淆。"
+        }
+      ]
+    },
+    "amorningbriefings12": {
+      "translation": "好，就这些。大家有什么问题吗？",
+      "readingSteps": [
+        {
+          "en": "OK.",
+          "zh": "好。"
+        },
+        {
+          "en": "That's it?",
+          "zh": "就这些。"
+        },
+        {
+          "en": "Are there any questions?",
+          "zh": "大家有什么问题吗？"
+        }
+      ],
+      "grammar": [
+        {
+          "focus": "That's it",
+          "label": "That's it：就这些、到此为止",
+          "body": "固定口语用于结束说明；保留官方对话稿中的问号，不表示还要开始一项新安排。"
+        },
+        {
+          "focus": "Are there any questions?",
+          "label": "there be 的一般疑问句",
+          "body": "any 常用于疑问句，questions 是复数，因此用 Are there。"
+        }
+      ]
+    }
+  },
+  "queued": true,
+  "answers": {},
+  "notes": []
+}

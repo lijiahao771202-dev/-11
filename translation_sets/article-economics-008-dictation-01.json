@@ -1,0 +1,251 @@
+{
+  "id": "article-economics-008-dictation-01",
+  "title": "公共物品 · 排他性、搭便车与双问诊断",
+  "level": "其他",
+  "articleId": "knowledge-economics-008",
+  "modes": [
+    "dictation"
+  ],
+  "requestedAt": "2026-12-16T15:47:01+08:00",
+  "authorship": {
+    "assistant": "Antigravity"
+  },
+  "learnerRationale": "2026-12-16 用户明确要求为经济学第 07–10 课配备听写（未授权回译）。本组选 3 句约 17–21 词，覆盖 prevent...from...、chip in / run into 动词短语边界与被动语态条件问句，帮助巩固公共物品核心定义与常见短语。",
+  "source": {
+    "kind": "article-adaptation",
+    "materialLabel": "Public Goods and Free Riders: Why Markets Struggle to Sell Streetlights",
+    "path": "readings/knowledge-economics-008.json",
+    "page": "P2、P4、P6"
+  },
+  "questions": [
+    {
+      "id": "q1",
+      "english": "Excludability asks whether a provider can stop people who refuse to pay from using the good.",
+      "chinese": "排他性考察的是，提供者能否阻止不愿付钱的人使用该物品。",
+      "dictationChunks": [
+        {
+          "start": 0,
+          "end": 2,
+          "chinese": "排他性考察的是"
+        },
+        {
+          "start": 2,
+          "end": 5,
+          "chinese": "提供者是否"
+        },
+        {
+          "start": 5,
+          "end": 8,
+          "chinese": "能够阻止那些人"
+        },
+        {
+          "start": 8,
+          "end": 12,
+          "chinese": "不愿付钱的"
+        },
+        {
+          "start": 12,
+          "end": 16,
+          "chinese": "使用该物品"
+        }
+      ],
+      "learningFocus": "whether 引导宾语从句；stop sb. from doing 中夹带定语从句 who refuse to pay。",
+      "adaptationReason": "把 realistically prevent 改为更高频口语化的 stop...from...，保留排他性的准确定义和定语从句穿插结构。",
+      "hints": [
+        "主句是 Excludability asks whether...。",
+        "注意 stop 和 from using 之间插了一个修饰 people 的定语从句。"
+      ],
+      "vocabulary": [
+        {
+          "term": "excludability",
+          "meaning": "排他性"
+        },
+        {
+          "term": "stop ... from doing",
+          "meaning": "阻止……做某事"
+        }
+      ],
+      "explanation": "whether 引出判断问题；stop [people who refuse to pay] from using the good 是典型长宾语夹心结构，听辨时要先抓住 stop...from... 骨架。",
+      "source": {
+        "kind": "article-adaptation",
+        "materialLabel": "Public Goods and Free Riders: Why Markets Struggle to Sell Streetlights",
+        "path": "readings/knowledge-economics-008.json",
+        "page": "P2",
+        "sid": "p2s2",
+        "originalEnglish": "The first is excludability: whether a provider can realistically prevent people who refuse to pay from using the good."
+      },
+      "dictationPhonetics": [
+        {
+          "index": 1,
+          "word": "asks",
+          "ipa": "æsks",
+          "source": "CMUdict 美音词形条目，依据 ARPABET 人工转写；https://github.com/cmusphinx/cmudict；本地源 SHA-256 81917843c7f44ce2b094ac63873c2c7a4cf802040792c455ba3ca406891c3d22"
+        },
+        {
+          "index": 13,
+          "word": "using",
+          "ipa": "ˈjuːzɪŋ",
+          "source": "CMUdict 美音词形条目，依据 ARPABET 人工转写；https://github.com/cmusphinx/cmudict；本地源 SHA-256 81917843c7f44ce2b094ac63873c2c7a4cf802040792c455ba3ca406891c3d22"
+        }
+      ]
+    },
+    {
+      "id": "q2",
+      "english": "Taxation solves the free-rider trap by requiring everyone to chip in, yet public funding runs into an information problem.",
+      "chinese": "税收通过要求人人出钱解决了搭便车陷阱，但公共供给会遇到信息难题。",
+      "dictationChunks": [
+        {
+          "start": 0,
+          "end": 2,
+          "chinese": "税收解决了"
+        },
+        {
+          "start": 2,
+          "end": 6,
+          "chinese": "搭便车陷阱"
+        },
+        {
+          "start": 6,
+          "end": 9,
+          "chinese": "通过要求每个人"
+        },
+        {
+          "start": 9,
+          "end": 12,
+          "chinese": "一起出钱"
+        },
+        {
+          "start": 12,
+          "end": 15,
+          "chinese": "但公共出资"
+        },
+        {
+          "start": 15,
+          "end": 17,
+          "chinese": "会遇到"
+        },
+        {
+          "start": 17,
+          "end": 20,
+          "chinese": "一个信息难题"
+        }
+      ],
+      "learningFocus": "require sb. to do；动词短语 chip in 与 run into 的边界；yet 表转折。",
+      "adaptationReason": "将 public provision 与 stubborn 分别简化为 public funding 与常规名词短语，保留税收解决搭便车同时引入信息问题的双重因果。",
+      "hints": [
+        "前半句用 by requiring everyone to chip in 说明方式。",
+        "yet 后转折，注意动词短语 runs into 表示“撞上/遇到”。"
+      ],
+      "vocabulary": [
+        {
+          "term": "chip in",
+          "meaning": "凑钱；共同出资"
+        },
+        {
+          "term": "run into",
+          "meaning": "遇到（困难/问题）"
+        }
+      ],
+      "explanation": "free-rider 中连字符拆为两个听写词格；chip in 与 run into 均为高频动词小品词短语，听写时注意不要拆漏副词/介词。",
+      "source": {
+        "kind": "article-adaptation",
+        "materialLabel": "Public Goods and Free Riders: Why Markets Struggle to Sell Streetlights",
+        "path": "readings/knowledge-economics-008.json",
+        "page": "P4",
+        "sid": "p4s2",
+        "originalEnglish": "Taxation solves the free-rider trap by requiring everyone to chip in, yet public provision immediately runs into a stubborn information problem."
+      },
+      "dictationPhonetics": [
+        {
+          "index": 15,
+          "word": "runs",
+          "ipa": "rʌnz",
+          "source": "CMUdict 美音词形条目，依据 ARPABET 人工转写；https://github.com/cmusphinx/cmudict；本地源 SHA-256 81917843c7f44ce2b094ac63873c2c7a4cf802040792c455ba3ca406891c3d22"
+        }
+      ]
+    },
+    {
+      "id": "q3",
+      "english": "When a useful service stays underfunded, ask two questions first: can non-payers be kept out, and does one user crowd out the next?",
+      "chinese": "当一项有用的服务持续资金不足时，先问两个问题：不付钱的人能被挡在外面吗？一个使用者会挤占下一个人吗？",
+      "dictationChunks": [
+        {
+          "start": 0,
+          "end": 4,
+          "chinese": "当一项有用的服务"
+        },
+        {
+          "start": 4,
+          "end": 6,
+          "chinese": "持续资金不足时"
+        },
+        {
+          "start": 6,
+          "end": 10,
+          "chinese": "先问两个问题"
+        },
+        {
+          "start": 10,
+          "end": 13,
+          "chinese": "不付钱的人能否"
+        },
+        {
+          "start": 13,
+          "end": 16,
+          "chinese": "被挡在外面"
+        },
+        {
+          "start": 16,
+          "end": 20,
+          "chinese": "以及一个使用者是否会"
+        },
+        {
+          "start": 20,
+          "end": 24,
+          "chinese": "挤占下一个"
+        }
+      ],
+      "learningFocus": "情态动词被动 be kept out；动词短语 crowd out；冒号后并列一般疑问句。",
+      "adaptationReason": "将 seems strangely underfunded or overused 精简为 stays underfunded，保留排他性与竞争性两个核心诊断问句。",
+      "hints": [
+        "When 从句后接祈使句 ask two questions first。",
+        "冒号后是两个并列疑问句，分别含短语 kept out 和 crowd out。"
+      ],
+      "vocabulary": [
+        {
+          "term": "keep out",
+          "meaning": "挡在外面；阻止进入"
+        },
+        {
+          "term": "crowd out",
+          "meaning": "挤占；排挤掉"
+        }
+      ],
+      "explanation": "can non-payers be kept out 对应排他性，does one user crowd out the next 对应竞争性；两个小品词短语准确概括了公共物品判断标准。",
+      "source": {
+        "kind": "article-adaptation",
+        "materialLabel": "Public Goods and Free Riders: Why Markets Struggle to Sell Streetlights",
+        "path": "readings/knowledge-economics-008.json",
+        "page": "P6",
+        "sid": "p6s2",
+        "originalEnglish": "Whenever a valuable service seems strangely underfunded or overused, ask two questions first: can non-payers be kept out, and does one user crowd out the next?"
+      },
+      "dictationPhonetics": [
+        {
+          "index": 4,
+          "word": "stays",
+          "ipa": "steɪz",
+          "source": "CMUdict 美音词形条目，依据 ARPABET 人工转写；https://github.com/cmusphinx/cmudict；本地源 SHA-256 81917843c7f44ce2b094ac63873c2c7a4cf802040792c455ba3ca406891c3d22"
+        },
+        {
+          "index": 8,
+          "word": "questions",
+          "ipa": "ˈkwɛstʃənz",
+          "source": "CMUdict 美音词形条目，依据 ARPABET 人工转写；https://github.com/cmusphinx/cmudict；本地源 SHA-256 81917843c7f44ce2b094ac63873c2c7a4cf802040792c455ba3ca406891c3d22"
+        }
+      ]
+    }
+  ],
+  "createdAt": "2026-12-16T15:54:40.690618+08:00",
+  "importedAt": "2026-12-16T15:54:40.690618+08:00"
+}

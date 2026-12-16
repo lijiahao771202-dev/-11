@@ -1,0 +1,56 @@
+{
+  "id": "example-study-lamp",
+  "title": "A Lamp for Reading",
+  "level": "其他 · 字段演示",
+  "subtitle": "原创数据示例，不入库",
+  "exam": { "type": "other" },
+  "source": { "kind": "original" },
+  "paragraphs": [
+    {
+      "label": "P1",
+      "sentences": [
+        { "sid": "p1s1", "html": "Mina moved her lamp so that she could read without waking her brother." }
+      ]
+    }
+  ],
+  "questions": [
+    {
+      "number": 1,
+      "prompt": "Why did Mina move her lamp?",
+      "promptZh": "米娜为什么挪动了台灯？",
+      "options": ["A. To read without waking her brother.", "B. To help her brother find his book."],
+      "optionsZh": ["为了读书时不吵醒她弟弟。", "为了帮她弟弟找到他的书。"],
+      "answerIndex": 0,
+      "evidenceSid": "p1s1",
+      "cat": "目的关系",
+      "pill": "细节理解",
+      "hints": [
+        { "title": "找目的", "body": "题目问为什么。试试定位说明移动台灯目的的词组。" },
+        { "title": "看连接词", "body": "看 so that 后面：Mina 想做什么，又想避免什么？" }
+      ],
+      "explain": "so that 后写明了目的：她想看书，又不想吵醒弟弟，所以选 A。B 提到帮弟弟找书，原文没有这个动作。"
+    }
+  ],
+  "sentenceAnalysis": {
+    "p1s1": {
+      "translation": "米娜挪了挪台灯，好在不吵醒弟弟的情况下看书。",
+      "plainExplain": "说白了：她不是嫌灯光不够亮，而是怕照到熟睡的弟弟，所以把台灯换了个位置，既能自己看书又不打扰别人。",
+      "readingSteps": [
+        { "role": "主句主干", "en": "Mina moved her lamp", "zh": "米娜挪动了台灯" },
+        { "role": "目的状语从句", "en": "so that she could read", "zh": "这样她就能看书" },
+        { "role": "伴随方式状语", "en": "without waking her brother", "zh": "又不吵醒弟弟" }
+      ],
+      "vocab": [
+        { "word": "wake", "pos": "v.", "zh": "吵醒；弄醒", "note": "此处作及物动词 wake sb.，注意动名词去 e 加 -ing 变成 waking。" }
+      ],
+      "phrases": [
+        { "en": "so that", "zh": "以便；好让", "note": "引导目的状语从句，常与 can/could 搭配说明前面动作的目的。" },
+        { "en": "without doing", "zh": "在不做……的情况下", "note": "without 为介词，后面动词必须用 -ing 形式，不能接原形。" }
+      ],
+      "grammar": [
+        { "focus": "so that she could read", "label": "so that 引导目的状语从句", "body": "前面主句 moved her lamp 是动作，so that 引导目的从句说明为什么要挪灯；主句为过去时 moved，所以从句用 could 与之呼应。" },
+        { "focus": "without waking her brother", "label": "介词 without + 动名词作伴随状语", "body": "without 是介词而非连词，后面不能直接接动词原形 wake，必须用动名词 waking，补充说明“读书的同时不吵醒弟弟”的约束条件。" }
+      ]
+    }
+  }
+}

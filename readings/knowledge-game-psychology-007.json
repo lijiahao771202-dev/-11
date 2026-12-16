@@ -1,0 +1,1671 @@
+{
+  "id": "knowledge-game-psychology-007",
+  "title": "The Keynesian Beauty Contest: How Many Steps Ahead Should You Think?",
+  "level": "博弈心理学 · 第 07 课",
+  "subtitle": "行为博弈论 · 选美博弈与 k 层思考",
+  "knowledgeCourse": "game-psychology",
+  "exam": {
+    "type": "other"
+  },
+  "authorship": {
+    "assistant": "Antigravity"
+  },
+  "source": {
+    "kind": "original",
+    "materialLabel": "行为博弈论 · 选美博弈与有限理性层级",
+    "passageLabel": "第 07 课 · 选美博弈：别人往后想两步，你该往后想几步？",
+    "publisher": "参考 Keynes (1936)、Nagel (1995 AER)、Bosch-Domènech et al. (2002 AER) 及 Camerer, Ho & Chong (2004 QJE)",
+    "library": [
+      {
+        "url": "https://www.jstor.org/stable/2950991",
+        "label": "Nagel (1995) · Unraveling in Guessing Games (American Economic Review)"
+      },
+      {
+        "url": "https://www.jstor.org/stable/3083273",
+        "label": "Bosch-Domènech, Montalvo, Nagel & Satorra (2002) · Newspaper and Lab Beauty-Contest Experiments (AER)"
+      },
+      {
+        "url": "https://academic.oup.com/qje/article/119/3/861/1938834",
+        "label": "Camerer, Ho & Chong (2004) · A Cognitive Hierarchy Model of Games (Quarterly Journal of Economics)"
+      },
+      {
+        "url": "https://plato.stanford.edu/entries/game-theory/",
+        "label": "Stanford Encyclopedia of Philosophy · Game Theory"
+      }
+    ],
+    "setNumberNote": "本课以凯恩斯选美博弈与 Nagel 的 2/3 平均数猜数字实验为核心，结合大规模报纸实验与认知层级模型，说明为何在真实博弈中“比人群多想太多步”同样会输，关键在于把思考深度校准到对手的实际层级。"
+  },
+  "paragraphs": [
+    {
+      "label": "P1",
+      "sentences": [
+        {
+          "sid": "p1s1",
+          "html": "In Chapter 12 of his 1936 classic, The General Theory of Employment, Interest and Money, John Maynard Keynes likened financial markets to an unusual newspaper beauty contest."
+        },
+        {
+          "sid": "p1s2",
+          "html": "Readers had to pick the six prettiest faces from a hundred photographs, and the prize went to whoever matched the group’s most popular choices."
+        },
+        {
+          "sid": "p1s3",
+          "html": "As Keynes famously observed, winning did not depend on choosing the faces you personally admired, or even the ones that average opinion truly preferred."
+        },
+        {
+          "sid": "p1s4",
+          "html": "Instead, players had to devote their intelligence to anticipating what average opinion expects average opinion to be, turning the game into a hall of mirrors."
+        }
+      ]
+    },
+    {
+      "label": "P2",
+      "sentences": [
+        {
+          "sid": "p2s1",
+          "html": "Six decades later, experimental economist Rosemarie Nagel distilled Keynes’s insight into a remarkably clean laboratory game published in the American Economic Review in 1995."
+        },
+        {
+          "sid": "p2s2",
+          "html": "Every participant secretly picks a number between 0 and 100, and the winner is the person whose guess comes closest to two-thirds of the group’s average."
+        },
+        {
+          "sid": "p2s3",
+          "html": "On paper, classical game theory solves this puzzle with ruthless precision through a process called iterated elimination of dominated strategies."
+        },
+        {
+          "sid": "p2s4",
+          "html": "Since the group average can never exceed 100, any guess above 66.7 is strictly dominated; once rational players rule out that upper range, guesses above 44.4 vanish too."
+        },
+        {
+          "sid": "p2s5",
+          "html": "Repeating this chain of logic step after step drives every rational player all the way down to 0, the game’s unique Nash equilibrium."
+        }
+      ]
+    },
+    {
+      "label": "P3",
+      "sentences": [
+        {
+          "sid": "p3s1",
+          "html": "Yet when Nagel ran the game with real people, choosing 0 was almost always a losing move in the very first round."
+        },
+        {
+          "sid": "p3s2",
+          "html": "Rather than collapsing to zero, first-round guesses clustered into striking spikes near 33 and 22, exposing a clear hierarchy in how people actually reason."
+        },
+        {
+          "sid": "p3s3",
+          "html": "Behavioral game theorists explain these clusters with the Level-k model, which sorts players by how many steps ahead they think."
+        },
+        {
+          "sid": "p3s4",
+          "html": "A Level-0 player anchors naively near 50, the midpoint of the scale, without modeling what anyone else might do."
+        },
+        {
+          "sid": "p3s5",
+          "html": "A Level-1 player assumes others average 50 and best-responds with 33, while a Level-2 player anticipates those Level-1 choices and lands on 22."
+        }
+      ]
+    },
+    {
+      "label": "P4",
+      "sentences": [
+        {
+          "sid": "p4s1",
+          "html": "One might suspect that these patterns appear only among untrained college students who have never studied formal game theory."
+        },
+        {
+          "sid": "p4s2",
+          "html": "To test that doubt, researchers including Nagel, Antoni Bosch-Domènech, José Montalvo, and Albert Satorra ran massive beauty contests through the Financial Times, Spektrum der Wissenschaft, and Expansión, attracting thousands of readers."
+        },
+        {
+          "sid": "p4s3",
+          "html": "The winning numbers still hovered around 13 to 19, and even at academic economics conferences, participants rarely won by submitting zero on the first try."
+        },
+        {
+          "sid": "p4s4",
+          "html": "The paradox is revealing: knowing the textbook Nash equilibrium does not guarantee victory when the rest of the room stops after one or two steps."
+        },
+        {
+          "sid": "p4s5",
+          "html": "To win a beauty contest, you cannot simply solve for what perfectly rational robots ought to do; you must outguess the flesh-and-blood players sitting beside you."
+        }
+      ]
+    },
+    {
+      "label": "P5",
+      "sentences": [
+        {
+          "sid": "p5s1",
+          "html": "Building on this evidence, Colin Camerer, Teck-Hua Ho, and Juin-Kuan Chong proposed the Cognitive Hierarchy model in the Quarterly Journal of Economics in 2004."
+        },
+        {
+          "sid": "p5s2",
+          "html": "Rather than assuming a Level-2 thinker expects everyone else to be strictly Level-1, their model lets sharper players anticipate a realistic mix of simpler types below them."
+        },
+        {
+          "sid": "p5s3",
+          "html": "Across dozens of one-shot experimental games, the model fits human behavior best when players average roughly 1.5 steps of strategic thinking."
+        },
+        {
+          "sid": "p5s4",
+          "html": "Crucially, however, this ceiling is not fixed: when the same group plays repeated rounds and observes each round’s winning target, guesses march steadily downward toward zero."
+        },
+        {
+          "sid": "p5s5",
+          "html": "Feedback turns abstract deduction into shared experience, teaching players that the crowd itself is learning to look one step further ahead."
+        }
+      ]
+    },
+    {
+      "label": "P6",
+      "sentences": [
+        {
+          "sid": "p6s1",
+          "html": "Outside the lab, beauty-contest logic quietly governs speculative stock bubbles, viral social media trends, and cutthroat price wars."
+        },
+        {
+          "sid": "p6s2",
+          "html": "Traders often buy an overpriced asset not because they believe in its long-term value, but because they expect another wave of buyers to bid it higher before the music stops."
+        },
+        {
+          "sid": "p6s3",
+          "html": "In such arenas, being too clever—thinking ten steps ahead while the market thinks two—can backfire just as badly as failing to think ahead at all."
+        },
+        {
+          "sid": "p6s4",
+          "html": "True strategic skill, then, does not lie in marching blindly to textbook equilibrium, but in calibrating your depth of thought to the exact room in front of you."
+        }
+      ]
+    }
+  ],
+  "questions": [],
+  "sentenceAnalysis": {
+    "p1s1": {
+      "translation": "在 1936 年经典著作《就业、利息和货币通论》的第 12 章中，约翰·梅纳德·凯恩斯把金融市场比作一场不同寻常的报纸选美比赛。",
+      "plainExplain": "说白了，开篇直接借经济学大牛凯恩斯的经典比喻入题：股票市场表面上像是在挑好公司，其实更像报纸上举办的猜票王选美比赛。这一句为全篇定下“看清别人怎么想”的核心问题。",
+      "readingSteps": [
+        {
+          "role": "地点状语（含书名同位语）",
+          "en": "In Chapter 12 of his 1936 classic, The General Theory of Employment, Interest and Money,",
+          "zh": "在他 1936 年的经典著作《就业、利息和货币通论》第 12 章中，"
+        },
+        {
+          "role": "主句主干",
+          "en": "John Maynard Keynes likened financial markets",
+          "zh": "约翰·梅纳德·凯恩斯把金融市场比作"
+        },
+        {
+          "role": "介词宾语补足",
+          "en": "to an unusual newspaper beauty contest.",
+          "zh": "一场不同寻常的报纸选美比赛。"
+        }
+      ],
+      "vocab": [
+        {
+          "word": "liken",
+          "pos": "v.",
+          "zh": "把……比作",
+          "note": "比 compare 更正式，常构成 liken A to B，强调两者在内在机制上的神似"
+        },
+        {
+          "word": "classic",
+          "pos": "n.",
+          "zh": "经典著作；名著",
+          "note": "熟词僻义：此处作可数名词指某领域的奠基之作，而不是形容词“经典的”"
+        }
+      ],
+      "phrases": [
+        {
+          "en": "liken A to B",
+          "zh": "把 A 比作 B",
+          "note": "固定动词搭配，注意介词必须用 to，不能误换成 as 或 with"
+        },
+        {
+          "en": "beauty contest",
+          "zh": "选美比赛；选美博弈",
+          "note": "在行为经济学和博弈论中已是专有隐喻，指靠猜测大众预期来取胜的博弈"
+        }
+      ],
+      "grammar": [
+        {
+          "label": "逗号隔开的同位语与 liken A to B 结构",
+          "tag": "长状语前置",
+          "focus": "his 1936 classic, The General Theory of Employment, Interest and Money,",
+          "body": "句首两个逗号把书名夹在中间，作 his 1936 classic 的同位语说明；真正的主句主语直到第二个逗号后的 John Maynard Keynes 才出现，切忌把书名误读成主语，后接 liken A to B 构成“把 A 比作 B”。"
+        }
+      ]
+    },
+    "p1s2": {
+      "translation": "读者必须从一百张照片里挑出最漂亮的六张面孔，而奖品归属于与大众最热门选择最吻合的人。",
+      "plainExplain": "说白了，这场比赛的规则不是比谁审美高雅，而是谁选的六张照片跟所有读者的投票结果最贴近，谁就拿奖。这句紧承上一句，把报纸选美的具体胜负规则摊开说明。",
+      "readingSteps": [
+        {
+          "role": "第一分句主干",
+          "en": "Readers had to pick the six prettiest faces from a hundred photographs,",
+          "zh": "读者必须从一百张照片中挑出最漂亮的六张面孔，"
+        },
+        {
+          "role": "并列第二分句主干",
+          "en": "and the prize went to",
+          "zh": "而奖品颁给了"
+        },
+        {
+          "role": "whoever 引导的宾语从句",
+          "en": "whoever matched the group’s most popular choices.",
+          "zh": "任何与群体最热门选择相吻合的人。"
+        }
+      ],
+      "vocab": [
+        {
+          "word": "match",
+          "pos": "v.",
+          "zh": "与……相吻合；对得上",
+          "note": "此处表示投票结果与群体主流选择一致，而非“比得上”或“配对比赛”"
+        }
+      ],
+      "phrases": [
+        {
+          "en": "go to",
+          "zh": "归属于；颁给",
+          "note": "在奖项、资金或功劳语境中，the prize goes to sb. 意为“奖品花落谁家”"
+        }
+      ],
+      "grammar": [
+        {
+          "label": "whoever 引导介词宾语从句",
+          "tag": "名词性从句",
+          "focus": "whoever matched the group’s most popular choices",
+          "body": "介词 to 后面接的不是单个名词，而是由 whoever 引导的整句宾语从句，相当于 anyone who matched...；whoever 在从句中兼作主语，因此后面直接跟动词 matched，不可误改成 whomever。"
+        }
+      ]
+    },
+    "p1s3": {
+      "translation": "正如凯恩斯所敏锐指出的那样，取胜并不取决于挑选你个人欣赏的面孔，甚至也不取决于挑选大众审美真正偏爱的那几张。",
+      "plainExplain": "说白了，你不仅不能按自己的口味选，连“大多数人真心觉得谁最好看”都不是真正的答案。这一句把规则往深处翻了一层，直接打破直觉，为下一句的“套娃式猜心”做铺垫。",
+      "readingSteps": [
+        {
+          "role": "方式/评价状语从句",
+          "en": "As Keynes famously observed,",
+          "zh": "正如凯恩斯著名地指出的那样，"
+        },
+        {
+          "role": "主句主干",
+          "en": "winning did not depend on choosing the faces you personally admired,",
+          "zh": "取胜并不取决于挑选你个人欣赏的面孔，"
+        },
+        {
+          "role": "递进并列宾语",
+          "en": "or even the ones that average opinion truly preferred.",
+          "zh": "甚至也不取决于挑选大众审美真正偏爱的那几张。"
+        }
+      ],
+      "vocab": [
+        {
+          "word": "observe",
+          "pos": "v.",
+          "zh": "指出；评论",
+          "note": "学术写作中高频词义，相当于 note 或 point out，不要机械译成“观察”"
+        },
+        {
+          "word": "admire",
+          "pos": "v.",
+          "zh": "欣赏；觉得好看",
+          "note": "此处呼应选美语境，指个人主观的审美偏好"
+        }
+      ],
+      "phrases": [
+        {
+          "en": "depend on",
+          "zh": "取决于；依赖",
+          "note": "后接动名词 choosing 作宾语，否定形式 not depend on A or even B 形成递进排除"
+        },
+        {
+          "en": "average opinion",
+          "zh": "大众意见；平均观点",
+          "note": "凯恩斯原文的核心措辞，指群体整体形成的平均判断"
+        }
+      ],
+      "grammar": [
+        {
+          "label": "替代代词 ones 与双定语从句并列",
+          "tag": "指代",
+          "focus": "the faces you personally admired, or even the ones that average opinion truly preferred",
+          "body": "or even 连接两个并列作 choosing 宾语的名词结构，其中前者 the faces 后省略了作宾语的关系代词 that/which；后者 the ones 回指前面复数的 faces，避免重复，并用 that 引导定语从句进一步限定。"
+        }
+      ]
+    },
+    "p1s4": {
+      "translation": "相反，参与者必须把聪明才智用来预判“大众意见认为大众意见会是什么”，从而把这场游戏变成了一座层层折射的镜子迷宫。",
+      "plainExplain": "说白了，你得先猜“大家觉得别人会选谁”，甚至猜“大家觉得别人觉得大家会选谁”，就像两面镜子对着照一样无限套娃。这句点出全篇第一个核心概念：高阶预期。",
+      "readingSteps": [
+        {
+          "role": "转折副词与主句主干",
+          "en": "Instead, players had to devote their intelligence to anticipating",
+          "zh": "相反，参与者必须把聪明才智投入到预判之中，"
+        },
+        {
+          "role": "what 引导的宾语从句",
+          "en": "what average opinion expects average opinion to be,",
+          "zh": "预判大众意见认为大众意见会是什么，"
+        },
+        {
+          "role": "现在分词作结果状语",
+          "en": "turning the game into a hall of mirrors.",
+          "zh": "把这场游戏变成了一座镜子迷宫。"
+        }
+      ],
+      "vocab": [
+        {
+          "word": "anticipate",
+          "pos": "v.",
+          "zh": "预判；提前料到",
+          "note": "比 guess 更强调基于他人行为模式的主动推演与提前布局"
+        }
+      ],
+      "phrases": [
+        {
+          "en": "devote ... to doing",
+          "zh": "把……投入到（做某事）中",
+          "note": "这里的 to 是介词，后面必须接动名词 anticipating，切忌误用动词原形"
+        },
+        {
+          "en": "a hall of mirrors",
+          "zh": "镜子迷宫（比喻层层互猜）",
+          "note": "形象比喻博弈中“我猜你猜我猜你”的无限递归镜像效应"
+        }
+      ],
+      "grammar": [
+        {
+          "label": "介词 to + 动名词 + 嵌套 what 宾语从句",
+          "tag": "重点复现",
+          "focus": "to anticipating what average opinion expects average opinion to be",
+          "body": "anticipating 是介词 to 的宾语，其后接 what 引导的宾语从句；在从句内部，expect sb./sth. to be... 中 what 充当不定式 to be 的表语，两个重复的 average opinion 精准复现了凯恩斯原文的递归结构，末尾 turning... 作自然结果状语。"
+        }
+      ]
+    },
+    "p2s1": {
+      "translation": "六十年后，实验经济学家罗斯玛丽·纳格尔把凯恩斯的洞见提炼成了一项极其干净利落的实验室博弈，并于 1995 年发表在《美国经济评论》上。",
+      "plainExplain": "说白了，凯恩斯当年只是打了个形象的比方，过了六十年，学者纳格尔把它改造成了能在实验室里精确测算的猜数字游戏。这一句完成了从金融隐喻到现代行为实验的过渡。",
+      "readingSteps": [
+        {
+          "role": "时间状语",
+          "en": "Six decades later,",
+          "zh": "六十年后，"
+        },
+        {
+          "role": "主句主干",
+          "en": "experimental economist Rosemarie Nagel distilled Keynes’s insight",
+          "zh": "实验经济学家罗斯玛丽·纳格尔提炼了凯恩斯的洞见，"
+        },
+        {
+          "role": "介词补足与过去分词后置定语",
+          "en": "into a remarkably clean laboratory game published in the American Economic Review in 1995.",
+          "zh": "将其化作一项极其利落的实验室博弈，于 1995 年发表在《美国经济评论》上。"
+        }
+      ],
+      "vocab": [
+        {
+          "word": "distill",
+          "pos": "v.",
+          "zh": "提炼；浓缩",
+          "note": "原指“蒸馏”，学术语境中常构成 distill A into B，表示把复杂思想浓缩成简洁模型"
+        },
+        {
+          "word": "insight",
+          "pos": "n.",
+          "zh": "洞见；深刻见解",
+          "note": "指穿透表面现象的直觉判断，此处指凯恩斯的选美比喻"
+        }
+      ],
+      "phrases": [
+        {
+          "en": "distill ... into",
+          "zh": "把……提炼为……",
+          "note": "动词与介词 into 搭配，体现“从复杂文字浓缩成干净实验”的过程"
+        },
+        {
+          "en": "remarkably clean",
+          "zh": "极其干净利落的；设计极简的",
+          "note": "在实验科学语境中，clean 指没有多余干扰变量、规则一目了然"
+        }
+      ],
+      "grammar": [
+        {
+          "label": "过去分词短语作后置定语",
+          "tag": "非谓语修饰",
+          "focus": "a remarkably clean laboratory game published in the American Economic Review in 1995",
+          "body": "published 不是主句谓语动词（主句谓语是前面的 distilled），而是过去分词作后置定语修饰 laboratory game，相当于 which was published...，用来交代该经典实验的权威出处与年份。"
+        }
+      ]
+    },
+    "p2s2": {
+      "translation": "每位参与者私下在 0 到 100 之间选一个数字，谁猜的数字最接近全组平均数的三分之二，谁就获胜。",
+      "plainExplain": "说白了，规则只有一句话：大家各自偷偷写一个 0 到 100 的数，算完所有人的平均值再乘以 2/3，谁最靠近这个目标谁赢。这句交代了全篇最核心的实验规则。",
+      "readingSteps": [
+        {
+          "role": "第一分句主干",
+          "en": "Every participant secretly picks a number between 0 and 100,",
+          "zh": "每位参与者私下在 0 到 100 之间选一个数字，"
+        },
+        {
+          "role": "并列第二分句主干",
+          "en": "and the winner is the person",
+          "zh": "而获胜者就是那个人，"
+        },
+        {
+          "role": "whose 引导的定语从句",
+          "en": "whose guess comes closest to two-thirds of the group’s average.",
+          "zh": "他的猜测最接近全组平均数的三分之二。"
+        }
+      ],
+      "vocab": [
+        {
+          "word": "participant",
+          "pos": "n.",
+          "zh": "参与者；受试者",
+          "note": "实验经济学和心理学中指参加实验的人，与 subject 近义"
+        }
+      ],
+      "phrases": [
+        {
+          "en": "come closest to",
+          "zh": "最接近于",
+          "note": "come close to 的最高级形式，表示数值上离目标距离最小"
+        },
+        {
+          "en": "two-thirds of",
+          "zh": "……的三分之二",
+          "note": "英文分数表达：分子用基数词 two，分母大于 1 时序数词加复数 thirds"
+        }
+      ],
+      "grammar": [
+        {
+          "label": "whose 引导限制性定语从句",
+          "tag": "定语从句",
+          "focus": "the person whose guess comes closest to two-thirds of the group’s average",
+          "body": "whose 在定语从句中修饰名词 guess，表示“这个人的猜测”，主谓一致看 guess 所以动词用单数 comes；closest 后固定搭配介词 to，引出比较基准“全组平均数的三分之二”。"
+        }
+      ]
+    },
+    "p2s3": {
+      "translation": "从理论推演上看，古典博弈论通过一种名为“重复剔除劣势策略”的方法，以冷酷的精确度解开了这道谜题。",
+      "plainExplain": "说白了，如果按传统教科书的纯数学逻辑来算，这题根本没有悬念，靠一轮一轮把明显划不来的数字划掉就能推出唯一解。这句引出理论标准答案，准备在后文和现实结果形成强烈反差。",
+      "readingSteps": [
+        {
+          "role": "状语（限定视角）",
+          "en": "On paper,",
+          "zh": "从理论上讲，"
+        },
+        {
+          "role": "主句主干",
+          "en": "classical game theory solves this puzzle with ruthless precision",
+          "zh": "古典博弈论以冷酷的精确度解开了这道谜题，"
+        },
+        {
+          "role": "方式状语（含过去分词定语）",
+          "en": "through a process called iterated elimination of dominated strategies.",
+          "zh": "依靠的是一种叫做“重复剔除劣势策略”的过程。"
+        }
+      ],
+      "vocab": [
+        {
+          "word": "ruthless",
+          "pos": "adj.",
+          "zh": "冷酷无情的；毫不留情的",
+          "note": "此处带修辞色彩，形容纯数学推导一步不让、毫不顾及人类心理的严密性"
+        },
+        {
+          "word": "iterated",
+          "pos": "adj.",
+          "zh": "重复进行的；迭代的",
+          "note": "来自动词 iterate（重复执行），博弈论中常用于 iterated game 或 iterated elimination"
+        }
+      ],
+      "phrases": [
+        {
+          "en": "on paper",
+          "zh": "在理论上；按纸面推演",
+          "note": "暗含“纸上谈兵、现实未必如此”的伏笔，阅读时要立刻警觉后文会转折"
+        },
+        {
+          "en": "iterated elimination of dominated strategies",
+          "zh": "重复剔除劣势策略",
+          "note": "博弈论核心术语：一轮轮删去无论别人怎么出都必亏的选项，直到只剩均衡解"
+        }
+      ],
+      "grammar": [
+        {
+          "label": "on paper 视角限定与专业名词串拆解",
+          "tag": "限定词避坑",
+          "focus": "through a process called iterated elimination of dominated strategies",
+          "body": "句首 on paper 明确限定后文只是“纸面理论推导”，并不代表真实人类会这样做；called 后是一串密集的术语名词结构，中心词是 elimination（剔除），前面由 iterated 修饰，后面由 of dominated strategies 说明被剔除的对象。"
+        }
+      ]
+    },
+    "p2s4": {
+      "translation": "由于全组平均数绝不可能超过 100，任何高于 66.7 的猜测都是严格劣势的；一旦理性玩家排除了这个高位区间，高于 44.4 的猜测也随之消失。",
+      "plainExplain": "说白了，就算全场所有人都填最大值 100，平均数的 2/3 也才 66.7，所以填比 66.7 更大的数纯属白给；既然聪明人都不会填超过 66.7，那平均数最多 66.7，乘以 2/3 就只剩 44.4，高于 44.4 的数也跟着出局。这句把上一句的“重复剔除”一步步算给你看。",
+      "readingSteps": [
+        {
+          "role": "原因状语从句",
+          "en": "Since the group average can never exceed 100,",
+          "zh": "由于全组平均数绝不可能超过 100，"
+        },
+        {
+          "role": "第一主句主干",
+          "en": "any guess above 66.7 is strictly dominated;",
+          "zh": "任何高于 66.7 的猜测都是严格劣势的；"
+        },
+        {
+          "role": "分号后条件/时间状语从句",
+          "en": "once rational players rule out that upper range,",
+          "zh": "一旦理性玩家排除了那个高位区间，"
+        },
+        {
+          "role": "第二主句主干",
+          "en": "guesses above 44.4 vanish too.",
+          "zh": "高于 44.4 的猜测也随之消失。"
+        }
+      ],
+      "vocab": [
+        {
+          "word": "exceed",
+          "pos": "v.",
+          "zh": "超过；超出",
+          "note": "及物动词，直接接上限数字 100，不需要加 over 或 than"
+        },
+        {
+          "word": "vanish",
+          "pos": "v.",
+          "zh": "消失；被淘汰出局",
+          "note": "比 disappear 更具画面感，形容选项在理性推导下瞬间蒸发"
+        }
+      ],
+      "phrases": [
+        {
+          "en": "strictly dominated",
+          "zh": "严格占劣的；绝对吃亏的",
+          "note": "博弈论术语：无论对手怎么选，该策略都严格不如另一个策略"
+        },
+        {
+          "en": "rule out",
+          "zh": "排除；剔除",
+          "note": "高频动词短语，此处指把 66.7 以上的区间从候选名单中划掉"
+        }
+      ],
+      "grammar": [
+        {
+          "label": "分号连接的双层因果与条件递推",
+          "tag": "逻辑递进",
+          "focus": "once rational players rule out that upper range, guesses above 44.4 vanish too",
+          "body": "分号把两步推导紧密并列：前半句用 Since 引出第一轮剔除（66.7 以上出局），后半句用 once 引出第一轮结果触发的第二轮连锁反应；that upper range 精准回指前面被排除的“66.7 到 100 这一高位区间”。"
+        }
+      ]
+    },
+    "p2s5": {
+      "translation": "一步接一步地重复这条逻辑链条，会把每一位理性玩家一路推向 0——这也是这场博弈唯一的纳什均衡。",
+      "plainExplain": "说白了，把乘以 2/3 的排除法无限循环下去——44.4 变 29.6、变 19.7……最后所有理性人只能齐刷刷选 0，因为当别人都选 0 时，你选 0 刚好打平，选别的必输。这句给出了古典博弈论的终点答案。",
+      "readingSteps": [
+        {
+          "role": "动名词短语作主语",
+          "en": "Repeating this chain of logic step after step",
+          "zh": "一步接一步地重复这条逻辑链条，"
+        },
+        {
+          "role": "主句谓语与宾语",
+          "en": "drives every rational player all the way down to 0,",
+          "zh": "会把每一位理性玩家一路推向 0，"
+        },
+        {
+          "role": "同位语说明",
+          "en": "the game’s unique Nash equilibrium.",
+          "zh": "即这场博弈唯一的纳什均衡。"
+        }
+      ],
+      "vocab": [
+        {
+          "word": "unique",
+          "pos": "adj.",
+          "zh": "唯一的；独一无二的",
+          "note": "在数学与博弈论语境中不译“独特的”，而严格译作“唯一的”"
+        }
+      ],
+      "phrases": [
+        {
+          "en": "step after step",
+          "zh": "一步接一步地；逐轮地",
+          "note": "强调迭代剔除的连续过程，类似 round after round"
+        },
+        {
+          "en": "all the way down to",
+          "zh": "一路降到；直抵",
+          "note": "副词性短语强化数值从 100 一路滑落到底部 0 的动态画面"
+        },
+        {
+          "en": "Nash equilibrium",
+          "zh": "纳什均衡",
+          "note": "博弈论基石概念：当所有人都坚持各自策略且无人能靠单方面改弦易辙获利时的稳定状态"
+        }
+      ],
+      "grammar": [
+        {
+          "label": "动名词作主语与单数谓语一致",
+          "tag": "主谓一致",
+          "focus": "Repeating this chain of logic step after step drives every rational player",
+          "body": "本句主语是动名词短语 Repeating this chain of logic step after step，表示一整套抽象动作，因此谓语动词必须用第三人称单数 drives；句末逗号后的名词短语 the game’s unique Nash equilibrium 作数字 0 的同位语。"
+        }
+      ]
+    },
+    "p3s1": {
+      "translation": "然而，当纳格尔找来真人做这场实验时，在第一轮就选 0 几乎总是必输的昏招。",
+      "plainExplain": "说白了，教科书算得再完美，一放到真人身上就翻车了：第一轮你老老实实填 0，结果大概率输得很惨。这一句用 Yet 猛然反转，把讨论从“纸面理论”拉进“真实人性”。",
+      "readingSteps": [
+        {
+          "role": "转折连词与时间状语从句",
+          "en": "Yet when Nagel ran the game with real people,",
+          "zh": "然而，当纳格尔找真人进行这场博弈时，"
+        },
+        {
+          "role": "动名词主语与谓语主干",
+          "en": "choosing 0 was almost always a losing move",
+          "zh": "选 0 几乎总是一步必输之棋"
+        },
+        {
+          "role": "时间状语（强调限定）",
+          "en": "in the very first round.",
+          "zh": "就在第一轮里。"
+        }
+      ],
+      "vocab": [
+        {
+          "word": "move",
+          "pos": "n.",
+          "zh": "一着棋；一步策略",
+          "note": "博弈语境里指玩家采取的具体行动或选择，a losing move 即“必输的一招”"
+        }
+      ],
+      "phrases": [
+        {
+          "en": "run the game",
+          "zh": "开展这项博弈实验",
+          "note": "run 在科研语境中常表示“实施、运行（实验或测试）”"
+        },
+        {
+          "en": "in the very first round",
+          "zh": "就在第一轮；一开局",
+          "note": "very 放在序数词 first 前起强调作用，暗示“后几轮情况可能会变”"
+        }
+      ],
+      "grammar": [
+        {
+          "label": "限定副词 almost always 与 very 的边界提示",
+          "tag": "限定词避坑",
+          "focus": "choosing 0 was almost always a losing move in the very first round",
+          "body": "动名词 choosing 0 作主语；almost always（几乎总是）留出了严谨的学术余地，避免说死成 100%；而 in the very first round 把“选 0 会输”的结论精准限定在开局首轮，为第 5 段多轮收敛埋下伏笔。"
+        }
+      ]
+    },
+    "p3s2": {
+      "translation": "第一轮的猜测并没有坍缩到零，反而扎堆在 33 和 22 附近形成了醒目的尖峰，暴露出人类真实推理中的清晰层级。",
+      "plainExplain": "说白了，大家既没有乱填，也没有全填 0，而是在 33 和 22 这两个数字上冒出了两个特别扎眼的“小山峰”——这可不是巧合，而是暴露了不同人往后想了几步。这句紧接上句，用具体数据引出分层推理。",
+      "readingSteps": [
+        {
+          "role": "对比状语（排除预期）",
+          "en": "Rather than collapsing to zero,",
+          "zh": "没有坍缩到零，"
+        },
+        {
+          "role": "主句主干",
+          "en": "first-round guesses clustered into striking spikes near 33 and 22,",
+          "zh": "第一轮猜测反而在 33 和 22 附近聚成了醒目的尖峰，"
+        },
+        {
+          "role": "现在分词作结果状语",
+          "en": "exposing a clear hierarchy in how people actually reason.",
+          "zh": "暴露出人们实际推理方式中的清晰层级。"
+        }
+      ],
+      "vocab": [
+        {
+          "word": "cluster",
+          "pos": "v.",
+          "zh": "聚集；扎堆",
+          "note": "既可作名词（集群），此处作不及物动词，搭配 into 描述数据分布集中成峰"
+        },
+        {
+          "word": "spike",
+          "pos": "n.",
+          "zh": "尖峰；陡增的峰值",
+          "note": "直方图上突然拔高的一根柱子，形象说明选 33 和 22 的人数格外集中"
+        },
+        {
+          "word": "hierarchy",
+          "pos": "n.",
+          "zh": "层级；等级结构",
+          "note": "本课核心词，指思考步数由浅到深排出的梯队"
+        }
+      ],
+      "phrases": [
+        {
+          "en": "rather than",
+          "zh": "而不是；并未……反而……",
+          "note": "置于句首接动名词 collapsing，把理论预测（坍缩到 0）与实际数据直接对比"
+        },
+        {
+          "en": "cluster into",
+          "zh": "聚集成……",
+          "note": "常用于统计和实验描述，表示分散的样本点汇集到某几个特定值附近"
+        }
+      ],
+      "grammar": [
+        {
+          "label": "rather than 句首对比与介词宾语从句",
+          "tag": "句型结构",
+          "focus": "exposing a clear hierarchy in how people actually reason",
+          "body": "句首 Rather than collapsing to zero 否定理论预期，主句陈述真实数据，末尾 exposing... 作结果状语；介词 in 后直接接 how 引导的名词性从句 how people actually reason，说明这种层级体现在“人们究竟如何推理”上。"
+        }
+      ]
+    },
+    "p3s3": {
+      "translation": "行为博弈论学者用“k 层思考模型”来解释这些扎堆现象，该模型按玩家往前多想的步数来给他们分类。",
+      "plainExplain": "说白了，学者们给这种现象起了个名字叫“k 层思考模型”（Level-k）：你想 0 步就是 0 层玩家，往后多算 1 步就是 1 层玩家，以此类推。这句正式引入核心理论工具。",
+      "readingSteps": [
+        {
+          "role": "主句主干",
+          "en": "Behavioral game theorists explain these clusters with the Level-k model,",
+          "zh": "行为博弈论学者用 k 层思考模型来解释这些聚集现象，"
+        },
+        {
+          "role": "非限制性定语从句",
+          "en": "which sorts players by how many steps ahead they think.",
+          "zh": "该模型按玩家往前多想几步来给他们分类。"
+        }
+      ],
+      "vocab": [
+        {
+          "word": "sort",
+          "pos": "v.",
+          "zh": "分类；归类",
+          "note": "常构成 sort A by B，表示按某种标准把对象划分成不同类别"
+        }
+      ],
+      "phrases": [
+        {
+          "en": "Level-k model",
+          "zh": "k 层思考模型",
+          "note": "行为博弈论经典模型，用整数 k 代表玩家进行策略递归的步数"
+        },
+        {
+          "en": "steps ahead",
+          "zh": "往前多想的步数",
+          "note": "ahead 作后置副词修饰 steps，指策略推演超前于对手的层级"
+        }
+      ],
+      "grammar": [
+        {
+          "label": "非限制性定语从句嵌套 how many 从句",
+          "tag": "从句嵌套",
+          "focus": "which sorts players by how many steps ahead they think",
+          "body": "逗号后的 which 指代前面的 the Level-k model；介词 by 后面接 how many steps ahead they think 作宾语从句，注意疑问词短语 how many steps ahead 整体提前，后面恢复正常陈述语序 they think，不能写成 do they think。"
+        }
+      ]
+    },
+    "p3s4": {
+      "translation": "0 层玩家会天真地把数字锚定在量表的中点 50 附近，而不去推演其他人可能会怎么做。",
+      "plainExplain": "说白了，0 层玩家根本没动脑子猜别人，看到 0 到 100 就随手挑中间数 50，或者在区间里随便蒙一个，平均下来就是 50。这句是后面所有层级计算的起跑线。",
+      "readingSteps": [
+        {
+          "role": "主句主干",
+          "en": "A Level-0 player anchors naively near 50,",
+          "zh": "一位 0 层玩家会天真地锚定在 50 附近，"
+        },
+        {
+          "role": "同位语说明",
+          "en": "the midpoint of the scale,",
+          "zh": "即这个数值区间的中点，"
+        },
+        {
+          "role": "介词伴随/否定状语",
+          "en": "without modeling what anyone else might do.",
+          "zh": "而不去推演其他人可能会怎么做。"
+        }
+      ],
+      "vocab": [
+        {
+          "word": "anchor",
+          "pos": "v.",
+          "zh": "锚定；把判断固定在某参考点上",
+          "note": "行为心理学高频词，源自“锚定效应”，此处作不及物动词表示心理落点停在 50"
+        },
+        {
+          "word": "model",
+          "pos": "v.",
+          "zh": "建模；在脑中推演",
+          "note": "熟词僻义：此处作动词，不是“当模特”，而是指在脑子里模拟他人的决策过程"
+        }
+      ],
+      "phrases": [
+        {
+          "en": "the midpoint of the scale",
+          "zh": "量表/区间的中点",
+          "note": "此处 scale 指 0 到 100 的可选数字范围，中点即 50"
+        }
+      ],
+      "grammar": [
+        {
+          "label": "插入式同位语与 without + 动名词结构",
+          "tag": "非谓语修饰",
+          "focus": "near 50, the midpoint of the scale, without modeling what anyone else might do",
+          "body": "两个逗号之间的 the midpoint of the scale 作 50 的同位语，顺手解释为什么 0 层玩家会停在 50；without 后接动名词 modeling，其宾语是 what 引导的从句，精准刻画“完全不考虑他人反应”的状态。"
+        }
+      ]
+    },
+    "p3s5": {
+      "translation": "1 层玩家假设别人的平均数是 50，于是做出最优应对选 33；而 2 层玩家预判到了这批 1 层玩家的选择，于是落在了 22 上。",
+      "plainExplain": "说白了，现在刚才那两个神秘尖峰就全破案了：1 层玩家算 50 × 2/3 ≈ 33；2 层玩家觉得大家都会算到 33，于是再乘一次 2/3，刚好得到 22！这句把数据和模型严丝合缝地对上了号。",
+      "readingSteps": [
+        {
+          "role": "前半句主干",
+          "en": "A Level-1 player assumes others average 50 and best-responds with 33,",
+          "zh": "1 层玩家假设别人平均选 50 并以 33 作为最优应对，"
+        },
+        {
+          "role": "while 对比分句",
+          "en": "while a Level-2 player anticipates those Level-1 choices and lands on 22.",
+          "zh": "而 2 层玩家预判了这些 1 层选择，最终落在 22 上。"
+        }
+      ],
+      "vocab": [
+        {
+          "word": "average",
+          "pos": "v.",
+          "zh": "平均达到",
+          "note": "熟词活用：此处作动词，others average 50 意为“其他人的猜测平均为 50”"
+        }
+      ],
+      "phrases": [
+        {
+          "en": "best-respond with",
+          "zh": "以……作为最优应对",
+          "note": "博弈论专有复合动词，源自名词 best response（最优反应）"
+        },
+        {
+          "en": "land on",
+          "zh": "最终落在；选定（某个数字）",
+          "note": "比 choose 更有“经过一番推算后最终停在某点”的动态感"
+        }
+      ],
+      "grammar": [
+        {
+          "label": "while 引导的对称对比与省 that 宾语从句",
+          "tag": "省略陷阱",
+          "focus": "assumes others average 50 and best-responds with 33, while a Level-2 player",
+          "body": "assumes 后省略了宾语从句连词 that，从句里 average 是谓语动词而非形容词；while 在句中表“而、相比之下”，构成 Level-1 与 Level-2 两个并列动作链的工整对照，且 those Level-1 choices 明确回指前文选 33 的行为。"
+        }
+      ]
+    },
+    "p4s1": {
+      "translation": "有人可能会怀疑，这些规律只出现在从未学过正规博弈论、未经训练的大学生群体中。",
+      "plainExplain": "说白了，读到这里你可能会嘀咕：实验室里都是大学生，没学过博弈论，换一批懂行的金融精英或经济学家，是不是大家就会直接填 0 了？这句主动提出读者最可能的质疑，为下一句的大规模现实检验铺路。",
+      "readingSteps": [
+        {
+          "role": "主句主干",
+          "en": "One might suspect",
+          "zh": "有人可能会怀疑，"
+        },
+        {
+          "role": "that 引导的宾语从句",
+          "en": "that these patterns appear only among untrained college students",
+          "zh": "这些规律只出现在未经训练的大学生中间，"
+        },
+        {
+          "role": "定语从句",
+          "en": "who have never studied formal game theory.",
+          "zh": "他们从未学过正规的博弈论。"
+        }
+      ],
+      "vocab": [
+        {
+          "word": "suspect",
+          "pos": "v.",
+          "zh": "怀疑；猜测（某事属实）",
+          "note": "注意 suspect that 意为“倾向于认为某事是真的”，与 doubt（不相信）方向相反"
+        },
+        {
+          "word": "formal",
+          "pos": "adj.",
+          "zh": "正规的；形式化的",
+          "note": "此处指系统的、用数学模型写就的博弈论训练，与日常直觉相对"
+        }
+      ],
+      "phrases": [
+        {
+          "en": "one might suspect",
+          "zh": "有人可能会怀疑",
+          "note": "学术写作经典的“立靶子”让步句式，用来先引出反方质疑再加以反驳"
+        }
+      ],
+      "grammar": [
+        {
+          "label": "情态动词 might 委婉假设与限定词 only",
+          "tag": "限定词避坑",
+          "focus": "One might suspect that these patterns appear only among untrained college students",
+          "body": "泛指主语 One 配 might 表示一种合理的推测性质疑；宾语从句中 only 把范围强行收窄到“未经训练的大学生”，后接 who 引导的定语从句补充特征，专门用来在下一句被大规模真实数据推翻。"
+        }
+      ]
+    },
+    "p4s2": {
+      "translation": "为了检验这一怀疑，包括纳格尔、安东尼·博施-多梅内克、何塞·蒙塔尔沃和阿尔伯特·萨托拉在内的研究者通过《金融时报》、《科学光谱》和《拓展报》举办了大规模选美博弈，吸引了数千名读者参与。",
+      "plainExplain": "说白了，为了打消“只是大学生样本太小”的疑虑，学者们直接和三家知名财经、科普大报合作，在报纸上向几千名高学历读者和金融从业者公开办了这场猜数字大赛。这句给出硬核的外部效度证据。",
+      "readingSteps": [
+        {
+          "role": "不定式作目的状语",
+          "en": "To test that doubt,",
+          "zh": "为了检验那个怀疑，"
+        },
+        {
+          "role": "主语（含介词列举）",
+          "en": "researchers including Nagel, Antoni Bosch-Domènech, José Montalvo, and Albert Satorra",
+          "zh": "包括纳格尔、博施-多梅内克、蒙塔尔沃和萨托拉在内的研究者"
+        },
+        {
+          "role": "谓语与方式状语",
+          "en": "ran massive beauty contests through the Financial Times, Spektrum der Wissenschaft, and Expansión,",
+          "zh": "通过《金融时报》、《科学光谱》和《拓展报》举办了大规模选美博弈，"
+        },
+        {
+          "role": "现在分词作结果状语",
+          "en": "attracting thousands of readers.",
+          "zh": "吸引了数千名读者。"
+        }
+      ],
+      "vocab": [
+        {
+          "word": "massive",
+          "pos": "adj.",
+          "zh": "大规模的；庞大的",
+          "note": "与实验室几十人的小样本形成对比，突出数千人参与的体量"
+        }
+      ],
+      "phrases": [
+        {
+          "en": "test that doubt",
+          "zh": "检验那一怀疑",
+          "note": "that doubt 紧密回指前一句的“是否只适用于大学生”的质疑"
+        },
+        {
+          "en": "thousands of",
+          "zh": "数以千计的",
+          "note": "固定数量短语，强调样本规模远超传统课堂实验"
+        }
+      ],
+      "grammar": [
+        {
+          "label": "长主语隔断主谓的拆解技巧",
+          "tag": "长句拆解",
+          "focus": "researchers including Nagel, Antoni Bosch-Domènech, José Montalvo, and Albert Satorra ran massive beauty contests",
+          "body": "本句长达 31 词，阅读障碍全在主语 researchers 后紧跟的 including... 一长串人名；跳过介词短语就能立刻抓到主干 researchers ran massive beauty contests，末尾 attracting... 作自然结果状语。"
+        }
+      ]
+    },
+    "p4s3": {
+      "translation": "最终获胜的数字依然徘徊在 13 到 19 之间；即便在学术经济学会议上，参与者也很少能靠第一次就提交 0 来赢下比赛。",
+      "plainExplain": "说白了，哪怕参赛的是看《金融时报》的读者，甚至是一屋子专门教经济学的教授，第一轮赢家填的数依然落在 13 到 19 之间，直接填 0 的照样赢不了。这句用实打实的实验结果推翻了第 1 句的怀疑。",
+      "readingSteps": [
+        {
+          "role": "第一分句主干",
+          "en": "The winning numbers still hovered around 13 to 19,",
+          "zh": "获胜数字依然徘徊在 13 到 19 之间，"
+        },
+        {
+          "role": "让步状语（递进举例）",
+          "en": "and even at academic economics conferences,",
+          "zh": "而且即便在学术经济学会议上，"
+        },
+        {
+          "role": "第二分句主干",
+          "en": "participants rarely won by submitting zero on the first try.",
+          "zh": "参与者也很少靠第一次就提交 0 而获胜。"
+        }
+      ],
+      "vocab": [
+        {
+          "word": "hover",
+          "pos": "v.",
+          "zh": "徘徊；稳定在某区间附近",
+          "note": "原指“盘旋”，用于数据描述时常接 around，表示结果集中在某一窄幅区间内"
+        },
+        {
+          "word": "submit",
+          "pos": "v.",
+          "zh": "提交；递交",
+          "note": "在报纸竞赛和实验语境中指正式报出自己的猜测数字"
+        }
+      ],
+      "phrases": [
+        {
+          "en": "hover around",
+          "zh": "徘徊在……左右",
+          "note": "财经与数据报道高频短语，精准表达多个实验的结果都落在相近区间"
+        },
+        {
+          "en": "on the first try",
+          "zh": "在第一次尝试时；一上来",
+          "note": "同样限定为首轮单次博弈，与后文多轮重复博弈区分开"
+        }
+      ],
+      "grammar": [
+        {
+          "label": "否定副词 rarely 与 by + 动名词方式状语",
+          "tag": "限定词避坑",
+          "focus": "participants rarely won by submitting zero on the first try",
+          "body": "even at... 构成递进让步（连专业经济学家都不例外）；rarely 表示半否定“极少”，by submitting zero 说明获胜的方式，强调“靠首轮交 0 赢比赛”在现实中几乎行不通。"
+        }
+      ]
+    },
+    "p4s4": {
+      "translation": "这个悖论颇具启发性：当屋里其余的人只想到一两步就停下来时，知道教科书里的纳什均衡并不能保证你获胜。",
+      "plainExplain": "说白了，这里藏着一个特别扎心的反常识：你知道标准答案是 0，不等于你填 0 就能赢——只要屋里其他人只往后算了一两步，你的“满分答案”反而离目标最远。这句点破了上文实验结果背后的核心矛盾。",
+      "readingSteps": [
+        {
+          "role": "冒号前总起主干",
+          "en": "The paradox is revealing:",
+          "zh": "这个悖论颇具启发性："
+        },
+        {
+          "role": "动名词主语与主干",
+          "en": "knowing the textbook Nash equilibrium does not guarantee victory",
+          "zh": "知道教科书里的纳什均衡并不能保证获胜，"
+        },
+        {
+          "role": "时间/条件状语从句",
+          "en": "when the rest of the room stops after one or two steps.",
+          "zh": "当屋里其余的人在一两步后就停下来时。"
+        }
+      ],
+      "vocab": [
+        {
+          "word": "paradox",
+          "pos": "n.",
+          "zh": "悖论；自相矛盾的现象",
+          "note": "此处指“知道理论最优解，照做却反而会输”的反直觉冲突"
+        },
+        {
+          "word": "revealing",
+          "pos": "adj.",
+          "zh": "发人深省的；颇具启发性的",
+          "note": "分词形容词，表示某个现象一下子把深层道理照亮了"
+        }
+      ],
+      "phrases": [
+        {
+          "en": "the rest of the room",
+          "zh": "屋里其余的人（借代其他参与者）",
+          "note": "room 用地点借代在场人群，是英文评论里极地道的表达，类似 read the room"
+        }
+      ],
+      "grammar": [
+        {
+          "label": "冒号解释同位结构与动名词主语",
+          "tag": "主谓一致",
+          "focus": "knowing the textbook Nash equilibrium does not guarantee victory",
+          "body": "冒号后用完整句子解释前面 The paradox 的具体内容；动名词短语 knowing the textbook Nash equilibrium 作主语，谓语用单数 does not guarantee；后接 when 引导的从句点明悖论成立的前提条件。"
+        }
+      ]
+    },
+    "p4s5": {
+      "translation": "要赢下一场选美博弈，你不能只去求解完美理性的机器人该怎么做；你必须猜透坐在你身旁的有血有肉的真实玩家。",
+      "plainExplain": "说白了，博弈不是做死数学题，你的对手不是教科书里虚构的完美机器人，而是和你一样会偷懒、会少算几步的活生生的人。这句为第 4 段的报纸和专家实验做了一个漂亮的小结。",
+      "readingSteps": [
+        {
+          "role": "不定式作目的状语",
+          "en": "To win a beauty contest,",
+          "zh": "要赢下一场选美博弈，"
+        },
+        {
+          "role": "第一主句（否定局限）",
+          "en": "you cannot simply solve for what perfectly rational robots ought to do;",
+          "zh": "你不能只去求解完美理性的机器人该怎么做；"
+        },
+        {
+          "role": "第二主句（正面要求）",
+          "en": "you must outguess the flesh-and-blood players sitting beside you.",
+          "zh": "你必须猜透坐在你身旁的真实玩家。"
+        }
+      ],
+      "vocab": [
+        {
+          "word": "outguess",
+          "pos": "v.",
+          "zh": "比……猜得更准；识破……的心思",
+          "note": "前缀 out- 表示“在某方面胜过对手”，类似的还有 outsmart、outperform"
+        }
+      ],
+      "phrases": [
+        {
+          "en": "solve for",
+          "zh": "求解（某个未知量或最优解）",
+          "note": "数学和经济学常用短语，意为通过公式算出特定目标的值"
+        },
+        {
+          "en": "flesh-and-blood",
+          "zh": "有血有肉的；活生生的",
+          "note": "复合形容词，用来与前文的 perfectly rational robots（完美理性机器人）形成鲜明对比"
+        }
+      ],
+      "grammar": [
+        {
+          "label": "分号对比句与现在分词后置定语",
+          "tag": "非谓语修饰",
+          "focus": "the flesh-and-blood players sitting beside you",
+          "body": "分号前后构成“不能只做 A；必须做到 B”的强对比；前半句 solve for 后接 what 引导的宾语从句，后半句 sitting beside you 为现在分词短语作后置定语修饰 players，等同于 who are sitting beside you。"
+        }
+      ]
+    },
+    "p5s1": {
+      "translation": "基于这些证据，科林·卡梅勒、何德华和张俊宽于 2004 年在《经济学季刊》上提出了“认知层级模型”。",
+      "plainExplain": "说白了，既然光靠简单的 k 层模型还不够贴近现实，三位行为博弈大牛在 2004 年拿出了一份升级版框架，叫做“认知层级模型”。这一句承接前文实证，开启理论深化段。",
+      "readingSteps": [
+        {
+          "role": "现在分词作背景/依据状语",
+          "en": "Building on this evidence,",
+          "zh": "在这些证据的基础上，"
+        },
+        {
+          "role": "主句主干",
+          "en": "Colin Camerer, Teck-Hua Ho, and Juin-Kuan Chong proposed the Cognitive Hierarchy model",
+          "zh": "科林·卡梅勒、何德华和张俊宽提出了认知层级模型，"
+        },
+        {
+          "role": "出版出处与时间状语",
+          "en": "in the Quarterly Journal of Economics in 2004.",
+          "zh": "于 2004 年发表在《经济学季刊》上。"
+        }
+      ],
+      "vocab": [
+        {
+          "word": "propose",
+          "pos": "v.",
+          "zh": "提出（理论或模型）",
+          "note": "学术文献中最常用的动词之一，不要只想到“求婚”或“建议”"
+        }
+      ],
+      "phrases": [
+        {
+          "en": "build on",
+          "zh": "建立在……基础上；承接……发展",
+          "note": "学术承上启下的高频短语，this evidence 回指前两段的实验室与报纸数据"
+        },
+        {
+          "en": "Cognitive Hierarchy model",
+          "zh": "认知层级模型",
+          "note": "行为博弈论核心模型（简称 CH 模型），对经典 Level-k 模型做了更贴近现实的概率推广"
+        }
+      ],
+      "grammar": [
+        {
+          "label": "现在分词短语作逻辑依据状语",
+          "tag": "非谓语修饰",
+          "focus": "Building on this evidence, Colin Camerer, Teck-Hua Ho, and Juin-Kuan Chong proposed",
+          "body": "句首 Building on this evidence 是现在分词短语作状语，其逻辑主语与主句主语三位学者完全一致（主动关系），简洁交代新模型并非凭空捏造，而是顺着前文实验证据推进而来。"
+        }
+      ]
+    },
+    "p5s2": {
+      "translation": "他们的模型不再假设 2 层思考者以为其他所有人都严格处于第 1 层，而是允许更敏锐的玩家预判自己下方由多种较简单类型组成的现实混合体。",
+      "plainExplain": "说白了，旧模型有点死板，觉得 2 层玩家会以为全世界都是 1 层玩家；升级后的认知层级模型更像真人——聪明人心里清楚，屋里既有随手乱填的 0 层小白，也有算了一步的 1 层玩家，是按比例混在一起的。这句讲透了 CH 模型比 Level-k 高明在哪。",
+      "readingSteps": [
+        {
+          "role": "对比状语（否定旧假设）",
+          "en": "Rather than assuming a Level-2 thinker expects everyone else to be strictly Level-1,",
+          "zh": "不再假设一位 2 层思考者以为其他所有人都严格是 1 层，"
+        },
+        {
+          "role": "主句主干",
+          "en": "their model lets sharper players anticipate",
+          "zh": "他们的模型允许更敏锐的玩家去预判"
+        },
+        {
+          "role": "宾语（含后置定语）",
+          "en": "a realistic mix of simpler types below them.",
+          "zh": "位于他们之下的各种较简单类型的现实混合分布。"
+        }
+      ],
+      "vocab": [
+        {
+          "word": "sharp",
+          "pos": "adj.",
+          "zh": "敏锐的；头脑灵活的",
+          "note": "此处比较级 sharper 指思考层级更高、洞察力更强的玩家"
+        },
+        {
+          "word": "realistic",
+          "pos": "adj.",
+          "zh": "贴近现实的；符合实际的",
+          "note": "强调对手分布是混合的，而不是整齐划一的单一层级"
+        }
+      ],
+      "phrases": [
+        {
+          "en": "a mix of",
+          "zh": "……的混合体；……的组合",
+          "note": "此处指 0 层、1 层等不同思考深度的玩家按一定比例共存"
+        }
+      ],
+      "grammar": [
+        {
+          "label": "多层宾语从句省略 that 与使役动词 let",
+          "tag": "省略陷阱",
+          "focus": "assuming a Level-2 thinker expects everyone else to be strictly Level-1",
+          "body": "Rather than 后接动名词 assuming，其后省略了引导宾语从句的 that；从句内部是 expect sb. to be... 结构；主句采用 let sb. do sth. 使役结构（lets sharper players anticipate），结尾 below them 作后置定语修饰 simpler types，其中 them 指代 sharper players。"
+        }
+      ]
+    },
+    "p5s3": {
+      "translation": "在数十项一次性实验博弈中，当玩家平均往前进行大约 1.5 步策略思考时，该模型最贴合人类行为。",
+      "plainExplain": "说白了，他们拿这个模型去套了几十种不同的“一锤子买卖”博弈数据，发现一个惊人的规律：人类在陌生博弈里平均大概只往后想 1.5 步——也就是大多数人停在 1 步或 2 步。这句给出了整篇文章最值得记住的实证数字。",
+      "readingSteps": [
+        {
+          "role": "范围状语",
+          "en": "Across dozens of one-shot experimental games,",
+          "zh": "在数十项一次性实验博弈中，"
+        },
+        {
+          "role": "主句主干",
+          "en": "the model fits human behavior best",
+          "zh": "该模型最贴合人类行为，"
+        },
+        {
+          "role": "条件/时间状语从句",
+          "en": "when players average roughly 1.5 steps of strategic thinking.",
+          "zh": "当玩家平均进行大约 1.5 步策略思考时。"
+        }
+      ],
+      "vocab": [
+        {
+          "word": "fit",
+          "pos": "v.",
+          "zh": "拟合；与……高度吻合",
+          "note": "统计学与实证研究高频词，fit human behavior best 即“对人类行为数据的拟合度最高”"
+        },
+        {
+          "word": "roughly",
+          "pos": "adv.",
+          "zh": "大约；粗略地",
+          "note": "提醒 1.5 是跨实验的经验均值，并非每个游戏都分毫不差"
+        }
+      ],
+      "phrases": [
+        {
+          "en": "dozens of",
+          "zh": "数十个；几十项",
+          "note": "说明这不是单一实验的偶发结果，而是跨多种博弈的稳健规律"
+        },
+        {
+          "en": "one-shot game",
+          "zh": "一次性博弈（单轮博弈）",
+          "note": "博弈论核心术语，指只玩一轮、没有后续学习反馈的博弈，与下一句 repeated rounds 相对"
+        }
+      ],
+      "grammar": [
+        {
+          "label": "one-shot 范围限定与副词最高级 best",
+          "tag": "限定词避坑",
+          "focus": "Across dozens of one-shot experimental games, the model fits human behavior best",
+          "body": "句首 Across dozens of one-shot experimental games 既强调样本跨度广，又把 1.5 步这一均值严格限定在“一次性博弈”里；主句 best 是副词 well 的最高级，修饰动词 fits，表示在所有参数设定中拟合效果最佳。"
+        }
+      ]
+    },
+    "p5s4": {
+      "translation": "然而至关重要的一点是，这个上限并非一成不变：当同一群人进行多轮重复博弈并看到每一轮的获胜目标时，猜测数字就会稳步向零逼近。",
+      "plainExplain": "说白了，可别以为人类天生就只能想 1.5 步——只要同一批人连着玩好几轮，而且每轮结束后都公布上轮的获胜数字，大家就会越猜越低，慢慢向 0 靠拢。这句用 however 划出理论边界，说明有限理性不是死板的智力缺陷。",
+      "readingSteps": [
+        {
+          "role": "转折评注副词与冒号前主干",
+          "en": "Crucially, however, this ceiling is not fixed:",
+          "zh": "然而至关重要的一点是，这个上限并非固定不变："
+        },
+        {
+          "role": "时间/条件状语从句",
+          "en": "when the same group plays repeated rounds and observes each round’s winning target,",
+          "zh": "当同一群人进行多轮重复博弈并看到每轮的获胜目标时，"
+        },
+        {
+          "role": "冒号后主句主干",
+          "en": "guesses march steadily downward toward zero.",
+          "zh": "猜测数字会稳步向零迈进。"
+        }
+      ],
+      "vocab": [
+        {
+          "word": "ceiling",
+          "pos": "n.",
+          "zh": "上限；天花板",
+          "note": "比喻前面提到的“平均 1.5 步”这一策略思考高度，不是物理屋顶"
+        },
+        {
+          "word": "march",
+          "pos": "v.",
+          "zh": "稳步推进；行进",
+          "note": "拟人化动词，比 move 更有“集体整齐地一步步往下压”的画面感"
+        }
+      ],
+      "phrases": [
+        {
+          "en": "repeated rounds",
+          "zh": "多轮重复博弈",
+          "note": "与前一句 one-shot games 形成直接对照，揭示反馈机制的关键作用"
+        }
+      ],
+      "grammar": [
+        {
+          "label": "双评注副词转折与并列谓语从句",
+          "tag": "逻辑衔接",
+          "focus": "Crucially, however, this ceiling is not fixed:",
+          "body": "句首 Crucially 与 however 叠加，先强调重要性再做转折；this ceiling 回指上句的 1.5 步思考上限；冒号后 when 从句中 plays 和 observes 并列作 the same group 的谓语，共同交代“反复玩 + 看结果”两个触发收敛的必要条件。"
+        }
+      ]
+    },
+    "p5s5": {
+      "translation": "反馈把抽象的推演变成了共同经历，让玩家明白：整个人群本身也正在学会再往前多看一步。",
+      "plainExplain": "说白了，第一轮你不相信别人会往下算，但看到第一轮结果掉到 20 多、第二轮掉到 10 出头，你就亲眼确认“大家都在学聪明”，于是下一轮你也会跟着再多算一步。这句解释了为什么重复博弈会让数字一步步逼近均衡。",
+      "readingSteps": [
+        {
+          "role": "主句主干",
+          "en": "Feedback turns abstract deduction into shared experience,",
+          "zh": "反馈把抽象的推演转化为共同经验，"
+        },
+        {
+          "role": "现在分词作结果状语",
+          "en": "teaching players",
+          "zh": "让玩家明白"
+        },
+        {
+          "role": "that 引导的宾语从句",
+          "en": "that the crowd itself is learning to look one step further ahead.",
+          "zh": "整个人群本身也正在学会再往前多看一步。"
+        }
+      ],
+      "vocab": [
+        {
+          "word": "deduction",
+          "pos": "n.",
+          "zh": "演绎推理；纯逻辑推演",
+          "note": "与 experience（亲身经验）形成对照，指脑中凭空计算的逻辑链"
+        }
+      ],
+      "phrases": [
+        {
+          "en": "turn A into B",
+          "zh": "把 A 转化为 B",
+          "note": "常用动词短语，此处刻画反馈机制如何让冰冷理论变成真切体感"
+        },
+        {
+          "en": "look one step further ahead",
+          "zh": "再往前多看一步",
+          "note": "further 修饰 ahead，精准表达“思考层级随轮次逐级加深”"
+        }
+      ],
+      "grammar": [
+        {
+          "label": "反身代词强调与现在分词结果状语",
+          "tag": "指代",
+          "focus": "teaching players that the crowd itself is learning to look one step further ahead",
+          "body": "teaching players... 是现在分词短语作结果状语，逻辑主语是句首的 Feedback；从句中反身代词 itself 紧跟 the crowd 起强调作用（不是只有你一个人在进化，而是整个人群本身都在学习），现在进行时 is learning 突出动态演进。"
+        }
+      ]
+    },
+    "p6s1": {
+      "translation": "走出实验室，选美博弈的逻辑也在暗中主导着投机性的股市泡沫、病毒式传播的社交媒体潮流，以及你死我活的价格战。",
+      "plainExplain": "说白了，这绝不只是课堂上好玩的小游戏——现实里的炒股热潮、全网爆款和商家打价格战，背后运行的都是同一套“猜大家会怎么猜”的机制。这句把视野从实验室拉回现实世界。",
+      "readingSteps": [
+        {
+          "role": "地点/范围状语",
+          "en": "Outside the lab,",
+          "zh": "走出实验室，"
+        },
+        {
+          "role": "主句主干",
+          "en": "beauty-contest logic quietly governs",
+          "zh": "选美博弈的逻辑暗中主导着"
+        },
+        {
+          "role": "三项并列宾语",
+          "en": "speculative stock bubbles, viral social media trends, and cutthroat price wars.",
+          "zh": "投机性股市泡沫、病毒式社交媒体潮流以及残酷的价格战。"
+        }
+      ],
+      "vocab": [
+        {
+          "word": "speculative",
+          "pos": "adj.",
+          "zh": "投机性的",
+          "note": "金融高频词，指押注短期价格波动而非长期基本面的交易行为"
+        },
+        {
+          "word": "cutthroat",
+          "pos": "adj.",
+          "zh": "残酷激烈的；你死我活的",
+          "note": "原意“割喉的”，在商业语境中常修饰 competition 或 price wars，形容恶性竞价"
+        }
+      ],
+      "phrases": [
+        {
+          "en": "outside the lab",
+          "zh": "走出实验室；在现实世界中",
+          "note": "科研科普文章收尾段常用过渡短语，用于把实验结论映射到真实生活"
+        },
+        {
+          "en": "price war",
+          "zh": "价格战",
+          "note": "竞争对手彼此不断压低报价以抢占客源的博弈困境，与 2/3 猜数字一路向下高度同构"
+        }
+      ],
+      "grammar": [
+        {
+          "label": "复合定语修饰与三项平行宾语结构",
+          "tag": "句型结构",
+          "focus": "speculative stock bubbles, viral social media trends, and cutthroat price wars",
+          "body": "主语中连字符词 beauty-contest 作前置定语修饰 logic；动词 governs 后接三个结构完全对称的“形容词 + 名词短语”并列宾语，以紧凑的排比节奏把抽象理论落地到金融、传播与商业三大场景。"
+        }
+      ]
+    },
+    "p6s2": {
+      "translation": "交易者买入一项被高估的资产，往往并不是因为他们相信它的长期价值，而是因为他们指望在音乐停止之前，还会有下一波买家把它炒得更高。",
+      "plainExplain": "说白了，泡沫里很多人明知股票或潮玩已经贵得离谱，照样敢冲进去买，赌的不是东西本身值钱，而是“在崩盘前还有下家愿意花更高价接盘”。这句紧接上句，把股市泡沫里的选美心理扒得一清二楚。",
+      "readingSteps": [
+        {
+          "role": "主句主干",
+          "en": "Traders often buy an overpriced asset",
+          "zh": "交易者常常买入被高估的资产，"
+        },
+        {
+          "role": "not because 否定原因状语从句",
+          "en": "not because they believe in its long-term value,",
+          "zh": "并不是因为他们相信它的长期价值，"
+        },
+        {
+          "role": "but because 真实原因状语从句",
+          "en": "but because they expect another wave of buyers to bid it higher",
+          "zh": "而是因为他们指望另一波买家会把它竞价推高，"
+        },
+        {
+          "role": "时间状语从句",
+          "en": "before the music stops.",
+          "zh": "赶在音乐停止（狂欢崩盘）之前。"
+        }
+      ],
+      "vocab": [
+        {
+          "word": "overpriced",
+          "pos": "adj.",
+          "zh": "定价过高的；被高估的",
+          "note": "前缀 over- 表示“超出合理限度”，对应资产价格远高于内在价值"
+        },
+        {
+          "word": "bid",
+          "pos": "v.",
+          "zh": "出价；竞价推高",
+          "note": "在金融市场中 bid sth. higher 指买家不断加价把资产价格抬上去"
+        }
+      ],
+      "phrases": [
+        {
+          "en": "not because ... but because ...",
+          "zh": "不是因为……而是因为……",
+          "note": "极高频因果对比框架，用来撕开表面理由、直指背后真实动机"
+        },
+        {
+          "en": "before the music stops",
+          "zh": "在狂欢结束/泡沫破裂之前",
+          "note": "源自抢椅子游戏（musical chairs）的著名金融隐喻，指赶在崩盘前脱身"
+        }
+      ],
+      "grammar": [
+        {
+          "label": "not because ... but because ... 因果对比与 expect sb. to do",
+          "tag": "重点复现",
+          "focus": "not because they believe in its long-term value, but because they expect another wave of buyers to bid it higher",
+          "body": "两个 because 从句由 not ... but ... 严格并列，把“价值投资”与“击鼓传花”一刀切开；后半句采用 expect + 宾语（another wave of buyers）+ 宾补（to bid it higher）结构，其中两个 it 均回指前面的 overpriced asset。"
+        }
+      ]
+    },
+    "p6s3": {
+      "translation": "在这样的博弈场上，过于聪明——当市场只往后想两步时你却想到了十步之外——所带来的反噬，可能与完全不往前想一样惨重。",
+      "plainExplain": "说白了，你在泡沫刚起步、大众才想到第 2 步时，就因为看穿第 10 步的结局而提前做空或离场，结果很可能在市场还没崩盘前先把自己亏光；想太深跟完全不想，在错配时一样致命。这句点出全篇最核心的实用警示。",
+      "readingSteps": [
+        {
+          "role": "场景状语",
+          "en": "In such arenas,",
+          "zh": "在这样的博弈场上，"
+        },
+        {
+          "role": "动名词主语（含破折号解释）",
+          "en": "being too clever—thinking ten steps ahead while the market thinks two—",
+          "zh": "过于聪明——当市场只想到两步时你却想到十步之外——"
+        },
+        {
+          "role": "主句谓语与同级比较",
+          "en": "can backfire just as badly as failing to think ahead at all.",
+          "zh": "可能带来与完全不往前想同样惨重的反噬。"
+        }
+      ],
+      "vocab": [
+        {
+          "word": "arena",
+          "pos": "n.",
+          "zh": "竞技场；博弈舞台",
+          "note": "比喻充满竞争与博弈的真实领域，回指前文提到的股市、流量场和商战"
+        },
+        {
+          "word": "backfire",
+          "pos": "v.",
+          "zh": "适得其反；遭到反噬",
+          "note": "原指引擎回火，常用于形容本想占便宜的聪明策略反而害了自己"
+        }
+      ],
+      "phrases": [
+        {
+          "en": "just as badly as",
+          "zh": "和……一样惨重",
+          "note": "as ... as 同级比较结构，用 just 加强语气，把“想太多”与“完全不想”拉到同一危险等级"
+        },
+        {
+          "en": "fail to do",
+          "zh": "未能做到；没有做到",
+          "note": "不要机械译成“失败去想”，在英文里常作柔和而正式的否定表达"
+        }
+      ],
+      "grammar": [
+        {
+          "label": "双破折号插入语与同级比较中的动词省略",
+          "tag": "省略陷阱",
+          "focus": "being too clever—thinking ten steps ahead while the market thinks two—can backfire",
+          "body": "两个破折号之间的内容是对主语 being too clever 的具体展开，跳过它就能立刻看到主干 being too clever can backfire；破折号内部 the market thinks two 省略了重复的 steps ahead，且句末 failing to... 与句首 being... 保持动名词平行比较。"
+        }
+      ]
+    },
+    "p6s4": {
+      "translation": "因此，真正的策略本领并不在于盲目冲向教科书上的均衡解，而在于把你的思考深度精准校准到眼前这个真实的群体。",
+      "plainExplain": "说白了，真正的高手不是死背书本结论、一上来就硬填 0 的书呆子，而是懂得先看清牌桌上坐的是谁——别人想 1 步你就想 2 步，别人想 2 步你就想 3 步，永远只比全场快半拍。这句作为全篇收束，把整课凝练成一条可落地的策略心法。",
+      "readingSteps": [
+        {
+          "role": "主语与承接副词",
+          "en": "True strategic skill, then,",
+          "zh": "因此，真正的策略本领，"
+        },
+        {
+          "role": "否定结构（破除误区）",
+          "en": "does not lie in marching blindly to textbook equilibrium,",
+          "zh": "并不在于盲目迈向教科书里的均衡解，"
+        },
+        {
+          "role": "转折对比结构（点明真谛）",
+          "en": "but in calibrating your depth of thought to the exact room in front of you.",
+          "zh": "而在于把你的思考深度校准到眼前这个真实的群体。"
+        }
+      ],
+      "vocab": [
+        {
+          "word": "calibrate",
+          "pos": "v.",
+          "zh": "校准；精准调节",
+          "note": "原指校准精密仪器，此处构成 calibrate A to B，比 adjust 更强调“按对手水位精确微调”"
+        }
+      ],
+      "phrases": [
+        {
+          "en": "not lie in ... but in ...",
+          "zh": "不在于……而在于……",
+          "note": "收尾点题的经典对称结构，两个介词 in 后均接动名词 marching 与 calibrating"
+        },
+        {
+          "en": "depth of thought",
+          "zh": "思考深度",
+          "note": "抽象名词短语，在选美博弈中直接对应你选择往后推演的层级 k"
+        },
+        {
+          "en": "in front of you",
+          "zh": "就在你眼前的；你实际面对的",
+          "note": "修饰 the exact room，强调决策必须立足当下真实对手而非抽象假设"
+        }
+      ],
+      "grammar": [
+        {
+          "label": "not ... but ... 并列介词短语与插入副词 then",
+          "tag": "重点复现",
+          "focus": "does not lie in marching blindly to textbook equilibrium, but in calibrating your depth of thought",
+          "body": "逗号夹住的 then 在句中不表“然后”，而是作逻辑总结副词“那么、因此”；主干采用 does not lie in A, but in B 的工整对称，but 后省略了重复的 lies，仅保留介词 in 引导动名词 calibrating，与前文 marching 遥相呼应。"
+        }
+      ]
+    }
+  },
+  "queued": true,
+  "answers": {},
+  "notes": [],
+  "addedAt": "2026-12-15T00:00:38.427915+08:00",
+  "visuals": [
+    {
+      "id": "beauty-sandbox",
+      "title": "选美博弈沙盒：你该往后想几步？",
+      "kind": "interactive",
+      "badge": "交互沙盒",
+      "anchorPara": "P3",
+      "summary": "选一个 0–100 的数字，切换不同对手人群，直观感受为什么第一轮选“最理性”的 0 反而会输给只多想两步的人。",
+      "height": 420,
+      "css": "\n.sim{display:flex;flex-direction:column;gap:10px;padding:10px;}\n.row{display:flex;flex-wrap:wrap;gap:6px;align-items:center;}\n.seg{display:flex;flex-wrap:wrap;gap:5px;}\n.seg button{padding:5px 9px;border:1px solid var(--border);border-radius:999px;background:var(--card);color:var(--muted-foreground);font-size:11.5px;font-weight:600;min-height:30px;}\n.seg button.on{background:var(--primary);border-color:var(--primary);color:var(--primary-foreground);}\n.ctrl{display:flex;flex-direction:column;gap:6px;padding:10px 12px;border-radius:10px;background:color-mix(in srgb,var(--secondary) 55%,var(--card));border:1px solid var(--border);}\n.ctrl-head{display:flex;justify-content:space-between;align-items:baseline;font-size:12px;font-weight:600;}\n.num-big{font-size:20px;font-weight:750;color:var(--primary);font-variant-numeric:tabular-nums;}\n.presets{display:flex;flex-wrap:wrap;gap:5px;}\n.presets button{padding:3px 8px;border:1px solid var(--border);border-radius:6px;background:var(--card);color:var(--foreground);font-size:11px;min-height:26px;}\n.presets button:hover{border-color:var(--primary);color:var(--primary);}\n.chart-box{padding:10px 10px 6px;border:1px solid var(--border);border-radius:10px;background:var(--card);}\n.stats{display:grid;grid-template-columns:repeat(3,1fr);gap:6px;}\n.stat{padding:7px 8px;border-radius:8px;background:color-mix(in srgb,var(--secondary) 55%,var(--card));text-align:center;}\n.stat small{display:block;font-size:10.5px;color:var(--muted-foreground);}\n.stat strong{font-size:15px;font-variant-numeric:tabular-nums;}\n.verdict{padding:9px 11px;border-radius:9px;border-left:3px solid var(--primary);background:color-mix(in srgb,var(--primary) 8%,transparent);font-size:12px;line-height:1.58;}\n.note{font-size:10.5px;color:var(--muted-foreground);margin:0;}\n",
+      "html": "\n<div class=\"sim\">\n  <div class=\"seg\" id=\"rooms\" role=\"group\" aria-label=\"选择对手人群\">\n    <button type=\"button\" data-room=\"lab\" class=\"on\">大学生首轮 (Nagel 1995)</button>\n    <button type=\"button\" data-room=\"news\">报纸竞猜 (FT 风格)</button>\n    <button type=\"button\" data-room=\"econ\">经济学家会议</button>\n    <button type=\"button\" data-room=\"round4\">多轮学习后 (第 4 轮)</button>\n  </div>\n  <div class=\"ctrl\">\n    <div class=\"ctrl-head\"><span>你的猜测数字（0–100）</span><span class=\"num-big\" id=\"guessVal\">22</span></div>\n    <input type=\"range\" id=\"guessSlider\" min=\"0\" max=\"100\" step=\"1\" value=\"22\" aria-label=\"你的猜测数字\">\n    <div class=\"presets\">\n      <button type=\"button\" data-set=\"50\">50 · L0 随机锚点</button>\n      <button type=\"button\" data-set=\"33\">33 · L1 想一步</button>\n      <button type=\"button\" data-set=\"22\">22 · L2 想两步</button>\n      <button type=\"button\" data-set=\"15\">15 · L3 想三步</button>\n      <button type=\"button\" data-set=\"0\">0 · 纳什均衡</button>\n    </div>\n  </div>\n  <div class=\"chart-box\">\n    <svg id=\"distSvg\" viewBox=\"0 0 460 135\" width=\"100%\" style=\"display:block;height:auto;\"></svg>\n  </div>\n  <div class=\"stats\">\n    <div class=\"stat\"><small>人群均值</small><strong id=\"avgVal\">—</strong></div>\n    <div class=\"stat\"><small>获胜目标 (2/3 均值)</small><strong id=\"targetVal\" style=\"color:var(--primary)\">—</strong></div>\n    <div class=\"stat\"><small>你的误差</small><strong id=\"errVal\">—</strong></div>\n  </div>\n  <div class=\"verdict\" id=\"verdict\"></div>\n  <p class=\"note\">注：柱状分布为教学模拟模型，用于直观再现 Nagel (1995)、Bosch-Domènech 等 (2002) 与 Camerer 等 (2004) 的层级停步规律。</p>\n</div>\n",
+      "js": "\nconst ROOMS = {\n  lab:    { name: '大学生首轮实验', bins: [2, 4, 8, 22, 16, 26, 12, 6, 3, 1], avg: 35.4, desc: '大量新手停在 L1（33）与 L2（22），还有少数 L0 选 50 左右。' },\n  news:   { name: '大型报纸读者竞猜', bins: [8, 12, 24, 22, 14, 10, 5, 3, 1, 1], avg: 23.1, desc: '既有直接选 0 的懂行读者，也有停在 33 和 22 的多数人，获胜数字常落在 13–19。' },\n  econ:   { name: '经济学家学术会议', bins: [18, 26, 22, 14, 9, 6, 3, 1, 1, 0], avg: 18.9, desc: '大家都知道纳什均衡是 0，但理性的经济学家猜“别人不会全选 0”，胜点约 12–13。' },\n  round4: { name: '连续第 4 轮学习后', bins: [42, 32, 14, 6, 3, 2, 1, 0, 0, 0], avg: 8.6, desc: '看过前三轮反馈后，所有人迅速向 0 收缩，此时更深一层推理才真正占优。' }\n};\nlet roomKey = 'lab';\nlet guess = 22;\nconst slider = document.getElementById('guessSlider');\nconst guessVal = document.getElementById('guessVal');\nconst avgVal = document.getElementById('avgVal');\nconst targetVal = document.getElementById('targetVal');\nconst errVal = document.getElementById('errVal');\nconst verdict = document.getElementById('verdict');\nconst svg = document.getElementById('distSvg');\n\nfunction render() {\n  const r = ROOMS[roomKey];\n  const target = +(r.avg * 2 / 3).toFixed(1);\n  const err = Math.abs(guess - target).toFixed(1);\n  guessVal.textContent = guess;\n  slider.value = guess;\n  avgVal.textContent = r.avg.toFixed(1);\n  targetVal.textContent = target.toFixed(1);\n  errVal.textContent = '±' + err;\n  errVal.style.color = Number(err) <= 3.5 ? 'var(--success)' : Number(err) <= 10 ? 'var(--warning)' : 'var(--error)';\n\n  const maxB = Math.max(...r.bins, 1);\n  let html = '';\n  // baseline\n  html += '<line x1=\"20\" y1=\"108\" x2=\"440\" y2=\"108\" stroke=\"var(--border)\" stroke-width=\"1\"/>';\n  r.bins.forEach((v, i) => {\n    const x = 24 + i * 41.2;\n    const h = Math.max(2, (v / maxB) * 76);\n    const y = 108 - h;\n    html += `<rect x=\"${x.toFixed(1)}\" y=\"${y.toFixed(1)}\" width=\"33\" height=\"${h.toFixed(1)}\" rx=\"4\" fill=\"var(--primary)\" fill-opacity=\"0.22\" stroke=\"var(--primary)\" stroke-opacity=\"0.45\" stroke-width=\"1\"/>`;\n    html += `<text x=\"${(x + 16.5).toFixed(1)}\" y=\"122\" text-anchor=\"middle\" font-size=\"9.5\" fill=\"var(--muted-foreground)\">${i*10}–${i*10+10}</text>`;\n  });\n  const tx = 24 + (target / 100) * 412;\n  const gx = 24 + (guess / 100) * 412;\n  html += `<line x1=\"${tx.toFixed(1)}\" y1=\"16\" x2=\"${tx.toFixed(1)}\" y2=\"108\" stroke=\"var(--success)\" stroke-width=\"2\" stroke-dasharray=\"4 3\"/>`;\n  html += `<text x=\"${Math.min(410, Math.max(48, tx)).toFixed(1)}\" y=\"12\" text-anchor=\"middle\" font-size=\"10.5\" font-weight=\"700\" fill=\"var(--success)\">胜点 ${target}</text>`;\n  html += `<line x1=\"${gx.toFixed(1)}\" y1=\"26\" x2=\"${gx.toFixed(1)}\" y2=\"108\" stroke=\"var(--primary)\" stroke-width=\"2.5\"/>`;\n  html += `<circle cx=\"${gx.toFixed(1)}\" cy=\"26\" r=\"4.5\" fill=\"var(--primary)\"/>`;\n  html += `<text x=\"${Math.min(425, Math.max(36, gx)).toFixed(1)}\" y=\"133\" text-anchor=\"middle\" font-size=\"10\" font-weight=\"700\" fill=\"var(--primary)\">你选 ${guess}</text>`;\n  svg.innerHTML = html;\n\n  let msg = '';\n  if (Number(err) <= 3.5) {\n    msg = `<strong>精准校准！</strong>在「${r.name}」中，你的猜测（${guess}）紧贴真实胜点 ${target}。${r.desc}`;\n  } else if (guess === 0 && roomKey !== 'round4') {\n    msg = `<strong>典型的“想太深反而输”！</strong>0 确实是唯一的数学纳什均衡，但「${r.name}」的真实胜点是 ${target}。对手只要停在 1–2 步，选 0 就会大败。`;\n  } else if (guess < target) {\n    msg = `<strong>你比人群多想了几步：</strong>你猜的 ${guess} 低于胜点 ${target}。${r.desc} 高估对手的推理深度同样会让你偏离目标。`;\n  } else {\n    msg = `<strong>你少往后想了一步：</strong>你猜的 ${guess} 高于胜点 ${target}。${r.desc} 试着再乘一次 2/3，往人群前面多看一步。`;\n  }\n  verdict.innerHTML = msg;\n}\n\ndocument.getElementById('rooms').addEventListener('click', e => {\n  const b = e.target.closest('button[data-room]');\n  if (!b) return;\n  roomKey = b.dataset.room;\n  document.querySelectorAll('#rooms button').forEach(x => x.classList.toggle('on', x === b));\n  render();\n});\nslider.addEventListener('input', () => { guess = Number(slider.value); render(); });\ndocument.querySelectorAll('.presets button').forEach(b => {\n  b.addEventListener('click', () => { guess = Number(b.dataset.set); render(); });\n});\nrender();\n"
+    },
+    {
+      "id": "beauty-levels-svg",
+      "title": "理论无限坍缩 vs 真实人类 k 层停步",
+      "kind": "svg",
+      "badge": "概念图谱",
+      "anchorPara": "P2",
+      "summary": "左列展示经典博弈论的“重复剔除劣势策略”如何把数字一路压到 0；右列对照 Nagel (1995) 与 Camerer (2004) 发现的真实人类停步层次。",
+      "svg": "<svg viewBox=\"0 0 540 330\" xmlns=\"http://www.w3.org/2000/svg\" font-family=\"-apple-system,BlinkMacSystemFont,'PingFang SC',sans-serif\">\n  <defs>\n    <marker id=\"arr-p\" viewBox=\"0 0 10 10\" refX=\"8\" refY=\"5\" markerWidth=\"6\" markerHeight=\"6\" orient=\"auto-start-reverse\">\n      <path d=\"M 0 1 L 10 5 L 0 9 z\" fill=\"var(--primary)\"/>\n    </marker>\n    <marker id=\"arr-m\" viewBox=\"0 0 10 10\" refX=\"8\" refY=\"5\" markerWidth=\"6\" markerHeight=\"6\" orient=\"auto-start-reverse\">\n      <path d=\"M 0 1 L 10 5 L 0 9 z\" fill=\"var(--muted-foreground)\"/>\n    </marker>\n  </defs>\n\n  <!-- Column headers -->\n  <rect x=\"14\" y=\"12\" width=\"244\" height=\"32\" rx=\"8\" fill=\"var(--secondary)\" stroke=\"var(--border)\"/>\n  <text x=\"136\" y=\"33\" text-anchor=\"middle\" font-size=\"13\" font-weight=\"700\" fill=\"var(--foreground)\">纯理性推演（重复剔除）</text>\n\n  <rect x=\"282\" y=\"12\" width=\"244\" height=\"32\" rx=\"8\" fill=\"var(--primary)\" fill-opacity=\"0.14\" stroke=\"var(--primary)\" stroke-opacity=\"0.4\"/>\n  <text x=\"404\" y=\"33\" text-anchor=\"middle\" font-size=\"13\" font-weight=\"700\" fill=\"var(--primary)\">真实人类（Level-k / CH）</text>\n\n  <!-- Left cascade -->\n  <rect x=\"28\" y=\"58\" width=\"216\" height=\"36\" rx=\"8\" fill=\"var(--card)\" stroke=\"var(--border)\"/>\n  <text x=\"136\" y=\"74\" text-anchor=\"middle\" font-size=\"12\" font-weight=\"600\" fill=\"var(--foreground)\">区间 0 – 100</text>\n  <text x=\"136\" y=\"88\" text-anchor=\"middle\" font-size=\"10.5\" fill=\"var(--muted-foreground)\">最大均值 100 → 2/3 上限 66.7</text>\n\n  <line x1=\"136\" y1=\"94\" x2=\"136\" y2=\"110\" stroke=\"var(--muted-foreground)\" stroke-width=\"1.5\" marker-end=\"url(#arr-m)\"/>\n\n  <rect x=\"44\" y=\"112\" width=\"184\" height=\"36\" rx=\"8\" fill=\"var(--card)\" stroke=\"var(--border)\"/>\n  <text x=\"136\" y=\"128\" text-anchor=\"middle\" font-size=\"12\" font-weight=\"600\" fill=\"var(--foreground)\">剔除 &gt; 66.7</text>\n  <text x=\"136\" y=\"142\" text-anchor=\"middle\" font-size=\"10.5\" fill=\"var(--muted-foreground)\">新上限 66.7 × 2/3 = 44.4</text>\n\n  <line x1=\"136\" y1=\"148\" x2=\"136\" y2=\"164\" stroke=\"var(--muted-foreground)\" stroke-width=\"1.5\" marker-end=\"url(#arr-m)\"/>\n\n  <rect x=\"64\" y=\"166\" width=\"144\" height=\"36\" rx=\"8\" fill=\"var(--card)\" stroke=\"var(--border)\"/>\n  <text x=\"136\" y=\"182\" text-anchor=\"middle\" font-size=\"12\" font-weight=\"600\" fill=\"var(--foreground)\">继续剔除 &gt; 44.4</text>\n  <text x=\"136\" y=\"196\" text-anchor=\"middle\" font-size=\"10.5\" fill=\"var(--muted-foreground)\">29.6 → 19.7 → 13.1 → …</text>\n\n  <line x1=\"136\" y1=\"202\" x2=\"136\" y2=\"218\" stroke=\"var(--muted-foreground)\" stroke-width=\"1.5\" marker-end=\"url(#arr-m)\"/>\n\n  <rect x=\"82\" y=\"220\" width=\"108\" height=\"38\" rx=\"19\" fill=\"var(--secondary)\" stroke=\"var(--muted-foreground)\" stroke-dasharray=\"4 3\"/>\n  <text x=\"136\" y=\"237\" text-anchor=\"middle\" font-size=\"12.5\" font-weight=\"700\" fill=\"var(--foreground)\">纳什均衡 = 0</text>\n  <text x=\"136\" y=\"251\" text-anchor=\"middle\" font-size=\"10\" fill=\"var(--muted-foreground)\">需假设“人人无限理性”</text>\n\n  <!-- Right Level-k -->\n  <rect x=\"292\" y=\"58\" width=\"224\" height=\"38\" rx=\"8\" fill=\"var(--card)\" stroke=\"var(--border)\"/>\n  <text x=\"304\" y=\"75\" font-size=\"12\" font-weight=\"700\" fill=\"var(--muted-foreground)\">Level-0</text>\n  <text x=\"364\" y=\"75\" font-size=\"12\" fill=\"var(--foreground)\">直觉锚定中间值 ≈ 50</text>\n  <text x=\"304\" y=\"90\" font-size=\"10.5\" fill=\"var(--muted-foreground)\">不做策略推理，随机或凭直觉选</text>\n\n  <line x1=\"404\" y1=\"96\" x2=\"404\" y2=\"110\" stroke=\"var(--primary)\" stroke-width=\"1.5\" marker-end=\"url(#arr-p)\"/>\n\n  <rect x=\"292\" y=\"112\" width=\"224\" height=\"38\" rx=\"8\" fill=\"var(--primary)\" fill-opacity=\"0.09\" stroke=\"var(--primary)\" stroke-opacity=\"0.45\"/>\n  <text x=\"304\" y=\"129\" font-size=\"12\" font-weight=\"700\" fill=\"var(--primary)\">Level-1</text>\n  <text x=\"364\" y=\"129\" font-size=\"12\" font-weight=\"600\" fill=\"var(--foreground)\">50 × 2/3 ≈ 33（高频峰）</text>\n  <text x=\"304\" y=\"144\" font-size=\"10.5\" fill=\"var(--muted-foreground)\">假设别人都是 Level-0，往后想 1 步</text>\n\n  <line x1=\"404\" y1=\"150\" x2=\"404\" y2=\"164\" stroke=\"var(--primary)\" stroke-width=\"1.5\" marker-end=\"url(#arr-p)\"/>\n\n  <rect x=\"292\" y=\"166\" width=\"224\" height=\"38\" rx=\"8\" fill=\"var(--primary)\" fill-opacity=\"0.16\" stroke=\"var(--primary)\"/>\n  <text x=\"304\" y=\"183\" font-size=\"12\" font-weight=\"700\" fill=\"var(--primary)\">Level-2</text>\n  <text x=\"364\" y=\"183\" font-size=\"12\" font-weight=\"600\" fill=\"var(--foreground)\">33 × 2/3 ≈ 22（高频峰）</text>\n  <text x=\"304\" y=\"198\" font-size=\"10.5\" fill=\"var(--muted-foreground)\">假设别人多是 L1，往后想 2 步</text>\n\n  <line x1=\"404\" y1=\"204\" x2=\"404\" y2=\"218\" stroke=\"var(--primary)\" stroke-width=\"1.5\" marker-end=\"url(#arr-p)\"/>\n\n  <rect x=\"292\" y=\"220\" width=\"224\" height=\"38\" rx=\"8\" fill=\"var(--card)\" stroke=\"var(--success)\" stroke-width=\"1.5\"/>\n  <text x=\"404\" y=\"237\" text-anchor=\"middle\" font-size=\"12\" font-weight=\"700\" fill=\"var(--success)\">认知层级（CH）平均 ≈ 1.5 步</text>\n  <text x=\"404\" y=\"251\" text-anchor=\"middle\" font-size=\"10.5\" fill=\"var(--muted-foreground)\">首轮最优不是 0，而是比当前人群多想 1 步</text>\n\n  <!-- Bottom summary banner -->\n  <rect x=\"14\" y=\"274\" width=\"512\" height=\"44\" rx=\"10\" fill=\"var(--secondary)\" stroke=\"var(--border)\"/>\n  <text x=\"270\" y=\"293\" text-anchor=\"middle\" font-size=\"12\" font-weight=\"700\" fill=\"var(--foreground)\">核心策略启示：高明 ≠ 想无限步，而是准确估计对手停在第几步</text>\n  <text x=\"270\" y=\"309\" text-anchor=\"middle\" font-size=\"10.8\" fill=\"var(--muted-foreground)\">反复多轮给出反馈后，人群均值才会逐轮下降，逐步向纳什均衡 0 收拢</text>\n</svg>"
+    }
+  ]
+}

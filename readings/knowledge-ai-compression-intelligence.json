@@ -1,0 +1,1028 @@
+{
+  "id": "knowledge-ai-compression-intelligence",
+  "title": "Is Compression a Form of Intelligence?",
+  "level": "人工智能 · 专题阅读",
+  "subtitle": "压缩即智能？ · 从预测下一个词到识别可迁移的规律",
+  "knowledgeCourse": "ai",
+  "exam": {
+    "type": "other"
+  },
+  "source": {
+    "kind": "original",
+    "materialLabel": "原创阅读 · 附英文研究资料",
+    "library": [
+      {
+        "label": "Delétang 等 · Language Modeling Is Compression",
+        "url": "https://arxiv.org/html/2309.10668"
+      }
+    ]
+  },
+  "paragraphs": [
+    {
+      "label": "P1",
+      "sentences": [
+        {
+          "sid": "p1s1",
+          "html": "Imagine receiving a message made up of a thousand letters that alternate between A and B."
+        },
+        {
+          "sid": "p1s2",
+          "html": "If you and the sender share a rule for describing repetition, the sender can transmit a much shorter instruction: repeat AB five hundred times."
+        },
+        {
+          "sid": "p1s3",
+          "html": "You can recover every letter in its original position, which is what makes this an example of lossless compression."
+        },
+        {
+          "sid": "p1s4",
+          "html": "A sequence of the same length whose letters were chosen by independent coin flips would usually offer far fewer opportunities for such savings."
+        }
+      ]
+    },
+    {
+      "label": "P2",
+      "sentences": [
+        {
+          "sid": "p2s1",
+          "html": "The little rule in this example is useful because it tells you what to expect next."
+        },
+        {
+          "sid": "p2s2",
+          "html": "Once you know that the letters alternate, you can infer the next one from the previous one."
+        },
+        {
+          "sid": "p2s3",
+          "html": "If the message mostly alternates but contains a few exceptions, the sender can describe the usual pattern and record exactly where it breaks."
+        },
+        {
+          "sid": "p2s4",
+          "html": "This strategy works as long as the rule and the record of exceptions together take less space than the original message."
+        }
+      ]
+    },
+    {
+      "label": "P3",
+      "sentences": [
+        {
+          "sid": "p3s1",
+          "html": "A language model can play a similar role by assigning probabilities to the next token, which may be a word or part of one."
+        },
+        {
+          "sid": "p3s2",
+          "html": "Suppose one model gives the token that actually appears a probability of one half, and another gives it a probability of one eighth."
+        },
+        {
+          "sid": "p3s3",
+          "html": "The ideal coding cost for that token is one bit under the first prediction and three bits under the second."
+        },
+        {
+          "sid": "p3s4",
+          "html": "A method called arithmetic coding uses these probabilities to produce a bit stream for the whole message, so the comparison is about coding cost rather than the length of a separate code assigned to each token."
+        }
+      ]
+    },
+    {
+      "label": "P4",
+      "sentences": [
+        {
+          "sid": "p4s1",
+          "html": "The receiver uses the same model and the text already recovered to calculate the same probabilities at each step."
+        },
+        {
+          "sid": "p4s2",
+          "html": "Even though the model may strongly expect one ending, the encoded bits tell the receiver which ending the sender actually wrote."
+        },
+        {
+          "sid": "p4s3",
+          "html": "An unlikely ending generally costs more to encode, and the receiver can still recover it exactly if the model gives it a positive probability."
+        }
+      ]
+    },
+    {
+      "label": "P5",
+      "sentences": [
+        {
+          "sid": "p5s1",
+          "html": "This connection helps explain why some researchers use compression to think about intelligence."
+        },
+        {
+          "sid": "p5s2",
+          "html": "A model that predicts unfamiliar text well may have learned patterns that apply beyond the examples it was trained on."
+        },
+        {
+          "sid": "p5s3",
+          "html": "For example, after reading that a glass fell onto a tile floor, the model may expect a verb like shattered because similar descriptions often connect the fall with the resulting damage."
+        },
+        {
+          "sid": "p5s4",
+          "html": "Stronger evidence would come from seeing whether the model adapts when the circumstances change, for instance when the next glass falls onto a thick carpet."
+        }
+      ]
+    },
+    {
+      "label": "P6",
+      "sentences": [
+        {
+          "sid": "p6s1",
+          "html": "Now imagine a program with a particular book built into it, so that a tiny code is enough to recover the entire book."
+        },
+        {
+          "sid": "p6s2",
+          "html": "If the receiver needs a copy of the program, its size counts toward the total, and the short code tells us little about how the same program would handle a different book."
+        },
+        {
+          "sid": "p6s3",
+          "html": "The most revealing test is how much a system can save on unseen examples under the same rules, especially when the test changes a detail that matters."
+        },
+        {
+          "sid": "p6s4",
+          "html": "Repeated success on those tests can show that a model has found useful structure, while questions about its reasoning or factual accuracy still need evidence of their own."
+        }
+      ]
+    }
+  ],
+  "sentenceAnalysis": {
+    "p1s1": {
+      "translation": "想象一下，你收到一条由一千个字母组成的消息，其中 A 和 B 交替出现。",
+      "readingSteps": [
+        {
+          "en": "Imagine receiving a message",
+          "zh": "想象收到一条消息"
+        },
+        {
+          "en": "made up of a thousand letters",
+          "zh": "由一千个字母组成"
+        },
+        {
+          "en": "that alternate between A and B",
+          "zh": "这些字母在 A 和 B 之间交替"
+        }
+      ],
+      "grammar": [
+        {
+          "label": "动词搭配",
+          "focus": "Imagine receiving",
+          "body": "imagine 后接动名词 receiving，表示想象做某事。"
+        },
+        {
+          "label": "过去分词作定语",
+          "focus": "made up of",
+          "body": "相当于 which is made up of，修饰 a message。be made up of 表示「由……组成」。"
+        },
+        {
+          "label": "定语从句",
+          "focus": "that alternate between A and B",
+          "body": "that 指代 letters，alternate between A and B 表示在 A 和 B 之间交替。"
+        }
+      ]
+    },
+    "p1s2": {
+      "translation": "如果你和发信人都知道如何表示重复，发信人就能发送一条短得多的指令：把 AB 重复五百遍。",
+      "readingSteps": [
+        {
+          "en": "If you and the sender share a rule",
+          "zh": "如果你和发信人共用一条规则"
+        },
+        {
+          "en": "for describing repetition",
+          "zh": "用来表示重复"
+        },
+        {
+          "en": "the sender can transmit a much shorter instruction",
+          "zh": "发信人可以传输一条短得多的指令"
+        },
+        {
+          "en": "repeat AB five hundred times",
+          "zh": "重复 AB 五百遍"
+        }
+      ],
+      "grammar": [
+        {
+          "label": "条件句",
+          "focus": "If you and the sender share a rule",
+          "body": "if 从句给出能用短指令传输消息的前提。share 表示双方都知道并使用同一规则。"
+        },
+        {
+          "label": "比较级",
+          "focus": "much shorter",
+          "body": "much 修饰比较级 shorter，强调缩短的幅度。"
+        },
+        {
+          "label": "祈使句",
+          "focus": "repeat AB five hundred times",
+          "body": "repeat 用原形，省略发出命令时常省略的主语 you。times 在这里数重复的次数。"
+        }
+      ]
+    },
+    "p1s3": {
+      "translation": "你可以把每个字母还原到原来的位置，这正是它属于无损压缩的原因。",
+      "readingSteps": [
+        {
+          "en": "You can recover every letter",
+          "zh": "你可以还原每个字母"
+        },
+        {
+          "en": "in its original position",
+          "zh": "让它回到原位"
+        },
+        {
+          "en": "which is what makes this an example of lossless compression",
+          "zh": "这正是它属于无损压缩实例的原因"
+        }
+      ],
+      "grammar": [
+        {
+          "label": "指代前面整句",
+          "focus": "which is what makes this an example of lossless compression",
+          "body": "which 指代每个字母都能原样还原这件事。what makes… 作表语，表示「让它成为……的那个因素」。"
+        },
+        {
+          "label": "术语",
+          "focus": "lossless compression",
+          "body": "lossless 指还原后没有信息损失。无损压缩要求完整重建原数据。"
+        }
+      ]
+    },
+    "p1s4": {
+      "translation": "如果用彼此独立的抛硬币结果来选字母，得到的等长序列通常很难省下这么多空间。",
+      "readingSteps": [
+        {
+          "en": "A sequence of the same length",
+          "zh": "一个长度相同的序列"
+        },
+        {
+          "en": "whose letters were chosen by independent coin flips",
+          "zh": "其中的字母由彼此独立的抛硬币结果决定"
+        },
+        {
+          "en": "would usually offer far fewer opportunities",
+          "zh": "通常能提供的机会要少得多"
+        },
+        {
+          "en": "for such savings",
+          "zh": "用来这样省空间"
+        }
+      ],
+      "grammar": [
+        {
+          "label": "所属关系",
+          "focus": "whose letters were chosen by independent coin flips",
+          "body": "whose letters 等于 the sequence's letters，说明被选出的是这个序列里的字母。"
+        },
+        {
+          "label": "程度与范围",
+          "focus": "would usually offer far fewer opportunities",
+          "body": "usually 把结论限制为通常，far 修饰 fewer，表示机会少得多。随机结果也可能碰巧高度重复。"
+        }
+      ]
+    },
+    "p2s1": {
+      "translation": "这个例子里的小规则之所以有用，是因为它告诉你接下来会出现什么。",
+      "readingSteps": [
+        {
+          "en": "The little rule in this example is useful",
+          "zh": "这个例子里的小规则有用"
+        },
+        {
+          "en": "because it tells you what to expect next",
+          "zh": "因为它告诉你接下来会出现什么"
+        }
+      ],
+      "grammar": [
+        {
+          "label": "疑问词加不定式",
+          "focus": "what to expect next",
+          "body": "作 tells you 的第二个宾语，相当于 what you should expect to see next，这里指下一个字母。"
+        }
+      ]
+    },
+    "p2s2": {
+      "translation": "一旦知道字母交替出现，你就能从前一个字母推断出下一个。",
+      "readingSteps": [
+        {
+          "en": "Once you know that the letters alternate",
+          "zh": "一旦你知道字母是交替出现的"
+        },
+        {
+          "en": "you can infer the next one",
+          "zh": "你就能推断出下一个字母"
+        },
+        {
+          "en": "from the previous one",
+          "zh": "通过前一个字母"
+        }
+      ],
+      "grammar": [
+        {
+          "label": "从句连接",
+          "focus": "Once you know",
+          "body": "once 在这里是连词，表示「一旦……」。know 后的 that 从句说明知道的内容。"
+        },
+        {
+          "label": "指代与搭配",
+          "focus": "infer the next one from the previous one",
+          "body": "两个 one 都代替 letter。infer A from B 是「根据 B 推断 A」。"
+        }
+      ]
+    },
+    "p2s3": {
+      "translation": "如果消息里的字母大多是交替的，但有少数例外，发信人就可以描述一般规律，并精确记录它在哪些位置失效。",
+      "readingSteps": [
+        {
+          "en": "If the message mostly alternates",
+          "zh": "如果消息里的字母大多交替出现"
+        },
+        {
+          "en": "but contains a few exceptions",
+          "zh": "但也有几个例外"
+        },
+        {
+          "en": "the sender can describe the usual pattern",
+          "zh": "发信人就可以描述一般规律"
+        },
+        {
+          "en": "and record exactly where it breaks",
+          "zh": "并准确记录规律在哪些位置被打破"
+        }
+      ],
+      "grammar": [
+        {
+          "label": "并列谓语",
+          "focus": "describe the usual pattern and record",
+          "body": "describe 和 record 共用 can，两个动作分别处理常见规律和个别例外。"
+        },
+        {
+          "label": "指代",
+          "focus": "exactly where it breaks",
+          "body": "where 从句作 record 的宾语。it 指 the usual pattern，breaks 表示规律在某处失效。"
+        }
+      ]
+    },
+    "p2s4": {
+      "translation": "只要规则和例外记录加起来比原消息占的空间少，这个办法就能奏效。",
+      "readingSteps": [
+        {
+          "en": "This strategy works",
+          "zh": "这个办法能奏效"
+        },
+        {
+          "en": "as long as the rule and the record of exceptions together take less space",
+          "zh": "只要规则和例外记录加起来占的空间更少"
+        },
+        {
+          "en": "than the original message",
+          "zh": "比原消息更少"
+        }
+      ],
+      "grammar": [
+        {
+          "label": "条件连词",
+          "focus": "as long as",
+          "body": "表示「只要」，后面是整个条件句。衡量压缩效果要把规则和例外记录一起算。"
+        },
+        {
+          "label": "比较省略",
+          "focus": "than the original message",
+          "body": "可理解为 than the original message takes，比较两种写法占用的空间。"
+        }
+      ]
+    },
+    "p3s1": {
+      "translation": "语言模型也能发挥类似的作用，它会给下一个词元的各种可能取值分配概率，而词元可能是一个词，也可能是词的一部分。",
+      "readingSteps": [
+        {
+          "en": "A language model can play a similar role",
+          "zh": "语言模型能发挥类似作用"
+        },
+        {
+          "en": "by assigning probabilities to the next token",
+          "zh": "通过为下一个词元分配概率"
+        },
+        {
+          "en": "which may be a word or part of one",
+          "zh": "词元可能是一个词或词的一部分"
+        }
+      ],
+      "grammar": [
+        {
+          "label": "方式与搭配",
+          "focus": "by assigning probabilities to the next token",
+          "body": "by doing 表示手段。assign A to B 是「把 A 分配给 B」，这里是给每个可能的后续词元分配概率。"
+        },
+        {
+          "label": "词义与指代",
+          "focus": "a word or part of one",
+          "body": "one 代替 a word。token 是模型处理的文本单位，实际还可能是标点等符号。"
+        }
+      ]
+    },
+    "p3s2": {
+      "translation": "假设一个模型给实际出现的那个词元二分之一的概率，另一个模型给同一个词元八分之一的概率。",
+      "readingSteps": [
+        {
+          "en": "Suppose one model gives the token that actually appears",
+          "zh": "假设一个模型给实际出现的那个词元"
+        },
+        {
+          "en": "a probability of one half",
+          "zh": "二分之一的概率"
+        },
+        {
+          "en": "and another gives it a probability of one eighth",
+          "zh": "另一个模型给它八分之一的概率"
+        }
+      ],
+      "grammar": [
+        {
+          "label": "双宾语",
+          "focus": "gives the token that actually appears a probability of one half",
+          "body": "give A B 表示「给 A 分配 B」。A 是 the token that actually appears，B 是 a probability of one half。"
+        },
+        {
+          "label": "两处指代",
+          "focus": "another gives it",
+          "body": "another 指另一个模型。it 指同一个实际出现的词元，比较的只有两个模型给它的概率。"
+        }
+      ]
+    },
+    "p3s3": {
+      "translation": "根据第一个预测，编码这个词元的理想成本是一比特；根据第二个预测，则是三比特。",
+      "readingSteps": [
+        {
+          "en": "The ideal coding cost for that token",
+          "zh": "编码这个词元的理想成本"
+        },
+        {
+          "en": "is one bit under the first prediction",
+          "zh": "根据第一个预测是一比特"
+        },
+        {
+          "en": "and three bits under the second",
+          "zh": "根据第二个预测是三比特"
+        }
+      ],
+      "grammar": [
+        {
+          "label": "条件",
+          "focus": "under the first prediction",
+          "body": "under 此处表示「在……条件下」。概率每减半一次，理想编码成本就多 1 比特。"
+        },
+        {
+          "label": "省略",
+          "focus": "under the second",
+          "body": "the second 后省略 prediction。first 和 second 分别对应上一句的二分之一与八分之一。"
+        }
+      ]
+    },
+    "p3s4": {
+      "translation": "一种叫算术编码的方法会利用这些概率，为整条消息生成一串比特，因此这里比较的是编码成本，不能按每个词元各自分到的独立码长来理解。",
+      "readingSteps": [
+        {
+          "en": "A method called arithmetic coding",
+          "zh": "一种叫算术编码的方法"
+        },
+        {
+          "en": "uses these probabilities to produce a bit stream for the whole message",
+          "zh": "利用这些概率为整条消息生成一串比特"
+        },
+        {
+          "en": "so the comparison is about coding cost",
+          "zh": "所以比较的是编码成本"
+        },
+        {
+          "en": "rather than the length of a separate code assigned to each token",
+          "zh": "而非每个词元单独分配到的码长"
+        }
+      ],
+      "grammar": [
+        {
+          "label": "分词修饰",
+          "focus": "called arithmetic coding",
+          "body": "called 短语相当于 which is called arithmetic coding，修饰 method。"
+        },
+        {
+          "label": "目的不定式",
+          "focus": "to produce a bit stream",
+          "body": "to produce 说明使用概率的目的。bit stream 是一串可存储或传输的 0 和 1。"
+        },
+        {
+          "label": "理解范围",
+          "focus": "the whole message",
+          "body": "算术编码处理的是一整段序列。前面的 1 和 3 比特是某个词元对理想总成本的贡献。"
+        }
+      ]
+    },
+    "p4s1": {
+      "translation": "接收方在每一步都使用同一个模型和已经还原的文本，算出同样的概率。",
+      "readingSteps": [
+        {
+          "en": "The receiver uses the same model",
+          "zh": "接收方使用同一个模型"
+        },
+        {
+          "en": "and the text already recovered",
+          "zh": "以及已经还原的文本"
+        },
+        {
+          "en": "to calculate the same probabilities at each step",
+          "zh": "在每一步算出同样的概率"
+        }
+      ],
+      "grammar": [
+        {
+          "label": "后置定语",
+          "focus": "the text already recovered",
+          "body": "already recovered 修饰 text，表示此前已还原的文本。它提供当前步骤所需的上下文。"
+        },
+        {
+          "label": "目的",
+          "focus": "to calculate the same probabilities",
+          "body": "to calculate 表明使用模型和上下文的目的。双方在同一步使用同一套概率。"
+        }
+      ]
+    },
+    "p4s2": {
+      "translation": "即使模型强烈预期某种结尾，编码后的比特也会告诉接收方发信人实际写了哪个结尾。",
+      "readingSteps": [
+        {
+          "en": "Even though the model may strongly expect one ending",
+          "zh": "即使模型强烈预期某个结尾"
+        },
+        {
+          "en": "the encoded bits tell the receiver",
+          "zh": "编码后的比特也会告诉接收方"
+        },
+        {
+          "en": "which ending the sender actually wrote",
+          "zh": "发信人实际写了哪个结尾"
+        }
+      ],
+      "grammar": [
+        {
+          "label": "让步从句",
+          "focus": "Even though the model may strongly expect one ending",
+          "body": "Even though 后接包含主语和谓语的完整从句，表示「即使」。"
+        },
+        {
+          "label": "宾语从句",
+          "focus": "which ending the sender actually wrote",
+          "body": "嵌入式疑问句作 tell 的内容。actually 把注意力放到真实写出的结尾。"
+        }
+      ]
+    },
+    "p4s3": {
+      "translation": "不太可能的结尾通常需要更多比特来编码，只要模型给它的概率大于零，接收方依然能将它准确还原。",
+      "readingSteps": [
+        {
+          "en": "An unlikely ending generally costs more to encode",
+          "zh": "不太可能的结尾通常需要更多编码成本"
+        },
+        {
+          "en": "and the receiver can still recover it exactly",
+          "zh": "接收方仍可以把它精确还原"
+        },
+        {
+          "en": "if the model gives it a positive probability",
+          "zh": "只要模型给它的概率大于零"
+        }
+      ],
+      "grammar": [
+        {
+          "label": "比较结构",
+          "focus": "costs more to encode",
+          "body": "cost more to do 表示做某事的成本更高，这里指编码所占的比特数。"
+        },
+        {
+          "label": "指代与术语",
+          "focus": "gives it a positive probability",
+          "body": "it 指这个不太可能的结尾。positive 在数学里是大于零。"
+        }
+      ]
+    },
+    "p5s1": {
+      "translation": "这层联系有助于解释，为什么有些研究者借助压缩来思考智能。",
+      "readingSteps": [
+        {
+          "en": "This connection helps explain",
+          "zh": "这层联系有助于解释"
+        },
+        {
+          "en": "why some researchers use compression",
+          "zh": "为什么有些研究者借助压缩"
+        },
+        {
+          "en": "to think about intelligence",
+          "zh": "来思考智能"
+        }
+      ],
+      "grammar": [
+        {
+          "label": "宾语从句",
+          "focus": "why some researchers use compression",
+          "body": "why 引导 explain 的内容，内部保持陈述语序。some 将表述限定在一部分研究者。"
+        }
+      ]
+    },
+    "p5s2": {
+      "translation": "一个能准确预测陌生文本的模型，可能学到了训练样例之外也适用的规律。",
+      "readingSteps": [
+        {
+          "en": "A model that predicts unfamiliar text well",
+          "zh": "一个能准确预测陌生文本的模型"
+        },
+        {
+          "en": "may have learned patterns",
+          "zh": "可能已经学到了规律"
+        },
+        {
+          "en": "that apply beyond the examples it was trained on",
+          "zh": "这些规律在训练样例以外也适用"
+        }
+      ],
+      "grammar": [
+        {
+          "label": "对已发生情况的推测",
+          "focus": "may have learned",
+          "body": "may have done 表示对过去情况的推测，此处是从表现推断训练时可能学到了什么。"
+        },
+        {
+          "label": "套叠定语从句",
+          "focus": "that apply beyond the examples it was trained on",
+          "body": "that apply… 修饰 patterns。it was trained on 修饰 examples，介词 on 的宾语是被修饰的 examples。"
+        }
+      ]
+    },
+    "p5s3": {
+      "translation": "例如，读到玻璃杯掉到瓷砖地面上后，模型可能预期接下来会出现 shattered（碎裂）之类的动词，因为相似的描述常把坠落和由此造成的破损联系起来。",
+      "readingSteps": [
+        {
+          "en": "after reading that a glass fell onto a tile floor",
+          "zh": "读到玻璃杯掉在瓷砖地面上后"
+        },
+        {
+          "en": "the model may expect a verb like shattered",
+          "zh": "模型可能预期有 shattered（碎裂）这样的动词"
+        },
+        {
+          "en": "because similar descriptions often connect the fall with the resulting damage",
+          "zh": "因为相似描述常把坠落与由此造成的破损联系起来"
+        }
+      ],
+      "grammar": [
+        {
+          "label": "介词与动作",
+          "focus": "fell onto a tile floor",
+          "body": "onto 表示落到某个表面，包含由上方到与表面接触的动作。"
+        },
+        {
+          "label": "语境词义",
+          "focus": "a verb like shattered",
+          "body": "shatter 表示碎裂成许多块。like 此处表示「比如、像」。"
+        },
+        {
+          "label": "搭配",
+          "focus": "connect the fall with the resulting damage",
+          "body": "connect A with B 是「把 A 与 B 联系起来」。resulting 表示「由前面说的坠落造成的」。"
+        }
+      ]
+    },
+    "p5s4": {
+      "translation": "如果观察模型能否随情境改变而调整，就能得到更强的证据，例如换成另一个玻璃杯掉在厚地毯上。",
+      "readingSteps": [
+        {
+          "en": "Stronger evidence would come from seeing",
+          "zh": "更强的证据来自观察"
+        },
+        {
+          "en": "whether the model adapts when the circumstances change",
+          "zh": "模型能否在情况发生变化时作出调整"
+        },
+        {
+          "en": "for instance when the next glass falls onto a thick carpet",
+          "zh": "例如换成下一个杯子掉在厚地毯上"
+        }
+      ],
+      "grammar": [
+        {
+          "label": "证据来源",
+          "focus": "come from seeing",
+          "body": "come from 表示证据从何而来。from 是介词，后接动名词 seeing。"
+        },
+        {
+          "label": "判断有无",
+          "focus": "whether the model adapts",
+          "body": "whether 从句是 seeing 的宾语，表示要观察模型是否调整预测。"
+        }
+      ]
+    },
+    "p6s1": {
+      "translation": "现在想象一个内置了某一本书的程序，只用一小段编码就能还原整本书。",
+      "readingSteps": [
+        {
+          "en": "Now imagine a program",
+          "zh": "现在想象一个程序"
+        },
+        {
+          "en": "with a particular book built into it",
+          "zh": "程序内置了某一本书"
+        },
+        {
+          "en": "so that a tiny code is enough to recover the entire book",
+          "zh": "所以用一小段编码就足以还原整本书"
+        }
+      ],
+      "grammar": [
+        {
+          "label": "with 复合结构",
+          "focus": "with a particular book built into it",
+          "body": "a particular book 是 with 的宾语，built into it 说明这本书被放进了程序里。"
+        },
+        {
+          "label": "足以做某事",
+          "focus": "is enough to recover the entire book",
+          "body": "enough to do 表示足够做到某事。此处 recover 是「还原」。"
+        }
+      ]
+    },
+    "p6s2": {
+      "translation": "如果接收方还需要获得这个程序的副本，程序的体积就得计入总成本，而短短的编码很难说明同一个程序能怎样处理另一本书。",
+      "readingSteps": [
+        {
+          "en": "If the receiver needs a copy of the program",
+          "zh": "如果接收方需要一份程序副本"
+        },
+        {
+          "en": "its size counts toward the total",
+          "zh": "程序的体积要计入总量"
+        },
+        {
+          "en": "and the short code tells us little",
+          "zh": "而这段短编码能告诉我们的很少"
+        },
+        {
+          "en": "about how the same program would handle a different book",
+          "zh": "关于同一程序将怎样处理另一本书"
+        }
+      ],
+      "grammar": [
+        {
+          "label": "搭配",
+          "focus": "counts toward the total",
+          "body": "count toward 表示「计入」。its 指 the program，不是接收方。"
+        },
+        {
+          "label": "否定含义",
+          "focus": "tells us little",
+          "body": "little 在这里表示「几乎没提供多少信息」。about 后的 how 从句给出所缺信息的内容。"
+        }
+      ]
+    },
+    "p6s3": {
+      "translation": "最有说明力的检验，要看在同样的规则下，系统能在从未见过的样例上节省多少空间，尤其是测试改动了一个关键信息时。",
+      "readingSteps": [
+        {
+          "en": "The most revealing test is",
+          "zh": "最有说明力的检验是"
+        },
+        {
+          "en": "how much a system can save on unseen examples",
+          "zh": "系统对未见过的样例能节省多少空间"
+        },
+        {
+          "en": "under the same rules",
+          "zh": "在同样的规则下"
+        },
+        {
+          "en": "especially when the test changes a detail that matters",
+          "zh": "尤其是测试改变了关键细节时"
+        }
+      ],
+      "grammar": [
+        {
+          "label": "表语从句",
+          "focus": "how much a system can save on unseen examples",
+          "body": "how much 引导表语从句，询问节省的量。on 表示在哪一类数据上测量。"
+        },
+        {
+          "label": "抽象词义",
+          "focus": "a detail that matters",
+          "body": "matter 作动词是「要紧、影响结果」。比如在落杯事件里，把硬地面改成厚地毯。"
+        }
+      ]
+    },
+    "p6s4": {
+      "translation": "持续通过这些测试，可以表明模型找到了有用的规律。要判断推理能力或事实准确性，还需要各自的证据。",
+      "readingSteps": [
+        {
+          "en": "Repeated success on those tests can show",
+          "zh": "持续通过那些测试可以表明"
+        },
+        {
+          "en": "that a model has found useful structure",
+          "zh": "模型已找到有用的规律"
+        },
+        {
+          "en": "while questions about its reasoning or factual accuracy",
+          "zh": "而有关模型推理或事实准确性的问题"
+        },
+        {
+          "en": "still need evidence of their own",
+          "zh": "仍需要各自的证据"
+        }
+      ],
+      "grammar": [
+        {
+          "label": "含义强弱",
+          "focus": "can show",
+          "body": "can 表示有可能提供证据。useful structure 指有助于在新数据上预测的规律。"
+        },
+        {
+          "label": "并列对照",
+          "focus": "while questions about its reasoning or factual accuracy",
+          "body": "while 此处连接两个相关判断。questions 是后半句主语，谓语是 need。"
+        },
+        {
+          "label": "指代",
+          "focus": "of their own",
+          "body": "their 指前面的 questions，即要找能直接回答这些问题的证据。"
+        }
+      ]
+    }
+  },
+  "questions": [
+    {
+      "number": 1,
+      "type": "choice",
+      "prompt": "Which statement best captures the author's main argument?",
+      "promptZh": "哪项最能概括作者的主要论点？",
+      "options": [
+        "A. Lossless compression is mainly useful when messages contain exact repetitions.",
+        "B. Success in compressing familiar text is enough to establish a model's factual accuracy.",
+        "C. Compression can provide evidence that a model has learned useful patterns, within the limits of what is tested.",
+        "D. The best language model is the one that needs the fewest bits to store its own parameters."
+      ],
+      "optionsZh": [
+        "无损压缩主要在消息有完全一致的重复时才有用。",
+        "能成功压缩熟悉的文本，就足以证明模型能准确地陈述事实。",
+        "在测试范围内，压缩可以为模型学到了有用规律提供证据。",
+        "最好的语言模型是存储自身参数所需比特数最少的模型。"
+      ],
+      "answerIndex": 2,
+      "evidenceSid": "p6s4",
+      "cat": "阅读主旨",
+      "pill": "主旨",
+      "hints": [
+        {
+          "title": "定位",
+          "body": "对照 P5 的观点与 P6 末句的结论。"
+        },
+        {
+          "title": "细看",
+          "body": "留意 can 的强度和测试范围。"
+        }
+      ],
+      "explain": "P5 说明对陌生数据的压缩表现能提供规律学习的证据。P6 最后一句保留了推理和事实准确性要单独检验的范围。A 把开头的例子当成了全文的结论，B 把有条件的证据夸成了证明，D 只计模型参数，忽略模型实际压缩数据的能力。",
+      "assessment": "reading"
+    },
+    {
+      "number": 2,
+      "type": "choice",
+      "prompt": "In paragraph 2, what determines whether describing a pattern and its exceptions saves space?",
+      "promptZh": "第 2 段中，什么决定了记录规律与例外的做法能否节省空间？",
+      "options": [
+        "A. Whether the combined description is shorter than the original.",
+        "B. Whether the exceptions occur at equal distances.",
+        "C. Whether the rule by itself is shorter than the original.",
+        "D. Whether the receiver can predict the location of every exception."
+      ],
+      "optionsZh": [
+        "合在一起的说明是否比原消息短。",
+        "例外是否等间距出现。",
+        "只看规则本身是否比原消息短。",
+        "接收方能否预测每个例外的位置。"
+      ],
+      "answerIndex": 0,
+      "evidenceSid": "p2s4",
+      "cat": "限定条件",
+      "pill": "条件",
+      "hints": [
+        {
+          "title": "定位",
+          "body": "找出 as long as 引出的条件。"
+        },
+        {
+          "title": "细看",
+          "body": "看 together 前面并列了哪两项。"
+        }
+      ],
+      "explain": "原句把 the rule 和 the record of exceptions 用 and 连在一起，together 强调要计算总量。C 只数规则本身，漏掉了例外记录。",
+      "assessment": "reading"
+    },
+    {
+      "number": 3,
+      "type": "choice",
+      "prompt": "How does the receiver recover an ending that the model considers unlikely?",
+      "promptZh": "接收方怎样还原模型认为不太可能出现的结尾？",
+      "options": [
+        "A. By choosing the ending that has the highest predicted probability.",
+        "B. By replacing it with an ending that follows the usual pattern.",
+        "C. By using a different model that finds the ending more likely.",
+        "D. By using the encoded bits with the same probability model as the sender."
+      ],
+      "optionsZh": [
+        "选择预测概率最高的结尾。",
+        "把它换成符合常见规律的结尾。",
+        "换用一个认为该结尾更可能出现的模型。",
+        "利用编码比特，并使用和发信方相同的概率模型。"
+      ],
+      "answerIndex": 3,
+      "evidenceSid": "p4s2",
+      "cat": "跨句定位",
+      "pill": "机制",
+      "hints": [
+        {
+          "title": "定位",
+          "body": "连读 P4 前两句，找接收方手里的两样东西。"
+        },
+        {
+          "title": "细看",
+          "body": "expect 和 actually wrote 分别说的是预测和实际内容。"
+        }
+      ],
+      "explain": "双方必须算出相同的概率，接收方再根据比特还原发信人写的内容。A 把预测当成了还原。即使结尾的概率低，只要大于零，编码仍可以保存它。",
+      "assessment": "reading"
+    },
+    {
+      "number": 4,
+      "type": "choice",
+      "prompt": "Why does the author mention a program with a book built into it?",
+      "promptZh": "作者为什么举出一个内置了某本书的程序？",
+      "options": [
+        "A. To show that long documents are always easier to compress.",
+        "B. To show how a tiny output can hide information already stored in the program.",
+        "C. To explain why every receiver needs a new program for every message.",
+        "D. To suggest that every coding method becomes more accurate as its output gets shorter."
+      ],
+      "optionsZh": [
+        "说明长文档总是更容易压缩。",
+        "说明极短的输出可能掩盖已经存在程序里的信息。",
+        "解释为什么每条消息都需要给接收方一个新程序。",
+        "说明每种编码方法的输出越短，准确性越高。"
+      ],
+      "answerIndex": 1,
+      "evidenceSid": "p6s2",
+      "cat": "例子作用",
+      "pill": "例证",
+      "hints": [
+        {
+          "title": "定位",
+          "body": "找 P6 里 counts toward the total 所指的成本。"
+        },
+        {
+          "title": "细看",
+          "body": "想想换一本书后，这个例子还能说明什么。"
+        }
+      ],
+      "explain": "书已经存在程序里，所以短编码看起来省空间，但传输整个系统时得计入程序体积。这个例子也说明单份固定资料的压缩结果不能代表处理新资料的能力。",
+      "assessment": "reading"
+    },
+    {
+      "number": 5,
+      "type": "choice",
+      "prompt": "Two models use the same coding method and are already shared by the sender and receiver. On several new messages, model X consistently gives the actually observed tokens higher probabilities than model Y. What is the strongest conclusion?",
+      "promptZh": "两个模型使用相同的编码方法，发信方和接收方已经各有这两个模型。在几条新消息中，模型 X 始终对实际出现的词元给出比模型 Y 更高的概率。最有把握的结论是什么？",
+      "options": [
+        "A. Model X has lower ideal coding costs for the new messages.",
+        "B. Model X must have fewer parameters than model Y.",
+        "C. Model X will always have lower total costs even when it has to be transmitted.",
+        "D. Model X has been shown to reason more reliably in every domain."
+      ],
+      "optionsZh": [
+        "模型 X 对这些新消息的理想编码成本更低。",
+        "模型 X 的参数一定比模型 Y 少。",
+        "即使模型 X 也需要传输，它的总成本也始终较低。",
+        "测试已证明模型 X 在所有领域的推理都更可靠。"
+      ],
+      "answerIndex": 0,
+      "evidenceSid": "p3s3",
+      "cat": "预测与编码",
+      "pill": "概念应用",
+      "hints": [
+        {
+          "title": "定位",
+          "body": "看 P3：实际出现的词元获得更高预测概率时，理想编码成本怎样变？"
+        },
+        {
+          "title": "细看",
+          "body": "题干给了 already shared 这一条件。"
+        }
+      ],
+      "explain": "在同样的编码条件下，给实际出现的内容分配更高概率会降低理想码长。题干规定双方已共享模型，比较的是这几条消息的码长。模型的参数量、传输整个系统的成本，以及其他领域的推理表现，需要各自的证据。",
+      "assessment": "application"
+    }
+  ],
+  "queued": true,
+  "answers": {},
+  "notes": [],
+  "addedAt": "2026-12-08T17:56:35.638695+08:00"
+}

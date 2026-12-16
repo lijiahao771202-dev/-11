@@ -1,0 +1,1972 @@
+{
+  "id": "knowledge-economics-003",
+  "title": "When Good Rules Backfire: Incentives and Unintended Consequences",
+  "level": "经济学 · 第 03 课",
+  "subtitle": "激励如何改变行为 · 指标与真实目标 · 金钱与社会规范",
+  "knowledgeCourse": "economics",
+  "exam": {
+    "type": "other"
+  },
+  "source": {
+    "kind": "original",
+    "materialLabel": "AI 原创经济学精读 · 第 03 课：激励与意外后果",
+    "passageLabel": "经济学 · 微观直觉 · 第 03 课",
+    "publisher": "AI 原创讲解；概念参考 CORE Econ，实证案例核对 Gneezy 与 Rustichini (2000)",
+    "library": [
+      {
+        "label": "CORE Econ · The Economy 2.0 Microeconomics · 6.6 Contracts and incentives",
+        "url": "https://books.core-econ.org/the-economy/microeconomics/06-firm-and-employees-06-contracts-principals-agents.html"
+      },
+      {
+        "label": "Gneezy & Rustichini (2000) · A Fine Is a Price · 作者所在大学托管全文",
+        "url": "https://rady.ucsd.edu/_files/faculty-research/uri-gneezy/fine.pdf"
+      },
+      {
+        "label": "University of Zurich · A Fine Is a Price · 原文镜像",
+        "url": "https://www.ius.uzh.ch/dam/jcr:ed3f9a0b-ab68-4cf6-a18c-a480b33c9456/Gneezy%20et%20al%20A%20Fine%20is%20a%20Price.pdf"
+      }
+    ],
+    "setNumberNote": "正文、中文译文与解析为 AI 原创。图书馆、数据库计件奖励以及第 5 题均为假设情境，金额不是实测数据。托儿所案例依据 2000 年原论文：海法 10 家私立托儿所、20 个观察周（中间假期另有一周）、6 家引入罚款、4 家对照。社会规范转为交易的机制仅作为解释；不把该样本结果推广为所有罚款必定无效。"
+  },
+  "paragraphs": [
+    {
+      "label": "P1",
+      "sentences": [
+        {
+          "sid": "p1s1",
+          "html": "A university library wants students to return books on time, so it plans to charge a small daily fee for late returns."
+        },
+        {
+          "sid": "p1s2",
+          "html": "The purpose sounds clear, yet the result depends on how borrowers respond to the new rule."
+        },
+        {
+          "sid": "p1s3",
+          "html": "An incentive is a reward or penalty that changes the benefits or costs of an action."
+        },
+        {
+          "sid": "p1s4",
+          "html": "It can make one choice more advantageous without making that choice compulsory."
+        }
+      ]
+    },
+    {
+      "label": "P2",
+      "sentences": [
+        {
+          "sid": "p2s1",
+          "html": "Consider a made-up example in which a student team receives two yuan for every address it enters into a database."
+        },
+        {
+          "sid": "p2s2",
+          "html": "Assume the payment depends only on the number of entries, and nobody checks accuracy before paying."
+        },
+        {
+          "sid": "p2s3",
+          "html": "Team members may speed up their work, because another completed entry now brings another reward."
+        },
+        {
+          "sid": "p2s4",
+          "html": "They may also leave out careful checking, since checking takes time but earns no separate payment."
+        },
+        {
+          "sid": "p2s5",
+          "html": "The organizer wants useful records, while the rule rewards a count that is easier to measure."
+        },
+        {
+          "sid": "p2s6",
+          "html": "Higher output alone would not show that the project had improved."
+        }
+      ]
+    },
+    {
+      "label": "P3",
+      "sentences": [
+        {
+          "sid": "p3s1",
+          "html": "This gap is why good intentions are not enough to design a good policy."
+        },
+        {
+          "sid": "p3s2",
+          "html": "People respond to the choices they actually face, not just to the designer’s stated goal."
+        },
+        {
+          "sid": "p3s3",
+          "html": "If rejected records receive no payment and someone checks a random sample, accuracy becomes more valuable to the team."
+        },
+        {
+          "sid": "p3s4",
+          "html": "This change may reduce the problem, but checking also costs time and money."
+        },
+        {
+          "sid": "p3s5",
+          "html": "No simple reward removes every trade-off."
+        }
+      ]
+    },
+    {
+      "label": "P4",
+      "sentences": [
+        {
+          "sid": "p4s1",
+          "html": "Money can also change the meaning people attach to a rule."
+        },
+        {
+          "sid": "p4s2",
+          "html": "In a study published in 2000, Uri Gneezy and Aldo Rustichini followed ten private day-care centers in Haifa, Israel, for twenty study weeks."
+        },
+        {
+          "sid": "p4s3",
+          "html": "After four weeks, six centers introduced a small fine for parents arriving more than ten minutes late; four centers did not."
+        },
+        {
+          "sid": "p4s4",
+          "html": "Late pickups increased in the fine group, and removing the fine later did not bring them back down during the remaining observation period."
+        }
+      ]
+    },
+    {
+      "label": "P5",
+      "sentences": [
+        {
+          "sid": "p5s1",
+          "html": "One explanation was that parents saw the fine as a price for extra care, weakening their sense of an obligation to arrive on time."
+        },
+        {
+          "sid": "p5s2",
+          "html": "A social expectation to respect the teacher’s time may have become a transactional exchange."
+        },
+        {
+          "sid": "p5s3",
+          "html": "This interpretation is plausible, but the experiment did not directly establish each parent’s private motive."
+        },
+        {
+          "sid": "p5s4",
+          "html": "The study involved one limited setting and one fine design, so it does not show that penalties generally encourage bad behavior."
+        },
+        {
+          "sid": "p5s5",
+          "html": "Different amounts, enforcement, or communities may produce different responses."
+        },
+        {
+          "sid": "p5s6",
+          "html": "Careful evaluation should therefore distinguish the observed result from the proposed explanation."
+        }
+      ]
+    },
+    {
+      "label": "P6",
+      "sentences": [
+        {
+          "sid": "p6s1",
+          "html": "Designers must therefore ask what a policy changes beyond the visible price."
+        },
+        {
+          "sid": "p6s2",
+          "html": "A team may find it hard to reach consensus if a bonus rewards individual speed but the task requires shared checking."
+        },
+        {
+          "sid": "p6s3",
+          "html": "Before introducing the bonus, managers could discuss how workers expect it to affect cooperation."
+        },
+        {
+          "sid": "p6s4",
+          "html": "They should also observe whether people shift effort away from important tasks that do not earn rewards."
+        },
+        {
+          "sid": "p6s5",
+          "html": "The aim is to discover the response early, while the rule can still be revised, instead of assuming everyone shares the same motive."
+        }
+      ]
+    },
+    {
+      "label": "P7",
+      "sentences": [
+        {
+          "sid": "p7s1",
+          "html": "A sensible first step is a small trial with a clear outcome to measure."
+        },
+        {
+          "sid": "p7s2",
+          "html": "For the database team, count accurate, usable records and record the time spent correcting mistakes."
+        },
+        {
+          "sid": "p7s3",
+          "html": "Compare these results with those of a similar team using the previous rule, and check whether any difference lasts."
+        },
+        {
+          "sid": "p7s4",
+          "html": "Unless the evidence supports improvement in the real goal, a higher score on the rewarded measure is insufficient."
+        },
+        {
+          "sid": "p7s5",
+          "html": "Incentives work through people’s decisions, so policy evaluation must examine both the intended target and the behavior the rule actually encourages."
+        }
+      ]
+    }
+  ],
+  "questions": [
+    {
+      "number": 1,
+      "assessment": "reading",
+      "cat": "阅读主旨 · 激励与行为反应",
+      "pill": "主旨概括",
+      "prompt": "Which statement best expresses the main point of the passage?",
+      "promptZh": "哪种说法最能概括本文主旨？",
+      "options": [
+        "A. A policy succeeds whenever its designer has a clear purpose.",
+        "B. Monetary rewards should replace all social expectations.",
+        "C. Incentives change choices, so their actual effects must be checked against the real goal.",
+        "D. Measuring output is always less useful than avoiding rewards."
+      ],
+      "optionsZh": [
+        "只要设计者目的明确，政策就会成功。",
+        "金钱奖励应该取代所有社会期待。",
+        "激励会改变选择，因此应对照真实目标检验其实际效果。",
+        "测量产出总不如避免设置奖励有用。"
+      ],
+      "answerIndex": 2,
+      "evidenceSid": "p7s5",
+      "hints": [
+        {
+          "title": "看文章的共同线索",
+          "body": "数据库与托儿所两个例子都把设计目的和哪件事作了比较？"
+        },
+        {
+          "title": "回到最后一句",
+          "body": "最后一句要求评估同时考察哪两方面？检查选项有没有扩大到 all 或 always。"
+        }
+      ],
+      "explain": "C 对应结尾：激励通过人的选择起作用，评估必须同时看目标与规则实际鼓励的行为。A 把意图当效果；B 把一项可能解释扩成取代所有规范；D 用 always 把对指标的提醒变成对测量和奖励的全面否定。"
+    },
+    {
+      "number": 2,
+      "assessment": "reading",
+      "cat": "因果证据 · 数量奖励与质量",
+      "pill": "因果细节",
+      "prompt": "Why might the database team leave out careful checking in the hypothetical example?",
+      "promptZh": "在假设的数据库例子中，团队为什么可能省略仔细核查？",
+      "options": [
+        "A. Checking takes time, while payment rewards the number of entries and gives no separate reward for checking.",
+        "B. The organizer has announced that accurate records have no value.",
+        "C. The team must return all its payment if any entry is inaccurate.",
+        "D. Members receive the same payment no matter how many entries they complete."
+      ],
+      "optionsZh": [
+        "核查耗时，而报酬只奖励录入条数，并不单独奖励核查。",
+        "组织者已经宣布准确记录没有价值。",
+        "只要有一条不准确，团队就必须退还全部报酬。",
+        "无论完成多少条，成员报酬都完全相同。"
+      ],
+      "answerIndex": 0,
+      "evidenceSid": "p2s4",
+      "hints": [
+        {
+          "title": "区分目标与计奖规则",
+          "body": "先找组织者想要什么，再找规则实际按什么付钱。"
+        },
+        {
+          "title": "比较核查的得失",
+          "body": "第二段说 checking 要付出什么，又没有得到哪种回报？"
+        }
+      ],
+      "explain": "A 直接概括 p2s2–p2s4：付款只看数量、不查准确性，核查耗时而无单独报酬，因此成员可能将时间转给多录条目。B 把规则未奖励质量误成组织者认为质量无价值；C 不是原设定；D 与每条两元相反。"
+    },
+    {
+      "number": 3,
+      "assessment": "reading",
+      "cat": "限定条件 · 研究范围与机制",
+      "pill": "证据与限定",
+      "prompt": "What conclusion about the day-care study is supported by the passage?",
+      "promptZh": "关于托儿所研究，本文支持哪项结论？",
+      "options": [
+        "A. Every parent was proved to think of late pickup as a service.",
+        "B. Penalties usually encourage bad behavior in every community.",
+        "C. Removing any fine must immediately restore earlier behavior.",
+        "D. Late pickups increased in this limited setting, while the proposed explanation and wider application require care."
+      ],
+      "optionsZh": [
+        "每位家长都被证明把迟接看成一项服务。",
+        "惩罚在每个群体中通常都会鼓励不良行为。",
+        "取消任何罚款都必然立刻恢复原先行为。",
+        "在这个有限场景中迟接增加了，但解释机制及更广推广都需谨慎。"
+      ],
+      "answerIndex": 3,
+      "evidenceSid": "p5s4",
+      "hints": [
+        {
+          "title": "分开记录到什么与为什么",
+          "body": "第四段报告行为变化，第五段把机制称作什么？"
+        },
+        {
+          "title": "检查样本范围",
+          "body": "留意 limited setting、one fine design，以及作者对每位家长动机的说明。"
+        }
+      ],
+      "explain": "D 保留了观察结果、有限样本与机制不确定性。A 将 plausible interpretation 夸成每个人的动机已直接证明；B 无视有限场景与罚款设计；C 与取消罚款后剩余观察期内未降回的结果相反。"
+    },
+    {
+      "number": 4,
+      "assessment": "reading",
+      "cat": "作者观点改写 · 指标与目标",
+      "pill": "作者观点",
+      "prompt": "Which statement best paraphrases the author’s advice about evaluating a reward system?",
+      "promptZh": "哪项最准确地改写作者对评估奖励制度的建议？",
+      "options": [
+        "A. Keep the rule whenever the rewarded score rises, since that score defines success.",
+        "B. Check useful results and side effects, because a higher rewarded score alone may miss important costs or tasks.",
+        "C. Ask workers about the rule instead of observing their behavior or results.",
+        "D. Remove all quality checks unless every worker reaches consensus."
+      ],
+      "optionsZh": [
+        "只要被奖励的分数上升就保留规则，因为该分数定义了成功。",
+        "检查有用结果与副作用，因为仅有被奖励分数上升可能遗漏重要成本或任务。",
+        "询问员工对规则的看法，以此取代观察行为和结果。",
+        "除非每位员工都达成共识，否则取消全部质量检查。"
+      ],
+      "answerIndex": 1,
+      "evidenceSid": "p7s4",
+      "hints": [
+        {
+          "title": "找评估的具体动作",
+          "body": "末段不仅要求数记录，还要求记录哪种时间？第六段提醒观察精力流向哪里？"
+        },
+        {
+          "title": "判断证据是否充分",
+          "body": "把选项与 alone、Unless、real goal 的含义对照，保留作者的条件。"
+        }
+      ],
+      "explain": "B 综合准确可用记录、纠错时间以及未获奖励任务等证据，符合“不能只看受奖指标”的观点。A 把指标当成目标；C 把事前讨论错误地当作替代事后观察；D 把 consensus 与取消核查拼成了原文没有的规则。"
+    },
+    {
+      "number": 5,
+      "assessment": "application",
+      "cat": "概念迁移 · 激励指标设计",
+      "pill": "新情境应用",
+      "prompt": "A help desk wants customers’ problems solved accurately without unnecessary delay. It proposes a bonus for the number of tickets an agent closes. An agent can close a ticket before solving it, and customers can reopen it later. Which small trial would best test whether the bonus serves the stated goal?",
+      "promptZh": "一个服务台希望准确解决客户问题，且不造成不必要的延误。它提议按坐席关闭的工单数量发奖金。坐席可以在问题解决前关闭工单，客户之后可以重新打开。哪种小规模试行最能检验奖金是否服务于上述目标？",
+      "options": [
+        "A. Compare closed-ticket counts only, and keep the bonus if the count rises.",
+        "B. Award an extra bonus for each reopened ticket without checking its cause.",
+        "C. Compare similar teams, track verified resolutions, reopenings, waiting time and checking costs, and review the results before expanding.",
+        "D. Assume agents who close more tickets must have solved more problems accurately."
+      ],
+      "optionsZh": [
+        "只比较关闭工单数，只要上升就保留奖金。",
+        "不检查原因，每重新打开一张工单就再发奖金。",
+        "比较相似团队，追踪核实解决数、重开数、等待时间与核查成本，并在推广前复盘结果。",
+        "认定关闭更多工单的坐席必定准确解决了更多问题。"
+      ],
+      "answerIndex": 2,
+      "evidenceSid": "p7s3",
+      "hints": [
+        {
+          "title": "先写出真实目标",
+          "body": "题干要求的是哪两方面？关闭按钮是否保证这两方面都达成？"
+        },
+        {
+          "title": "补齐可能漏掉的行为",
+          "body": "若只按关闭数奖励，坐席有哪些能抬高数字却偏离目标的选择？评估需要看见这些后果。"
+        }
+      ],
+      "explain": "C 既设置相似团队对照，又对准准确解决与延误，并监测重开和核查成本，能检查规则实际是否改善目标。A 与 D 直接把关闭数等同于解决数；B 会让重开本身也获奖，且不核实原因，不能检验原目标。题干已说明可以提前关闭，因此必须验证解决结果。"
+    }
+  ],
+  "sentenceAnalysis": {
+    "p1s1": {
+      "translation": "一所大学的图书馆希望学生按时还书，因此计划对逾期归还收取少量每日费用。",
+      "readingSteps": [
+        {
+          "role": "原因分句主干",
+          "en": "A university library wants students to return books on time",
+          "zh": "一所大学图书馆希望学生按时还书"
+        },
+        {
+          "role": "so 结果分句",
+          "en": "so it plans to charge a small daily fee for late returns",
+          "zh": "所以计划对逾期归还收取少量每日费用"
+        }
+      ],
+      "vocab": [
+        {
+          "word": "charge",
+          "pos": "v.",
+          "zh": "收取费用",
+          "note": "主语是收费方图书馆；不是指控或给电池充电。"
+        },
+        {
+          "word": "daily",
+          "pos": "adj.",
+          "zh": "每日的",
+          "note": "修饰 fee，说明按天收取。"
+        }
+      ],
+      "phrases": [
+        {
+          "en": "on time",
+          "zh": "按时",
+          "note": "指在规定还书时间内；不等于 in time“及时赶上”。"
+        }
+      ],
+      "grammar": [
+        {
+          "label": "want sb. to do 与 plan to do",
+          "focus": "wants students to return books on time",
+          "body": "want 后接 students 作宾语、to return 作宾补，说明希望学生做的动作。so 后另起主语 it，回指图书馆，并用 plans to charge 交代规则设计。"
+        }
+      ]
+    },
+    "p1s2": {
+      "translation": "目的听起来很清楚，但结果取决于借书人如何回应新规则。",
+      "readingSteps": [
+        {
+          "role": "并列分句一 · 系表结构",
+          "en": "The purpose sounds clear",
+          "zh": "目的听起来很清楚"
+        },
+        {
+          "role": "yet 并列分句二主干",
+          "en": "yet the result depends on",
+          "zh": "但结果取决于"
+        },
+        {
+          "role": "how 宾语从句",
+          "en": "how borrowers respond to the new rule",
+          "zh": "借书人如何回应这项新规则"
+        }
+      ],
+      "vocab": [
+        {
+          "word": "borrowers",
+          "pos": "n. pl.",
+          "zh": "借用者、借书人",
+          "note": "由 borrow + -er 构成，此处为图书馆读者。"
+        }
+      ],
+      "phrases": [
+        {
+          "en": "depends on",
+          "zh": "取决于",
+          "note": "on 后接整个 how 从句；并不取决于规则名称或设计者意图本身。"
+        },
+        {
+          "en": "respond to",
+          "zh": "对……作出反应",
+          "note": "to 是介词，后接 the new rule。"
+        }
+      ],
+      "grammar": [
+        {
+          "label": "how 从句作介词宾语",
+          "focus": "how borrowers respond to the new rule",
+          "body": "整个 how 从句作 depends on 的宾语，从句用 borrowers respond 的陈述语序。两个动词各有搭配：depend on 与 respond to，不能把 on / to 混到一起。",
+          "tag": "重点复现"
+        }
+      ]
+    },
+    "p1s3": {
+      "translation": "激励是改变一项行动收益或成本的奖励或惩罚。",
+      "readingSteps": [
+        {
+          "role": "主干 · 定义",
+          "en": "An incentive is a reward or penalty",
+          "zh": "激励是一种奖励或惩罚"
+        },
+        {
+          "role": "that 定语从句",
+          "en": "that changes the benefits or costs of an action",
+          "zh": "它会改变某项行动的收益或成本"
+        }
+      ],
+      "vocab": [
+        {
+          "word": "incentive",
+          "pos": "n.",
+          "zh": "激励、诱因",
+          "note": "经济学中既可来自奖励，也可来自惩罚。"
+        },
+        {
+          "word": "penalty",
+          "pos": "n.",
+          "zh": "惩罚、处罚",
+          "note": "此处涵盖收费等使某种选择代价上升的安排。"
+        }
+      ],
+      "phrases": [
+        {
+          "en": "the benefits or costs of an action",
+          "zh": "一项行动的收益或成本",
+          "note": "of an action 同时限定 benefits 与 costs。"
+        }
+      ],
+      "grammar": [
+        {
+          "label": "that 的指代与动词单数",
+          "focus": "that changes the benefits or costs of an action",
+          "body": "that 修饰 a reward or penalty，在从句中作主语，因此 changes 用单数。激励通过改变选择的利弊发挥作用，并非只有现金奖励才算。"
+        }
+      ]
+    },
+    "p1s4": {
+      "translation": "它可以让一种选择更有利，而不必使该选择成为强制要求。",
+      "readingSteps": [
+        {
+          "role": "主干 · make 宾补",
+          "en": "It can make one choice more advantageous",
+          "zh": "它能使一种选择更有利"
+        },
+        {
+          "role": "without 方式限制",
+          "en": "without making that choice compulsory",
+          "zh": "同时不把该选择变成强制要求"
+        }
+      ],
+      "vocab": [
+        {
+          "word": "advantageous",
+          "pos": "adj.",
+          "zh": "有利的",
+          "note": "活跃 Anki 词；比较级 more advantageous 表“相较之下更划算”。"
+        },
+        {
+          "word": "compulsory",
+          "pos": "adj.",
+          "zh": "强制的、必须遵守的",
+          "note": "与仅仅更有利不同；自主选择仍可能存在。"
+        }
+      ],
+      "phrases": [
+        {
+          "en": "make one choice more advantageous",
+          "zh": "使一种选择更有利",
+          "note": "make + 宾语 + 形容词宾补，说明激励如何改变相对吸引力。"
+        }
+      ],
+      "grammar": [
+        {
+          "label": "can 与 without making 的范围",
+          "focus": "without making that choice compulsory",
+          "body": "without 是介词，后接 making。主句 can 表示可能的作用，without 短语说明不需要把该选择变成强制命令；更有利并不等于每个人都会选。",
+          "tag": "限定词避坑"
+        }
+      ]
+    },
+    "p2s1": {
+      "translation": "考虑一个虚构例子：一个学生团队每往数据库录入一个地址，就获得两元。",
+      "readingSteps": [
+        {
+          "role": "祈使主干",
+          "en": "Consider a made-up example",
+          "zh": "考虑一个虚构例子"
+        },
+        {
+          "role": "in which 定语从句主干",
+          "en": "in which a student team receives two yuan",
+          "zh": "在这个例子里，一个学生团队获得两元"
+        },
+        {
+          "role": "for 计酬单位",
+          "en": "for every address it enters into a database",
+          "zh": "每往数据库录入一个地址"
+        }
+      ],
+      "vocab": [
+        {
+          "word": "made-up",
+          "pos": "adj.",
+          "zh": "虚构的、编造的",
+          "note": "明确标明教学假设，不是调查结果。"
+        },
+        {
+          "word": "database",
+          "pos": "n.",
+          "zh": "数据库",
+          "note": "由系统保存、组织数据的集合。"
+        }
+      ],
+      "phrases": [
+        {
+          "en": "for every address",
+          "zh": "每一个地址对应",
+          "note": "for 在此标出按件计酬单位。"
+        }
+      ],
+      "grammar": [
+        {
+          "label": "关系从句的两层修饰",
+          "focus": "in which a student team receives two yuan for every address it enters into a database",
+          "body": "in which 修饰 example，等于 in the example。address 后省略关系代词 that / which，从句 it enters ... 中 it 指 team，address 是 enters 的宾语。",
+          "tag": "省略陷阱"
+        }
+      ]
+    },
+    "p2s2": {
+      "translation": "假设报酬只取决于录入条数，而且付款前没人检查准确性。",
+      "readingSteps": [
+        {
+          "role": "祈使主干",
+          "en": "Assume",
+          "zh": "假设"
+        },
+        {
+          "role": "宾语分句一",
+          "en": "the payment depends only on the number of entries",
+          "zh": "报酬只取决于录入条数"
+        },
+        {
+          "role": "并列宾语分句二",
+          "en": "and nobody checks accuracy before paying",
+          "zh": "而付款前没人检查准确性"
+        }
+      ],
+      "vocab": [
+        {
+          "word": "accuracy",
+          "pos": "n.",
+          "zh": "准确性",
+          "note": "与录入条数不同，是数据质量的一项指标。"
+        },
+        {
+          "word": "entries",
+          "pos": "n. pl.",
+          "zh": "录入项、记录条目",
+          "note": "entry 的复数，此处不是入口。"
+        }
+      ],
+      "phrases": [
+        {
+          "en": "the number of entries",
+          "zh": "条目数量",
+          "note": "the number of ... 以 number 为中心名词，区别于 a number of“大量”。"
+        }
+      ],
+      "grammar": [
+        {
+          "label": "only 与 nobody 限定计酬规则",
+          "focus": "the payment depends only on the number of entries",
+          "body": "only on 将决定报酬的因素限定为数量；and 后 nobody 否定付款前质量检查。本例后续预测依赖这些设定，不能把结论推广到所有计件奖励。",
+          "tag": "限定词避坑"
+        }
+      ]
+    },
+    "p2s3": {
+      "translation": "成员们可能会加快工作，因为现在每多完成一条记录就多获得一份奖励。",
+      "readingSteps": [
+        {
+          "role": "主干 · 可能行为",
+          "en": "Team members may speed up their work",
+          "zh": "团队成员可能加快工作"
+        },
+        {
+          "role": "because 原因从句",
+          "en": "because another completed entry now brings another reward",
+          "zh": "因为多完成一条记录现在就能多得一份奖励"
+        }
+      ],
+      "vocab": [
+        {
+          "word": "completed",
+          "pos": "adj. / pp.",
+          "zh": "完成的",
+          "note": "修饰 entry，计奖看的是被记为完成的记录。"
+        }
+      ],
+      "phrases": [
+        {
+          "en": "speed up",
+          "zh": "加快",
+          "note": "speed up 是完整动词短语；their work 是宾语。"
+        }
+      ],
+      "grammar": [
+        {
+          "label": "may 的可能性与小品词 up",
+          "focus": "may speed up their work",
+          "body": "may 表示规则带来的可能反应，非必然反应。up 属于 speed up，后接完整宾语 their work；不要把 up their work 当作单独介词片段。",
+          "tag": "重点复现"
+        }
+      ]
+    },
+    "p2s4": {
+      "translation": "他们也可能省略仔细核查，因为核查耗时，却不能单独获得报酬。",
+      "readingSteps": [
+        {
+          "role": "主干 · 另一种可能反应",
+          "en": "They may also leave out careful checking",
+          "zh": "他们也可能省略仔细核查"
+        },
+        {
+          "role": "since 原因从句谓语一",
+          "en": "since checking takes time",
+          "zh": "因为核查耗费时间"
+        },
+        {
+          "role": "并列谓语二",
+          "en": "but earns no separate payment",
+          "zh": "却不获得单独报酬"
+        }
+      ],
+      "vocab": [
+        {
+          "word": "separate",
+          "pos": "adj.",
+          "zh": "单独的、另算的",
+          "note": "这里说核查本身不另获报酬，不是说所有工作都没有报酬。"
+        }
+      ],
+      "phrases": [
+        {
+          "en": "leave out",
+          "zh": "省略、漏掉",
+          "note": "leave out 是整体，out 是小品词，宾语为 careful checking。"
+        }
+      ],
+      "grammar": [
+        {
+          "label": "leave out 与共用主语的两个谓语",
+          "focus": "since checking takes time but earns no separate payment",
+          "body": "since 在这里表示原因，不是“自从”。动名词 checking 作主语，同时支配 takes 与 earns；主句 leave out 的宾语也是动名词短语 careful checking。",
+          "tag": "重点复现"
+        }
+      ]
+    },
+    "p2s5": {
+      "translation": "组织者想要有用的记录，而规则奖励的是更容易测量的条数。",
+      "readingSteps": [
+        {
+          "role": "并列分句一",
+          "en": "The organizer wants useful records",
+          "zh": "组织者想要有用的记录"
+        },
+        {
+          "role": "while 对比分句主干",
+          "en": "while the rule rewards a count",
+          "zh": "而规则奖励一个数量"
+        },
+        {
+          "role": "that 定语从句",
+          "en": "that is easier to measure",
+          "zh": "这个数量更容易测量"
+        }
+      ],
+      "vocab": [
+        {
+          "word": "count",
+          "pos": "n.",
+          "zh": "计数、数量",
+          "note": "此处作名词，是被计奖的记录条数。"
+        },
+        {
+          "word": "rewards",
+          "pos": "v.",
+          "zh": "对……给予奖励",
+          "note": "reward 在此为动词，宾语 a count 指奖励依赖的指标。"
+        }
+      ],
+      "phrases": [
+        {
+          "en": "easier to measure",
+          "zh": "更容易测量",
+          "note": "easy + to do 结构，表被说明的对象较易进行某动作。"
+        }
+      ],
+      "grammar": [
+        {
+          "label": "while 对比真实目标与指标",
+          "focus": "while the rule rewards a count that is easier to measure",
+          "body": "while 表对比，两个分句主语分别是 organizer 与 rule。that 修饰 count；easier to measure 意为“该数量更容易被测量”，to measure 后宾语由 count 的含义补足。"
+        }
+      ]
+    },
+    "p2s6": {
+      "translation": "仅仅产出更高，并不能说明项目已经改善。",
+      "readingSteps": [
+        {
+          "role": "主语与限定词",
+          "en": "Higher output alone",
+          "zh": "单是更高产出"
+        },
+        {
+          "role": "否定谓语",
+          "en": "would not show",
+          "zh": "并不能表明"
+        },
+        {
+          "role": "that 宾语从句",
+          "en": "that the project had improved",
+          "zh": "项目已经改善"
+        }
+      ],
+      "vocab": [
+        {
+          "word": "output",
+          "pos": "n.",
+          "zh": "产出、完成量",
+          "note": "此处指记录数量；质量变化尚未核实。"
+        }
+      ],
+      "phrases": [
+        {
+          "en": "alone",
+          "zh": "仅凭这一点",
+          "note": "alone 后置强调 higher output 不足以单独证明成功。"
+        }
+      ],
+      "grammar": [
+        {
+          "label": "alone 的证据限制",
+          "focus": "Higher output alone would not show that the project had improved",
+          "body": "alone 限制主语 Higher output，否定的是“数量增加足以证明项目改善”。that 从句是 show 的宾语，had improved 表示在所设判断时点之前已经改善。",
+          "tag": "限定词避坑"
+        }
+      ]
+    },
+    "p3s1": {
+      "translation": "这种差距说明，只有良好意图还不足以设计出好政策。",
+      "readingSteps": [
+        {
+          "role": "主语与系词",
+          "en": "This gap is",
+          "zh": "这种差距就是"
+        },
+        {
+          "role": "why 表语从句",
+          "en": "why good intentions are not enough to design a good policy",
+          "zh": "为什么良好意图不足以设计好政策"
+        }
+      ],
+      "vocab": [
+        {
+          "word": "intentions",
+          "pos": "n. pl.",
+          "zh": "意图、打算",
+          "note": "指制定者希望实现的目标，与实际效果有别。"
+        }
+      ],
+      "phrases": [
+        {
+          "en": "not enough to design",
+          "zh": "不足以设计",
+          "note": "enough + to do 表示达到做某事的程度，not 否定其充分性。"
+        }
+      ],
+      "grammar": [
+        {
+          "label": "why 表语从句与 this 的回指",
+          "focus": "why good intentions are not enough to design a good policy",
+          "body": "why 从句整体作表语，解释理由；This gap 回指“想要有用记录”与“只奖励数量”之间的差距。不是说意图无关，而是意图本身不够。"
+        }
+      ]
+    },
+    "p3s2": {
+      "translation": "人们回应的是自己实际面对的选择，并不只是设计者宣称的目标。",
+      "readingSteps": [
+        {
+          "role": "主干",
+          "en": "People respond to the choices",
+          "zh": "人们回应的是那些选择"
+        },
+        {
+          "role": "省略关系代词的定语从句",
+          "en": "they actually face",
+          "zh": "他们实际面对的"
+        },
+        {
+          "role": "否定补充 · 并列介词短语",
+          "en": "not just to the designer’s stated goal",
+          "zh": "不只是回应设计者宣称的目标"
+        }
+      ],
+      "vocab": [
+        {
+          "word": "stated",
+          "pos": "adj. / pp.",
+          "zh": "说出的、明示的",
+          "note": "并不等于规则实际激励到的结果。"
+        }
+      ],
+      "phrases": [
+        {
+          "en": "respond to",
+          "zh": "对……作出反应",
+          "note": "后面两个 to 短语都受 respond 支配。"
+        }
+      ],
+      "grammar": [
+        {
+          "label": "定语从句省略宾语关系代词",
+          "focus": "the choices they actually face",
+          "body": "choices 后省略 that / which，从句主语 they 指 people，face 是动词“面对”，其宾语为 choices。not just to... 与前面 to the choices 并列对照。",
+          "tag": "省略陷阱"
+        }
+      ]
+    },
+    "p3s3": {
+      "translation": "如果不合格的记录不计报酬，而且有人随机抽查，准确性对团队就变得更有价值。",
+      "readingSteps": [
+        {
+          "role": "if 条件一",
+          "en": "If rejected records receive no payment",
+          "zh": "如果被判不合格的记录不获报酬"
+        },
+        {
+          "role": "并列条件二",
+          "en": "and someone checks a random sample",
+          "zh": "而且有人检查随机样本"
+        },
+        {
+          "role": "主干结果",
+          "en": "accuracy becomes more valuable to the team",
+          "zh": "准确性对团队变得更有价值"
+        }
+      ],
+      "vocab": [
+        {
+          "word": "rejected",
+          "pos": "adj. / pp.",
+          "zh": "被拒收的、不合格的",
+          "note": "修饰 records，说明这些条目不计入奖励。"
+        },
+        {
+          "word": "random",
+          "pos": "adj.",
+          "zh": "随机的",
+          "note": "避免只挑明显错误或只挑最好的条目检查。"
+        }
+      ],
+      "phrases": [
+        {
+          "en": "a random sample",
+          "zh": "随机样本",
+          "note": "从全部记录中随机抽取的一部分，用于检查。"
+        }
+      ],
+      "grammar": [
+        {
+          "label": "两个条件共同限制结果",
+          "focus": "If rejected records receive no payment and someone checks a random sample",
+          "body": "if 的范围包含两个由 and 连接的条件：不合格不付钱，并且存在抽查。不能只抓住“不付钱”而忽略能否被查出；主句说明准确性相对更有利。",
+          "tag": "限定词避坑"
+        }
+      ]
+    },
+    "p3s4": {
+      "translation": "这种改变可能缓解问题，但检查本身也耗费时间与金钱。",
+      "readingSteps": [
+        {
+          "role": "并列分句一 · 可能效果",
+          "en": "This change may reduce the problem",
+          "zh": "这种改变可能缓解问题"
+        },
+        {
+          "role": "but 并列分句二",
+          "en": "but checking also costs time and money",
+          "zh": "但检查也耗费时间与金钱"
+        }
+      ],
+      "vocab": [
+        {
+          "word": "reduce",
+          "pos": "v.",
+          "zh": "减少、缓解",
+          "note": "程度上的减轻，不等于彻底 eliminate。"
+        }
+      ],
+      "phrases": [
+        {
+          "en": "costs time and money",
+          "zh": "耗费时间与金钱",
+          "note": "checking 为动名词主语，costs 后列出两种资源。"
+        }
+      ],
+      "grammar": [
+        {
+          "label": "may 与 also 的双重保留",
+          "focus": "This change may reduce the problem",
+          "body": "may 将改善限定为可能，also 补上新制度的执行代价。This change 回指将报酬与质量挂钩并抽查的安排，不是泛指随便换一个规则。",
+          "tag": "限定词避坑"
+        }
+      ]
+    },
+    "p3s5": {
+      "translation": "没有一种简单奖励能消除所有取舍。",
+      "readingSteps": [
+        {
+          "role": "否定主语",
+          "en": "No simple reward",
+          "zh": "没有一种简单奖励"
+        },
+        {
+          "role": "谓语与宾语",
+          "en": "removes every trade-off",
+          "zh": "能消除每一项取舍"
+        }
+      ],
+      "vocab": [
+        {
+          "word": "trade-off",
+          "pos": "n.",
+          "zh": "取舍、权衡",
+          "note": "改善一方面往往需要付出另一方面的资源。"
+        }
+      ],
+      "phrases": [
+        {
+          "en": "every trade-off",
+          "zh": "每一项取舍",
+          "note": "every 扩展至全部取舍，句首 no 否定“简单奖励可全消除”的断言。"
+        }
+      ],
+      "grammar": [
+        {
+          "label": "No 的否定范围",
+          "focus": "No simple reward removes every trade-off",
+          "body": "No 修饰主语 simple reward；every 修饰宾语 trade-off。全句不是说奖励完全没用，而是不存在只靠简单奖励就能把所有权衡消掉的办法。",
+          "tag": "限定词避坑"
+        }
+      ]
+    },
+    "p4s1": {
+      "translation": "金钱也可能改变人们赋予一项规则的意义。",
+      "readingSteps": [
+        {
+          "role": "主干",
+          "en": "Money can also change the meaning",
+          "zh": "金钱也可能改变意义"
+        },
+        {
+          "role": "省略关系代词的定语从句",
+          "en": "people attach to a rule",
+          "zh": "人们赋予一项规则的"
+        }
+      ],
+      "vocab": [
+        {
+          "word": "attach",
+          "pos": "v.",
+          "zh": "赋予、使与……联系",
+          "note": "这里是抽象意义联系，不是粘贴实物。"
+        }
+      ],
+      "phrases": [
+        {
+          "en": "attach to a rule",
+          "zh": "赋予一项规则",
+          "note": "完整结构为 attach the meaning to a rule；meaning 提前作为被修饰名词。"
+        }
+      ],
+      "grammar": [
+        {
+          "label": "定语从句中的宾语空位",
+          "focus": "the meaning people attach to a rule",
+          "body": "meaning 后省略 that / which；people 为从句主语，attach 的宾语是前面的 meaning，to a rule 为介词补语。can 保留可能性。",
+          "tag": "省略陷阱"
+        }
+      ]
+    },
+    "p4s2": {
+      "translation": "在一项于二〇〇〇年发表的研究中，尤里·格尼兹与阿尔多·鲁斯蒂奇尼跟踪了以色列海法的十家私立托儿所，共观察二十个研究周。",
+      "readingSteps": [
+        {
+          "role": "研究来源状语 · 分词后置定语",
+          "en": "In a study published in 2000",
+          "zh": "在一项二〇〇〇年发表的研究中"
+        },
+        {
+          "role": "主干",
+          "en": "Uri Gneezy and Aldo Rustichini followed ten private day-care centers",
+          "zh": "格尼兹与鲁斯蒂奇尼跟踪十家私立托儿所"
+        },
+        {
+          "role": "地点状语",
+          "en": "in Haifa, Israel",
+          "zh": "位于以色列海法"
+        },
+        {
+          "role": "时长状语",
+          "en": "for twenty study weeks",
+          "zh": "持续二十个研究周"
+        }
+      ],
+      "vocab": [
+        {
+          "word": "followed",
+          "pos": "v.",
+          "zh": "跟踪观察",
+          "note": "研究语境中指持续记录，并非跟在某人后面走。"
+        },
+        {
+          "word": "private",
+          "pos": "adj.",
+          "zh": "私立的",
+          "note": "限定研究机构类型。"
+        }
+      ],
+      "phrases": [
+        {
+          "en": "for twenty study weeks",
+          "zh": "持续二十个研究周",
+          "note": "for 后接时长；原研究中间另有一周假期，不把它算作观察周。"
+        }
+      ],
+      "grammar": [
+        {
+          "label": "过去分词后置定语与研究范围",
+          "focus": "a study published in 2000",
+          "body": "published in 2000 修饰 study，相当于 that was published in 2000。句中明确十家、私立、海法、二十研究周，均为结果的样本与时间范围。",
+          "tag": "限定词避坑"
+        }
+      ]
+    },
+    "p4s3": {
+      "translation": "四周后，六家托儿所开始向迟到超过十分钟的家长收取小额罚款；另外四家没有这样做。",
+      "readingSteps": [
+        {
+          "role": "时间状语",
+          "en": "After four weeks",
+          "zh": "四周之后"
+        },
+        {
+          "role": "主干",
+          "en": "six centers introduced a small fine",
+          "zh": "六家托儿所引入小额罚款"
+        },
+        {
+          "role": "for 对象与分词后置定语",
+          "en": "for parents arriving more than ten minutes late",
+          "zh": "针对迟到超过十分钟的家长"
+        },
+        {
+          "role": "分号后对照 · 谓语省略",
+          "en": "four centers did not",
+          "zh": "四家没有这样做"
+        }
+      ],
+      "vocab": [
+        {
+          "word": "fine",
+          "pos": "n.",
+          "zh": "罚款",
+          "note": "此处为名词，不能译成形容词“好的”。"
+        }
+      ],
+      "phrases": [
+        {
+          "en": "more than ten minutes late",
+          "zh": "迟到超过十分钟",
+          "note": "more than 限定触发罚款的延迟门槛。"
+        }
+      ],
+      "grammar": [
+        {
+          "label": "现在分词后置定语与 did not 省略",
+          "focus": "four centers did not",
+          "body": "did not 省略 introduce a small fine，说明四家作为未引入罚款的对照。前半句 arriving... 修饰 parents，限定受罚对象。",
+          "tag": "省略陷阱"
+        }
+      ]
+    },
+    "p4s4": {
+      "translation": "罚款组的迟接次数增加了，而且之后取消罚款，在剩余观察期内也没有让迟接次数降回来。",
+      "readingSteps": [
+        {
+          "role": "并列分句一",
+          "en": "Late pickups increased in the fine group",
+          "zh": "罚款组迟接次数增加"
+        },
+        {
+          "role": "并列分句二 · 动名词主语",
+          "en": "and removing the fine later",
+          "zh": "而之后取消罚款"
+        },
+        {
+          "role": "否定谓语",
+          "en": "did not bring them back down",
+          "zh": "也没有让它们降回来"
+        },
+        {
+          "role": "时间范围",
+          "en": "during the remaining observation period",
+          "zh": "在剩余观察期内"
+        }
+      ],
+      "vocab": [
+        {
+          "word": "pickups",
+          "pos": "n. pl.",
+          "zh": "接走、接孩子的次数",
+          "note": "不是皮卡车；late pickups 指迟到接孩子的事件。"
+        },
+        {
+          "word": "observation",
+          "pos": "n.",
+          "zh": "观察",
+          "note": "结果限定在研究仍在记录的时段。"
+        }
+      ],
+      "phrases": [
+        {
+          "en": "bring them back down",
+          "zh": "让它们重新降下来",
+          "note": "bring ... down 为降低，back 增加回到原状的含义；them 指迟接次数。"
+        }
+      ],
+      "grammar": [
+        {
+          "label": "代词与研究时段限定",
+          "focus": "did not bring them back down during the remaining observation period",
+          "body": "them 指 late pickups。did not 说明观察期内未出现取消罚款使其下降的结果；during... 不可删成“此后永远不会下降”。bring / back / down 属于同一变化表达。",
+          "tag": "重点复现"
+        }
+      ]
+    },
+    "p5s1": {
+      "translation": "一种解释是，家长把罚款看成额外照料的价格，从而减弱了自己应按时到达的责任感。",
+      "readingSteps": [
+        {
+          "role": "主干 · 提出解释",
+          "en": "One explanation was",
+          "zh": "一种解释是"
+        },
+        {
+          "role": "that 表语从句",
+          "en": "that parents saw the fine as a price for extra care",
+          "zh": "家长把罚款看成额外照料的价格"
+        },
+        {
+          "role": "现在分词短语 · 可能的伴随结果",
+          "en": "weakening their sense of an obligation to arrive on time",
+          "zh": "从而减弱自己应按时到达的责任感"
+        }
+      ],
+      "vocab": [
+        {
+          "word": "obligation",
+          "pos": "n.",
+          "zh": "义务；责任",
+          "note": "指按时接走孩子的责任；迟到是违反责任的行为，不能把迟到本身叫作义务。"
+        },
+        {
+          "word": "care",
+          "pos": "n.",
+          "zh": "照料",
+          "note": "extra care 指老师在规定时间后额外提供的照看。"
+        }
+      ],
+      "phrases": [
+        {
+          "en": "saw the fine as",
+          "zh": "把罚款看作",
+          "note": "see A as B 表示对 A 性质的理解；saw 是 see 的过去式。"
+        },
+        {
+          "en": "on time",
+          "zh": "按时",
+          "note": "到规定时间就到达，不是笼统的“及时”。"
+        }
+      ],
+      "grammar": [
+        {
+          "label": "表语从句和分词结果",
+          "tag": "限定词避坑",
+          "focus": "that parents saw the fine as a price for extra care",
+          "body": "that 从句作 was 的表语，see A as B 中 A 为 the fine、B 为 a price for extra care。weakening ... 补充这种理解可能带来的结果；整句受 One explanation 限定，是解释而非直接测出的每位家长动机。"
+        }
+      ]
+    },
+    "p5s2": {
+      "translation": "尊重老师时间的社会期待，可能转变成了一种交易关系。",
+      "readingSteps": [
+        {
+          "role": "主语与不定式后置定语",
+          "en": "A social expectation to respect the teacher’s time",
+          "zh": "尊重老师时间的一种社会期待"
+        },
+        {
+          "role": "情态完成式谓语",
+          "en": "may have become",
+          "zh": "可能已经变成"
+        },
+        {
+          "role": "表语",
+          "en": "a transactional exchange",
+          "zh": "一种交易交换"
+        }
+      ],
+      "vocab": [
+        {
+          "word": "transactional",
+          "pos": "adj.",
+          "zh": "交易性的、按交易计算的",
+          "note": "活跃 Anki 词；强调“付费就可以买到服务”的理解方式。"
+        },
+        {
+          "word": "expectation",
+          "pos": "n.",
+          "zh": "期待、行为要求",
+          "note": "此处是群体认为彼此应该怎样行动的规范。"
+        }
+      ],
+      "phrases": [
+        {
+          "en": "may have become",
+          "zh": "可能已经转变成",
+          "note": "may + have + 过去分词，对过去发生的心理或意义变化作不确定推测。"
+        }
+      ],
+      "grammar": [
+        {
+          "label": "may have done 的推测范围",
+          "focus": "may have become a transactional exchange",
+          "body": "may have become 不是已证明的客观机制，而是对可能变化的推测。to respect... 后置修饰 expectation，说明期待的具体内容。",
+          "tag": "限定词避坑"
+        }
+      ]
+    },
+    "p5s3": {
+      "translation": "这种解释有道理，但实验没有直接确定每一位家长内心的动机。",
+      "readingSteps": [
+        {
+          "role": "并列分句一 · 评价解释",
+          "en": "This interpretation is plausible",
+          "zh": "这种解释是可信的"
+        },
+        {
+          "role": "but 并列分句二",
+          "en": "but the experiment did not directly establish each parent’s private motive",
+          "zh": "但实验未直接确定每位家长内心的动机"
+        }
+      ],
+      "vocab": [
+        {
+          "word": "plausible",
+          "pos": "adj.",
+          "zh": "合理可信的、说得通的",
+          "note": "低于 proved / established 的证据强度。"
+        },
+        {
+          "word": "motive",
+          "pos": "n.",
+          "zh": "动机",
+          "note": "促使行动的内在原因，与观测到的行为不同。"
+        }
+      ],
+      "phrases": [
+        {
+          "en": "did not directly establish",
+          "zh": "没有直接确立",
+          "note": "限制证据能够证明的内容，不是否认观察到迟接增加。"
+        }
+      ],
+      "grammar": [
+        {
+          "label": "did not 与 directly 的证据边界",
+          "focus": "did not directly establish each parent’s private motive",
+          "body": "宾语是 each parent’s private motive，否定的是对每个个体心理动机的直接确定，不是否定研究的全部结果。This interpretation 回指上一句交易化解释。",
+          "tag": "限定词避坑"
+        }
+      ]
+    },
+    "p5s4": {
+      "translation": "研究只涉及一个有限场景和一种罚款设计，因此不能据此说明惩罚通常会鼓励不良行为。",
+      "readingSteps": [
+        {
+          "role": "原因分句",
+          "en": "The study involved one limited setting and one fine design",
+          "zh": "研究涉及一个有限场景与一种罚款设计"
+        },
+        {
+          "role": "so 结果主干",
+          "en": "so it does not show",
+          "zh": "所以它并不能表明"
+        },
+        {
+          "role": "that 宾语从句",
+          "en": "that penalties generally encourage bad behavior",
+          "zh": "惩罚通常鼓励不良行为"
+        }
+      ],
+      "vocab": [
+        {
+          "word": "setting",
+          "pos": "n.",
+          "zh": "背景、场景",
+          "note": "指研究发生的具体社会环境，不是设备设置。"
+        },
+        {
+          "word": "generally",
+          "pos": "adv.",
+          "zh": "通常、总体上",
+          "note": "正文明确拒绝这种跨环境概括。"
+        }
+      ],
+      "phrases": [
+        {
+          "en": "one fine design",
+          "zh": "一种罚款设计",
+          "note": "包括金额、规则与实施方式的特定组合；不覆盖所有处罚。"
+        }
+      ],
+      "grammar": [
+        {
+          "label": "否定的是广泛推广",
+          "focus": "does not show that penalties generally encourage bad behavior",
+          "body": "does not show 支配整个 that 从句：不能从这项有限研究推出“惩罚通常鼓励坏行为”。它并没有证明相反的普遍结论；样本边界仍要保留。",
+          "tag": "限定词避坑"
+        }
+      ]
+    },
+    "p5s5": {
+      "translation": "不同金额、执行方式或群体，可能产生不同反应。",
+      "readingSteps": [
+        {
+          "role": "并列主语",
+          "en": "Different amounts, enforcement, or communities",
+          "zh": "不同金额、执行方式或群体"
+        },
+        {
+          "role": "主干谓语与宾语",
+          "en": "may produce different responses",
+          "zh": "可能产生不同的反应"
+        }
+      ],
+      "vocab": [
+        {
+          "word": "enforcement",
+          "pos": "n.",
+          "zh": "执行、落实",
+          "note": "包括规则是否真正被检查、罚款是否真被收取。"
+        },
+        {
+          "word": "communities",
+          "pos": "n. pl.",
+          "zh": "群体、社区",
+          "note": "强调社会环境与规范可能不同。"
+        }
+      ],
+      "phrases": [
+        {
+          "en": "may produce",
+          "zh": "可能产生",
+          "note": "保留不确定性，不提前宣称更高罚款在任何地方都有效。"
+        }
+      ],
+      "grammar": [
+        {
+          "label": "may 的有限预测",
+          "focus": "may produce different responses",
+          "body": "may 表示因条件不同而出现不同结果的可能性，不能改写成“这些变化一定能解决问题”。主语中三项用 or 并列，均可能改变响应。",
+          "tag": "限定词避坑"
+        }
+      ]
+    },
+    "p5s6": {
+      "translation": "因此，严谨评估应该区分观察到的结果与提出的解释。",
+      "readingSteps": [
+        {
+          "role": "主干",
+          "en": "Careful evaluation should therefore distinguish the observed result",
+          "zh": "因此严谨评估应该区分观察到的结果"
+        },
+        {
+          "role": "from 对照对象",
+          "en": "from the proposed explanation",
+          "zh": "与提出的解释"
+        }
+      ],
+      "vocab": [
+        {
+          "word": "proposed",
+          "pos": "adj. / pp.",
+          "zh": "提出的、供检验的",
+          "note": "表示解释已被提出，不代表它已得到最终证实。"
+        }
+      ],
+      "phrases": [
+        {
+          "en": "distinguish the observed result from the proposed explanation",
+          "zh": "区分观察结果与提出的解释",
+          "note": "distinguish A from B 的两项分别是记录到的行为与其可能机制。"
+        }
+      ],
+      "grammar": [
+        {
+          "label": "distinguish A from B 的边界",
+          "focus": "distinguish the observed result from the proposed explanation",
+          "body": "distinguish 的宾语为 the observed result，from 后为另一对照项 the proposed explanation。两个过去分词 observed / proposed 分别作前置定语，提示两种证据地位。"
+        }
+      ]
+    },
+    "p6s1": {
+      "translation": "因此，设计者必须追问：除了看得见的价格，政策还改变了什么。",
+      "readingSteps": [
+        {
+          "role": "主干",
+          "en": "Designers must therefore ask",
+          "zh": "因此设计者必须追问"
+        },
+        {
+          "role": "what 宾语从句",
+          "en": "what a policy changes beyond the visible price",
+          "zh": "政策在可见价格之外改变了什么"
+        }
+      ],
+      "vocab": [
+        {
+          "word": "visible",
+          "pos": "adj.",
+          "zh": "可见的、明显的",
+          "note": "此处指规则中写明的金钱价格，区别于合作、规范等其他变化。"
+        }
+      ],
+      "phrases": [
+        {
+          "en": "beyond the visible price",
+          "zh": "在可见价格之外",
+          "note": "beyond 表超出某范围，不局限于空间上的更远。"
+        }
+      ],
+      "grammar": [
+        {
+          "label": "what 宾语从句与 must 的责任范围",
+          "focus": "what a policy changes beyond the visible price",
+          "body": "what 在从句中作 changes 的宾语，a policy 是主语。must 要求设计者检查影响范围，并不宣称每个政策都必定产生同一意外后果。",
+          "tag": "限定词避坑"
+        }
+      ]
+    },
+    "p6s2": {
+      "translation": "如果奖金奖励个人速度，而任务需要共同核查，团队可能会觉得很难达成共识。",
+      "readingSteps": [
+        {
+          "role": "主干 · find it + adj.",
+          "en": "A team may find it hard",
+          "zh": "团队可能觉得很难"
+        },
+        {
+          "role": "真正宾语 · 不定式",
+          "en": "to reach consensus",
+          "zh": "达成共识"
+        },
+        {
+          "role": "if 条件从句一",
+          "en": "if a bonus rewards individual speed",
+          "zh": "如果奖金奖励个人速度"
+        },
+        {
+          "role": "并列条件分句二",
+          "en": "but the task requires shared checking",
+          "zh": "而任务需要共同核查"
+        }
+      ],
+      "vocab": [
+        {
+          "word": "consensus",
+          "pos": "n.",
+          "zh": "共识、一致意见",
+          "note": "活跃 Anki 词；通常不可数，此处不用 a。"
+        },
+        {
+          "word": "bonus",
+          "pos": "n.",
+          "zh": "奖金、额外奖励",
+          "note": "在基本安排之外增加的报酬。"
+        }
+      ],
+      "phrases": [
+        {
+          "en": "reach consensus",
+          "zh": "达成共识",
+          "note": "reach 后直接接 consensus，不加 to。"
+        }
+      ],
+      "grammar": [
+        {
+          "label": "find it + adj. + to do",
+          "focus": "find it hard to reach consensus",
+          "body": "it 为形式宾语，真正被评价为“难”的事情是 to reach consensus。if 给定当前讨论的激励冲突条件，may 保留可能性；这不表示团队只有在这一种情况下才可能难以协调。",
+          "tag": "重点复现"
+        }
+      ]
+    },
+    "p6s3": {
+      "translation": "经理在引入奖金之前，可以先讨论员工预计它会怎样影响合作。",
+      "readingSteps": [
+        {
+          "role": "before 动名词时间状语",
+          "en": "Before introducing the bonus",
+          "zh": "在引入奖金之前"
+        },
+        {
+          "role": "主干",
+          "en": "managers could discuss",
+          "zh": "经理可以讨论"
+        },
+        {
+          "role": "how 宾语从句",
+          "en": "how workers expect it to affect cooperation",
+          "zh": "员工预计它会如何影响合作"
+        }
+      ],
+      "vocab": [
+        {
+          "word": "cooperation",
+          "pos": "n.",
+          "zh": "合作",
+          "note": "团队共同核查与相互帮助也是任务产出的一部分。"
+        }
+      ],
+      "phrases": [
+        {
+          "en": "expect it to affect cooperation",
+          "zh": "预计它会影响合作",
+          "note": "expect + 宾语 it + 不定式宾补，it 指 the bonus。"
+        }
+      ],
+      "grammar": [
+        {
+          "label": "before doing 与 expect 宾补",
+          "focus": "how workers expect it to affect cooperation",
+          "body": "how 从句作 discuss 的宾语；从句主语 workers，expect 的宾语 it 指奖金，to affect... 为宾补。could 表可采取的步骤，不是对必然效果的承诺。"
+        }
+      ]
+    },
+    "p6s4": {
+      "translation": "他们还应该观察，人们是否把精力从那些得不到奖励的重要任务上移走。",
+      "readingSteps": [
+        {
+          "role": "主干",
+          "en": "They should also observe",
+          "zh": "他们还应观察"
+        },
+        {
+          "role": "whether 宾语从句主干",
+          "en": "whether people shift effort away from important tasks",
+          "zh": "人们是否把精力从重要任务上转走"
+        },
+        {
+          "role": "that 定语从句",
+          "en": "that do not earn rewards",
+          "zh": "这些任务得不到奖励"
+        }
+      ],
+      "vocab": [
+        {
+          "word": "effort",
+          "pos": "n.",
+          "zh": "精力、努力",
+          "note": "通常不可数，这里指有限工作投入。"
+        }
+      ],
+      "phrases": [
+        {
+          "en": "shift effort away from",
+          "zh": "把精力从……转走",
+          "note": "away from 表示离开的方向，宾语 important tasks 是被减少投入的地方。"
+        }
+      ],
+      "grammar": [
+        {
+          "label": "whether 与 that 两层从句",
+          "focus": "whether people shift effort away from important tasks that do not earn rewards",
+          "body": "whether 引导整个待观察问题，that 从句仅修饰 tasks，说明这些重要任务没有奖励。不要把“不获奖”误当成人的属性。",
+          "tag": "重点复现"
+        }
+      ]
+    },
+    "p6s5": {
+      "translation": "目标是在规则仍可修改时尽早发现行为反应，避免预设每个人都有同样的动机。",
+      "readingSteps": [
+        {
+          "role": "主干 · 不定式表语",
+          "en": "The aim is to discover the response early",
+          "zh": "目的是尽早发现反应"
+        },
+        {
+          "role": "while 时间从句 · 被动",
+          "en": "while the rule can still be revised",
+          "zh": "在规则仍可修改的时候"
+        },
+        {
+          "role": "instead of 动名词对照",
+          "en": "instead of assuming everyone shares the same motive",
+          "zh": "而不是预设每个人动机相同"
+        }
+      ],
+      "vocab": [
+        {
+          "word": "revised",
+          "pos": "v. pp.",
+          "zh": "被修改、修订",
+          "note": "此处是调整规则，英式英语中的“复习”义不适用。"
+        }
+      ],
+      "phrases": [
+        {
+          "en": "instead of assuming",
+          "zh": "不去预设、而不预设",
+          "note": "of 为介词，后接 assuming；假设内容为 everyone shares...。"
+        }
+      ],
+      "grammar": [
+        {
+          "label": "while 时间关系与 instead of doing",
+          "focus": "while the rule can still be revised",
+          "body": "while 在这里表示“在仍能修改的阶段”，不同于前文对比数量与质量的 while。can still be revised 是情态动词被动式，强调修改机会尚存。"
+        }
+      ]
+    },
+    "p7s1": {
+      "translation": "合理的第一步，是进行一次小规模试行，并明确要测量的结果。",
+      "readingSteps": [
+        {
+          "role": "主语与系词",
+          "en": "A sensible first step is",
+          "zh": "合理的第一步是"
+        },
+        {
+          "role": "表语",
+          "en": "a small trial",
+          "zh": "一次小规模试行"
+        },
+        {
+          "role": "with 附带条件",
+          "en": "with a clear outcome to measure",
+          "zh": "并有明确要测量的结果"
+        }
+      ],
+      "vocab": [
+        {
+          "word": "trial",
+          "pos": "n.",
+          "zh": "试行、试验",
+          "note": "这里不是法庭审判，而是先小范围测试规则。"
+        },
+        {
+          "word": "outcome",
+          "pos": "n.",
+          "zh": "结果、产出效果",
+          "note": "应对应真实目标，而不只是容易计数的指标。"
+        }
+      ],
+      "phrases": [
+        {
+          "en": "a clear outcome to measure",
+          "zh": "明确的待测结果",
+          "note": "to measure 为不定式后置定语，说明 outcome 是要测量的对象。"
+        }
+      ],
+      "grammar": [
+        {
+          "label": "with 短语与不定式后置定语",
+          "focus": "with a clear outcome to measure",
+          "body": "with 短语修饰 trial，交代试行需要明确测量什么。to measure 后省略可由 outcome 补出的宾语，含义为“有一个明确的结果供我们测量”。"
+        }
+      ]
+    },
+    "p7s2": {
+      "translation": "对数据库团队，应统计准确且可用的记录，并记下纠错所花时间。",
+      "readingSteps": [
+        {
+          "role": "对象状语",
+          "en": "For the database team",
+          "zh": "对数据库团队而言"
+        },
+        {
+          "role": "祈使谓语一",
+          "en": "count accurate, usable records",
+          "zh": "统计准确可用的记录"
+        },
+        {
+          "role": "并列祈使谓语二",
+          "en": "and record the time",
+          "zh": "并记下时间"
+        },
+        {
+          "role": "过去分词后置定语",
+          "en": "spent correcting mistakes",
+          "zh": "花在纠正错误上的"
+        }
+      ],
+      "vocab": [
+        {
+          "word": "usable",
+          "pos": "adj.",
+          "zh": "可用的",
+          "note": "use + -able；有数量不一定有使用价值。"
+        },
+        {
+          "word": "record",
+          "pos": "v.",
+          "zh": "记录、记下",
+          "note": "本句 records 是名词复数，record 是动词，注意词性差别。"
+        }
+      ],
+      "phrases": [
+        {
+          "en": "spent correcting mistakes",
+          "zh": "花在纠错上的",
+          "note": "spend time doing sth. 结构的被动压缩，time 被提前修饰。"
+        }
+      ],
+      "grammar": [
+        {
+          "label": "并列祈使与 time 的后置定语",
+          "focus": "count accurate, usable records and record the time spent correcting mistakes",
+          "body": "count 和 record 两个动词并列，省略共同主语 you。spent correcting mistakes 修饰 time，相当于 time that is spent correcting mistakes，不能误接到 records 上。",
+          "tag": "省略陷阱"
+        }
+      ]
+    },
+    "p7s3": {
+      "translation": "把这些结果与使用原规则的相似团队的结果作比较，并检查差异是否持续。",
+      "readingSteps": [
+        {
+          "role": "祈使谓语一",
+          "en": "Compare these results with those of a similar team",
+          "zh": "将这些结果与相似团队的结果作比较"
+        },
+        {
+          "role": "现在分词后置定语",
+          "en": "using the previous rule",
+          "zh": "该团队使用原规则"
+        },
+        {
+          "role": "并列祈使谓语二与宾语从句",
+          "en": "and check whether any difference lasts",
+          "zh": "并检查任何差异是否持续"
+        }
+      ],
+      "vocab": [
+        {
+          "word": "lasts",
+          "pos": "v.",
+          "zh": "持续",
+          "note": "熟词词性：此处是动词，不是形容词“最后的”。"
+        },
+        {
+          "word": "previous",
+          "pos": "adj.",
+          "zh": "先前的、原来的",
+          "note": "与试行后的新规则形成对照。"
+        }
+      ],
+      "phrases": [
+        {
+          "en": "check whether",
+          "zh": "核查是否",
+          "note": "whether 引出尚待证实的问题，不预设一定存在持久效果。"
+        }
+      ],
+      "grammar": [
+        {
+          "label": "those 的替代与 using 的修饰对象",
+          "focus": "with those of a similar team using the previous rule",
+          "body": "those 替代复数 results，those of a similar team 即相似团队的结果，保证比较的是结果与结果。using the previous rule 后置修饰 team；whether 从句作 check 的宾语，核查差异是否持续。",
+          "tag": "省略陷阱"
+        }
+      ]
+    },
+    "p7s4": {
+      "translation": "除非证据支持真实目标得到改善，否则被奖励指标上的高分仍不足以证明成功。",
+      "readingSteps": [
+        {
+          "role": "unless 条件从句",
+          "en": "Unless the evidence supports improvement in the real goal",
+          "zh": "除非证据支持真实目标有改善"
+        },
+        {
+          "role": "主语",
+          "en": "a higher score on the rewarded measure",
+          "zh": "被奖励指标上的更高得分"
+        },
+        {
+          "role": "系表谓语",
+          "en": "is insufficient",
+          "zh": "仍不充分"
+        }
+      ],
+      "vocab": [
+        {
+          "word": "insufficient",
+          "pos": "adj.",
+          "zh": "不足的、不充分的",
+          "note": "in- 否定前缀；这里省略“足以证明规则成功”的判断目的。"
+        },
+        {
+          "word": "measure",
+          "pos": "n.",
+          "zh": "衡量指标",
+          "note": "不是动词“测量”；rewarded measure 指报酬挂钩的那项指标。"
+        }
+      ],
+      "phrases": [
+        {
+          "en": "on the rewarded measure",
+          "zh": "在被奖励的指标上",
+          "note": "on 限定 score 所处的维度，不能把一种分数等同于全部目标。"
+        }
+      ],
+      "grammar": [
+        {
+          "label": "unless 的条件方向",
+          "focus": "Unless the evidence supports improvement in the real goal",
+          "body": "unless 相当于 if ... not：若证据不支持真实目标改善，指标高分就不足。主句不是说提高分数一定没用，而是要求更完整的成功证据。",
+          "tag": "限定词避坑"
+        }
+      ]
+    },
+    "p7s5": {
+      "translation": "激励通过人的决定起作用，因此政策评估必须同时考察预期目标和规则实际鼓励的行为。",
+      "readingSteps": [
+        {
+          "role": "原因分句",
+          "en": "Incentives work through people’s decisions",
+          "zh": "激励通过人的决定发挥作用"
+        },
+        {
+          "role": "so 结果主干",
+          "en": "so policy evaluation must examine",
+          "zh": "因此政策评估必须考察"
+        },
+        {
+          "role": "both ... and ... 并列宾语",
+          "en": "both the intended target and the behavior",
+          "zh": "预期目标和实际行为两者"
+        },
+        {
+          "role": "省略关系代词的定语从句",
+          "en": "the rule actually encourages",
+          "zh": "规则实际鼓励的"
+        }
+      ],
+      "vocab": [
+        {
+          "word": "intended",
+          "pos": "adj. / pp.",
+          "zh": "预期的、计划实现的",
+          "note": "修饰 target，与规则实际产生的行为反应分开核对。"
+        }
+      ],
+      "phrases": [
+        {
+          "en": "both the intended target and the behavior",
+          "zh": "预期目标与行为两方面",
+          "note": "both A and B 要同时考虑两项，不能只看其中一个。"
+        }
+      ],
+      "grammar": [
+        {
+          "label": "both 并列宾语与定语从句空位",
+          "focus": "the behavior the rule actually encourages",
+          "body": "behavior 后省略 that / which，从句主语 the rule，宾语为空并回指 behavior。must 指评估时两方面都要查证，不是说实际行为总会偏离目标。",
+          "tag": "限定词避坑"
+        }
+      ]
+    }
+  },
+  "queued": true,
+  "answers": {},
+  "notes": [],
+  "addedAt": "2026-12-09T23:47:50.987193+08:00"
+}

@@ -1,0 +1,80 @@
+{
+  "id": "cet4-202412-set2-backtranslation-01",
+  "title": "四级真题回译 · 理财与环境",
+  "level": "CET-4",
+  "exam": {
+    "type": "CET-4",
+    "year": 2024,
+    "month": 12,
+    "set": 2
+  },
+  "source": {
+    "kind": "past-paper",
+    "materialLabel": "2024年12月四级真题第2套 · 仔细阅读原文选句",
+    "path": "四级真题/2024年12月CET4（三套全）/2024年12月第2套英语四级真题.pdf",
+    "page": "Section C · Passage One 印刷页16（PDF第7页）；Passage Two 印刷页17（PDF第9页）"
+  },
+  "questions": [
+    {
+      "id": "q1",
+      "english": "As a university student, I’ve come to realise just how little I know about money.",
+      "chinese": "作为一名大学生，我逐渐意识到自己对金钱的了解竟然如此之少。",
+      "vocabulary": [
+        {"term": "come to realise", "meaning": "逐渐意识到；realise 是 realize 的英式拼写"},
+        {"term": "just how little", "meaning": "竟然如此之少；just 在这里加强语气"}
+      ],
+      "hints": [
+        "先说自己的身份，再表达「逐渐意识到」和意识到的内容。",
+        "后半部分是完整的意思：自己对金钱了解得很少，并强调这个程度。"
+      ],
+      "explanation": "As a university student 表示「作为一名大学生」；have come to realise 表示逐渐意识到；how little I know about money 是 realise 的宾语从句，意为「我对金钱了解得有多么少」，其中 little 表示很少，just 加强语气。",
+      "source": {
+        "materialLabel": "2024年12月四级第2套 · 仔细阅读 Passage One 第1段",
+        "path": "四级真题/2024年12月CET4（三套全）/2024年12月第2套英语四级真题.pdf",
+        "page": "原卷印刷页16，PDF第7页"
+      }
+    },
+    {
+      "id": "q2",
+      "english": "These farms will then have to be shifted to cooler mountainous areas, which are the natural habitat of wildlife.",
+      "chinese": "这些种植园随后将不得不迁往更凉爽的山区，而那些山区是野生动物的天然栖息地。",
+      "vocabulary": [
+        {"term": "be shifted to", "meaning": "被迁移到；shift 在这里表示转移"},
+        {"term": "mountainous areas", "meaning": "山区"},
+        {"term": "natural habitat", "meaning": "天然栖息地"},
+        {"term": "wildlife", "meaning": "野生动物"}
+      ],
+      "hints": [
+        "先说明这些种植园将不得不被迁到哪里，再补充说明山区。",
+        "「不得不被迁移」要体现被动；后半句补充说明前面提到的山区。"
+      ],
+      "explanation": "will have to 表示将来不得不；be shifted to 是被动语态，表示被迁往。逗号后的 which 引导非限制性定语从句，指前面的 cooler mountainous areas，即山区，而非种植园。the natural habitat of wildlife 是「野生动物的天然栖息地」。",
+      "source": {
+        "materialLabel": "2024年12月四级第2套 · 仔细阅读 Passage Two 第3段",
+        "path": "四级真题/2024年12月CET4（三套全）/2024年12月第2套英语四级真题.pdf",
+        "page": "原卷印刷页17，PDF第9页"
+      }
+    },
+    {
+      "id": "q3",
+      "english": "In the same way that learning a language or new skills takes time, building financial skills requires practice and years to gradually accumulate bits and pieces of knowledge.",
+      "chinese": "正如学习语言或新技能需要时间一样，培养理财能力也需要实践和多年的时间，才能逐渐积累零零碎碎的知识。",
+      "vocabulary": [
+        {"term": "in the same way that", "meaning": "正如……一样"},
+        {"term": "financial skills", "meaning": "理财能力"},
+        {"term": "gradually accumulate", "meaning": "逐渐积累"},
+        {"term": "bits and pieces of knowledge", "meaning": "零零碎碎的知识"}
+      ],
+      "hints": [
+        "句子先比较学习语言和培养理财能力，再说明培养理财能力需要什么。",
+        "「培养理财能力」是后半句的主语；最后用不定式说明积累知识。"
+      ],
+      "explanation": "In the same way that ... 表示「正如……一样」。learning a language or new skills 和 building financial skills 都是动名词短语，在各自分句中作主语；requires 是后半句的谓语。bits and pieces of knowledge 指零散的知识。",
+      "source": {
+        "materialLabel": "2024年12月四级第2套 · 仔细阅读 Passage One 第8段",
+        "path": "四级真题/2024年12月CET4（三套全）/2024年12月第2套英语四级真题.pdf",
+        "page": "原卷印刷页16，PDF第7页"
+      }
+    }
+  ]
+}

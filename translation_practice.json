@@ -1,0 +1,40 @@
+{
+  "id": "translation-20261205-01",
+  "title": "回译练习",
+  "questions": [
+    {
+      "id": "q1",
+      "english": "Even though the weather was bad, the meeting still took place yesterday.",
+      "chinese": "尽管天气不好，这场会议还是在昨天举行了。",
+      "vocabulary": [
+        {"term": "even though", "meaning": "尽管；后接完整句子"},
+        {"term": "take place", "meaning": "举行；句中 took place 是过去式"}
+      ],
+      "hints": ["先确定句子的主干：会议昨天举行。", "表示让步的词后面，可以接完整句子。"],
+      "explanation": "Even though 引导让步状语从句，后面接完整的主语和谓语。take place 意为「举行」，过去式是 took place。"
+    },
+    {
+      "id": "q2",
+      "english": "Scientists have discovered a new variant of the virus.",
+      "chinese": "科学家发现了这种病毒的一个新变体。",
+      "vocabulary": [
+        {"term": "variant", "meaning": "变体"},
+        {"term": "virus", "meaning": "病毒"},
+        {"term": "discover", "meaning": "发现"}
+      ],
+      "hints": ["主语是科学家，动作是发现了。", "把「这种病毒的一个新变体」作为发现的对象。"],
+      "explanation": "a variant of the virus 意为「这种病毒的一个变体」。这里用现在完成时表示已经发现，也可根据语境用一般过去时 discovered。"
+    },
+    {
+      "id": "q3",
+      "english": "I find it difficult to stick to a good habit every day, but I want to keep trying.",
+      "chinese": "我发现每天坚持一个好习惯很困难，但我想继续努力。",
+      "vocabulary": [
+        {"term": "stick to", "meaning": "坚持（习惯、计划等）"},
+        {"term": "keep trying", "meaning": "继续努力"}
+      ],
+      "hints": ["先表达「我发现……很困难」，再用 but 连接后半句。", "可以用 it 暂代后面的不定式，描述做某事很困难。"],
+      "explanation": "find it difficult to do 表示「发现做某事很困难」，it 先占宾语位置，真正要做的事由后面的 to do 说明；stick to a habit 指坚持一个习惯。"
+    }
+  ]
+}

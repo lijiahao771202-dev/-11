@@ -1,0 +1,150 @@
+.bt-editor[hidden] { display: none; }
+
+/* Editing, sentence revisions, and source text share one writing surface. */
+.bt-workbench {
+  --bt-writing-font: -apple-system, BlinkMacSystemFont, "PingFang SC", "Microsoft YaHei", sans-serif;
+  --bt-writing-size: 18px;
+  --bt-writing-line: 1.85;
+  margin: 12px 0 0;
+  padding: 14px 18px 17px;
+  border: 1px solid var(--border, #dce5df);
+  border-radius: 12px;
+  background: var(--card, #fff);
+  color: var(--foreground, #29392f);
+  transition: border-color .15s ease, box-shadow .15s ease;
+}
+.bt-workbench:focus-within {
+  border-color: var(--primary, #50765c);
+  box-shadow: 0 0 0 2px color-mix(in srgb, var(--primary, #50765c) 10%, transparent);
+}
+.bt-workbench-head {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 8px;
+  min-height: 34px;
+  margin-bottom: 5px;
+}
+.bt-workbench-head .bt-label {
+  margin: 0;
+  color: var(--muted-foreground, #717b75);
+  font-size: 12px;
+  font-weight: 550;
+}
+.bt-workbench-head button, .bt-compare-tools button {
+  min-height: 44px;
+  padding: 4px 8px;
+  border: 0;
+  border-radius: 6px;
+  background: transparent;
+  color: var(--primary, #3d7253);
+  font: inherit;
+  font-size: 12px;
+  cursor: pointer;
+}
+.bt-workbench-head button:hover, .bt-compare-tools button:hover { background: var(--secondary, #edf5ee); }
+.bt-workbench-head button:focus-visible, .bt-compare-tools button:focus-visible { outline: 2px solid var(--primary, #50765c); outline-offset: 2px; }
+.bt-workbench .bt-input, .bt-workbench .bt-compare-sentence {
+  margin: 0;
+  color: var(--foreground, #29392f);
+  font-family: var(--bt-writing-font);
+  font-size: var(--bt-writing-size);
+  font-weight: 400;
+  line-height: var(--bt-writing-line);
+  letter-spacing: normal;
+  overflow-wrap: anywhere;
+}
+.bt-workbench .bt-input {
+  display: block;
+  box-sizing: border-box;
+  width: 100%;
+  min-height: 76px;
+  padding: 0;
+  border: 0;
+  border-radius: 0;
+  outline: none;
+  resize: none;
+  overflow: hidden;
+  background: transparent;
+}
+.bt-workbench .bt-input:focus { border: 0; outline: none; box-shadow: none; }
+.bt-workbench [hidden] { display: none; }
+.bt-workbench .bt-compare-answer { white-space: pre-wrap; }
+.bt-inline-reference {
+  margin-top: 12px;
+  padding-top: 12px;
+  border-top: 1px solid var(--border, #e6ebe6);
+}
+.bt-inline-reference h3 {
+  margin: 0 0 6px;
+  color: var(--muted-foreground, #717b75);
+  font-size: 12px;
+  font-weight: 550;
+}
+.bt-inline-reference .bt-compare-sentence { white-space: pre-wrap; }
+.bt-workbench .bt-inline-reference .bt-compare-sentence { color: var(--foreground, #29392f); }
+.bt-workbench-note, .bt-check-note {
+  margin: 10px 0 0;
+  color: var(--muted-foreground, #717b75);
+  font-size: 12px;
+  line-height: 1.6;
+}
+.bt-workbench-note button {
+  min-height: 44px;
+  padding: 4px 8px;
+  border: 0;
+  border-radius: 6px;
+  background: transparent;
+  color: var(--primary, #3d7253);
+  font: inherit;
+  cursor: pointer;
+}
+
+.bt-workbench .bt-compare-change, .bt-compare .bt-compare-change {
+  display: inline-flex;
+  align-items: baseline;
+  flex-wrap: wrap;
+  gap: 5px;
+  max-width: 100%;
+  min-height: 44px;
+  margin: 0 1px;
+  padding: 1px 5px;
+  border: 0;
+  border-bottom: 1px dashed #b89963;
+  border-radius: 4px;
+  background: #f7f0e3;
+  color: #735936;
+  font: inherit;
+  line-height: inherit;
+  vertical-align: baseline;
+  white-space: pre-wrap;
+  text-align: left;
+  cursor: pointer;
+  transition: background .15s ease;
+}
+.bt-workbench .bt-compare-change:hover, .bt-compare .bt-compare-change:hover { background: #eee2ca; }
+.bt-workbench .bt-compare-change:focus-visible, .bt-compare .bt-compare-change:focus-visible { outline: 2px solid var(--primary, #50765c); outline-offset: 3px; }
+.bt-compare-old { text-decoration: underline wavy #bd9353; text-underline-offset: 4px; }
+.bt-compare-symbol { color: #9c9c85; font-size: .72em; }
+.bt-compare-suggestion { color: #3d7253; }
+.bt-workbench .bt-compare-insert, .bt-compare .bt-compare-insert { background: #edf5ee; border-bottom-color: #9db6a4; }
+.bt-compare-remove .bt-compare-old { text-decoration: line-through; text-decoration-color: #af8f68; }
+
+/* Compatibility for callers using the earlier standalone comparison API. */
+.bt-compare-tools { display: flex; justify-content: flex-end; margin-top: 4px; }
+.bt-compare {
+  margin: 18px 0 8px;
+  padding: 18px 20px 14px;
+  border: 1px solid #dce5df;
+  border-radius: 12px;
+  background: #fff;
+}
+.bt-compare h3 { margin: 0 0 6px; color: #717b75; font-size: 12px; font-weight: 550; }
+.bt-compare .bt-compare-sentence { margin: 0; color: #29392f; font: 400 18px/1.85 -apple-system, BlinkMacSystemFont, "PingFang SC", sans-serif; white-space: pre-wrap; overflow-wrap: anywhere; }
+.bt-compare .bt-compare-note { margin: 11px 0 0; color: #7a827a; font-size: 12px; line-height: 1.6; }
+.bt-compare-tools + .bt-compare { margin-top: 0; }
+@media (max-width: 600px) {
+  .bt-workbench { --bt-writing-size: 17px; padding: 12px 14px 14px; border-radius: 10px; }
+  .bt-compare { padding: 15px 14px 12px; }
+}

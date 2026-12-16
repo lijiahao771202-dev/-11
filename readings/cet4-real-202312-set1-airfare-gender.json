@@ -1,0 +1,712 @@
+{
+  "id": "cet4-real-202312-set1-airfare-gender",
+  "title": "2023年12月四级真题 · 性别与商务机票价格",
+  "level": "CET-4",
+  "subtitle": "第1套 · Section C · Passage Two · 第51—55题",
+  "exam": {
+    "type": "CET-4",
+    "year": 2023,
+    "month": 12,
+    "set": 1,
+    "passage": 2
+  },
+  "source": {
+    "kind": "past-paper",
+    "path": "四级真题/2023年12月CET4/2023年12月大学英语四级考试真题 卷1 .pdf",
+    "answerPath": "四级真题/2023年12月CET4/2023年12月大学英语四级考试答案及解析 卷1 .pdf",
+    "materialLabel": "2023年12月英语四级真题第1套（本地原卷与答案解析）",
+    "page": "原卷PDF第7—8页，Section C，Passage Two，Questions 51—55",
+    "setNumberNote": "套号按本地原卷文件标注为第1套；答案与同套本地解析PDF核对。"
+  },
+  "paragraphs": [
+    {
+      "label": "P1",
+      "sentences": [
+        {
+          "sid": "p1s1",
+          "html": "Female employees consistently pay lower airfares than men do for the same flights because they tend to book earlier."
+        },
+        {
+          "sid": "p1s2",
+          "html": "We compared the airfare paid by employees in the same position within a company for the same class of travel and used a common statistical technique to account for other factors that might affect differences in airfares."
+        },
+        {
+          "sid": "p1s3",
+          "html": "We found that women paid on average $18 less per ticket than their male colleagues."
+        },
+        {
+          "sid": "p1s4",
+          "html": "Further investigation allowed us to conclude that this gap is largely explained by the fact that women tended to book earlier than men, 1.8 days on average."
+        }
+      ]
+    },
+    {
+      "label": "P2",
+      "sentences": [
+        {
+          "sid": "p2s1",
+          "html": "We wanted to determine what was causing these gender differences in booking business trips so we tested a variety of possible explanations, such as women choosing to plan ahead or male frequent travelers being inclined to book late."
+        },
+        {
+          "sid": "p2s2",
+          "html": "None of these explained away the gender gap, so we applied data collected from surveys that express consumer preferences that play a central role in economic decisions, such as patience and risk avoidance."
+        }
+      ]
+    },
+    {
+      "label": "P3",
+      "sentences": [
+        {
+          "sid": "p3s1",
+          "html": "We found that only the concept of \"negative reciprocity\"—in which an employee who feels unfairly treated engages in negative behaviors, such as spending their company's money less carefully—explains these differences."
+        },
+        {
+          "sid": "p3s2",
+          "html": "The surveys showed men tend to exhibit more of these negative behaviors than women."
+        },
+        {
+          "sid": "p3s3",
+          "html": "This isn't to say that all men engage in these behaviors—or that booking relatively late is a sign of abnormal behavior."
+        },
+        {
+          "sid": "p3s4",
+          "html": "It only means that the gender gap disappears when we plug in the negative reciprocity variable."
+        }
+      ]
+    },
+    {
+      "label": "P4",
+      "sentences": [
+        {
+          "sid": "p4s1",
+          "html": "Prior research on negative reciprocity among workers found that it can result in lower employee motivation, business performance and workplace morale and culture."
+        }
+      ]
+    },
+    {
+      "label": "P5",
+      "sentences": [
+        {
+          "sid": "p5s1",
+          "html": "Our results show another way these negative behaviors can manifest themselves, like in airline bookings, and add to evidence that women are less likely to engage in them."
+        }
+      ]
+    },
+    {
+      "label": "P6",
+      "sentences": [
+        {
+          "sid": "p6s1",
+          "html": "Companies spend significant sums of money on business travel."
+        },
+        {
+          "sid": "p6s2",
+          "html": "While that $18 difference per ticket may seem small, it adds up."
+        },
+        {
+          "sid": "p6s3",
+          "html": "Our analysis suggests early booking by women can translate into savings of $1 million a year for a large multinational company with 20,000 regular travelers."
+        }
+      ]
+    }
+  ],
+  "questions": [
+    {
+      "number": 51,
+      "prompt": "What did the author's team conclude about the gender difference in airfares from their further investigation?",
+      "promptZh": "作者的团队通过进一步调查，对机票价格的性别差异得出了什么结论？",
+      "options": [
+        "A) It is largely attributed to women booking earlier than men.",
+        "B) It is largely explained by women's choosing cheaper flights.",
+        "C) It is mainly accounted for by male employees' readiness to pay more.",
+        "D) It is due to the fact that women care more about their company's money."
+      ],
+      "optionsZh": [
+        "这主要归因于女性比男性更早预订。",
+        "这主要是因为女性选择了更便宜的航班。",
+        "这主要是因为男性员工更愿意支付更多费用。",
+        "这是因为女性更在意公司的钱。"
+      ],
+      "answerIndex": 0,
+      "evidenceSid": "p1s4",
+      "cat": "四级真题阅读 · 2023年12月第1套 · 性别与机票价格",
+      "pill": "因果细节",
+      "hints": [
+        {
+          "title": "定位 further investigation",
+          "body": "直接看第二段结尾的结论句。"
+        },
+        {
+          "title": "抓数字和比较对象",
+          "body": "原文说女性平均比男性早多少天订票？这解释了什么差距？"
+        }
+      ],
+      "explain": "进一步调查得出的结论是，女性通常比男性更早订票，平均早 1.8 天，这在很大程度上解释了机票价格差距，因此 A 正确。其他选项不是该调查得出的结论。"
+    },
+    {
+      "number": 52,
+      "prompt": "What did the researchers want to determine by testing a variety of possible explanations?",
+      "promptZh": "研究人员通过检验各种可能的解释，想确定什么？",
+      "options": [
+        "A) What made male frequent travelers book air tickets late.",
+        "B) What caused women to plan ahead in booking business trips.",
+        "C) What motivated women to book cheaper flights.",
+        "D) What accounted for the gender gap in airfares."
+      ],
+      "optionsZh": [
+        "是什么让经常出差的男性较晚预订机票。",
+        "是什么导致女性提前计划商务行程。",
+        "是什么促使女性预订更便宜的航班。",
+        "是什么造成了机票价格的性别差距。"
+      ],
+      "answerIndex": 3,
+      "evidenceSid": "p2s1",
+      "cat": "四级真题阅读 · 2023年12月第1套 · 性别与机票价格",
+      "pill": "研究目的",
+      "hints": [
+        {
+          "title": "看 wanted to determine",
+          "body": "题干复现了第三段开头的研究目的，先找 determine 后面的宾语从句。"
+        },
+        {
+          "title": "看总括范围",
+          "body": "女性提前计划和男性晚订票只是 possible explanations，研究真正要解释的是哪个总体现象？"
+        }
+      ],
+      "explain": "研究人员想弄清楚造成商务行程预订性别差异的原因，也就是机票价格的 gender gap。A、B、C 都只是文中举出的可能解释，不是最终研究目标。"
+    },
+    {
+      "number": 53,
+      "prompt": "What happened when the negative reciprocity variable was taken into account?",
+      "promptZh": "当把“消极互惠”变量考虑进去时，发生了什么？",
+      "options": [
+        "A) Both men and women were found to engage in negative behaviors.",
+        "B) Neither men nor women viewed booking late as a bad behavior.",
+        "C) The gender difference in airfare expenses no longer existed.",
+        "D) The gender gap tended to narrow to a significant degree."
+      ],
+      "optionsZh": [
+        "研究发现男性和女性都会做出负面行为。",
+        "男性和女性都不认为晚订票是不良行为。",
+        "机票费用的性别差异不再存在。",
+        "性别差距趋于明显缩小。"
+      ],
+      "answerIndex": 2,
+      "evidenceSid": "p3s4",
+      "cat": "四级真题阅读 · 2023年12月第1套 · 性别与机票价格",
+      "pill": "结果推断",
+      "hints": [
+        {
+          "title": "看 disappears",
+          "body": "定位 gender gap disappears when...，注意 disappears 的结果是“消失”还是“缩小”。"
+        },
+        {
+          "title": "注意变量作用",
+          "body": "plug in the variable 后，原来的差距发生了什么变化？"
+        }
+      ],
+      "explain": "原文明确说，加入消极互惠变量后，gender gap disappears，即性别差距消失。因此 C 正确；D 的“缩小”弱化了原文结论。"
+    },
+    {
+      "number": 54,
+      "prompt": "What did prior research on negative reciprocity among workers find?",
+      "promptZh": "此前关于员工之间消极互惠的研究发现了什么？",
+      "options": [
+        "A) It can do more harm to the workplace than to employees.",
+        "B) It contributes to the male-female divide in the workplace.",
+        "C) It proves to be counterproductive in a number of ways.",
+        "D) It can result in increasing labor-management conflicts."
+      ],
+      "optionsZh": [
+        "它对工作场所造成的伤害可能大于对员工造成的伤害。",
+        "它加剧了职场中的男女分化。",
+        "事实证明，它在许多方面都会产生反效果。",
+        "它可能导致劳资冲突增加。"
+      ],
+      "answerIndex": 2,
+      "evidenceSid": "p4s1",
+      "cat": "四级真题阅读 · 2023年12月第1套 · 性别与机票价格",
+      "pill": "概括推断",
+      "hints": [
+        {
+          "title": "看列举后果",
+          "body": "原文列出 employee motivation、business performance、workplace morale and culture 的哪些变化？"
+        },
+        {
+          "title": "找概括词",
+          "body": "多个负面后果可以概括为“在许多方面适得其反”。"
+        }
+      ],
+      "explain": "原文列举了员工积极性下降、业务绩效降低、工作场所士气和文化受损，这些都说明消极互惠会在多个方面产生反效果，C 最准确。"
+    },
+    {
+      "number": 55,
+      "prompt": "What does the author emphasize about their analysis in the last paragraph?",
+      "promptZh": "在最后一段中，作者强调他们的分析具有什么作用？",
+      "options": [
+        "A) It can help companies increase their savings significantly.",
+        "B) It can duly contribute to companies' business performance.",
+        "C) It can translate women's booking practice into men's behavior.",
+        "D) It can enhance large multinational companies' competitiveness."
+      ],
+      "optionsZh": [
+        "它可以帮助公司大幅增加节省的开支。",
+        "它可以适当地促进公司的业务表现。",
+        "它可以把女性的订票做法转化成男性的行为。",
+        "它可以增强大型跨国公司的竞争力。"
+      ],
+      "answerIndex": 0,
+      "evidenceSid": "p6s3",
+      "cat": "四级真题阅读 · 2023年12月第1套 · 性别与机票价格",
+      "pill": "主旨细节",
+      "hints": [
+        {
+          "title": "定位最后数字",
+          "body": "看最后一句的 $1 million a year 对哪个公司意味着什么。"
+        },
+        {
+          "title": "不要过度推断",
+          "body": "原文直接说的是 savings，不是竞争力或业务绩效。"
+        }
+      ],
+      "explain": "最后一句强调，女性提前订票对大型跨国公司一年可能节省 100 万美元，因此 A 直接对应原文。D 把节省开支过度推断成提高竞争力。"
+    }
+  ],
+  "sentenceAnalysis": {
+    "p1s1": {
+      "translation": "对于同一趟航班，女性员工支付的机票价格一直低于男性，因为她们往往更早订票。",
+      "readingSteps": [
+        {
+          "en": "Female employees consistently pay lower airfares than men do",
+          "zh": "女性员工一直支付比男性低的机票价格"
+        },
+        {
+          "en": "for the same flights",
+          "zh": "对于同一趟航班"
+        },
+        {
+          "en": "because they tend to book earlier",
+          "zh": "因为她们往往更早预订"
+        }
+      ],
+      "grammar": [
+        {
+          "focus": "than men do",
+          "label": "比较结构中的 do 代替",
+          "body": "do 代替 pay lower airfares，避免重复；than men do 就是“比男性支付得低”。"
+        },
+        {
+          "focus": "tend to book earlier",
+          "label": "tend to do",
+          "body": "tend to 表示“往往、倾向于”；earlier 是比较级，暗含比男性更早。"
+        }
+      ]
+    },
+    "p1s2": {
+      "translation": "我们比较了同一家公司中相同职位员工为同一舱位支付的机票价格，并使用一种常见的统计方法，控制其他可能影响机票价格差异的因素。",
+      "readingSteps": [
+        {
+          "en": "We compared the airfare paid by employees in the same position within a company",
+          "zh": "我们比较了公司内同一职位员工支付的机票价格"
+        },
+        {
+          "en": "for the same class of travel",
+          "zh": "针对同一舱位"
+        },
+        {
+          "en": "and used a common statistical technique",
+          "zh": "并使用一种常见的统计方法"
+        },
+        {
+          "en": "to account for other factors that might affect differences in airfares",
+          "zh": "来考虑可能影响机票价格差异的其他因素"
+        }
+      ],
+      "grammar": [
+        {
+          "focus": "the airfare paid by employees",
+          "label": "过去分词短语后置修饰",
+          "body": "paid by employees 修饰 airfare，意思是“员工支付的机票价格”；paid 在这里是被动含义。"
+        },
+        {
+          "focus": "to account for other factors",
+          "label": "不定式表目的",
+          "body": "to account for 表示使用统计方法的目的；account for 在此是“考虑、解释”。"
+        }
+      ]
+    },
+    "p1s3": {
+      "translation": "我们发现，女性每张票平均比男性同事少支付18美元。",
+      "readingSteps": [
+        {
+          "en": "We found that",
+          "zh": "我们发现"
+        },
+        {
+          "en": "women paid on average $18 less per ticket",
+          "zh": "女性每张票平均少支付18美元"
+        },
+        {
+          "en": "than their male colleagues",
+          "zh": "比她们的男性同事"
+        }
+      ],
+      "grammar": [
+        {
+          "focus": "$18 less per ticket",
+          "label": "数量差异表达",
+          "body": "less 表示少支付的金额；per ticket 表示“每张票”。"
+        }
+      ]
+    },
+    "p1s4": {
+      "translation": "进一步调查使我们得出结论：这种差距主要是因为女性往往比男性更早订票，平均早1.8天。",
+      "readingSteps": [
+        {
+          "en": "Further investigation allowed us to conclude",
+          "zh": "进一步调查使我们得出结论"
+        },
+        {
+          "en": "that this gap is largely explained by the fact",
+          "zh": "这种差距在很大程度上可以由这一事实解释"
+        },
+        {
+          "en": "that women tended to book earlier than men",
+          "zh": "女性往往比男性更早订票"
+        },
+        {
+          "en": "1.8 days on average",
+          "zh": "平均早1.8天"
+        }
+      ],
+      "grammar": [
+        {
+          "focus": "is largely explained by the fact that",
+          "label": "被动 + the fact that",
+          "body": "be explained by 表示“由……解释”；the fact that 后面是具体事实内容。"
+        }
+      ]
+    },
+    "p2s1": {
+      "translation": "我们想确定是什么造成了这些商务旅行预订方面的性别差异，因此检验了各种可能的解释，例如女性选择提前计划，或经常出差的男性倾向于晚订票。",
+      "readingSteps": [
+        {
+          "en": "We wanted to determine what was causing these gender differences",
+          "zh": "我们想确定是什么造成这些性别差异"
+        },
+        {
+          "en": "in booking business trips",
+          "zh": "在预订商务旅行方面"
+        },
+        {
+          "en": "so we tested a variety of possible explanations",
+          "zh": "因此我们检验了各种可能解释"
+        },
+        {
+          "en": "such as women choosing to plan ahead",
+          "zh": "例如女性选择提前计划"
+        },
+        {
+          "en": "or male frequent travelers being inclined to book late",
+          "zh": "或经常出差的男性倾向于晚订票"
+        }
+      ],
+      "grammar": [
+        {
+          "focus": "what was causing these gender differences",
+          "label": "what 引导宾语从句",
+          "body": "what 在 determine 后引导宾语从句，意思是“究竟是什么造成了这些差异”。"
+        },
+        {
+          "focus": "women choosing to plan ahead",
+          "label": "动名词复合结构",
+          "body": "women choosing... 与 male frequent travelers being... 并列，都是 such as 后的可能解释；plan ahead 表示“提前计划”。"
+        }
+      ]
+    },
+    "p2s2": {
+      "translation": "这些解释都没有消除性别差距，所以我们使用了从调查中收集的数据；这些调查反映了在经济决策中起核心作用的消费者偏好，例如耐心程度和风险规避。",
+      "readingSteps": [
+        {
+          "en": "None of these explained away the gender gap",
+          "zh": "这些解释都没有消除性别差距"
+        },
+        {
+          "en": "so we applied data collected from surveys",
+          "zh": "所以我们使用了调查收集的数据"
+        },
+        {
+          "en": "that express consumer preferences",
+          "zh": "这些调查反映消费者偏好"
+        },
+        {
+          "en": "that play a central role in economic decisions",
+          "zh": "这些偏好在经济决策中起核心作用"
+        },
+        {
+          "en": "such as patience and risk avoidance",
+          "zh": "例如耐心和风险规避"
+        }
+      ],
+      "grammar": [
+        {
+          "focus": "explained away",
+          "label": "短语动词",
+          "body": "explain away 表示“通过解释来消除疑问或差异”；这里指前面的解释没能说明并消除 gender gap。"
+        },
+        {
+          "focus": "data collected from surveys",
+          "label": "过去分词后置修饰",
+          "body": "collected from surveys 修饰 data，表示“从调查中收集的数据”。"
+        }
+      ]
+    },
+    "p3s1": {
+      "translation": "我们发现，只有“消极互惠”这一概念能够解释这些差异；它指的是员工觉得受到不公平对待后，会做出负面行为，例如不那么谨慎地花公司的钱。",
+      "readingSteps": [
+        {
+          "en": "only the concept of \"negative reciprocity\"",
+          "zh": "只有“消极互惠”这一概念"
+        },
+        {
+          "en": "in which an employee who feels unfairly treated engages in negative behaviors",
+          "zh": "在这种情况下，感到受不公平对待的员工会做出负面行为"
+        },
+        {
+          "en": "such as spending their company's money less carefully",
+          "zh": "例如不那么谨慎地花公司的钱"
+        },
+        {
+          "en": "explains these differences",
+          "zh": "能够解释这些差异"
+        }
+      ],
+      "grammar": [
+        {
+          "focus": "in which an employee who feels unfairly treated",
+          "label": "介词 + 关系代词与双层修饰",
+          "body": "in which 引导定语从句修饰 concept；who feels unfairly treated 又修饰 employee，意思是“觉得自己受到不公平对待的员工”。"
+        },
+        {
+          "focus": "spending their company's money less carefully",
+          "label": "such as + 动名词",
+          "body": "such as 后用动名词举例；less carefully 表示“更不谨慎地”。"
+        }
+      ]
+    },
+    "p3s2": {
+      "translation": "调查显示，男性表现出这些负面行为的倾向高于女性。",
+      "readingSteps": [
+        {
+          "en": "The surveys showed",
+          "zh": "调查显示"
+        },
+        {
+          "en": "men tend to exhibit more of these negative behaviors",
+          "zh": "男性更倾向于表现出更多这类负面行为"
+        },
+        {
+          "en": "than women",
+          "zh": "比女性更多"
+        }
+      ],
+      "grammar": [
+        {
+          "focus": "men tend to exhibit more of these negative behaviors than women",
+          "label": "倾向 + 比较级",
+          "body": "tend to exhibit 表示“倾向于表现”；more of these behaviors than women 表示“比女性表现出更多这类行为”。"
+        }
+      ]
+    },
+    "p3s3": {
+      "translation": "这并不是说所有男性都会做出这些行为，也不是说相对较晚订票就代表行为异常。",
+      "readingSteps": [
+        {
+          "en": "This isn't to say that all men engage in these behaviors",
+          "zh": "这并不是说所有男性都会做出这些行为"
+        },
+        {
+          "en": "or that booking relatively late",
+          "zh": "也不是说相对较晚订票"
+        },
+        {
+          "en": "is a sign of abnormal behavior",
+          "zh": "就是行为异常的表现"
+        }
+      ],
+      "grammar": [
+        {
+          "focus": "isn't to say that",
+          "label": "用于限制解读的表达",
+          "body": "This isn't to say that... 表示“这并不意味着……”，用来防止读者把统计倾向误解成对所有人的绝对判断。"
+        }
+      ]
+    },
+    "p3s4": {
+      "translation": "它只意味着，当我们把消极互惠这个变量纳入分析时，性别差距就消失了。",
+      "readingSteps": [
+        {
+          "en": "It only means that",
+          "zh": "它只意味着"
+        },
+        {
+          "en": "the gender gap disappears",
+          "zh": "性别差距消失"
+        },
+        {
+          "en": "when we plug in the negative reciprocity variable",
+          "zh": "当我们纳入消极互惠变量时"
+        }
+      ],
+      "grammar": [
+        {
+          "focus": "when we plug in the negative reciprocity variable",
+          "label": "when 引导条件时间背景",
+          "body": "plug in 在这里表示“把变量纳入计算或模型”；when 从句说明差距消失的条件。"
+        }
+      ]
+    },
+    "p4s1": {
+      "translation": "此前关于员工之间消极互惠的研究发现，它会导致员工积极性下降、业务绩效降低，以及工作场所士气和文化受损。",
+      "readingSteps": [
+        {
+          "en": "Prior research on negative reciprocity among workers",
+          "zh": "此前关于员工之间消极互惠的研究"
+        },
+        {
+          "en": "found that it can result in lower employee motivation",
+          "zh": "发现它会导致员工积极性下降"
+        },
+        {
+          "en": "business performance",
+          "zh": "业务绩效降低"
+        },
+        {
+          "en": "and workplace morale and culture",
+          "zh": "以及工作场所士气和文化受损"
+        }
+      ],
+      "grammar": [
+        {
+          "focus": "can result in",
+          "label": "result in + 结果",
+          "body": "result in 表示“导致”；lower、business performance、workplace morale and culture 是并列结果。"
+        }
+      ]
+    },
+    "p5s1": {
+      "translation": "我们的结果显示，这些负面行为还可以通过航空订票这样的方式表现出来，并进一步证明女性不太可能做出这些行为。",
+      "readingSteps": [
+        {
+          "en": "Our results show another way these negative behaviors can manifest themselves",
+          "zh": "我们的结果显示这些负面行为还会以另一种方式表现出来"
+        },
+        {
+          "en": "like in airline bookings",
+          "zh": "例如在航空订票中"
+        },
+        {
+          "en": "and add to evidence",
+          "zh": "并增加了证据"
+        },
+        {
+          "en": "that women are less likely to engage in them",
+          "zh": "证明女性不太可能做出这些行为"
+        }
+      ],
+      "grammar": [
+        {
+          "focus": "manifest themselves",
+          "label": "反身代词固定用法",
+          "body": "manifest themselves 表示“表现出来、显现出来”；themselves 指这些 negative behaviors。"
+        },
+        {
+          "focus": "add to evidence that",
+          "label": "add to + 名词",
+          "body": "add to evidence that 表示“为……增加证据”；that 从句说明证据支持的结论。"
+        }
+      ]
+    },
+    "p6s1": {
+      "translation": "公司在商务旅行上花费大量资金。",
+      "readingSteps": [
+        {
+          "en": "Companies spend significant sums of money",
+          "zh": "公司花费大量资金"
+        },
+        {
+          "en": "on business travel",
+          "zh": "用于商务旅行"
+        }
+      ],
+      "grammar": [
+        {
+          "focus": "significant sums of money",
+          "label": "数量表达",
+          "body": "sum of money 表示“一笔钱”；significant 在这里表示“数额很大的、可观的”。"
+        }
+      ]
+    },
+    "p6s2": {
+      "translation": "虽然每张票18美元的差额看起来可能很小，但积少成多。",
+      "readingSteps": [
+        {
+          "en": "While that $18 difference per ticket may seem small",
+          "zh": "虽然每张票18美元的差额可能看起来很小"
+        },
+        {
+          "en": "it adds up",
+          "zh": "但它会积少成多"
+        }
+      ],
+      "grammar": [
+        {
+          "focus": "While that $18 difference per ticket may seem small",
+          "label": "让步从句",
+          "body": "while 在这里表示“虽然”；may seem 表示可能看起来，语气比直接断言更谨慎。"
+        },
+        {
+          "focus": "adds up",
+          "label": "短语动词",
+          "body": "add up 在这里不是“相加”的字面动作，而是“累计起来变得可观”。"
+        }
+      ]
+    },
+    "p6s3": {
+      "translation": "我们的分析表明，对于一家拥有2万名经常出差员工的大型跨国公司来说，女性提前订票每年可以转化为100万美元的节省。",
+      "readingSteps": [
+        {
+          "en": "Our analysis suggests",
+          "zh": "我们的分析表明"
+        },
+        {
+          "en": "early booking by women",
+          "zh": "女性提前订票"
+        },
+        {
+          "en": "can translate into savings of $1 million a year",
+          "zh": "每年可以转化为100万美元的节省"
+        },
+        {
+          "en": "for a large multinational company with 20,000 regular travelers",
+          "zh": "对于一家拥有2万名经常出差员工的大型跨国公司"
+        }
+      ],
+      "grammar": [
+        {
+          "focus": "early booking by women",
+          "label": "动名词短语作主语",
+          "body": "early booking by women 整体作主语，意思是“女性提前订票这件事”。"
+        },
+        {
+          "focus": "translate into savings",
+          "label": "translate into",
+          "body": "translate into 表示“转化为、带来某种结果”；with 20,000 regular travelers 是 company 的后置修饰。"
+        }
+      ]
+    }
+  },
+  "queued": true,
+  "answers": {},
+  "notes": []
+}

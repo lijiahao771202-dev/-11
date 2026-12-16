@@ -1,0 +1,906 @@
+{
+  "id": "cet6-real-202412-set2-future-of-the-countryside",
+  "title": "2024年12月六级真题 · 城市化下的乡村未来",
+  "level": "六级 · 仔细阅读",
+  "subtitle": "第2套 · Section C · Passage One · 第46–50题",
+  "exam": {
+    "type": "CET-6",
+    "year": 2024,
+    "month": 12,
+    "set": 2,
+    "passage": 1
+  },
+  "source": {
+    "kind": "past-paper",
+    "path": "六级真题/2024年12月英语六级真题及答案解析（三套全）/2024年12月第2套英语六级真题.pdf",
+    "answerPath": "六级真题/2024年12月英语六级真题及答案解析（三套全）/2024年12月第2套英语六级真题解析.pdf",
+    "page": "原卷 PDF 第 6–7 页",
+    "materialLabel": "2024年12月六级第2套 · 本地真题原卷",
+    "setNumberNote": "原卷 PDF 第 6–7 页。答案依据同套配套解析。"
+  },
+  "paragraphs": [
+    {
+      "label": "P1",
+      "sentences": [
+        {
+          "sid": "p1s1",
+          "html": "With population increases and global urbanisation ever accelerating, much attention is focused on the sustainability of our cities and scarce attention is paid to the countryside."
+        }
+      ]
+    },
+    {
+      "label": "P2",
+      "sentences": [
+        {
+          "sid": "p2s1",
+          "html": "Rural life is associated with closely-knit communities, sense of belonging, and a simple, tranquil life."
+        },
+        {
+          "sid": "p2s2",
+          "html": "Yet whilst some or all of these elements exist in the countryside, so do conservatism and a lack of employment opportunities."
+        },
+        {
+          "sid": "p2s3",
+          "html": "And it is mostly due to the latter that rural communities are suffering."
+        },
+        {
+          "sid": "p2s4",
+          "html": "Attracted by the improved economics of urban areas, country-dwellers across the world are moving out, contributing to the excessive crowdedness of densely populated cities, and leaving the countryside in desolation."
+        }
+      ]
+    },
+    {
+      "label": "P3",
+      "sentences": [
+        {
+          "sid": "p3s1",
+          "html": "So how can the countryside ensure its survival among these changes; or should it at all?"
+        },
+        {
+          "sid": "p3s2",
+          "html": "Due to both the distance between residences and facilities and often intermittent public transport, those living in the countryside are heavier automobile users."
+        },
+        {
+          "sid": "p3s3",
+          "html": "Rural dwellers also use more energy maintaining their mostly detached buildings."
+        },
+        {
+          "sid": "p3s4",
+          "html": "We may be piled up like boxes in the city, but this brings energy efficiency that the countryside cannot match."
+        },
+        {
+          "sid": "p3s5",
+          "html": "Rural energy requirements result in higher carbon emissions per person than in the city, so it is actually irresponsible to endorse such a lifestyle choice."
+        }
+      ]
+    },
+    {
+      "label": "P4",
+      "sentences": [
+        {
+          "sid": "p4s1",
+          "html": "Protecting the countryside is a hot topic."
+        },
+        {
+          "sid": "p4s2",
+          "html": "Those who have made their fortunes in the city often buy second homes in the countryside, visiting intermittently for a sample of a supposedly simple life."
+        },
+        {
+          "sid": "p4s3",
+          "html": "The side-effect of this is that house prices are pushed up due to increased demand, leaving them unaffordable for local people."
+        },
+        {
+          "sid": "p4s4",
+          "html": "A solution has yet to be found for this challenge, for market forces are further forcing residents out of the countryside."
+        },
+        {
+          "sid": "p4s5",
+          "html": "For those who believe in rural preservation, this is deplorable."
+        }
+      ]
+    },
+    {
+      "label": "P5",
+      "sentences": [
+        {
+          "sid": "p5s1",
+          "html": "Whilst an idealised view of the countryside is common, the reality is that rural life has continuously evolved."
+        },
+        {
+          "sid": "p5s2",
+          "html": "Industrialisation brought an increase in divisions of labour, changing social links between rural people."
+        },
+        {
+          "sid": "p5s3",
+          "html": "The internet has introduced once foreign cultures into the countryside."
+        },
+        {
+          "sid": "p5s4",
+          "html": "Improved travel connections and affordability have made the world more accessible, creating a “global village”."
+        },
+        {
+          "sid": "p5s5",
+          "html": "Considering these changes, surely an evolving countryside is inevitable."
+        }
+      ]
+    },
+    {
+      "label": "P6",
+      "sentences": [
+        {
+          "sid": "p6s1",
+          "html": "Perhaps the countryside should also prepare itself for massive population increases in the future."
+        },
+        {
+          "sid": "p6s2",
+          "html": "With cities across the world growing rapidly, how will the current urban generation respond to the inevitable social changes of mass urbanisation?"
+        },
+        {
+          "sid": "p6s3",
+          "html": "Will the longing for a simpler life become stronger, fueling a rural renaissance?"
+        }
+      ]
+    },
+    {
+      "label": "P7",
+      "sentences": [
+        {
+          "sid": "p7s1",
+          "html": "As the world continues to urbanise, the voices calling for rural preservation may well grow louder."
+        },
+        {
+          "sid": "p7s2",
+          "html": "But change is inevitable."
+        },
+        {
+          "sid": "p7s3",
+          "html": "We know that the world is going to see new cities emerging from the dust and current cities growing into megacities, but the future of the countryside is less clear."
+        }
+      ]
+    }
+  ],
+  "questions": [
+    {
+      "number": 46,
+      "prompt": "What has become of the rural areas nowadays?",
+      "options": [
+        "A) They are becoming somewhat deserted.",
+        "B) They are being increasingly urbanised.",
+        "C) They are closely-knit communities.",
+        "D) They are haunted by conservatism."
+      ],
+      "promptZh": "如今乡村地区变成了什么样？",
+      "optionsZh": [
+        "变得有些荒凉。",
+        "越来越城市化。",
+        "依然是关系紧密的社区。",
+        "深受保守观念困扰。"
+      ],
+      "answerIndex": 0,
+      "evidenceSid": "p2s4",
+      "cat": "城市化下的乡村未来 · 同义改写",
+      "pill": "同义改写",
+      "hints": [
+        {
+          "title": "回到原文",
+          "body": "看农村居民迁出带来的两地变化，着重看乡村。"
+        }
+      ],
+      "explain": "leaving the countryside in desolation 表明人走后乡村冷清，和 somewhat deserted 对应。"
+    },
+    {
+      "number": 47,
+      "prompt": "What does the author think of the rural lifestyle?",
+      "options": [
+        "A) It is unlikely to survive given the on-going changes.",
+        "B) It is less energy-efficient compared to that in cities.",
+        "C) It is highly dependent upon heavy automobiles.",
+        "D) It is a choice more affluent people will endorse."
+      ],
+      "promptZh": "作者怎么看乡村生活方式？",
+      "optionsZh": [
+        "面对持续变化，它不太可能延续。",
+        "比城市生活方式更耗能。",
+        "它高度依赖重型汽车。",
+        "这是较富有人群会支持的选择。"
+      ],
+      "answerIndex": 1,
+      "evidenceSid": "p3s4",
+      "cat": "城市化下的乡村未来 · 观点",
+      "pill": "观点",
+      "hints": [
+        {
+          "title": "回到原文",
+          "body": "区分出行频率和建筑耗能，注意 heavier 描述的是什么。"
+        }
+      ],
+      "explain": "乡村的用车频率和独栋建筑的耗能使人均能源需求更高。heavier automobile users 并非用重型车辆。"
+    },
+    {
+      "number": 48,
+      "prompt": "What does the author think of rich urban residents buying a second home in the countryside?",
+      "options": [
+        "A) It is bound to mar the traditional rural life.",
+        "B) It adversely impacts rural social stability.",
+        "C) It hinders rural economies’ revitalisation.",
+        "D) It is detrimental to rural preservation."
+      ],
+      "promptZh": "作者怎么看富裕城市居民在乡村买第二套住房？",
+      "optionsZh": [
+        "势必破坏传统乡村生活。",
+        "对乡村社会稳定有负面影响。",
+        "阻碍乡村经济振兴。",
+        "不利于乡村保护。"
+      ],
+      "answerIndex": 3,
+      "evidenceSid": "p4s3",
+      "cat": "城市化下的乡村未来 · 推断",
+      "pill": "推断",
+      "hints": [
+        {
+          "title": "回到原文",
+          "body": "跟踪第二套住房增加需求后发生了什么，再看段尾评价。"
+        }
+      ],
+      "explain": "需求推高价格，当地人不得不搬走，作者从保护乡村的角度看这是负面结果。"
+    },
+    {
+      "number": 49,
+      "prompt": "What do we learn about the countryside with industrialisation and technological advances?",
+      "options": [
+        "A) It is destined to change gradually.",
+        "B) It will present an idealised way of life.",
+        "C) It is likely to embrace foreign cultures.",
+        "D) It will become increasingly diversified."
+      ],
+      "promptZh": "从工业化与技术进步中，我们能看出乡村会怎样？",
+      "optionsZh": [
+        "必然逐渐改变。",
+        "将带来理想化生活。",
+        "很可能接纳外国文化。",
+        "必将越来越多样。"
+      ],
+      "answerIndex": 0,
+      "evidenceSid": "p5s5",
+      "cat": "城市化下的乡村未来 · 结论理解",
+      "pill": "结论理解",
+      "hints": [
+        {
+          "title": "回到原文",
+          "body": "找第五段总结，判断作者用哪个词表变化难以逆转。"
+        }
+      ],
+      "explain": "工业化、互联网和交通一直改变农村生活，段尾说持续变化不可避免。异地文化只是一个例子。"
+    },
+    {
+      "number": 50,
+      "prompt": "What does the author think of the future of the countryside compared with cities?",
+      "options": [
+        "A) It is going to be harder for the locals.",
+        "B) It is going to resemble that of cities.",
+        "C) It is less likely to stay static.",
+        "D) It is less easy to envisage."
+      ],
+      "promptZh": "与城市相比，作者怎么看乡村的未来？",
+      "optionsZh": [
+        "当地人的日子会更艰难。",
+        "会和城市的未来相似。",
+        "不太可能保持不变。",
+        "更难想象和预测。"
+      ],
+      "answerIndex": 3,
+      "evidenceSid": "p7s3",
+      "cat": "城市化下的乡村未来 · 比较",
+      "pill": "比较",
+      "hints": [
+        {
+          "title": "回到原文",
+          "body": "最后一句 but 后对乡村未来作了怎样的比较？"
+        }
+      ],
+      "explain": "作者能描绘城市的未来，接着说乡村的未来 less clear，对应更难预见。"
+    }
+  ],
+  "sentenceAnalysis": {
+    "p1s1": {
+      "translation": "随着人口增加、全球城市化不断加速，人们高度关注城市的可持续发展，却很少留意乡村。",
+      "readingSteps": [
+        {
+          "en": "With population increases and global urbanisation ever accelerating",
+          "zh": "随着人口增加、全球城市化不断加快"
+        },
+        {
+          "en": "scarce attention is paid to",
+          "zh": "很少有人关注"
+        }
+      ],
+      "grammar": [
+        {
+          "label": "用法",
+          "focus": "With population increases and global urbanisation ever accelerating",
+          "body": "with 引出背景，accelerating 描述城市化的变化。"
+        },
+        {
+          "label": "用法",
+          "focus": "scarce attention is paid to",
+          "body": "pay attention to 用被动，scarce 强调关注稀少。"
+        }
+      ]
+    },
+    "p2s1": {
+      "translation": "农村生活常使人想到紧密的社区、归属感和简单宁静的日子。",
+      "readingSteps": [
+        {
+          "en": "is associated with closely-knit communities",
+          "zh": "与邻里关系紧密的社区联系在一起"
+        }
+      ],
+      "grammar": [
+        {
+          "label": "用法",
+          "focus": "is associated with closely-knit communities",
+          "body": "be associated with 是与……相关联，closely-knit 形容成员关系紧密。"
+        }
+      ]
+    },
+    "p2s2": {
+      "translation": "然而，农村确实具备其中部分或全部特点，保守观念和就业机会少也同样存在。",
+      "readingSteps": [
+        {
+          "en": "whilst some or all of these elements exist",
+          "zh": "虽然有其中的一部分或全部特征"
+        },
+        {
+          "en": "so do conservatism and a lack of employment opportunities",
+          "zh": "保守观念和就业机会匮乏也存在"
+        }
+      ],
+      "grammar": [
+        {
+          "label": "用法",
+          "focus": "whilst some or all of these elements exist",
+          "body": "whilst 在此表示让步。"
+        },
+        {
+          "label": "用法",
+          "focus": "so do conservatism and a lack of employment opportunities",
+          "body": "so do 倒装，do 代替 exist。"
+        }
+      ]
+    },
+    "p2s3": {
+      "translation": "农村社区遭遇困难，主要是由于后一个问题。",
+      "readingSteps": [
+        {
+          "en": "it is mostly due to the latter that",
+          "zh": "主要正是由于后者才……"
+        }
+      ],
+      "grammar": [
+        {
+          "label": "用法",
+          "focus": "it is mostly due to the latter that",
+          "body": "it is...that 强调原因，the latter 指刚列举的缺少就业机会。"
+        }
+      ]
+    },
+    "p2s4": {
+      "translation": "受城市地区较好的经济条件吸引，世界各地的农村居民不断外迁，让本已人口稠密的城市更为拥挤，也让乡村愈显冷清。",
+      "readingSteps": [
+        {
+          "en": "Attracted by the improved economics of urban areas",
+          "zh": "受到城市更好的经济条件吸引"
+        },
+        {
+          "en": "country-dwellers across the world are moving out",
+          "zh": "世界各地的乡村居民正迁出"
+        },
+        {
+          "en": "contributing to the excessive crowdedness",
+          "zh": "加剧过度拥挤"
+        }
+      ],
+      "grammar": [
+        {
+          "label": "用法",
+          "focus": "Attracted by the improved economics of urban areas",
+          "body": "过去分词交代人们迁出的原因。"
+        },
+        {
+          "label": "用法",
+          "focus": "country-dwellers across the world are moving out",
+          "body": "move out 指搬离原处。"
+        },
+        {
+          "label": "用法",
+          "focus": "contributing to the excessive crowdedness",
+          "body": "contributing 和 leaving 写外迁带来的两个结果。"
+        }
+      ]
+    },
+    "p3s1": {
+      "translation": "那么，乡村如何在这些变化中维持下去？它究竟还有没有必要维持现状？",
+      "readingSteps": [
+        {
+          "en": "ensure its survival among these changes",
+          "zh": "在变化中确保自身存续"
+        },
+        {
+          "en": "or should it at all",
+          "zh": "它到底该不该这样做"
+        }
+      ],
+      "grammar": [
+        {
+          "label": "用法",
+          "focus": "ensure its survival among these changes",
+          "body": "its 代指 countryside。"
+        },
+        {
+          "label": "用法",
+          "focus": "or should it at all",
+          "body": "should 后省略 ensure its survival，at all 加强反问。"
+        }
+      ]
+    },
+    "p3s2": {
+      "translation": "既因为住处离各种设施较远，也因为公共交通常常不连续，农村居民使用汽车更频繁。",
+      "readingSteps": [
+        {
+          "en": "Due to both the distance between residences and facilities",
+          "zh": "由于住所和设施间的距离，以及……"
+        },
+        {
+          "en": "those living in the countryside are heavier automobile users",
+          "zh": "住在乡村的人用车更多"
+        }
+      ],
+      "grammar": [
+        {
+          "label": "用法",
+          "focus": "Due to both the distance between residences and facilities",
+          "body": "due to 说明原因，both 与后面的 and 相配。"
+        },
+        {
+          "label": "用法",
+          "focus": "those living in the countryside are heavier automobile users",
+          "body": "those 指人，living 修饰 those，heavier 说使用程度而非汽车的重量。"
+        }
+      ]
+    },
+    "p3s3": {
+      "translation": "乡村居民还要用更多能源来维护主要为独栋的建筑。",
+      "readingSteps": [
+        {
+          "en": "use more energy maintaining",
+          "zh": "在维护时花费更多能源"
+        },
+        {
+          "en": "mostly detached buildings",
+          "zh": "多数是独立的建筑"
+        }
+      ],
+      "grammar": [
+        {
+          "label": "用法",
+          "focus": "use more energy maintaining",
+          "body": "maintaining 说明能源用在什么活动上。"
+        },
+        {
+          "label": "用法",
+          "focus": "mostly detached buildings",
+          "body": "detached 指不与其他建筑相连。"
+        }
+      ]
+    },
+    "p3s4": {
+      "translation": "在城市我们也许像盒子一样层层摞着住，但这带来了乡村比不上的能源效率。",
+      "readingSteps": [
+        {
+          "en": "be piled up like boxes",
+          "zh": "像盒子一样摞起来"
+        },
+        {
+          "en": "energy efficiency that the countryside cannot match",
+          "zh": "乡下无法比拟的能源效率"
+        }
+      ],
+      "grammar": [
+        {
+          "label": "用法",
+          "focus": "be piled up like boxes",
+          "body": "比喻城市房屋紧密相叠。"
+        },
+        {
+          "label": "用法",
+          "focus": "energy efficiency that the countryside cannot match",
+          "body": "that 修饰 efficiency，match 表达到同样水平。"
+        }
+      ]
+    },
+    "p3s5": {
+      "translation": "乡村对能源的需求使人均碳排放高于城市，因此支持这种生活方式其实是不负责任的。",
+      "readingSteps": [
+        {
+          "en": "higher carbon emissions per person than in the city",
+          "zh": "比城市更高的人均碳排放"
+        },
+        {
+          "en": "it is actually irresponsible to endorse",
+          "zh": "支持……其实不负责任"
+        }
+      ],
+      "grammar": [
+        {
+          "label": "用法",
+          "focus": "higher carbon emissions per person than in the city",
+          "body": "per person 分摊到每个人，than 后省略相同的两个名词。"
+        },
+        {
+          "label": "用法",
+          "focus": "it is actually irresponsible to endorse",
+          "body": "it 是形式主语，endorse 指认可或支持。"
+        }
+      ]
+    },
+    "p4s1": {
+      "translation": "保护乡村是个热门话题。",
+      "readingSteps": [
+        {
+          "en": "a hot topic",
+          "zh": "热门话题"
+        }
+      ],
+      "grammar": [
+        {
+          "label": "用法",
+          "focus": "a hot topic",
+          "body": "hot 在这里指引人关注和讨论。"
+        }
+      ]
+    },
+    "p4s2": {
+      "translation": "那些在城市发了财的人常在乡村买第二套住房，偶尔过来体验一下所谓的简单生活。",
+      "readingSteps": [
+        {
+          "en": "Those who have made their fortunes",
+          "zh": "那些已经赚到大笔财富的人"
+        },
+        {
+          "en": "visiting intermittently for a sample of",
+          "zh": "间歇来访，体验一下"
+        }
+      ],
+      "grammar": [
+        {
+          "label": "用法",
+          "focus": "Those who have made their fortunes",
+          "body": "who 限定 those，make one's fortune 表发财。"
+        },
+        {
+          "label": "用法",
+          "focus": "visiting intermittently for a sample of",
+          "body": "visiting 补充买房后的活动，a sample of 指少量体验。"
+        }
+      ]
+    },
+    "p4s3": {
+      "translation": "副作用是，需求上升推高房价，使当地人买不起住房。",
+      "readingSteps": [
+        {
+          "en": "house prices are pushed up",
+          "zh": "房价被抬高"
+        },
+        {
+          "en": "leaving them unaffordable for local people",
+          "zh": "结果是当地人负担不起"
+        }
+      ],
+      "grammar": [
+        {
+          "label": "用法",
+          "focus": "house prices are pushed up",
+          "body": "push up 表把价格推高，用被动。"
+        },
+        {
+          "label": "用法",
+          "focus": "leaving them unaffordable for local people",
+          "body": "them 回指房价，leaving 连接后果。"
+        }
+      ]
+    },
+    "p4s4": {
+      "translation": "这个难题仍没有解决办法，因为市场力量还在进一步迫使居民离开乡村。",
+      "readingSteps": [
+        {
+          "en": "A solution has yet to be found",
+          "zh": "解决办法仍有待找到"
+        },
+        {
+          "en": "forcing residents out of the countryside",
+          "zh": "迫使居民搬出乡村"
+        }
+      ],
+      "grammar": [
+        {
+          "label": "用法",
+          "focus": "A solution has yet to be found",
+          "body": "have yet to 表仍未完成，to be found 是被动。"
+        },
+        {
+          "label": "用法",
+          "focus": "forcing residents out of the countryside",
+          "body": "force 人 out of 地方表示把人挤出某处。"
+        }
+      ]
+    },
+    "p4s5": {
+      "translation": "对主张保护乡村的人来说，这很令人痛心。",
+      "readingSteps": [
+        {
+          "en": "this is deplorable",
+          "zh": "这令人痛心"
+        }
+      ],
+      "grammar": [
+        {
+          "label": "用法",
+          "focus": "this is deplorable",
+          "body": "this 指市场和房价把居民挤出乡村，deplorable 含明确的负面评价。"
+        }
+      ]
+    },
+    "p5s1": {
+      "translation": "人们往往把乡村理想化，但实际上乡村生活一直在变化。",
+      "readingSteps": [
+        {
+          "en": "Whilst an idealised view of the countryside is common",
+          "zh": "虽然理想化看乡村很普遍"
+        },
+        {
+          "en": "has continuously evolved",
+          "zh": "一直在演变"
+        }
+      ],
+      "grammar": [
+        {
+          "label": "用法",
+          "focus": "Whilst an idealised view of the countryside is common",
+          "body": "whilst 让步。"
+        },
+        {
+          "label": "用法",
+          "focus": "has continuously evolved",
+          "body": "完成时说明变化持续到现在。"
+        }
+      ]
+    },
+    "p5s2": {
+      "translation": "工业化提高了劳动分工的程度，改变了农村居民间的社会联系。",
+      "readingSteps": [
+        {
+          "en": "an increase in divisions of labour",
+          "zh": "分工变得更加细致"
+        },
+        {
+          "en": "changing social links between rural people",
+          "zh": "从而改变乡村居民间的联系"
+        }
+      ],
+      "grammar": [
+        {
+          "label": "用法",
+          "focus": "an increase in divisions of labour",
+          "body": "division of labour 指不同的人负责不同工作。"
+        },
+        {
+          "label": "用法",
+          "focus": "changing social links between rural people",
+          "body": "现在分词说明结果。"
+        }
+      ]
+    },
+    "p5s3": {
+      "translation": "互联网让过去对乡村陌生的文化进入了乡村。",
+      "readingSteps": [
+        {
+          "en": "once foreign cultures",
+          "zh": "从前陌生的文化"
+        }
+      ],
+      "grammar": [
+        {
+          "label": "用法",
+          "focus": "once foreign cultures",
+          "body": "once 修饰 foreign，此处表示从前。"
+        }
+      ]
+    },
+    "p5s4": {
+      "translation": "交通联系改善、出行费用降低，让人们更容易到达各地，形成了一个地球村。",
+      "readingSteps": [
+        {
+          "en": "Improved travel connections and affordability",
+          "zh": "改善的交通联通和出行负担能力"
+        },
+        {
+          "en": "creating a “global village”",
+          "zh": "形成一个地球村"
+        }
+      ],
+      "grammar": [
+        {
+          "label": "用法",
+          "focus": "Improved travel connections and affordability",
+          "body": "affordability 指费用变得可负担。"
+        },
+        {
+          "label": "用法",
+          "focus": "creating a “global village”",
+          "body": "现在分词说明世界更易抵达带来的结果。"
+        }
+      ]
+    },
+    "p5s5": {
+      "translation": "考虑到这些变化，乡村持续演变显然不可避免。",
+      "readingSteps": [
+        {
+          "en": "Considering these changes",
+          "zh": "考虑到这些变化"
+        },
+        {
+          "en": "an evolving countryside is inevitable",
+          "zh": "乡村必然会继续变化"
+        }
+      ],
+      "grammar": [
+        {
+          "label": "用法",
+          "focus": "Considering these changes",
+          "body": "considering 在句首引出判断所依据的背景。"
+        },
+        {
+          "label": "用法",
+          "focus": "an evolving countryside is inevitable",
+          "body": "evolving 修饰 countryside。"
+        }
+      ]
+    },
+    "p6s1": {
+      "translation": "也许农村还应该为未来人口大幅上升做好准备。",
+      "readingSteps": [
+        {
+          "en": "prepare itself for massive population increases",
+          "zh": "为人口大增做好准备"
+        }
+      ],
+      "grammar": [
+        {
+          "label": "用法",
+          "focus": "prepare itself for massive population increases",
+          "body": "prepare oneself for 表为将来的情况做好准备。"
+        }
+      ]
+    },
+    "p6s2": {
+      "translation": "世界各地城市快速扩张，当代城市居民会怎样应对大规模城市化不可避免的社会变化？",
+      "readingSteps": [
+        {
+          "en": "With cities across the world growing rapidly",
+          "zh": "世界各地城市迅速发展之际"
+        },
+        {
+          "en": "respond to the inevitable social changes",
+          "zh": "对不可避免的社会变化作出反应"
+        }
+      ],
+      "grammar": [
+        {
+          "label": "用法",
+          "focus": "With cities across the world growing rapidly",
+          "body": "with＋名词＋ing 交代背景。"
+        },
+        {
+          "label": "用法",
+          "focus": "respond to the inevitable social changes",
+          "body": "respond to 固定搭配。"
+        }
+      ]
+    },
+    "p6s3": {
+      "translation": "人们对更简单生活的向往会更强烈，并带来乡村复兴吗？",
+      "readingSteps": [
+        {
+          "en": "the longing for a simpler life",
+          "zh": "对更简单生活的向往"
+        },
+        {
+          "en": "fueling a rural renaissance",
+          "zh": "从而推动乡村复兴"
+        }
+      ],
+      "grammar": [
+        {
+          "label": "用法",
+          "focus": "the longing for a simpler life",
+          "body": "longing for 表渴望。"
+        },
+        {
+          "label": "用法",
+          "focus": "fueling a rural renaissance",
+          "body": "fuel 作动词指推动发展，renaissance 指复兴。"
+        }
+      ]
+    },
+    "p7s1": {
+      "translation": "随着全球继续城市化，呼吁保护乡村的声音很可能更响亮。",
+      "readingSteps": [
+        {
+          "en": "the voices calling for rural preservation",
+          "zh": "呼吁保护乡村的声音"
+        },
+        {
+          "en": "may well grow louder",
+          "zh": "很可能变得更响亮"
+        }
+      ],
+      "grammar": [
+        {
+          "label": "用法",
+          "focus": "the voices calling for rural preservation",
+          "body": "calling for 修饰 voices。"
+        },
+        {
+          "label": "用法",
+          "focus": "may well grow louder",
+          "body": "may well 的可能性比单独 may 更强。"
+        }
+      ]
+    },
+    "p7s2": {
+      "translation": "但变化是不可避免的。",
+      "readingSteps": [
+        {
+          "en": "change is inevitable",
+          "zh": "变化不可避免"
+        }
+      ],
+      "grammar": [
+        {
+          "label": "用法",
+          "focus": "change is inevitable",
+          "body": "inevitable 表某事无法避免。"
+        }
+      ]
+    },
+    "p7s3": {
+      "translation": "我们知道新城市将从无到有，现有城市将扩张成特大城市，但乡村未来没那么明朗。",
+      "readingSteps": [
+        {
+          "en": "see new cities emerging from the dust",
+          "zh": "见证新城市从无到有"
+        },
+        {
+          "en": "the future of the countryside is less clear",
+          "zh": "乡村的未来没那么明朗"
+        }
+      ],
+      "grammar": [
+        {
+          "label": "用法",
+          "focus": "see new cities emerging from the dust",
+          "body": "see 后跟宾语和现在分词表示看到发展过程，from the dust 是形象说法。"
+        },
+        {
+          "label": "用法",
+          "focus": "the future of the countryside is less clear",
+          "body": "less 指比城市的未来更难判断。"
+        }
+      ]
+    }
+  },
+  "queued": true,
+  "answers": {},
+  "notes": [],
+  "addedAt": "2026-12-07T23:53:18.286506+08:00"
+}

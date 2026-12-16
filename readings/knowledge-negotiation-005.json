@@ -1,0 +1,1676 @@
+{
+  "id": "knowledge-negotiation-005",
+  "title": "Why Perceptions Drive Conflict and How Participation Changes Them",
+  "level": "谈判心理学 · Getting to Yes · 第 05 篇",
+  "subtitle": "原书第 2 章上 · 感知、换位与参与感",
+  "knowledgeCourse": "negotiation",
+  "exam": {
+    "type": "other"
+  },
+  "source": {
+    "kind": "original",
+    "materialLabel": "依原书改写 · 第 2 章 · 感知",
+    "passageLabel": "原书第 2 章 · PDF 30–34 页",
+    "publisher": "Getting to Yes · Roger Fisher、William Ury、Bruce Patton · Penguin Books 2011 年第三修订版",
+    "library": [
+      {
+        "url": "https://penguinrandomhousehighereducation.com/book/?isbn=9781101539545",
+        "label": "Penguin 官方电子版与试读"
+      },
+      {
+        "url": "https://iucat.iu.edu/catalog/13307799",
+        "label": "印第安纳大学馆藏目录 · 第三修订版"
+      }
+    ],
+    "setNumberNote": "原书范围为第 2 章导语及“感知（Perception）”完整一节：人的问题分为感知、情绪与沟通三类；冲突存在于双方头脑中的认知差异（手表、31,402 英里爆胎车祸、印巴核争端）；设身处地（半杯水、房东与房客续租，理解不等于赞同）；不从恐惧推导对方意图（纽约时报搭车故事）与不把问题怪罪给对方（旋转发电机故障）；坦诚讨论彼此感知（1974–1981 年海洋法会议深海采矿技术转让）；做出出乎意料的伙伴式举动（萨达特 1977 年访问耶路撒冷）；让对方尽早参与过程以获得认同（保险专员修订规则、南非全白人委员会与通行证法）；以及保全面子的真正含义（法官判词与市长就业协议）。对应项目 PDF 第 30–34 页。",
+    "path": "knowledge_courses/negotiation/sources/getting-to-yes-2011-third-edition.pdf"
+  },
+  "paragraphs": [
+    {
+      "label": "P1",
+      "sentences": [
+        {
+          "sid": "p1s1",
+          "html": "People problems in negotiation fall into three main areas—perception, emotion, and communication—and you must handle your own as well as theirs."
+        },
+        {
+          "sid": "p1s2",
+          "html": "When individuals argue over a lost watch or a car crash, or when India and Pakistan clash over nuclear weapons, they often assume they simply need more facts."
+        },
+        {
+          "sid": "p1s3",
+          "html": "Even though investigators may prove a tire blew out after 31,402 miles, both drivers can still dispute who should pay for the damage."
+        },
+        {
+          "sid": "p1s4",
+          "html": "Conflict lies not in objective reality, but in people’s heads, where ill-founded fears feel real and unrealistic hopes may spark a war."
+        },
+        {
+          "sid": "p1s5",
+          "html": "Ultimately, it is the reality as each side sees it that both creates the problem and opens the way to a solution."
+        }
+      ]
+    },
+    {
+      "label": "P2",
+      "sentences": [
+        {
+          "sid": "p2s1",
+          "html": "How you see the world depends on where you sit, so each side tends to pick facts that confirm its view and ignore facts that raise doubts."
+        },
+        {
+          "sid": "p2s2",
+          "html": "Looking at the same table, you may see a glass half full of cool water, while your spouse sees a dirty, half-empty glass about to stain the wood."
+        },
+        {
+          "sid": "p2s3",
+          "html": "During a lease renewal, a tenant thinks the apartment needs paint and the landlady is cold, whereas she thinks he wore down the rooms and she respects his privacy."
+        },
+        {
+          "sid": "p2s4",
+          "html": "To influence others, you must put yourself in their shoes and feel how strongly they hold their view, withholding judgment while you try it on."
+        },
+        {
+          "sid": "p2s5",
+          "html": "Remember that understanding their point of view is not the same as agreeing with it, and revising your own thinking can actually reduce conflict."
+        }
+      ]
+    },
+    {
+      "label": "P3",
+      "sentences": [
+        {
+          "sid": "p3s1",
+          "html": "People also tend to deduce the other side’s intentions from their own fears and put the worst meaning on every move."
+        },
+        {
+          "sid": "p3s2",
+          "html": "In a New York Times story, readers feared the worst when a man took a woman down unfamiliar streets as a shortcut, only to learn he got her home for the ten o’clock news."
+        },
+        {
+          "sid": "p3s3",
+          "html": "Similarly, blaming the other side for your problem—even when justified—is usually counterproductive because people under attack become defensive, stop listening, or strike back."
+        },
+        {
+          "sid": "p3s4",
+          "html": "When a factory’s rotary generator breaks down three times in a month, separating the symptoms from the repair company invites joint advice instead of a bitter standoff."
+        }
+      ]
+    },
+    {
+      "label": "P4",
+      "sentences": [
+        {
+          "sid": "p4s1",
+          "html": "One practical step is to state differing perceptions openly and discuss them frankly without blaming anyone."
+        },
+        {
+          "sid": "p4s2",
+          "html": "In terms of building trust, treating the other side’s concerns as minor simply because they pose no trouble for you can be a serious mistake."
+        },
+        {
+          "sid": "p4s3",
+          "html": "At the 1974–1981 Law of the Sea Conference, developed nations dismissed poor states’ request for seabed mining technology, losing a cheap way to make their offer credible."
+        },
+        {
+          "sid": "p4s4",
+          "html": "Perhaps the strongest way to shift perceptions is to act differently from expectations, as when Egyptian President Anwar Sadat flew to Jerusalem in November 1977."
+        },
+        {
+          "sid": "p4s5",
+          "html": "In spite of deep hostility after a surprise war, Sadat acted like a partner rather than an enemy, altering expectations and paving the way for a 1979 peace treaty."
+        }
+      ]
+    },
+    {
+      "label": "P5",
+      "sentences": [
+        {
+          "sid": "p5s1",
+          "html": "If people are not involved in the process, they rarely approve the finished product, no matter how fair its written terms may appear."
+        },
+        {
+          "sid": "p5s2",
+          "html": "An insurance commissioner is far more likely to accept revised regulations if he helps draft them rather than feeling forced to defend his earlier work."
+        },
+        {
+          "sid": "p5s3",
+          "html": "During South Africa’s struggle against apartheid, proposals from an all-white parliamentary committee to end pass laws fell short because Black citizens were shut out of the drafting process."
+        },
+        {
+          "sid": "p5s4",
+          "html": "Negotiators often find it tempting to take credit for themselves, yet involving the other side early and sharing credit generously delivers a lasting payoff."
+        }
+      ]
+    },
+    {
+      "label": "P6",
+      "sentences": [
+        {
+          "sid": "p6s1",
+          "html": "Finally, face-saving is not silly pretense; it reflects people’s need to reconcile an agreement with their principles, past words, and self-image."
+        },
+        {
+          "sid": "p6s2",
+          "html": "When a judge writes a court opinion, she explains how her ruling fits law and precedent so the outcome appears principled rather than arbitrary."
+        },
+        {
+          "sid": "p6s3",
+          "html": "In negotiation, people often hold out not because terms are unacceptable, but because they want to avoid the appearance of backing down."
+        },
+        {
+          "sid": "p6s4",
+          "html": "In one city dispute over municipal jobs, the mayor rejected fair terms until the deal was withdrawn and he could carry out the same terms as his own campaign promise."
+        }
+      ]
+    }
+  ],
+  "questions": [
+    {
+      "number": 1,
+      "prompt": "What is the passage mainly explaining about perception in negotiation?",
+      "promptZh": "这篇文章主要说明了谈判中的“感知”是什么、又该如何应对？",
+      "options": [
+        "A. Objective facts alone are usually enough to settle disputes once both sides study the details carefully.",
+        "B. Negotiators should finish every detail in private before inviting the other side to review a proposal.",
+        "C. How each side sees a situation drives conflict, so negotiators should understand the other side’s view, avoid blame, and involve them in shaping solutions.",
+        "D. Understanding the other side’s perspective means giving up your own interests and agreeing with their claims."
+      ],
+      "optionsZh": [
+        "只要双方仔细研究细节，客观事实本身通常就足以解决争端。",
+        "谈判者应该私下敲定所有细节，然后再请对方审阅方案。",
+        "各方对处境的看法推动了冲突，因此谈判者应理解对方视角、避免责备并让对方参与制定方案。",
+        "理解对方观点意味着放弃自身利益并赞同对方的要求。"
+      ],
+      "answerIndex": 2,
+      "evidenceSid": "p1s5",
+      "cat": "主旨与论证结构",
+      "pill": "主旨与观点",
+      "hints": [
+        {
+          "title": "串起六段主线",
+          "body": "第一段点出冲突根源在于双方如何看待现实，后续各段分别讲换位思考、避免恐惧推断与责怪、坦诚交流与打破预期、过程参与和顾全面子。"
+        }
+      ],
+      "explain": "全文紧扣第 2 章 Perception 一节展开：冲突来自双方头脑中的不同认知，应对办法包括换位理解（不等同于同意）、不从恐惧推断意图、不指责对方、坦诚讨论感知差异、用意外善举改变印象，以及通过过程参与和顾全面子促进达成一致。A、B、D 均与原文明确判断相反。",
+      "assessment": "reading"
+    },
+    {
+      "number": 2,
+      "prompt": "Why does the author mention the glass of water and the lease renewal between a tenant and a landlady?",
+      "promptZh": "作者为什么提到桌上的半杯水以及房客和房东续签租约的例子？",
+      "options": [
+        "A. To show that two people looking at the same situation can hold opposite yet deeply felt perceptions.",
+        "B. To prove that tenants always damage apartments while landlords never care about neighborhood quality.",
+        "C. To argue that spouses and landlords should avoid discussing minor household complaints during talks.",
+        "D. To explain why objective measurements usually decide who is right in a housing dispute."
+      ],
+      "optionsZh": [
+        "为了说明面对同一处境的两个人，可能抱有截然相反却又深信不疑的看法。",
+        "为了证明房客总是损坏公寓，而房东从不关心社区环境质量。",
+        "为了主张配偶和房东在谈话时应当回避琐碎的居家抱怨。",
+        "为了解释为什么在住房纠纷中客观测量通常能决定谁对谁错。"
+      ],
+      "answerIndex": 0,
+      "evidenceSid": "p2s2",
+      "cat": "案例与观点区分",
+      "pill": "案例与判断",
+      "hints": [
+        {
+          "title": "看第二段段首与举例",
+          "body": "先看 p2s1 的总起句（看世界取决于所处位置），再看 p2s2–p2s3 两个日常例子共同证明什么。"
+        }
+      ],
+      "explain": "第二段用半杯水（解渴的半满水 vs 快弄脏木桌的脏半杯水）和房客与房东对同一套公寓的相反解读，说明站在不同位置的人会挑选支持自己的事实，形成对立却各自认真的看法。B 擅自加了 always/never；C 与第 4 段公开讨论相反；D 与第 1 段判断相反。",
+      "assessment": "reading"
+    },
+    {
+      "number": 3,
+      "prompt": "According to the third and fourth paragraphs, what problem occurs when negotiators blame the other side or dismiss issues they see as minor?",
+      "promptZh": "根据第三、四段，谈判者指责对方或轻视自己眼中的“小问题”时会产生什么后果？",
+      "options": [
+        "A. Blaming always forces an unreliable service company to fix broken machines more quickly.",
+        "B. Dismissing minor issues saves time without affecting the other party’s willingness to make other deals.",
+        "C. Both blaming and discussing perceptions openly will inevitably make the other party strike back.",
+        "D. Attacking the other side usually triggers defensiveness, while brushing aside their concerns wastes low-cost chances to build credibility."
+      ],
+      "optionsZh": [
+        "指责总能迫使不可靠的维修公司更快修好损坏的机器。",
+        "搁置小问题能省时间，而且不会影响对方在其他议题上达成协议的意愿。",
+        "无论是责怪还是坦诚讨论彼此看法，都必然会引来对方反击。",
+        "指责攻击通常会激起对方防卫心理，而敷衍对方的关切则会浪费低成本建立信任的机会。"
+      ],
+      "answerIndex": 3,
+      "evidenceSid": "p3s3",
+      "cat": "因果与限定条件",
+      "pill": "因果与限定",
+      "hints": [
+        {
+          "title": "核对两段的限定词",
+          "body": "注意 p3s3 里的 usually counterproductive 和 p4s3 里的 giving up a low-cost chance，排除把话说绝的选项。"
+        }
+      ],
+      "explain": "p3s3 指出指责哪怕有理也“通常（usually）”适得其反，因为对方受到攻击会防卫、停听或反击；p4s2–p4s3 用海洋法会议说明，把对方在意的议题当成小事搁置，等于放弃了低成本建立可信度的机会。A、B 与原文相反；C 把公开讨论感知也说成必然引来反击，且用了极端词 inevitably。",
+      "assessment": "reading"
+    },
+    {
+      "number": 4,
+      "prompt": "What does the author emphasize about participation and face-saving in the last two paragraphs?",
+      "promptZh": "关于最后两段提到的过程参与与保全面子，作者强调了什么？",
+      "options": [
+        "A. An all-white committee can win full support from excluded groups as long as its written proposals are fair.",
+        "B. Early involvement, sharing credit generously, and wording terms to fit the other side’s principles help win acceptance.",
+        "C. Face-saving is merely a trivial trick that judges and mayors use to avoid following rules.",
+        "D. Negotiators should keep all credit for themselves so they appear strong to their own supporters."
+      ],
+      "optionsZh": [
+        "只要书面方案足够公平，全白人委员会就能赢得被排除群体的全力支持。",
+        "尽早让对方参与、大方分享功劳，以及让条款契合对方原则，有助于赢得对方接受。",
+        "保全面子只是法官和市长用来逃避守规矩的小把戏。",
+        "谈判者应当把所有功劳留给自己，好在己方支持者面前显得足够强硬。"
+      ],
+      "answerIndex": 1,
+      "evidenceSid": "p6s1",
+      "cat": "作者意图与方法",
+      "pill": "论证作用",
+      "hints": [
+        {
+          "title": "对照第五、六段",
+          "body": "看看南非通行证法委员会的教训、分享功劳的回报，以及法官判词和市长最终为何接受同一份条款。"
+        }
+      ],
+      "explain": "第五、六段分别讲了不被纳入起草过程的人很少认可成品（即便条款看似公平），尽早邀请对方参与并大方分享功劳会带来持久回报；“保全面子”并非无聊做戏，而是让协议与对方的原则、过往言行和自我形象相协调（正如法官援引法律判案、市长作为自己的竞选承诺执行条款）。A、C、D 均违背了原文例子与结论。",
+      "assessment": "reading"
+    },
+    {
+      "number": 5,
+      "prompt": "A school principal drafts a new homework policy entirely in private with two close aides. Even though the policy actually reduces busywork, teachers react angrily and suspect hidden motives. Based on the passage, what should the principal do differently?",
+      "promptZh": "一位校长只和两名亲信私下拟定了一份新的作业政策。尽管该政策其实减少了机械作业，老师们却反应强烈并怀疑背后另有企图。根据本文，校长应当怎样调整做法？",
+      "options": [
+        "A. Blame the teachers for misunderstanding the policy and insist that the facts speak for themselves.",
+        "B. Drop every part of the policy immediately and agree that the teachers’ initial complaints are completely right.",
+        "C. Involve teachers early in revising the draft, acknowledge their concerns openly, and frame the final plan so it aligns with their professional values.",
+        "D. Wait until the policy takes effect and treat teachers’ worries as minor since the administration sees no problem with it."
+      ],
+      "optionsZh": [
+        "责怪老师误解了政策，并坚持认为事实胜于雄辩。",
+        "立刻撤回政策的所有内容，并承认老师最初的抱怨完全正确。",
+        "尽早让老师参与修改草案，坦诚回应他们的顾虑，并把最终方案表述得契合他们的职业原则。",
+        "等到政策落地再说，既然管理层觉得没问题，就把老师的担忧当成小事搁置。"
+      ],
+      "answerIndex": 2,
+      "evidenceSid": "p5s4",
+      "cat": "概念理解与场景迁移",
+      "pill": "概念应用",
+      "hints": [
+        {
+          "title": "找出问题出在“过程”还是“条款”",
+          "body": "回想第五段为什么说“不被纳入过程的人很难认可成品”，再结合第四、六段看该怎么补救。"
+        }
+      ],
+      "explain": "题干体现了“被排除在起草过程之外导致猜疑与抵触”。按第五段，应当尽早让相关方参与修改并分享功劳，同时按第四段公开讨论顾虑，并用符合对方职业价值与面子的方式呈现最终方案，对应 C。A 犯了“靠事实硬压和指责”的错；B 把“理解”混同于“全盘同意”；D 重演了海洋法会议轻视他人关切的失误。",
+      "assessment": "application"
+    }
+  ],
+  "sentenceAnalysis": {
+    "p1s1": {
+      "translation": "谈判中“人的问题”主要归入三大领域——感知、情绪与沟通——而你不仅要处理对方的问题，也必须处理好自己的问题。",
+      "readingSteps": [
+        {
+          "role": "主句主干",
+          "en": "People problems in negotiation fall into three main areas—perception, emotion, and communication",
+          "zh": "谈判中人的问题归入三大领域——感知、情绪与沟通"
+        },
+        {
+          "role": "并列分句",
+          "en": "and you must handle your own as well as theirs",
+          "zh": "而你不仅要处理对方的问题，也必须处理自己的问题"
+        }
+      ],
+      "vocab": [
+        {
+          "word": "perception",
+          "pos": "n.",
+          "zh": "感知、认知视角",
+          "note": "来自 perceive（察觉、看待），指各方对同一事实的主观理解"
+        },
+        {
+          "word": "handle",
+          "pos": "v.",
+          "zh": "处理、应对",
+          "note": "此处强调“妥善应对”人的情绪与认知偏差，而非字面的“用手拿”"
+        }
+      ],
+      "phrases": [
+        {
+          "en": "fall into",
+          "zh": "归入、分成（几类）",
+          "note": "分类语境常见搭配，如 fall into three categories"
+        },
+        {
+          "en": "as well as",
+          "zh": "以及、不仅……而且……",
+          "note": "连接 your own（省略了 people problems）与 theirs"
+        }
+      ],
+      "grammar": [
+        {
+          "label": "省略替换与破折号同位",
+          "tag": "省略陷阱",
+          "focus": "your own as well as theirs",
+          "body": "破折号之间具体列举 three main areas；句尾 your own 和 theirs 后均省略了中心名词 people problems，阅读时需自动补全。"
+        }
+      ]
+    },
+    "p1s2": {
+      "translation": "当人们为一块遗失的手表或一场车祸争吵，或者当印度和巴基斯坦因核武器产生摩擦时，他们常常以为自己只是需要更多事实。",
+      "readingSteps": [
+        {
+          "role": "时间状语从句",
+          "en": "When individuals argue over a lost watch or a car crash",
+          "zh": "当个人为一块遗失的手表或一场车祸争吵时"
+        },
+        {
+          "role": "并列时间从句",
+          "en": "or when India and Pakistan clash over nuclear weapons",
+          "zh": "或者当印度和巴基斯坦因核武器产生冲突时"
+        },
+        {
+          "role": "主句主干",
+          "en": "they often assume they simply need more facts",
+          "zh": "他们常常以为自己只是需要更多事实"
+        }
+      ],
+      "vocab": [
+        {
+          "word": "clash",
+          "pos": "v.",
+          "zh": "冲突、起争执",
+          "note": "Anki 复现词：常与 over 连用，指立场或利益发生正面碰撞"
+        },
+        {
+          "word": "assume",
+          "pos": "v.",
+          "zh": "想当然地以为、假定",
+          "note": "常暗示该想法未必成立，后接省略 that 的宾语从句"
+        }
+      ],
+      "phrases": [
+        {
+          "en": "argue over",
+          "zh": "为……而争吵",
+          "note": "与后半句 clash over 结构对称，over 引出争执的具体对象"
+        }
+      ],
+      "grammar": [
+        {
+          "label": "并列时间从句与频率限定",
+          "tag": "Anki 复现",
+          "focus": "clash over nuclear weapons, they often assume",
+          "body": "两个 when 从句从个人纠纷过渡到国家争端；often（常常）界定这是普遍误区，而非绝对规律。"
+        }
+      ]
+    },
+    "p1s3": {
+      "translation": "尽管调查人员或许能证明一条轮胎在行驶 31,402 英里后爆裂，双方司机仍可能为谁该赔偿损失而争执不休。",
+      "readingSteps": [
+        {
+          "role": "让步状语从句",
+          "en": "Even though investigators may prove a tire blew out after 31,402 miles",
+          "zh": "尽管调查人员或许能证明轮胎在行驶 31,402 英里后爆胎"
+        },
+        {
+          "role": "主句主干",
+          "en": "both drivers can still dispute who should pay for the damage",
+          "zh": "双方司机仍可能争论谁该赔偿损失"
+        }
+      ],
+      "vocab": [
+        {
+          "word": "dispute",
+          "pos": "v.",
+          "zh": "争论、对……提出异议",
+          "note": "既可作动词（dispute who should pay）也可作名词表“争端”"
+        },
+        {
+          "word": "damage",
+          "pos": "n.",
+          "zh": "损失、损坏",
+          "note": "不可数名词；注意复数 damages 在法律语境中才指“损害赔偿金”"
+        }
+      ],
+      "phrases": [
+        {
+          "en": "blow out",
+          "zh": "爆裂（指轮胎爆胎）",
+          "note": "过去式为 blew out；原书用 31,402 英里这一精确数字反衬客观事实的局限"
+        }
+      ],
+      "grammar": [
+        {
+          "label": "Even though 引导让步从句",
+          "tag": "重点复现",
+          "focus": "Even though investigators may prove a tire blew out",
+          "body": "Even though 后接完整句子（主语 investigators + 谓语 may prove），不可误换成只接名词短语的 In spite of。"
+        }
+      ]
+    },
+    "p1s4": {
+      "translation": "冲突并不存在于客观现实中，而是存在于人们的头脑里——在那里，毫无根据的恐惧显得无比真实，而不切实际的幻想也可能引发战争。",
+      "readingSteps": [
+        {
+          "role": "主句主干",
+          "en": "Conflict lies not in objective reality, but in people’s heads",
+          "zh": "冲突不在于客观现实，而在于人们的头脑中"
+        },
+        {
+          "role": "非限制性定语从句",
+          "en": "where ill-founded fears feel real and unrealistic hopes may spark a war",
+          "zh": "在那里毫无根据的恐惧显得真实，不切实际的希望也可能引发战争"
+        }
+      ],
+      "vocab": [
+        {
+          "word": "ill-founded",
+          "pos": "adj.",
+          "zh": "缺乏事实根据的",
+          "note": "合成词：ill（不当/缺乏）+ founded（有基础的），形容没有证据支撑的恐惧"
+        },
+        {
+          "word": "spark",
+          "pos": "v.",
+          "zh": "引发、触发",
+          "note": "名词为“火花”，作动词比喻“一点即燃地引发冲突”"
+        }
+      ],
+      "phrases": [
+        {
+          "en": "not in ... but in ...",
+          "zh": "不在于……而在于……",
+          "note": "并列介词短语构成强对比，突出冲突的心理定位"
+        }
+      ],
+      "grammar": [
+        {
+          "label": "地点关系副词 where 与情态词 may",
+          "tag": "限定词避坑",
+          "focus": "where ill-founded fears feel real and unrealistic hopes may spark a war",
+          "body": "where 引导定语从句修饰抽象地点 people’s heads；may（可能）保留分寸，说明幻想有时而非必然引发战争。"
+        }
+      ]
+    },
+    "p1s5": {
+      "translation": "归根结底，正是各方各自眼中的现实，既制造了问题，也打开了通往解决之道的入口。",
+      "readingSteps": [
+        {
+          "role": "副词状语与强调框架",
+          "en": "Ultimately, it is the reality as each side sees it",
+          "zh": "归根结底，正是各方各自眼中的现实"
+        },
+        {
+          "role": "强调句被强调部分之后",
+          "en": "that both creates the problem and opens the way to a solution",
+          "zh": "既制造了问题，也打开了通往解决之道的入口"
+        }
+      ],
+      "vocab": [
+        {
+          "word": "ultimately",
+          "pos": "adv.",
+          "zh": "归根结底、最终",
+          "note": "常用于段落结尾引出核心结论"
+        },
+        {
+          "word": "reality",
+          "pos": "n.",
+          "zh": "现实、真实情况",
+          "note": "此处受 as each side sees it 限定，特指“主观眼中的现实”"
+        }
+      ],
+      "phrases": [
+        {
+          "en": "open the way to",
+          "zh": "为……开辟道路、打开入口",
+          "note": "与 creates the problem 由 both ... and ... 并列，体现认知的双重作用"
+        }
+      ],
+      "grammar": [
+        {
+          "label": "强调句型 it is ... that ...",
+          "focus": "it is the reality as each side sees it that",
+          "body": "it is ... that ... 强调主语 the reality as each side sees it，凸显“各方眼中的现实”才是谈判破局点。"
+        }
+      ]
+    },
+    "p2s1": {
+      "translation": "人们怎样看世界取决于他们坐在什么位置，因此每一方往往只挑出证实自己看法的事实，而忽略引发质疑的事实。",
+      "readingSteps": [
+        {
+          "role": "主语从句与主句谓语",
+          "en": "How you see the world depends on where you sit",
+          "zh": "你怎样看世界取决于你坐在什么位置"
+        },
+        {
+          "role": "结果并列分句",
+          "en": "so each side tends to pick facts that confirm its view",
+          "zh": "因此每一方往往只挑选证实己方看法的事实"
+        },
+        {
+          "role": "并列谓语",
+          "en": "and ignore facts that raise doubts",
+          "zh": "而忽略会引发质疑的事实"
+        }
+      ],
+      "vocab": [
+        {
+          "word": "confirm",
+          "pos": "v.",
+          "zh": "证实、强化",
+          "note": "词根 firm（坚定）+ con-，指让先入为主的看法更加坚定"
+        },
+        {
+          "word": "ignore",
+          "pos": "v.",
+          "zh": "忽略、置之不理",
+          "note": "与 pick（挑选）形成选择性注意的对比"
+        }
+      ],
+      "phrases": [
+        {
+          "en": "depend on",
+          "zh": "取决于",
+          "note": "后接宾语从句 where you sit，形象指代所处的利益与立场位置"
+        },
+        {
+          "en": "raise doubts",
+          "zh": "引发怀疑、提出质疑",
+          "note": "固定动宾搭配，raise 此处表“引起、唤起”"
+        }
+      ],
+      "grammar": [
+        {
+          "label": "主语从句与宾语从句",
+          "focus": "How you see the world depends on where you sit",
+          "body": "How you see the world 整个从句作主语，谓语 depends 用单数；where you sit 作介词 on 的宾语。"
+        }
+      ]
+    },
+    "p2s2": {
+      "translation": "看着同一张桌子，你看到的可能是一只装了半杯凉水的水杯，而你的配偶看到的却是一只快把木桌面弄出水印的脏半杯水。",
+      "readingSteps": [
+        {
+          "role": "伴随状语",
+          "en": "Looking at the same table",
+          "zh": "看着同一张桌子"
+        },
+        {
+          "role": "主句",
+          "en": "you may see a glass half full of cool water",
+          "zh": "你看到的可能是一只装了半杯凉水的水杯"
+        },
+        {
+          "role": "对比状语从句",
+          "en": "while your spouse sees a dirty, half-empty glass about to stain the wood",
+          "zh": "而你的配偶看到的却是一只快把木头弄脏的半空脏水杯"
+        }
+      ],
+      "vocab": [
+        {
+          "word": "spouse",
+          "pos": "n.",
+          "zh": "配偶（丈夫或妻子）",
+          "note": "正式且性别中立的家庭成员词"
+        },
+        {
+          "word": "stain",
+          "pos": "v.",
+          "zh": "弄脏、留下污渍",
+          "note": "原书指水杯在红木桌面上留下水渍印圈"
+        }
+      ],
+      "phrases": [
+        {
+          "en": "half full of",
+          "zh": "半满的……",
+          "note": "形容词短语后置修饰 glass，与下文的 half-empty 构成经典心态对比"
+        },
+        {
+          "en": "about to",
+          "zh": "即将、正要",
+          "note": "about to stain the wood 作后置定语修饰 glass"
+        }
+      ],
+      "grammar": [
+        {
+          "label": "对比连词 while 与后置定语",
+          "focus": "while your spouse sees a dirty, half-empty glass about to stain the wood",
+          "body": "while 表双方视角的鲜明对比（“而”）；about to stain the wood 修饰前面的 glass，说明迫在眉睫的担忧。"
+        }
+      ]
+    },
+    "p2s3": {
+      "translation": "在续签租约时，房客觉得公寓需要粉刷、房东太冷漠；而房东却觉得他把房间磨损得很厉害，自己只是在尊重他的隐私。",
+      "readingSteps": [
+        {
+          "role": "时间状语",
+          "en": "During a lease renewal",
+          "zh": "在续签租约期间"
+        },
+        {
+          "role": "主句",
+          "en": "a tenant thinks the apartment needs paint and the landlady is cold",
+          "zh": "房客觉得公寓需要刷漆、房东太太冷漠"
+        },
+        {
+          "role": "对比状语从句",
+          "en": "whereas she thinks he wore down the rooms and she respects his privacy",
+          "zh": "而她却觉得他把房间磨损得很旧，自己只是尊重他的隐私"
+        }
+      ],
+      "vocab": [
+        {
+          "word": "lease",
+          "pos": "n.",
+          "zh": "租约、租赁合同",
+          "note": "a lease renewal 指租约到期后的续签谈判"
+        },
+        {
+          "word": "tenant",
+          "pos": "n.",
+          "zh": "房客、租户",
+          "note": "与 landlady（女房东）构成租赁双方"
+        }
+      ],
+      "phrases": [
+        {
+          "en": "wear down",
+          "zh": "磨损、消耗得很旧",
+          "note": "过去式 wore down，指长期居住导致房屋墙面和设施损耗"
+        }
+      ],
+      "grammar": [
+        {
+          "label": "对比连词 whereas 与代词指代",
+          "tag": "指代",
+          "focus": "whereas she thinks he wore down the rooms",
+          "body": "whereas 直接对照房客与房东对同一屋况与态度的相反解读；she 回指 landlady，he 回指 tenant。"
+        }
+      ]
+    },
+    "p2s4": {
+      "translation": "想要影响他人，你必须设身处地站在他们的位置，感受他们对自己看法的强烈信念，并在“试穿”对方观点时先暂停评判。",
+      "readingSteps": [
+        {
+          "role": "目的状语",
+          "en": "To influence others",
+          "zh": "为了影响他人"
+        },
+        {
+          "role": "主句主干",
+          "en": "you must put yourself in their shoes and feel how strongly they hold their view",
+          "zh": "你必须设身处地并感受他们多么坚定地抱持自己的看法"
+        },
+        {
+          "role": "伴随状语",
+          "en": "withholding judgment while you try it on",
+          "zh": "并在试穿这一观点时暂缓评判"
+        }
+      ],
+      "vocab": [
+        {
+          "word": "withhold",
+          "pos": "v.",
+          "zh": "暂不给出、克制保留",
+          "note": "with-（向后）+ hold（收住），withhold judgment 即先别急着下对错结论"
+        },
+        {
+          "word": "judgment",
+          "pos": "n.",
+          "zh": "评判、判断",
+          "note": "此处指对对方立场对错的急切评价"
+        }
+      ],
+      "phrases": [
+        {
+          "en": "put yourself in their shoes",
+          "zh": "设身处地、站到对方处境中",
+          "note": "高频习语，字面是“穿进别人的鞋子里”"
+        },
+        {
+          "en": "try it on",
+          "zh": "试穿、试着体会",
+          "note": "把对方观点比作衣服先“试穿”一下，it 指代 their view"
+        }
+      ],
+      "grammar": [
+        {
+          "label": "必选条件 must 与分词伴随",
+          "tag": "限定词避坑",
+          "focus": "withholding judgment while you try it on",
+          "body": "must 点出作者给出的必要条件；句尾现在分词 withholding 作伴随状语，说明共情时应保持的态度。"
+        }
+      ]
+    },
+    "p2s5": {
+      "translation": "记住，理解对方的观点并不等于赞同它，而且修正自己的想法实际上还能减少冲突。",
+      "readingSteps": [
+        {
+          "role": "祈使句与宾语从句",
+          "en": "Remember that understanding their point of view is not the same as agreeing with it",
+          "zh": "记住理解他们的观点并不等同于同意它"
+        },
+        {
+          "role": "并列宾语从句",
+          "en": "and revising your own thinking can actually reduce conflict",
+          "zh": "而且修正你自己的想法实际上能减少冲突"
+        }
+      ],
+      "vocab": [
+        {
+          "word": "revise",
+          "pos": "v.",
+          "zh": "修正、调整",
+          "note": "re-（重新）+ vis（看），指重新审视并更新自己的认知"
+        },
+        {
+          "word": "conflict",
+          "pos": "n.",
+          "zh": "冲突、分歧",
+          "note": "作不可数或可数名词，此处指双方矛盾的范围"
+        }
+      ],
+      "phrases": [
+        {
+          "en": "the same as",
+          "zh": "与……相同",
+          "note": "not the same as 用来明确划清“共情理解”与“妥协赞同”的界线"
+        },
+        {
+          "en": "agree with",
+          "zh": "赞同、同意（某人观点）",
+          "note": "it 指代前文的 their point of view"
+        }
+      ],
+      "grammar": [
+        {
+          "label": "动名词作从句主语",
+          "focus": "understanding their point of view is not the same as agreeing with it",
+          "body": "that 引导两个并列宾语从句，分别以动名词 understanding ... 和 revising ... 作主语，谓语用单数 is 与 can reduce。"
+        }
+      ]
+    },
+    "p3s1": {
+      "translation": "人们也容易从自己的恐惧出发去推断对方的意图，并把对方的每一步举动都往最坏处想。",
+      "readingSteps": [
+        {
+          "role": "主句主干",
+          "en": "People also tend to deduce the other side’s intentions",
+          "zh": "人们也倾向于去推断对方的意图"
+        },
+        {
+          "role": "来源状语",
+          "en": "from their own fears",
+          "zh": "从自己的恐惧出发"
+        },
+        {
+          "role": "并列谓语",
+          "en": "and put the worst meaning on every move",
+          "zh": "并把每一步举动都往最坏处想"
+        }
+      ],
+      "vocab": [
+        {
+          "word": "deduce",
+          "pos": "v.",
+          "zh": "推断、推导出",
+          "note": "de-（向下）+ duce（引导），指根据线索得出结论"
+        },
+        {
+          "word": "intention",
+          "pos": "n.",
+          "zh": "意图、动机",
+          "note": "源自 intend，在谈判中常与对方真实行动区分"
+        }
+      ],
+      "phrases": [
+        {
+          "en": "tend to",
+          "zh": "往往会、倾向于",
+          "note": "客观描述常见心理倾向，不把话说死"
+        },
+        {
+          "en": "put the worst meaning on",
+          "zh": "对……作最坏的解读",
+          "note": "高频固定表达，相当于 interpret ... in the worst light"
+        }
+      ],
+      "grammar": [
+        {
+          "label": "并列不定式省略 to",
+          "focus": "deduce the other side’s intentions from their own fears",
+          "body": "and 连接并列在 tend to 之后的两个动词原形 deduce 与 put，第二个不定式习惯省略 to。"
+        }
+      ]
+    },
+    "p3s2": {
+      "translation": "在《纽约时报》的一则故事里，当一名男子带一名女子走陌生街道抄近路时，读者都往最坏处担心，结果却得知他只是把她按时送回家赶上了十点新闻。",
+      "readingSteps": [
+        {
+          "role": "地点状语与主句",
+          "en": "In a New York Times story, readers feared the worst",
+          "zh": "在《纽约时报》的一则故事里，读者往最坏处担心"
+        },
+        {
+          "role": "时间状语从句",
+          "en": "when a man took a woman down unfamiliar streets as a shortcut",
+          "zh": "当一名男子带一名女子走陌生街道抄近路时"
+        },
+        {
+          "role": "结果不定式",
+          "en": "only to learn he got her home for the ten o’clock news",
+          "zh": "结果却得知他把她及时送回家看了十点新闻"
+        }
+      ],
+      "vocab": [
+        {
+          "word": "shortcut",
+          "pos": "n.",
+          "zh": "近路、捷径",
+          "note": "short（短）+ cut（切路），名词词性"
+        },
+        {
+          "word": "unfamiliar",
+          "pos": "adj.",
+          "zh": "陌生的、不熟悉的",
+          "note": "un- + familiar，容易触发读者的警惕与恐惧"
+        }
+      ],
+      "phrases": [
+        {
+          "en": "fear the worst",
+          "zh": "往最坏处想、担心最糟的结果",
+          "note": "新闻与故事叙述常见搭配"
+        },
+        {
+          "en": "only to learn",
+          "zh": "结果却得知",
+          "note": "不定式作结果状语，引出与先前预期截然相反的事实"
+        }
+      ],
+      "grammar": [
+        {
+          "label": "结果不定式 only to do",
+          "focus": "only to learn he got her home for the ten o’clock news",
+          "body": "only to learn 专门引出出人意料的结局，用强烈反转证明读者先前的恐惧推断并不成立。"
+        }
+      ]
+    },
+    "p3s3": {
+      "translation": "同样地，把自己的问题怪罪到对方头上——哪怕确实有道理——通常也适得其反，因为受到攻击的人会进入防卫状态、不再倾听或进行反击。",
+      "readingSteps": [
+        {
+          "role": "动名词主语与插入让步",
+          "en": "Similarly, blaming the other side for your problem—even when justified",
+          "zh": "同样，把你的问题怪到对方头上——哪怕有道理"
+        },
+        {
+          "role": "主句谓语",
+          "en": "is usually counterproductive",
+          "zh": "通常也是适得其反的"
+        },
+        {
+          "role": "原因状语从句",
+          "en": "because people under attack become defensive, stop listening, or strike back",
+          "zh": "因为受到攻击的人会自卫、停止倾听或反击"
+        }
+      ],
+      "vocab": [
+        {
+          "word": "counterproductive",
+          "pos": "adj.",
+          "zh": "适得其反的、事与愿违的",
+          "note": "counter-（相反）+ productive（有成效的）"
+        },
+        {
+          "word": "defensive",
+          "pos": "adj.",
+          "zh": "防卫的、戒备的",
+          "note": "来自动词 defend，指一受指责就立刻筑起心理防线"
+        }
+      ],
+      "phrases": [
+        {
+          "en": "blame ... for ...",
+          "zh": "因……而责怪……",
+          "note": "动名词短语 blaming ... 作主语，谓语用单数 is"
+        },
+        {
+          "en": "strike back",
+          "zh": "反击、回击",
+          "note": "与 become defensive、stop listening 并列呈现受攻击后的三种反应"
+        }
+      ],
+      "grammar": [
+        {
+          "label": "省略让步与限定词 usually",
+          "tag": "限定词避坑",
+          "focus": "even when justified—is usually counterproductive",
+          "body": "even when justified 省略了 it is；usually（通常）说明作者保留了分寸，并未说指责在所有情况下都 100% 失效。"
+        }
+      ]
+    },
+    "p3s4": {
+      "translation": "当工厂的旋转发电机一个月坏了三次时，把故障症状与维修公司分开，能招致双方共同商讨对策，而不是陷入苦涩的僵持。",
+      "readingSteps": [
+        {
+          "role": "时间状语从句",
+          "en": "When a factory’s rotary generator breaks down three times in a month",
+          "zh": "当工厂的旋转发电机一个月内坏了三次时"
+        },
+        {
+          "role": "动名词主语",
+          "en": "separating the symptoms from the repair company",
+          "zh": "把故障症状和维修公司区分开"
+        },
+        {
+          "role": "主句谓语与宾语",
+          "en": "invites joint advice instead of a bitter standoff",
+          "zh": "会促成共同商讨对策，而非陷入激烈的僵局"
+        }
+      ],
+      "vocab": [
+        {
+          "word": "separate",
+          "pos": "v.",
+          "zh": "把……分开、区分",
+          "note": "Anki 复现词：separate A from B（把 A 与 B 分开），契合第 2 章核心原则"
+        },
+        {
+          "word": "invites",
+          "pos": "v.",
+          "zh": "招致、促成、带来",
+          "note": "Anki 复现词：熟词僻义，主语为行为时常表“引来某种结果或回应”"
+        },
+        {
+          "word": "standoff",
+          "pos": "n.",
+          "zh": "僵局、对峙",
+          "note": "Anki 复现词：指双方互不相让、谈不下去的停滞状态"
+        }
+      ],
+      "phrases": [
+        {
+          "en": "break down",
+          "zh": "发生故障、抛锚",
+          "note": "主语为机器 generator 时指停止运转"
+        },
+        {
+          "en": "instead of",
+          "zh": "而不是",
+          "note": "后接名词短语 a bitter standoff，对比“共同求解”与“对峙僵局”"
+        }
+      ],
+      "grammar": [
+        {
+          "label": "动名词主语与单数谓语",
+          "tag": "Anki 复现",
+          "focus": "separating the symptoms from the repair company invites joint advice",
+          "body": "separating ... 作主语，谓语 invites 用第三人称单数；simultaneously 复现 separate、invites、standoff 三个活跃词。"
+        }
+      ]
+    },
+    "p4s1": {
+      "translation": "一个切实可行的步骤是公开说出彼此不同的看法，并在不责备任何人的前提下坦诚讨论。",
+      "readingSteps": [
+        {
+          "role": "主系表结构",
+          "en": "One practical step is to state differing perceptions openly",
+          "zh": "一个切实可行的步骤是公开说出不同的看法"
+        },
+        {
+          "role": "并列不定式与方式状语",
+          "en": "and discuss them frankly without blaming anyone",
+          "zh": "并在不责怪任何人的情况下坦诚讨论"
+        }
+      ],
+      "vocab": [
+        {
+          "word": "frankly",
+          "pos": "adv.",
+          "zh": "坦率地、直言不讳地",
+          "note": "修饰 discuss，强调把问题摆上台面但保持尊重"
+        },
+        {
+          "word": "differing",
+          "pos": "adj.",
+          "zh": "各不相同的、存在分歧的",
+          "note": "作前置定语修饰 perceptions"
+        }
+      ],
+      "phrases": [
+        {
+          "en": "without blaming anyone",
+          "zh": "在不怪罪任何人的前提下",
+          "note": "介词 without 引出公开讨论感知的必要前提"
+        }
+      ],
+      "grammar": [
+        {
+          "label": "不定式作表语并列",
+          "focus": "is to state differing perceptions openly and discuss them frankly",
+          "body": "to state ... 和 (to) discuss ... 并列作表语，说明这一实际步骤的两个连续动作。"
+        }
+      ]
+    },
+    "p4s2": {
+      "translation": "就建立信任而言，仅仅因为对方的顾虑不会给你添麻烦就把它当成小事，可能会是一个严重失误。",
+      "readingSteps": [
+        {
+          "role": "介词短语作状语",
+          "en": "In terms of building trust",
+          "zh": "就建立信任而言"
+        },
+        {
+          "role": "动名词主语",
+          "en": "treating the other side’s concerns as minor",
+          "zh": "把对方的顾虑当成不重要的小事"
+        },
+        {
+          "role": "原因状语从句",
+          "en": "simply because they pose no trouble for you",
+          "zh": "仅仅因为它们对你来说不构成麻烦"
+        },
+        {
+          "role": "主句谓语",
+          "en": "can be a serious mistake",
+          "zh": "可能是一个严重失误"
+        }
+      ],
+      "vocab": [
+        {
+          "word": "minor",
+          "pos": "adj.",
+          "zh": "次要的、无关紧要的",
+          "note": "此处作宾语补足语，说明己方对对方诉求的轻视"
+        },
+        {
+          "word": "pose",
+          "pos": "v.",
+          "zh": "构成、带来（麻烦或威胁）",
+          "note": "常见搭配 pose trouble / pose a threat"
+        }
+      ],
+      "phrases": [
+        {
+          "en": "In terms of",
+          "zh": "就……而言、在……方面",
+          "note": "重点复现短语：后接动名词短语 building trust 限定讨论维度"
+        },
+        {
+          "en": "treat ... as ...",
+          "zh": "把……视作……",
+          "note": "说明主观定性，未必符合对方真实感受"
+        }
+      ],
+      "grammar": [
+        {
+          "label": "高频短语 In terms of 与情态词 can",
+          "tag": "重点复现",
+          "focus": "In terms of building trust",
+          "body": "In terms of 明确讨论视角；can be 表示潜在风险，语气温和却具警示性。"
+        }
+      ]
+    },
+    "p4s3": {
+      "translation": "在 1974 至 1981 年的海洋法会议上，发达国家轻视了较穷国家获取海底采矿技术的请求，从而错失了一个让己方提议显得可信的低成本机会。",
+      "readingSteps": [
+        {
+          "role": "地点与背景状语",
+          "en": "At the 1974–1981 Law of the Sea Conference",
+          "zh": "在 1974–1981 年的海洋法会议上"
+        },
+        {
+          "role": "主句主干",
+          "en": "developed nations dismissed poor states’ request for seabed mining technology",
+          "zh": "发达国家轻视了较穷国家获取海底采矿技术的请求"
+        },
+        {
+          "role": "结果分词状语",
+          "en": "losing a cheap way to make their offer credible",
+          "zh": "从而错失了一个让己方提议显得可信的低成本方法"
+        }
+      ],
+      "vocab": [
+        {
+          "word": "dismiss",
+          "pos": "v.",
+          "zh": "轻视、不予理会",
+          "note": "dismiss A 表示“把 A 当作无关紧要之事敷衍过去”"
+        },
+        {
+          "word": "credible",
+          "pos": "adj.",
+          "zh": "可信的、令人信服的",
+          "note": "词根 cred（相信）+ -ible（能够），如 credit（信用）"
+        }
+      ],
+      "phrases": [
+        {
+          "en": "Law of the Sea",
+          "zh": "海洋法",
+          "note": "原书指约 150 个国家参与的多边海洋法会议"
+        }
+      ],
+      "grammar": [
+        {
+          "label": "使役结构 make + 宾语 + 形容词",
+          "focus": "losing a cheap way to make their offer credible",
+          "body": "to make their offer credible 作定语修饰 way；make + 宾语（their offer）+ 形容词（credible）表示“使提议变得可信”。"
+        }
+      ]
+    },
+    "p4s4": {
+      "translation": "也许扭转看法的最强办法，就是做出与对方预期不同的行动，正如埃及总统安瓦尔·萨达特在 1977 年 11 月飞往耶路撒冷那样。",
+      "readingSteps": [
+        {
+          "role": "主句主干",
+          "en": "Perhaps the strongest way to shift perceptions is to act differently from expectations",
+          "zh": "也许扭转看法的最强办法就是做出与预期不同的行动"
+        },
+        {
+          "role": "类比状语从句",
+          "en": "as when Egyptian President Anwar Sadat flew to Jerusalem in November 1977",
+          "zh": "正如 1977 年 11 月埃及总统安瓦尔·萨达特飞往耶路撒冷那样"
+        }
+      ],
+      "vocab": [
+        {
+          "word": "shift",
+          "pos": "v.",
+          "zh": "扭转、改变",
+          "note": "此处比 change 更强调方向上的转折"
+        },
+        {
+          "word": "expectations",
+          "pos": "n.",
+          "zh": "预期、预料",
+          "note": "复数形式常指对方先入为主的心理预设"
+        }
+      ],
+      "phrases": [
+        {
+          "en": "act differently from",
+          "zh": "做出与……不同的行动",
+          "note": "核心策略：打破敌对预期"
+        }
+      ],
+      "grammar": [
+        {
+          "label": "谨慎副词 Perhaps 与类比 as when",
+          "focus": "Perhaps the strongest way to shift perceptions is to act differently from expectations",
+          "body": "句首 Perhaps（也许）体现作者论证的严谨分寸；as when 引出具体的历史实证案例。"
+        }
+      ]
+    },
+    "p4s5": {
+      "translation": "尽管突袭战争后仍存在深刻敌意，萨达特还是像伙伴而非敌人那样行事，改变了各方预期，并为 1979 年的和平条约铺平了道路。",
+      "readingSteps": [
+        {
+          "role": "让步介词短语",
+          "en": "In spite of deep hostility after a surprise war",
+          "zh": "尽管突袭战争后仍存在深重敌意"
+        },
+        {
+          "role": "主句主干",
+          "en": "Sadat acted like a partner rather than an enemy",
+          "zh": "萨达特表现得像伙伴而不是敌人"
+        },
+        {
+          "role": "并列结果分词",
+          "en": "altering expectations and paving the way for a 1979 peace treaty",
+          "zh": "改变了预期，并为 1979 年和平条约铺平了道路"
+        }
+      ],
+      "vocab": [
+        {
+          "word": "hostility",
+          "pos": "n.",
+          "zh": "敌意、敌对状态",
+          "note": "形容词为 hostile（敌对的）"
+        },
+        {
+          "word": "altering",
+          "pos": "v.",
+          "zh": "改变、扭转",
+          "note": "Anki 复现词：alter 意为“部分或实质性地改变”，此处作结果状语"
+        }
+      ],
+      "phrases": [
+        {
+          "en": "In spite of",
+          "zh": "尽管",
+          "note": "重点复现：后接名词短语 deep hostility，不可直接接完整从句"
+        },
+        {
+          "en": "pave the way for",
+          "zh": "为……铺平道路",
+          "note": "固定搭配，形象比喻为后续签约扫清障碍"
+        }
+      ],
+      "grammar": [
+        {
+          "label": "In spite of 对比 Even though",
+          "tag": "重点复现",
+          "focus": "In spite of deep hostility after a surprise war",
+          "body": "In spite of 后接名词短语 deep hostility ...；而 p1s3 的 Even though 则后接完整从句。"
+        }
+      ]
+    },
+    "p5s1": {
+      "translation": "如果人们没有参与制定过程，无论书面条款看起来多么公平，他们都很少会认可最终成品。",
+      "readingSteps": [
+        {
+          "role": "条件状语从句",
+          "en": "If people are not involved in the process",
+          "zh": "如果人们没有参与到过程中"
+        },
+        {
+          "role": "主句主干",
+          "en": "they rarely approve the finished product",
+          "zh": "他们很少认可最终成品"
+        },
+        {
+          "role": "让步状语从句",
+          "en": "no matter how fair its written terms may appear",
+          "zh": "无论它的书面条款看起来多么公平"
+        }
+      ],
+      "vocab": [
+        {
+          "word": "approve",
+          "pos": "v.",
+          "zh": "认可、赞成、批准",
+          "note": "直接接宾语 the finished product 表示“赞成接受某方案”"
+        },
+        {
+          "word": "terms",
+          "pos": "n.",
+          "zh": "条款、条件",
+          "note": "熟词僻义：复数 terms 在谈判与合同中常指具体条文"
+        }
+      ],
+      "phrases": [
+        {
+          "en": "be involved in",
+          "zh": "参与到……中",
+          "note": "表示实质性的共同起草或决策参与"
+        },
+        {
+          "en": "no matter how",
+          "zh": "无论多么……",
+          "note": "引导让步状语从句，后紧跟被修饰的形容词 fair"
+        }
+      ],
+      "grammar": [
+        {
+          "label": "否定频率副词 rarely",
+          "tag": "限定词避坑",
+          "focus": "they rarely approve the finished product",
+          "body": "rarely（极少、很少）表达强倾向但保留例外余地，阅读题中不可将其偷换为“绝对从不（never）”。"
+        }
+      ]
+    },
+    "p5s2": {
+      "translation": "一位保险专员如果能参与起草修订后的规则，就会比觉得自己被迫捍卫先前工作时更有可能接受这些改动。",
+      "readingSteps": [
+        {
+          "role": "主句主干",
+          "en": "An insurance commissioner is far more likely to accept revised regulations",
+          "zh": "一位保险专员更有可能接受修订后的规则"
+        },
+        {
+          "role": "条件状语从句",
+          "en": "if he helps draft them",
+          "zh": "如果他参与起草这些规则"
+        },
+        {
+          "role": "比较状语",
+          "en": "rather than feeling forced to defend his earlier work",
+          "zh": "而不是觉得被迫捍卫自己先前的工作"
+        }
+      ],
+      "vocab": [
+        {
+          "word": "commissioner",
+          "pos": "n.",
+          "zh": "专员、监管委员会负责人",
+          "note": "原书例子指州保险监管专员"
+        },
+        {
+          "word": "draft",
+          "pos": "v.",
+          "zh": "起草、草拟",
+          "note": "名词为“草稿”，作动词指共同撰写条文"
+        }
+      ],
+      "phrases": [
+        {
+          "en": "be likely to",
+          "zh": "有可能……",
+          "note": "far more likely 强化比较程度"
+        },
+        {
+          "en": "rather than",
+          "zh": "而不是",
+          "note": "此处连接对立的心理处境，后接动名词 feeling"
+        }
+      ],
+      "grammar": [
+        {
+          "label": "条件对比结构",
+          "focus": "if he helps draft them rather than feeling forced to defend his earlier work",
+          "body": "them 回指前面的复数名词 revised regulations；help 后接动词原形 draft（省去 to）。"
+        }
+      ]
+    },
+    "p5s3": {
+      "translation": "在南非反种族隔离斗争期间，一个全白人议会委员会提出的废除通行证法方案未能奏效，因为黑人公民被排除在了起草过程之外。",
+      "readingSteps": [
+        {
+          "role": "时间状语",
+          "en": "During South Africa’s struggle against apartheid",
+          "zh": "在南非反种族隔离斗争期间"
+        },
+        {
+          "role": "主句主干",
+          "en": "proposals from an all-white parliamentary committee to end pass laws fell short",
+          "zh": "全白人议会委员会提出的废除通行证法方案未能奏效"
+        },
+        {
+          "role": "原因状语从句",
+          "en": "because Black citizens were shut out of the drafting process",
+          "zh": "因为黑人公民被关在起草过程之外"
+        }
+      ],
+      "vocab": [
+        {
+          "word": "apartheid",
+          "pos": "n.",
+          "zh": "种族隔离制度",
+          "note": "原书指 1994 年南非多党选举结束的近五十年种族隔离制度"
+        },
+        {
+          "word": "proposals",
+          "pos": "n.",
+          "zh": "提议、方案",
+          "note": "后接介词短语 from ... 与不定式 to end pass laws 双重修饰"
+        }
+      ],
+      "phrases": [
+        {
+          "en": "fall short",
+          "zh": "未能达到预期、不够充分",
+          "note": "过去式 fell short，说明方案哪怕初衷不错仍会受阻"
+        },
+        {
+          "en": "shut out of",
+          "zh": "把……排除在……之外",
+          "note": "被动语态 were shut out of 凸显单方面决策的排他性"
+        }
+      ],
+      "grammar": [
+        {
+          "label": "长主语识别",
+          "focus": "proposals from an all-white parliamentary committee to end pass laws fell short",
+          "body": "核心主语是 proposals，中间穿插来源定语 from ... 和目的定语 to end ...，抓主干时需跳过修饰语直接找谓语 fell short。"
+        }
+      ]
+    },
+    "p5s4": {
+      "translation": "谈判者常常觉得把功劳揽在自己身上很诱人，然而尽早让对方参与并大方分享功劳，会带来持久的回报。",
+      "readingSteps": [
+        {
+          "role": "主句一（形式宾语）",
+          "en": "Negotiators often find it tempting to take credit for themselves",
+          "zh": "谈判者常常觉得把功劳揽在自己身上很诱人"
+        },
+        {
+          "role": "转折主句二",
+          "en": "yet involving the other side early and sharing credit generously delivers a lasting payoff",
+          "zh": "然而尽早让对方参与并大方分享功劳会带来持久回报"
+        }
+      ],
+      "vocab": [
+        {
+          "word": "tempting",
+          "pos": "adj.",
+          "zh": "诱人的、令人动心的",
+          "note": "来自动词 tempt（引诱），描述“独自居功”的本能冲动"
+        },
+        {
+          "word": "payoff",
+          "pos": "n.",
+          "zh": "回报、收益",
+          "note": "Anki 复现词：对应原书 pays off handsomely（带来丰厚回报）"
+        }
+      ],
+      "phrases": [
+        {
+          "en": "take credit for",
+          "zh": "把功劳归于……",
+          "note": "与后半句 sharing credit（分享功劳）直接构成对策对比"
+        }
+      ],
+      "grammar": [
+        {
+          "label": "形式宾语 find it + adj. + to do",
+          "tag": "重点复现",
+          "focus": "find it tempting to take credit for themselves",
+          "body": "it 是形式宾语，tempting 是宾补，真正宾语是后面的不定式 to take credit for themselves。"
+        }
+      ]
+    },
+    "p6s1": {
+      "translation": "最后，保全面子并不是无聊的做戏；它反映出人们需要把协议与自己的原则、过往言行和自我形象协调起来。",
+      "readingSteps": [
+        {
+          "role": "分句一",
+          "en": "Finally, face-saving is not silly pretense",
+          "zh": "最后，保全面子不是无聊的做戏"
+        },
+        {
+          "role": "分句二",
+          "en": "it reflects people’s need to reconcile an agreement with their principles, past words, and self-image",
+          "zh": "它反映了人们需要把协议与自身原则、过往言行和自我形象协调起来"
+        }
+      ],
+      "vocab": [
+        {
+          "word": "pretense",
+          "pos": "n.",
+          "zh": "假装、做戏",
+          "note": "美式拼写 pretense，对应人们常对“面子”的轻蔑误解"
+        },
+        {
+          "word": "reconcile",
+          "pos": "v.",
+          "zh": "使协调、使一致",
+          "note": "搭配 reconcile A with B（使 A 与 B 不再矛盾）"
+        }
+      ],
+      "phrases": [
+        {
+          "en": "reconcile ... with ...",
+          "zh": "使……与……相协调",
+          "note": "解释 face-saving 的核心心理机制"
+        }
+      ],
+      "grammar": [
+        {
+          "label": "分号并列对比",
+          "focus": "face-saving is not silly pretense; it reflects people’s need",
+          "body": "分号前后先破除常见误解，再给出原书对保全面子的正面定义。"
+        }
+      ]
+    },
+    "p6s2": {
+      "translation": "当法官撰写法院判决书时，她会解释自己的裁决如何契合法律与先例，好让结果显得有原则依据而非武断专行。",
+      "readingSteps": [
+        {
+          "role": "时间状语从句",
+          "en": "When a judge writes a court opinion",
+          "zh": "当法官撰写法院判决书时"
+        },
+        {
+          "role": "主句主干",
+          "en": "she explains how her ruling fits law and precedent",
+          "zh": "她会解释自己的裁决如何契合法律与先例"
+        },
+        {
+          "role": "目的状语从句",
+          "en": "so the outcome appears principled rather than arbitrary",
+          "zh": "好让结果显得有原则依据而非武断专行"
+        }
+      ],
+      "vocab": [
+        {
+          "word": "precedent",
+          "pos": "n.",
+          "zh": "先例、判例",
+          "note": "pre-（在先）+ ced（走），法律与制度中指先前树立的成例"
+        },
+        {
+          "word": "arbitrary",
+          "pos": "adj.",
+          "zh": "武断的、任意的",
+          "note": "与 principled（有原则的）构成反义对照"
+        }
+      ],
+      "phrases": [
+        {
+          "en": "court opinion",
+          "zh": "法院判决书意见",
+          "note": "原书用司法判词类比谈判者为何需要合理理由"
+        }
+      ],
+      "grammar": [
+        {
+          "label": "表语形容词对比",
+          "focus": "appears principled rather than arbitrary",
+          "body": "系动词 appears 后接两个对比形容词 principled 与 arbitrary，说明法官写判词的深层目的。"
+        }
+      ]
+    },
+    "p6s3": {
+      "translation": "在谈判中，人们常常坚持不放，并不是因为条款本身不可接受，而是因为他们想避免显得自己在向对方退让。",
+      "readingSteps": [
+        {
+          "role": "主句主干",
+          "en": "In negotiation, people often hold out",
+          "zh": "在谈判中，人们常常坚持不肯让步"
+        },
+        {
+          "role": "否定原因状语",
+          "en": "not because terms are unacceptable",
+          "zh": "不是因为条款不可接受"
+        },
+        {
+          "role": "肯定原因状语",
+          "en": "but because they want to avoid the appearance of backing down",
+          "zh": "而是因为他们想避免显得自己退缩了"
+        }
+      ],
+      "vocab": [
+        {
+          "word": "unacceptable",
+          "pos": "adj.",
+          "zh": "不可接受的",
+          "note": "un- + accept + -able"
+        },
+        {
+          "word": "appearance",
+          "pos": "n.",
+          "zh": "外在观感、表面印象",
+          "note": "此处指在旁人或自己眼中的“样子”，而非长相"
+        }
+      ],
+      "phrases": [
+        {
+          "en": "hold out",
+          "zh": "坚持不让步、拖延不决",
+          "note": "与后文的 back down（退缩让步）意思相反"
+        },
+        {
+          "en": "back down",
+          "zh": "退让、认输",
+          "note": "介词 of 后接动名词 backing down"
+        }
+      ],
+      "grammar": [
+        {
+          "label": "因果对比 not because ... but because ...",
+          "focus": "not because terms are unacceptable, but because they want to avoid",
+          "body": "精准区分“条款实质不可接受”与“顾虑看起来像退让”这两种完全不同的僵持原因。"
+        }
+      ]
+    },
+    "p6s4": {
+      "translation": "在某城市围绕市政工作机会的一场纠纷中，市长起初拒绝了公平条款，直到那份协议被撤回、让他得以把同样的条款作为自己的竞选承诺来执行才接受。",
+      "readingSteps": [
+        {
+          "role": "地点状语",
+          "en": "In one city dispute over municipal jobs",
+          "zh": "在某市围绕市政就业的一场争端中"
+        },
+        {
+          "role": "主句主干",
+          "en": "the mayor rejected fair terms",
+          "zh": "市长拒绝了公平条款"
+        },
+        {
+          "role": "时间状语从句",
+          "en": "until the deal was withdrawn and he could carry out the same terms as his own campaign promise",
+          "zh": "直到协议被撤回，让他能把同样条款作为自己的竞选承诺去执行"
+        }
+      ],
+      "vocab": [
+        {
+          "word": "municipal",
+          "pos": "adj.",
+          "zh": "市政的、城市的",
+          "note": "原书指大城市与拉美裔社区围绕市政工作机会的谈判"
+        },
+        {
+          "word": "withdrawn",
+          "pos": "v.",
+          "zh": "撤回、撤销",
+          "note": "withdraw 的过去分词，被动语态 was withdrawn"
+        }
+      ],
+      "phrases": [
+        {
+          "en": "carry out",
+          "zh": "执行、兑现",
+          "note": "重点复现短语动词：原书原词即 carrying out a campaign promise"
+        },
+        {
+          "en": "campaign promise",
+          "zh": "竞选承诺",
+          "note": "说明条款内容未变，改变的是对外宣布的身份与框架"
+        }
+      ],
+      "grammar": [
+        {
+          "label": "时间限定 until 与短语动词边界",
+          "tag": "重点复现",
+          "focus": "until the deal was withdrawn and he could carry out the same terms",
+          "body": "until 从句点出市长态度的转折条件：条款内容没变（the same terms），关键在于能否以“兑现自己竞选承诺”的身份去 carry out。"
+        }
+      ]
+    }
+  },
+  "queued": true,
+  "answers": {},
+  "notes": [],
+  "addedAt": "2026-12-09T16:21:33.056979+08:00"
+}

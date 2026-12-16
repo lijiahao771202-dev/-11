@@ -1,0 +1,1691 @@
+{
+  "id": "knowledge-economics-008",
+  "title": "Public Goods and Free Riders: Why Markets Struggle to Sell Streetlights",
+  "level": "经济学 · 第 08 课",
+  "subtitle": "市场失灵 · 公共物品、四象限分类与搭便车问题",
+  "knowledgeCourse": "economics",
+  "exam": {
+    "type": "other"
+  },
+  "authorship": {
+    "assistant": "Antigravity"
+  },
+  "source": {
+    "kind": "original",
+    "materialLabel": "经济学精读 · 市场失灵与公共物品",
+    "passageLabel": "第 8 课｜公共物品与搭便车：为什么路灯和国防不能全靠市场卖？",
+    "publisher": "参考 Paul Samuelson (1954)、N. Gregory Mankiw《Principles of Economics》、Ronald Coase (1974 JLE)、CORE Econ《The Economy 2.0》、IMF F&D 及 2009 诺贝尔经济学奖官方背景（Elinor Ostrom）",
+    "library": [
+      {
+        "label": "CORE Econ · The Economy 2.0",
+        "url": "https://www.core-econ.org/"
+      },
+      {
+        "label": "IMF Finance & Development · Public Goods & Market Failure",
+        "url": "https://www.imf.org/en/Publications/fandd"
+      },
+      {
+        "label": "The Nobel Prize (2009) · Elinor Ostrom: Economic Governance of the Commons",
+        "url": "https://www.nobelprize.org/prizes/economic-sciences/2009/summary/"
+      }
+    ],
+    "setNumberNote": "正文、翻译、深度解析与交互图解均为 AI 原创编写；核心概念与历史案例依据 Samuelson (1954)、Mankiw、Coase (1974) 及 Ostrom 公开学术文献核对。第 3 段“5 户邻居、100 美元路灯、每人估值 35 美元”及交互模拟器参数为教学构造的假设算例，非实证调查数据。"
+  },
+  "paragraphs": [
+    {
+      "label": "P1",
+      "sentences": [
+        {
+          "sid": "p1s1",
+          "html": "Imagine walking down a dark neighborhood street at night where every household agrees that streetlights would make the walk far safer."
+        },
+        {
+          "sid": "p1s2",
+          "html": "Yet if one resident pays out of pocket to install a bright lamp outside her gate, everyone passing by enjoys the light without paying a cent."
+        },
+        {
+          "sid": "p1s3",
+          "html": "Private markets excel at producing coffee, smartphones, and haircuts, because a seller can hand over the product only to customers who pay."
+        },
+        {
+          "sid": "p1s4",
+          "html": "When it comes to streetlights, flood walls, or national defense, however, that ordinary market mechanism breaks down in a predictable way."
+        }
+      ]
+    },
+    {
+      "label": "P2",
+      "sentences": [
+        {
+          "sid": "p2s1",
+          "html": "To explain why, economists—building on Paul Samuelson’s classic 1954 framework and modern textbooks such as N. Gregory Mankiw’s Principles of Economics—sort goods along two simple dimensions."
+        },
+        {
+          "sid": "p2s2",
+          "html": "The first is excludability: whether a provider can realistically prevent people who refuse to pay from using the good."
+        },
+        {
+          "sid": "p2s3",
+          "html": "The second is rivalry in consumption: whether one person’s use of the good reduces the amount available for anyone else."
+        },
+        {
+          "sid": "p2s4",
+          "html": "Combining these two traits yields four categories: private goods like a cup of coffee are both excludable and rival, while club goods like paid streaming or toll roads are excludable but largely non-rival until congestion sets in."
+        },
+        {
+          "sid": "p2s5",
+          "html": "Common resources like ocean fish are rival yet non-excludable, whereas pure public goods—such as streetlights, national defense, and basic scientific theorems—are neither excludable nor rival."
+        }
+      ]
+    },
+    {
+      "label": "P3",
+      "sentences": [
+        {
+          "sid": "p3s1",
+          "html": "Non-excludability creates the famous free-rider problem, which strikes whenever people can capture a benefit without sharing its cost."
+        },
+        {
+          "sid": "p3s2",
+          "html": "Suppose five neighbors live on an unlit lane, a streetlight costs 100 dollars to install, and each neighbor values the safer street at 35 dollars."
+        },
+        {
+          "sid": "p3s3",
+          "html": "Together, the neighbors gain 175 dollars of value for a 100-dollar expense, so building the lamp clearly leaves the community better off."
+        },
+        {
+          "sid": "p3s4",
+          "html": "Still, each individual realizes that if the other four pay, she can keep her money and enjoy the exact same glow for free."
+        },
+        {
+          "sid": "p3s5",
+          "html": "When several neighbors follow this same self-interested logic, voluntary funding falls short of the 100-dollar threshold, and no private company can profitably sell the lamp to the street."
+        }
+      ]
+    },
+    {
+      "label": "P4",
+      "sentences": [
+        {
+          "sid": "p4s1",
+          "html": "Because private markets systematically underproduce pure public goods, governments step in and finance them through mandatory taxation."
+        },
+        {
+          "sid": "p4s2",
+          "html": "Taxation solves the free-rider trap by requiring everyone to chip in, yet public provision immediately runs into a stubborn information problem."
+        },
+        {
+          "sid": "p4s3",
+          "html": "In a coffee shop, market prices reveal exactly how much buyers value each cup, whereas citizens have no price tag to show how much a new park, flood wall, or basic research program is worth to them."
+        },
+        {
+          "sid": "p4s4",
+          "html": "Officials therefore rely on cost-benefit analysis and public debate, both of which remain vulnerable to guesswork, lobbying, and sharp political trade-offs over whose priorities come first."
+        }
+      ]
+    },
+    {
+      "label": "P5",
+      "sentences": [
+        {
+          "sid": "p5s1",
+          "html": "Even so, real-world boundaries are far more fluid than a rigid textbook grid suggests, and few goods remain purely public forever."
+        },
+        {
+          "sid": "p5s2",
+          "html": "In a celebrated 1974 study in the Journal of Law and Economics, Ronald Coase showed that many nineteenth-century British lighthouses—long treated as the textbook public good—were actually built by private operators and funded through harbor dues collected at nearby ports."
+        },
+        {
+          "sid": "p5s3",
+          "html": "New technology can shift a good’s category as well: digital paywalls, signal encryption, and electronic toll transponders have turned broadcasts and highways that were once hard to fence off into excludable club goods."
+        },
+        {
+          "sid": "p5s4",
+          "html": "Meanwhile, Nobel laureate Elinor Ostrom demonstrated through decades of fieldwork that local communities often govern common resources—such as shared fisheries, forests, and irrigation systems—effectively without full privatization or top-down state control."
+        },
+        {
+          "sid": "p5s5",
+          "html": "Her research revealed that clear local rules, mutual monitoring, and graduated sanctions can keep shared resources healthy when people interact repeatedly."
+        }
+      ]
+    },
+    {
+      "label": "P6",
+      "sentences": [
+        {
+          "sid": "p6s1",
+          "html": "Distinguishing excludability from rivalry therefore gives you a sharper diagnostic tool than simply debating market versus government."
+        },
+        {
+          "sid": "p6s2",
+          "html": "Whenever a valuable service seems strangely underfunded or overused, ask two questions first: can non-payers be kept out, and does one user crowd out the next?"
+        },
+        {
+          "sid": "p6s3",
+          "html": "Those answers point directly to the underlying failure—whether it is free riding on a public good or overuse of a common resource—and narrow down the right institutional fix."
+        },
+        {
+          "sid": "p6s4",
+          "html": "Depending on where a good sits on that map, the wisest solution may be public taxation, a targeted user fee, a smarter exclusion technology, or self-governed community rules."
+        }
+      ]
+    }
+  ],
+  "questions": [],
+  "sentenceAnalysis": {
+    "p1s1": {
+      "translation": "想象一下，夜晚你走在一条漆黑的社区街道上，每家每户都认同装上路灯会让夜路安全得多。",
+      "plainExplain": "说白了，这句先给你画一个最日常的场景：小区里黑灯瞎火，所有人都想要路灯，需求明明是真实存在的。作者用这个画面开篇，是为了马上引出后面的反差——既然大家都想要，为什么市场反而不卖它。",
+      "readingSteps": [
+        {
+          "role": "祈使句主干（场景引入）",
+          "en": "Imagine walking down a dark neighborhood street at night",
+          "zh": "想象夜晚走在一条漆黑的社区街道上，"
+        },
+        {
+          "role": "定语从句（修饰街道）",
+          "en": "where every household agrees",
+          "zh": "在那里每家每户都认同"
+        },
+        {
+          "role": "宾语从句（认同内容）",
+          "en": "that streetlights would make the walk far safer.",
+          "zh": "路灯会让这段夜路安全得多。"
+        }
+      ],
+      "vocab": [
+        {
+          "word": "household",
+          "pos": "n.",
+          "zh": "家庭；住户",
+          "note": "经济学里常用来指代以户为单位的消费或决策主体"
+        }
+      ],
+      "phrases": [
+        {
+          "en": "walk down",
+          "zh": "沿着……走",
+          "note": "动词短语，walk down a street 表示顺着街道往前走"
+        },
+        {
+          "en": "far safer",
+          "zh": "安全得多",
+          "note": "far 放在比较级前表程度加强，相当于 much safer"
+        }
+      ],
+      "grammar": [
+        {
+          "label": "Imagine + 动名词 + 双重从句嵌套",
+          "tag": "长句拆解",
+          "focus": "where every household agrees that streetlights would make the walk far safer",
+          "body": "主句是祈使动词 Imagine 接动名词短语 walking down... 作宾语；关系副词 where 引导定语从句修饰 street，内部又嵌套 that 引导的宾语从句作 agrees 的宾语，其中的 would 表示尚未发生但可以预见的假设结果。"
+        }
+      ]
+    },
+    "p1s2": {
+      "translation": "然而，只要有一位住户自掏腰包在自家门外装了盏亮堂的路灯，所有路过的人不用花一分钱就能享受光亮。",
+      "plainExplain": "说白了，路灯光不会挑人照，谁从灯下走都能沾光，出钱的那户根本没法把光圈起来只给自己用。这句紧接上一句的“大家都想要”，立刻点出了路灯和普通商品最大的不同：好东西没法拦住不付钱的人。",
+      "readingSteps": [
+        {
+          "role": "转折条件状语从句",
+          "en": "Yet if one resident pays out of pocket to install a bright lamp outside her gate,",
+          "zh": "然而，如果一位住户自掏腰包在门外装一盏亮灯，"
+        },
+        {
+          "role": "主句主语（含后置定语）",
+          "en": "everyone passing by",
+          "zh": "所有路过的人"
+        },
+        {
+          "role": "主句谓语与方式状语",
+          "en": "enjoys the light without paying a cent.",
+          "zh": "都能不用花一分钱就享受这片光亮。"
+        }
+      ],
+      "vocab": [
+        {
+          "word": "resident",
+          "pos": "n.",
+          "zh": "居民；住户",
+          "note": "指长期居住在某社区的人，与前句 household 呼应"
+        },
+        {
+          "word": "install",
+          "pos": "v.",
+          "zh": "安装；设置",
+          "note": "常用于设备、灯具或软件的安装"
+        }
+      ],
+      "phrases": [
+        {
+          "en": "out of pocket",
+          "zh": "自掏腰包",
+          "note": "固定介词短语，强调由个人自己承担费用而非集体报销"
+        },
+        {
+          "en": "pass by",
+          "zh": "经过；路过",
+          "note": "此处用现在分词短语 passing by 作后置定语修饰 everyone"
+        },
+        {
+          "en": "without paying a cent",
+          "zh": "一分钱不花",
+          "note": "a cent 是习惯夸张表达，强调完全免费"
+        }
+      ],
+      "grammar": [
+        {
+          "label": "现在分词短语作后置定语 + 不定代词主谓一致",
+          "tag": "重点复现",
+          "focus": "everyone passing by enjoys the light",
+          "body": "passing by 紧跟在不定代词 everyone 之后作后置定语，相当于 who passes by；主语 everyone 在语法上属于第三人称单数，因此谓语动词必须用单数形式 enjoys，切勿被“所有人”的复数语义误导。"
+        }
+      ]
+    },
+    "p1s3": {
+      "translation": "私营市场非常擅长生产咖啡、智能手机和理发服务，因为卖家可以只把商品交到付钱的顾客手里。",
+      "plainExplain": "说白了，咖啡馆和手机店能赚钱，靠的是“一手交钱、一手交货”——你不扫码付款，店员就不把咖啡递给你。这句先把正常市场顺畅运转的前提摆出来，方便下一句做鲜明对比。",
+      "readingSteps": [
+        {
+          "role": "主句主干",
+          "en": "Private markets excel at producing coffee, smartphones, and haircuts,",
+          "zh": "私营市场擅长提供咖啡、手机和理发服务，"
+        },
+        {
+          "role": "原因状语从句",
+          "en": "because a seller can hand over the product only to customers who pay.",
+          "zh": "因为卖家可以只把产品交给付钱的顾客。"
+        }
+      ],
+      "vocab": [
+        {
+          "word": "excel",
+          "pos": "v.",
+          "zh": "擅长；胜过",
+          "note": "常与介词 at 或 in 搭配，比 be good at 更书面凝练"
+        }
+      ],
+      "phrases": [
+        {
+          "en": "excel at",
+          "zh": "擅长于……",
+          "note": "后接名词或动名词，此处接 producing"
+        },
+        {
+          "en": "hand over",
+          "zh": "交付；移交",
+          "note": "动词短语，形象描绘交易中的实物交接动作"
+        }
+      ],
+      "grammar": [
+        {
+          "label": "only 限定介词对象 + 限制性定语从句",
+          "tag": "限定词避坑",
+          "focus": "only to customers who pay",
+          "body": "副词 only 精准限定介词短语 to customers，强调交付对象受到严格排他限制；who pay 紧跟 customers 作限制性定语从句，界定只有“付费者”这一子集才能获得商品，点明普通市场交易成立的条件。"
+        }
+      ]
+    },
+    "p1s4": {
+      "translation": "然而，一涉及路灯、防洪堤或国防，这套普通的市场机制就会以可预见的方式失灵。",
+      "plainExplain": "说白了，一旦换到路灯、堤坝、国防这类东西，“不给钱就不给你用”这招行不通了，市场就会掉链子，而且不是偶然掉链子，而是有规律可循的失灵。这句正式收束引入段，把读者带入下一段的理论拆解。",
+      "readingSteps": [
+        {
+          "role": "话题引入状语从句",
+          "en": "When it comes to streetlights, flood walls, or national defense,",
+          "zh": "然而一提到路灯、防洪堤或国防，"
+        },
+        {
+          "role": "主句主干与方式状语",
+          "en": "however, that ordinary market mechanism breaks down in a predictable way.",
+          "zh": "这套普通市场机制就会以可预见的方式失灵。"
+        }
+      ],
+      "vocab": [
+        {
+          "word": "mechanism",
+          "pos": "n.",
+          "zh": "机制；运作方式",
+          "note": "此处指价格与自愿交易构成的 market mechanism（市场机制）"
+        },
+        {
+          "word": "predictable",
+          "pos": "adj.",
+          "zh": "可预见的；有规律可循的",
+          "note": "说明失灵不是意外，而是结构性原因导致的必然结果"
+        }
+      ],
+      "phrases": [
+        {
+          "en": "when it comes to",
+          "zh": "当谈到……；一涉及……",
+          "note": "高频话题切换短语，to 是介词，后接名词或动名词"
+        },
+        {
+          "en": "national defense",
+          "zh": "国防",
+          "note": "经济学教科书中最经典的纯公共物品案例之一"
+        },
+        {
+          "en": "break down",
+          "zh": "失灵；崩溃",
+          "note": "用于制度、机制或机器时表示无法正常运转"
+        }
+      ],
+      "grammar": [
+        {
+          "label": "插入副词 however 与固定句型 When it comes to",
+          "tag": "重点复现",
+          "focus": "When it comes to streetlights, flood walls, or national defense, however,",
+          "body": "When it comes to... 中的 it 为形式主语无实义，to 是介词而非不定式符号，后面并列三个名词短语作宾语；however 放在主从句之间并由逗号隔开，构成强转折，提示本句与前句咖啡市场的顺畅形成对照。"
+        }
+      ]
+    },
+    "p2s1": {
+      "translation": "为了解释原因，经济学家们在保罗·萨缪尔森 1954 年经典框架以及曼昆《经济学原理》等现代教材的基础上，沿着两个简单的维度给商品分类。",
+      "plainExplain": "说白了，经济学家没有笼统地说“哪些该归政府、哪些该归市场”，而是像做体检一样拿出了两把尺子来量每样东西。这句既交代了核心理论的学术出处，又正式拉开四象限分类框架的序幕。",
+      "readingSteps": [
+        {
+          "role": "目的状语",
+          "en": "To explain why,",
+          "zh": "为了解释原因，"
+        },
+        {
+          "role": "主语与双破折号分词插入语",
+          "en": "economists—building on Paul Samuelson’s classic 1954 framework and modern textbooks such as N. Gregory Mankiw’s Principles of Economics—",
+          "zh": "经济学家们（基于萨缪尔森 1954 年经典框架与曼昆《经济学原理》等现代教材）"
+        },
+        {
+          "role": "主句谓语与宾语",
+          "en": "sort goods along two simple dimensions.",
+          "zh": "沿着两个简单的维度给商品分类。"
+        }
+      ],
+      "vocab": [
+        {
+          "word": "dimension",
+          "pos": "n.",
+          "zh": "维度；方面",
+          "note": "这里指分类矩阵的两个坐标轴：排他性与竞争性"
+        },
+        {
+          "word": "sort",
+          "pos": "v.",
+          "zh": "分类；归类",
+          "note": "动词用法，sort A along/into B 表示按某标准把 A 归类"
+        }
+      ],
+      "phrases": [
+        {
+          "en": "build on",
+          "zh": "以……为基础；在……上发展",
+          "note": "学术语境高频短语，说明现代教材延续了萨缪尔森的奠基理论"
+        },
+        {
+          "en": "such as",
+          "zh": "例如；诸如",
+          "note": "用来举例说明 modern textbooks，后接名词短语"
+        }
+      ],
+      "grammar": [
+        {
+          "label": "双破折号长插入语隔断主谓",
+          "tag": "长句拆解",
+          "focus": "economists—building on Paul Samuelson’s classic 1954 framework and modern textbooks such as N. Gregory Mankiw’s Principles of Economics—sort goods",
+          "body": "主语 economists 与谓语动词 sort 被长达二十余词的双破折号插入语隔开；读长句时先跳过破折号抓出 economists sort goods 主干，再回看 building on... 作为伴随/背景修饰，就能一眼理清句子骨架。"
+        }
+      ]
+    },
+    "p2s2": {
+      "translation": "第一个维度是排他性：供给方在现实中能否阻止拒绝付钱的人使用该商品。",
+      "plainExplain": "说白了，“排他性”就是问一句：你能不能把没买票的人拦在门外？能拦住（比如电影院检票、咖啡店收款）就叫有排他性，拦不住（比如路灯光、空气）就叫非排他。这是第一把尺子。",
+      "readingSteps": [
+        {
+          "role": "主句主干",
+          "en": "The first is excludability:",
+          "zh": "第一个维度是排他性："
+        },
+        {
+          "role": "冒号同位语解释（whether 从句）",
+          "en": "whether a provider can realistically prevent people who refuse to pay from using the good.",
+          "zh": "即供给方在现实中能否阻止拒不付费的人使用该商品。"
+        }
+      ],
+      "vocab": [
+        {
+          "word": "excludability",
+          "pos": "n.",
+          "zh": "排他性",
+          "note": "来自 exclude（排除在外），经济学定义公共物品的两大核心属性之一"
+        },
+        {
+          "word": "realistically",
+          "pos": "adv.",
+          "zh": "现实地；切实可行地",
+          "note": "强调不是理论上能不能拦，而是成本和实操上划不划算拦"
+        }
+      ],
+      "phrases": [
+        {
+          "en": "prevent ... from ...",
+          "zh": "阻止……做……",
+          "note": "核心动词搭配，注意宾语 people 后还跟了定语从句，from using 离 prevent 较远"
+        },
+        {
+          "en": "refuse to pay",
+          "zh": "拒绝付钱",
+          "note": "动词不定式结构，修饰不愿付费的潜在使用者"
+        }
+      ],
+      "grammar": [
+        {
+          "label": "定语从句隔断 prevent A from doing B",
+          "tag": "长句拆解",
+          "focus": "prevent people who refuse to pay from using the good",
+          "body": "这里的核心搭配是 prevent people from using the good，但宾语 people 后面插入了限制性定语从句 who refuse to pay，拉开了 prevent 与 from using 的距离；阅读时要跨过从句把 prevent...from... 连起来看。"
+        }
+      ]
+    },
+    "p2s3": {
+      "translation": "第二个维度是消费中的竞争性：一个人的使用是否会减少可供其他人使用的数量。",
+      "plainExplain": "说白了，“竞争性”问的是：我用了之后，你还能不能用同样多？一杯咖啡我喝完就没了，这就是有竞争性；但路灯照着我走夜路，并不会把光“用少”，你走过来照样亮，这就是非竞争性。",
+      "readingSteps": [
+        {
+          "role": "主句主干",
+          "en": "The second is rivalry in consumption:",
+          "zh": "第二个维度是消费中的竞争性："
+        },
+        {
+          "role": "冒号同位语解释（whether 从句）",
+          "en": "whether one person’s use of the good reduces the amount available for anyone else.",
+          "zh": "即一个人的使用是否会减少可供其他人使用的数量。"
+        }
+      ],
+      "vocab": [
+        {
+          "word": "rivalry",
+          "pos": "n.",
+          "zh": "竞争性；排斥性消耗",
+          "note": "在日常英语指“对手间的竞争”，在公共物品理论中特指“消费上的此消彼长”"
+        },
+        {
+          "word": "consumption",
+          "pos": "n.",
+          "zh": "消费；使用",
+          "note": "不仅指花钱买，也包括享用服务或资源的过程"
+        }
+      ],
+      "phrases": [
+        {
+          "en": "rivalry in consumption",
+          "zh": "消费中的竞争性",
+          "note": "经济学固定术语，与 excludability 共同构成四象限的两个维度"
+        },
+        {
+          "en": "available for",
+          "zh": "可供……使用的",
+          "note": "形容词短语作后置定语，修饰 the amount"
+        }
+      ],
+      "grammar": [
+        {
+          "label": "形容词短语后置定语 + 平行定义结构",
+          "tag": "重点复现",
+          "focus": "the amount available for anyone else",
+          "body": "available for anyone else 作为形容词短语后置修饰名词 the amount，相当于定语从句 that is available for anyone else；全句与上一句 The first is...: whether... 保持工整平行，帮助读者迅速记住两组核心定义。"
+        }
+      ]
+    },
+    "p2s4": {
+      "translation": "把这两项特征组合起来会得出四类商品：像一杯咖啡这样的私人物品既具排他性又具竞争性，而像付费流媒体或收费公路这样的俱乐部物品虽具排他性，但在拥堵出现前基本没有竞争性。",
+      "plainExplain": "说白了，两把尺子交叉一画就是 2×2 四个格子。这句先讲“能把不付钱的人拦在门外”的那两格：咖啡是喝一口少一口的私人物品；视频会员和高速路虽然要缴费进门，但只要没卡顿、没堵车，多你一个人用并不影响别人。",
+      "readingSteps": [
+        {
+          "role": "动名词作主语与主干",
+          "en": "Combining these two traits yields four categories:",
+          "zh": "结合这两项特征得出四类商品："
+        },
+        {
+          "role": "第一类（私人物品）",
+          "en": "private goods like a cup of coffee are both excludable and rival,",
+          "zh": "像一杯咖啡这样的私人物品兼具排他性与竞争性，"
+        },
+        {
+          "role": "对比并列分句（俱乐部物品）",
+          "en": "while club goods like paid streaming or toll roads are excludable but largely non-rival until congestion sets in.",
+          "zh": "而付费流媒体或收费公路等俱乐部物品有排他性，但在拥堵出现前基本无竞争性。"
+        }
+      ],
+      "vocab": [
+        {
+          "word": "yield",
+          "pos": "v.",
+          "zh": "产生；得出",
+          "note": "学术写作中常用来代替 produce 或 give，表示逻辑推导或组合的结果"
+        },
+        {
+          "word": "congestion",
+          "pos": "n.",
+          "zh": "拥堵；拥塞",
+          "note": "既可指公路堵车，也可指网络带宽挤爆，是俱乐部物品转为有竞争性的临界点"
+        }
+      ],
+      "phrases": [
+        {
+          "en": "private goods",
+          "zh": "私人物品",
+          "note": "经济学四象限之一：有排他性 + 有竞争性"
+        },
+        {
+          "en": "club goods",
+          "zh": "俱乐部物品",
+          "note": "经济学四象限之一：有排他性 + 非竞争性（不拥堵时）"
+        },
+        {
+          "en": "set in",
+          "zh": "开始出现；到来（常指不利情况）",
+          "note": "不及物动词短语，until congestion sets in 意为“直到拥堵开始出现”"
+        }
+      ],
+      "grammar": [
+        {
+          "label": "动名词作主语 + while 对比分句 + until 边界限定",
+          "tag": "限定词避坑",
+          "focus": "largely non-rival until congestion sets in",
+          "body": "句首 Combining these two traits 是动名词短语作主语，谓语 yields 用单数；while 连接两类商品作鲜明对比；副词 largely（很大程度上）与 until 从句共同给“非竞争性”划定边界，说明高速路一旦堵车就会产生竞争性。"
+        }
+      ]
+    },
+    "p2s5": {
+      "translation": "像海洋鱼类这样的公共资源具有竞争性却不具排他性，而纯公共物品——例如路灯、国防和基础科学定理——既不具排他性也不具竞争性。",
+      "plainExplain": "说白了，这句补齐了“拦不住人”的后两格：公海里的鱼谁都能去捞（非排他），但你捞走一条我就少一条（有竞争），所以容易捞光；而路灯、国防、数学定理既拦不住别人用，别人用了也不会消耗掉，这就是纯公共物品。",
+      "readingSteps": [
+        {
+          "role": "第三类（公共资源）",
+          "en": "Common resources like ocean fish are rival yet non-excludable,",
+          "zh": "像海洋鱼类这样的公共资源有竞争性但无排他性，"
+        },
+        {
+          "role": "对比连词与第四类主语",
+          "en": "whereas pure public goods—such as streetlights, national defense, and basic scientific theorems—",
+          "zh": "而纯公共物品（如路灯、国防和基础科学定理）"
+        },
+        {
+          "role": "第四类谓语（双重否定）",
+          "en": "are neither excludable nor rival.",
+          "zh": "既没有排他性也没有竞争性。"
+        }
+      ],
+      "vocab": [
+        {
+          "word": "theorem",
+          "pos": "n.",
+          "zh": "定理",
+          "note": "基础科学定理一旦公开，全世界人都能免费同时使用，是典型的非实体纯公共物品"
+        }
+      ],
+      "phrases": [
+        {
+          "en": "common resources",
+          "zh": "公共资源",
+          "note": "经济学四象限之一：有竞争性 + 非排他性，常与“公地悲剧”相连"
+        },
+        {
+          "en": "pure public goods",
+          "zh": "纯公共物品",
+          "note": "严格同时满足非排他、非竞争两项条件的公共物品"
+        },
+        {
+          "en": "neither ... nor ...",
+          "zh": "既不……也不……",
+          "note": "对称并列否定结构，精准界定纯公共物品的双重否定属性"
+        }
+      ],
+      "grammar": [
+        {
+          "label": "whereas 强对比 + 双破折号举例插入语",
+          "tag": "重点复现",
+          "focus": "whereas pure public goods—such as streetlights, national defense, and basic scientific theorems—are neither excludable nor rival",
+          "body": "连词 whereas 引出与前半句公共资源的鲜明对照；破折号中的 such as... 列举了实体与知识两类纯公共物品；跳读插入语即可直接看到主系表结构 pure public goods are neither excludable nor rival。"
+        }
+      ]
+    },
+    "p3s1": {
+      "translation": "非排他性催生了著名的“搭便车问题”，只要人们能够不承担成本就享受收益，这个问题就会出现。",
+      "plainExplain": "说白了，既然不付钱也能照样用，人性里最自然的念头就是“那我蹭一下呗”。这句从上一顿画完的四象限切入核心痛点，正式给这种“只沾光、不出钱”的现象命名——搭便车问题。",
+      "readingSteps": [
+        {
+          "role": "主句主干",
+          "en": "Non-excludability creates the famous free-rider problem,",
+          "zh": "非排他性催生了著名的搭便车问题，"
+        },
+        {
+          "role": "非限制性定语从句",
+          "en": "which strikes",
+          "zh": "这一问题爆发于"
+        },
+        {
+          "role": "时间/条件状语从句",
+          "en": "whenever people can capture a benefit without sharing its cost.",
+          "zh": "每当人们无需分摊成本就能获取收益之时。"
+        }
+      ],
+      "vocab": [
+        {
+          "word": "strike",
+          "pos": "v.",
+          "zh": "袭来；突然出现",
+          "note": "此处拟人化地描写问题一旦具备条件就会立刻冒头，比 happen 更有画面感"
+        },
+        {
+          "word": "capture",
+          "pos": "v.",
+          "zh": "获取；拿到（收益）",
+          "note": "经济学常用动词，capture a benefit/value 指把好处收入囊中"
+        }
+      ],
+      "phrases": [
+        {
+          "en": "free-rider problem",
+          "zh": "搭便车问题",
+          "note": "公共经济学核心术语，指不付费却享受收益导致的供给不足"
+        },
+        {
+          "en": "share its cost",
+          "zh": "分摊其成本",
+          "note": "动宾搭配，its 回指前文的 a benefit 对应的成本"
+        }
+      ],
+      "grammar": [
+        {
+          "label": "非限制性定语从句嵌套 whenever 状语从句",
+          "tag": "指代",
+          "focus": "which strikes whenever people can capture a benefit without sharing its cost",
+          "body": "逗号后的 which 指代前面的 the famous free-rider problem；whenever 引导状语从句说明触发条件，句末的代词 its 回指前面的 a benefit，构成“拿了好处却不分摊它的成本”的完整对照。"
+        }
+      ]
+    },
+    "p3s2": {
+      "translation": "假设有五户邻居住在一条没装灯的小巷里，装一盏路灯需要 100 美元，而每户邻居认为更安全的街道对自己值 35 美元。",
+      "plainExplain": "说白了，光讲抽象道理太干巴，作者直接拉出一笔小学算术账：五家人，装灯总价 100 块，每家人心里觉得这灯值 35 块。这句定下教学算例的全部数字前提，后面两句马上就能算出惊人的反差。",
+      "readingSteps": [
+        {
+          "role": "假设引导与分句 1",
+          "en": "Suppose five neighbors live on an unlit lane,",
+          "zh": "假设五户邻居住在一条未装灯的小巷里，"
+        },
+        {
+          "role": "并列分句 2（成本）",
+          "en": "a streetlight costs 100 dollars to install,",
+          "zh": "安装一盏路灯需花费 100 美元，"
+        },
+        {
+          "role": "并列分句 3（个人估值）",
+          "en": "and each neighbor values the safer street at 35 dollars.",
+          "zh": "且每户邻居对更安全街道的估值是 35 美元。"
+        }
+      ],
+      "vocab": [
+        {
+          "word": "unlit",
+          "pos": "adj.",
+          "zh": "未照明的；漆黑的",
+          "note": "由否定前缀 un- + lit（light 的过去分词）构成"
+        },
+        {
+          "word": "lane",
+          "pos": "n.",
+          "zh": "小巷；窄街",
+          "note": "比 street 更贴近几户人家共用的小型社区巷道"
+        }
+      ],
+      "phrases": [
+        {
+          "en": "value ... at ...",
+          "zh": "对……估价为……",
+          "note": "固定动词搭配，表达某人心目中对某物品的主观货币估值"
+        },
+        {
+          "en": "cost ... to install",
+          "zh": "安装需要花费……",
+          "note": "主语是物（a streetlight），后接不定式说明花费的具体动作"
+        }
+      ],
+      "grammar": [
+        {
+          "label": "Suppose 引导三项并列假设分句",
+          "tag": "长句拆解",
+          "focus": "Suppose five neighbors live on an unlit lane, a streetlight costs 100 dollars to install, and each neighbor values the safer street at 35 dollars.",
+          "body": "祈使动词 Suppose 后省略了引导宾语从句的 that，一口气并列了三个完整的陈述小句（用逗号与 and 连接），共同搭建起思想实验的初始条件；注意第三小句的 value 是及物动词“估值”，而非名词“价值”。"
+        }
+      ]
+    },
+    "p3s3": {
+      "translation": "加在一起，邻居们花 100 美元的开销就能换来 175 美元的总价值，因此装上这盏灯显然会让整个社区过得更好。",
+      "plainExplain": "说白了，5 个人每人值 35 块，合起来就是 175 块的好处，只花 100 块就能买到，净赚 75 块的社会福利！从大账上看，这盏灯闭着眼睛都该装。这句先把“集体最优”算清楚，给下一句的“个人拆台”做铺垫。",
+      "readingSteps": [
+        {
+          "role": "汇总状语与主干",
+          "en": "Together, the neighbors gain 175 dollars of value for a 100-dollar expense,",
+          "zh": "合起来，邻居们用 100 美元开销换得 175 美元价值，"
+        },
+        {
+          "role": "结果并列分句",
+          "en": "so building the lamp clearly leaves the community better off.",
+          "zh": "因此装灯显然让整个社区境况更好。"
+        }
+      ],
+      "vocab": [
+        {
+          "word": "expense",
+          "pos": "n.",
+          "zh": "开销；费用",
+          "note": "与前方的 value 形成“成本 vs 收益”的直接对照"
+        }
+      ],
+      "phrases": [
+        {
+          "en": "leave ... better off",
+          "zh": "使……境况更好",
+          "note": "经济学高频表达，better off 作宾语补足语，表示福利净提升"
+        },
+        {
+          "en": "a 100-dollar expense",
+          "zh": "一笔 100 美元的开销",
+          "note": "连字符复合形容词作定语时，dollar 必须用单数形式"
+        }
+      ],
+      "grammar": [
+        {
+          "label": "动名词作主语 + leave + 宾语 + 形容词补语",
+          "tag": "重点复现",
+          "focus": "so building the lamp clearly leaves the community better off",
+          "body": "so 后分句以动名词短语 building the lamp 作主语，谓语动词 leaves 用第三人称单数；leave sb./sth. + 形容词（better off）是极常见的结果结构，表示“使某人处于更好的状态”，而非“离开”。"
+        }
+      ]
+    },
+    "p3s4": {
+      "translation": "尽管如此，每个人心里都明白，只要另外四户出了钱，自己就能保住钱包，分文不花地享受一模一样的灯光。",
+      "plainExplain": "说白了，集体大账虽然稳赚，但落到每个人头上的小算盘却是：如果你们四个凑够了钱，我装糊涂不出钱，照样白嫖 35 块的光亮，一分成本都不用掏！这句把搭便车背后的个体理性算计点得明明白白。",
+      "readingSteps": [
+        {
+          "role": "转折副词与主句",
+          "en": "Still, each individual realizes",
+          "zh": "尽管如此，每个个体都意识到"
+        },
+        {
+          "role": "条件状语从句（嵌套在 that 中）",
+          "en": "that if the other four pay,",
+          "zh": "只要另外四户付了钱，"
+        },
+        {
+          "role": "宾语从句主干",
+          "en": "she can keep her money and enjoy the exact same glow for free.",
+          "zh": "她就能留住自己的钱并免费享受完全相同的灯光。"
+        }
+      ],
+      "vocab": [
+        {
+          "word": "glow",
+          "pos": "n.",
+          "zh": "光亮；暖光",
+          "note": "比 light 更具画面感，描绘路灯洒下的光晕"
+        }
+      ],
+      "phrases": [
+        {
+          "en": "the other four",
+          "zh": "其余那四位",
+          "note": "the other + 数词特指五人总集合中剩下的全部四人，不能漏掉 the"
+        },
+        {
+          "en": "for free",
+          "zh": "免费地",
+          "note": "高频口语与书面通用短语，作状语修饰 enjoy"
+        }
+      ],
+      "grammar": [
+        {
+          "label": "宾语从句内嵌条件从句 + 句首转折副词 Still",
+          "tag": "重点复现",
+          "focus": "Still, each individual realizes that if the other four pay, she can keep her money",
+          "body": "句首的 Still 不表示“仍然”，而是表让步转折“尽管如此、然而”；that 引导宾语从句作 realizes 的宾语，紧接着在 that 从句内部先插入 if 条件从句，再给出主干 she can keep... and enjoy...，层次清晰。"
+        }
+      ]
+    },
+    "p3s5": {
+      "translation": "当好几户邻居都顺着这套利己逻辑行事时，自愿筹款就会跌破 100 美元的门槛，也没有私营公司能靠向这条街卖路灯来盈利。",
+      "plainExplain": "说白了，一旦大家心里都打着“等别人先出钱”的小算盘，凑出来的钱就不够 100 块，灯装不成，商家也懒得来兜售。这句正式完成第 3 段的闭环：个体精明相加，反而酿成集体双输的市场失灵。",
+      "readingSteps": [
+        {
+          "role": "时间状语从句",
+          "en": "When several neighbors follow this same self-interested logic,",
+          "zh": "当好几户邻居都遵循这套利己逻辑时，"
+        },
+        {
+          "role": "并列主句 1（筹款失败）",
+          "en": "voluntary funding falls short of the 100-dollar threshold,",
+          "zh": "自愿筹款就会达不到 100 美元的门槛，"
+        },
+        {
+          "role": "并列主句 2（市场退场）",
+          "en": "and no private company can profitably sell the lamp to the street.",
+          "zh": "也没有私营公司能盈利地把路灯卖给这条街。"
+        }
+      ],
+      "vocab": [
+        {
+          "word": "voluntary",
+          "pos": "adj.",
+          "zh": "自愿的；非强制的",
+          "note": "与下段 mandatory（强制的）构成直接反义对照"
+        },
+        {
+          "word": "threshold",
+          "pos": "n.",
+          "zh": "门槛；临界值",
+          "note": "指装灯所需的最低资金线 100 美元"
+        },
+        {
+          "word": "profitably",
+          "pos": "adv.",
+          "zh": "有利可图地；盈利地",
+          "note": "副词修饰 sell，强调私营企业不是造不出灯，而是卖灯赚不到钱"
+        }
+      ],
+      "phrases": [
+        {
+          "en": "fall short of",
+          "zh": "达不到；低于（目标/标准）",
+          "note": "高频动词短语，精确描绘筹款金额低于所需成本的状态"
+        },
+        {
+          "en": "self-interested logic",
+          "zh": "利己逻辑；个人理性盘算",
+          "note": "指个体从自身利益出发的合理算计，并非单纯道德指责"
+        }
+      ],
+      "grammar": [
+        {
+          "label": "When 从句 + 并列双主句与否定主语",
+          "tag": "限定词避坑",
+          "focus": "and no private company can profitably sell the lamp to the street",
+          "body": "主句由 and 连接两个并列结果；后半句用否定限定词 no 直接否定主语 private company，表示全称否定“没有任何一家私营公司能够……”，比否定谓语更简洁有力，同时用副词 profitably 精准限定市场失灵的根源在于无利可图。"
+        }
+      ]
+    },
+    "p4s1": {
+      "translation": "由于私营市场会系统性地供给不足纯公共物品，政府便介入其中，通过强制征税来为它们提供资金。",
+      "plainExplain": "说白了，既然靠大家自觉凑钱行不通，那就由政府出面，用税收把钱统一收上来装路灯、修堤坝、建国防。这句顺着第 3 段的市场失灵，自然引出经典解法——公共供给。",
+      "readingSteps": [
+        {
+          "role": "原因状语从句",
+          "en": "Because private markets systematically underproduce pure public goods,",
+          "zh": "因为私营市场系统性地供给不足纯公共物品，"
+        },
+        {
+          "role": "主句主干（并列谓语）",
+          "en": "governments step in and finance them through mandatory taxation.",
+          "zh": "政府便介入并通过强制税收为其筹资。"
+        }
+      ],
+      "vocab": [
+        {
+          "word": "systematically",
+          "pos": "adv.",
+          "zh": "系统性地；规律性地",
+          "note": "强调不是偶尔少产一点，而是制度激励决定了必然长期不足"
+        },
+        {
+          "word": "underproduce",
+          "pos": "v.",
+          "zh": "生产不足；供给不足",
+          "note": "前缀 under- 表示“低于最优水平”"
+        },
+        {
+          "word": "mandatory",
+          "pos": "adj.",
+          "zh": "强制性的；法定的",
+          "note": "与前段 voluntary 形成鲜明对照，点明税收的强制力"
+        }
+      ],
+      "phrases": [
+        {
+          "en": "step in",
+          "zh": "介入；出手干预",
+          "note": "常用动词短语，指政府或第三方在失灵时出面兜底"
+        },
+        {
+          "en": "mandatory taxation",
+          "zh": "强制征税",
+          "note": "名词短语，强调纳税不由个人意愿决定"
+        }
+      ],
+      "grammar": [
+        {
+          "label": "原因状语从句 + 并列谓语与代词回指",
+          "tag": "指代",
+          "focus": "governments step in and finance them through mandatory taxation",
+          "body": "主句中 governments 共享两个并列谓语动词 step in 与 finance（作动词意为“为……提供资金”）；宾语代词 them 准确回指原因从句中的 pure public goods，介词短语 through mandatory taxation 说明筹资手段。"
+        }
+      ]
+    },
+    "p4s2": {
+      "translation": "征税通过要求每个人共同出资化解了搭便车陷阱，但公共供给立刻会撞上一个棘手的信息难题。",
+      "plainExplain": "说白了，政府收税确实治好了“有人想白嫖”的毛病，但别高兴太早——换掉市场之后，马上冒出另一个大麻烦：政府怎么知道大家到底多想要某样东西？这句用 yet 漂亮地转折，避免把政府描绘成万能救世主。",
+      "readingSteps": [
+        {
+          "role": "分句 1（税收优势）",
+          "en": "Taxation solves the free-rider trap by requiring everyone to chip in,",
+          "zh": "征税通过要求人人出钱化解了搭便车陷阱，"
+        },
+        {
+          "role": "转折分句 2（新难题）",
+          "en": "yet public provision immediately runs into a stubborn information problem.",
+          "zh": "但公共供给立刻遭遇棘手的信息难题。"
+        }
+      ],
+      "vocab": [
+        {
+          "word": "provision",
+          "pos": "n.",
+          "zh": "供给；提供",
+          "note": "public provision 是公共经济学标准术语，指由公共部门提供产品或服务"
+        },
+        {
+          "word": "stubborn",
+          "pos": "adj.",
+          "zh": "顽固的；棘手难解的",
+          "note": "用于问题时指很难彻底根除的结构性障碍"
+        }
+      ],
+      "phrases": [
+        {
+          "en": "chip in",
+          "zh": "凑份子；共同出资",
+          "note": "非常地道的动词短语，贴合大家一起出钱办公共事务的画面"
+        },
+        {
+          "en": "run into",
+          "zh": "遇到；撞上（困难）",
+          "note": "动词短语，后接问题或障碍，比 meet 更自然"
+        },
+        {
+          "en": "information problem",
+          "zh": "信息难题",
+          "note": "经济学核心概念，指决策者缺乏真实偏好与价值信息"
+        }
+      ],
+      "grammar": [
+        {
+          "label": "by + 动名词方式状语 + yet 并列转折",
+          "tag": "重点复现",
+          "focus": "by requiring everyone to chip in, yet public provision immediately runs into",
+          "body": "介词 by 引导动名词短语说明征税解决搭便车的具体机制，其中 require sb. to do sth. 体现强制性；并列连词 yet 语气强于 but，立刻把读者的注意力从“解决旧问题”拉向“冒出新问题”。"
+        }
+      ]
+    },
+    "p4s3": {
+      "translation": "在咖啡店里，市场价格能精确揭示买家对每一杯咖啡有多看重，而市民们并没有一个价签来表明一座新公园、一道防洪堤或一项基础研究计划对自己究竟值多少钱。",
+      "plainExplain": "说白了，平时买咖啡，你愿不愿意掏 30 块，刷卡那一秒就把你的真实心意亮出来了；可公园、堤坝和基础科研都是打包靠税收买的，没有单独标价，官员根本测不出你心里到底觉得它值 10 块还是 100 块。",
+      "readingSteps": [
+        {
+          "role": "对比前半句（市场价格信号）",
+          "en": "In a coffee shop, market prices reveal exactly how much buyers value each cup,",
+          "zh": "在咖啡店里，市场价格准确揭示买家对每杯咖啡的估值，"
+        },
+        {
+          "role": "对比后半句主干",
+          "en": "whereas citizens have no price tag to show",
+          "zh": "而市民没有价签去表明"
+        },
+        {
+          "role": "嵌套宾语从句（估值对象）",
+          "en": "how much a new park, flood wall, or basic research program is worth to them.",
+          "zh": "一座新公园、防洪堤或基础研究项目对他们究竟值多少。"
+        }
+      ],
+      "vocab": [
+        {
+          "word": "reveal",
+          "pos": "v.",
+          "zh": "揭示；显露",
+          "note": "经济学常说价格“揭示偏好”（reveal preferences），即用真金白银投票"
+        }
+      ],
+      "phrases": [
+        {
+          "en": "price tag",
+          "zh": "价签；标价",
+          "note": "形象指代市场中用来衡量价值的价格信号"
+        },
+        {
+          "en": "be worth to",
+          "zh": "对……而言值（多少钱/多大价值）",
+          "note": "注意 worth 是形容词，前面由 how much 提问价值高低"
+        }
+      ],
+      "grammar": [
+        {
+          "label": "whereas 对比 + 双 how much 宾语从句平行",
+          "tag": "长句拆解",
+          "focus": "how much a new park, flood wall, or basic research program is worth to them",
+          "body": "前后两个分句都用 how much 引导宾语从句形成镜像对比：前者作 reveal 的宾语，后者作不定式 to show 的宾语；注意后句主语由 or 连接三个单数名词，根据就近原则谓语用单数 is worth。"
+        }
+      ]
+    },
+    "p4s4": {
+      "translation": "因此，官员们只能依赖成本收益分析和公共辩论，而这两者都容易受到主观猜测、利益游说以及“谁的优先事项排在前面”的尖锐政治权衡所影响。",
+      "plainExplain": "说白了，既然没有市场价签可用，政府就得靠专家算账和公开讨论来拍板；但算账难免有拍脑袋估算，讨论也免不了各方拉扯——钱就这么多，先修防洪堤还是先建公园，本质上是政治博弈。这句客观交代了公共供给的现实局限。",
+      "readingSteps": [
+        {
+          "role": "主句主干",
+          "en": "Officials therefore rely on cost-benefit analysis and public debate,",
+          "zh": "因此官员们依赖成本收益分析和公共辩论，"
+        },
+        {
+          "role": "非限制性定语从句",
+          "en": "both of which remain vulnerable to guesswork, lobbying, and sharp political trade-offs",
+          "zh": "而这两者都容易受猜测、游说和尖锐政治权衡影响，"
+        },
+        {
+          "role": "介词短语（权衡焦点）",
+          "en": "over whose priorities come first.",
+          "zh": "争论的焦点在于谁的优先事项排在第一位。"
+        }
+      ],
+      "vocab": [
+        {
+          "word": "vulnerable",
+          "pos": "adj.",
+          "zh": "易受影响的；脆弱的",
+          "note": "常与介词 to 搭配，表示在某类风险或干扰面前存在短板"
+        },
+        {
+          "word": "lobbying",
+          "pos": "n.",
+          "zh": "游说活动",
+          "note": "指利益集团试图影响政府预算或政策排序的行为"
+        },
+        {
+          "word": "trade-off",
+          "pos": "n.",
+          "zh": "权衡；取舍",
+          "note": "经济学核心词，指资源有限时顾此失彼的选择"
+        }
+      ],
+      "phrases": [
+        {
+          "en": "cost-benefit analysis",
+          "zh": "成本收益分析",
+          "note": "公共政策评估的标准工具，用来比较项目总社会收益与总成本"
+        },
+        {
+          "en": "rely on",
+          "zh": "依赖；依靠",
+          "note": "动词短语，此处体现没有价格信号时的替代决策方式"
+        },
+        {
+          "en": "come first",
+          "zh": "排在首位；优先考虑",
+          "note": "固定表达，形象说明预算分配中的先后次序之争"
+        }
+      ],
+      "grammar": [
+        {
+          "label": "both of which 非限制性定语从句 + over 引导介词宾语从句",
+          "tag": "长句拆解",
+          "focus": "both of which remain vulnerable to guesswork, lobbying, and sharp political trade-offs over whose priorities come first",
+          "body": "both of which 中的 which 回指前面的 cost-benefit analysis and public debate 两项，不能误写成 both of them（缺连词会导致逗号拼接错）；句末介词 over 后接 whose 引导的宾语从句，说明政治权衡围绕的具体议题。"
+        }
+      ]
+    },
+    "p5s1": {
+      "translation": "即便如此，现实世界中的界线也远比死板的教科书表格更具流动性，很少有商品会永远保持纯粹的公共属性。",
+      "plainExplain": "说白了，千万别把前面的四象限表格当成刻在石头上的死规矩。现实里，很多东西的“身份”是会变的，昨天还像纯公共物品，明天换个制度或技术可能就不一样了。这句总领第 5 段，准备给出三个打破刻板印象的经典实证。",
+      "readingSteps": [
+        {
+          "role": "让步过渡",
+          "en": "Even so,",
+          "zh": "即便如此，"
+        },
+        {
+          "role": "并列分句 1（比较结构）",
+          "en": "real-world boundaries are far more fluid than a rigid textbook grid suggests,",
+          "zh": "现实边界远比死板的教科书网格更具流动性，"
+        },
+        {
+          "role": "并列分句 2（否定限定）",
+          "en": "and few goods remain purely public forever.",
+          "zh": "而且很少有商品会永远保持纯公共属性。"
+        }
+      ],
+      "vocab": [
+        {
+          "word": "fluid",
+          "pos": "adj.",
+          "zh": "流动的；可变化的",
+          "note": "与后面的 rigid（僵硬死板的）构成精准反义对比"
+        },
+        {
+          "word": "rigid",
+          "pos": "adj.",
+          "zh": "僵硬的；一成不变的",
+          "note": "用来提醒读者不要教条式地套用四象限分类"
+        }
+      ],
+      "phrases": [
+        {
+          "en": "even so",
+          "zh": "即便如此",
+          "note": "过渡短语，承接前文的市场/政府二分讨论，引出更细致的现实边界"
+        },
+        {
+          "en": "few goods",
+          "zh": "很少有商品（几乎没有）",
+          "note": "few 不带 a 表否定意味，切勿误解为“有一些”"
+        }
+      ],
+      "grammar": [
+        {
+          "label": "比较状语从句与否定限定词 few",
+          "tag": "限定词避坑",
+          "focus": "far more fluid than a rigid textbook grid suggests, and few goods remain purely public forever",
+          "body": "than 引导比较状语从句，far 修饰比较级 more fluid 加强落差；后半句的 few（不带 a）表达强否定含义“几乎没有多少商品”，配合副词 forever，准确界定商品属性会随制度和技术发生迁移。"
+        }
+      ]
+    },
+    "p5s2": {
+      "translation": "在 1974 年发表于《法律与经济学杂志》的一篇著名研究中，罗纳德·科斯指出，许多长期被当作教科书级公共物品的 19 世纪英国灯塔，实际上是由私人运营商建造，并通过在附近港口征收港务费来筹资的。",
+      "plainExplain": "说白了，过去经济学课本老拿“灯塔”举例，说船在海上看到光不给钱也没法拦，所以灯塔只能由政府建。但诺奖得主科斯翻了英国历史档案发现：人家早就能私人建灯塔——船总得靠岸吧？在附近港口把灯塔费和停泊费捆在一起收，照样能排他！",
+      "readingSteps": [
+        {
+          "role": "文献背景状语",
+          "en": "In a celebrated 1974 study in the Journal of Law and Economics,",
+          "zh": "在 1974 年发表于《法律与经济学杂志》的著名研究中，"
+        },
+        {
+          "role": "主句主干",
+          "en": "Ronald Coase showed",
+          "zh": "罗纳德·科斯证明了"
+        },
+        {
+          "role": "宾语从句主语与破折号插入语",
+          "en": "that many nineteenth-century British lighthouses—long treated as the textbook public good—",
+          "zh": "许多长期被奉为教科书公共物品的 19 世纪英国灯塔，"
+        },
+        {
+          "role": "宾语从句并列被动谓语",
+          "en": "were actually built by private operators and funded through harbor dues collected at nearby ports.",
+          "zh": "实际上是由私人运营商建造并通过附近港口征收的港务费筹资的。"
+        }
+      ],
+      "vocab": [
+        {
+          "word": "celebrated",
+          "pos": "adj.",
+          "zh": "著名的；广受赞誉的",
+          "note": "此处不是“庆祝的”，而是学术语境里指“享有盛名的经典研究”"
+        },
+        {
+          "word": "dues",
+          "pos": "n.",
+          "zh": "应缴费用；规费",
+          "note": "常用复数，harbor dues 指船只停靠港口时缴纳的港务费"
+        }
+      ],
+      "phrases": [
+        {
+          "en": "treat ... as ...",
+          "zh": "把……当作……",
+          "note": "此处用过去分词短语 long treated as... 作后置修饰，说明灯塔长期被归类为公共物品"
+        },
+        {
+          "en": "harbor dues",
+          "zh": "港务费；入港费",
+          "note": "科斯研究中的关键收费机制，通过捆绑港口停靠权实现了间接排他"
+        }
+      ],
+      "grammar": [
+        {
+          "label": "过去分词插入语 + 并列被动语态省略助动词",
+          "tag": "省略陷阱",
+          "focus": "were actually built by private operators and funded through harbor dues collected at nearby ports",
+          "body": "双破折号内的 long treated as... 是过去分词短语补充说明主语 lighthouses；后面的谓语 and funded 省略了重复的助动词 were，与 were built 构成并列被动；句末 collected at nearby ports 又是过去分词短语作后置定语修饰 harbor dues。"
+        }
+      ]
+    },
+    "p5s3": {
+      "translation": "新技术同样能够改变商品的类别：数字付费墙、信号加密和电子不停车收费器，已经把曾经难以拦住免费使用者的广播节目和高速公路转变成了具排他性的俱乐部物品。",
+      "plainExplain": "说白了，很多东西过去之所以算“公共物品”，只是因为当年技术不行、拦不住人。现在有了加密算法、会员付费墙和 ETC 感应器，看节目和跑高速都能低成本拦住不交钱的人，它们就从公共物品“搬家”进了俱乐部物品。",
+      "readingSteps": [
+        {
+          "role": "主句主干",
+          "en": "New technology can shift a good’s category as well:",
+          "zh": "新技术同样能改变商品类别："
+        },
+        {
+          "role": "冒号后并列主语",
+          "en": "digital paywalls, signal encryption, and electronic toll transponders",
+          "zh": "数字付费墙、信号加密和电子收费应答器"
+        },
+        {
+          "role": "谓语与长宾语（含定语从句）",
+          "en": "have turned broadcasts and highways that were once hard to fence off",
+          "zh": "已经把曾经难以拦住非付费者的广播和高速路"
+        },
+        {
+          "role": "介词短语（转变结果）",
+          "en": "into excludable club goods.",
+          "zh": "变成了具有排他性的俱乐部物品。"
+        }
+      ],
+      "vocab": [
+        {
+          "word": "encryption",
+          "pos": "n.",
+          "zh": "加密",
+          "note": "通过加密让未付费用户无法解码信号，从而制造排他性"
+        },
+        {
+          "word": "transponder",
+          "pos": "n.",
+          "zh": "应答器；电子感应标签",
+          "note": "如高速公路上的 ETC 车载感应装置"
+        }
+      ],
+      "phrases": [
+        {
+          "en": "turn ... into ...",
+          "zh": "把……转变为……",
+          "note": "核心结构，注意宾语后接了较长的定语从句，into 被推到了句末"
+        },
+        {
+          "en": "fence off",
+          "zh": "圈起来；隔离阻挡",
+          "note": "形象比喻“设置排他门槛、把不付钱的人挡在外面”"
+        },
+        {
+          "en": "as well",
+          "zh": "也；同样",
+          "note": "放在冒号前呼应前一句科斯的制度创新，引出技术因素"
+        }
+      ],
+      "grammar": [
+        {
+          "label": "定语从句拉长 turn A into B 结构",
+          "tag": "长句拆解",
+          "focus": "have turned broadcasts and highways that were once hard to fence off into excludable club goods",
+          "body": "本句骨架是主语 have turned A into B，但 A（broadcasts and highways）后面紧跟限制性定语从句 that were once hard to fence off，把 into 隔得很远；阅读时找到 turned 就顺藤摸瓜找 into，长句瞬间清晰。"
+        }
+      ]
+    },
+    "p5s4": {
+      "translation": "与此同时，诺贝尔经济学奖得主埃莉诺·奥斯特罗姆通过数十年的实地研究证明，地方社区往往无需彻底私有化或自上而下的国家接管，就能有效治理共享渔场、森林和灌溉系统等公共资源。",
+      "plainExplain": "说白了，前面讲的是“非排他、非竞争”的公共物品，这句顺带把隔壁格子里的“公共资源”（比如渔场、灌溉渠）也点透：以前人们以为公共资源不是靠政府硬管就得全卖给私人，但奥斯特罗姆跑遍全球田野调查发现，当地居民自己定规矩往往管得更好。",
+      "readingSteps": [
+        {
+          "role": "过渡与主句主干",
+          "en": "Meanwhile, Nobel laureate Elinor Ostrom demonstrated through decades of fieldwork",
+          "zh": "与此同时，诺奖得主奥斯特罗姆通过数十年实地调研证明，"
+        },
+        {
+          "role": "宾语从句主干（含插入举例）",
+          "en": "that local communities often govern common resources—such as shared fisheries, forests, and irrigation systems—effectively",
+          "zh": "地方社区往往能有效治理共享渔场、森林和灌溉系统等公共资源，"
+        },
+        {
+          "role": "方式状语（排除两种极端）",
+          "en": "without full privatization or top-down state control.",
+          "zh": "而无需彻底私有化或自上而下的国家管控。"
+        }
+      ],
+      "vocab": [
+        {
+          "word": "laureate",
+          "pos": "n.",
+          "zh": "获奖者；桂冠得主",
+          "note": "Nobel laureate 是“诺贝尔奖得主”的标准表达"
+        },
+        {
+          "word": "fieldwork",
+          "pos": "n.",
+          "zh": "实地调查；田野研究",
+          "note": "强调奥斯特罗姆的结论来自真实社区观察而非纯黑板推演"
+        },
+        {
+          "word": "privatization",
+          "pos": "n.",
+          "zh": "私有化",
+          "note": "将共有或国有资源产权划归私人的做法"
+        }
+      ],
+      "phrases": [
+        {
+          "en": "top-down",
+          "zh": "自上而下的",
+          "note": "复合形容词，常形容由中央或上级直接发号施令的管理模式"
+        },
+        {
+          "en": "irrigation systems",
+          "zh": "灌溉系统",
+          "note": "奥斯特罗姆田野研究中最具代表性的社区共有资源案例之一"
+        }
+      ],
+      "grammar": [
+        {
+          "label": "破折号隔开动词与修饰副词 effectively",
+          "tag": "长句拆解",
+          "focus": "govern common resources—such as shared fisheries, forests, and irrigation systems—effectively",
+          "body": "副词 effectively 修饰前面的动词 govern，但中间被双破折号里的三项举例隔开；同时句末 without 引导的介词短语包含 or 连接的两个并列名词短语，在否定语境中表示“既不需要 A，也不需要 B”。"
+        }
+      ]
+    },
+    "p5s5": {
+      "translation": "她的研究揭示，当人们反复打交道时，清晰的地方规则、相互监督以及循序渐进的惩戒措施，就能让共享资源保持健康可持续。",
+      "plainExplain": "说白了，社区自治靠的不是大家都是圣人，而是“抬头不见低头见”的熟人环境加上一套好规矩：边界画清楚、邻里互相盯着、初犯轻罚再犯重罚，这样谁也不敢随便薅光公共羊毛。这句补全了奥斯特罗姆发现的核心机制。",
+      "readingSteps": [
+        {
+          "role": "主句主干",
+          "en": "Her research revealed",
+          "zh": "她的研究揭示，"
+        },
+        {
+          "role": "宾语从句主语（三项并列）",
+          "en": "that clear local rules, mutual monitoring, and graduated sanctions",
+          "zh": "清晰的地方规则、相互监督与分级惩戒"
+        },
+        {
+          "role": "宾语从句谓语与时间条件",
+          "en": "can keep shared resources healthy when people interact repeatedly.",
+          "zh": "能在人们反复互动时让共享资源保持健康。"
+        }
+      ],
+      "vocab": [
+        {
+          "word": "graduated",
+          "pos": "adj.",
+          "zh": "分级的；循序渐进的",
+          "note": "此处绝非“毕业的”，graduated sanctions 是奥斯特罗姆八项原则中的经典术语，指按违规程度由轻到重处罚"
+        },
+        {
+          "word": "sanction",
+          "pos": "n.",
+          "zh": "制裁；惩戒措施",
+          "note": "在制度经济学中指对违规者施加的惩罚"
+        }
+      ],
+      "phrases": [
+        {
+          "en": "mutual monitoring",
+          "zh": "相互监督",
+          "note": "名词短语，指社区成员彼此观察是否遵守共有资源规则"
+        },
+        {
+          "en": "graduated sanctions",
+          "zh": "分级惩戒",
+          "note": "奥斯特罗姆治理原则核心词，轻犯轻罚、屡犯重罚，兼顾威慑与容错"
+        },
+        {
+          "en": "keep ... healthy",
+          "zh": "使……保持健康/良性运转",
+          "note": "keep + 宾语 + 形容词补语，表示维持资源的长期可持续状态"
+        }
+      ],
+      "grammar": [
+        {
+          "label": "熟词僻义过去分词作定语 + keep 复合宾语 + when 边界条件",
+          "tag": "限定词避坑",
+          "focus": "graduated sanctions can keep shared resources healthy when people interact repeatedly",
+          "body": "graduated 在此作形容词表示“按等级递增的”；keep shared resources healthy 采用“动词 + 宾语 + 形容词补语”结构；末尾 when people interact repeatedly 点明关键前提——这套自治机制依赖重复博弈，而非一锤子买卖。"
+        }
+      ]
+    },
+    "p6s1": {
+      "translation": "因此，区分排他性与竞争性，能为你提供一把比单纯争论“市场还是政府”更锋利的诊断工具。",
+      "plainExplain": "说白了，遇到公共问题别一上来就站队吵“该归政府还是该归市场”，那太粗糙了。先用排他性和竞争性这两把尺子一量，病因立马清晰得多。这句开启收尾段，把全课知识提炼成思维工具。",
+      "readingSteps": [
+        {
+          "role": "动名词作主语",
+          "en": "Distinguishing excludability from rivalry",
+          "zh": "将排他性与竞争性区分开来"
+        },
+        {
+          "role": "主句谓语与宾语",
+          "en": "therefore gives you a sharper diagnostic tool",
+          "zh": "因此给了你一把更锋利的诊断工具，"
+        },
+        {
+          "role": "比较对象",
+          "en": "than simply debating market versus government.",
+          "zh": "胜过单纯争论“市场对阵政府”。"
+        }
+      ],
+      "vocab": [
+        {
+          "word": "diagnostic",
+          "pos": "adj.",
+          "zh": "诊断性的；辨别病因的",
+          "note": "把经济学分类框架比作医生看病的诊断工具，强调对症下药"
+        }
+      ],
+      "phrases": [
+        {
+          "en": "distinguish A from B",
+          "zh": "把 A 和 B 区分开来",
+          "note": "高频动词搭配，此处以动名词形式作全句主语"
+        },
+        {
+          "en": "market versus government",
+          "zh": "市场与政府之争",
+          "note": "versus 表示对立比较，常简写为 vs."
+        }
+      ],
+      "grammar": [
+        {
+          "label": "动名词作主语 + 比较级平行结构",
+          "tag": "重点复现",
+          "focus": "Distinguishing excludability from rivalry therefore gives you a sharper diagnostic tool than simply debating",
+          "body": "主语是动名词短语 Distinguishing...，谓语 gives 用单数；比较连词 than 后面同样使用动名词短语 simply debating...，与句首的 Distinguishing... 保持严格的词性平行，逻辑对比干脆利落。"
+        }
+      ]
+    },
+    "p6s2": {
+      "translation": "每当某项有价值的服务显得莫名其妙地资金短缺或被过度使用时，先问两个问题：不付钱的人能被挡在外面吗？以及一个人的使用会挤占下一个人的份额吗？",
+      "plainExplain": "说白了，这句直接把整篇课变成了一套两步自查清单：以后看到好项目没人投钱，或者公共资源被糟蹋光了，先别急着骂人，问这两句“拦不拦得住”和“用完少不少”，就能直击根源。",
+      "readingSteps": [
+        {
+          "role": "时间条件状语从句",
+          "en": "Whenever a valuable service seems strangely underfunded or overused,",
+          "zh": "每当一项有价值的服务显得奇怪地资金不足或过度使用时，"
+        },
+        {
+          "role": "祈使主句",
+          "en": "ask two questions first:",
+          "zh": "先问两个问题："
+        },
+        {
+          "role": "冒号后并列疑问句",
+          "en": "can non-payers be kept out, and does one user crowd out the next?",
+          "zh": "不付钱的人能被挡在外面吗？以及一位用户会挤占下一位用户吗？"
+        }
+      ],
+      "vocab": [
+        {
+          "word": "underfunded",
+          "pos": "adj.",
+          "zh": "资金不足的；投入不够的",
+          "note": "对应纯公共物品因搭便车导致的供给不足"
+        },
+        {
+          "word": "overused",
+          "pos": "adj.",
+          "zh": "被过度使用的",
+          "note": "对应公共资源因缺乏排他性导致的过度消耗"
+        }
+      ],
+      "phrases": [
+        {
+          "en": "keep out",
+          "zh": "挡在外面；阻止进入",
+          "note": "此处用被动语态 be kept out，用大白话重述“排他性”"
+        },
+        {
+          "en": "crowd out",
+          "zh": "挤出；挤占",
+          "note": "经济学高频短语，此处用大白话重述“竞争性”"
+        }
+      ],
+      "grammar": [
+        {
+          "label": "Whenever 从句 + 祈使句 + 冒号引出并列一般疑问句",
+          "tag": "省略陷阱",
+          "focus": "does one user crowd out the next?",
+          "body": "主句 ask two questions first 是祈使句，冒号后直接给出两个并列的一般疑问句来具象化这两个问题；句末 the next 省略了重复的名词 user（完整为 the next user），依靠前文 one user 自然补足指代。"
+        }
+      ]
+    },
+    "p6s3": {
+      "translation": "这两个问题的答案会直接指向背后的失灵根源——究竟是公共物品上的搭便车，还是公共资源的过度使用——并帮你缩小合适制度方案的范围。",
+      "plainExplain": "说白了，前面那两个问题不是白问的，答案一出来，病历单就写好了：如果是“既拦不住又用不完”，病根在搭便车；如果是“拦不住但会用光”，病根在过度开采。找准病根，开药方就不会乱来。",
+      "readingSteps": [
+        {
+          "role": "主句主干 1",
+          "en": "Those answers point directly to the underlying failure",
+          "zh": "这些答案直接指向底层的失灵根源"
+        },
+        {
+          "role": "双破折号选择解释",
+          "en": "—whether it is free riding on a public good or overuse of a common resource—",
+          "zh": "（无论是公共物品上的搭便车，还是公共资源的过度使用）"
+        },
+        {
+          "role": "并列谓语 2",
+          "en": "and narrow down the right institutional fix.",
+          "zh": "并缩小合适的制度修复方案范围。"
+        }
+      ],
+      "vocab": [
+        {
+          "word": "underlying",
+          "pos": "adj.",
+          "zh": "底层的；根本的",
+          "note": "指隐藏在表面现象之下的结构性原因"
+        },
+        {
+          "word": "institutional",
+          "pos": "adj.",
+          "zh": "制度上的；机制层面的",
+          "note": "指通过规则、税收、收费或自治体系来解决问题"
+        }
+      ],
+      "phrases": [
+        {
+          "en": "point to",
+          "zh": "指向；表明",
+          "note": "动词短语，此处表示答案直接锁定问题根源"
+        },
+        {
+          "en": "narrow down",
+          "zh": "缩小（范围）；锁定",
+          "note": "高频动词短语，指排除无关选项、聚焦有效解"
+        }
+      ],
+      "grammar": [
+        {
+          "label": "双破折号 whether ... or ... 插入语 + 并列谓语",
+          "tag": "指代",
+          "focus": "Those answers point directly to the underlying failure—whether it is free riding on a public good or overuse of a common resource—and narrow down",
+          "body": "主语 Those answers 统领两个并列谓语动词 point 与 narrow down；破折号内的 whether... or... 构成两种典型市场失灵的对举，其中代词 it 准确回指前面的 the underlying failure。"
+        }
+      ]
+    },
+    "p6s4": {
+      "translation": "取决于一项商品落在这张地图的哪个位置，最明智的方案可能是公共税收、有针对性的使用费、更聪明的排他技术，或是社区自治规则。",
+      "plainExplain": "说白了，世界上没有一把能开所有锁的万能钥匙：国防路灯适合税收，高速会员适合收费，广播内容可以靠技术加密，村里渔场灌溉可以靠社区自治。这句作为全篇收尾，把整课的四象限图和四大工具稳稳合拢。",
+      "readingSteps": [
+        {
+          "role": "分词条件状语（含宾语从句）",
+          "en": "Depending on where a good sits on that map,",
+          "zh": "取决于某商品落在这张分类图的哪个位置，"
+        },
+        {
+          "role": "主句主干",
+          "en": "the wisest solution may be",
+          "zh": "最明智的解决方案可能是"
+        },
+        {
+          "role": "四项并列表语",
+          "en": "public taxation, a targeted user fee, a smarter exclusion technology, or self-governed community rules.",
+          "zh": "公共税收、定向使用费、更聪明的排他技术，或社区自治规则。"
+        }
+      ],
+      "vocab": [
+        {
+          "word": "targeted",
+          "pos": "adj.",
+          "zh": "有针对性的；定向的",
+          "note": "如按次或按停靠征收的港务费、高速费，而非面向全体市民的普税"
+        },
+        {
+          "word": "exclusion",
+          "pos": "n.",
+          "zh": "排他；隔离准入",
+          "note": "exclusion technology 指能低成本把非付费者拦在门外的技术手段"
+        }
+      ],
+      "phrases": [
+        {
+          "en": "depending on",
+          "zh": "取决于……",
+          "note": "常用介词化分词短语，后接 where 引导的名词性从句"
+        },
+        {
+          "en": "user fee",
+          "zh": "使用费；用户费",
+          "note": "公共财政常用词，指按实际使用向使用者收取的费用"
+        },
+        {
+          "en": "self-governed",
+          "zh": "自治的；自我治理的",
+          "note": "复合形容词，直接呼应前文奥斯特罗姆的社区自治研究"
+        }
+      ],
+      "grammar": [
+        {
+          "label": "Depending on + where 宾语从句 + 情态词 may 与四项平行表语",
+          "tag": "限定词避坑",
+          "focus": "Depending on where a good sits on that map, the wisest solution may be",
+          "body": "句首 Depending on 引导条件状语，后面接 where 引导的宾语从句（that map 隐喻四象限矩阵）；主句用情态动词 may 而非 must，严谨体现“依情境匹配工具”而非一刀切，句末四项名词短语工整对应前文四种治理机制。"
+        }
+      ]
+    }
+  },
+  "visuals": [
+    {
+      "id": "public-goods-lab",
+      "title": "商品四象限分类器 + 路灯搭便车模拟",
+      "kind": "interactive",
+      "badge": "四象限实验室",
+      "anchorPara": "P2",
+      "summary": "先在标签 1 点击 5 种常见物品查看它们在「排他性 × 竞争性」中的位置；再切到标签 2 切换邻居是否搭便车，亲眼看 $175 社会收益的项目如何因自愿筹资不足而流产。",
+      "height": 420,
+      "css": ".lab{display:flex;flex-direction:column;gap:10px;padding:10px;color:var(--foreground);font-family:-apple-system,BlinkMacSystemFont,'PingFang SC',sans-serif;}\n.tabs{display:grid;grid-template-columns:1fr 1fr;gap:6px;}\n.tabs button{min-height:34px;padding:6px 10px;border-radius:9px;border:1px solid var(--border);background:var(--card);color:var(--muted-foreground);font-size:12px;font-weight:700;cursor:pointer;}\n.tabs button.on{background:var(--primary);border-color:var(--primary);color:var(--primary-foreground);}\n.pane{display:none;flex-direction:column;gap:10px;}\n.pane.on{display:flex;}\n.hint{margin:0;font-size:11.5px;color:var(--muted-foreground);line-height:1.45;}\n.chips{display:flex;flex-wrap:wrap;gap:6px;}\n.chips button{min-height:32px;padding:5px 10px;border-radius:999px;border:1px solid var(--border);background:var(--card);color:var(--foreground);font-size:12px;font-weight:600;cursor:pointer;}\n.chips button.on{background:color-mix(in srgb,var(--primary) 16%,var(--card));border-color:var(--primary);color:var(--primary);}\n.grid-wrap{display:grid;grid-template-columns:28px 1fr 1fr;gap:6px;align-items:stretch;}\n.col-h{text-align:center;font-size:11px;font-weight:700;color:var(--muted-foreground);padding:2px 4px;}\n.row-h{writing-mode:vertical-rl;text-align:center;font-size:11px;font-weight:700;color:var(--muted-foreground);display:flex;align-items:center;justify-content:center;}\n.quad{padding:9px 10px;border-radius:10px;border:1px solid var(--border);background:color-mix(in srgb,var(--secondary) 45%,var(--card));transition:border-color .15s,background .15s;}\n.quad.hit{border-color:var(--primary);border-width:2px;background:color-mix(in srgb,var(--primary) 13%,var(--card));}\n.quad strong{display:block;font-size:12.5px;color:var(--foreground);margin-bottom:2px;}\n.quad small{display:block;font-size:10.5px;color:var(--muted-foreground);line-height:1.4;}\n.quad .tag{display:inline-block;margin-top:5px;padding:1px 6px;border-radius:999px;font-size:10px;font-weight:700;background:color-mix(in srgb,var(--primary) 14%,transparent);color:var(--primary);}\n.detail{padding:10px 12px;border-radius:10px;border-left:3px solid var(--primary);background:color-mix(in srgb,var(--primary) 8%,var(--card));font-size:12px;line-height:1.58;}\n.detail .meta{display:flex;flex-wrap:wrap;gap:6px;margin-bottom:6px;}\n.pill{padding:2px 8px;border-radius:999px;font-size:10.5px;font-weight:700;background:var(--secondary);color:var(--foreground);border:1px solid var(--border);}\n.pill.yes{color:var(--success);border-color:color-mix(in srgb,var(--success) 45%,var(--border));}\n.pill.no{color:var(--warning);border-color:color-mix(in srgb,var(--warning) 45%,var(--border));}\n.neighbors{display:grid;grid-template-columns:repeat(5,1fr);gap:6px;}\n.nb{min-height:66px;padding:7px 4px;border-radius:10px;border:1.5px solid var(--success);background:color-mix(in srgb,var(--success) 10%,var(--card));color:var(--foreground);cursor:pointer;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:3px;}\n.nb.free{border-color:var(--warning);background:color-mix(in srgb,var(--warning) 11%,var(--card));}\n.nb .name{font-size:11.5px;font-weight:700;}\n.nb .st{font-size:10.5px;font-weight:700;color:var(--success);}\n.nb.free .st{color:var(--warning);}\n.nb .pay{font-size:10px;color:var(--muted-foreground);font-variant-numeric:tabular-nums;}\n.presets{display:flex;flex-wrap:wrap;gap:6px;}\n.presets button{min-height:30px;padding:4px 9px;border-radius:7px;border:1px solid var(--border);background:var(--card);color:var(--foreground);font-size:11px;font-weight:600;cursor:pointer;}\n.presets button:hover{border-color:var(--primary);color:var(--primary);}\n.bar-card{padding:10px 12px;border-radius:10px;border:1px solid var(--border);background:var(--card);display:flex;flex-direction:column;gap:7px;}\n.bar-head{display:flex;justify-content:space-between;align-items:baseline;font-size:12px;font-weight:700;}\n.bar-track{position:relative;height:14px;border-radius:999px;background:var(--secondary);overflow:hidden;border:1px solid var(--border);}\n.bar-fill{height:100%;border-radius:999px;background:var(--success);transition:width .2s;}\n.bar-fill.short{background:var(--error);}\n.metrics{display:grid;grid-template-columns:repeat(3,1fr);gap:6px;}\n.m{padding:7px 6px;border-radius:8px;background:color-mix(in srgb,var(--secondary) 55%,var(--card));text-align:center;}\n.m small{display:block;font-size:10px;color:var(--muted-foreground);}\n.m strong{font-size:14.5px;font-variant-numeric:tabular-nums;}\n.note{margin:0;font-size:10.5px;color:var(--muted-foreground);line-height:1.45;}",
+      "html": "<div class=\"lab\">\n  <div class=\"tabs\" role=\"tablist\" aria-label=\"切换实验模式\">\n    <button type=\"button\" class=\"on\" data-tab=\"q\">① 四象限分类器</button>\n    <button type=\"button\" data-tab=\"f\">② 路灯搭便车模拟</button>\n  </div>\n\n  <div class=\"pane on\" id=\"pane-q\">\n    <p class=\"hint\">点击下方 5 种日常物品，看看它落在“排他性 × 竞争性”的哪个象限，以及市场为什么灵或不灵。</p>\n    <div class=\"chips\" id=\"itemBtns\">\n      <button type=\"button\" data-item=\"coffee\" class=\"on\">拿铁咖啡</button>\n      <button type=\"button\" data-item=\"stream\">付费视频会员</button>\n      <button type=\"button\" data-item=\"fish\">公海金枪鱼</button>\n      <button type=\"button\" data-item=\"lamp\">街道路灯</button>\n      <button type=\"button\" data-item=\"math\">基础数学定理</button>\n    </div>\n    <div class=\"grid-wrap\" aria-label=\"四象限矩阵\">\n      <div></div>\n      <div class=\"col-h\">有竞争性（用一份少一份）</div>\n      <div class=\"col-h\">非竞争性（共享不减量）</div>\n\n      <div class=\"row-h\">有排他性</div>\n      <div class=\"quad\" data-q=\"private\">\n        <strong>私人物品</strong>\n        <small>Private Goods</small>\n        <span class=\"tag\">市场有效</span>\n      </div>\n      <div class=\"quad\" data-q=\"club\">\n        <strong>俱乐部物品</strong>\n        <small>Club Goods</small>\n        <span class=\"tag\">会员费/技术</span>\n      </div>\n\n      <div class=\"row-h\">非排他性</div>\n      <div class=\"quad\" data-q=\"common\">\n        <strong>公共资源</strong>\n        <small>Common Resources</small>\n        <span class=\"tag\">公地悲剧风险</span>\n      </div>\n      <div class=\"quad\" data-q=\"public\">\n        <strong>纯公共物品</strong>\n        <small>Public Goods</small>\n        <span class=\"tag\">搭便车失灵</span>\n      </div>\n    </div>\n    <div class=\"detail\" id=\"qDetail\"></div>\n  </div>\n\n  <div class=\"pane\" id=\"pane-f\">\n    <p class=\"hint\">点按每位邻居切换「自愿出钱 $20」或「搭便车 $0」：路灯造价 $100，每人估值 $35（总社会收益 $175）。</p>\n    <div class=\"neighbors\" id=\"nbGrid\"></div>\n    <div class=\"presets\">\n      <button type=\"button\" data-p=\"all\">全员出钱 (5/5)</button>\n      <button type=\"button\" data-p=\"one\">1 人搭便车</button>\n      <button type=\"button\" data-p=\"three\">3 人搭便车</button>\n      <button type=\"button\" data-p=\"tax\">政府税收统一分摊</button>\n    </div>\n    <div class=\"bar-card\">\n      <div class=\"bar-head\">\n        <span>已筹资金 / 装灯门槛 $100</span>\n        <span id=\"fundStatus\" style=\"font-variant-numeric:tabular-nums;\">—</span>\n      </div>\n      <div class=\"bar-track\"><div class=\"bar-fill\" id=\"barFill\" style=\"width:100%\"></div></div>\n      <div class=\"metrics\">\n        <div class=\"m\"><small>总社会收益</small><strong style=\"color:var(--primary)\">$175</strong></div>\n        <div class=\"m\"><small>自愿筹集额</small><strong id=\"mRaised\">$100</strong></div>\n        <div class=\"m\"><small>若由剩余人平摊</small><strong id=\"mSplit\">$20/人</strong></div>\n      </div>\n    </div>\n    <div class=\"detail\" id=\"fVerdict\"></div>\n    <p class=\"note\">注：本模拟对应正文 P3 教学假设（5 户、成本 $100、个人估值 $35），用于直观演示自愿筹资如何因搭便车跌破门槛。</p>\n  </div>\n</div>",
+      "js": "const ITEMS = {\n  coffee: {\n    q: 'private', name: '拿铁咖啡', ex: true, ri: true,\n    why: '不付钱店员不递杯子（有排他性）；你喝完这杯别人就喝不到同一杯（有竞争性）。',\n    fix: '私营市场最拿手：价格信号清晰反映买家估值，自愿交易即可高效供给。'\n  },\n  stream: {\n    q: 'club', name: '付费视频会员', ex: true, ri: false,\n    why: '没开会员会被账号密码挡在门外（有排他性）；在服务器不卡顿前，多你一个人看片不减少别人画质（非竞争性）。',\n    fix: '靠订阅会员费与数字加密即可盈利，是技术制造排他性的典型案例。'\n  },\n  fish: {\n    q: 'common', name: '公海金枪鱼', ex: false, ri: true,\n    why: '辽阔公海很难拦住各国渔船出海捕捞（非排他性）；但你捞走一条，海里可供别人捕的鱼就少一条（有竞争性）。',\n    fix: '容易触发“过度捕捞/公地悲剧”，需靠国际配额或 Ostrom 式的社区自治规则治理。'\n  },\n  lamp: {\n    q: 'public', name: '街道路灯', ex: false, ri: false,\n    why: '灯光洒向整条街，无法只照付钱的人（非排他性）；多一个行人走过并不会把光“用少”（非竞争性）。',\n    fix: '私人难以收费回收成本，易陷搭便车困境，通常由地方政府通过税收统一供给。'\n  },\n  math: {\n    q: 'public', name: '基础数学定理', ex: false, ri: false,\n    why: '定理一旦发表，全世界人都能免费使用（非排他性）；一万人同时用勾股定理也不会把它用坏（非竞争性）。',\n    fix: '属于知识型纯公共物品，通常依靠公共科研经费、大学与公益基金支持。'\n  }\n};\n\nlet curItem = 'coffee';\nfunction renderQ() {\n  const it = ITEMS[curItem];\n  document.querySelectorAll('#itemBtns button').forEach(b => b.classList.toggle('on', b.dataset.item === curItem));\n  document.querySelectorAll('.quad').forEach(q => q.classList.toggle('hit', q.dataset.q === it.q));\n  document.getElementById('qDetail').innerHTML =\n    `<div class=\"meta\">` +\n    `<span class=\"pill ${it.ex ? 'yes' : 'no'}\">${it.ex ? '✓ 有排他性' : '✕ 非排他性'}</span>` +\n    `<span class=\"pill ${it.ri ? 'yes' : 'no'}\">${it.ri ? '✓ 有竞争性' : '✕ 非竞争性'}</span>` +\n    `</div>` +\n    `<div><strong>${it.name}：</strong>${it.why}<br><strong>治理启示：</strong>${it.fix}</div>`;\n}\n\ndocument.getElementById('itemBtns').addEventListener('click', e => {\n  const b = e.target.closest('button[data-item]');\n  if (!b) return;\n  curItem = b.dataset.item;\n  renderQ();\n});\n\nconst NAMES = ['甲户', '乙户', '丙户', '丁户', '戊户'];\nlet pays = [true, true, true, true, true];\nlet taxMode = false;\n\nfunction renderF() {\n  const grid = document.getElementById('nbGrid');\n  grid.innerHTML = '';\n  pays.forEach((p, idx) => {\n    const btn = document.createElement('button');\n    btn.type = 'button';\n    btn.className = 'nb' + (p ? '' : ' free');\n    btn.innerHTML = `<span class=\"name\">${NAMES[idx]}</span><span class=\"st\">${taxMode ? '依法纳税' : (p ? '自愿出钱' : '搭便车')}</span><span class=\"pay\">${p ? '$20' : '$0'}</span>`;\n    btn.addEventListener('click', () => {\n      taxMode = false;\n      pays[idx] = !pays[idx];\n      renderF();\n    });\n    grid.appendChild(btn);\n  });\n\n  const payers = pays.filter(Boolean).length;\n  const freeRiders = 5 - payers;\n  const raised = payers * 20;\n  const ok = raised >= 100;\n  const split = payers > 0 ? Math.round((100 / payers) * 10) / 10 : null;\n\n  const fill = document.getElementById('barFill');\n  fill.style.width = Math.min(100, raised) + '%';\n  fill.classList.toggle('short', !ok);\n  const st = document.getElementById('fundStatus');\n  st.textContent = ok ? `$${raised} / $100 · 达标亮灯` : `$${raised} / $100 · 筹款失败`;\n  st.style.color = ok ? 'var(--success)' : 'var(--error)';\n\n  const mR = document.getElementById('mRaised');\n  mR.textContent = '$' + raised;\n  mR.style.color = ok ? 'var(--success)' : 'var(--error)';\n\n  const mS = document.getElementById('mSplit');\n  if (split === null) {\n    mS.textContent = '无人分摊';\n    mS.style.color = 'var(--error)';\n  } else {\n    mS.textContent = '$' + split + '/人';\n    mS.style.color = split <= 35 ? 'var(--foreground)' : 'var(--error)';\n  }\n\n  let msg = '';\n  if (taxMode) {\n    msg = `<strong>税收统一分摊（全员 $20）：</strong>强制征税消除了搭便车，每户净赚 $15（估值 $35 − 税负 $20），社区实现 $75 净福利；但新挑战是政府如何准确知道每户真实估值是否为 $35。`;\n  } else if (ok) {\n    msg = `<strong>全员合作才能亮灯！</strong>5 户各出 $20 刚好凑够 $100，每户净赚 $15。但此刻只要任意 1 户想“偷偷不交”，TA 的收益就会从 $15 飙到 $35——这就是搭便车的诱惑。`;\n  } else if (payers === 0) {\n    msg = `<strong>彻底停摆：</strong>5 户全指望别人出钱，筹款额为 $0。明明社区净赚 $75 的好事，却因为个体精明算计而彻底落空。`;\n  } else if (split > 35) {\n    msg = `<strong>资金彻底崩盘！</strong>已有 ${freeRiders} 户搭便车，按原定 $20/户仅筹到 $${raised}；即便剩下的 ${payers} 户想咬牙兜底，每人也需掏 $${split}，已经超过个人估值 $35，理性的剩余住户也会退出。`;\n  } else {\n    msg = `<strong>按平摊额筹款失败（缺口 $${100 - raised}）：</strong>${freeRiders} 户搭便车后，按每人 $20 仅凑到 $${raised}，路灯装不成。若改由剩下的 ${payers} 户硬扛，每人要付 $${split}（虽仍低于 $35，但极易引发心理不公与连锁退出）。`;\n  }\n  document.getElementById('fVerdict').innerHTML = msg;\n}\n\ndocument.querySelectorAll('.presets button').forEach(b => {\n  b.addEventListener('click', () => {\n    const p = b.dataset.p;\n    taxMode = p === 'tax';\n    if (p === 'all' || p === 'tax') pays = [true, true, true, true, true];\n    else if (p === 'one') pays = [true, true, true, true, false];\n    else if (p === 'three') pays = [true, true, false, false, false];\n    renderF();\n  });\n});\n\ndocument.querySelectorAll('.tabs button').forEach(b => {\n  b.addEventListener('click', () => {\n    const t = b.dataset.tab;\n    document.querySelectorAll('.tabs button').forEach(x => x.classList.toggle('on', x === b));\n    document.getElementById('pane-q').classList.toggle('on', t === 'q');\n    document.getElementById('pane-f').classList.toggle('on', t === 'f');\n  });\n});\n\nrenderQ();\nrenderF();"
+    },
+    {
+      "id": "goods-matrix-svg",
+      "title": "经济学四大商品矩阵：排他性 × 竞争性",
+      "kind": "svg",
+      "badge": "四象限矩阵",
+      "anchorPara": "P3",
+      "summary": "一图对照四类商品的代表案例、典型市场失灵（搭便车 vs 公地悲剧）以及对应的制度与技术治理工具。",
+      "svg": "<svg viewBox=\"0 0 540 315\" xmlns=\"http://www.w3.org/2000/svg\" font-family=\"-apple-system,BlinkMacSystemFont,'PingFang SC',sans-serif\">\n  <!-- Title bar -->\n  <text x=\"270\" y=\"20\" text-anchor=\"middle\" font-size=\"14\" font-weight=\"700\" fill=\"var(--foreground)\">经济学四大商品矩阵：排他性 × 竞争性</text>\n\n  <!-- Column headers -->\n  <rect x=\"82\" y=\"32\" width=\"216\" height=\"28\" rx=\"7\" fill=\"var(--secondary)\" stroke=\"var(--border)\"/>\n  <text x=\"190\" y=\"50\" text-anchor=\"middle\" font-size=\"12\" font-weight=\"700\" fill=\"var(--foreground)\">有竞争性（Rival）</text>\n\n  <rect x=\"308\" y=\"32\" width=\"216\" height=\"28\" rx=\"7\" fill=\"var(--secondary)\" stroke=\"var(--border)\"/>\n  <text x=\"416\" y=\"50\" text-anchor=\"middle\" font-size=\"12\" font-weight=\"700\" fill=\"var(--foreground)\">非竞争性（Non-rival）</text>\n\n  <!-- Row headers -->\n  <rect x=\"14\" y=\"68\" width=\"60\" height=\"108\" rx=\"8\" fill=\"var(--secondary)\" stroke=\"var(--border)\"/>\n  <text x=\"44\" y=\"114\" text-anchor=\"middle\" font-size=\"11.5\" font-weight=\"700\" fill=\"var(--foreground)\">有排他性</text>\n  <text x=\"44\" y=\"132\" text-anchor=\"middle\" font-size=\"9.5\" fill=\"var(--muted-foreground)\">Excludable</text>\n\n  <rect x=\"14\" y=\"186\" width=\"60\" height=\"108\" rx=\"8\" fill=\"var(--primary)\" fill-opacity=\"0.12\" stroke=\"var(--primary)\" stroke-opacity=\"0.4\"/>\n  <text x=\"44\" y=\"232\" text-anchor=\"middle\" font-size=\"11.5\" font-weight=\"700\" fill=\"var(--primary)\">非排他性</text>\n  <text x=\"44\" y=\"250\" text-anchor=\"middle\" font-size=\"9.5\" fill=\"var(--muted-foreground)\">Non-exclud.</text>\n\n  <!-- Q1: Private Goods -->\n  <rect x=\"82\" y=\"68\" width=\"216\" height=\"108\" rx=\"10\" fill=\"var(--card)\" stroke=\"var(--border)\"/>\n  <rect x=\"92\" y=\"77\" width=\"76\" height=\"20\" rx=\"10\" fill=\"var(--success)\" fill-opacity=\"0.15\"/>\n  <text x=\"130\" y=\"91\" text-anchor=\"middle\" font-size=\"10.5\" font-weight=\"700\" fill=\"var(--success)\">市场有效供给</text>\n  <text x=\"176\" y=\"91\" font-size=\"13\" font-weight=\"700\" fill=\"var(--foreground)\">私人物品</text>\n  <text x=\"94\" y=\"115\" font-size=\"11.5\" fill=\"var(--foreground)\">代表：咖啡、智能手机、理发</text>\n  <text x=\"94\" y=\"135\" font-size=\"10.8\" fill=\"var(--muted-foreground)\">机制：不付钱不交货，价格揭示偏好</text>\n  <text x=\"94\" y=\"155\" font-size=\"10.8\" font-weight=\"600\" fill=\"var(--success)\">工具：自由竞争与市场价格</text>\n\n  <!-- Q2: Club Goods -->\n  <rect x=\"308\" y=\"68\" width=\"216\" height=\"108\" rx=\"10\" fill=\"var(--card)\" stroke=\"var(--border)\"/>\n  <rect x=\"318\" y=\"77\" width=\"84\" height=\"20\" rx=\"10\" fill=\"var(--primary)\" fill-opacity=\"0.14\"/>\n  <text x=\"360\" y=\"91\" text-anchor=\"middle\" font-size=\"10.5\" font-weight=\"700\" fill=\"var(--primary)\">技术可转排他</text>\n  <text x=\"410\" y=\"91\" font-size=\"13\" font-weight=\"700\" fill=\"var(--foreground)\">俱乐部物品</text>\n  <text x=\"320\" y=\"115\" font-size=\"11.5\" fill=\"var(--foreground)\">代表：付费流媒体、收费高速</text>\n  <text x=\"320\" y=\"135\" font-size=\"10.8\" fill=\"var(--muted-foreground)\">机制：拥堵前多一人使用成本近乎零</text>\n  <text x=\"320\" y=\"155\" font-size=\"10.8\" font-weight=\"600\" fill=\"var(--primary)\">工具：会员费、加密付费墙、ETC</text>\n\n  <!-- Q3: Common Resources -->\n  <rect x=\"82\" y=\"186\" width=\"216\" height=\"108\" rx=\"10\" fill=\"var(--warning)\" fill-opacity=\"0.07\" stroke=\"var(--warning)\" stroke-opacity=\"0.5\"/>\n  <rect x=\"92\" y=\"195\" width=\"84\" height=\"20\" rx=\"10\" fill=\"var(--warning)\" fill-opacity=\"0.18\"/>\n  <text x=\"134\" y=\"209\" text-anchor=\"middle\" font-size=\"10.5\" font-weight=\"700\" fill=\"var(--warning)\">失灵：过度使用</text>\n  <text x=\"184\" y=\"209\" font-size=\"13\" font-weight=\"700\" fill=\"var(--foreground)\">公共资源</text>\n  <text x=\"94\" y=\"233\" font-size=\"11.5\" fill=\"var(--foreground)\">代表：公海渔业、共享牧场/森林</text>\n  <text x=\"94\" y=\"253\" font-size=\"10.8\" fill=\"var(--muted-foreground)\">风险：人人抢先索取，触发公地悲剧</text>\n  <text x=\"94\" y=\"273\" font-size=\"10.8\" font-weight=\"600\" fill=\"var(--warning)\">工具：社区自治(Ostrom)、捕捞配额</text>\n\n  <!-- Q4: Pure Public Goods -->\n  <rect x=\"308\" y=\"186\" width=\"216\" height=\"108\" rx=\"10\" fill=\"var(--error)\" fill-opacity=\"0.07\" stroke=\"var(--error)\" stroke-opacity=\"0.55\" stroke-width=\"1.5\"/>\n  <rect x=\"318\" y=\"195\" width=\"84\" height=\"20\" rx=\"10\" fill=\"var(--error)\" fill-opacity=\"0.16\"/>\n  <text x=\"360\" y=\"209\" text-anchor=\"middle\" font-size=\"10.5\" font-weight=\"700\" fill=\"var(--error)\">失灵：搭便车</text>\n  <text x=\"410\" y=\"209\" font-size=\"13\" font-weight=\"700\" fill=\"var(--foreground)\">纯公共物品</text>\n  <text x=\"320\" y=\"233\" font-size=\"11.5\" fill=\"var(--foreground)\">代表：街道路灯、国防、基础定理</text>\n  <text x=\"320\" y=\"253\" font-size=\"10.8\" fill=\"var(--muted-foreground)\">风险：自愿筹资崩盘，市场供给不足</text>\n  <text x=\"320\" y=\"273\" font-size=\"10.8\" font-weight=\"600\" fill=\"var(--error)\">工具：税收供给、成本收益分析</text>\n\n  <!-- Footer note -->\n  <text x=\"270\" y=\"309\" text-anchor=\"middle\" font-size=\"10.2\" fill=\"var(--muted-foreground)\">分类并非一成不变：港口捆绑收费（Coase 1974）与数字加密均可推动物品跨越排他性边界</text>\n</svg>"
+    }
+  ],
+  "queued": true,
+  "answers": {},
+  "notes": [],
+  "addedAt": "2026-12-16T15:53:43.623073+08:00"
+}

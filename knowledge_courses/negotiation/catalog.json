@@ -1,0 +1,190 @@
+{
+  "name": "谈判心理学 · Getting to Yes",
+  "description": "沿原书八章、结语和作者问答顺序安排 32 篇英语精读，保留原书案例、推理和适用条件。",
+  "stages": [
+    {
+      "title": "第一部分 · 为什么坚持立场容易谈僵",
+      "description": "原书第 1 章。从还价、实质结果、效率与关系，逐步读到作者提出的原则式谈判。",
+      "lessons": [
+        {
+          "number": 1,
+          "title": "第 1 章｜二手店还价与两个原书案例：立场怎样盖过实际利益",
+          "articleId": "knowledge-negotiation-001-extended"
+        },
+        {
+          "number": 2,
+          "title": "第 1 章｜小幅让步为何拖慢谈判，多方参与又怎样放大困难",
+          "articleId": "knowledge-negotiation-002"
+        },
+        {
+          "number": 3,
+          "title": "第 1 章｜软硬两种谈法的代价，及原则式谈判的四个基本要素",
+          "articleId": "knowledge-negotiation-003"
+        }
+      ]
+    },
+    {
+      "title": "第二部分 · 原则式谈判的四个方法",
+      "description": "原书第 2–5 章。依原书次序读人、利益、选择和公正标准，每章沿着论证分篇。",
+      "lessons": [
+        {
+          "number": 4,
+          "title": "第 2 章｜一场谈判中的两类利益：眼前的问题与长期关系",
+          "articleId": "knowledge-negotiation-004"
+        },
+        {
+          "number": 5,
+          "title": "第 2 章｜感知：同一件事为何看法不同，怎样检验对方的意图",
+          "articleId": "knowledge-negotiation-005"
+        },
+        {
+          "number": 6,
+          "title": "第 2 章｜情绪与身份：怎样理解怒气、面子与象征性动作",
+          "articleId": "knowledge-negotiation-006"
+        },
+        {
+          "number": 7,
+          "title": "第 2 章｜沟通：怎样听清对方、表达自身处境，并提前建立工作关系",
+          "articleId": "knowledge-negotiation-007"
+        },
+        {
+          "number": 8,
+          "title": "第 3 章｜要求背后的理由：共有、相容和冲突的利益",
+          "articleId": "knowledge-negotiation-008"
+        },
+        {
+          "number": 9,
+          "title": "第 3 章｜怎样找出各方的多重利益，尤其是没有直说的基本需要",
+          "articleId": "knowledge-negotiation-009"
+        },
+        {
+          "number": 10,
+          "title": "第 3 章｜怎样说清自己的利益、承认对方的顾虑，并保留灵活性",
+          "articleId": "knowledge-negotiation-010"
+        },
+        {
+          "number": 11,
+          "title": "第 4 章｜为什么过早判断、只找一个答案和固定份额思维会挡住新方案",
+          "articleId": "knowledge-negotiation-011"
+        },
+        {
+          "number": 12,
+          "title": "第 4 章｜把提出方案与作决定分开：作者怎样组织构思过程",
+          "articleId": "knowledge-negotiation-012"
+        },
+        {
+          "number": 13,
+          "title": "第 4 章｜对照具体事实和抽象诊断，拓宽方案的范围和强度",
+          "articleId": "knowledge-negotiation-013"
+        },
+        {
+          "number": 14,
+          "title": "第 4 章｜从不同偏好、时间要求和风险承受度中创造价值",
+          "articleId": "knowledge-negotiation-014"
+        },
+        {
+          "number": 15,
+          "title": "第 5 章｜当双方都不肯让步，公正标准怎样改变谈判",
+          "articleId": "knowledge-negotiation-015"
+        },
+        {
+          "number": 16,
+          "title": "第 5 章｜公平的标准与程序：结果如何比较，过程如何安排",
+          "articleId": "knowledge-negotiation-016"
+        },
+        {
+          "number": 17,
+          "title": "第 5 章｜标准不一致时怎样共同查证，怎样回应公司政策",
+          "articleId": "knowledge-negotiation-017"
+        }
+      ]
+    },
+    {
+      "title": "第三部分 · 当对方更强、拒绝合作或施压",
+      "description": "原书第 6–8 章。读备选方案、不合作时怎样推进，以及谈判压力如何影响选择。",
+      "lessons": [
+        {
+          "number": 18,
+          "title": "第 6 章｜固定底线的代价，以及为什么要知道谈不成的最佳备选方案",
+          "articleId": "knowledge-negotiation-018"
+        },
+        {
+          "number": 19,
+          "title": "第 6 章｜怎样改善自己的备选方案并判断对方的备选方案",
+          "articleId": "knowledge-negotiation-019"
+        },
+        {
+          "number": 20,
+          "title": "第 6 章｜面对更强的一方，备选方案、谈判实力与决定权",
+          "articleId": "knowledge-negotiation-020"
+        },
+        {
+          "number": 21,
+          "title": "第 7 章｜对方坚持立场或发起攻击时，怎样用提问把问题问清楚",
+          "articleId": "knowledge-negotiation-021"
+        },
+        {
+          "number": 22,
+          "title": "第 7 章｜单一文本程序：一份草案怎样让各方渐进修订",
+          "articleId": "knowledge-negotiation-022"
+        },
+        {
+          "number": 23,
+          "title": "第 7 章｜精读 Turnbull 租房案例：怎样用事实与公平标准推进对话",
+          "articleId": "knowledge-negotiation-023"
+        },
+        {
+          "number": 24,
+          "title": "第 8 章｜开始讨论谈判规则：识别策略、提出疑问和寻求公正程序",
+          "articleId": "knowledge-negotiation-024"
+        },
+        {
+          "number": 25,
+          "title": "第 8 章｜虚假信息、模糊授权和可疑承诺怎样影响判断",
+          "articleId": "knowledge-negotiation-025"
+        },
+        {
+          "number": 26,
+          "title": "第 8 章｜环境压力、人身攻击和威胁怎样影响对话",
+          "articleId": "knowledge-negotiation-026"
+        },
+        {
+          "number": 27,
+          "title": "第 8 章｜拒谈、过度开价、抬高要求和最后通牒怎样限制选择",
+          "articleId": "knowledge-negotiation-027"
+        }
+      ]
+    },
+    {
+      "title": "结语与作者问答",
+      "description": "沿原书书末次序读公平、谈判对象、战术和权力，再回看作者给方法划定的适用范围。",
+      "lessons": [
+        {
+          "number": 28,
+          "title": "结语｜作者怎样看待谈判中所谓的赢",
+          "articleId": "knowledge-negotiation-028"
+        },
+        {
+          "number": 29,
+          "title": "作者问答 1–3｜立场式谈法何时有道理，不同公平标准怎样共存",
+          "articleId": "knowledge-negotiation-029"
+        },
+        {
+          "number": 30,
+          "title": "作者问答 4–6｜遇到难相处的人，以及性格和文化差异，怎样调整做法",
+          "articleId": "knowledge-negotiation-030"
+        },
+        {
+          "number": 31,
+          "title": "作者问答 7–8｜地点、媒介、首轮报价和怎样从构思走到承诺",
+          "articleId": "knowledge-negotiation-031"
+        },
+        {
+          "number": 32,
+          "title": "作者问答 9–10｜怎样低风险试用方法，弱势情境下有哪些谈判资源",
+          "articleId": "knowledge-negotiation-032"
+        }
+      ]
+    }
+  ]
+}

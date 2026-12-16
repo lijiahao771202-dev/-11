@@ -1,0 +1,629 @@
+{
+  "id": "cet4-real-202206-set2-social-media-at-work",
+  "title": "2022年6月四级真题 · 职场社交媒体与员工留任",
+  "level": "四级 · 仔细阅读",
+  "subtitle": "第2套 · Section C · Passage One · 第46–50题",
+  "exam": {
+    "type": "CET-4",
+    "year": 2022,
+    "month": 6,
+    "set": 2,
+    "passage": 1
+  },
+  "source": {
+    "kind": "past-paper",
+    "path": "四级真题/2022年6月CET4/2022年6月大学英语四级考试真题 卷2 .pdf",
+    "answerPath": "四级真题/2022年6月CET4/2022年6月大学英语四级考试答案及解析 卷2 .pdf",
+    "page": "原卷 PDF 第 4–6 页",
+    "materialLabel": "2022年6月四级第2套 · 本地真题原卷",
+    "setNumberNote": "原卷 PDF 第 4–6 页。答案依据同套配套解析。"
+  },
+  "paragraphs": [
+    {
+      "label": "P1",
+      "sentences": [
+        {
+          "sid": "p1s1",
+          "html": "Social media can be a powerful communication tool for employees, helping them to collaborate, share ideas and solve problems."
+        },
+        {
+          "sid": "p1s2",
+          "html": "Research has shown that 82% of employees think social media can improve work relationships and 60% believe it can support decision-making processes."
+        },
+        {
+          "sid": "p1s3",
+          "html": "These beliefs contribute to a majority of workers connecting with colleagues on social media, even during work hours."
+        }
+      ]
+    },
+    {
+      "label": "P2",
+      "sentences": [
+        {
+          "sid": "p2s1",
+          "html": "Employers typically worry that social media is a productivity killer; more than half of U.S. employers reportedly block access to social media at work."
+        },
+        {
+          "sid": "p2s2",
+          "html": "In my research with 277 employees of a healthcare organization I found these concerns to be misguided."
+        },
+        {
+          "sid": "p2s3",
+          "html": "Social media doesn't reduce productivity nearly as much as it kills employee retention."
+        }
+      ]
+    },
+    {
+      "label": "P3",
+      "sentences": [
+        {
+          "sid": "p3s1",
+          "html": "In the first part of the study I surveyed the employees about why and how they used platforms like Facebook, Twitter, or LinkedIn."
+        },
+        {
+          "sid": "p3s2",
+          "html": "Respondents were then asked about their work behaviors, including whether they felt motivated in their jobs and showed initiative at work."
+        },
+        {
+          "sid": "p3s3",
+          "html": "I found employees who engage in online social interactions with co-workers through social media blogs tend to be more motivated and come up with innovative ideas."
+        },
+        {
+          "sid": "p3s4",
+          "html": "But when employees interact with individuals outside the organization, they are less motivated and show less initiative."
+        }
+      ]
+    },
+    {
+      "label": "P4",
+      "sentences": [
+        {
+          "sid": "p4s1",
+          "html": "In the second part of the study I found 76% of employees using social media for work took an interest in other organizations they found on social media."
+        },
+        {
+          "sid": "p4s2",
+          "html": "When I examined how respondents expressed openness to new careers and employers, I found that they engaged in some key activities including researching new organizations and making new work connections."
+        }
+      ]
+    },
+    {
+      "label": "P5",
+      "sentences": [
+        {
+          "sid": "p5s1",
+          "html": "These findings present a dilemma for managers: employees using social media at work are more engaged and more productive, but they are also more likely to leave your company."
+        },
+        {
+          "sid": "p5s2",
+          "html": "Managers should implement solutions that neutralize the retention risk caused by social media."
+        }
+      ]
+    },
+    {
+      "label": "P6",
+      "sentences": [
+        {
+          "sid": "p6s1",
+          "html": "They can create social media groups in which employees will be more likely to collaborate and less likely to share withdrawal intentions or discussions about external job opportunities."
+        },
+        {
+          "sid": "p6s2",
+          "html": "Managers can also use social media to directly reduce turnover (跳槽) intentions, by recognizing employees' accomplishments and giving visibility to employees' success stories."
+        }
+      ]
+    }
+  ],
+  "questions": [
+    {
+      "number": 46,
+      "prompt": "What does previous research about social media reveal?",
+      "options": [
+        "A) Most employees think positively of it.",
+        "B) It improves employees' work efficiency.",
+        "C) It enables employees to form connections.",
+        "D) Employees spend much of their work time on it."
+      ],
+      "promptZh": "先前有关社交媒体的研究说明了什么？",
+      "optionsZh": [
+        "大多数员工对它持积极看法。",
+        "它能提高员工的工作效率。",
+        "它让员工能够建立联系。",
+        "员工把大量工作时间用在上面。"
+      ],
+      "answerIndex": 0,
+      "evidenceSid": "p1s2",
+      "cat": "职场社交媒体与员工留任 · 信息归纳",
+      "pill": "信息归纳",
+      "hints": [
+        {
+          "title": "回到原文",
+          "body": "定位 previous research 后的两个百分比，判断它们是看法还是实际结果。"
+        }
+      ],
+      "explain": "研究中超过一半的员工认为社交媒体对工作有帮助。数据反映员工态度，没有直接测量效率。"
+    },
+    {
+      "number": 47,
+      "prompt": "What did the author's own research find about social media?",
+      "options": [
+        "A) It influences employees' work negatively.",
+        "B) It does much harm to employee loyalty.",
+        "C) It kills employees' motivation for work.",
+        "D) It affects employers' decision-making."
+      ],
+      "promptZh": "作者自己的研究对社交媒体有什么发现？",
+      "optionsZh": [
+        "它对员工的工作有负面影响。",
+        "它严重损害员工忠诚度。",
+        "它扼杀员工的工作动力。",
+        "它影响雇主的决策。"
+      ],
+      "answerIndex": 1,
+      "evidenceSid": "p2s3",
+      "cat": "职场社交媒体与员工留任 · 同义改写",
+      "pill": "同义改写",
+      "hints": [
+        {
+          "title": "回到原文",
+          "body": "关注第二段比较了哪两个影响，以及哪个更严重。"
+        }
+      ],
+      "explain": "原文把主要影响落在 employee retention，即留住员工的能力。这与员工忠诚度受损相符。"
+    },
+    {
+      "number": 48,
+      "prompt": "What did the author find in his study about the effect of online social interactions?",
+      "options": [
+        "A) It differs from employee to employee.",
+        "B) It tends to vary with the platform used.",
+        "C) It has much to do with whom employees interact with.",
+        "D) It is hard to measure when employees interact with outsiders."
+      ],
+      "promptZh": "作者发现在线社交互动的效果如何？",
+      "optionsZh": [
+        "因员工个人而异。",
+        "往往取决于所用平台。",
+        "与员工在跟谁互动有很大关系。",
+        "与外部人员互动时很难衡量。"
+      ],
+      "answerIndex": 2,
+      "evidenceSid": "p3s4",
+      "cat": "职场社交媒体与员工留任 · 比较",
+      "pill": "比较",
+      "hints": [
+        {
+          "title": "回到原文",
+          "body": "比较第三段中同事与公司外人员这两种情况。"
+        }
+      ],
+      "explain": "与同事互动的员工更有动力，和机构外的人交流则出现相反变化。实际比较的是互动对象。"
+    },
+    {
+      "number": 49,
+      "prompt": "What problem was found with employees using social media for work?",
+      "options": [
+        "A) They seldom expressed their inner thoughts.",
+        "B) Most of them explored new job opportunities.",
+        "C) They were reluctant to collaborate with others.",
+        "D) Many of them ended with lower productivity."
+      ],
+      "promptZh": "员工把社交媒体用于工作时，发现了什么问题？",
+      "optionsZh": [
+        "他们很少表达内心想法。",
+        "大多数人开始探索新的就业机会。",
+        "他们不愿与他人合作。",
+        "许多人的工作效率最终下降了。"
+      ],
+      "answerIndex": 1,
+      "evidenceSid": "p4s2",
+      "cat": "职场社交媒体与员工留任 · 细节理解",
+      "pill": "细节理解",
+      "hints": [
+        {
+          "title": "回到原文",
+          "body": "看第四段研究对象对其他机构感兴趣后做了什么。"
+        }
+      ],
+      "explain": "76% 对其他机构感兴趣，后文举出调查新机构和结识新人脉等求职相关行为。"
+    },
+    {
+      "number": 50,
+      "prompt": "What does the author suggest managers do to neutralize the retention risk?",
+      "options": [
+        "A) Give promotions to employees for their accomplishments.",
+        "B) Create opportunities for employees to share success stories.",
+        "C) Acknowledge employees' achievements through social media.",
+        "D) Encourage employees to increase their visibility on social media."
+      ],
+      "promptZh": "作者建议管理者怎样化解员工流失风险？",
+      "optionsZh": [
+        "因为员工的成就给他们升职。",
+        "创造让员工分享成功经验的机会。",
+        "通过社交媒体认可员工取得的成就。",
+        "鼓励员工提高自己在社交媒体上的可见度。"
+      ],
+      "answerIndex": 2,
+      "evidenceSid": "p6s2",
+      "cat": "职场社交媒体与员工留任 · 观点建议",
+      "pill": "观点建议",
+      "hints": [
+        {
+          "title": "回到原文",
+          "body": "区分管理者主动展示员工成就和员工自己做什么。"
+        }
+      ],
+      "explain": "recognizing employees' accomplishments 对应 acknowledge employees' achievements。管理者负责表彰，而非要求员工自行提高曝光。"
+    }
+  ],
+  "sentenceAnalysis": {
+    "p1s1": {
+      "translation": "社交媒体可以成为员工有力的沟通工具，帮助他们协作、分享想法和解决问题。",
+      "readingSteps": [
+        {
+          "en": "helping them to collaborate, share ideas and solve problems",
+          "zh": "帮助他们协作、分享想法和解决问题"
+        }
+      ],
+      "grammar": [
+        {
+          "label": "用法",
+          "focus": "helping them to collaborate, share ideas and solve problems",
+          "body": "helping 补充工具的作用，三个动词共用 to。"
+        }
+      ]
+    },
+    "p1s2": {
+      "translation": "研究显示，82% 的员工认为社交媒体可改善同事关系，60% 认为它有助于决策。",
+      "readingSteps": [
+        {
+          "en": "82% of employees think",
+          "zh": "82% 的员工认为"
+        },
+        {
+          "en": "60% believe it can support",
+          "zh": "60% 认为它能够支持"
+        }
+      ],
+      "grammar": [
+        {
+          "label": "用法",
+          "focus": "82% of employees think",
+          "body": "of employees 说明比例的总体。"
+        },
+        {
+          "label": "用法",
+          "focus": "60% believe it can support",
+          "body": "60% 后省略 of employees，it 指社交媒体。"
+        }
+      ]
+    },
+    "p1s3": {
+      "translation": "正因为有这些看法，多数员工会在社交媒体上联系同事，甚至在工作时间也是如此。",
+      "readingSteps": [
+        {
+          "en": "contribute to a majority of workers connecting",
+          "zh": "促成多数员工建立联系"
+        },
+        {
+          "en": "even during work hours",
+          "zh": "甚至在工作时间"
+        }
+      ],
+      "grammar": [
+        {
+          "label": "用法",
+          "focus": "contribute to a majority of workers connecting",
+          "body": "to 是介词，workers 是 connecting 这一动作的发出者。"
+        },
+        {
+          "label": "用法",
+          "focus": "even during work hours",
+          "body": "even 用来加强反常之处。"
+        }
+      ]
+    },
+    "p2s1": {
+      "translation": "雇主通常怕社交媒体损害生产效率。据报道，一半以上的美国雇主在上班时屏蔽社交媒体。",
+      "readingSteps": [
+        {
+          "en": "a productivity killer",
+          "zh": "破坏生产效率的东西"
+        },
+        {
+          "en": "reportedly block access to",
+          "zh": "据报道会阻止访问"
+        }
+      ],
+      "grammar": [
+        {
+          "label": "用法",
+          "focus": "a productivity killer",
+          "body": "killer 在这里是比喻。"
+        },
+        {
+          "label": "用法",
+          "focus": "reportedly block access to",
+          "body": "reportedly 标出信息来自报道，access to 表示访问权限。"
+        }
+      ]
+    },
+    "p2s2": {
+      "translation": "我对一家医疗机构 277 名员工的研究发现，这些担心弄错了重点。",
+      "readingSteps": [
+        {
+          "en": "I found these concerns to be misguided",
+          "zh": "我发现这些顾虑弄错了重点"
+        }
+      ],
+      "grammar": [
+        {
+          "label": "用法",
+          "focus": "I found these concerns to be misguided",
+          "body": "find＋宾语＋to be 形容词描述调查得出的判断。"
+        }
+      ]
+    },
+    "p2s3": {
+      "translation": "社交媒体对生产率的影响，远不及它对员工留任的损害。",
+      "readingSteps": [
+        {
+          "en": "doesn't reduce productivity nearly as much as",
+          "zh": "对生产效率的损害远不如……"
+        },
+        {
+          "en": "kills employee retention",
+          "zh": "严重损害员工留任"
+        }
+      ],
+      "grammar": [
+        {
+          "label": "用法",
+          "focus": "doesn't reduce productivity nearly as much as",
+          "body": "not nearly as much as 大幅拉开两者程度。"
+        },
+        {
+          "label": "用法",
+          "focus": "kills employee retention",
+          "body": "retention 是留住员工，kills 是夸张说法。"
+        }
+      ]
+    },
+    "p3s1": {
+      "translation": "研究第一部分，我调查员工为什么，以及如何使用 Facebook、Twitter 或 LinkedIn 等平台。",
+      "readingSteps": [
+        {
+          "en": "surveyed the employees about why and how",
+          "zh": "就使用原因和方式调查员工"
+        }
+      ],
+      "grammar": [
+        {
+          "label": "用法",
+          "focus": "surveyed the employees about why and how",
+          "body": "why 和 how 共用 they used platforms 作两个间接问句。"
+        }
+      ]
+    },
+    "p3s2": {
+      "translation": "随后我问受访者他们的工作表现，包括他们在工作中有没有动力、会不会主动做事。",
+      "readingSteps": [
+        {
+          "en": "Respondents were then asked about",
+          "zh": "随后向受访者询问"
+        },
+        {
+          "en": "showed initiative at work",
+          "zh": "在工作中表现出主动性"
+        }
+      ],
+      "grammar": [
+        {
+          "label": "用法",
+          "focus": "Respondents were then asked about",
+          "body": "受访者接受提问，用被动语态。"
+        },
+        {
+          "label": "用法",
+          "focus": "showed initiative at work",
+          "body": "initiative 指自主行动的意愿和表现。"
+        }
+      ]
+    },
+    "p3s3": {
+      "translation": "我发现，通过社交媒体博客与同事在线交流的员工往往更有动力，也会想出创新点子。",
+      "readingSteps": [
+        {
+          "en": "employees who engage in online social interactions",
+          "zh": "参与网络社交互动的员工"
+        },
+        {
+          "en": "tend to be more motivated and come up with",
+          "zh": "往往更有动力，并想出……"
+        }
+      ],
+      "grammar": [
+        {
+          "label": "用法",
+          "focus": "employees who engage in online social interactions",
+          "body": "who 修饰 employees，engage in 指参与。"
+        },
+        {
+          "label": "用法",
+          "focus": "tend to be more motivated and come up with",
+          "body": "两个动词共用 tend to，come up with 指想出一个点子。"
+        }
+      ]
+    },
+    "p3s4": {
+      "translation": "但当员工和机构以外的人互动时，他们动力更低，也更不主动。",
+      "readingSteps": [
+        {
+          "en": "when employees interact with individuals outside the organization",
+          "zh": "当员工与机构外的人交流时"
+        }
+      ],
+      "grammar": [
+        {
+          "label": "用法",
+          "focus": "when employees interact with individuals outside the organization",
+          "body": "when 指情形，outside the organization 修饰 individuals。"
+        }
+      ]
+    },
+    "p4s1": {
+      "translation": "研究第二部分我发现，工作时使用社交媒体的员工中，76% 对在平台上找到的其他机构产生了兴趣。",
+      "readingSteps": [
+        {
+          "en": "employees using social media for work",
+          "zh": "为工作使用社交媒体的员工"
+        },
+        {
+          "en": "took an interest in other organizations they found",
+          "zh": "对他们发现的其他机构产生兴趣"
+        }
+      ],
+      "grammar": [
+        {
+          "label": "用法",
+          "focus": "employees using social media for work",
+          "body": "using 短语限定统计人群。"
+        },
+        {
+          "label": "用法",
+          "focus": "took an interest in other organizations they found",
+          "body": "took an interest in 是对……感兴趣，they found 前省了作宾语的关系词。"
+        }
+      ]
+    },
+    "p4s2": {
+      "translation": "研究受访者如何表现出对新职业和新雇主的开放态度时，我发现他们会做一些事，包括调查新机构和拓展新的职业人脉。",
+      "readingSteps": [
+        {
+          "en": "expressed openness to",
+          "zh": "表现出乐于考虑……"
+        },
+        {
+          "en": "engaged in some key activities including",
+          "zh": "做了一些重点活动，例如……"
+        }
+      ],
+      "grammar": [
+        {
+          "label": "用法",
+          "focus": "expressed openness to",
+          "body": "openness to 是愿意接受或考虑新事物。"
+        },
+        {
+          "label": "用法",
+          "focus": "engaged in some key activities including",
+          "body": "including 引出 researching 和 making 两个例子。"
+        }
+      ]
+    },
+    "p5s1": {
+      "translation": "这些发现让管理者左右为难。工作时用社交媒体的员工更投入、效率更高，却也更可能离开公司。",
+      "readingSteps": [
+        {
+          "en": "present a dilemma for managers",
+          "zh": "给管理者带来两难"
+        },
+        {
+          "en": "but they are also more likely to leave",
+          "zh": "但他们也更有可能离职"
+        }
+      ],
+      "grammar": [
+        {
+          "label": "用法",
+          "focus": "present a dilemma for managers",
+          "body": "dilemma 指很难兼顾的两个结果。"
+        },
+        {
+          "label": "用法",
+          "focus": "but they are also more likely to leave",
+          "body": "but 把结论转向留任风险。"
+        }
+      ]
+    },
+    "p5s2": {
+      "translation": "管理者应该采取措施，化解社交媒体带来的员工流失风险。",
+      "readingSteps": [
+        {
+          "en": "implement solutions that neutralize the retention risk",
+          "zh": "落实可以化解留任风险的措施"
+        },
+        {
+          "en": "caused by social media",
+          "zh": "由社交媒体造成的"
+        }
+      ],
+      "grammar": [
+        {
+          "label": "用法",
+          "focus": "implement solutions that neutralize the retention risk",
+          "body": "that 修饰 solutions。"
+        },
+        {
+          "label": "用法",
+          "focus": "caused by social media",
+          "body": "过去分词修饰 risk。"
+        }
+      ]
+    },
+    "p6s1": {
+      "translation": "他们可以建一些社交媒体群组，让员工更容易合作，更少分享离职意向或谈论外部就业机会。",
+      "readingSteps": [
+        {
+          "en": "in which employees will be more likely to collaborate",
+          "zh": "员工在其中更可能合作"
+        },
+        {
+          "en": "less likely to share withdrawal intentions",
+          "zh": "较少分享离职意向"
+        }
+      ],
+      "grammar": [
+        {
+          "label": "用法",
+          "focus": "in which employees will be more likely to collaborate",
+          "body": "in which 指 in those groups。"
+        },
+        {
+          "label": "用法",
+          "focus": "less likely to share withdrawal intentions",
+          "body": "withdrawal 在这里指离开单位。"
+        }
+      ]
+    },
+    "p6s2": {
+      "translation": "管理者也可以用社交媒体认可员工的成绩，让更多人了解员工的成功经验，以直接降低离职意愿。",
+      "readingSteps": [
+        {
+          "en": "reduce turnover (跳槽) intentions",
+          "zh": "减少离职意愿"
+        },
+        {
+          "en": "by recognizing employees' accomplishments",
+          "zh": "通过认可员工的成就"
+        }
+      ],
+      "grammar": [
+        {
+          "label": "用法",
+          "focus": "reduce turnover (跳槽) intentions",
+          "body": "turnover 指员工流动，intentions 是人已有的打算。"
+        },
+        {
+          "label": "用法",
+          "focus": "by recognizing employees' accomplishments",
+          "body": "by＋动名词表达实现方式。"
+        }
+      ]
+    }
+  },
+  "queued": true,
+  "answers": {},
+  "notes": [],
+  "addedAt": "2026-12-07T23:53:18.285902+08:00"
+}

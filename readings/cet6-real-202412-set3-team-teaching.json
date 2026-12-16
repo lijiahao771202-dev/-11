@@ -1,0 +1,796 @@
+{
+  "id": "cet6-real-202412-set3-team-teaching",
+  "title": "2024年12月六级真题 · 团队教学如何运作",
+  "level": "六级 · 仔细阅读",
+  "subtitle": "第3套 · Section C · Passage Two · 第51–55题",
+  "exam": {
+    "type": "CET-6",
+    "year": 2024,
+    "month": 12,
+    "set": 3,
+    "passage": 2
+  },
+  "source": {
+    "kind": "past-paper",
+    "path": "六级真题/2024年12月英语六级真题及答案解析（三套全）/2024年12月第3套英语六级真题.pdf",
+    "answerPath": "六级真题/2024年12月英语六级真题及答案解析（三套全）/2024年12月第3套英语六级真题解析.pdf",
+    "page": "原卷 PDF 第 5–6 页",
+    "materialLabel": "2024年12月六级第3套 · 本地真题原卷",
+    "setNumberNote": "原卷 PDF 第 5–6 页。答案依据同套配套解析。"
+  },
+  "paragraphs": [
+    {
+      "label": "P1",
+      "sentences": [
+        {
+          "sid": "p1s1",
+          "html": "One hundred thirty-five students, four teachers, one giant classroom: This is what 9th grade looks like at Westwood High School, in Mesa, Arizona's largest school system."
+        },
+        {
+          "sid": "p1s2",
+          "html": "There, an innovative teaching model has taken hold, and is spreading to other schools in the district and beyond."
+        }
+      ]
+    },
+    {
+      "label": "P2",
+      "sentences": [
+        {
+          "sid": "p2s1",
+          "html": "Five years ago, faced with high teacher turnover and declining student enrollment, Westwood's leaders decided to try something different."
+        },
+        {
+          "sid": "p2s2",
+          "html": "Working with professors at Arizona State University's teachers college, they piloted a classroom model known as team teaching, which allows teachers to dissolve the walls that separate their classes across physical or grade divides."
+        }
+      ]
+    },
+    {
+      "label": "P3",
+      "sentences": [
+        {
+          "sid": "p3s1",
+          "html": "The teachers share large groups of students—sometimes 100 or more—and rotate between group instruction, one-on-one interventions, small study groups, or whatever the teachers as a team agree is a priority that day."
+        },
+        {
+          "sid": "p3s2",
+          "html": "What looks at times like chaos is in fact a carefully orchestrated plan: Each morning, the Westwood teams meet to hammer out a personalized program for every student the team will focus on that day."
+        }
+      ]
+    },
+    {
+      "label": "P4",
+      "sentences": [
+        {
+          "sid": "p4s1",
+          "html": "By giving teachers more opportunity to collaborate, Mesa's administrators hoped to fill staffing gaps and boost teacher morale and retention."
+        },
+        {
+          "sid": "p4s2",
+          "html": "Initial research suggests the gamble could pay off."
+        }
+      ]
+    },
+    {
+      "label": "P5",
+      "sentences": [
+        {
+          "sid": "p5s1",
+          "html": "\"Teachers are doing fantastic things, but it's very rare a teacher walks into another room to see what's happening,” said Andi Fourlis, superintendent of Mesa Public Schools, \"Our profession is so slow to advance because we are working in isolation.”"
+        }
+      ]
+    },
+    {
+      "label": "P6",
+      "sentences": [
+        {
+          "sid": "p6s1",
+          "html": "Of course, overhauling teaching approaches can't fix all the frustrations teachers have, such as low pay, but early results from Mesa show team teaching may be helping to reverse low morale."
+        },
+        {
+          "sid": "p6s2",
+          "html": "In a survey of hundreds of the district's teachers, researchers found those who worked on teams reported greater job satisfaction, more frequent collaborations with colleagues, and more positive interactions with students."
+        }
+      ]
+    },
+    {
+      "label": "P7",
+      "sentences": [
+        {
+          "sid": "p7s1",
+          "html": "Another benefit of teams, teachers say, is that they can help each other improve their instruction."
+        },
+        {
+          "sid": "p7s2",
+          "html": "During one planning session, English teacher Jeff Hall shared a performance appraisal with a science teacher: Her recent lecture on something she called “the central dogma of biology” had bewildered him and their other teammates."
+        }
+      ]
+    },
+    {
+      "label": "P8",
+      "sentences": [
+        {
+          "sid": "p8s1",
+          "html": "“If the science is too confusing for me, can you imagine the frustration you feel as kids?” Hall said."
+        },
+        {
+          "sid": "p8s2",
+          "html": "But the science teacher, he said, wouldn't have known about the confusion on her own."
+        }
+      ]
+    },
+    {
+      "label": "P9",
+      "sentences": [
+        {
+          "sid": "p9s1",
+          "html": "The model is not for everyone."
+        },
+        {
+          "sid": "p9s2",
+          "html": "Some teachers approached about volunteering for a team have said they prefer to work alone."
+        },
+        {
+          "sid": "p9s3",
+          "html": "Team teaching can also be a scheduling nightmare, especially at schools like Westwood where only some staff work in teams."
+        },
+        {
+          "sid": "p9s4",
+          "html": "There are also thorny questions like how to evaluate four teachers on the performance of 135 students."
+        },
+        {
+          "sid": "p9s5",
+          "html": "But for the time being, it seems to be working."
+        }
+      ]
+    }
+  ],
+  "questions": [
+    {
+      "number": 51,
+      "prompt": "What do we learn about team teaching from the passage?",
+      "options": [
+        "A) It is generally conducted in classrooms without walls.",
+        "B) It allows students to choose teachers they favor most.",
+        "C) It prioritizes peer work over classroom instruction.",
+        "D) It is closely coordinated despite seeming confusion."
+      ],
+      "promptZh": "文章告诉我们团队教学有什么特点？",
+      "optionsZh": [
+        "通常在没有墙的教室里进行。",
+        "允许学生挑最喜欢的老师。",
+        "把同伴合作放在课堂授课之上。",
+        "尽管看似混乱，实际经过紧密协调。"
+      ],
+      "answerIndex": 3,
+      "evidenceSid": "p3s2",
+      "cat": "团队教学如何运作 · 特点归纳",
+      "pill": "特点归纳",
+      "hints": [
+        {
+          "title": "回到原文",
+          "body": "看第三段用 what 引出的表面现象和实际安排。"
+        }
+      ],
+      "explain": "看似混乱，实为精心协调的方案。文中的墙指分隔班级的障碍，不能理解成一定在无墙教室教学。"
+    },
+    {
+      "number": 52,
+      "prompt": "What does initial research suggest regarding Westwood's innovative teaching model?",
+      "options": [
+        "A) It could help raise teachers' pay.",
+        "B) It could turn out to be a success.",
+        "C) It could cut down overall costs.",
+        "D) It could end up like a gamble."
+      ],
+      "promptZh": "初步研究对韦斯特伍德的创新教学模式作出了什么判断？",
+      "optionsZh": [
+        "它可能有助于提高教师工资。",
+        "结果可能是成功的。",
+        "它可能削减总体成本。",
+        "它最终可能变成一场赌博。"
+      ],
+      "answerIndex": 1,
+      "evidenceSid": "p4s2",
+      "cat": "团队教学如何运作 · 短语理解",
+      "pill": "短语理解",
+      "hints": [
+        {
+          "title": "回到原文",
+          "body": "定位 initial research，重点理解 pay off。"
+        }
+      ],
+      "explain": "pay off 在这里表示冒险取得回报，说明可能成功。gamble 指尝试本身已经有风险。"
+    },
+    {
+      "number": 53,
+      "prompt": "What did superintendent Andi Fourlis say about the teaching profession?",
+      "options": [
+        "A) Morale cannot be boosted until teaching models are overhauled.",
+        "B) Teachers are simply too busy to visit classes of their colleagues.",
+        "C) Progress is slow due to lack of collaboration among teachers.",
+        "D) Teachers often do fantastic things without being noticed."
+      ],
+      "promptZh": "主管安迪·福利斯怎样评价教师这个行业？",
+      "optionsZh": [
+        "不改革模式就不能提高士气。",
+        "教师只是太忙而无法观摩同事的课堂。",
+        "教师缺乏合作，导致行业进步慢。",
+        "教师做的好事通常不为人知。"
+      ],
+      "answerIndex": 2,
+      "evidenceSid": "p5s1",
+      "cat": "团队教学如何运作 · 因果理解",
+      "pill": "因果理解",
+      "hints": [
+        {
+          "title": "回到原文",
+          "body": "看她的原话里 because 前后的因果。"
+        }
+      ],
+      "explain": "她明确说行业进展缓慢是因为教师孤立地工作。同事不常观摩是这种孤立的表现。"
+    },
+    {
+      "number": 54,
+      "prompt": "What does the author want to show by citing English teacher Jeff Hall's experience?",
+      "options": [
+        "A) English teachers and science teachers are complementary in performing their tasks.",
+        "B) A teacher of arts and letters is completely puzzled by what a science teacher teaches.",
+        "C) The new teaching model helps inform the teacher how their instruction is received.",
+        "D) Science teachers will hardly know the confusion they create without a performance appraisal."
+      ],
+      "promptZh": "作者引用英语老师杰夫·霍尔的经历，想说明什么？",
+      "optionsZh": [
+        "英语老师和科学老师在工作上互补。",
+        "人文学科教师完全不懂科学老师讲的东西。",
+        "新模式帮助教师知道自己的授课如何被听众理解。",
+        "没有表现评估，科学老师几乎不会发现自己造成的困惑。"
+      ],
+      "answerIndex": 2,
+      "evidenceSid": "p8s2",
+      "cat": "团队教学如何运作 · 例证意图",
+      "pill": "例证意图",
+      "hints": [
+        {
+          "title": "回到原文",
+          "body": "看完事例前总述的团队好处，并注意事例最后的 on her own。"
+        }
+      ],
+      "explain": "组队让同事提供反馈，使教师意识到别人没有听懂，进而改善授课。仅指出某一学科教师需要评估会把例子缩得过窄。"
+    },
+    {
+      "number": 55,
+      "prompt": "What does the author think is one of the difficult problems in implementing the new teaching model?",
+      "options": [
+        "A) What to do with teachers working alone.",
+        "B) What to include in teaching schedules.",
+        "C) How to recruit volunteers for a team.",
+        "D) How to assess each teacher's performance."
+      ],
+      "promptZh": "作者认为实施新模式有哪一项棘手问题？",
+      "optionsZh": [
+        "怎么处理独自工作的老师。",
+        "课表应该包括什么。",
+        "如何为团队招募志愿者。",
+        "怎样考核每一名教师的表现。"
+      ],
+      "answerIndex": 3,
+      "evidenceSid": "p9s4",
+      "cat": "团队教学如何运作 · 细节理解",
+      "pill": "细节理解",
+      "hints": [
+        {
+          "title": "回到原文",
+          "body": "查找 thorny questions 后用 like 举的例子。"
+        }
+      ],
+      "explain": "题目对应「怎样根据 135 名学生的表现评估 4 名教师」。有教师不想组队，文章没有把怎么招募他们定义为这个难题。"
+    }
+  ],
+  "sentenceAnalysis": {
+    "p1s1": {
+      "translation": "135 个学生、4 名教师、1 间超大的教室。这就是亚利桑那州最大公立学区梅萨的韦斯特伍德高中九年级的样子。",
+      "readingSteps": [
+        {
+          "en": "This is what 9th grade looks like",
+          "zh": "九年级看上去就是这样"
+        }
+      ],
+      "grammar": [
+        {
+          "label": "用法",
+          "focus": "This is what 9th grade looks like",
+          "body": "what 从句作表语，look like 在这里是呈现什么样子。"
+        }
+      ]
+    },
+    "p1s2": {
+      "translation": "在那里，一种新教学模式已经扎下根，正在推广到学区内外的其他学校。",
+      "readingSteps": [
+        {
+          "en": "has taken hold",
+          "zh": "已经扎根、开始流行"
+        },
+        {
+          "en": "in the district and beyond",
+          "zh": "在这个学区以及更广的地方"
+        }
+      ],
+      "grammar": [
+        {
+          "label": "用法",
+          "focus": "has taken hold",
+          "body": "take hold 原指抓住，在这里指模式开始普及。"
+        },
+        {
+          "label": "用法",
+          "focus": "in the district and beyond",
+          "body": "beyond 的参照范围是 the district。"
+        }
+      ]
+    },
+    "p2s1": {
+      "translation": "五年前，面对教师流动率高和学生入学人数下滑，韦斯特伍德高中的领导决定尝试不同做法。",
+      "readingSteps": [
+        {
+          "en": "faced with high teacher turnover",
+          "zh": "面对教师流失率高"
+        },
+        {
+          "en": "declining student enrollment",
+          "zh": "减少的入学人数"
+        }
+      ],
+      "grammar": [
+        {
+          "label": "用法",
+          "focus": "faced with high teacher turnover",
+          "body": "faced with 作状语说明领导面临的情况，turnover 指离职更替。"
+        },
+        {
+          "label": "用法",
+          "focus": "declining student enrollment",
+          "body": "declining 修饰 enrollment。"
+        }
+      ]
+    },
+    "p2s2": {
+      "translation": "他们与亚利桑那州立大学教师学院教授合作，试行一种叫团队教学的课堂模式，让教师打破由课堂空间或年级划分造成的隔阂。",
+      "readingSteps": [
+        {
+          "en": "they piloted a classroom model",
+          "zh": "他们试行一种课堂模式"
+        },
+        {
+          "en": "known as team teaching",
+          "zh": "叫作团队教学的"
+        },
+        {
+          "en": "dissolve the walls that separate their classes",
+          "zh": "打破不同班级之间的隔阂"
+        }
+      ],
+      "grammar": [
+        {
+          "label": "用法",
+          "focus": "they piloted a classroom model",
+          "body": "pilot 作动词，在正式采用前小规模测试。"
+        },
+        {
+          "label": "用法",
+          "focus": "known as team teaching",
+          "body": "过去分词修饰模式。"
+        },
+        {
+          "label": "用法",
+          "focus": "dissolve the walls that separate their classes",
+          "body": "dissolve 本指使溶解，用墙比喻班级之间的界线。"
+        }
+      ]
+    },
+    "p3s1": {
+      "translation": "教师共同负责人数很多的学生，有时达到 100 人以上。他们轮流进行集体教学、一对一辅导、小组学习，或做团队认定当天最重要的其他事情。",
+      "readingSteps": [
+        {
+          "en": "share large groups of students",
+          "zh": "共同负责大批学生"
+        },
+        {
+          "en": "rotate between group instruction",
+          "zh": "在集体授课等活动间轮换"
+        },
+        {
+          "en": "whatever the teachers as a team agree is a priority",
+          "zh": "教师团队认定为优先事项的任何活动"
+        }
+      ],
+      "grammar": [
+        {
+          "label": "用法",
+          "focus": "share large groups of students",
+          "body": "share 在这里是共同带学生。"
+        },
+        {
+          "label": "用法",
+          "focus": "rotate between group instruction",
+          "body": "rotate 指有次序地轮换，between 引出轮换事项。"
+        },
+        {
+          "label": "用法",
+          "focus": "whatever the teachers as a team agree is a priority",
+          "body": "whatever 收纳未列完的选项，从句主干是该活动 is a priority。"
+        }
+      ]
+    },
+    "p3s2": {
+      "translation": "有时看上去乱糟糟的，其实是精心协调过的安排。韦斯特伍德各团队每天早上开会，为当天重点照顾的每个学生一起拟定个性化方案。",
+      "readingSteps": [
+        {
+          "en": "What looks at times like chaos",
+          "zh": "有时看起来很混乱的情况"
+        },
+        {
+          "en": "a carefully orchestrated plan",
+          "zh": "精心协调的计划"
+        },
+        {
+          "en": "hammer out a personalized program",
+          "zh": "反复讨论敲定个性化方案"
+        }
+      ],
+      "grammar": [
+        {
+          "label": "用法",
+          "focus": "What looks at times like chaos",
+          "body": "what 从句整体作主语。"
+        },
+        {
+          "label": "用法",
+          "focus": "a carefully orchestrated plan",
+          "body": "orchestrate 源自管弦乐编排，这里指把多方活动组织好。"
+        },
+        {
+          "label": "用法",
+          "focus": "hammer out a personalized program",
+          "body": "hammer out 强调通过讨论解决细节。"
+        }
+      ]
+    },
+    "p4s1": {
+      "translation": "梅萨的校方给老师更多合作机会，希望借此填补人员缺口、提振士气并提高留任率。",
+      "readingSteps": [
+        {
+          "en": "By giving teachers more opportunity to collaborate",
+          "zh": "通过给教师更多合作机会"
+        },
+        {
+          "en": "fill staffing gaps and boost teacher morale and retention",
+          "zh": "填补师资缺口并提高士气、改善留任"
+        }
+      ],
+      "grammar": [
+        {
+          "label": "用法",
+          "focus": "By giving teachers more opportunity to collaborate",
+          "body": "by＋动名词说明校方采取的方式。"
+        },
+        {
+          "label": "用法",
+          "focus": "fill staffing gaps and boost teacher morale and retention",
+          "body": "fill 和 boost 并列，morale 是士气，retention 是留住教师。"
+        }
+      ]
+    },
+    "p4s2": {
+      "translation": "初步研究表明，这次冒险尝试可能取得成效。",
+      "readingSteps": [
+        {
+          "en": "the gamble could pay off",
+          "zh": "这个冒险尝试可能会有回报"
+        }
+      ],
+      "grammar": [
+        {
+          "label": "用法",
+          "focus": "the gamble could pay off",
+          "body": "gamble 在这里指带风险的决策，pay off 指获得预期好结果。"
+        }
+      ]
+    },
+    "p5s1": {
+      "translation": "梅萨公立学校的主管安迪·福利斯说，教师做了很多很棒的事，却几乎不会走进另一个教室看看在发生什么。她认为，教师各自孤立工作，导致整个行业进步太慢。",
+      "readingSteps": [
+        {
+          "en": "it's very rare a teacher walks into another room",
+          "zh": "教师很少走进另一个教室看看"
+        },
+        {
+          "en": "Our profession is so slow to advance",
+          "zh": "我们的行业进步得太慢"
+        },
+        {
+          "en": "because we are working in isolation",
+          "zh": "因为我们都在孤立地工作"
+        }
+      ],
+      "grammar": [
+        {
+          "label": "用法",
+          "focus": "it's very rare a teacher walks into another room",
+          "body": "it 是形式主语，rare 后可补出 that。"
+        },
+        {
+          "label": "用法",
+          "focus": "Our profession is so slow to advance",
+          "body": "profession 指教师行业，advance 表进步。"
+        },
+        {
+          "label": "用法",
+          "focus": "because we are working in isolation",
+          "body": "because 引出原因，in isolation 是彼此隔绝。"
+        }
+      ]
+    },
+    "p6s1": {
+      "translation": "当然，全面改变教学方法无法解决教师遇到的所有苦恼，比如工资低。但梅萨的早期结果表明，团队教学或许能扭转士气低落的局面。",
+      "readingSteps": [
+        {
+          "en": "overhauling teaching approaches",
+          "zh": "彻底调整教学方式"
+        },
+        {
+          "en": "may be helping to reverse low morale",
+          "zh": "或许正在帮助逆转士气低落"
+        }
+      ],
+      "grammar": [
+        {
+          "label": "用法",
+          "focus": "overhauling teaching approaches",
+          "body": "动名词短语是主语，overhaul 强调较大幅度改革。"
+        },
+        {
+          "label": "用法",
+          "focus": "may be helping to reverse low morale",
+          "body": "may be helping 表对当前作用的谨慎判断，reverse 指扭转。"
+        }
+      ]
+    },
+    "p6s2": {
+      "translation": "研究人员调查了该学区数百名教师，发现团队中的教师报告说，他们工作满意度更高、和同事合作更频繁、和学生的互动更积极。",
+      "readingSteps": [
+        {
+          "en": "those who worked on teams",
+          "zh": "在团队里工作的那些人"
+        },
+        {
+          "en": "reported greater job satisfaction",
+          "zh": "表示工作满意度更高"
+        }
+      ],
+      "grammar": [
+        {
+          "label": "用法",
+          "focus": "those who worked on teams",
+          "body": "those 指教师，who 从句限定他们。"
+        },
+        {
+          "label": "用法",
+          "focus": "reported greater job satisfaction",
+          "body": "reported 后列出老师报告的三方面结果。"
+        }
+      ]
+    },
+    "p7s1": {
+      "translation": "老师们表示，组队的另一个好处是可以互相帮助，改善授课。",
+      "readingSteps": [
+        {
+          "en": "Another benefit of teams, teachers say, is that",
+          "zh": "教师说组队的另一项好处是……"
+        }
+      ],
+      "grammar": [
+        {
+          "label": "用法",
+          "focus": "Another benefit of teams, teachers say, is that",
+          "body": "teachers say 是插入语，is 后 that 从句说明好处。"
+        }
+      ]
+    },
+    "p7s2": {
+      "translation": "一次备课讨论中，英语老师杰夫·霍尔给一位科学老师反馈：她最近有堂课讲到她所谓的「生物学中心法则」，把他和其他队友都听糊涂了。",
+      "readingSteps": [
+        {
+          "en": "shared a performance appraisal with",
+          "zh": "向……分享了表现评价"
+        },
+        {
+          "en": "something she called",
+          "zh": "她把它称作……的某个内容"
+        },
+        {
+          "en": "had bewildered him and their other teammates",
+          "zh": "此前让他和其他队友摸不着头脑"
+        }
+      ],
+      "grammar": [
+        {
+          "label": "用法",
+          "focus": "shared a performance appraisal with",
+          "body": "appraisal 指对教学表现的评价。"
+        },
+        {
+          "label": "用法",
+          "focus": "something she called",
+          "body": "she called 修饰 something，省略作宾语的关系代词。"
+        },
+        {
+          "label": "用法",
+          "focus": "had bewildered him and their other teammates",
+          "body": "had bewildered 将听课困惑放到备课反馈之前。"
+        }
+      ]
+    },
+    "p8s1": {
+      "translation": "霍尔说：「如果这些科学知识连我都听不懂，你能想象你们还是孩子时会多么沮丧吗？」",
+      "readingSteps": [
+        {
+          "en": "If the science is too confusing for me",
+          "zh": "如果这门科学对我来说都太难懂"
+        },
+        {
+          "en": "can you imagine the frustration you feel as kids",
+          "zh": "能想象孩子们会有多沮丧吗"
+        }
+      ],
+      "grammar": [
+        {
+          "label": "用法",
+          "focus": "If the science is too confusing for me",
+          "body": "for me 标出感到困惑的人。"
+        },
+        {
+          "label": "用法",
+          "focus": "can you imagine the frustration you feel as kids",
+          "body": "you feel 修饰 frustration，as kids 说明在孩子的位置上。"
+        }
+      ]
+    },
+    "p8s2": {
+      "translation": "但霍尔说，这位科学老师单靠自己本不会知道大家听得困惑。",
+      "readingSteps": [
+        {
+          "en": "wouldn't have known about the confusion on her own",
+          "zh": "单靠自己本不会知道这种困惑"
+        }
+      ],
+      "grammar": [
+        {
+          "label": "用法",
+          "focus": "wouldn't have known about the confusion on her own",
+          "body": "wouldn't have known 带有反事实含义，暗指若无反馈。on her own 指自己独立得知。"
+        }
+      ]
+    },
+    "p9s1": {
+      "translation": "这种模式并非适合所有人。",
+      "readingSteps": [
+        {
+          "en": "is not for everyone",
+          "zh": "不适合所有人"
+        }
+      ],
+      "grammar": [
+        {
+          "label": "用法",
+          "focus": "is not for everyone",
+          "body": "for 在这里表示适用对象。"
+        }
+      ]
+    },
+    "p9s2": {
+      "translation": "有些教师被问愿不愿自愿加入团队时表示，他们更喜欢独自工作。",
+      "readingSteps": [
+        {
+          "en": "Some teachers approached about volunteering",
+          "zh": "一些被询问是否愿意自愿参加的老师"
+        },
+        {
+          "en": "they prefer to work alone",
+          "zh": "他们更喜欢独自工作"
+        }
+      ],
+      "grammar": [
+        {
+          "label": "用法",
+          "focus": "Some teachers approached about volunteering",
+          "body": "approached 是过去分词，指主动询问他们。"
+        },
+        {
+          "label": "用法",
+          "focus": "they prefer to work alone",
+          "body": "这是 said 后省了 that 的宾语从句。"
+        }
+      ]
+    },
+    "p9s3": {
+      "translation": "团队教学也可能让排课变得极其麻烦，尤其是像韦斯特伍德这样只有部分教职人员组队的学校。",
+      "readingSteps": [
+        {
+          "en": "a scheduling nightmare",
+          "zh": "排课上的大难题"
+        },
+        {
+          "en": "where only some staff work in teams",
+          "zh": "仅部分老师组成团队的学校"
+        }
+      ],
+      "grammar": [
+        {
+          "label": "用法",
+          "focus": "a scheduling nightmare",
+          "body": "nightmare 比喻让人头疼的事。"
+        },
+        {
+          "label": "用法",
+          "focus": "where only some staff work in teams",
+          "body": "where 修饰 schools。"
+        }
+      ]
+    },
+    "p9s4": {
+      "translation": "还存在棘手的问题，比如怎样用 135 个学生的表现考核 4 名教师。",
+      "readingSteps": [
+        {
+          "en": "thorny questions",
+          "zh": "棘手的问题"
+        },
+        {
+          "en": "evaluate four teachers on the performance of 135 students",
+          "zh": "根据 135 名学生的表现评价 4 位老师"
+        }
+      ],
+      "grammar": [
+        {
+          "label": "用法",
+          "focus": "thorny questions",
+          "body": "thorny 本义是多刺，形容事情难处理。"
+        },
+        {
+          "label": "用法",
+          "focus": "evaluate four teachers on the performance of 135 students",
+          "body": "on 引出评价的依据。"
+        }
+      ]
+    },
+    "p9s5": {
+      "translation": "但眼下看来，这一模式确实发挥着作用。",
+      "readingSteps": [
+        {
+          "en": "for the time being",
+          "zh": "暂时、眼下"
+        },
+        {
+          "en": "it seems to be working",
+          "zh": "它似乎正在发挥作用"
+        }
+      ],
+      "grammar": [
+        {
+          "label": "用法",
+          "focus": "for the time being",
+          "body": "固定搭配，仅说现阶段。"
+        },
+        {
+          "label": "用法",
+          "focus": "it seems to be working",
+          "body": "it 指模式，working 表方案奏效。"
+        }
+      ]
+    }
+  },
+  "queued": true,
+  "answers": {},
+  "notes": [],
+  "addedAt": "2026-12-07T23:53:18.287166+08:00"
+}

@@ -1,0 +1,116 @@
+{
+  "id": "cet4-202412-set1-backtranslation-01",
+  "title": "四级真题回译 · 工作与生活",
+  "level": "CET-4",
+  "exam": {
+    "type": "CET-4",
+    "year": 2024,
+    "month": 12,
+    "set": 1
+  },
+  "source": {
+    "kind": "past-paper",
+    "materialLabel": "2024年12月四级真题第1套 · 阅读原文选句（套号依本地原卷标注）",
+    "path": "四级真题/2024年12月CET4（三套全）/2024年12月第1套英语四级真题.pdf",
+    "page": "Section C · Passage Two 第9段（印刷页8，PDF第8页）；Section B · H段和L段（印刷页5、6，PDF第5、6页）"
+  },
+  "questions": [
+    {
+      "id": "q1",
+      "english": "It is also satisfying to see the effects of what you have done.",
+      "chinese": "看到自己所做之事产生的成效，也会让人感到满足。",
+      "vocabulary": [
+        {
+          "term": "satisfying",
+          "meaning": "令人满意的；让人有满足感的"
+        },
+        {
+          "term": "effects",
+          "meaning": "产生的效果、成效；这里不是原因"
+        },
+        {
+          "term": "what you have done",
+          "meaning": "你所做的事情"
+        }
+      ],
+      "hints": [
+        "先找出让人感到满足的具体事情；句首的代词不必译成「它」。",
+        "「你所做的事情」作为一个整体，说明看到的是哪些事情产生的效果；注意保留「也」。"
+      ],
+      "explanation": "这是工程师谈职业成就感时说的话。主干是 It is also satisfying to see ...：It 是形式主语，真正的主语是后面的 to see ...，即「看到……这件事」；satisfying 是「令人感到满足的」，不是「某个人感到满足」。the effects of what you have done 顺着读是「这些成效 → 来自你已经做过的事情」，自然翻成「自己所做之事产生的成效」。what you have done 整体作 of 的宾语，what 表示「……的事情」，不是疑问句「你做了什么？」；have done 用现在完成时，强调已经做过并留下成效。also 表示「也」，承接原文前一句提到的职业好处。英文来自真题；本译文、提示和解析为 AI 教学补充。",
+      "source": {
+        "materialLabel": "2024年12月四级第1套 · Section C · Passage Two 第9段末句",
+        "path": "四级真题/2024年12月CET4（三套全）/2024年12月第1套英语四级真题.pdf",
+        "page": "原卷印刷页8，PDF第8页；文章末段机械工程师的引语"
+      }
+    },
+    {
+      "id": "q2",
+      "english": "For millions of people, work is about being able to put food on the table.",
+      "chinese": "对数百万人来说，工作就是为了能够养家糊口。",
+      "vocabulary": [
+        {
+          "term": "millions of",
+          "meaning": "数百万的；表示很多，million 后要加 s"
+        },
+        {
+          "term": "be about",
+          "meaning": "这里指核心在于、意义在于；不是「即将」"
+        },
+        {
+          "term": "put food on the table",
+          "meaning": "养家糊口；挣得维持自己或家人生活所需的钱"
+        }
+      ],
+      "hints": [
+        "先说这句话针对哪些人，再理解工作对他们的意义。",
+        "最后的表达是生活中的比喻，不只是把食物放到桌上；介词后面的动作要注意形式。"
+      ],
+      "explanation": "顺着读：For millions of people「对数百万人来说」→ work is about「工作的意义在于」→ being able to「能够」→ put food on the table「养家糊口」。主干是 work is about ...；about 在这里是介词，因此 be able to 变成动名词形式 being able to，不能直接写 about be able to。put food on the table 字面是「把食物放到桌上」，语境中指挣钱维持基本生活，不是专指摆餐具或上菜。For 引出所针对的人，millions of 表示不确定的数百万；若给具体数目，如 two million，则 million 不加 s。英文来自真题；本译文、提示和解析为 AI 教学补充。",
+      "source": {
+        "materialLabel": "2024年12月四级第1套 · Section B · Why it’s wrong to look at work-life balance as an achievement · L段第4句",
+        "path": "四级真题/2024年12月CET4（三套全）/2024年12月第1套英语四级真题.pdf",
+        "page": "原卷印刷页6，PDF第6页；L段中部"
+      }
+    },
+    {
+      "id": "q3",
+      "english": "We come home and even though physically we are there, mentally we still may be processing things that happened at work.",
+      "chinese": "我们回到家，尽管身体已经到了家里，心里却可能还在梳理工作中发生的事情。",
+      "vocabulary": [
+        {
+          "term": "even though",
+          "meaning": "尽管；即使如此，后面接完整的分句"
+        },
+        {
+          "term": "physically",
+          "meaning": "身体上；此处指身体已经在家"
+        },
+        {
+          "term": "mentally",
+          "meaning": "心理上；在脑海里"
+        },
+        {
+          "term": "processing",
+          "meaning": "这里指在脑中处理、梳理，不是工业加工"
+        },
+        {
+          "term": "at work",
+          "meaning": "工作时；在工作场合"
+        }
+      ],
+      "hints": [
+        "把身体在哪里、心思还停留在哪里分开理解；两者之间有让步关系。",
+        "「尽管」后面有自己的主语和谓语；句末的小从句说明是哪些事情，不要把它当成另一件并列的事。"
+      ],
+      "explanation": "先按意思拆开：We come home「我们回到家」；even though physically we are there「尽管身体已经在家」；mentally we still may be processing things「心里却可能还在梳理一些事情」；that happened at work「那些工作中发生的事情」。and 把「回家」和后面的情况接起来；even though 引导让步状语从句，后面接 we are there 这个完整分句，不能原样换成只接名词或短语的 despite / in spite of。physically 和 mentally 都是副词，分别从身体、心理两个层面作对比；there 指前面说的 home。may be processing 是「情态动词 + be + 现在分词」，表示可能正在进行，still 加上「仍然」的意味。that happened at work 是修饰 things 的定语从句，that 在从句里作主语，happened 表示事情发生在之前。英文来自真题；本译文、提示和解析为 AI 教学补充。",
+      "source": {
+        "materialLabel": "2024年12月四级第1套 · Section B · Why it’s wrong to look at work-life balance as an achievement · H段第4句",
+        "path": "四级真题/2024年12月CET4（三套全）/2024年12月第1套英语四级真题.pdf",
+        "page": "原卷印刷页5，PDF第5页；H段 Lechner 的直接引语第1句"
+      }
+    }
+  ],
+  "createdAt": "2026-12-06T16:11:53.941331+08:00",
+  "importedAt": "2026-12-06T16:11:53.941331+08:00"
+}

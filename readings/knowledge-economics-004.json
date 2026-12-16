@@ -1,0 +1,830 @@
+{
+  "id": "knowledge-economics-004",
+  "title": "Why Is the Last Umbrella So Expensive? A Market Finds Its Balance",
+  "level": "经济学 · 第 04 课",
+  "subtitle": "从雨天伞摊读懂供需、价格变化与曲线移动",
+  "knowledgeCourse": "economics",
+  "exam": {
+    "type": "other"
+  },
+  "source": {
+    "kind": "original",
+    "materialLabel": "AI 原创经济学讲解 · 第 04 课：供需与均衡",
+    "passageLabel": "经济学 · 微观直觉 · 第 04 课",
+    "publisher": "AI 原创讲解；参考 OpenStax《Principles of Economics 3e》第 3.1、3.2 节",
+    "library": [
+      {
+        "label": "OpenStax · Principles of Economics 3e · 3.1 Demand, Supply, and Equilibrium",
+        "url": "https://openstax.org/books/principles-economics-3e/pages/3-1-demand-supply-and-equilibrium-in-markets-for-goods-and-services"
+      },
+      {
+        "label": "OpenStax · Principles of Economics 3e · 3.2 Shifts in Demand and Supply",
+        "url": "https://openstax.org/books/principles-economics-3e/pages/3-2-shifts-in-demand-and-supply-for-goods-and-services"
+      }
+    ],
+    "setNumberNote": "雨天伞摊、价格及数量均为自拟假设，帮助解释机制，并非实测数据；正文还讨论了价格调整的限制。"
+  },
+  "paragraphs": [
+    {
+      "label": "P1",
+      "sentences": [
+        {
+          "sid": "p1s1",
+          "html": "A sudden downpour sends students rushing toward the umbrella stall outside a station."
+        },
+        {
+          "sid": "p1s2",
+          "html": "Yesterday, when the sky was clear, the same umbrellas sat there almost unnoticed."
+        },
+        {
+          "sid": "p1s3",
+          "html": "Why might their price rise today, even though the umbrellas themselves have not changed?"
+        },
+        {
+          "sid": "p1s4",
+          "html": "Let us build a simplified, imaginary market to see what buyers and sellers are responding to."
+        }
+      ]
+    },
+    {
+      "label": "P2",
+      "sentences": [
+        {
+          "sid": "p2s1",
+          "html": "Suppose many similar sellers can adjust prices and bring more umbrellas to the station, and buyers can compare their offers."
+        },
+        {
+          "sid": "p2s2",
+          "html": "At each possible price, quantity demanded is the number of umbrellas buyers are willing and able to purchase during a given period."
+        },
+        {
+          "sid": "p2s3",
+          "html": "Usually, with other conditions unchanged, a lower price attracts more purchases: some people who would rather get wet at 50 yuan will buy at 20."
+        },
+        {
+          "sid": "p2s4",
+          "html": "A demand curve summarizes that relationship between price and quantity, not the number of umbrellas people happen to own."
+        }
+      ]
+    },
+    {
+      "label": "P3",
+      "sentences": [
+        {
+          "sid": "p3s1",
+          "html": "Quantity supplied is the number sellers are willing and able to offer at each price during the same period."
+        },
+        {
+          "sid": "p3s2",
+          "html": "Other things equal, a higher price can make it worthwhile to bring in extra stock or pay someone to open another stall."
+        },
+        {
+          "sid": "p3s3",
+          "html": "But on a particular rainy afternoon, an individual seller may be stuck with the stock already on hand."
+        },
+        {
+          "sid": "p3s4",
+          "html": "The time available therefore matters: supply can respond differently over a few hours than over several weeks."
+        }
+      ]
+    },
+    {
+      "label": "P4",
+      "sentences": [
+        {
+          "sid": "p4s1",
+          "html": "Imagine that at 20 yuan, buyers want 100 umbrellas while sellers offer only 60."
+        },
+        {
+          "sid": "p4s2",
+          "html": "The gap of 40 is a shortage: it describes competing plans, not forty umbrellas that have disappeared."
+        },
+        {
+          "sid": "p4s3",
+          "html": "Some customers may offer more to avoid going home wet, and sellers who notice the queue may raise their prices."
+        },
+        {
+          "sid": "p4s4",
+          "html": "As the price rises, fewer people want to buy and more sellers may find it worthwhile to supply, narrowing the gap."
+        },
+        {
+          "sid": "p4s5",
+          "html": "At a price where the quantity buyers want equals the quantity sellers offer, the market is in equilibrium."
+        }
+      ]
+    },
+    {
+      "label": "P5",
+      "sentences": [
+        {
+          "sid": "p5s1",
+          "html": "Now suppose that at 50 yuan sellers offer 100 umbrellas, but buyers want only 60."
+        },
+        {
+          "sid": "p5s2",
+          "html": "This surplus leaves umbrellas unsold; sellers may cut prices rather than carry the stock home."
+        },
+        {
+          "sid": "p5s3",
+          "html": "Equilibrium is not a promise that everyone gets an umbrella or thinks the price is fair."
+        },
+        {
+          "sid": "p5s4",
+          "html": "It says only that, at that price, the quantity people plan to buy matches the quantity others plan to sell."
+        }
+      ]
+    },
+    {
+      "label": "P6",
+      "sentences": [
+        {
+          "sid": "p6s1",
+          "html": "Here is an easy distinction to miss: a change in the umbrella price moves us along a given demand curve."
+        },
+        {
+          "sid": "p6s2",
+          "html": "Rain changes something else—the value buyers place on having an umbrella—so demand itself can shift."
+        },
+        {
+          "sid": "p6s3",
+          "html": "At the same 20-yuan price, more people may want one in a downpour than on a sunny day."
+        },
+        {
+          "sid": "p6s4",
+          "html": "The entire relationship has changed: the demand curve shifts outward, rather than merely showing a different point on the old curve."
+        }
+      ]
+    },
+    {
+      "label": "P7",
+      "sentences": [
+        {
+          "sid": "p7s1",
+          "html": "Supply can shift too, for example when the cost of making umbrellas falls or a new shipment arrives."
+        },
+        {
+          "sid": "p7s2",
+          "html": "If demand stays the same, greater supply tends to lower the equilibrium price and raise the equilibrium quantity in this model."
+        },
+        {
+          "sid": "p7s3",
+          "html": "If demand and supply both shift, however, one change can offset the other, so we need their relative sizes to predict the result."
+        },
+        {
+          "sid": "p7s4",
+          "html": "The model is a useful starting point, not a guarantee that real prices always settle quickly: rigid prices, market power, limited information, and sudden disruptions can get in the way."
+        }
+      ]
+    }
+  ],
+  "sentenceAnalysis": {
+    "p1s1": {
+      "translation": "一场突如其来的大雨，让学生们冲向车站外的雨伞摊。",
+      "readingSteps": [
+        {
+          "role": "主干",
+          "en": "A sudden downpour sends students",
+          "zh": "一场突如其来的大雨让学生们"
+        },
+        {
+          "role": "现在分词作补足语",
+          "en": "rushing toward the umbrella stall outside a station",
+          "zh": "冲向车站外的雨伞摊"
+        }
+      ],
+      "vocab": [
+        {
+          "word": "downpour",
+          "pos": "n.",
+          "zh": "倾盆大雨",
+          "note": "指大雨，不是普通小雨。"
+        }
+      ],
+      "phrases": [],
+      "grammar": []
+    },
+    "p1s2": {
+      "translation": "昨天，天空晴朗时，同样的雨伞摆在那里，几乎无人注意。",
+      "readingSteps": [
+        {
+          "role": "时间状语",
+          "en": "Yesterday, when the sky was clear",
+          "zh": "昨天天空晴朗时"
+        },
+        {
+          "role": "主干与状态补充",
+          "en": "the same umbrellas sat there almost unnoticed",
+          "zh": "同样的雨伞摆在那里，几乎没人注意"
+        }
+      ],
+      "vocab": [],
+      "phrases": [],
+      "grammar": []
+    },
+    "p1s3": {
+      "translation": "即使雨伞本身没有变化，它们今天的价格为什么可能上涨？",
+      "readingSteps": [
+        {
+          "role": "疑问主干",
+          "en": "Why might their price rise today",
+          "zh": "它们今天的价格为什么可能上涨"
+        },
+        {
+          "role": "让步从句",
+          "en": "even though the umbrellas themselves have not changed",
+          "zh": "即使雨伞本身没有变化"
+        }
+      ],
+      "vocab": [],
+      "phrases": [],
+      "grammar": []
+    },
+    "p1s4": {
+      "translation": "我们来构建一个简化的虚构市场，看看买卖双方各自在对什么作出反应。",
+      "readingSteps": [
+        {
+          "role": "祈使主干",
+          "en": "Let us build a simplified, imaginary market",
+          "zh": "让我们构建一个简化的虚构市场"
+        },
+        {
+          "role": "目的状语与宾语从句",
+          "en": "to see what buyers and sellers are responding to",
+          "zh": "看看买卖双方各自在对什么作出反应"
+        }
+      ],
+      "vocab": [
+        {
+          "word": "imaginary",
+          "pos": "adj.",
+          "zh": "虚构的",
+          "note": "案例是解释模型的假设，不是调查结果。"
+        }
+      ],
+      "phrases": [],
+      "grammar": []
+    },
+    "p2s1": {
+      "translation": "假设有许多类似的卖家可以调整价格、把更多雨伞运到车站，而买家能够比较他们的报价。",
+      "readingSteps": [
+        {
+          "role": "假设主干与定语从句",
+          "en": "Suppose many similar sellers can adjust prices and bring more umbrellas to the station",
+          "zh": "假设许多类似的卖家可以调价并将更多伞运到车站"
+        },
+        {
+          "role": "并列分句",
+          "en": "and buyers can compare their offers",
+          "zh": "并且买家可以比较他们的报价"
+        }
+      ],
+      "vocab": [],
+      "phrases": [],
+      "grammar": []
+    },
+    "p2s2": {
+      "translation": "在每一个可能的价格下，需求量是在一定期间内买家愿意且有能力购买的雨伞数量。",
+      "plainExplain": "光想买不够，还得有能力按这个价格买。需求量也要注明时间，例如一天，而不是无限期累计。",
+      "readingSteps": [
+        {
+          "role": "价格条件",
+          "en": "At each possible price",
+          "zh": "在每一个可能的价格下"
+        },
+        {
+          "role": "主干与定语从句",
+          "en": "quantity demanded is the number of umbrellas buyers are willing and able to purchase",
+          "zh": "需求量是买家愿意且有能力购买的雨伞数量"
+        },
+        {
+          "role": "时间状语",
+          "en": "during a given period",
+          "zh": "在某个给定的期间内"
+        }
+      ],
+      "vocab": [
+        {
+          "word": "quantity demanded",
+          "pos": "n.",
+          "zh": "需求量",
+          "note": "某个价格下愿意且能够买的数量。"
+        }
+      ],
+      "phrases": [],
+      "grammar": []
+    },
+    "p2s3": {
+      "translation": "通常，其他条件不变时，价格越低，购买量越大：一些宁愿淋雨也不肯花 50 元买伞的人，可能在价格为 20 元时购买。",
+      "readingSteps": [
+        {
+          "role": "条件与主干",
+          "en": "Usually, with other conditions unchanged, a lower price attracts more purchases",
+          "zh": "通常其他条件不变时，较低的价格会带来更多购买"
+        },
+        {
+          "role": "冒号后举例",
+          "en": "some people who would rather get wet at 50 yuan will buy at 20",
+          "zh": "一些价格为 50 元时宁愿淋湿的人会在 20 元时买伞"
+        }
+      ],
+      "vocab": [],
+      "phrases": [
+        {
+          "en": "would rather get wet",
+          "zh": "宁愿淋湿",
+          "note": "表示在该价格下宁愿选择不买。"
+        }
+      ],
+      "grammar": []
+    },
+    "p2s4": {
+      "translation": "需求曲线概括的是价格和数量之间的这种关系，而不是人们碰巧拥有多少把伞。",
+      "readingSteps": [
+        {
+          "role": "主干",
+          "en": "A demand curve summarizes that relationship between price and quantity",
+          "zh": "需求曲线概括价格与数量之间的关系"
+        },
+        {
+          "role": "否定对照",
+          "en": "not the number of umbrellas people happen to own",
+          "zh": "而不是人们碰巧拥有的伞的数量"
+        }
+      ],
+      "vocab": [
+        {
+          "word": "demand curve",
+          "pos": "n.",
+          "zh": "需求曲线",
+          "note": "描述不同价格对应的需求量。"
+        }
+      ],
+      "phrases": [],
+      "grammar": []
+    },
+    "p3s1": {
+      "translation": "供给量是在同一期间内，卖家在每个价格下愿意且有能力提供的雨伞数量。",
+      "readingSteps": [
+        {
+          "role": "主干与定语从句",
+          "en": "Quantity supplied is the number sellers are willing and able to offer at each price",
+          "zh": "供给量是卖家在每个价格下愿意且有能力提供的数量"
+        },
+        {
+          "role": "时间状语",
+          "en": "during the same period",
+          "zh": "在同一期间内"
+        }
+      ],
+      "vocab": [
+        {
+          "word": "quantity supplied",
+          "pos": "n.",
+          "zh": "供给量",
+          "note": "对应某一价格及一段明确时间。"
+        }
+      ],
+      "phrases": [],
+      "grammar": []
+    },
+    "p3s2": {
+      "translation": "其他条件相同时，更高的价格可能让多进货或雇人再开一个摊位变得值得。",
+      "plainExplain": "联系上一课：卖家要看多卖一把带来的额外收益，是否值得覆盖多进一把货及销售所增加的成本。这里是在解释可能的反应，不等于每位卖家都能立刻补货。",
+      "readingSteps": [
+        {
+          "role": "条件状语",
+          "en": "Other things equal",
+          "zh": "其他条件相同时"
+        },
+        {
+          "role": "主干与不定式",
+          "en": "a higher price can make it worthwhile to bring in extra stock or pay someone to open another stall",
+          "zh": "更高的价格可能让增加库存或雇人再开一摊变得值得"
+        }
+      ],
+      "vocab": [
+        {
+          "word": "stock",
+          "pos": "n.",
+          "zh": "库存",
+          "note": "此处不是股票。"
+        }
+      ],
+      "phrases": [],
+      "grammar": []
+    },
+    "p3s3": {
+      "translation": "但在某个下雨的下午，某个卖家也许只能卖手头已有的库存。",
+      "readingSteps": [
+        {
+          "role": "转折与时间状语",
+          "en": "But on a particular rainy afternoon",
+          "zh": "但在某个下雨的下午"
+        },
+        {
+          "role": "主干与后置修饰",
+          "en": "an individual seller may be stuck with the stock already on hand",
+          "zh": "单个卖家可能只能依靠手头现有的库存"
+        }
+      ],
+      "vocab": [],
+      "phrases": [
+        {
+          "en": "be stuck with",
+          "zh": "受限于；只能应付",
+          "note": "强调短时间内无法轻易改变。"
+        }
+      ],
+      "grammar": []
+    },
+    "p3s4": {
+      "translation": "因此，可用于调整的时间很重要：几小时内的供给反应可能与几周内不同。",
+      "readingSteps": [
+        {
+          "role": "主干",
+          "en": "The time available therefore matters",
+          "zh": "因此可用的调整时间很重要"
+        },
+        {
+          "role": "冒号后解释",
+          "en": "supply can respond differently over a few hours than over several weeks",
+          "zh": "供给在几小时和几周内的反应可能不同"
+        }
+      ],
+      "vocab": [],
+      "phrases": [],
+      "grammar": []
+    },
+    "p4s1": {
+      "translation": "假设价格为 20 元时，买家想买 100 把伞，而卖家只提供 60 把。",
+      "readingSteps": [
+        {
+          "role": "假设与时间价格条件",
+          "en": "Imagine that at 20 yuan",
+          "zh": "假设在 20 元的价格下"
+        },
+        {
+          "role": "对照分句",
+          "en": "buyers want 100 umbrellas while sellers offer only 60",
+          "zh": "买家想买 100 把，而卖家只提供 60 把"
+        }
+      ],
+      "vocab": [],
+      "phrases": [],
+      "grammar": []
+    },
+    "p4s2": {
+      "translation": "相差的 40 把就是短缺：它描述的是彼此不相符的买卖计划，而不是 40 把伞凭空消失了。",
+      "plainExplain": "100 是买家想买的数量，60 是卖家愿意提供的数量；差额是未被满足的需求量。它并不意味着原来确有 100 把伞。",
+      "readingSteps": [
+        {
+          "role": "主干",
+          "en": "The gap of 40 is a shortage",
+          "zh": "40 把的差额是短缺"
+        },
+        {
+          "role": "冒号后解释与对照",
+          "en": "it describes competing plans, not forty umbrellas that have disappeared",
+          "zh": "它描述彼此不相符的计划，而不是消失的 40 把伞"
+        }
+      ],
+      "vocab": [
+        {
+          "word": "shortage",
+          "pos": "n.",
+          "zh": "短缺",
+          "note": "该价格下需求量超过供给量。"
+        }
+      ],
+      "phrases": [],
+      "grammar": []
+    },
+    "p4s3": {
+      "translation": "有些顾客为了避免淋雨回家，可能愿意出更高的价；注意到队伍的卖家也可能提高售价。",
+      "readingSteps": [
+        {
+          "role": "主干与目的",
+          "en": "Some customers may offer more to avoid going home wet",
+          "zh": "有些顾客可能出更高的价以免淋雨回家"
+        },
+        {
+          "role": "并列分句与定语从句",
+          "en": "and sellers who notice the queue may raise their prices",
+          "zh": "而注意到排队的卖家可能提价"
+        }
+      ],
+      "vocab": [],
+      "phrases": [],
+      "grammar": []
+    },
+    "p4s4": {
+      "translation": "随着价格上涨，想买伞的人减少，更多卖家可能觉得供货值得，这会缩小两者之间的差距。",
+      "readingSteps": [
+        {
+          "role": "时间变化从句",
+          "en": "As the price rises",
+          "zh": "随着价格上涨"
+        },
+        {
+          "role": "并列主干",
+          "en": "fewer people want to buy and more sellers may find it worthwhile to supply",
+          "zh": "想买的人减少，而更多卖家可能觉得供货值得"
+        },
+        {
+          "role": "分词结果状语",
+          "en": "narrowing the gap",
+          "zh": "从而缩小差距"
+        }
+      ],
+      "vocab": [],
+      "phrases": [],
+      "grammar": []
+    },
+    "p4s5": {
+      "translation": "在买家想买的数量等于卖家提供的数量的价格下，市场处于均衡。",
+      "readingSteps": [
+        {
+          "role": "价格条件与定语从句",
+          "en": "At a price where the quantity buyers want equals the quantity sellers offer",
+          "zh": "在买家想买的数量等于卖家提供的数量的价格下"
+        },
+        {
+          "role": "主干",
+          "en": "the market is in equilibrium",
+          "zh": "市场处于均衡"
+        }
+      ],
+      "vocab": [
+        {
+          "word": "equilibrium",
+          "pos": "n.",
+          "zh": "均衡",
+          "note": "这里指某个价格下计划买卖量相等。"
+        }
+      ],
+      "phrases": [],
+      "grammar": []
+    },
+    "p5s1": {
+      "translation": "现在假设价格为 50 元时，卖家提供 100 把伞，但买家只想买 60 把。",
+      "readingSteps": [
+        {
+          "role": "假设与价格条件",
+          "en": "Now suppose that at 50 yuan",
+          "zh": "现在假设在 50 元的价格下"
+        },
+        {
+          "role": "主干与对照",
+          "en": "sellers offer 100 umbrellas, but buyers want only 60",
+          "zh": "卖家提供 100 把，但买家只想买 60 把"
+        }
+      ],
+      "vocab": [],
+      "phrases": [],
+      "grammar": []
+    },
+    "p5s2": {
+      "translation": "这种过剩使雨伞卖不出去；卖家可能会降价，而不是把库存搬回家。",
+      "readingSteps": [
+        {
+          "role": "主干与结果",
+          "en": "This surplus leaves umbrellas unsold",
+          "zh": "这种过剩使雨伞卖不出去"
+        },
+        {
+          "role": "并列主干与对比",
+          "en": "sellers may cut prices rather than carry the stock home",
+          "zh": "卖家可能降价，而不愿把库存搬回家"
+        }
+      ],
+      "vocab": [
+        {
+          "word": "surplus",
+          "pos": "n.",
+          "zh": "过剩",
+          "note": "这里是该价格下供给量超过需求量。"
+        }
+      ],
+      "phrases": [],
+      "grammar": []
+    },
+    "p5s3": {
+      "translation": "均衡并不保证每个人都能买到伞，也不保证每个人都认为价格公平。",
+      "readingSteps": [
+        {
+          "role": "主干",
+          "en": "Equilibrium is not a promise",
+          "zh": "均衡并不保证"
+        },
+        {
+          "role": "并列内容从句",
+          "en": "that everyone gets an umbrella or thinks the price is fair",
+          "zh": "每个人都能买到伞，或认为价格公平"
+        }
+      ],
+      "vocab": [],
+      "phrases": [],
+      "grammar": []
+    },
+    "p5s4": {
+      "translation": "它只表示，在这个价格下，人们计划购买的数量与其他人计划出售的数量相等。",
+      "plainExplain": "市场出清不等于每个人都能负担得起。买不起的人可能仍然需要伞，但不计入该价格下有能力购买的需求量。",
+      "readingSteps": [
+        {
+          "role": "主干与价格条件",
+          "en": "It says only that, at that price",
+          "zh": "它只表示，在这个价格下"
+        },
+        {
+          "role": "内容从句",
+          "en": "the quantity people plan to buy matches the quantity others plan to sell",
+          "zh": "人们计划购买的数量等于其他人计划出售的数量"
+        }
+      ],
+      "vocab": [],
+      "phrases": [],
+      "grammar": []
+    },
+    "p6s1": {
+      "translation": "这里有一个容易忽略的区别：雨伞价格变化使我们沿着既定的需求曲线移动。",
+      "readingSteps": [
+        {
+          "role": "引出说明",
+          "en": "Here is an easy distinction to miss",
+          "zh": "这里有一个容易忽略的区别"
+        },
+        {
+          "role": "冒号后说明",
+          "en": "a change in the umbrella price moves us along a given demand curve",
+          "zh": "雨伞价格变化使我们沿着既定需求曲线移动"
+        }
+      ],
+      "vocab": [],
+      "phrases": [
+        {
+          "en": "move along a curve",
+          "zh": "沿曲线移动",
+          "note": "曲线本身不变，价格和对应需求量发生变化。"
+        }
+      ],
+      "grammar": []
+    },
+    "p6s2": {
+      "translation": "下雨改变了另一件事：买家对拥有一把伞所赋予的价值，因此需求本身可能移动。",
+      "plainExplain": "同样 20 元，晴天嫌贵的人下雨时可能觉得值得买。这时变的不只是售价，而是每个价格下的购买意愿。",
+      "readingSteps": [
+        {
+          "role": "主干",
+          "en": "Rain changes something else",
+          "zh": "雨改变了另一件事"
+        },
+        {
+          "role": "插入解释",
+          "en": "the value buyers place on having an umbrella",
+          "zh": "买家赋予拥有一把伞的价值"
+        },
+        {
+          "role": "结果分句",
+          "en": "so demand itself can shift",
+          "zh": "因此需求本身可能移动"
+        }
+      ],
+      "vocab": [],
+      "phrases": [],
+      "grammar": []
+    },
+    "p6s3": {
+      "translation": "在同样 20 元的价格下，倾盆大雨时想买伞的人可能比晴天更多。",
+      "readingSteps": [
+        {
+          "role": "价格条件",
+          "en": "At the same 20-yuan price",
+          "zh": "在同样 20 元的价格下"
+        },
+        {
+          "role": "比较主干",
+          "en": "more people may want one in a downpour than on a sunny day",
+          "zh": "大雨时想买的人可能比晴天更多"
+        }
+      ],
+      "vocab": [],
+      "phrases": [],
+      "grammar": []
+    },
+    "p6s4": {
+      "translation": "整个关系发生了变化：需求曲线向外移动，而不只是在原曲线上换了一个点。",
+      "readingSteps": [
+        {
+          "role": "主干",
+          "en": "The entire relationship has changed",
+          "zh": "整个关系已经改变"
+        },
+        {
+          "role": "冒号后解释与对照",
+          "en": "the demand curve shifts outward, rather than merely showing a different point on the old curve",
+          "zh": "需求曲线向外移动，而不只是在旧曲线上显示不同的点"
+        }
+      ],
+      "vocab": [],
+      "phrases": [],
+      "grammar": []
+    },
+    "p7s1": {
+      "translation": "供给也可能移动，例如雨伞的生产成本下降，或者新的一批货运到。",
+      "readingSteps": [
+        {
+          "role": "主干",
+          "en": "Supply can shift too",
+          "zh": "供给也可能移动"
+        },
+        {
+          "role": "举例与时间条件",
+          "en": "for example when the cost of making umbrellas falls or a new shipment arrives",
+          "zh": "例如雨伞生产成本下降或新一批货运到时"
+        }
+      ],
+      "vocab": [],
+      "phrases": [],
+      "grammar": []
+    },
+    "p7s2": {
+      "translation": "在这个模型中，如果需求不变，供给增加通常会降低均衡价格并提高均衡数量。",
+      "readingSteps": [
+        {
+          "role": "条件从句",
+          "en": "If demand stays the same",
+          "zh": "如果需求保持不变"
+        },
+        {
+          "role": "主干与范围",
+          "en": "greater supply tends to lower the equilibrium price and raise the equilibrium quantity in this model",
+          "zh": "在这个模型中，供给增加通常降低均衡价格并提高均衡数量"
+        }
+      ],
+      "vocab": [],
+      "phrases": [],
+      "grammar": []
+    },
+    "p7s3": {
+      "translation": "然而，如果需求与供给同时移动，一种变化可能抵消另一种，因此要知道它们各自变化的幅度才能预测结果。",
+      "plainExplain": "例如需求增加有推高价格的作用，而供给增加有压低价格的作用。两个力量同时发生时，不能只看其中一个就断言价格上涨或下跌。",
+      "readingSteps": [
+        {
+          "role": "条件从句",
+          "en": "If demand and supply both shift",
+          "zh": "如果需求和供给都移动"
+        },
+        {
+          "role": "主干",
+          "en": "however, one change can offset the other",
+          "zh": "然而，一种变化可能抵消另一种"
+        },
+        {
+          "role": "结果分句与目的",
+          "en": "so we need their relative sizes to predict the result",
+          "zh": "因此我们需要知道两者变化的相对大小才能预测结果"
+        }
+      ],
+      "vocab": [
+        {
+          "word": "offset",
+          "pos": "v.",
+          "zh": "抵消",
+          "note": "此处指一个变化部分或全部抵消另一个变化的作用。"
+        }
+      ],
+      "phrases": [],
+      "grammar": []
+    },
+    "p7s4": {
+      "translation": "这个模型是有用的起点，但它不保证现实价格总能迅速稳定下来：僵硬的价格、市场势力、信息有限以及突发冲击都可能妨碍调整。",
+      "readingSteps": [
+        {
+          "role": "主干与对比",
+          "en": "The model is a useful starting point, not a guarantee that real prices always settle quickly",
+          "zh": "模型是有用的起点，却不保证现实价格总能迅速稳定"
+        },
+        {
+          "role": "冒号后原因",
+          "en": "rigid prices, market power, limited information, and sudden disruptions can get in the way",
+          "zh": "价格僵硬、市场势力、信息有限和突发冲击都可能妨碍调整"
+        }
+      ],
+      "vocab": [
+        {
+          "word": "market power",
+          "pos": "n.",
+          "zh": "市场势力",
+          "note": "影响价格而非被动接受价格的能力。"
+        }
+      ],
+      "phrases": [],
+      "grammar": []
+    }
+  },
+  "questions": [],
+  "queued": true,
+  "answers": {},
+  "notes": [],
+  "addedAt": "2026-12-10T17:44:52.211321+08:00"
+}

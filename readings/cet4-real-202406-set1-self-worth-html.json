@@ -1,0 +1,212 @@
+{
+  "id": "cet4-real-202406-set1-self-worth-html",
+  "title": "2024年6月四级真题 · 他人认可与自我价值",
+  "level": "CET-4 · 2024 年 6 月真题",
+  "subtitle": "Section C · Passage One · 第 46—50 题 · 第 1 套（资料页编号）",
+  "source": {
+    "liveUrl": "https://english-exam.lazynote.cn/cet4/sections/2024-06-1/part3-section-c-1/",
+    "anchor": "#qa",
+    "passageIndex": 0,
+    "passageLabel": "Passage One",
+    "examLabel": "2024 年 6 月",
+    "publisher": "懒笔记四级真题资料页",
+    "sourceSet": 1,
+    "crossCheckPaper": "https://xxgcxy.ztbu.edu.cn/attachment/sites/item/2024_11/05_17/04895044dfa5a63b.pdf",
+    "answerComparison": "https://eol.nju.edu.cn/cet4/papers/202406-1.html",
+    "setNumberNote": "本篇在懒笔记和南京大学资料页标为第1套，在郑州工商学院转载原卷中标为第2套；以文章与第46—50题匹配为准。答案参考两份资料站，非已核实的考试方官方答案。"
+  },
+  "paragraphs": [],
+  "sentenceAnalysis": {
+    "real-s1": {
+      "translation": "老子曾说：“在意别人的看法，你就会永远成为他们的囚徒。”",
+      "grammar": [
+        {"label": "句子主干", "body": "Lao Zi once said 是引语前的主句，once 表示“曾经”。后面的引号内是他说的话。"},
+        {"label": "祈使句与结果", "body": "Care about ... 是祈使句，and 连接后面的结果 you will ...。这里相当于“如果你过分在意别人的看法，就会……”。"},
+        {"label": "词语与比喻", "body": "what other people think 表示“别人怎么想”，作 care about 的宾语；their prisoner 是比喻，指受到别人的看法束缚。"}
+      ]
+    },
+    "real-s2": {
+      "translation": "讨好他人，也就是通过他人的认可来寻求自我价值，是没有成效的，也是一种令人精疲力竭的生活方式。",
+      "grammar": [
+        {"label": "句子主干", "body": "People-pleasing 是主语，is 是系动词，后面描述这种做法的性质：unproductive 和 an exhausting way。"},
+        {"label": "补充解释", "body": "or seeking ... 不是让你在两件事中选择，而是换一种说法解释 people-pleasing：通过别人的认可寻找自我价值。"},
+        {"label": "表达", "body": "self-worth 是“自我价值”；through others' approval 是“通过他人的认可”；go through life 是“过日子、度过人生”。"}
+      ]
+    },
+    "real-s3": {
+      "translation": "为什么我们要让别人对我们的看法如此强烈地影响我们对自己的感觉？",
+      "grammar": [
+        {"label": "句子主干", "body": "Why do we allow ...? 问“我们为什么允许……？”。allow 后接“事物 + to do”，表示“允许某事产生某种作用”。"},
+        {"label": "两个 what / how 从句", "body": "what others think of us 是“别人怎么看我们”，作 allow 的宾语；how we feel about ourselves 是“我们对自己的感觉”，作 over 的宾语。"},
+        {"label": "短语", "body": "have power over ... 是“对……有影响力或控制力”；so much 加强程度，表示“如此大的”。"}
+      ]
+    },
+    "real-s4": {
+      "translation": "如果不可能在所有时候让所有人都满意，这确实是事实，那么停止尝试不是更合理吗？",
+      "grammar": [
+        {"label": "条件与反问", "body": "If ... 是条件从句；wouldn't it make sense to ...? 是反问，意思是“做……不是更合理吗？”。"},
+        {"label": "形式主语", "body": "it 指代后面 that 引出的事实；主句中的 it 也作形式主语，真正要判断是否合理的动作是 to stop trying。"},
+        {"label": "表达", "body": "please all people all of the time 是“在所有时候让所有人满意”；stop trying 在这里指停止试图让所有人满意。"}
+      ]
+    },
+    "real-s5": {
+      "translation": "遗憾的是，驱动我们行为的往往并不是理性。",
+      "grammar": [
+        {"label": "句子主干", "body": "sense 是主语，这里指“理性、理智”；isn't driving 是现在进行时的否定形式，表示“没有在驱动”。"},
+        {"label": "逻辑关系", "body": "Unfortunately 意为“遗憾的是”，承接上一段：道理虽然看似清楚，人们的行为却未必由理性主导。"}
+      ]
+    },
+    "real-s6": {
+      "translation": "对渴望爱与归属感的社会性的人来说，希望被喜欢、在意自己对他人产生的影响，是健康的，也能帮助我们建立联系。",
+      "grammar": [
+        {"label": "适用对象", "body": "For social beings ... 表示“对于社会性的人来说”；who desire love and belonging 是定语从句，修饰 social beings。"},
+        {"label": "句子主干", "body": "wanting to be liked 和 caring about the effect ... 是两个并列的动名词短语，整体作主语；is healthy 和 allows us ... 说明这样做的两个作用。"},
+        {"label": "省略与搭配", "body": "the effect (that) we have on others 中省略了作宾语的关系词 that；have an effect on 表示“对……产生影响”；make connections 表示“建立联系”。"}
+      ]
+    },
+    "real-s7": {
+      "translation": "然而，当我们的自我价值取决于能否得到某个人的认可时，就会出现问题。",
+      "grammar": [
+        {"label": "主干", "body": "where we get into trouble 是主语从句，表示“我们出问题的地方”；is 后面的 when ... 指出问题出现的情况。"},
+        {"label": "嵌套关系", "body": "when 从句中，our self-worth is dependent upon ... 是主干；whether we win someone's approval or not 表示“我们是否获得某人的认可”，作 upon 的宾语。"},
+        {"label": "逻辑", "body": "However 表转折：希望被喜欢本身可以是健康的，但把自我价值完全系于别人是否认可会带来问题。"}
+      ]
+    },
+    "real-s8": {
+      "translation": "这种希望被喜欢的需求可以追溯到我们的童年，那时我们完全依赖别人照顾：小孩子不仅在学习走路和交流，也在努力了解世界是如何运作的。",
+      "grammar": [
+        {"label": "句子主干", "body": "This need to be liked 是主语；can be traced back to ... 表示“可以追溯到……”。to be liked 修饰 need，说明是被喜欢的需求。"},
+        {"label": "童年与依赖", "body": "when we were children ... 表示“我们还是孩子的时候”；were children 和 were completely dependent on others 并列，省略了第二个 we。"},
+        {"label": "冒号后的解释", "body": "冒号后具体解释童年时期的情况。not just ... also ... 表示“不仅……也……”；两个 how 从句分别表示“如何走路和交流”与“世界如何运作”。"}
+      ]
+    },
+    "real-s9": {
+      "translation": "我们根据与他人的互动，了解自己是谁以及别人对自己有什么期待。因此，在四岁的孩子看来，如果爸爸或妈妈不喜欢自己，就存在被他们抛弃的危险。",
+      "grammar": [
+        {"label": "前半句", "body": "We learn about ... based on interactions with others：我们根据与他人的互动来了解……。who we are 和 what is expected of us 是并列的间接疑问结构。"},
+        {"label": "后半句", "body": "so 表示“因此”；to a four-year-old 表示“在四岁孩子看来”；if ... 是条件从句，there is the danger that ... 表示“存在……的危险”。"},
+        {"label": "代词指代", "body": "they 指前面的爸爸或妈妈；them 指那个孩子。这里用他们的复数形式指不特定性别的单个人。"}
+      ]
+    },
+    "real-s10": {
+      "translation": "我们需要明白：当我们迫切希望某个人认可自己时，这种渴望受到内心那个仍然非常害怕被抛弃的小孩的驱动。",
+      "grammar": [
+        {"label": "主干与从句", "body": "We need to understand 后面接需要理解的内容；when we desperately want ... 是时间或情境从句，说明什么时候会出现后面的情况。"},
+        {"label": "被动和指代", "body": "it's being driven by ... 是现在进行时的被动语态，表示“正受到……驱动”；it 指前面迫切希望获得认可的这种心理。"},
+        {"label": "定语从句", "body": "that is still terrified of abandonment 修饰 that little kid part of us，也就是“内心仍害怕被抛弃的孩子般的一面”。approve of 是“认可”；be terrified of 是“非常害怕”。"}
+      ]
+    },
+    "real-s11": {
+      "translation": "随着你越来越有能力给予自己所寻求的认可，你对外界认可的需要就会开始消退，让你在生活中更坚强、更自信，也更快乐。",
+      "grammar": [
+        {"label": "前后关系", "body": "As you become ... 表示“随着你变得……”；主句是 your need for external validation will start to vanish，表示“对外界认可的需要将开始消退”。"},
+        {"label": "修饰与搭配", "body": "be capable of doing 是“有能力做……”；providing yourself with the approval 是“给予自己认可”；you seek 修饰 approval，前面省略了关系词 that。"},
+        {"label": "结果", "body": "leaving you stronger, more confident, and happier 表示前面变化带来的结果：让你更坚强、自信、快乐。"}
+      ]
+    },
+    "real-s12": {
+      "translation": "想一想，为了得到别人的喜欢，我们每一次压抑真实的自己，会浪费多少时间。",
+      "grammar": [
+        {"label": "句子主干", "body": "Imagine 是祈使句，后面 how much time we lose 表示“我们失去了多少时间”，作为 Imagine 的内容。"},
+        {"label": "时间与目的", "body": "each moment we restrain our authentic selves 表示“每当我们压抑真实的自己时”；in an effort to be liked 表目的，表示“为了被喜欢”。"},
+        {"label": "词语", "body": "restrain 是“克制、压抑”；authentic selves 是“真实的自己”；to be liked 是不定式的被动形式。"}
+      ]
+    },
+    "real-s13": {
+      "translation": "如果我们把自身价值建立在别人的看法上，就会让自己失去塑造人生经历和拥抱生活的力量；拥抱生活既是为了他人，也是为了自己，因为归根结底，两者并无区别。",
+      "grammar": [
+        {"label": "条件与主干", "body": "If we base ... 是条件从句；主句 we cheat ourselves of ... 表示“我们使自己失去……”。base A on B 是“把 A 建立在 B 的基础上”。"},
+        {"label": "不定式和并列", "body": "to shape our experiences and embrace life 修饰 the power，说明这种力量能做什么；shape 和 embrace 并列。not only ... but also ... 表示“不仅……而且……”。"},
+        {"label": "句意提示", "body": "because 引出作者的理由。there is no difference 具体比较哪两件事没有在这句话里完整说出，可联系前面的 for others 和 for ourselves 理解，不宜脱离上下文强加唯一解释。"}
+      ]
+    },
+    "real-s14": {
+      "translation": "所以，就照这句老话去做，爱你自己吧，因为你很不可能为此后悔。",
+      "grammar": [
+        {"label": "句子主干", "body": "embrace the cliché 和 love yourself 是两个并列祈使句；So 表示“所以”，引出作者最后的建议。"},
+        {"label": "原因与指代", "body": "as 在这里表示“因为”；it's highly doubtful that ... 表示“……极不可能”。you'll regret it 中的 it 指爱自己或接受这句老话的做法。"},
+        {"label": "词语", "body": "cliché 指“老话、陈词滥调”；embrace 在这里不是字面上的拥抱，而是“接受并践行”。"}
+      ]
+    }
+  },
+  "questions": [
+    {
+      "number": 46,
+      "cat": "四级真题阅读 · 2024年6月第1套 · 自我价值",
+      "pill": "原卷第 46 题",
+      "prompt": "真题题干动态载入",
+      "options": ["A", "B", "C", "D"],
+      "answerIndex": 2,
+      "evidenceNeedle": "Lao Zi once said",
+      "hints": [
+        {"title": "提示 1 · 理解比喻", "body": "第一段的 prisoner 不是说真的被关起来，想想过度在意别人的看法会让人受到什么束缚。"},
+        {"title": "提示 2 · 核对因果", "body": "引语说的是“在意别人的看法”带来的结果，比较选项时分清这种束缚与别人主动伤害你。"}
+      ],
+      "explain": "引语用成为别人的囚徒来比喻受到他人看法的束缚。C 用“无法真正自由”概括了这种结果；A 说别人试图把我们变成囚徒，原文并没有这个意思。",
+      "tip": "原文与原题为公开真题转载；提示与中文解析由 AI 补充。"
+    },
+    {
+      "number": 47,
+      "cat": "四级真题阅读 · 2024年6月第1套 · 自我价值",
+      "pill": "原卷第 47 题",
+      "prompt": "真题题干动态载入",
+      "options": ["A", "B", "C", "D"],
+      "answerIndex": 1,
+      "evidenceNeedle": "People-pleasing, or seeking self-worth",
+      "hints": [
+        {"title": "提示 1 · 定位同义表达", "body": "回到第二段开头，找把自我价值建立在别人认可之上的另一种说法。"},
+        {"title": "提示 2 · 看两个描述", "body": "注意作者用哪两个词评价这种生活方式，再找意思相近的选项。"}
+      ],
+      "explain": "第二段开头把通过别人认可寻找自我价值描述为没有成效且令人疲惫。B 中 unfruitful 对应原文的 unproductive，exhausting 则与原文一致。",
+      "tip": "本题选项按高校转载原卷与懒笔记资料页核对；提示与讲解由 AI 补充。"
+    },
+    {
+      "number": 48,
+      "cat": "四级真题阅读 · 2024年6月第1套 · 自我价值",
+      "pill": "原卷第 48 题",
+      "prompt": "真题题干动态载入",
+      "options": ["A", "B", "C", "D"],
+      "answerIndex": 3,
+      "evidenceNeedle": "This need to be liked can be traced back",
+      "hints": [
+        {"title": "提示 1 · 追溯原因", "body": "第四段开头说这种需要可以追溯到什么时候？继续看段末提到的恐惧。"},
+        {"title": "提示 2 · 区分含义", "body": "留意 afraid of abandonment 表示的是担心被抛弃，与已经经历过抛弃的痛苦不是一回事。"}
+      ],
+      "explain": "第四段把这种需要追溯到依赖他人照顾的童年，并提到害怕被抛弃，D 与之相符。C 说的是了解被抛弃的痛苦，不能替代原文强调的童年恐惧。",
+      "tip": "原文与原题为公开真题转载；提示与中文解析由 AI 补充。"
+    },
+    {
+      "number": 49,
+      "cat": "四级真题阅读 · 2024年6月第1套 · 自我价值",
+      "pill": "原卷第 49 题",
+      "prompt": "真题题干动态载入",
+      "options": ["A", "B", "C", "D"],
+      "answerIndex": 0,
+      "evidenceNeedle": "As you become more capable of providing yourself",
+      "hints": [
+        {"title": "提示 1 · 看变化", "body": "第五段第一句讲到自己给予自己认可之后，注意后面描述的生活变化。"},
+        {"title": "提示 2 · 区分内外", "body": "原文说对外界认可的需要会减少，并列出了几个感受；选项应符合这些感受。"}
+      ],
+      "explain": "第五段第一句说，对外界认可的需要消退后，人会更坚强、自信和快乐，A 与“更快乐”相符。C 说得到更多外界认可，原文说的却是对外界认可的需要减少。",
+      "tip": "原文与原题为公开真题转载；提示与中文解析由 AI 补充。"
+    },
+    {
+      "number": 50,
+      "cat": "四级真题阅读 · 2024年6月第1套 · 自我价值",
+      "pill": "原卷第 50 题",
+      "prompt": "真题题干动态载入",
+      "options": ["A", "B", "C", "D"],
+      "answerIndex": 3,
+      "evidenceNeedle": "So embrace the cliché",
+      "hints": [
+        {"title": "提示 1 · 找建议", "body": "回到最后一段，找 So 后面作者直接劝读者做的事。"},
+        {"title": "提示 2 · 分清主次", "body": "段中提到为自己和他人拥抱生活；最后的直接建议比这个表述更具体。"}
+      ],
+      "explain": "末句以祈使句直接建议读者爱自己，对应 D。A 借用了段中的部分词语，但没有抓住作者最后明确提出的建议。",
+      "tip": "原文与原题为公开真题转载；提示与中文解析由 AI 补充。"
+    }
+  ],
+  "zhSummary": [],
+  "answers": {},
+  "notes": []
+}

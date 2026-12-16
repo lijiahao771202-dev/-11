@@ -1,0 +1,875 @@
+{
+  "id": "cet6-real-202412-set3-left-brain-right-brain",
+  "title": "2024年12月六级真题 · 左脑型与右脑型的迷思",
+  "level": "六级 · 仔细阅读",
+  "subtitle": "第3套 · Section C · Passage One · 第46–50题",
+  "exam": {
+    "type": "CET-6",
+    "year": 2024,
+    "month": 12,
+    "set": 3,
+    "passage": 1
+  },
+  "source": {
+    "kind": "past-paper",
+    "path": "六级真题/2024年12月英语六级真题及答案解析（三套全）/2024年12月第3套英语六级真题.pdf",
+    "answerPath": "六级真题/2024年12月英语六级真题及答案解析（三套全）/2024年12月第3套英语六级真题解析.pdf",
+    "page": "原卷 PDF 第 4–5 页",
+    "materialLabel": "2024年12月六级第3套 · 本地真题原卷",
+    "setNumberNote": "原卷 PDF 第 4–5 页。答案依据同套配套解析。"
+  },
+  "paragraphs": [
+    {
+      "label": "P1",
+      "sentences": [
+        {
+          "sid": "p1s1",
+          "html": "There are hundreds of personality quizzes online that assert they can ascertain whether the right or left half of your brain is dominant."
+        },
+        {
+          "sid": "p1s2",
+          "html": "Left-brained people are supposedly logical and excel at language and math while right-brained people are more imaginative, emotionally intelligent and skilled with spatial reasoning."
+        },
+        {
+          "sid": "p1s3",
+          "html": "There's just one problem: That's not how brains work."
+        }
+      ]
+    },
+    {
+      "label": "P2",
+      "sentences": [
+        {
+          "sid": "p2s1",
+          "html": "Popular science enthusiasts sort of took this idea and ran with it, and it's become woven in popular culture now, and it's not going away."
+        }
+      ]
+    },
+    {
+      "label": "P3",
+      "sentences": [
+        {
+          "sid": "p3s1",
+          "html": "Despite this enduring belief, there's no such thing as being “right-brained” or “left-brained”."
+        },
+        {
+          "sid": "p3s2",
+          "html": "Whether you're someone who tends more towards creativity or logic has nothing to do with one hemisphere of your brain being dominant over the other."
+        },
+        {
+          "sid": "p3s3",
+          "html": "But the actual science of how the two halves of our brains work together is sometimes stranger than fiction."
+        }
+      ]
+    },
+    {
+      "label": "P4",
+      "sentences": [
+        {
+          "sid": "p4s1",
+          "html": "The human brain is divided into two hemispheres, the left and right."
+        },
+        {
+          "sid": "p4s2",
+          "html": "In all vertebrate (脊椎的) animals, the right hemisphere controls the left side of the body and vice versa."
+        },
+        {
+          "sid": "p4s3",
+          "html": "And scientists have long known, thanks to the behaviors of patients who suffered brain injuries, that different areas of the brain do different things."
+        }
+      ]
+    },
+    {
+      "label": "P5",
+      "sentences": [
+        {
+          "sid": "p5s1",
+          "html": "But many scientists struggled with this idea, because the very suggestion that the left and right halves of the brain operate differently disrupted the idea that nature tends toward perfect symmetry."
+        }
+      ]
+    },
+    {
+      "label": "P6",
+      "sentences": [
+        {
+          "sid": "p6s1",
+          "html": "Work by neuroscientists (神经科学家) has revealed the importance of different hemispheres of the brain for different activities."
+        },
+        {
+          "sid": "p6s2",
+          "html": "However, their research quickly saw some misinterpretations in the general public: Some presumed creative people must be right-brained and logical people left-brained."
+        },
+        {
+          "sid": "p6s3",
+          "html": "It is proven that not only is personality unrelated to the different halves of the brain, but people aren't really right- or left-brained to begin with."
+        },
+        {
+          "sid": "p6s4",
+          "html": "The idea that we have left-dominant people and right-dominant people, and that this is related to personality, is categorically false."
+        },
+        {
+          "sid": "p6s5",
+          "html": "That's never been supported in the neuroscience community."
+        },
+        {
+          "sid": "p6s6",
+          "html": "Neuroscientists don't believe that and never have."
+        }
+      ]
+    },
+    {
+      "label": "P7",
+      "sentences": [
+        {
+          "sid": "p7s1",
+          "html": "What scientists learned is that there are really important differences between the left hemisphere and the right hemisphere."
+        },
+        {
+          "sid": "p7s2",
+          "html": "It's just that they have nothing to do with personality or whether cognitive strategy is more logical or free spirited or creative."
+        },
+        {
+          "sid": "p7s3",
+          "html": "While researchers have shown the limitations of how the hemispheres of our brains influence our lives, it's not difficult to understand the appeal of such ideas."
+        },
+        {
+          "sid": "p7s4",
+          "html": "People are endlessly fascinated by themselves and their friends, and the subtle differences in how people think about the world are really meaningful to them."
+        },
+        {
+          "sid": "p7s5",
+          "html": "When you come up with an online quiz that tells us something about ourselves, we're drawn to that."
+        },
+        {
+          "sid": "p7s6",
+          "html": "It's irresistible."
+        },
+        {
+          "sid": "p7s7",
+          "html": "But you have to take it with an enormous grain of salt."
+        }
+      ]
+    }
+  ],
+  "questions": [
+    {
+      "number": 46,
+      "prompt": "What do numerous personality quizzes online claim they are able to do?",
+      "options": [
+        "A) Distinguish between the two hemispheres of one's brain.",
+        "B) Determine whether one is left-brained or right-brained.",
+        "C) Tell if one is more of a linguist or of a mathematician.",
+        "D) Ascertain how one's brain performs different tasks."
+      ],
+      "promptZh": "网上大量性格测试声称自己能做什么？",
+      "optionsZh": [
+        "分辨一个人大脑的左右半球。",
+        "判断一个人是左脑型还是右脑型。",
+        "判断一个人更像语言学家还是数学家。",
+        "弄清大脑怎样执行不同任务。"
+      ],
+      "answerIndex": 1,
+      "evidenceSid": "p1s1",
+      "cat": "左脑型与右脑型的迷思 · 细节理解",
+      "pill": "细节理解",
+      "hints": [
+        {
+          "title": "回到原文",
+          "body": "定位首句 assert 的具体内容。"
+        }
+      ],
+      "explain": "测验声称能找出哪一半占主导，对应判断所谓左脑型或右脑型。"
+    },
+    {
+      "number": 47,
+      "prompt": "What does the author say is sometimes stranger than fiction?",
+      "options": [
+        "A) How one hemisphere of the brain impacts creativity.",
+        "B) How the two halves of our brains work alternately.",
+        "C) How the two hemispheres of our brains cooperate.",
+        "D) How one half of the brain dominates the other."
+      ],
+      "promptZh": "作者说什么事有时比虚构故事还离奇？",
+      "optionsZh": [
+        "一个大脑半球怎样影响创造力。",
+        "大脑两半如何交替工作。",
+        "左右两个大脑半球如何合作。",
+        "一个半球怎样主宰另一个半球。"
+      ],
+      "answerIndex": 2,
+      "evidenceSid": "p3s3",
+      "cat": "左脑型与右脑型的迷思 · 同义改写",
+      "pill": "同义改写",
+      "hints": [
+        {
+          "title": "回到原文",
+          "body": "找 stranger than fiction 前面真正被描述的内容。"
+        }
+      ],
+      "explain": "work together 对应 cooperate，作者讨论的是半球协作。"
+    },
+    {
+      "number": 48,
+      "prompt": "Why did many scientists have difficulty endorsing the idea that different areas of the brain do different things?",
+      "options": [
+        "A) It contradicts the assumption that the two hemispheres of the brain are symmetrical.",
+        "B) It dismisses the view that the universe has been evolving in a consistent manner.",
+        "C) It is in conflict with the suggestion that the left and right halves of the brain work together.",
+        "D) It disrupts the idea that the right hemisphere of the brain controls the left side of the body."
+      ],
+      "promptZh": "为什么许多科学家很难认可大脑不同区域有不同功能的说法？",
+      "optionsZh": [
+        "它跟脑半球对称的假设矛盾。",
+        "它否定宇宙始终以一致方式演进的观点。",
+        "它与左右脑协作的说法冲突。",
+        "它冲击右脑控制左身的观点。"
+      ],
+      "answerIndex": 0,
+      "evidenceSid": "p5s1",
+      "cat": "左脑型与右脑型的迷思 · 原因定位",
+      "pill": "原因定位",
+      "hints": [
+        {
+          "title": "回到原文",
+          "body": "看 because 后新的说法动摇了哪个旧观念。"
+        }
+      ],
+      "explain": "左右半球功能不一样，挑战科学家当时关于自然趋向完美对称的假设。"
+    },
+    {
+      "number": 49,
+      "prompt": "What belief have neuroscientists long rejected according to the passage?",
+      "options": [
+        "A) There are left-dominant people and right-dominant people with different personalities.",
+        "B) There are noticeable differences between the left and right hemispheres of the brain.",
+        "C) One's personality is hardly related to the different halves of the brain.",
+        "D) Different areas of the brain are responsible for different activities."
+      ],
+      "promptZh": "按文章，神经科学家长期否定哪种看法？",
+      "optionsZh": [
+        "人可分为左脑占主导和右脑占主导两类，性格各不相同。",
+        "左右大脑半球有明显差异。",
+        "个性跟大脑两半几乎没关系。",
+        "不同脑区负责不同活动。"
+      ],
+      "answerIndex": 0,
+      "evidenceSid": "p6s4",
+      "cat": "左脑型与右脑型的迷思 · 指代辨析",
+      "pill": "指代辨析",
+      "hints": [
+        {
+          "title": "回到原文",
+          "body": "找 categorically false，梳理前面的两个 that 给出的内容。"
+        }
+      ],
+      "explain": "遭否定的是把人按左或右半球主导来分类，再将类别与个性挂钩。从未否定大脑两半有不同功能。"
+    },
+    {
+      "number": 50,
+      "prompt": "What are we advised to do with an online quiz that tells us something about ourselves?",
+      "options": [
+        "A) Challenge its authority.",
+        "B) Scrutinize its originality.",
+        "C) Evaluate its popularity.",
+        "D) Question its reliability."
+      ],
+      "promptZh": "对于声称能告诉我们自身特点的在线测验，文章建议怎么对待？",
+      "optionsZh": [
+        "挑战它的权威。",
+        "审视它的原创性。",
+        "评估它的流行程度。",
+        "质疑它的可靠性。"
+      ],
+      "answerIndex": 3,
+      "evidenceSid": "p7s7",
+      "cat": "左脑型与右脑型的迷思 · 习语理解",
+      "pill": "习语理解",
+      "hints": [
+        {
+          "title": "回到原文",
+          "body": "结尾的 grain of salt 是习语，结合全文判断态度。"
+        }
+      ],
+      "explain": "习语的意思是不要照单全收，也就是保留对结果是否可信的判断。"
+    }
+  ],
+  "sentenceAnalysis": {
+    "p1s1": {
+      "translation": "网上有数百种性格测试，声称能判定你的大脑到底是哪一半占主导。",
+      "readingSteps": [
+        {
+          "en": "that assert they can ascertain",
+          "zh": "声称自己能确定的"
+        },
+        {
+          "en": "whether the right or left half of your brain is dominant",
+          "zh": "右半脑或左半脑是否占主导"
+        }
+      ],
+      "grammar": [
+        {
+          "label": "用法",
+          "focus": "that assert they can ascertain",
+          "body": "that 限定 quizzes，assert 是主张，ascertain 是查明。"
+        },
+        {
+          "label": "用法",
+          "focus": "whether the right or left half of your brain is dominant",
+          "body": "whether 引出两种可能。"
+        }
+      ]
+    },
+    "p1s2": {
+      "translation": "据说「左脑型」的人讲逻辑，擅长语言和数学，而「右脑型」的人想象力和情商更强，也更擅长空间推理。",
+      "readingSteps": [
+        {
+          "en": "are supposedly logical and excel at",
+          "zh": "据说讲逻辑并擅长……"
+        },
+        {
+          "en": "while right-brained people are more imaginative",
+          "zh": "而右脑型的人更有想象力"
+        }
+      ],
+      "grammar": [
+        {
+          "label": "用法",
+          "focus": "are supposedly logical and excel at",
+          "body": "supposedly 指按人们的说法，excel at 是在某方面表现出色。"
+        },
+        {
+          "label": "用法",
+          "focus": "while right-brained people are more imaginative",
+          "body": "while 在这里引出对比。"
+        }
+      ]
+    },
+    "p1s3": {
+      "translation": "只有一个问题：大脑并不是那样运作的。",
+      "readingSteps": [
+        {
+          "en": "That's not how brains work",
+          "zh": "大脑并不是那样运作的"
+        }
+      ],
+      "grammar": [
+        {
+          "label": "用法",
+          "focus": "That's not how brains work",
+          "body": "that 指上文流行说法，how 从句作表语。"
+        }
+      ]
+    },
+    "p2s1": {
+      "translation": "科普爱好者接过这个说法并大力传播。它如今融入了流行文化，也没有消失的迹象。",
+      "readingSteps": [
+        {
+          "en": "sort of took this idea and ran with it",
+          "zh": "接过这个想法并把它发挥开去"
+        },
+        {
+          "en": "it's become woven in popular culture",
+          "zh": "它已被编织进流行文化"
+        },
+        {
+          "en": "it's not going away",
+          "zh": "它没有要消失的迹象"
+        }
+      ],
+      "grammar": [
+        {
+          "label": "用法",
+          "focus": "sort of took this idea and ran with it",
+          "body": "sort of 让语气变得不那么绝对，run with an idea 是积极采用并推广。"
+        },
+        {
+          "label": "用法",
+          "focus": "it's become woven in popular culture",
+          "body": "it's 此处是 it has，woven 是 weave 的过去分词，比喻扎根到文化中。"
+        },
+        {
+          "label": "用法",
+          "focus": "it's not going away",
+          "body": "这里 it's 是 it is。"
+        }
+      ]
+    },
+    "p3s1": {
+      "translation": "尽管这一观念持久流传，所谓「右脑型」或「左脑型」的人其实并不存在。",
+      "readingSteps": [
+        {
+          "en": "Despite this enduring belief",
+          "zh": "尽管这一观念一直流传"
+        },
+        {
+          "en": "there's no such thing as being",
+          "zh": "没有所谓「是……」这回事"
+        }
+      ],
+      "grammar": [
+        {
+          "label": "用法",
+          "focus": "Despite this enduring belief",
+          "body": "despite 是介词，后接名词短语 this enduring belief。"
+        },
+        {
+          "label": "用法",
+          "focus": "there's no such thing as being",
+          "body": "as 引出被否定的类别。"
+        }
+      ]
+    },
+    "p3s2": {
+      "translation": "一个人偏创意还是偏逻辑，与大脑中一个半球是否比另一个占主导毫无关系。",
+      "readingSteps": [
+        {
+          "en": "Whether you're someone who tends more towards creativity or logic",
+          "zh": "你是更偏创意还是更偏逻辑的人"
+        },
+        {
+          "en": "has nothing to do with",
+          "zh": "与……毫无关系"
+        },
+        {
+          "en": "one hemisphere of your brain being dominant over the other",
+          "zh": "你的一侧脑半球相对于另一侧占主导"
+        }
+      ],
+      "grammar": [
+        {
+          "label": "用法",
+          "focus": "Whether you're someone who tends more towards creativity or logic",
+          "body": "whether 开头的整段作主语，who 修饰 someone。"
+        },
+        {
+          "label": "用法",
+          "focus": "has nothing to do with",
+          "body": "have nothing to do with 表示没有关联。"
+        },
+        {
+          "label": "用法",
+          "focus": "one hemisphere of your brain being dominant over the other",
+          "body": "being 短语是介词 with 的宾语，the other 指两个半球里的另一个。"
+        }
+      ]
+    },
+    "p3s3": {
+      "translation": "不过，关于左右脑如何协作的真实科学发现，有时候比虚构故事更离奇。",
+      "readingSteps": [
+        {
+          "en": "how the two halves of our brains work together",
+          "zh": "大脑的两个半球怎样协作"
+        },
+        {
+          "en": "stranger than fiction",
+          "zh": "比虚构故事还离奇"
+        }
+      ],
+      "grammar": [
+        {
+          "label": "用法",
+          "focus": "how the two halves of our brains work together",
+          "body": "how 从句说明研究内容。"
+        },
+        {
+          "label": "用法",
+          "focus": "stranger than fiction",
+          "body": "常见搭配，fiction 指虚构作品或编造的事。"
+        }
+      ]
+    },
+    "p4s1": {
+      "translation": "人脑分为两个半球，即左半球和右半球。",
+      "readingSteps": [
+        {
+          "en": "is divided into two hemispheres",
+          "zh": "被分成两个半球"
+        }
+      ],
+      "grammar": [
+        {
+          "label": "用法",
+          "focus": "is divided into two hemispheres",
+          "body": "divide A into B 在这里用被动。"
+        }
+      ]
+    },
+    "p4s2": {
+      "translation": "所有脊椎动物的右脑半球控制身体左侧，反过来也一样。",
+      "readingSteps": [
+        {
+          "en": "controls the left side of the body",
+          "zh": "控制身体左侧"
+        },
+        {
+          "en": "and vice versa",
+          "zh": "反之亦然"
+        }
+      ],
+      "grammar": [
+        {
+          "label": "用法",
+          "focus": "controls the left side of the body",
+          "body": "controls 的主语是 the right hemisphere。"
+        },
+        {
+          "label": "用法",
+          "focus": "and vice versa",
+          "body": "交换左右位置，指左半球控制右侧。"
+        }
+      ]
+    },
+    "p4s3": {
+      "translation": "根据脑损伤患者表现出来的行为，科学家早就知道大脑的不同区域做着不同的事。",
+      "readingSteps": [
+        {
+          "en": "thanks to the behaviors of patients who suffered brain injuries",
+          "zh": "得益于对脑部受伤病人行为的观察"
+        },
+        {
+          "en": "that different areas of the brain do different things",
+          "zh": "大脑不同区域功能不同"
+        }
+      ],
+      "grammar": [
+        {
+          "label": "用法",
+          "focus": "thanks to the behaviors of patients who suffered brain injuries",
+          "body": "thanks to 交代知识来源，who 修饰 patients。"
+        },
+        {
+          "label": "用法",
+          "focus": "that different areas of the brain do different things",
+          "body": "that 从句是 known 的内容。"
+        }
+      ]
+    },
+    "p5s1": {
+      "translation": "但许多科学家过去很难接受这一想法，因为左右脑以不同方式运作的说法本身冲击了「自然趋向完美对称」的观念。",
+      "readingSteps": [
+        {
+          "en": "struggled with this idea",
+          "zh": "难以接受这个想法"
+        },
+        {
+          "en": "the very suggestion that the left and right halves of the brain operate differently",
+          "zh": "单是大脑两侧运作不同的说法"
+        },
+        {
+          "en": "disrupted the idea that nature tends toward perfect symmetry",
+          "zh": "冲击了自然倾向完美对称的观念"
+        }
+      ],
+      "grammar": [
+        {
+          "label": "用法",
+          "focus": "struggled with this idea",
+          "body": "struggle with 强调在理解或接受上遇到困难。"
+        },
+        {
+          "label": "用法",
+          "focus": "the very suggestion that the left and right halves of the brain operate differently",
+          "body": "very 修饰 suggestion 表示就是这个说法本身，that 给出具体内容。"
+        },
+        {
+          "label": "用法",
+          "focus": "disrupted the idea that nature tends toward perfect symmetry",
+          "body": "disrupted 是主谓结构中的谓语，idea 后另一个 that 从句说明旧观念。"
+        }
+      ]
+    },
+    "p6s1": {
+      "translation": "神经科学家的工作揭示了大脑不同半球对不同活动的重要性。",
+      "readingSteps": [
+        {
+          "en": "has revealed the importance of",
+          "zh": "已经揭示……的重要性"
+        }
+      ],
+      "grammar": [
+        {
+          "label": "用法",
+          "focus": "has revealed the importance of",
+          "body": "主语中心是不可数名词 Work，因此用 has。"
+        }
+      ]
+    },
+    "p6s2": {
+      "translation": "然而，这些研究很快在公众中被部分曲解：有人推断，富有创意的人一定是右脑型，讲逻辑的人一定是左脑型。",
+      "readingSteps": [
+        {
+          "en": "their research quickly saw some misinterpretations",
+          "zh": "他们的研究很快遭到一些曲解"
+        },
+        {
+          "en": "creative people must be right-brained and logical people left-brained",
+          "zh": "有创造力的一定是右脑型，讲逻辑的一定是左脑型"
+        }
+      ],
+      "grammar": [
+        {
+          "label": "用法",
+          "focus": "their research quickly saw some misinterpretations",
+          "body": "saw 在此比喻经历某事。"
+        },
+        {
+          "label": "用法",
+          "focus": "creative people must be right-brained and logical people left-brained",
+          "body": "must be 是推断，第二项省略 must be。"
+        }
+      ]
+    },
+    "p6s3": {
+      "translation": "事实证明，个性和大脑的两半无关，而且人本来就没有左脑型或右脑型之分。",
+      "readingSteps": [
+        {
+          "en": "not only is personality unrelated to",
+          "zh": "个性不仅与……无关"
+        },
+        {
+          "en": "to begin with",
+          "zh": "本来、从一开始"
+        }
+      ],
+      "grammar": [
+        {
+          "label": "用法",
+          "focus": "not only is personality unrelated to",
+          "body": "not only 在从句起首使系动词 is 提到主语前。"
+        },
+        {
+          "label": "用法",
+          "focus": "to begin with",
+          "body": "强调后面讨论的分类前提本身站不住脚。"
+        }
+      ]
+    },
+    "p6s4": {
+      "translation": "认为有人左脑占主导，有人右脑占主导，而且这和个性相关，这种想法完全错误。",
+      "readingSteps": [
+        {
+          "en": "The idea that we have left-dominant people and right-dominant people",
+          "zh": "认为人可分为左脑和右脑占主导的想法"
+        },
+        {
+          "en": "that this is related to personality",
+          "zh": "而且这种区分还和个性有关"
+        },
+        {
+          "en": "is categorically false",
+          "zh": "是彻底错误的"
+        }
+      ],
+      "grammar": [
+        {
+          "label": "用法",
+          "focus": "The idea that we have left-dominant people and right-dominant people",
+          "body": "that 给出 idea 的内容。"
+        },
+        {
+          "label": "用法",
+          "focus": "that this is related to personality",
+          "body": "和前一个 that 并列，this 指双类型区分。"
+        },
+        {
+          "label": "用法",
+          "focus": "is categorically false",
+          "body": "categorically 表毫无疑问、完全。"
+        }
+      ]
+    },
+    "p6s5": {
+      "translation": "神经科学界从来没有支持过这种观点。",
+      "readingSteps": [
+        {
+          "en": "That's never been supported",
+          "zh": "那种说法从未得到支持"
+        }
+      ],
+      "grammar": [
+        {
+          "label": "用法",
+          "focus": "That's never been supported",
+          "body": "That's 是 That has，has been supported 为完成时被动。"
+        }
+      ]
+    },
+    "p6s6": {
+      "translation": "神经科学家不相信这一说法，也从来没相信过。",
+      "readingSteps": [
+        {
+          "en": "don't believe that and never have",
+          "zh": "现在不相信，以前也从未相信"
+        }
+      ],
+      "grammar": [
+        {
+          "label": "用法",
+          "focus": "don't believe that and never have",
+          "body": "never have 后承接前面的意义，省略 believed that。"
+        }
+      ]
+    },
+    "p7s1": {
+      "translation": "科学家发现，左右半球之间确实存在很重要的差别。",
+      "readingSteps": [
+        {
+          "en": "What scientists learned",
+          "zh": "科学家发现的内容"
+        },
+        {
+          "en": "there are really important differences",
+          "zh": "确实存在重要区别"
+        }
+      ],
+      "grammar": [
+        {
+          "label": "用法",
+          "focus": "What scientists learned",
+          "body": "what 从句整体作主语，is 后交代发现。"
+        },
+        {
+          "label": "用法",
+          "focus": "there are really important differences",
+          "body": "there are 表存在。"
+        }
+      ]
+    },
+    "p7s2": {
+      "translation": "只不过这些差别和性格无关，也不决定一个人思考时更讲逻辑、更随性还是更有创造力。",
+      "readingSteps": [
+        {
+          "en": "It's just that",
+          "zh": "只是说……"
+        },
+        {
+          "en": "whether cognitive strategy is more logical or free spirited or creative",
+          "zh": "思考方式是更讲逻辑、更自由随性还是更富创意"
+        }
+      ],
+      "grammar": [
+        {
+          "label": "用法",
+          "focus": "It's just that",
+          "body": "把语气收窄，解释为什么两半脑功能确有差异却不支持性格分类。"
+        },
+        {
+          "label": "用法",
+          "focus": "whether cognitive strategy is more logical or free spirited or creative",
+          "body": "whether 引出需要比较的三种方式。"
+        }
+      ]
+    },
+    "p7s3": {
+      "translation": "虽然研究人员指出大脑半球对生活的影响有限，不过不难理解这类说法为什么吸引人。",
+      "readingSteps": [
+        {
+          "en": "While researchers have shown the limitations",
+          "zh": "虽然研究人员已指出局限"
+        },
+        {
+          "en": "it's not difficult to understand the appeal",
+          "zh": "不难理解它的吸引力"
+        }
+      ],
+      "grammar": [
+        {
+          "label": "用法",
+          "focus": "While researchers have shown the limitations",
+          "body": "while 此处表示让步。"
+        },
+        {
+          "label": "用法",
+          "focus": "it's not difficult to understand the appeal",
+          "body": "it 作形式主语，to understand 才是实际主语。"
+        }
+      ]
+    },
+    "p7s4": {
+      "translation": "人们对自己和朋友总是充满好奇。大家看待世界方式的细微区别，在他们看来很有意义。",
+      "readingSteps": [
+        {
+          "en": "are endlessly fascinated by",
+          "zh": "一直对……着迷"
+        },
+        {
+          "en": "the subtle differences in how people think about the world",
+          "zh": "人们思考世界方式的细微差异"
+        }
+      ],
+      "grammar": [
+        {
+          "label": "用法",
+          "focus": "are endlessly fascinated by",
+          "body": "be fascinated by 是被……深深吸引。"
+        },
+        {
+          "label": "用法",
+          "focus": "the subtle differences in how people think about the world",
+          "body": "in 后的 how 从句说明差异体现在哪里。"
+        }
+      ]
+    },
+    "p7s5": {
+      "translation": "当你弄出一个说能告诉我们自身特点的在线测试，我们就会被它吸引。",
+      "readingSteps": [
+        {
+          "en": "come up with an online quiz",
+          "zh": "想出一个在线测试"
+        },
+        {
+          "en": "we're drawn to that",
+          "zh": "我们被它吸引"
+        }
+      ],
+      "grammar": [
+        {
+          "label": "用法",
+          "focus": "come up with an online quiz",
+          "body": "come up with 表想出、提出。"
+        },
+        {
+          "label": "用法",
+          "focus": "we're drawn to that",
+          "body": "be drawn to 是被某事吸引，that 指由测试了解自己的承诺。"
+        }
+      ]
+    },
+    "p7s6": {
+      "translation": "它让人很难抗拒。",
+      "readingSteps": [
+        {
+          "en": "It's irresistible",
+          "zh": "它很难让人抗拒"
+        }
+      ],
+      "grammar": [
+        {
+          "label": "用法",
+          "focus": "It's irresistible",
+          "body": "irresistible 由 ir- 否定前缀和 resist 构成。"
+        }
+      ]
+    },
+    "p7s7": {
+      "translation": "但你必须对结果保持很大程度的怀疑。",
+      "readingSteps": [
+        {
+          "en": "take it with an enormous grain of salt",
+          "zh": "对这种测试结果大打折扣"
+        }
+      ],
+      "grammar": [
+        {
+          "label": "用法",
+          "focus": "take it with an enormous grain of salt",
+          "body": "习语 take sth with a grain of salt 指别全信。enormous 加强语气。"
+        }
+      ]
+    }
+  },
+  "queued": true,
+  "answers": {},
+  "notes": [],
+  "addedAt": "2026-12-07T23:53:18.286948+08:00"
+}

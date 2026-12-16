@@ -1,0 +1,1042 @@
+{
+  "id": "cet4-real-202306-set1-ambition",
+  "title": "2023年6月四级真题 · 创业者的雄心与失败",
+  "level": "CET-4 真题阅读",
+  "subtitle": "第1套 · Section C · Passage Two · 第51—55题",
+  "exam": {
+    "type": "CET-4",
+    "year": 2023,
+    "month": 6,
+    "set": 1,
+    "passage": 2
+  },
+  "source": {
+    "kind": "past-paper",
+    "path": "四级真题/2023年6月CET4/2023年6月大学英语四级考试真题 卷1 .pdf",
+    "answerPath": "四级真题/2023年6月CET4/2023年6月大学英语四级考试答案及解析 卷1 .pdf",
+    "materialLabel": "2023年6月四级真题第1套（本地原卷与答案解析）",
+    "page": "原卷印刷第7—8页，Section C Passage Two；答案解析 PDF 第13—14页"
+  },
+  "paragraphs": [
+    {
+      "label": "P1",
+      "sentences": [
+        {
+          "sid": "p1s1",
+          "html": "Most of us in the entrepreneurial community are blessed—or cursed—with higher-than-average ambition."
+        },
+        {
+          "sid": "p1s2",
+          "html": "Ambitious people strongly desire accomplishments and are willing to take more risks and spend more effort to get them."
+        }
+      ]
+    },
+    {
+      "label": "P2",
+      "sentences": [
+        {
+          "sid": "p2s1",
+          "html": "Overall, this is a positive quality, especially for people trying to build their own businesses."
+        },
+        {
+          "sid": "p2s2",
+          "html": "Apparently, if you're more naturally driven to set goals, you are more likely to succeed."
+        }
+      ]
+    },
+    {
+      "label": "P3",
+      "sentences": [
+        {
+          "sid": "p3s1",
+          "html": "Actually, this isn't always the case."
+        },
+        {
+          "sid": "p3s2",
+          "html": "In fact, in some cases, extreme ambition may end up doing more harm than good."
+        }
+      ]
+    },
+    {
+      "label": "P4",
+      "sentences": [
+        {
+          "sid": "p4s1",
+          "html": "One major side effect of excessive ambition is the tendency to focus too determinedly on one particular vision or end goal."
+        },
+        {
+          "sid": "p4s2",
+          "html": "This is problematic because it hinders your ability to adapt to new circumstances, which is vital if you want to be a successful entrepreneur."
+        },
+        {
+          "sid": "p4s3",
+          "html": "If a new competitor emerges to threaten your business, you may need to change direction, even if that means straying from your original vision."
+        },
+        {
+          "sid": "p4s4",
+          "html": "If you have too much ambition, you'll find this hard, if not impossible."
+        }
+      ]
+    },
+    {
+      "label": "P5",
+      "sentences": [
+        {
+          "sid": "p5s1",
+          "html": "Few people are successful when they try to build their first brand."
+        },
+        {
+          "sid": "p5s2",
+          "html": "Unfortunately, for the most ambitious entrepreneurs, a failure is seen as disastrous, and impossible to recover from."
+        }
+      ]
+    },
+    {
+      "label": "P6",
+      "sentences": [
+        {
+          "sid": "p6s1",
+          "html": "It's a clear departure from the intended plan toward the intended goal."
+        },
+        {
+          "sid": "p6s2",
+          "html": "For people with limited ambition, however, failure is viewed as something closer to reality."
+        },
+        {
+          "sid": "p6s3",
+          "html": "Remember, failure is inevitable, and every failure you survive is a learning experience."
+        }
+      ]
+    },
+    {
+      "label": "P7",
+      "sentences": [
+        {
+          "sid": "p7s1",
+          "html": "Ambitious people tend to be more materialistically successful than their non-ambitious counterparts."
+        },
+        {
+          "sid": "p7s2",
+          "html": "However, they're only slightly happier than their less-ambitious counterparts, and tend to live significantly shorter lives."
+        }
+      ]
+    },
+    {
+      "label": "P8",
+      "sentences": [
+        {
+          "sid": "p8s1",
+          "html": "This implies that even though ambitious people are more likely to achieve conventional \"success,\" such success means nothing for their health and happiness—and if you don't have health and happiness, what else could possibly matter?"
+        }
+      ]
+    },
+    {
+      "label": "P9",
+      "sentences": [
+        {
+          "sid": "p9s1",
+          "html": "Clearly, some amount of ambition is good for your motivation."
+        }
+      ]
+    },
+    {
+      "label": "P10",
+      "sentences": [
+        {
+          "sid": "p10s1",
+          "html": "Without any ambition, you wouldn't start your own business, set or achieve goals and get far in life."
+        }
+      ]
+    },
+    {
+      "label": "P11",
+      "sentences": [
+        {
+          "sid": "p11s1",
+          "html": "But an excess of ambition can also be dangerous, putting you at risk of burnout, stubbornness and even a shorter life."
+        }
+      ]
+    }
+  ],
+  "questions": [
+    {
+      "number": 51,
+      "prompt": "What does the author think of most entrepreneurs?",
+      "promptZh": "作者认为大多数创业者有什么特点？",
+      "options": [
+        "A) They are more willing to risk their own lives.",
+        "B) They are more ambitious than ordinary people.",
+        "C) They achieve greater nonconventional success.",
+        "D) They have more positive qualities than most of us."
+      ],
+      "optionsZh": [
+        "他们更愿意拿自己的生命冒险。",
+        "他们比普通人更有雄心。",
+        "他们取得了更大的非传统成功。",
+        "他们拥有比我们大多数人更多的积极品质。"
+      ],
+      "answerIndex": 1,
+      "evidenceSid": "p1s1",
+      "cat": "细节理解",
+      "pill": "定位段首",
+      "hints": [
+        {
+          "title": "看首句",
+          "body": "作者在第一句直接概括创业者群体的一个特点。注意 higher-than-average 修饰什么。"
+        },
+        {
+          "title": "对照题干",
+          "body": "most entrepreneurs 对应 most of us in the entrepreneurial community。找出原文明确提到高于平均水平的特征。"
+        }
+      ],
+      "explain": "答案是 B。作者说创业者群体具有 higher-than-average ambition，即雄心高于平均水平。A 把 take more risks（承担更多风险）扩大成拿生命冒险；C、D 都不是首句的信息。"
+    },
+    {
+      "number": 52,
+      "prompt": "What does the author imply by saying \"this isn't always the case\" (Line 1, Para. 3)?",
+      "promptZh": "作者说“情况并不总是如此”（第3段第1行），暗示了什么？",
+      "options": [
+        "A) Ambitious people may not have a greater chance of success.",
+        "B) Ambitious people may not have more positive qualities.",
+        "C) Entrepreneurs' ambition does as much good as harm.",
+        "D) Entrepreneurs are more naturally driven to success."
+      ],
+      "optionsZh": [
+        "有雄心的人未必更有可能成功。",
+        "有雄心的人未必拥有更多积极品质。",
+        "创业者的雄心带来的好处和坏处一样多。",
+        "创业者天生更受成功驱动。"
+      ],
+      "answerIndex": 0,
+      "evidenceSid": "p2s2",
+      "cat": "指代与推断",
+      "pill": "回指前句观点",
+      "hints": [
+        {
+          "title": "找 this 指什么",
+          "body": "回看第三段之前：作者刚说有目标驱动力的人更可能成功。this 指的是这条判断。"
+        },
+        {
+          "title": "顺着转折读",
+          "body": "Actually 和 In fact 继续修正“越有雄心越容易成功”的看法；选择能表达这个限定的选项。"
+        }
+      ],
+      "explain": "答案是 A。this 回指上一段“目标驱动力更强的人更可能成功”。作者紧接着说明这并非总成立：极端雄心有时弊大于利，因此不能认为有雄心的人一定更容易成功。"
+    },
+    {
+      "number": 53,
+      "prompt": "What does the author say is of extreme importance for one to become a successful entrepreneur?",
+      "promptZh": "作者认为，想成为成功的创业者，什么极其重要？",
+      "options": [
+        "A) Holding on to one's original vision.",
+        "B) Being able to adapt to new situations.",
+        "C) Focusing determinedly on one particular goal.",
+        "D) Avoiding radical change in one's career direction."
+      ],
+      "optionsZh": [
+        "坚持自己的最初愿景。",
+        "能够适应新的情况。",
+        "坚定地专注于某一个目标。",
+        "避免大幅改变自己的职业方向。"
+      ],
+      "answerIndex": 1,
+      "evidenceSid": "p4s2",
+      "cat": "细节理解",
+      "pill": "关系词定位",
+      "hints": [
+        {
+          "title": "找重要性表达",
+          "body": "第四段说明过度雄心的问题后，找 which is vital 中 vital 所指向的能力。"
+        },
+        {
+          "title": "识别能力",
+          "body": "which 回指前面的什么？关注 new circumstances 前的动词短语。"
+        }
+      ],
+      "explain": "答案是 B。作者指出，适应新情况对成功创业至关重要（adapt to new circumstances, which is vital）。A、C、D 恰好描述过度执着的表现，和作者强调的适应能力相反。"
+    },
+    {
+      "number": 54,
+      "prompt": "How do the most ambitious entrepreneurs regard failure in their endeavor?",
+      "promptZh": "最有雄心的创业者怎样看待创业中的失败？",
+      "options": [
+        "A) It will awaken them to reality.",
+        "B) It is a lesson they have to learn.",
+        "C) It means the end of their career.",
+        "D) It will result in a slow recovery."
+      ],
+      "optionsZh": [
+        "失败会让他们认清现实。",
+        "失败是他们必须吸取的一课。",
+        "失败意味着他们的事业走到尽头。",
+        "失败会导致缓慢的恢复过程。"
+      ],
+      "answerIndex": 2,
+      "evidenceSid": "p5s2",
+      "cat": "细节理解",
+      "pill": "态度与措辞",
+      "hints": [
+        {
+          "title": "定位评价",
+          "body": "第五段区分了最有雄心的创业者和雄心有限者对失败的看法。看前者把失败视为什么。"
+        },
+        {
+          "title": "抓程度词",
+          "body": "disastrous 和 impossible to recover from 传达的后果有多严重？哪项最接近这种看法？"
+        }
+      ],
+      "explain": "答案是 C。最有雄心的创业者把失败看成灾难，而且认为无法恢复，等同于事业终结。A、B 是下一段描述雄心有限者的现实看法；D 把无法恢复弱化成恢复缓慢。"
+    },
+    {
+      "number": 55,
+      "prompt": "What does the author advise us to do concerning ambition?",
+      "promptZh": "关于雄心，作者建议我们怎么做？",
+      "options": [
+        "A) Distinguish between conventional success and our life goal.",
+        "B) Follow the example of the most ambitious entrepreneurs.",
+        "C) Avoid taking unnecessary risks when starting a business.",
+        "D) Prioritize health and happiness over material success."
+      ],
+      "optionsZh": [
+        "区分传统意义上的成功与人生目标。",
+        "效仿最有雄心的创业者。",
+        "创业时避免承担不必要的风险。",
+        "把健康和幸福置于物质成功之上。"
+      ],
+      "answerIndex": 3,
+      "evidenceSid": "p8s1",
+      "cat": "作者观点",
+      "pill": "综合结论",
+      "hints": [
+        {
+          "title": "读最后两段",
+          "body": "作者承认适度雄心有好处，也提醒过度雄心的危险。找出他用健康、幸福和 conventional success 得出的判断。"
+        },
+        {
+          "title": "概括建议",
+          "body": "不要只盯住物质或传统意义上的成功；作者认为什么更值得优先维护？"
+        }
+      ],
+      "explain": "答案是 D。作者指出雄心带来的传统意义上的成功对健康和幸福没有价值，并在结尾提醒过度雄心可能导致倦怠、固执和寿命缩短。因此应优先看重健康与幸福，而不是物质成功。"
+    }
+  ],
+  "sentenceAnalysis": {
+    "p1s1": {
+      "translation": "创业者群体中的我们大多数人，都被赋予了——或者说被困在了——高于平均水平的雄心。",
+      "readingSteps": [
+        {
+          "en": "Most of us in the entrepreneurial community",
+          "zh": "创业者群体中的我们大多数人"
+        },
+        {
+          "en": "are blessed—or cursed—with",
+          "zh": "被赋予了——或者说被困在了——某种特质"
+        },
+        {
+          "en": "higher-than-average ambition",
+          "zh": "高于平均水平的雄心"
+        }
+      ],
+      "grammar": [
+        {
+          "focus": "are blessed—or cursed—with",
+          "label": "固定搭配与插入语气",
+          "body": "be blessed with 表示“有幸拥有”；作者立刻插入—or cursed—“或者说是种负担”，用幽默语气暗示雄心既可能是优点，也可能带来麻烦。with 后接拥有的特质。"
+        },
+        {
+          "focus": "higher-than-average ambition",
+          "label": "复合形容词",
+          "body": "higher-than-average 整体作定语，意思是“高于平均水平的”。句子主干是 Most of us are blessed—or cursed—with ambition。"
+        }
+      ]
+    },
+    "p1s2": {
+      "translation": "有雄心的人强烈渴望取得成就，也愿意承担更多风险、投入更多精力来实现这些成就。",
+      "readingSteps": [
+        {
+          "en": "Ambitious people strongly desire accomplishments",
+          "zh": "有雄心的人强烈渴望取得成就"
+        },
+        {
+          "en": "and are willing to take more risks",
+          "zh": "也愿意承担更多风险"
+        },
+        {
+          "en": "and spend more effort",
+          "zh": "并投入更多精力"
+        },
+        {
+          "en": "to get them",
+          "zh": "以取得这些成就"
+        }
+      ],
+      "grammar": [
+        {
+          "focus": "strongly desire accomplishments",
+          "label": "desire + 名词",
+          "body": "desire 是动词“渴望”，accomplishments 是其宾语，指成就或成果。"
+        },
+        {
+          "focus": "are willing to take more risks and spend more effort",
+          "label": "并列不定式",
+          "body": "be willing to do 表示“愿意做”。to take 与 spend 并列，共用 willing 后的不定式标记 to。"
+        },
+        {
+          "focus": "to get them",
+          "label": "目的不定式与代词指代",
+          "body": "to get them 说明承担风险、投入精力的目的；them 指 accomplishments，不是 risks。"
+        }
+      ]
+    },
+    "p2s1": {
+      "translation": "总的来说，这是一种积极的品质，尤其对那些努力建立自己企业的人而言。",
+      "readingSteps": [
+        {
+          "en": "Overall",
+          "zh": "总的来说"
+        },
+        {
+          "en": "this is a positive quality",
+          "zh": "这是一种积极的品质"
+        },
+        {
+          "en": "especially for people trying to build their own businesses",
+          "zh": "尤其对努力建立自己企业的人来说"
+        }
+      ],
+      "grammar": [
+        {
+          "focus": "this is a positive quality",
+          "label": "指代前文",
+          "body": "this 指上段所说的雄心。作者先作整体评价，后面 Apparently 开始解释为什么雄心看起来有帮助。"
+        },
+        {
+          "focus": "people trying to build their own businesses",
+          "label": "现在分词作后置定语",
+          "body": "trying to build 修饰 people，表示“正在努力建立自己企业的人”，可展开为 people who are trying to build。"
+        }
+      ]
+    },
+    "p2s2": {
+      "translation": "显然，如果一个人天生更有动力去设定目标，他就更可能成功。",
+      "readingSteps": [
+        {
+          "en": "Apparently",
+          "zh": "显然、看起来"
+        },
+        {
+          "en": "if you're more naturally driven to set goals",
+          "zh": "如果你天生更受驱动去设定目标"
+        },
+        {
+          "en": "you are more likely to succeed",
+          "zh": "你就更有可能成功"
+        }
+      ],
+      "grammar": [
+        {
+          "focus": "if you're more naturally driven to set goals",
+          "label": "if 条件从句",
+          "body": "if 从句提出条件，主句说明结果。be driven to do 表示“受驱动去做、很有动力去做”；naturally 表示这种倾向更像是天生的。"
+        },
+        {
+          "focus": "more likely to succeed",
+          "label": "be likely to do",
+          "body": "表示“更有可能成功”。这句话先呈现通常的直觉判断，第三段随后指出它并不总是成立。"
+        }
+      ]
+    },
+    "p3s1": {
+      "translation": "事实上，情况并不总是这样。",
+      "readingSteps": [
+        {
+          "en": "Actually",
+          "zh": "事实上"
+        },
+        {
+          "en": "this isn't always the case",
+          "zh": "情况并非总是如此"
+        }
+      ],
+      "grammar": [
+        {
+          "focus": "isn't always the case",
+          "label": "部分否定",
+          "body": "not always 表示“并非总是”，不是“从来都不是”。this 回指上段“越有目标驱动力就越可能成功”的说法。"
+        }
+      ]
+    },
+    "p3s2": {
+      "translation": "事实上，在某些情况下，过度的雄心最终可能弊大于利。",
+      "readingSteps": [
+        {
+          "en": "In fact, in some cases",
+          "zh": "事实上，在某些情况下"
+        },
+        {
+          "en": "extreme ambition",
+          "zh": "极端、过度的雄心"
+        },
+        {
+          "en": "may end up doing more harm than good",
+          "zh": "最终可能弊大于利"
+        }
+      ],
+      "grammar": [
+        {
+          "focus": "may end up doing",
+          "label": "end up + 动词 ing",
+          "body": "end up doing 表示“最后结果是……”。may 表示这种负面结果存在可能性。"
+        },
+        {
+          "focus": "more harm than good",
+          "label": "比较结构",
+          "body": "harm 和 good 在这里都是名词，分别指坏处与好处；more harm than good 即“坏处超过好处、弊大于利”。"
+        }
+      ]
+    },
+    "p4s1": {
+      "translation": "过度雄心的一个主要副作用，是容易过分执着于某个特定愿景或最终目标。",
+      "readingSteps": [
+        {
+          "en": "One major side effect of excessive ambition",
+          "zh": "过度雄心的一个主要副作用"
+        },
+        {
+          "en": "is the tendency",
+          "zh": "是这种倾向"
+        },
+        {
+          "en": "to focus too determinedly",
+          "zh": "过于坚定、甚至执拗地专注"
+        },
+        {
+          "en": "on one particular vision or end goal",
+          "zh": "于某个特定愿景或最终目标"
+        }
+      ],
+      "grammar": [
+        {
+          "focus": "One major side effect of excessive ambition",
+          "label": "of 短语说明所属",
+          "body": "中心词是 side effect；of excessive ambition 说明副作用来自什么。"
+        },
+        {
+          "focus": "is the tendency to focus",
+          "label": "名词 + 不定式",
+          "body": "主干为 One side effect is the tendency。to focus 不定式解释 tendency 的具体内容：专注于某件事。"
+        },
+        {
+          "focus": "too determinedly",
+          "label": "副词修饰动词",
+          "body": "determinedly 修饰 focus，表示坚定地；too 在这里指出程度过头，形成“过分执着”的负面含义。"
+        }
+      ]
+    },
+    "p4s2": {
+      "translation": "这会带来问题，因为它妨碍你适应新情况的能力；而如果你想成为成功的创业者，这种能力至关重要。",
+      "readingSteps": [
+        {
+          "en": "This is problematic",
+          "zh": "这会造成问题"
+        },
+        {
+          "en": "because it hinders your ability",
+          "zh": "因为它妨碍了你的能力"
+        },
+        {
+          "en": "to adapt to new circumstances",
+          "zh": "即适应新情况的能力"
+        },
+        {
+          "en": "which is vital",
+          "zh": "而这种能力至关重要"
+        },
+        {
+          "en": "if you want to be a successful entrepreneur",
+          "zh": "如果你想成为成功的创业者"
+        }
+      ],
+      "grammar": [
+        {
+          "focus": "because it hinders your ability",
+          "label": "because 引导原因",
+          "body": "it 指过度专注于单一目标的倾向。hinder 是“妨碍”；your ability 是宾语。"
+        },
+        {
+          "focus": "to adapt to new circumstances",
+          "label": "不定式说明 ability",
+          "body": "ability to do 表示“做某事的能力”，to adapt 是 ability 的具体内容。adapt to 是“适应”，to 是介词。"
+        },
+        {
+          "focus": "which is vital",
+          "label": "which 引导非限制性定语从句",
+          "body": "which 回指前面的适应新情况的能力，不是指某一种情况。vital 表示“至关重要的”。"
+        },
+        {
+          "focus": "if you want to be a successful entrepreneur",
+          "label": "条件从句",
+          "body": "if 从句说明适应能力在什么条件下特别重要。want to be 表示“想要成为”。"
+        }
+      ]
+    },
+    "p4s3": {
+      "translation": "如果出现一个新的竞争者威胁到你的企业，你可能需要改变方向，即使这意味着偏离最初的愿景。",
+      "readingSteps": [
+        {
+          "en": "If a new competitor emerges to threaten your business",
+          "zh": "如果出现一个新的竞争者来威胁你的企业"
+        },
+        {
+          "en": "you may need to change direction",
+          "zh": "你可能需要改变方向"
+        },
+        {
+          "en": "even if that means",
+          "zh": "即使那意味着"
+        },
+        {
+          "en": "straying from your original vision",
+          "zh": "偏离最初的愿景"
+        }
+      ],
+      "grammar": [
+        {
+          "focus": "emerges to threaten your business",
+          "label": "目的/结果不定式",
+          "body": "to threaten 说明竞争者出现后对企业造成的作用，可理解为“出现并威胁你的企业”。emerge 是“出现”。"
+        },
+        {
+          "focus": "may need to change direction",
+          "label": "need to do",
+          "body": "need to do 表示“需要做”。may 使判断保留可能性，而不是说任何竞争者出现都必须转向。"
+        },
+        {
+          "focus": "even if that means",
+          "label": "让步条件",
+          "body": "even if 表示“即使”。that 指改变方向这件事；mean 后接动名词 straying，意为“意味着偏离”。"
+        },
+        {
+          "focus": "straying from your original vision",
+          "label": "stray from",
+          "body": "stray from 表示“偏离、背离”。这里并非道德上的背叛，而是经营方向不再完全沿着原计划。"
+        }
+      ]
+    },
+    "p4s4": {
+      "translation": "如果你的雄心过强，你会觉得这很难做到，甚至可能根本做不到。",
+      "readingSteps": [
+        {
+          "en": "If you have too much ambition",
+          "zh": "如果你的雄心过强"
+        },
+        {
+          "en": "you'll find this hard",
+          "zh": "你会觉得这件事很难"
+        },
+        {
+          "en": "if not impossible",
+          "zh": "甚至可以说几乎不可能"
+        }
+      ],
+      "grammar": [
+        {
+          "focus": "you'll find this hard",
+          "label": "find + 宾语 + 形容词",
+          "body": "find 在这里是“觉得、认为”，this 是宾语，hard 是宾语补足语。this 指前一句提到的改变方向、偏离原愿景。"
+        },
+        {
+          "focus": "if not impossible",
+          "label": "省略结构",
+          "body": "完整意思是 if it is not impossible，字面为“即便不至于不可能”。这是委婉加强语气的插入说法，整体可译为“甚至几乎不可能”。"
+        }
+      ]
+    },
+    "p5s1": {
+      "translation": "尝试打造第一个品牌时，很少有人能成功。",
+      "readingSteps": [
+        {
+          "en": "Few people are successful",
+          "zh": "成功的人很少"
+        },
+        {
+          "en": "when they try to build their first brand",
+          "zh": "当他们试图打造第一个品牌时"
+        }
+      ],
+      "grammar": [
+        {
+          "focus": "Few people are successful",
+          "label": "few 与 a few",
+          "body": "few + 可数名词复数表示“几乎没有、很少”，含否定意味。这里不是 a few（有一些）。"
+        },
+        {
+          "focus": "when they try to build their first brand",
+          "label": "when 时间从句",
+          "body": "when 从句说明成功与否所对应的情境。they 指尝试创业的人。"
+        }
+      ]
+    },
+    "p5s2": {
+      "translation": "遗憾的是，对最有雄心的创业者来说，一次失败会被视为灾难，而且是无法恢复的。",
+      "readingSteps": [
+        {
+          "en": "Unfortunately, for the most ambitious entrepreneurs",
+          "zh": "遗憾的是，对最有雄心的创业者而言"
+        },
+        {
+          "en": "a failure is seen as disastrous",
+          "zh": "一次失败会被看作灾难"
+        },
+        {
+          "en": "and impossible to recover from",
+          "zh": "而且被认为无法从中恢复"
+        }
+      ],
+      "grammar": [
+        {
+          "focus": "is seen as disastrous",
+          "label": "被动语态 + as",
+          "body": "see A as B 表示“把 A 看作 B”；被动为 A is seen as B。disastrous 是形容词“灾难性的”。"
+        },
+        {
+          "focus": "impossible to recover from",
+          "label": "不定式与介词后置",
+          "body": "and 连接两个对 failure 的判断。recover from failure 是“从失败中恢复”；from 留在句末，逻辑上仍与 recover 搭配。"
+        }
+      ]
+    },
+    "p6s1": {
+      "translation": "这明显偏离了原本计划通往的目标。",
+      "readingSteps": [
+        {
+          "en": "It's a clear departure",
+          "zh": "这明显是一种偏离"
+        },
+        {
+          "en": "from the intended plan",
+          "zh": "偏离了原定计划"
+        },
+        {
+          "en": "toward the intended goal",
+          "zh": "也就是原计划要实现的目标"
+        }
+      ],
+      "grammar": [
+        {
+          "focus": "a clear departure from",
+          "label": "departure from",
+          "body": "departure from 表示“偏离、背离”。It's 中 it 指前一句所说创业失败在雄心极强的人看来是灾难。"
+        },
+        {
+          "focus": "the intended plan toward the intended goal",
+          "label": "过去分词作定语",
+          "body": "intended 修饰 plan 和 goal，表示“预定的、原本打算的”。toward the intended goal 说明计划的方向。"
+        }
+      ]
+    },
+    "p6s2": {
+      "translation": "然而，对雄心有限的人来说，失败则被看作更贴近现实的事情。",
+      "readingSteps": [
+        {
+          "en": "For people with limited ambition",
+          "zh": "对于雄心有限的人"
+        },
+        {
+          "en": "however",
+          "zh": "然而"
+        },
+        {
+          "en": "failure is viewed as",
+          "zh": "失败被看作"
+        },
+        {
+          "en": "something closer to reality",
+          "zh": "一种更符合现实的事情"
+        }
+      ],
+      "grammar": [
+        {
+          "focus": "with limited ambition",
+          "label": "with 短语作后置修饰",
+          "body": "with limited ambition 修饰 people，表示“雄心有限的人”。"
+        },
+        {
+          "focus": "is viewed as",
+          "label": "被动语态 + as",
+          "body": "view A as B 是“把 A 看作 B”；这里使用被动语态，failure is viewed as ...。"
+        },
+        {
+          "focus": "something closer to reality",
+          "label": "形容词比较级后置",
+          "body": "closer to reality 修饰不定代词 something。closer 是 close 的比较级，表示失败对他们而言更符合现实预期。"
+        }
+      ]
+    },
+    "p6s3": {
+      "translation": "记住，失败不可避免，而每一次你挺过的失败都是一次学习经历。",
+      "readingSteps": [
+        {
+          "en": "Remember",
+          "zh": "记住"
+        },
+        {
+          "en": "failure is inevitable",
+          "zh": "失败不可避免"
+        },
+        {
+          "en": "and every failure you survive",
+          "zh": "而每一次你挺过的失败"
+        },
+        {
+          "en": "is a learning experience",
+          "zh": "都是一次学习经历"
+        }
+      ],
+      "grammar": [
+        {
+          "focus": "failure is inevitable",
+          "label": "主系表结构",
+          "body": "failure 是主语，is 是系动词，inevitable 是表语，意为“不可避免的”。"
+        },
+        {
+          "focus": "every failure you survive",
+          "label": "省略关系词的定语从句",
+          "body": "you survive 修饰 failure，可还原为 every failure that you survive。survive a failure 表示从失败中挺过来。"
+        },
+        {
+          "focus": "is a learning experience",
+          "label": "名词作表语",
+          "body": "主干是 every failure ... is a learning experience。作者把失败重新解释成可学习的经历。"
+        }
+      ]
+    },
+    "p7s1": {
+      "translation": "与缺乏雄心的人相比，有雄心的人往往在物质层面更成功。",
+      "readingSteps": [
+        {
+          "en": "Ambitious people tend to be",
+          "zh": "有雄心的人往往会"
+        },
+        {
+          "en": "more materialistically successful",
+          "zh": "在物质层面更成功"
+        },
+        {
+          "en": "than their non-ambitious counterparts",
+          "zh": "比起与他们相对应的、缺乏雄心的人"
+        }
+      ],
+      "grammar": [
+        {
+          "focus": "tend to be",
+          "label": "tend to do",
+          "body": "表示“往往会、倾向于”。这里说明一种总体趋势，不是对每个人的绝对判断。"
+        },
+        {
+          "focus": "than their non-ambitious counterparts",
+          "label": "比较对象",
+          "body": "counterparts 指对应的另一类人；their 指 ambitious people。non-ambitious counterparts 就是与有雄心者相对应的缺乏雄心者。"
+        }
+      ]
+    },
+    "p7s2": {
+      "translation": "然而，他们只比雄心较小的人幸福一点，而且往往寿命明显更短。",
+      "readingSteps": [
+        {
+          "en": "However",
+          "zh": "然而"
+        },
+        {
+          "en": "they're only slightly happier",
+          "zh": "他们只幸福一点点"
+        },
+        {
+          "en": "than their less-ambitious counterparts",
+          "zh": "比起雄心较小的对应群体"
+        },
+        {
+          "en": "and tend to live significantly shorter lives",
+          "zh": "而且往往寿命明显更短"
+        }
+      ],
+      "grammar": [
+        {
+          "focus": "only slightly happier",
+          "label": "程度副词修饰比较级",
+          "body": "happier 是比较级；only slightly 表示差距很小，即“只稍微更幸福一些”。"
+        },
+        {
+          "focus": "and tend to live",
+          "label": "并列谓语",
+          "body": "they 是主语，后面并列两个谓语：are happier 与 tend to live。第二个 than 引出比较对象。"
+        },
+        {
+          "focus": "significantly shorter lives",
+          "label": "副词修饰比较级",
+          "body": "shorter 修饰 lives；significantly 强调寿命差距明显。"
+        }
+      ]
+    },
+    "p8s1": {
+      "translation": "这说明，尽管有雄心的人更可能取得传统意义上的“成功”，这种成功对他们的健康和幸福却毫无意义；而如果没有健康和幸福，还有什么可能真正重要呢？",
+      "readingSteps": [
+        {
+          "en": "This implies that",
+          "zh": "这说明"
+        },
+        {
+          "en": "even though ambitious people are more likely to achieve conventional \"success,\"",
+          "zh": "尽管有雄心的人更可能取得传统意义上的“成功”"
+        },
+        {
+          "en": "such success means nothing for their health and happiness",
+          "zh": "这种成功对他们的健康和幸福却毫无意义"
+        },
+        {
+          "en": "and if you don't have health and happiness",
+          "zh": "而如果没有健康与幸福"
+        },
+        {
+          "en": "what else could possibly matter?",
+          "zh": "还有什么可能真正重要呢？"
+        }
+      ],
+      "grammar": [
+        {
+          "focus": "This implies that",
+          "label": "imply + that 宾语从句",
+          "body": "This 总结前文“有雄心的人物质上更成功，但只稍微更幸福且寿命更短”的对比。that 后是作者推出的结论。"
+        },
+        {
+          "focus": "even though ambitious people are more likely to achieve conventional \"success,\"",
+          "label": "even though 引导让步从句",
+          "body": "even though 后接完整主谓句，表示“尽管”。它与前面的 Despite this 结构不同：despite 是介词，后接名词或动名词；even though 是连词，后接句子。"
+        },
+        {
+          "focus": "such success means nothing for their health and happiness",
+          "label": "主句与指代",
+          "body": "主句主语是 such success，指传统意义上的成功；means nothing for 表示“对……毫无意义/没有帮助”。their 指 ambitious people。"
+        },
+        {
+          "focus": "if you don't have health and happiness",
+          "label": "if 条件从句与泛指 you",
+          "body": "这里的 you 是泛指“一个人/你我任何人”，不是特指读者。作者把健康和幸福设为衡量成功价值的条件。"
+        },
+        {
+          "focus": "what else could possibly matter?",
+          "label": "反问句",
+          "body": "what else 是“还有什么”；could possibly matter 表示“可能重要”。反问表达作者的强调：若失去健康和幸福，其他成就便不重要。"
+        }
+      ]
+    },
+    "p9s1": {
+      "translation": "显然，一定程度的雄心有助于激励你。",
+      "readingSteps": [
+        {
+          "en": "Clearly",
+          "zh": "显然"
+        },
+        {
+          "en": "some amount of ambition",
+          "zh": "一定程度的雄心"
+        },
+        {
+          "en": "is good for your motivation",
+          "zh": "有助于你的动力"
+        }
+      ],
+      "grammar": [
+        {
+          "focus": "some amount of ambition",
+          "label": "amount of 表数量",
+          "body": "amount 常用于不可数名词，ambition 在这里作不可数抽象名词。some amount 表示“一定程度”，作者承认适度雄心有价值。"
+        },
+        {
+          "focus": "is good for your motivation",
+          "label": "be good for",
+          "body": "be good for 表示“对……有好处”。motivation 是动力、积极性。"
+        }
+      ]
+    },
+    "p10s1": {
+      "translation": "没有任何雄心，你就不会创业、设定或实现目标，也难以在人生中有所进展。",
+      "readingSteps": [
+        {
+          "en": "Without any ambition",
+          "zh": "如果完全没有雄心"
+        },
+        {
+          "en": "you wouldn't start your own business",
+          "zh": "你就不会创办自己的企业"
+        },
+        {
+          "en": "set or achieve goals",
+          "zh": "设定或实现目标"
+        },
+        {
+          "en": "and get far in life",
+          "zh": "也不会在人生中走得很远"
+        }
+      ],
+      "grammar": [
+        {
+          "focus": "Without any ambition",
+          "label": "without 引出条件",
+          "body": "without 是介词，后接名词短语，表达“如果没有……”。整个句子可理解为含蓄的条件句：如果没有雄心，就不会……。"
+        },
+        {
+          "focus": "you wouldn't start your own business",
+          "label": "wouldn't 表假设结果",
+          "body": "wouldn't 表示在“没有雄心”这一假设下不会发生的结果，不是过去时。"
+        },
+        {
+          "focus": "set or achieve goals and get far in life",
+          "label": "并列动词",
+          "body": "wouldn't 后并列 start, set, achieve, get；后面三个动词共享 wouldn't。get far in life 是“在人生中取得进展、有所成就”。"
+        }
+      ]
+    },
+    "p11s1": {
+      "translation": "但是，雄心过剩也可能很危险，让你面临倦怠、固执甚至寿命缩短的风险。",
+      "readingSteps": [
+        {
+          "en": "But an excess of ambition",
+          "zh": "但是，过度的雄心"
+        },
+        {
+          "en": "can also be dangerous",
+          "zh": "也可能很危险"
+        },
+        {
+          "en": "putting you at risk of",
+          "zh": "使你面临……的风险"
+        },
+        {
+          "en": "burnout, stubbornness and even a shorter life",
+          "zh": "倦怠、固执，甚至寿命缩短"
+        }
+      ],
+      "grammar": [
+        {
+          "focus": "an excess of ambition",
+          "label": "excess of",
+          "body": "excess of 表示“过量的、过度的……”。作者与前一句的 some amount 对照，收束全文观点：雄心适度有益，过度则危险。"
+        },
+        {
+          "focus": "putting you at risk of",
+          "label": "现在分词表示结果",
+          "body": "putting 补充说明过度雄心造成的后果。put someone at risk of 表示“使某人面临……风险”；of 后接并列名词。"
+        },
+        {
+          "focus": "burnout, stubbornness and even a shorter life",
+          "label": "并列后果",
+          "body": "burnout 是身心耗竭/倦怠；stubbornness 是固执；even 强调最后一个后果更严重。"
+        }
+      ]
+    }
+  },
+  "queued": true,
+  "answers": {},
+  "notes": []
+}

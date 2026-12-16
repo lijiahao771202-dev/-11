@@ -1,0 +1,260 @@
+{
+  "id": "article-economics-010-dictation-01",
+  "title": "柠檬市场 · 逆向选择、可信信号与制度边界",
+  "level": "其他",
+  "articleId": "knowledge-economics-010",
+  "modes": [
+    "dictation"
+  ],
+  "requestedAt": "2026-12-16T15:47:01+08:00",
+  "authorship": {
+    "assistant": "Antigravity"
+  },
+  "learnerRationale": "2026-12-16 用户明确要求为经济学第 07–10 课配备听写（未授权回译）。本组选 3 句约 18–22 词，覆盖 pull...off... / go broke / neither...nor... 与 eat up 等高频短语和因果限定。",
+  "source": {
+    "kind": "article-adaptation",
+    "materialLabel": "Asymmetric Information and the Market for Lemons: Why Good Sellers Get Pushed Out",
+    "path": "readings/knowledge-economics-010.json",
+    "page": "P3、P5、P6"
+  },
+  "questions": [
+    {
+      "id": "q1",
+      "english": "Owners of reliable used cars see a low average bid, face an immediate loss, and quietly pull their cars off the market.",
+      "chinese": "可靠二手车的车主看到偏低的平均出价，面临立刻亏损，便悄悄把车撤出市场。",
+      "dictationChunks": [
+        {
+          "start": 0,
+          "end": 5,
+          "chinese": "可靠二手车的车主"
+        },
+        {
+          "start": 5,
+          "end": 10,
+          "chinese": "看到偏低的平均出价"
+        },
+        {
+          "start": 10,
+          "end": 14,
+          "chinese": "面临立刻亏损"
+        },
+        {
+          "start": 14,
+          "end": 19,
+          "chinese": "并悄悄把他们的车"
+        },
+        {
+          "start": 19,
+          "end": 22,
+          "chinese": "撤出市场"
+        }
+      ],
+      "learningFocus": "三连并列谓语（see, face, and pull）；动词短语 pull ... off the market。",
+      "adaptationReason": "去掉具体美元数字与桃子比喻，直接用 reliable used cars 与 low average bid 保留逆向选择中好卖家退出的核心动作链。",
+      "hints": [
+        "主语是 Owners of reliable used cars，后面连着三个并列动词：see、face 和 pull。",
+        "末尾注意短语 pull ... off the market 表示“撤出市场”。"
+      ],
+      "vocabulary": [
+        {
+          "term": "average bid",
+          "meaning": "平均出价"
+        },
+        {
+          "term": "pull ... off the market",
+          "meaning": "把……撤出市场"
+        }
+      ],
+      "explanation": "三个并列谓语动词按心理与行动顺序展开（看到出价 → 面临亏损 → 撤出市场），pull...off the market 是核心短语边界。",
+      "source": {
+        "kind": "article-adaptation",
+        "materialLabel": "Asymmetric Information and the Market for Lemons: Why Good Sellers Get Pushed Out",
+        "path": "readings/knowledge-economics-010.json",
+        "page": "P3",
+        "sid": "p3s2",
+        "originalEnglish": "Owners of $10,000 peaches look at a $7,000 bid, realize they would take an immediate $3,000 loss, and quietly pull their cars off the market."
+      },
+      "dictationPhonetics": [
+        {
+          "index": 0,
+          "word": "Owners",
+          "ipa": "ˈoʊnərz",
+          "source": "CMUdict 美音词形条目，依据 ARPABET 人工转写；https://github.com/cmusphinx/cmudict；本地源 SHA-256 81917843c7f44ce2b094ac63873c2c7a4cf802040792c455ba3ca406891c3d22"
+        },
+        {
+          "index": 4,
+          "word": "cars",
+          "ipa": "kɑːrz",
+          "source": "CMUdict 美音词形条目，依据 ARPABET 人工转写；https://github.com/cmusphinx/cmudict；本地源 SHA-256 81917843c7f44ce2b094ac63873c2c7a4cf802040792c455ba3ca406891c3d22"
+        },
+        {
+          "index": 18,
+          "word": "cars",
+          "ipa": "kɑːrz",
+          "source": "CMUdict 美音词形条目，依据 ARPABET 人工转写；https://github.com/cmusphinx/cmudict；本地源 SHA-256 81917843c7f44ce2b094ac63873c2c7a4cf802040792c455ba3ca406891c3d22"
+        }
+      ]
+    },
+    {
+      "id": "q2",
+      "english": "Long-term warranties work as credible signals, because a seller of defective cars would quickly go broke paying for constant repairs.",
+      "chinese": "长期质保之所以能作为可信信号，是因为卖故障车的卖家在不断支付维修费时会很快破产。",
+      "dictationChunks": [
+        {
+          "start": 0,
+          "end": 3,
+          "chinese": "长期质保"
+        },
+        {
+          "start": 3,
+          "end": 7,
+          "chinese": "能充当可信信号"
+        },
+        {
+          "start": 7,
+          "end": 13,
+          "chinese": "因为卖故障车的卖家"
+        },
+        {
+          "start": 13,
+          "end": 17,
+          "chinese": "会很快破产"
+        },
+        {
+          "start": 17,
+          "end": 21,
+          "chinese": "在支付不断维修的费用时"
+        }
+      ],
+      "learningFocus": "work as 搭配；would 虚拟条件结果；go broke doing 固定结构。",
+      "adaptationReason": "把 lemon dealer 替换为更直白的 seller of defective cars，把 honoring 替换为 paying for，完整保留昂贵信号难以模仿的逻辑。",
+      "hints": [
+        "主句是 Long-term warranties work as credible signals。",
+        "because 从句中注意 would quickly go broke 后接分词 paying for。"
+      ],
+      "vocabulary": [
+        {
+          "term": "warranty",
+          "meaning": "保修；质保"
+        },
+        {
+          "term": "go broke",
+          "meaning": "破产；身无分文"
+        }
+      ],
+      "explanation": "Long-term 按词格规则拆为两个词格；would 表示反事实假设后果，go broke paying for... 点明低质量卖家模仿质保的代价高到无法承受。",
+      "source": {
+        "kind": "article-adaptation",
+        "materialLabel": "Asymmetric Information and the Market for Lemons: Why Good Sellers Get Pushed Out",
+        "path": "readings/knowledge-economics-010.json",
+        "page": "P5",
+        "sid": "p5s3",
+        "originalEnglish": "Long-term warranties, generous money-back guarantees, and hard-won brand reputations all serve as credible signals, since a lemon dealer would go broke honoring constant repairs."
+      },
+      "dictationPhonetics": [
+        {
+          "index": 2,
+          "word": "warranties",
+          "ipa": "ˈwɔːrəntiz",
+          "source": "CMUdict 美音词形条目，依据 ARPABET 人工转写；https://github.com/cmusphinx/cmudict；本地源 SHA-256 81917843c7f44ce2b094ac63873c2c7a4cf802040792c455ba3ca406891c3d22"
+        },
+        {
+          "index": 12,
+          "word": "cars",
+          "ipa": "kɑːrz",
+          "source": "CMUdict 美音词形条目，依据 ARPABET 人工转写；https://github.com/cmusphinx/cmudict；本地源 SHA-256 81917843c7f44ce2b094ac63873c2c7a4cf802040792c455ba3ca406891c3d22"
+        },
+        {
+          "index": 20,
+          "word": "repairs",
+          "ipa": "rɪˈpɛrz",
+          "source": "CMUdict 美音词形条目，依据 ARPABET 人工转写；https://github.com/cmusphinx/cmudict；本地源 SHA-256 81917843c7f44ce2b094ac63873c2c7a4cf802040792c455ba3ca406891c3d22"
+        }
+      ]
+    },
+    {
+      "id": "q3",
+      "english": "Inspections and warranties eat up real time and money, and dishonest sellers still try to game the system with fake reviews.",
+      "chinese": "检测和质保会消耗实实在在的时间与金钱，而不诚实的卖家仍会试图用虚假评价钻系统的空子。",
+      "dictationChunks": [
+        {
+          "start": 0,
+          "end": 3,
+          "chinese": "检测与质保"
+        },
+        {
+          "start": 3,
+          "end": 5,
+          "chinese": "会消耗掉"
+        },
+        {
+          "start": 5,
+          "end": 9,
+          "chinese": "实实在在的时间和金钱"
+        },
+        {
+          "start": 9,
+          "end": 12,
+          "chinese": "而不诚实的卖家"
+        },
+        {
+          "start": 12,
+          "end": 18,
+          "chinese": "仍会试图钻系统空子"
+        },
+        {
+          "start": 18,
+          "end": 21,
+          "chinese": "借助虚假评价"
+        }
+      ],
+      "learningFocus": "动词短语 eat up 与 game the system；still 保留持续风险限定。",
+      "adaptationReason": "精简 certifications 与 inflated credentials 并列项，保留“信号与筛选并非免费且仍会被钻空子”的双重边界。",
+      "hints": [
+        "前半句动词短语是 eat up（消耗掉）。",
+        "后半句注意习语 game the system（钻制度空子）和方式状语 with fake reviews。"
+      ],
+      "vocabulary": [
+        {
+          "term": "eat up",
+          "meaning": "消耗掉；占用大量（时间/金钱）"
+        },
+        {
+          "term": "game the system",
+          "meaning": "钻制度/规则的空子"
+        }
+      ],
+      "explanation": "前后两分句分别交代信息机制的两大局限：成本（eat up real time and money）与对抗博弈（game the system with fake reviews）。",
+      "source": {
+        "kind": "article-adaptation",
+        "materialLabel": "Asymmetric Information and the Market for Lemons: Why Good Sellers Get Pushed Out",
+        "path": "readings/knowledge-economics-010.json",
+        "page": "P6",
+        "sid": "p6s2",
+        "originalEnglish": "Inspections, certifications, and warranties eat up real time and money, and clever bad actors constantly try to game the system with fake reviews or inflated credentials."
+      },
+      "dictationPhonetics": [
+        {
+          "index": 2,
+          "word": "warranties",
+          "ipa": "ˈwɔːrəntiz",
+          "source": "CMUdict 美音词形条目，依据 ARPABET 人工转写；https://github.com/cmusphinx/cmudict；本地源 SHA-256 81917843c7f44ce2b094ac63873c2c7a4cf802040792c455ba3ca406891c3d22"
+        },
+        {
+          "index": 11,
+          "word": "sellers",
+          "ipa": "ˈsɛlərz",
+          "source": "CMUdict 美音词形条目，依据 ARPABET 人工转写；https://github.com/cmusphinx/cmudict；本地源 SHA-256 81917843c7f44ce2b094ac63873c2c7a4cf802040792c455ba3ca406891c3d22"
+        },
+        {
+          "index": 20,
+          "word": "reviews",
+          "ipa": "rɪˈvjuːz",
+          "source": "CMUdict 美音词形条目，依据 ARPABET 人工转写；https://github.com/cmusphinx/cmudict；本地源 SHA-256 81917843c7f44ce2b094ac63873c2c7a4cf802040792c455ba3ca406891c3d22"
+        }
+      ]
+    }
+  ],
+  "createdAt": "2026-12-16T15:54:40.870290+08:00",
+  "importedAt": "2026-12-16T15:54:40.870290+08:00"
+}

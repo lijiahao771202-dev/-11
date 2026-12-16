@@ -1,0 +1,240 @@
+{
+  "id": "article-economics-007-dictation-01",
+  "title": "外部性 · 成本边界、疫苗溢出与政策难题",
+  "level": "其他",
+  "articleId": "knowledge-economics-007",
+  "modes": [
+    "dictation"
+  ],
+  "requestedAt": "2026-12-16T15:47:01+08:00",
+  "authorship": {
+    "assistant": "Antigravity"
+  },
+  "learnerRationale": "2026-12-16 用户明确要求为经济学第 07–10 课配备听写（未授权回译）。参考 profile.md 与经济学实时评估，选取 3 句约 18–22 词的自然句，聚焦私人成本与社会成本对比、介词短语 by doing 引出机制，以及 rarely/struggle to 的政策限定，简化枝蔓但保留核心经济边界。",
+  "source": {
+    "kind": "article-adaptation",
+    "materialLabel": "Externalities: When Market Prices Miss the Hidden Costs and Benefits",
+    "path": "readings/knowledge-economics-007.json",
+    "page": "P2、P3、P6"
+  },
+  "questions": [
+    {
+      "id": "q1",
+      "english": "The true social cost includes the factory's own spending plus the damage imposed on communities downstream.",
+      "chinese": "真正的社会成本包括工厂自身的开支，再加上给下游社区造成的损害。",
+      "dictationChunks": [
+        {
+          "start": 0,
+          "end": 4,
+          "chinese": "真正的社会成本"
+        },
+        {
+          "start": 4,
+          "end": 5,
+          "chinese": "包括"
+        },
+        {
+          "start": 5,
+          "end": 9,
+          "chinese": "工厂自身的开支"
+        },
+        {
+          "start": 9,
+          "end": 12,
+          "chinese": "加上……的损害"
+        },
+        {
+          "start": 12,
+          "end": 16,
+          "chinese": "强加给下游社区的"
+        }
+      ],
+      "learningFocus": "includes A plus B 对比结构；过去分词短语 imposed on 作后置定语。",
+      "adaptationReason": "将 private cost 改为更直观的 the factory's own spending，去掉 marginal 与 environmental 等多层定语，保留私人成本与外部损害相加的核心机制。",
+      "hints": [
+        "先听出主语“真正的社会成本”和动词 includes。",
+        "后半句用 plus 引出第二项，注意过去分词 imposed on 修饰 damage。"
+      ],
+      "vocabulary": [
+        {
+          "term": "impose on",
+          "meaning": "把（代价/负担）强加给……"
+        },
+        {
+          "term": "downstream",
+          "meaning": "下游的；在下游"
+        }
+      ],
+      "explanation": "主干为 The true social cost includes A plus B；imposed on communities downstream 是过去分词短语修饰 damage，说明这项损害由下游社区承担。",
+      "source": {
+        "kind": "article-adaptation",
+        "materialLabel": "Externalities: When Market Prices Miss the Hidden Costs and Benefits",
+        "path": "readings/knowledge-economics-007.json",
+        "page": "P2",
+        "sid": "p2s3",
+        "originalEnglish": "Yet the true social marginal cost equals that private cost plus the environmental damage inflicted on every community downstream."
+      },
+      "dictationPhonetics": [
+        {
+          "index": 4,
+          "word": "includes",
+          "ipa": "ɪnˈkluːdz",
+          "source": "CMUdict 美音词形条目，依据 ARPABET 人工转写；https://github.com/cmusphinx/cmudict；本地源 SHA-256 81917843c7f44ce2b094ac63873c2c7a4cf802040792c455ba3ca406891c3d22"
+        },
+        {
+          "index": 6,
+          "word": "factory's",
+          "ipa": "ˈfæktəriz",
+          "source": "CMUdict 美音词形条目，依据 ARPABET 人工转写；https://github.com/cmusphinx/cmudict；本地源 SHA-256 81917843c7f44ce2b094ac63873c2c7a4cf802040792c455ba3ca406891c3d22"
+        },
+        {
+          "index": 12,
+          "word": "imposed",
+          "ipa": "ɪmˈpoʊzd",
+          "source": "CMUdict 美音词形条目，依据 ARPABET 人工转写；https://github.com/cmusphinx/cmudict；本地源 SHA-256 81917843c7f44ce2b094ac63873c2c7a4cf802040792c455ba3ca406891c3d22"
+        },
+        {
+          "index": 14,
+          "word": "communities",
+          "ipa": "kəˈmjuːnətiz",
+          "source": "CMUdict 美音词形条目，依据 ARPABET 人工转写；https://github.com/cmusphinx/cmudict；本地源 SHA-256 81917843c7f44ce2b094ac63873c2c7a4cf802040792c455ba3ca406891c3d22"
+        }
+      ]
+    },
+    {
+      "id": "q2",
+      "english": "By breaking a chain of infection, one vaccination also lowers the health risk for coworkers and strangers nearby.",
+      "chinese": "通过切断传染链，一次疫苗接种也会降低同事和周围陌生人的健康风险。",
+      "dictationChunks": [
+        {
+          "start": 0,
+          "end": 2,
+          "chinese": "通过切断"
+        },
+        {
+          "start": 2,
+          "end": 6,
+          "chinese": "一条传染链"
+        },
+        {
+          "start": 6,
+          "end": 8,
+          "chinese": "一次疫苗接种"
+        },
+        {
+          "start": 8,
+          "end": 10,
+          "chinese": "也会降低"
+        },
+        {
+          "start": 10,
+          "end": 13,
+          "chinese": "健康风险"
+        },
+        {
+          "start": 13,
+          "end": 18,
+          "chinese": "给同事和周围陌生人的"
+        }
+      ],
+      "learningFocus": "By doing 方式状语；also 保留额外溢出含义；lower the risk for 搭配。",
+      "adaptationReason": "保留正外部性的传染链机制，将 elderly relatives, and strangers on the subway 精简为 coworkers and strangers nearby，减轻听写长度负担。",
+      "hints": [
+        "句首是 By + 动名词表示“通过某种方式”。",
+        "主句动词是 also lowers，后面接宾语和对象 for ...。"
+      ],
+      "vocabulary": [
+        {
+          "term": "vaccination",
+          "meaning": "疫苗接种"
+        },
+        {
+          "term": "lower the risk",
+          "meaning": "降低风险"
+        }
+      ],
+      "explanation": "By breaking... 说明正外部性产生的方式；also 强调除了保护自己之外的额外收益；nearby 后置修饰 strangers。",
+      "source": {
+        "kind": "article-adaptation",
+        "materialLabel": "Externalities: When Market Prices Miss the Hidden Costs and Benefits",
+        "path": "readings/knowledge-economics-007.json",
+        "page": "P3",
+        "sid": "p3s3",
+        "originalEnglish": "By breaking a chain of transmission, that single vaccination also lowers the infection risk for coworkers, elderly relatives, and strangers on the subway."
+      },
+      "dictationPhonetics": [
+        {
+          "index": 9,
+          "word": "lowers",
+          "ipa": "ˈloʊərz",
+          "source": "CMUdict 美音词形条目，依据 ARPABET 人工转写；https://github.com/cmusphinx/cmudict；本地源 SHA-256 81917843c7f44ce2b094ac63873c2c7a4cf802040792c455ba3ca406891c3d22"
+        },
+        {
+          "index": 14,
+          "word": "coworkers",
+          "ipa": "ˈkoʊˌwɜːrkərz",
+          "source": "CMUdict 美音词形条目，依据 ARPABET 人工转写；https://github.com/cmusphinx/cmudict；本地源 SHA-256 81917843c7f44ce2b094ac63873c2c7a4cf802040792c455ba3ca406891c3d22"
+        }
+      ]
+    },
+    {
+      "id": "q3",
+      "english": "Fixing a market failure is rarely effortless, because regulators struggle to measure the exact cost of pollution.",
+      "chinese": "修补市场失灵很少轻松，因为监管者很难准确衡量污染的确切代价。",
+      "dictationChunks": [
+        {
+          "start": 0,
+          "end": 4,
+          "chinese": "修补市场失灵"
+        },
+        {
+          "start": 4,
+          "end": 7,
+          "chinese": "很少轻松"
+        },
+        {
+          "start": 7,
+          "end": 9,
+          "chinese": "因为监管者"
+        },
+        {
+          "start": 9,
+          "end": 12,
+          "chinese": "很难衡量"
+        },
+        {
+          "start": 12,
+          "end": 17,
+          "chinese": "污染的确切代价"
+        }
+      ],
+      "learningFocus": "动名词作主语；rarely 限定频率；struggle to do 表达“费力/很难做到”。",
+      "adaptationReason": "精简原句末尾的 administrative costs 并列分句，保留“很少轻松”的程度限定以及衡量外部成本困难的核心因果。",
+      "hints": [
+        "主语是动名词短语 Fixing a market failure，动词用单数 is。",
+        "注意 rarely 表示“很少”而非“绝不”，后半句用 struggle to measure。"
+      ],
+      "vocabulary": [
+        {
+          "term": "effortless",
+          "meaning": "轻松不费力的"
+        },
+        {
+          "term": "struggle to",
+          "meaning": "费力地做；很难做到"
+        }
+      ],
+      "explanation": "Fixing a market failure 作主语；rarely 限定政策修补的难度但不绝对化；struggle to measure 点明制定庇古税的信息障碍。",
+      "source": {
+        "kind": "article-adaptation",
+        "materialLabel": "Externalities: When Market Prices Miss the Hidden Costs and Benefits",
+        "path": "readings/knowledge-economics-007.json",
+        "page": "P6",
+        "sid": "p6s2",
+        "originalEnglish": "Even so, fixing a market failure is rarely effortless, because regulators struggle to measure the exact dollar damage of one ton of smoke and face real administrative costs."
+      }
+    }
+  ],
+  "createdAt": "2026-12-16T15:54:40.602584+08:00",
+  "importedAt": "2026-12-16T15:54:40.602584+08:00"
+}

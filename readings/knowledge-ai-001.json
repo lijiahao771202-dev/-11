@@ -1,0 +1,710 @@
+{
+  "id": "knowledge-ai-001",
+  "title": "How a Spam Filter Learns from Examples",
+  "level": "人工智能 · 第 01 篇",
+  "subtitle": "生活中的机器学习 · 从训练邮件到真实判断",
+  "knowledgeCourse": "ai",
+  "exam": {
+    "type": "other"
+  },
+  "source": {
+    "kind": "original",
+    "materialLabel": "原创阅读 · 附英文参考资料",
+    "library": [
+      {
+        "url": "https://developers.google.com/machine-learning/crash-course/classification/thresholding",
+        "label": "Google · 分类阈值"
+      },
+      {
+        "url": "https://developers.google.com/machine-learning/crash-course/overfitting/dividing-datasets",
+        "label": "Google · 训练集与测试集"
+      }
+    ]
+  },
+  "paragraphs": [
+    {
+      "label": "P1",
+      "sentences": [
+        {
+          "sid": "p1s1",
+          "html": "Maya is waiting for an email from her school, but her inbox is empty."
+        },
+        {
+          "sid": "p1s2",
+          "html": "She finds the message in her spam folder, even though it was sent by a teacher."
+        },
+        {
+          "sid": "p1s3",
+          "html": "What made a useful message look like junk?"
+        }
+      ]
+    },
+    {
+      "label": "P2",
+      "sentences": [
+        {
+          "sid": "p2s1",
+          "html": "One way to build a filter is to give it many messages that people have already labeled as spam or ordinary mail."
+        },
+        {
+          "sid": "p2s2",
+          "html": "During training, the model learns which clues tend to appear together, such as unusual links and repeated offers."
+        },
+        {
+          "sid": "p2s3",
+          "html": "If many junk messages offer free prizes, a new message with the word free might receive a higher spam score."
+        }
+      ]
+    },
+    {
+      "label": "P3",
+      "sentences": [
+        {
+          "sid": "p3s1",
+          "html": "That clue is useful until a real teacher writes, “Pick up your free workbook on Friday.”"
+        },
+        {
+          "sid": "p3s2",
+          "html": "Calling the teacher’s message spam is a false alarm, and missing a real scam is a different kind of error."
+        }
+      ]
+    },
+    {
+      "label": "P4",
+      "sentences": [
+        {
+          "sid": "ext-a1",
+          "html": "The decision to move an email is made in a separate step, after the model has assigned its score."
+        },
+        {
+          "sid": "ext-a2",
+          "html": "Suppose the school sends any message scoring above 70 into the spam folder."
+        },
+        {
+          "sid": "ext-a3",
+          "html": "Raising this cutoff to 90 would let more genuine school notices reach their readers, but some junk mail that once got blocked would also get through."
+        }
+      ]
+    },
+    {
+      "label": "P5",
+      "sentences": [
+        {
+          "sid": "ext-b1",
+          "html": "The kind of mail a filter sees also matters, because a pattern that works for one community may be misleading in another."
+        },
+        {
+          "sid": "ext-b2",
+          "html": "A weekly newsletter that repeatedly uses the same subject line is normal for a university, even if repetition proved suspicious in the commercial mail on which the filter was trained."
+        },
+        {
+          "sid": "ext-b3",
+          "html": "A test drawn entirely from the old collection might therefore hide the reason Maya missed her notice."
+        }
+      ]
+    },
+    {
+      "label": "P6",
+      "sentences": [
+        {
+          "sid": "p4s1",
+          "html": "A fair test uses fresh messages that the model did not see while learning, including school messages that contain tempting words."
+        },
+        {
+          "sid": "p4s2",
+          "html": "This helps the team find out whether the filter can handle the kinds of mail that users actually receive."
+        }
+      ]
+    },
+    {
+      "label": "P7",
+      "sentences": [
+        {
+          "sid": "ext-c1",
+          "html": "The team can use the results to decide which types of mistakes to review first."
+        },
+        {
+          "sid": "ext-c2",
+          "html": "A missed homework reminder and a missed warning about a stolen password both matter, although they call for different responses."
+        }
+      ]
+    }
+  ],
+  "questions": [
+    {
+      "number": 1,
+      "prompt": "What is the passage mainly about?",
+      "promptZh": "文章主要讲什么？",
+      "options": [
+        "A. How school email accounts are created.",
+        "B. How a spam filter learns from examples and how its errors can be tested.",
+        "C. Why teachers should stop offering free materials.",
+        "D. How people can recognize every scam by reading the subject line."
+      ],
+      "optionsZh": [
+        "学校邮箱账号是怎样创建的。",
+        "垃圾邮件过滤器如何从例子中学习，以及如何检验它的错误。",
+        "为什么老师应该停止发放免费资料。",
+        "怎样只看主题行识别所有诈骗。"
+      ],
+      "answerIndex": 1,
+      "evidenceSid": "p4s2",
+      "cat": "阅读主旨",
+      "pill": "阅读主旨",
+      "hints": [
+        {
+          "title": "找线索",
+          "body": "想想老师邮件为何在开头和测试部分都很重要。"
+        }
+      ],
+      "explain": "第二段讲模型从标注过的邮件学规律，后两段说明误判和测试，合起来对应 B。老师的邮件用来说明原理。",
+      "assessment": "reading"
+    },
+    {
+      "number": 2,
+      "prompt": "Which result would be most consistent with the change described in the passage?",
+      "promptZh": "哪种结果最符合文章描述的这项改动？",
+      "options": [
+        "A. After the cutoff rises, a score of 80 is more likely to trigger the spam rule.",
+        "B. After the cutoff rises, a score of 80 no longer sends a message to the spam folder.",
+        "C. Raising the cutoff changes the training labels of all school messages.",
+        "D. Messages over 90 return to the inbox regardless of the change."
+      ],
+      "optionsZh": [
+        "门槛提高后，80 分更容易触发垃圾邮件规则。",
+        "门槛提高后，80 分不再导致邮件进垃圾箱。",
+        "提高门槛会改变所有学校邮件的训练标签。",
+        "超过 90 分的邮件无论如何都会回到收件箱。"
+      ],
+      "answerIndex": 1,
+      "evidenceSid": "ext-a3",
+      "cat": "证据与条件",
+      "pill": "证据与条件",
+      "hints": [
+        {
+          "title": "找线索",
+          "body": "把同一个分数分别和旧门槛、新门槛比较。"
+        }
+      ],
+      "explain": "80 高于旧门槛 70，但低于新门槛 90。模型仍可以给相同的分数，变化的是采取行动的条件。",
+      "assessment": "reading"
+    },
+    {
+      "number": 3,
+      "prompt": "Why does the writer bring up a weekly university newsletter?",
+      "promptZh": "作者为什么提到大学每周发的简报？",
+      "options": [
+        "A. To suggest that training labels should be chosen by newsletter readers.",
+        "B. To show that one student’s inbox is enough to test the whole system.",
+        "C. To illustrate why a useful warning sign may become unreliable in a different setting.",
+        "D. To argue that repetition is the most reliable clue in commercial mail."
+      ],
+      "optionsZh": [
+        "为了建议由简报读者决定训练标签。",
+        "为了说明一个学生的收件箱足以测试整个系统。",
+        "为了说明有用的警示信号换个场景可能不可靠。",
+        "为了主张重复是商业邮件中最可靠的线索。"
+      ],
+      "answerIndex": 2,
+      "evidenceSid": "ext-b2",
+      "cat": "跨段推断",
+      "pill": "跨段推断",
+      "hints": [
+        {
+          "title": "找线索",
+          "body": "比较 repetition 在大学简报和商业邮件里的意义。"
+        }
+      ],
+      "explain": "反复使用标题在大学简报里很正常。这个例子解释了训练环境改变后，同一个信号的判断价值也可能改变。",
+      "assessment": "reading"
+    },
+    {
+      "number": 4,
+      "prompt": "What does the final paragraph suggest about judging the filter?",
+      "promptZh": "最后一段对评价过滤器有什么提示？",
+      "options": [
+        "A. A mistake counts only if it involves a stolen password.",
+        "B. The filter should make exactly the same number of both types of error.",
+        "C. The best score can be found by reviewing the old training labels alone.",
+        "D. The effects of mistakes help decide which ones deserve attention first."
+      ],
+      "optionsZh": [
+        "只有涉及密码被盗时才算错误。",
+        "过滤器造成的两类错误应该刚好一样多。",
+        "只复查旧训练标签即可找出最佳分数。",
+        "错误的后果有助于决定先关注哪些错误。"
+      ],
+      "answerIndex": 3,
+      "evidenceSid": "ext-c2",
+      "cat": "作者意图",
+      "pill": "作者意图",
+      "hints": [
+        {
+          "title": "找线索",
+          "body": "把 review first 和 different responses 联系起来。"
+        }
+      ],
+      "explain": "末段从“有没有错”推到“错的后果与怎样应对”。文章并未要求两类错误计数相等。",
+      "assessment": "reading"
+    },
+    {
+      "number": 5,
+      "prompt": "A filter trained on sales messages starts blocking real library notices that say “free event.” Which first test would be most informative?",
+      "promptZh": "一个过滤器在销售邮件上训练后，开始拦截写着“免费活动”的真实图书馆通知。先做哪种测试最有信息量？",
+      "options": [
+        "A. Count how many training emails contain the word “event.”",
+        "B. Try fresh library notices and junk mail, including examples from both groups that use “free event.”",
+        "C. Replay the original sales messages and keep the previous score.",
+        "D. Check only junk messages that never use either word."
+      ],
+      "optionsZh": [
+        "数一数训练邮件中有多少封含 event。",
+        "用新的图书馆通知和垃圾邮件测试，两组都包含使用 free event 的样本。",
+        "重放原销售邮件并沿用之前的分数。",
+        "只检查完全不用这两个词的垃圾邮件。"
+      ],
+      "answerIndex": 1,
+      "evidenceSid": "p4s1",
+      "cat": "概念应用",
+      "pill": "概念应用",
+      "hints": [
+        {
+          "title": "找线索",
+          "body": "考虑既要观察真实误报，也要保留容易混淆的垃圾邮件作对照。"
+        }
+      ],
+      "explain": "B 兼顾未见邮件和容易混淆的两类例子，可以检验过滤器是否只靠这个词组判断。A 和 C 仍在看训练材料，D 跳过了发生问题的场景。",
+      "assessment": "application"
+    }
+  ],
+  "sentenceAnalysis": {
+    "p1s1": {
+      "translation": "玛雅在等学校发来的邮件，可她的收件箱里一封也没有。",
+      "readingSteps": [
+        {
+          "en": "Maya is waiting for an email from her school",
+          "zh": "玛雅正在等学校发来的邮件"
+        },
+        {
+          "en": "but her inbox is empty",
+          "zh": "但收件箱空空的"
+        }
+      ],
+      "grammar": [
+        {
+          "focus": "waiting for",
+          "label": "waiting for",
+          "body": "wait for 表示“等候”。from her school 修饰 an email，说明邮件是谁发的。"
+        }
+      ]
+    },
+    "p1s2": {
+      "translation": "她在垃圾邮件文件夹里找到了这封邮件，尽管发件人是一位老师。",
+      "readingSteps": [
+        {
+          "en": "She finds the message in her spam folder",
+          "zh": "她在垃圾邮件文件夹里找到了邮件"
+        },
+        {
+          "en": "even though it was sent by a teacher",
+          "zh": "尽管邮件由老师发出"
+        }
+      ],
+      "grammar": [
+        {
+          "focus": "even though it was sent by a teacher",
+          "label": "even though it was sent by a teacher",
+          "body": "even though 后接完整的让步从句。it 指邮件，was sent 是过去时被动，by a teacher 引出发送者。"
+        }
+      ]
+    },
+    "p1s3": {
+      "translation": "是什么让一封有用的邮件看起来像垃圾邮件？",
+      "readingSteps": [
+        {
+          "en": "What made a useful message",
+          "zh": "是什么让一封有用的邮件"
+        },
+        {
+          "en": "look like junk",
+          "zh": "看起来像垃圾邮件"
+        }
+      ],
+      "grammar": [
+        {
+          "focus": "made a useful message look like junk",
+          "label": "made a useful message look like junk",
+          "body": "make + 宾语 + 动词原形表示“让……做……”。疑问词 What 本身是主语，直接接 made。"
+        }
+      ]
+    },
+    "p2s1": {
+      "translation": "制作过滤器的一种办法，是给它很多已经被人标为垃圾邮件或普通邮件的邮件。",
+      "readingSteps": [
+        {
+          "en": "One way to build a filter",
+          "zh": "制作过滤器的一种办法"
+        },
+        {
+          "en": "is to give it many messages",
+          "zh": "就是给它许多邮件"
+        },
+        {
+          "en": "that people have already labeled as spam or ordinary mail",
+          "zh": "这些邮件已经被人标为垃圾邮件或普通邮件"
+        }
+      ],
+      "grammar": [
+        {
+          "focus": "that people have already labeled as spam or ordinary mail",
+          "label": "that people have already labeled as spam or ordinary mail",
+          "body": "that 引导定语从句，指 messages，并作 labeled 的宾语。label A as B 是“把 A 标为 B”。"
+        }
+      ]
+    },
+    "p2s2": {
+      "translation": "训练时，模型学习哪些线索往往一起出现，比如异常链接和反复出现的优惠信息。",
+      "readingSteps": [
+        {
+          "en": "During training",
+          "zh": "在训练过程中"
+        },
+        {
+          "en": "the model learns which clues tend to appear together",
+          "zh": "模型学到哪些线索常常一起出现"
+        },
+        {
+          "en": "such as unusual links and repeated offers",
+          "zh": "例如异常链接和反复出现的优惠信息"
+        }
+      ],
+      "grammar": [
+        {
+          "focus": "which clues tend to appear together",
+          "label": "which clues tend to appear together",
+          "body": "which 引导的整段作 learns 的宾语，保持陈述语序。tend to 表示“往往会”，描述倾向。"
+        }
+      ]
+    },
+    "p2s3": {
+      "translation": "如果很多垃圾邮件都说可以免费领礼品，带有 free 的新邮件就可能得到更高的垃圾邮件分数。",
+      "readingSteps": [
+        {
+          "en": "If many junk messages offer free prizes",
+          "zh": "如果很多垃圾邮件都说可以免费领礼品"
+        },
+        {
+          "en": "a new message with the word free",
+          "zh": "带有 free 这个词的新邮件"
+        },
+        {
+          "en": "might receive a higher spam score",
+          "zh": "可能得到更高的垃圾邮件分数"
+        }
+      ],
+      "grammar": [
+        {
+          "focus": "might receive a higher spam score",
+          "label": "might receive a higher spam score",
+          "body": "might 表示可能。higher 是比较级，这里分数越高，系统越倾向把它判成垃圾邮件。"
+        }
+      ]
+    },
+    "p3s1": {
+      "translation": "这条线索原本有用，直到真的有位老师写道：“周五来领免费的练习册。”",
+      "readingSteps": [
+        {
+          "en": "That clue is useful",
+          "zh": "这条线索有用"
+        },
+        {
+          "en": "until a real teacher writes",
+          "zh": "直到真的有老师写道"
+        },
+        {
+          "en": "Pick up your free workbook on Friday",
+          "zh": "周五来领你的免费练习册"
+        }
+      ],
+      "grammar": [
+        {
+          "focus": "until a real teacher writes",
+          "label": "until a real teacher writes",
+          "body": "until 引出判断开始出问题的时间点。pick up 在这封邮件里指“去取、领取”。"
+        }
+      ]
+    },
+    "p3s2": {
+      "translation": "把老师的邮件认成垃圾邮件是误报，漏掉一封真正的诈骗邮件则是另一类错误。",
+      "readingSteps": [
+        {
+          "en": "Calling the teacher’s message spam",
+          "zh": "把老师的邮件认成垃圾邮件"
+        },
+        {
+          "en": "is a false alarm",
+          "zh": "属于误报"
+        },
+        {
+          "en": "and missing a real scam",
+          "zh": "而漏掉一封真正的诈骗邮件"
+        },
+        {
+          "en": "is a different kind of error",
+          "zh": "是另一类错误"
+        }
+      ],
+      "grammar": [
+        {
+          "focus": "Calling the teacher’s message spam",
+          "label": "Calling the teacher’s message spam",
+          "body": "Calling... 和后面的 missing... 各是所在分句的动名词主语。call A B 表示“称 A 为 B”。"
+        }
+      ]
+    },
+    "p4s1": {
+      "translation": "公平的测试应使用模型训练时没见过的新邮件，其中也要有带诱导性措辞的学校邮件。",
+      "readingSteps": [
+        {
+          "en": "A fair test uses fresh messages",
+          "zh": "公平的测试使用新邮件"
+        },
+        {
+          "en": "that the model did not see while learning",
+          "zh": "模型学习时没有见过的"
+        },
+        {
+          "en": "including school messages that contain tempting words",
+          "zh": "包括带有诱导性措辞的学校邮件"
+        }
+      ],
+      "grammar": [
+        {
+          "focus": "while learning",
+          "label": "while learning",
+          "body": "可理解为 while the model was learning，省略了与主句一致的主语和 be 动词。"
+        }
+      ]
+    },
+    "p4s2": {
+      "translation": "这样能帮助团队查明过滤器能否处理用户实际收到的各类邮件。",
+      "readingSteps": [
+        {
+          "en": "This helps the team find out",
+          "zh": "这帮助团队查明"
+        },
+        {
+          "en": "whether the filter can handle the kinds of mail",
+          "zh": "过滤器是否能处理各类邮件"
+        },
+        {
+          "en": "that users actually receive",
+          "zh": "用户实际上会收到的"
+        }
+      ],
+      "grammar": [
+        {
+          "focus": "whether the filter can handle the kinds of mail",
+          "label": "whether the filter can handle the kinds of mail",
+          "body": "whether 引导宾语从句，表示“是否能……”。This 指用未见过且具有代表性的邮件做测试。"
+        }
+      ]
+    },
+    "ext-a1": {
+      "translation": "邮件是否要移走，是在模型给出分数之后另行决定的。",
+      "readingSteps": [
+        {
+          "en": "The decision to move an email",
+          "zh": "是否移走邮件的决定"
+        },
+        {
+          "en": "is made in a separate step",
+          "zh": "是在另一步中作出的"
+        },
+        {
+          "en": "after the model has assigned its score",
+          "zh": "在模型给出评分以后"
+        }
+      ],
+      "grammar": [
+        {
+          "label": "has assigned its score",
+          "body": "现在完成时突出打分先完成；its 指该邮件。",
+          "focus": "has assigned its score"
+        }
+      ]
+    },
+    "ext-a2": {
+      "translation": "假设学校把得分超过 70 的邮件全放进垃圾箱。",
+      "readingSteps": [
+        {
+          "en": "Suppose the school sends any message",
+          "zh": "假设学校把所有符合条件的邮件送入"
+        },
+        {
+          "en": "scoring above 70",
+          "zh": "得分超过 70 的"
+        },
+        {
+          "en": "into the spam folder",
+          "zh": "垃圾邮件文件夹"
+        }
+      ],
+      "grammar": [
+        {
+          "label": "scoring above 70",
+          "body": "现在分词修饰 message，等于 that scores above 70。",
+          "focus": "scoring above 70"
+        }
+      ]
+    },
+    "ext-a3": {
+      "translation": "把门槛升到 90 会让更多真实的学校通知送到读者手里，也会放过一部分原本被拦截的垃圾邮件。",
+      "readingSteps": [
+        {
+          "en": "Raising this cutoff to 90",
+          "zh": "把这条门槛提高到 90"
+        },
+        {
+          "en": "would let more genuine school notices reach their readers",
+          "zh": "会让更多真实通知送达到读者"
+        },
+        {
+          "en": "but some junk mail that once got blocked would also get through",
+          "zh": "但一些曾被拦下的垃圾邮件也会通过"
+        }
+      ],
+      "grammar": [
+        {
+          "label": "let more genuine school notices reach their readers",
+          "body": "let 后接宾语和动词原形 reach；get through 在此指通过过滤。",
+          "focus": "let more genuine school notices reach their readers"
+        }
+      ]
+    },
+    "ext-b1": {
+      "translation": "过滤器接触到的邮件类型也很重要，因为对一个群体有效的规律可能在另一个群体里产生误导。",
+      "readingSteps": [
+        {
+          "en": "The kind of mail a filter sees also matters",
+          "zh": "过滤器接触到的邮件类型也很重要"
+        },
+        {
+          "en": "because a pattern that works for one community",
+          "zh": "因为一个群体中有效的模式"
+        },
+        {
+          "en": "may be misleading in another",
+          "zh": "在另一个群体中可能有误导性"
+        }
+      ],
+      "grammar": [
+        {
+          "label": "a pattern that works for one community",
+          "body": "that 修饰 pattern；another 省略了同类名词 community。",
+          "focus": "a pattern that works for one community"
+        }
+      ]
+    },
+    "ext-b2": {
+      "translation": "一封每周用同一主题行的简报在大学里很正常，即便在过滤器训练所用的商业邮件中，反复出现的措辞曾是可疑信号。",
+      "readingSteps": [
+        {
+          "en": "A weekly newsletter that repeatedly uses the same subject line",
+          "zh": "一封反复使用同一主题行的每周简报"
+        },
+        {
+          "en": "is normal for a university",
+          "zh": "在大学里很正常"
+        },
+        {
+          "en": "even if repetition proved suspicious",
+          "zh": "即使重复曾被发现是可疑信号"
+        },
+        {
+          "en": "in the commercial mail on which the filter was trained",
+          "zh": "在过滤器训练所用的商业邮件中"
+        }
+      ],
+      "grammar": [
+        {
+          "label": "on which the filter was trained",
+          "body": "原搭配为 train a model on data，on 前置，which 指商业邮件。",
+          "focus": "on which the filter was trained"
+        }
+      ]
+    },
+    "ext-b3": {
+      "translation": "因此，只从旧邮件集合抽样的测试可能掩盖玛雅漏收通知的原因。",
+      "readingSteps": [
+        {
+          "en": "A test drawn entirely from the old collection",
+          "zh": "一个完全从旧集合取样的测试"
+        },
+        {
+          "en": "might therefore hide the reason",
+          "zh": "因此有可能掩盖原因"
+        },
+        {
+          "en": "Maya missed her notice",
+          "zh": "玛雅漏收通知的"
+        }
+      ],
+      "grammar": [
+        {
+          "label": "drawn entirely from the old collection",
+          "body": "drawn 是过去分词，修饰 test；draw from 指从某处取样。",
+          "focus": "drawn entirely from the old collection"
+        }
+      ]
+    },
+    "ext-c1": {
+      "translation": "团队可以利用测试结果决定先检查哪类错误。",
+      "readingSteps": [
+        {
+          "en": "The team can use the results",
+          "zh": "团队可以利用结果"
+        },
+        {
+          "en": "to decide which types of mistakes to review first",
+          "zh": "决定先复查哪类错误"
+        }
+      ],
+      "grammar": [
+        {
+          "label": "which types of mistakes to review first",
+          "body": "疑问词加不定式充当 decide 的宾语。",
+          "focus": "which types of mistakes to review first"
+        }
+      ]
+    },
+    "ext-c2": {
+      "translation": "漏掉作业提醒和漏掉密码被盗的警告都很要紧，不过需要采取不同的应对措施。",
+      "readingSteps": [
+        {
+          "en": "A missed homework reminder and a missed warning about a stolen password",
+          "zh": "漏掉作业提醒以及漏掉密码被盗的警告"
+        },
+        {
+          "en": "both matter",
+          "zh": "两件事都很重要"
+        },
+        {
+          "en": "although they call for different responses",
+          "zh": "虽然两件事需要不同的应对"
+        }
+      ],
+      "grammar": [
+        {
+          "label": "call for different responses",
+          "body": "call for 在这里表示“需要”，although 用来引出让步。",
+          "focus": "call for different responses"
+        }
+      ]
+    }
+  },
+  "addedAt": "2026-12-08T00:18:21.719987+08:00",
+  "queued": true,
+  "answers": {},
+  "notes": []
+}

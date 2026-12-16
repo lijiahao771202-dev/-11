@@ -1,0 +1,739 @@
+{
+  "id": "cet4-real-202412-set3-autonomous-driving",
+  "title": "2024年12月四级真题 · 自动驾驶与驾驶者责任",
+  "level": "四级 · 仔细阅读",
+  "subtitle": "第3套 · Section C · Passage One · 第46—50题",
+  "exam": {
+    "type": "CET-4",
+    "year": 2024,
+    "month": 12,
+    "set": 3,
+    "passage": 1
+  },
+  "source": {
+    "kind": "past-paper",
+    "url": "https://eol.nju.edu.cn/cet4/papers/202412-3.html",
+    "path": "四级真题/2024年12月CET4（三套全）/2024年12月第3套英语四级真题.pdf",
+    "answerPath": "四级真题/2024年12月CET4（三套全）/2024年12月第3套英语四级真题解析.pdf",
+    "materialLabel": "本地四级真题资料 · 2024年12月第3套",
+    "page": "Section C · Passage One"
+  },
+  "paragraphs": [
+    {
+      "label": "P1",
+      "sentences": [
+        {
+          "sid": "s1",
+          "html": "Research in human-vehicle interaction has shown even systems designed to automate driving are far from being error-proof."
+        },
+        {
+          "sid": "s2",
+          "html": "Recent evidence points to drivers' limited understanding of what these systems can and cannot do as a contributing factor to system misuse."
+        },
+        {
+          "sid": "s3",
+          "html": "A recent study tackles the issue of over-trusting drivers and the resulting system misuse from a legal viewpoint."
+        },
+        {
+          "sid": "s4",
+          "html": "It looks at what the manufacturers of self-driving cars should legally do to ensure that drivers understand how to use the vehicles appropriately."
+        }
+      ]
+    },
+    {
+      "label": "P2",
+      "sentences": [
+        {
+          "sid": "s5",
+          "html": "One solution suggested in the study involves requiring buyers to sign end-user license agreements (EULAs), similar to the terms and conditions that require agreement when using new software products."
+        },
+        {
+          "sid": "s6",
+          "html": "But this is far from ideal."
+        },
+        {
+          "sid": "s7",
+          "html": "The agreement may not provide enough information to the driver, leading to confusion about the nature of the requests for agreement and their implications."
+        },
+        {
+          "sid": "s8",
+          "html": "Further, most end users don't read EULAs."
+        },
+        {
+          "sid": "s9",
+          "html": "A 2017 study shows 91 percent of people agree to them without reading."
+        },
+        {
+          "sid": "s10",
+          "html": "Among young people, 97 percent agree without reviewing the terms."
+        }
+      ]
+    },
+    {
+      "label": "P3",
+      "sentences": [
+        {
+          "sid": "s11",
+          "html": "The issue is that, unlike using a smartphone app, operating a car has serious safety risks, whether the driver is human or software."
+        },
+        {
+          "sid": "s12",
+          "html": "And human drivers need to consent to take responsibility for the outcomes of the software and hardware."
+        }
+      ]
+    },
+    {
+      "label": "P4",
+      "sentences": [
+        {
+          "sid": "s13",
+          "html": "\"Warning fatigue\" and distracted driving are also causes for concern."
+        },
+        {
+          "sid": "s14",
+          "html": "For example, a driver, annoyed after receiving continuous warnings, could decide to just ignore the message."
+        },
+        {
+          "sid": "s15",
+          "html": "Or, if the message is presented while the vehicle is in motion, it could represent a distraction."
+        },
+        {
+          "sid": "s16",
+          "html": "Given these limitations and concerns, even if this mode of obtaining consent is to move forward, it likely won't fully protect automakers from their legal liability should the system malfunction or an accident occur."
+        }
+      ]
+    },
+    {
+      "label": "P5",
+      "sentences": [
+        {
+          "sid": "s17",
+          "html": "Driver training for self-driving vehicles can help ensure that drivers fully understand system capabilities and limitations."
+        },
+        {
+          "sid": "s18",
+          "html": "This needs to occur beyond the vehicle purchase."
+        },
+        {
+          "sid": "s19",
+          "html": "Recent evidence shows even relying on the information provided by the seller is not going to answer many questions."
+        },
+        {
+          "sid": "s20",
+          "html": "All of this considered, the road forward for self-driving cars is not going to be a smooth ride after all."
+        }
+      ]
+    }
+  ],
+  "questions": [
+    {
+      "number": 46,
+      "prompt": "What do we learn from research in human-vehicle interaction?",
+      "promptZh": "人车交互研究告诉我们什么？",
+      "options": [
+        "A) Automatic driving systems are by no means immune to errors.",
+        "B) Driverless vehicles are likely to be misused by some people.",
+        "C) Self-driving car manufacturers are not aware of the legal matters involved.",
+        "D) There is a long way to go before humans can interact with driverless vehicles."
+      ],
+      "optionsZh": [
+        "自动驾驶系统绝不是不会出错。",
+        "无人驾驶车辆可能被一些人误用。",
+        "自动驾驶汽车制造商不了解涉及的法律问题。",
+        "人类与无人驾驶车辆互动还有很长的路要走。"
+      ],
+      "answerIndex": 0,
+      "evidenceSid": "s1",
+      "cat": "四级真题阅读 · 2024年12月第3套",
+      "pill": "阅读理解",
+      "hints": [
+        {
+          "title": "定位",
+          "body": "先读第 1 段，找到与题干相关的信息。"
+        },
+        {
+          "title": "对照",
+          "body": "对照原文和选项，留意表述范围与因果关系。"
+        }
+      ],
+      "explain": "首句说系统远不能保证不出错，A 是同义改写。"
+    },
+    {
+      "number": 47,
+      "prompt": "What is the problem with requiring buyers to sign end-user license agreements?",
+      "promptZh": "要求买家签署最终用户许可协议有什么问题？",
+      "options": [
+        "A) End users, young and old alike, find the terms complex to interpret.",
+        "B) Most end users sign them without bothering to read the terms.",
+        "C) Many people are often confused by the wording of the terms.",
+        "D) Most end users do not understand the terms after reading them through."
+      ],
+      "optionsZh": [
+        "无论年轻还是年老，最终用户都觉得条款复杂难懂。",
+        "大多数最终用户不阅读条款就签署。",
+        "许多人经常对条款措辞感到困惑。",
+        "大多数最终用户通读条款后仍不理解。"
+      ],
+      "answerIndex": 1,
+      "evidenceSid": "s8",
+      "cat": "四级真题阅读 · 2024年12月第3套",
+      "pill": "阅读理解",
+      "hints": [
+        {
+          "title": "定位",
+          "body": "先读第 2 段，找到与题干相关的信息。"
+        },
+        {
+          "title": "对照",
+          "body": "对照原文和选项，留意表述范围与因果关系。"
+        }
+      ],
+      "explain": "第二段说大多数用户不读协议就同意，统计数字进一步支持 B。"
+    },
+    {
+      "number": 48,
+      "prompt": "What would drivers do when they suffer from \"warning fatigue\"?",
+      "promptZh": "驾驶者出现“警告疲劳”时会怎么做？",
+      "options": [
+        "A) Waste no time keeping the car moving.",
+        "B) Rest a while to avoid fatigue driving.",
+        "C) Take no action despite repeated warnings.",
+        "D) Take note of the message though fatigued."
+      ],
+      "optionsZh": [
+        "毫不耽搁地让汽车继续行驶。",
+        "休息片刻以避免疲劳驾驶。",
+        "尽管反复收到警告，也不采取行动。",
+        "虽然疲劳，仍留意信息。"
+      ],
+      "answerIndex": 2,
+      "evidenceSid": "s14",
+      "cat": "四级真题阅读 · 2024年12月第3套",
+      "pill": "阅读理解",
+      "hints": [
+        {
+          "title": "定位",
+          "body": "先读第 4 段，找到与题干相关的信息。"
+        },
+        {
+          "title": "对照",
+          "body": "对照原文和选项，留意表述范围与因果关系。"
+        }
+      ],
+      "explain": "第四段举例说驾驶者可能直接忽略持续警告，对应 C。"
+    },
+    {
+      "number": 49,
+      "prompt": "What does the author think of continuing to ask buyers to sign end-user license agreements?",
+      "promptZh": "作者如何看待继续要求买家签署最终用户许可协议？",
+      "options": [
+        "A) It will probably not guarantee the safety of drivers in case of accidents.",
+        "B) It likely won't ensure that the automatic driving system functions properly.",
+        "C) It likely won't fully protect automakers against accusations of deliberate cheating.",
+        "D) It will probably not provide manufacturers adequate protection from legal responsibilities."
+      ],
+      "optionsZh": [
+        "发生事故时，这可能无法保证驾驶者安全。",
+        "这可能无法确保自动驾驶系统正常工作。",
+        "这可能无法充分保护制造商免受故意欺诈指控。",
+        "这可能无法充分保护制造商免于承担法律责任。"
+      ],
+      "answerIndex": 3,
+      "evidenceSid": "s16",
+      "cat": "四级真题阅读 · 2024年12月第3套",
+      "pill": "阅读理解",
+      "hints": [
+        {
+          "title": "定位",
+          "body": "先读第 4 段，找到与题干相关的信息。"
+        },
+        {
+          "title": "对照",
+          "body": "对照原文和选项，留意表述范围与因果关系。"
+        }
+      ],
+      "explain": "第四段指出协议可能无法充分保护厂商免于法律责任，对应 D。"
+    },
+    {
+      "number": 50,
+      "prompt": "What should be done to help drivers fully understand system capabilities and limitations?",
+      "promptZh": "应当怎么做才能帮助驾驶者充分理解系统能力和局限？",
+      "options": [
+        "A) Training them to be experts in vehicle automation.",
+        "B) Familiarizing them with the systems through training.",
+        "C) Broadening their knowledge of accident-prevention mechanisms.",
+        "D) Facilitating their access to the information provided by the seller."
+      ],
+      "optionsZh": [
+        "把驾驶者训练成车辆自动化专家。",
+        "通过培训让他们熟悉系统。",
+        "扩展他们对事故预防机制的了解。",
+        "方便他们获取卖方提供的信息。"
+      ],
+      "answerIndex": 1,
+      "evidenceSid": "s17",
+      "cat": "四级真题阅读 · 2024年12月第3套",
+      "pill": "阅读理解",
+      "hints": [
+        {
+          "title": "定位",
+          "body": "先读第 5 段，找到与题干相关的信息。"
+        },
+        {
+          "title": "对照",
+          "body": "对照原文和选项，留意表述范围与因果关系。"
+        }
+      ],
+      "explain": "末段提出驾驶员培训有助于理解系统能力和局限，对应 B。"
+    }
+  ],
+  "sentenceAnalysis": {
+    "s1": {
+      "translation": "人车交互研究表明，即使是为实现自动驾驶而设计的系统，也远不能保证不出错。",
+      "readingSteps": [
+        {
+          "en": "Research in human-vehicle interaction",
+          "zh": "人车交互研究"
+        },
+        {
+          "en": "even systems designed to automate driving",
+          "zh": "即使是为自动驾驶设计的系统"
+        },
+        {
+          "en": "are far from being error-proof",
+          "zh": "也远不能保证不出错"
+        }
+      ],
+      "grammar": [
+        {
+          "focus": "far from being error-proof",
+          "label": "句意与结构",
+          "body": "far from 表示“远非”，error-proof 表示不会出错的。"
+        }
+      ]
+    },
+    "s2": {
+      "translation": "近期证据表明，驾驶者对系统能做什么和不能做什么了解有限，是导致误用系统的一个因素。",
+      "readingSteps": [
+        {
+          "en": "drivers' limited understanding",
+          "zh": "驾驶者了解有限"
+        },
+        {
+          "en": "of what these systems can and cannot do",
+          "zh": "不了解系统能做什么和不能做什么"
+        },
+        {
+          "en": "as a contributing factor to system misuse",
+          "zh": "这是导致误用系统的一个因素"
+        }
+      ],
+      "grammar": [
+        {
+          "focus": "what these systems can and cannot do",
+          "label": "句意与结构",
+          "body": "what 从句说明驾驶者不够了解的内容；point to A as B 表示指出 A 是 B。"
+        }
+      ]
+    },
+    "s3": {
+      "translation": "最近一项研究从法律角度探讨驾驶者过度信任系统以及由此导致的系统误用问题。",
+      "readingSteps": [
+        {
+          "en": "A recent study tackles the issue",
+          "zh": "最近一项研究探讨这个问题"
+        },
+        {
+          "en": "of over-trusting drivers and the resulting system misuse",
+          "zh": "驾驶者过度信任及由此产生的误用"
+        },
+        {
+          "en": "from a legal viewpoint",
+          "zh": "从法律角度"
+        }
+      ],
+      "grammar": [
+        {
+          "focus": "the resulting system misuse",
+          "label": "句意与结构",
+          "body": "resulting 表示“由此产生的”，指过度信任带来的误用。"
+        }
+      ]
+    },
+    "s4": {
+      "translation": "它研究自动驾驶汽车制造商依法应当采取什么措施，确保驾驶者了解如何正确使用车辆。",
+      "readingSteps": [
+        {
+          "en": "It looks at",
+          "zh": "它研究"
+        },
+        {
+          "en": "what the manufacturers of self-driving cars should legally do",
+          "zh": "自动驾驶汽车制造商依法应该做什么"
+        },
+        {
+          "en": "to ensure that drivers understand how to use the vehicles appropriately",
+          "zh": "以确保驾驶者了解如何正确使用车辆"
+        }
+      ],
+      "grammar": [
+        {
+          "focus": "what the manufacturers of self-driving cars should legally do",
+          "label": "句意与结构",
+          "body": "what 引导宾语从句，说明研究的内容；to ensure 表目的。"
+        }
+      ]
+    },
+    "s5": {
+      "translation": "研究提出的一种方案是要求购买者签署最终用户许可协议，类似使用新软件产品时需要同意的条款和条件。",
+      "readingSteps": [
+        {
+          "en": "One solution suggested in the study",
+          "zh": "研究提出的一个方案"
+        },
+        {
+          "en": "involves requiring buyers to sign end-user license agreements",
+          "zh": "涉及要求买家签署最终用户许可协议"
+        },
+        {
+          "en": "similar to the terms and conditions",
+          "zh": "类似于那些条款和条件"
+        },
+        {
+          "en": "when using new software products",
+          "zh": "使用新软件产品时"
+        }
+      ],
+      "grammar": [
+        {
+          "focus": "One solution suggested in the study",
+          "label": "句意与结构",
+          "body": "suggested in the study 修饰 solution；involve 后用动词 ing。"
+        }
+      ]
+    },
+    "s6": {
+      "translation": "但是这远非理想方案。",
+      "readingSteps": [
+        {
+          "en": "this is far from ideal",
+          "zh": "这远非理想方案"
+        }
+      ],
+      "grammar": [
+        {
+          "focus": "far from ideal",
+          "label": "句意与结构",
+          "body": "far from 表示“远非”，ideal 是理想的。"
+        }
+      ]
+    },
+    "s7": {
+      "translation": "协议可能未向驾驶者提供足够信息，导致他们对要求同意的内容和其含义感到困惑。",
+      "readingSteps": [
+        {
+          "en": "The agreement may not provide enough information to the driver",
+          "zh": "协议可能没有向驾驶者提供足够信息"
+        },
+        {
+          "en": "leading to confusion",
+          "zh": "导致困惑"
+        },
+        {
+          "en": "about the nature of the requests for agreement and their implications",
+          "zh": "对要求同意的内容及其含义感到困惑"
+        }
+      ],
+      "grammar": [
+        {
+          "focus": "leading to confusion",
+          "label": "句意与结构",
+          "body": "现在分词短语表示前面信息不足的结果；their 指要求同意的事项。"
+        }
+      ]
+    },
+    "s8": {
+      "translation": "此外，大多数最终用户不读这些协议。",
+      "readingSteps": [
+        {
+          "en": "most end users don't read EULAs",
+          "zh": "大多数最终用户不阅读许可协议"
+        }
+      ],
+      "grammar": [
+        {
+          "focus": "most end users don't read EULAs",
+          "label": "句意与结构",
+          "body": "EULAs 是最终用户许可协议的缩写。"
+        }
+      ]
+    },
+    "s9": {
+      "translation": "一项2017年的研究显示，91%的人不阅读就同意协议。",
+      "readingSteps": [
+        {
+          "en": "A 2017 study shows",
+          "zh": "一项2017年的研究显示"
+        },
+        {
+          "en": "91 percent of people agree to them without reading",
+          "zh": "91%的人不阅读便同意"
+        }
+      ],
+      "grammar": [
+        {
+          "focus": "without reading",
+          "label": "句意与结构",
+          "body": "without 后用动词 ing，表示未阅读就同意。"
+        }
+      ]
+    },
+    "s10": {
+      "translation": "在年轻人中，97%的人不仔细阅读条款就同意。",
+      "readingSteps": [
+        {
+          "en": "Among young people",
+          "zh": "在年轻人当中"
+        },
+        {
+          "en": "97 percent agree without reviewing the terms",
+          "zh": "97%的人不仔细阅读条款便同意"
+        }
+      ],
+      "grammar": [
+        {
+          "focus": "without reviewing the terms",
+          "label": "句意与结构",
+          "body": "review 在这里是仔细查看；terms 指协议条款。"
+        }
+      ]
+    },
+    "s11": {
+      "translation": "问题在于，与使用手机应用不同，驾驶汽车存在严重的安全风险，无论驾驶者是人还是软件。",
+      "readingSteps": [
+        {
+          "en": "unlike using a smartphone app",
+          "zh": "与使用手机应用不同"
+        },
+        {
+          "en": "operating a car has serious safety risks",
+          "zh": "驾驶汽车存在严重安全风险"
+        },
+        {
+          "en": "whether the driver is human or software",
+          "zh": "不论驾驶者是人还是软件"
+        }
+      ],
+      "grammar": [
+        {
+          "focus": "whether the driver is human or software",
+          "label": "句意与结构",
+          "body": "whether ... or ... 表示“不论是……还是……”。"
+        }
+      ]
+    },
+    "s12": {
+      "translation": "人类驾驶者还需要同意承担软硬件运行结果带来的责任。",
+      "readingSteps": [
+        {
+          "en": "human drivers need to consent",
+          "zh": "人类驾驶者需要同意"
+        },
+        {
+          "en": "to take responsibility for the outcomes of the software and hardware",
+          "zh": "承担软硬件运行结果的责任"
+        }
+      ],
+      "grammar": [
+        {
+          "focus": "consent to take responsibility",
+          "label": "句意与结构",
+          "body": "consent to do 表示同意做某事；take responsibility for 是承担责任。"
+        }
+      ]
+    },
+    "s13": {
+      "translation": "“警告疲劳”和分心驾驶也令人担忧。",
+      "readingSteps": [
+        {
+          "en": "\"Warning fatigue\" and distracted driving",
+          "zh": "“警告疲劳”和分心驾驶"
+        },
+        {
+          "en": "are also causes for concern",
+          "zh": "也令人担忧"
+        }
+      ],
+      "grammar": [
+        {
+          "focus": "Warning fatigue",
+          "label": "句意与结构",
+          "body": "warning fatigue 指频繁警告让人逐渐麻木或烦躁。"
+        }
+      ]
+    },
+    "s14": {
+      "translation": "例如，驾驶者因不断收到警告而烦躁，可能决定直接忽略信息。",
+      "readingSteps": [
+        {
+          "en": "a driver",
+          "zh": "一位驾驶者"
+        },
+        {
+          "en": "annoyed after receiving continuous warnings",
+          "zh": "因不断收到警告而烦躁"
+        },
+        {
+          "en": "could decide to just ignore the message",
+          "zh": "可能决定直接忽略信息"
+        }
+      ],
+      "grammar": [
+        {
+          "focus": "annoyed after receiving continuous warnings",
+          "label": "句意与结构",
+          "body": "annoyed 短语描述驾驶者的状态；after 后的动词使用 ing。"
+        }
+      ]
+    },
+    "s15": {
+      "translation": "或者，如果信息在车辆行驶时出现，它可能使驾驶者分心。",
+      "readingSteps": [
+        {
+          "en": "if the message is presented while the vehicle is in motion",
+          "zh": "如果信息在车辆行驶时出现"
+        },
+        {
+          "en": "it could represent a distraction",
+          "zh": "它可能使驾驶者分心"
+        }
+      ],
+      "grammar": [
+        {
+          "focus": "while the vehicle is in motion",
+          "label": "句意与结构",
+          "body": "while 引导时间从句；in motion 表示在行驶中。"
+        }
+      ]
+    },
+    "s16": {
+      "translation": "鉴于这些局限和顾虑，即使这种获取同意的方式继续推行，在系统故障或发生事故时，它可能也无法充分保护汽车制造商免于承担法律责任。",
+      "readingSteps": [
+        {
+          "en": "Given these limitations and concerns",
+          "zh": "鉴于这些限制和顾虑"
+        },
+        {
+          "en": "even if this mode of obtaining consent is to move forward",
+          "zh": "即使这种获取同意的方式继续推行"
+        },
+        {
+          "en": "it likely won't fully protect automakers from their legal liability",
+          "zh": "它可能无法充分保护汽车制造商免于承担法律责任"
+        },
+        {
+          "en": "should the system malfunction or an accident occur",
+          "zh": "如果系统发生故障或出现事故"
+        }
+      ],
+      "grammar": [
+        {
+          "focus": "should the system malfunction or an accident occur",
+          "label": "句意与结构",
+          "body": "这是省略 if 的条件倒装，相当于 if the system should malfunction or an accident should occur。"
+        }
+      ]
+    },
+    "s17": {
+      "translation": "针对自动驾驶车辆的驾驶员培训有助于确保驾驶者充分了解系统能力和局限。",
+      "readingSteps": [
+        {
+          "en": "Driver training for self-driving vehicles",
+          "zh": "自动驾驶车辆的驾驶员培训"
+        },
+        {
+          "en": "can help ensure",
+          "zh": "有助于确保"
+        },
+        {
+          "en": "that drivers fully understand system capabilities and limitations",
+          "zh": "驾驶者充分了解系统的能力和局限"
+        }
+      ],
+      "grammar": [
+        {
+          "focus": "system capabilities and limitations",
+          "label": "句意与结构",
+          "body": "capabilities and limitations 指系统能做和不能做的范围。"
+        }
+      ]
+    },
+    "s18": {
+      "translation": "这种培训需要在购车之后继续进行。",
+      "readingSteps": [
+        {
+          "en": "This needs to occur beyond the vehicle purchase",
+          "zh": "这需要在购车之后继续进行"
+        }
+      ],
+      "grammar": [
+        {
+          "focus": "beyond the vehicle purchase",
+          "label": "句意与结构",
+          "body": "beyond 在此指超出购车这一时点，即购车后继续。"
+        }
+      ]
+    },
+    "s19": {
+      "translation": "近期证据表明，即使依靠卖方提供的信息，也无法回答许多问题。",
+      "readingSteps": [
+        {
+          "en": "Recent evidence shows",
+          "zh": "近期证据表明"
+        },
+        {
+          "en": "even relying on the information provided by the seller",
+          "zh": "即使依靠卖方提供的信息"
+        },
+        {
+          "en": "is not going to answer many questions",
+          "zh": "也不能回答许多问题"
+        }
+      ],
+      "grammar": [
+        {
+          "focus": "relying on the information provided by the seller",
+          "label": "句意与结构",
+          "body": "relying on ... 作主语；provided by the seller 修饰 information。"
+        }
+      ]
+    },
+    "s20": {
+      "translation": "综合考虑这些因素，自动驾驶汽车的前进之路终究不会一帆风顺。",
+      "readingSteps": [
+        {
+          "en": "All of this considered",
+          "zh": "综合考虑这些因素"
+        },
+        {
+          "en": "the road forward for self-driving cars",
+          "zh": "自动驾驶汽车未来的道路"
+        },
+        {
+          "en": "is not going to be a smooth ride after all",
+          "zh": "终究不会一帆风顺"
+        }
+      ],
+      "grammar": [
+        {
+          "focus": "All of this considered",
+          "label": "句意与结构",
+          "body": "独立结构表示“综合考虑这一切”；smooth ride 比喻进展顺利。"
+        }
+      ]
+    }
+  },
+  "queued": true,
+  "answers": {},
+  "notes": []
+}

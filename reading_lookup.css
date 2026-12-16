@@ -1,0 +1,22 @@
+.lookup-word { cursor:pointer; border-radius:3px; }
+.lookup-word:hover { background:color-mix(in srgb,var(--primary) 10%,transparent); }
+.lookup-word:focus-visible { outline:2px solid var(--primary); outline-offset:2px; }
+.lookup-popover { position:fixed; z-index:120; width:324px; max-width:calc(100vw - 16px); max-height:calc(100dvh - 16px); overflow:auto; padding:14px 16px 12px; border:1px solid var(--border); border-radius:12px; background:var(--card); color:var(--foreground); box-shadow:0 12px 32px color-mix(in srgb,var(--foreground) 16%,transparent); font:14px/1.55 -apple-system,BlinkMacSystemFont,"PingFang SC","Microsoft YaHei",sans-serif; animation:popIn .12s ease-out; }
+.lookup-popover[hidden],.lookup-lemma[hidden] { display:none; }
+.lookup-header { display:flex; align-items:flex-start; justify-content:space-between; gap:12px; }
+.lookup-header > div { min-width:0; overflow-wrap:anywhere; }
+.lookup-head-actions { display:flex; align-items:center; flex:none; gap:2px; }
+.lookup-speak,.lookup-anki { display:flex; align-items:center; justify-content:center; width:32px; height:32px; padding:0; border:0; border-radius:6px; background:transparent; color:var(--primary); }
+.lookup-speak:hover,.lookup-speak:focus-visible,.lookup-anki:hover,.lookup-anki:focus-visible { background:var(--secondary); }
+.lookup-anki[hidden] { display:none; }
+.lookup-anki[data-state="saving"] { opacity:.5; cursor:progress; }
+.lookup-anki:is([data-state="added"],[data-state="duplicate"]) { color:var(--success); cursor:default; }
+.lookup-anki-status[data-state="error"] { color:var(--error); }
+.lookup-term { font:650 19px/1.35 Georgia,"Times New Roman",serif; }
+.lookup-phonetic { color:var(--muted-foreground); margin-left:8px; font:13px/1.5 Georgia,"Times New Roman",serif; }
+.lookup-close { flex:none; display:flex; align-items:center; justify-content:center; width:32px; height:32px; margin:0 -5px 0 0; border:0; border-radius:6px; background:transparent; color:var(--muted-foreground); font-size:23px; line-height:1; }
+.lookup-close:hover,.lookup-close:focus-visible { background:var(--secondary); color:var(--foreground); }
+.lookup-body { margin-top:9px; overflow-wrap:anywhere; white-space:pre-line; }
+.lookup-lemma { margin-top:9px; padding-top:8px; border-top:1px solid var(--border); color:var(--muted-foreground); font-size:12px; }
+.lookup-source { margin-top:9px; color:var(--muted-foreground); font-size:11px; }
+@media (pointer:coarse) { .lookup-anki { width:40px; } }

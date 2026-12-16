@@ -1,0 +1,1524 @@
+{
+  "id": "knowledge-negotiation-003",
+  "title": "Why Being Soft Is No Answer and How Principled Negotiation Changes the Game",
+  "level": "谈判心理学 · Getting to Yes · 第 03 篇",
+  "subtitle": "原书第 1 章下 · 软硬谈判与原则式谈判",
+  "knowledgeCourse": "negotiation",
+  "exam": {
+    "type": "other"
+  },
+  "source": {
+    "kind": "original",
+    "materialLabel": "依原书改写 · 第 1 章下 · 软硬谈判与原则式谈判",
+    "passageLabel": "原书第 1 章 · PDF 22–25 页",
+    "publisher": "Getting to Yes · Roger Fisher、William Ury、Bruce Patton · Penguin Books 2011 年第三修订版",
+    "library": [
+      {
+        "url": "https://penguinrandomhousehighereducation.com/book/?isbn=9781101539545",
+        "label": "Penguin 官方电子版与试读"
+      },
+      {
+        "url": "https://iucat.iu.edu/catalog/13307799",
+        "label": "印第安纳大学馆藏目录 · 第三修订版"
+      }
+    ],
+    "setNumberNote": "原书范围为第 1 章“Being nice is no answer”到“There is an alternative”及原则式谈判对照表，涵盖软硬立场式谈判对比、O. Henry 夫妻互卖头发与手表故事、双层博弈（meta-game）与哈佛谈判项目原则式谈判四要素。对应项目 PDF 第 22–25 页。",
+    "path": "knowledge_courses/negotiation/sources/getting-to-yes-2011-third-edition.pdf"
+  },
+  "paragraphs": [
+    {
+      "label": "P1",
+      "sentences": [
+        {
+          "sid": "p1s1",
+          "html": "Recognizing the high costs of hard positional bargaining, especially when altering a group position is difficult, many people turn to a gentler style instead of fighting as adversaries."
+        },
+        {
+          "sid": "p1s2",
+          "html": "In a soft negotiating game, participants act like friends, trust others, make offers, and give in quickly to avoid confrontation."
+        },
+        {
+          "sid": "p1s3",
+          "html": "Within families and among friends, this approach often produces an agreement fast as each side competes in being generous, yet the result may not be wise."
+        },
+        {
+          "sid": "p1s4",
+          "html": "Much like the O. Henry story where a wife sells her hair for a watch chain while her husband sells his watch for hair combs, focusing primarily on the relationship runs the risk of a sloppy deal."
+        }
+      ]
+    },
+    {
+      "label": "P2",
+      "sentences": [
+        {
+          "sid": "p2s1",
+          "html": "Even though a soft style feels cooperative, it leaves you vulnerable whenever the other side plays a hard positional game."
+        },
+        {
+          "sid": "p2s2",
+          "html": "If a hard bargainer demands concessions and makes threats while a soft player yields to keep peace, the contest strongly favors the hard side."
+        },
+        {
+          "sid": "p2s3",
+          "html": "In terms of final gains, responding to sustained hard bargaining with soft concessions will largely leave you losing your shirt."
+        },
+        {
+          "sid": "p2s4",
+          "html": "Facing only those two choices, many people find it frustrating to pick between being soft, being hard, or compromising somewhere in between."
+        }
+      ]
+    },
+    {
+      "label": "P3",
+      "sentences": [
+        {
+          "sid": "p3s1",
+          "html": "Despite that familiar trap, you do not have to accept either style because you can change the game itself."
+        },
+        {
+          "sid": "p3s2",
+          "html": "Every negotiation moves forward on two levels simultaneously: one deals with substantive issues like a salary, a lease, or a price, while the other shapes the procedure for how you negotiate."
+        },
+        {
+          "sid": "p3s3",
+          "html": "The authors call this second layer a “meta-game”—a game about a game—in which every move either keeps talks in an old pattern or alters the rules."
+        },
+        {
+          "sid": "p3s4",
+          "html": "This procedural layer often escapes notice unless people deal across cultural differences, yet every move helps shape the rules whether you realize it or not."
+        }
+      ]
+    },
+    {
+      "label": "P4",
+      "sentences": [
+        {
+          "sid": "p4s1",
+          "html": "At the Harvard Negotiation Project, the authors developed an alternative called principled negotiation, or negotiation on the merits, built around four basic points."
+        },
+        {
+          "sid": "p4s2",
+          "html": "First, separate the people from the problem, because human beings carry strong emotions and differing perceptions that easily get tangled with substantive merits."
+        },
+        {
+          "sid": "p4s3",
+          "html": "Making concessions “for the relationship” can reward stubbornness and breed resentment that ends up damaging ties."
+        },
+        {
+          "sid": "p4s4",
+          "html": "Therefore, participants should work side by side against the problem rather than attacking each other."
+        },
+        {
+          "sid": "p4s5",
+          "html": "Second, focus on interests rather than positions, since a stated demand often hides what people truly want and splitting the difference rarely satisfies underlying needs."
+        }
+      ]
+    },
+    {
+      "label": "P5",
+      "sentences": [
+        {
+          "sid": "p5s1",
+          "html": "Third, invent options for mutual gain before trying to reach an agreement, because high stakes and pressure easily inhibit creativity."
+        },
+        {
+          "sid": "p5s2",
+          "html": "Deciding in front of an adversary or hunting for a single “right” solution narrows your vision, so setting aside time to generate multiple options helps uncover shared gains."
+        },
+        {
+          "sid": "p5s3",
+          "html": "Fourth, insist on using objective criteria rather than letting one side gain an arbitrary result simply by refusing to budge."
+        },
+        {
+          "sid": "p5s4",
+          "html": "When interests directly clash, both sides must defer to a fair standard independent of personal will, such as market value, expert opinion, custom, or law."
+        },
+        {
+          "sid": "p5s5",
+          "html": "By relying on such criteria, neither party has to surrender to the other."
+        }
+      ]
+    },
+    {
+      "label": "P6",
+      "sentences": [
+        {
+          "sid": "p6s1",
+          "html": "Contrasted with soft and hard positional bargaining, principled negotiation treats participants as problem-solvers who seek a wise outcome and remain soft on the people yet hard on the problem."
+        },
+        {
+          "sid": "p6s2",
+          "html": "Instead of disclosing or misleading others about a bottom line, principled negotiators proceed independent of trust, explore underlying interests, and yield to reason rather than pressure."
+        },
+        {
+          "sid": "p6s3",
+          "html": "These four points guide all three stages of negotiation: analyzing perceptions and interests, planning realistic objectives, and discussing mutually advantageous options at the table."
+        },
+        {
+          "sid": "p6s4",
+          "html": "By focusing on basic interests, creative options, and fair standards, both sides can build a gradual consensus amicably without the heavy transactional costs of digging into rigid positions only to dig out later."
+        }
+      ]
+    }
+  ],
+  "questions": [
+    {
+      "number": 1,
+      "prompt": "What is the passage mainly explaining?",
+      "promptZh": "这篇文章主要解释什么？",
+      "options": [
+        "A. Why soft positional bargaining is the safest way to keep family and business ties healthy.",
+        "B. Why hard positional bargaining always produces wiser deals than friendly talks.",
+        "C. Why being soft fails to fix positional bargaining and how principled negotiation offers a four-part alternative.",
+        "D. Why negotiators should trust the other side completely before discussing any practical terms."
+      ],
+      "optionsZh": [
+        "为什么软性立场式谈判是维持家庭与商业关系最安全的方式。",
+        "为什么强硬的立场式谈判总是能产出比友好谈判更明智的协议。",
+        "为什么温和退让无法解决立场式讨价还价的缺陷，以及原则式谈判如何提供四要素替代方案。",
+        "为什么谈判者在讨论任何实际条件之前都应当完全信任对方。"
+      ],
+      "answerIndex": 2,
+      "evidenceSid": "p4s1",
+      "cat": "主旨与论证结构",
+      "pill": "主旨与观点",
+      "hints": [
+        {
+          "title": "梳理全文转折",
+          "body": "前两段先指出“温和/软谈法”的两个隐患，第三段引出“改变游戏规则”，后三段展开原则式谈判的四个要素与三阶段运用。"
+        }
+      ],
+      "explain": "全文先说明软性立场谈判既可能产生草率协议、又会在面对强硬对手时吃大亏，随后借双层“元博弈”引出哈佛谈判项目的原则式谈判四要素及三阶段应用，对应 C。A、B 与原文判断相反，D 与第六段 proceed independent of trust 相悖。",
+      "assessment": "reading"
+    },
+    {
+      "number": 2,
+      "prompt": "Why does the author mention the O. Henry story in the first paragraph?",
+      "promptZh": "作者为什么在第一段提到欧·亨利的故事？",
+      "options": [
+        "A. To show that prioritizing the relationship above all else can quickly produce an unwise agreement.",
+        "B. To prove that family members never reach agreements when they negotiate softly.",
+        "C. To warn couples against buying expensive gifts when money is tight.",
+        "D. To suggest that hard bargaining would have saved both the watch and the hair."
+      ],
+      "optionsZh": [
+        "为了说明把维系关系放在首位时，虽然可能很快谈成，却可能得出不明智的协议。",
+        "为了证明家庭成员采用软性谈判时永远无法达成协议。",
+        "为了警告夫妻在手头紧时不要买昂贵的礼物。",
+        "为了暗示如果采用强硬讨价还价，就能同时保住手表和头发。"
+      ],
+      "answerIndex": 0,
+      "evidenceSid": "p1s4",
+      "cat": "举例作用与因果定位",
+      "pill": "例子与结论",
+      "hints": [
+        {
+          "title": "看例子前后的判断句",
+          "body": "对比 p1s3（may not be wise）和 p1s4（focusing primarily on the relationship runs the risk of a sloppy deal）。"
+        }
+      ],
+      "explain": "第一段先说亲友间的软谈法往往很快达成一致，但结果未必明智（may not be wise），接着用夫妻互卖最珍贵之物的故事说明：主要顾着保关系容易产草率协议，对应 A。B 把 often produces an agreement fast 说反，C 只停留在故事字面，D 无原文依据。",
+      "assessment": "reading"
+    },
+    {
+      "number": 3,
+      "prompt": "According to the third paragraph, what is true about the procedural “meta-game” in a negotiation?",
+      "promptZh": "根据第三段，关于谈判中的程序性“元博弈”，哪一项是正确的？",
+      "options": [
+        "A. It decides only substantive figures such as a salary, a lease, or a price.",
+        "B. It happens only when people negotiate across different cultural backgrounds.",
+        "C. It forces negotiators to pick either a soft style or a hard style from the start.",
+        "D. Every move helps shape the negotiation rules, though it often escapes notice unless cultural differences appear."
+      ],
+      "optionsZh": [
+        "它只决定工资、租约或价格等实质数字。",
+        "它只有在不同文化背景的人谈判时才会发生。",
+        "它迫使谈判者从一开始就在软谈法和硬谈法之间二选一。",
+        "每一步都在参与塑造谈判规则，只是除非遇到文化差异，否则它常常被人忽略。"
+      ],
+      "answerIndex": 3,
+      "evidenceSid": "p3s4",
+      "cat": "细节辨析与限定词",
+      "pill": "细节与限定",
+      "hints": [
+        {
+          "title": "核对两个层面与 unless",
+          "body": "区分实质层与程序层，再看 p3s4 中 often escapes notice unless ... 的逻辑。"
+        }
+      ],
+      "explain": "p3s2–p3s4 指出每场谈判同时在实质与程序两层推进，每一步都在塑造规则，但这一层常逃过注意，除非遇到跨文化差异。A 把两层弄反；B 把“除非跨文化才容易被注意到”偷换成“只在跨文化时才发生”；C 与“do not have to accept either style”相反。",
+      "assessment": "reading"
+    },
+    {
+      "number": 4,
+      "prompt": "What does the fourth basic point of principled negotiation—insisting on objective criteria—require?",
+      "promptZh": "原则式谈判的第四个基本要素——坚持使用客观标准——要求什么？",
+      "options": [
+        "A. Demanding that the other party accept whatever standard favors your own opening offer.",
+        "B. Deferring to a fair standard independent of either side’s personal will, such as market value or law.",
+        "C. Splitting the difference halfway between both sides’ stated positions.",
+        "D. Yielding to pressure whenever the other side refuses to budge."
+      ],
+      "optionsZh": [
+        "要求对方接受任何对你方最初报价最有利的标准。",
+        "服从独立于双方个人意志之外的公正标准，例如市场价值或法律。",
+        "在双方各自报出的立场之间各退一半折中。",
+        "每当对方拒绝让步时就向压力屈服。"
+      ],
+      "answerIndex": 1,
+      "evidenceSid": "p5s4",
+      "cat": "核心概念精确理解",
+      "pill": "概念与依据",
+      "hints": [
+        {
+          "title": "定位第五段第四句",
+          "body": "注意 independent of personal will 和后面举出的四类标准，不要与立场折中混淆。"
+        }
+      ],
+      "explain": "p5s4 明确说明，当利益直接冲突时，双方必须服从独立于个人意志的公正标准（如市场价、专家意见、惯例或法律），这样谁都不必向对方屈服。A 把“独立标准”扭曲为“有利于自己的标准”；C 是立场折中（p4s4 已指出其缺陷）；D 与第六段 yield to reason rather than pressure 相反。",
+      "assessment": "reading"
+    },
+    {
+      "number": 5,
+      "prompt": "A small supplier values her longtime friendship with a buyer, so she gives in quickly whenever the buyer threatens to switch vendors for deeper discounts. Based on the passage, what is most likely to happen if she keeps this pattern, and what should she do instead?",
+      "promptZh": "一位小型供应商很看重与买家的多年交情，因此每当买家威胁换供应商以压低价格时，她都会迅速让步。根据本文，如果她继续这种做法最可能发生什么？她应当改用什么做法？",
+      "options": [
+        "A. She should disclose her lowest possible price so the buyer feels trusted and stops making threats.",
+        "B. She should switch to making tougher threats of her own so both sides fight a contest of will.",
+        "C. Her soft concessions will likely leave her taking heavy losses; she should separate the relationship from pricing, explore interests, and use objective market criteria.",
+        "D. Continuing to yield on price will reliably protect the friendship without creating any resentment."
+      ],
+      "optionsZh": [
+        "她应当公开自己的最低可接受价格，好让买家感到受信任并停止威胁。",
+        "她应当转而发出更强硬的威胁，让双方打一场意志较量。",
+        "她的软性让步很可能会让她蒙受惨重损失；她应当把交情与定价分开，探明双方利益，并引入客观市场标准。",
+        "在价格上继续退让就能稳妥保住交情，不会引发任何怨气。"
+      ],
+      "answerIndex": 2,
+      "evidenceSid": "p2s3",
+      "cat": "概念理解与场景迁移",
+      "pill": "概念应用",
+      "hints": [
+        {
+          "title": "结合第二段与第四至六段",
+          "body": "先看“软碰硬”的后果（losing your shirt），再用原则式谈判的“人对问题、利益对立场、客观标准”替换“一味让步”。"
+        }
+      ],
+      "explain": "该场景是典型的“软对硬”：买家不断施压索要让步，供应商为保关系一再退让，按 p2s2–p2s3 必将偏向强硬方并让软弱方蒙受惨重损失。按 p4s3、p5s4 与 p6s1–p6s2，保交情不能靠实质退让（那只会奖赏固执并积怨），而应把人与问题分开、探索利益并诉诸客观市场标准，对应 C。",
+      "assessment": "application"
+    }
+  ],
+  "sentenceAnalysis": {
+    "p1s1": {
+      "translation": "认识到强硬立场式讨价还价的高昂代价——尤其是当改变群体立场非常困难时——许多人转而采用更温和的风格，而不是像对手那样争斗。",
+      "readingSteps": [
+        {
+          "en": "Recognizing the high costs of hard positional bargaining",
+          "role": "现在分词作状语",
+          "zh": "认识到强硬立场式谈判的高昂代价后"
+        },
+        {
+          "en": "especially when altering a group position is difficult",
+          "role": "时间/条件从句",
+          "zh": "尤其是当改变群体立场十分困难时"
+        },
+        {
+          "en": "many people turn to a gentler style",
+          "role": "主句主干",
+          "zh": "许多人转向更温和的风格"
+        },
+        {
+          "en": "instead of fighting as adversaries",
+          "role": "介词短语作状语",
+          "zh": "而不是像对手一样争斗"
+        }
+      ],
+      "vocab": [
+        {
+          "word": "altering",
+          "pos": "v.",
+          "zh": "改变、调整",
+          "note": "Anki 活跃词；由 alter 变化而来，比 change 更正式，常指调整立场或条款"
+        },
+        {
+          "word": "adversaries",
+          "pos": "n.",
+          "zh": "对手、敌手",
+          "note": "单数为 adversary，强调立场对立的竞争方"
+        }
+      ],
+      "phrases": [
+        {
+          "en": "turn to",
+          "zh": "转向、求助于",
+          "note": "此处表示从一种谈判方式改换到另一种"
+        },
+        {
+          "en": "instead of",
+          "zh": "而不是",
+          "note": "介词短语，后接动名词 fighting，注意不可直接接完整句子"
+        }
+      ],
+      "grammar": [
+        {
+          "label": "现在分词状语与 Anki 词汇复现",
+          "tag": "Anki 复现",
+          "focus": "Recognizing the high costs of hard positional bargaining, especially when altering a group position is difficult",
+          "body": "句首 Recognizing ... 的逻辑主语是主句的 many people；especially when ... 插入说明群体立场难改的背景，复现词汇 altering。"
+        }
+      ]
+    },
+    "p1s2": {
+      "translation": "在软性谈判博弈中，参与者表现得像朋友一样，信任他人、主动报价，并为了避免正面冲突而迅速让步。",
+      "readingSteps": [
+        {
+          "en": "In a soft negotiating game",
+          "role": "地点/场景状语",
+          "zh": "在软性谈判博弈中"
+        },
+        {
+          "en": "participants act like friends, trust others, make offers",
+          "role": "主句并列谓语",
+          "zh": "参与者表现得像朋友、信任他人、主动报价"
+        },
+        {
+          "en": "and give in quickly to avoid confrontation",
+          "role": "并列谓语及目的状语",
+          "zh": "并迅速让步以避免正面冲突"
+        }
+      ],
+      "vocab": [
+        {
+          "word": "confrontation",
+          "pos": "n.",
+          "zh": "正面冲突、对抗",
+          "note": "词根 front（前面）+ con-（共同），面对面顶撞冲突"
+        }
+      ],
+      "phrases": [
+        {
+          "en": "give in",
+          "zh": "让步、屈服",
+          "note": "高频短语动词，不及物，后面常接 to 表示向某人或压力让步"
+        }
+      ],
+      "grammar": [
+        {
+          "label": "多动作并列与短语动词",
+          "tag": "重点复现",
+          "focus": "act like friends, trust others, make offers, and give in quickly",
+          "body": "主语 participants 带出四个并列动词短语，其中短语动词 give in 意为“让步”，后接不定式 to avoid confrontation 表目的。"
+        }
+      ]
+    },
+    "p1s3": {
+      "translation": "在家庭内部和朋友之间，这种做法往往因为双方竞相表现得更加慷慨而很快达成协议，但结果未必明智。",
+      "readingSteps": [
+        {
+          "en": "Within families and among friends",
+          "role": "范围状语",
+          "zh": "在家庭内部和朋友之间"
+        },
+        {
+          "en": "this approach often produces an agreement fast",
+          "role": "主句主干",
+          "zh": "这种做法常能很快达成协议"
+        },
+        {
+          "en": "as each side competes in being generous",
+          "role": "方式/原因从句",
+          "zh": "因为双方竞相表现得大方"
+        },
+        {
+          "en": "yet the result may not be wise",
+          "role": "并列转折分句",
+          "zh": "然而结果未必明智"
+        }
+      ],
+      "vocab": [
+        {
+          "word": "competes",
+          "pos": "v.",
+          "zh": "竞争、比拼",
+          "note": "Anki 活跃词；compete in doing sth 表示在某方面暗自比拼"
+        },
+        {
+          "word": "generous",
+          "pos": "adj.",
+          "zh": "慷慨的、大方的",
+          "note": "在软性谈判中指主动多让利"
+        }
+      ],
+      "phrases": [
+        {
+          "en": "competes in",
+          "zh": "在……方面竞争",
+          "note": "后接动名词 being generous，形容亲友间抢着客气"
+        }
+      ],
+      "grammar": [
+        {
+          "label": "限定词 often 与 may not",
+          "tag": "限定词避坑",
+          "focus": "often produces an agreement fast as each side competes in being generous, yet the result may not be wise",
+          "body": "often（往往）和 may not（未必、可能不）都留有分寸，说明软性谈判并非次次失败，只是存在不明智的风险。"
+        }
+      ]
+    },
+    "p1s4": {
+      "translation": "正像欧·亨利笔下妻子卖掉头发买表链、而丈夫卖掉手表买发梳的故事那样，主要把注意力放在维系关系上，就有可能达成草率的交易。",
+      "readingSteps": [
+        {
+          "en": "Much like the O. Henry story",
+          "role": "类比状语",
+          "zh": "正像欧·亨利的故事"
+        },
+        {
+          "en": "where a wife sells her hair for a watch chain while her husband sells his watch for hair combs",
+          "role": "定语从句",
+          "zh": "其中妻子卖发买表链而丈夫卖表买发梳"
+        },
+        {
+          "en": "focusing primarily on the relationship",
+          "role": "动名词主语",
+          "zh": "主要聚焦于维系关系"
+        },
+        {
+          "en": "runs the risk of a sloppy deal",
+          "role": "主句谓语与宾语",
+          "zh": "会冒着达成草率交易的风险"
+        }
+      ],
+      "vocab": [
+        {
+          "word": "sloppy",
+          "pos": "adj.",
+          "zh": "草率的、马虎的",
+          "note": "原书用词 sloppy agreement，指为了求快求好感而凑合的协议"
+        }
+      ],
+      "phrases": [
+        {
+          "en": "runs the risk of",
+          "zh": "冒着……的风险",
+          "note": "固定搭配，主语是动名词短语 focusing ... 时谓语用单数 runs"
+        }
+      ],
+      "grammar": [
+        {
+          "label": "动名词作主语与限定副词 primarily",
+          "tag": "限定词避坑",
+          "focus": "focusing primarily on the relationship runs the risk of a sloppy deal",
+          "body": "primarily（主要地）限定了条件：不是只要顾及关系就必然出错，而是把关系摆在首位时风险高。where 引导定语从句修饰 story。"
+        }
+      ]
+    },
+    "p2s1": {
+      "translation": "尽管温和风格让人觉得合作友好，但只要对方打的是强硬立场战，它就会让你处于脆弱挨打的境地。",
+      "readingSteps": [
+        {
+          "en": "Even though a soft style feels cooperative",
+          "role": "让步状语从句",
+          "zh": "尽管软性风格让人觉得很合作"
+        },
+        {
+          "en": "it leaves you vulnerable",
+          "role": "主句主干",
+          "zh": "它却让你处境脆弱"
+        },
+        {
+          "en": "whenever the other side plays a hard positional game",
+          "role": "时间/条件从句",
+          "zh": "每当对方打强硬立场战时"
+        }
+      ],
+      "vocab": [
+        {
+          "word": "vulnerable",
+          "pos": "adj.",
+          "zh": "脆弱的、易受伤害的",
+          "note": "词根 vulner-（伤）+ -able，在博弈中指容易吃亏被动"
+        }
+      ],
+      "phrases": [
+        {
+          "en": "even though",
+          "zh": "尽管、虽然",
+          "note": "连词，后必须接完整主谓从句，区别于只能接名词的 in spite of / despite"
+        }
+      ],
+      "grammar": [
+        {
+          "label": "让步连词 Even though（接从句）",
+          "tag": "重点复现",
+          "focus": "Even though a soft style feels cooperative",
+          "body": "Even though 引导让步状语从句，后接完整句子；leave + 宾语 + 形容词（vulnerable）表示“使某人处于某种状态”。"
+        }
+      ]
+    },
+    "p2s2": {
+      "translation": "如果强硬一方索要让步并发出威胁，而温和一方为了维持和平一味退让，这场较量就会强烈偏向强硬方。",
+      "readingSteps": [
+        {
+          "en": "If a hard bargainer demands concessions and makes threats",
+          "role": "条件从句前支",
+          "zh": "如果强硬谈判者索要让步并威胁"
+        },
+        {
+          "en": "while a soft player yields to keep peace",
+          "role": "对比从句后支",
+          "zh": "而软性玩家为维持和平而屈服"
+        },
+        {
+          "en": "the contest strongly favors the hard side",
+          "role": "主句主干",
+          "zh": "这场较量就严重偏向强硬一方"
+        }
+      ],
+      "vocab": [
+        {
+          "word": "yields",
+          "pos": "v.",
+          "zh": "屈服、让步",
+          "note": "区别于名词“产量”；在谈判语境中常指顶不住压力而退让"
+        },
+        {
+          "word": "favors",
+          "pos": "v.",
+          "zh": "偏袒、有利于",
+          "note": "此处作动词，表示规则或局势倒向某一方"
+        }
+      ],
+      "phrases": [
+        {
+          "en": "make threats",
+          "zh": "发出威胁",
+          "note": "硬性立场式谈判的典型动作，与 make offers 相对"
+        }
+      ],
+      "grammar": [
+        {
+          "label": "条件句内嵌 while 对比",
+          "focus": "If a hard bargainer demands concessions and makes threats while a soft player yields",
+          "body": "If 条件从句内部用 while 并列对比强硬方与软弱方的相反动作，主句给出不对称博弈的必然偏向。"
+        }
+      ]
+    },
+    "p2s3": {
+      "translation": "就最终收益而言，用温和让步去回应持续的强硬讨价还价，多半会让你血本无归。",
+      "readingSteps": [
+        {
+          "en": "In terms of final gains",
+          "role": "范围状语",
+          "zh": "就最终收益而言"
+        },
+        {
+          "en": "responding to sustained hard bargaining with soft concessions",
+          "role": "动名词主语",
+          "zh": "用软性让步回应持续的强硬谈判"
+        },
+        {
+          "en": "will largely leave you losing your shirt",
+          "role": "主句谓语与宾补",
+          "zh": "多半会让你输得精光"
+        }
+      ],
+      "vocab": [
+        {
+          "word": "sustained",
+          "pos": "adj.",
+          "zh": "持续的、持久的",
+          "note": "由 sustain（维持）转化而来，强调对方长期保持高压"
+        }
+      ],
+      "phrases": [
+        {
+          "en": "In terms of",
+          "zh": "就……而言",
+          "note": "高频信号短语，用于切出评价或比较的维度"
+        },
+        {
+          "en": "lose your shirt",
+          "zh": "血本无归、输掉老本",
+          "note": "原书保留的英文习语，形容损失极度惨重"
+        }
+      ],
+      "grammar": [
+        {
+          "label": "In terms of 与限定词 largely",
+          "tag": "重点复现",
+          "focus": "will largely leave you losing your shirt",
+          "body": "In terms of 引出“最终收益”维度；动名词短语作主语，largely（多半、在很大程度上）准确对应原书 probably 的分寸。"
+        }
+      ]
+    },
+    "p2s4": {
+      "translation": "面对只有这两种风格可选的局面，许多人会发现在变软、变硬或在两者之间折中令人十分挫败。",
+      "readingSteps": [
+        {
+          "en": "Facing only those two choices",
+          "role": "现在分词作状语",
+          "zh": "面对仅有这两种选择"
+        },
+        {
+          "en": "many people find it frustrating",
+          "role": "主句主干（形式宾语）",
+          "zh": "许多人感到很挫败"
+        },
+        {
+          "en": "to pick between being soft, being hard, or compromising somewhere in between",
+          "role": "真正宾语（不定式）",
+          "zh": "去在软、硬或居中妥协之间挑选"
+        }
+      ],
+      "vocab": [
+        {
+          "word": "frustrating",
+          "pos": "adj.",
+          "zh": "令人挫败的",
+          "note": "-ing 修饰令人产生挫败感的事，区别于感到挫败的 frustrated"
+        },
+        {
+          "word": "compromising",
+          "pos": "v.",
+          "zh": "妥协、折中",
+          "note": "此处为动名词，与前面的 being soft/hard 并列"
+        }
+      ],
+      "phrases": [
+        {
+          "en": "in between",
+          "zh": "介于两者之间",
+          "note": "副词性短语，指在软硬两极中间找折中路线"
+        }
+      ],
+      "grammar": [
+        {
+          "label": "形式宾语 find it + adj. + to do",
+          "tag": "重点复现",
+          "focus": "find it frustrating to pick between being soft, being hard, or compromising somewhere in between",
+          "body": "it 是形式宾语，frustrating 作宾补，真正宾语是后面的不定式短语 to pick between ...。"
+        }
+      ]
+    },
+    "p3s1": {
+      "translation": "尽管存在那个常见的困境，你并不必接受其中任何一种风格，因为你可以改变游戏规则本身。",
+      "readingSteps": [
+        {
+          "en": "Despite that familiar trap",
+          "role": "让步介词短语",
+          "zh": "尽管存在那个常见的陷阱"
+        },
+        {
+          "en": "you do not have to accept either style",
+          "role": "主句主干",
+          "zh": "你不必接受任何一种风格"
+        },
+        {
+          "en": "because you can change the game itself",
+          "role": "原因状语从句",
+          "zh": "因为你可以改变这场游戏本身"
+        }
+      ],
+      "vocab": [
+        {
+          "word": "trap",
+          "pos": "n.",
+          "zh": "陷阱、困境",
+          "note": "指只能在软谈和硬谈之间二选一的假象"
+        }
+      ],
+      "phrases": [
+        {
+          "en": "Despite",
+          "zh": "尽管、虽然",
+          "note": "介词，只接名词短语 that familiar trap，不可直接接从句"
+        }
+      ],
+      "grammar": [
+        {
+          "label": "介词 Despite 对比 Even though",
+          "tag": "重点复现",
+          "focus": "Despite that familiar trap",
+          "body": "Despite 与 In spite of 同义，后接名词短语；对比 p2s1 的 Even though（接完整从句），是四六级核心语法区分点。"
+        }
+      ]
+    },
+    "p3s2": {
+      "translation": "每一场谈判都同时在两个层面上推进：一层处理薪水、租约或价格等实质问题，而另一层则塑造你们如何谈判的程序。",
+      "readingSteps": [
+        {
+          "en": "Every negotiation moves forward on two levels simultaneously",
+          "role": "主句主干",
+          "zh": "每场谈判同时在两个层面推进"
+        },
+        {
+          "en": "one deals with substantive issues like a salary, a lease, or a price",
+          "role": "同位分述前支",
+          "zh": "一层处理薪水、租约或价格等实质议题"
+        },
+        {
+          "en": "while the other shapes the procedure for how you negotiate",
+          "role": "对比分述后支",
+          "zh": "而另一层塑造你们如何谈判的程序"
+        }
+      ],
+      "vocab": [
+        {
+          "word": "simultaneously",
+          "pos": "adv.",
+          "zh": "同时地",
+          "note": "Anki 活跃词；词根 simul-（相同）+ -aneous，指两层博弈同步进行"
+        },
+        {
+          "word": "substantive",
+          "pos": "adj.",
+          "zh": "实质性的",
+          "note": "指谈判的实体内容（钱、条款），与 procedural（程序的）相对"
+        }
+      ],
+      "phrases": [
+        {
+          "en": "deal with",
+          "zh": "处理、涉及",
+          "note": "此处说明第一层谈判所针对的具体交易事项"
+        }
+      ],
+      "grammar": [
+        {
+          "label": "冒号分述与 Anki 词汇复现",
+          "tag": "Anki 复现",
+          "focus": "one deals with substantive issues like a salary, a lease, or a price, while the other shapes the procedure",
+          "body": "冒号后用 one ... while the other ... 精准拆解“实质”与“程序”两层，复现副词 simultaneously。"
+        }
+      ]
+    },
+    "p3s3": {
+      "translation": "作者把这第二层称为“元博弈”——一场关于博弈本身的博弈——在其中你的每一步要么让谈判停留在旧套路里，要么改变规则。",
+      "readingSteps": [
+        {
+          "en": "The authors call this second layer a “meta-game”",
+          "role": "主句主干",
+          "zh": "作者把这第二层称为“元博弈”"
+        },
+        {
+          "en": "a game about a game",
+          "role": "同位语",
+          "zh": "一场关于博弈的博弈"
+        },
+        {
+          "en": "in which every move either keeps talks in an old pattern or alters the rules",
+          "role": "介词+关系代词定语从句",
+          "zh": "其中每一步要么让会谈留在旧模式里，要么改变规则"
+        }
+      ],
+      "vocab": [
+        {
+          "word": "alters",
+          "pos": "v.",
+          "zh": "改变、改写",
+          "note": "呼应前面 altering，表示每一步都在重塑游戏规则"
+        }
+      ],
+      "phrases": [
+        {
+          "en": "either ... or ...",
+          "zh": "要么……要么……",
+          "note": "连接两个并列谓语动词短语 keeps 和 alters"
+        }
+      ],
+      "grammar": [
+        {
+          "label": "同位语与 in which 定语从句",
+          "focus": "in which every move either keeps talks in an old pattern or alters the rules",
+          "body": "破折号中的 a game about a game 解释 meta-game；in which 相当于 where，修饰 meta-game，说明每一步行动的程序意义。"
+        }
+      ]
+    },
+    "p3s4": {
+      "translation": "这个程序层面常常被忽略，除非人们跨越文化差异打交道；然而无论你是否意识到，你走出的每一步都在帮助塑造规则。",
+      "readingSteps": [
+        {
+          "en": "This procedural layer often escapes notice",
+          "role": "主句前支",
+          "zh": "这一程序层面常常逃过注意"
+        },
+        {
+          "en": "unless people deal across cultural differences",
+          "role": "条件从句",
+          "zh": "除非人们跨越文化差异打交道"
+        },
+        {
+          "en": "yet every move helps shape the rules",
+          "role": "转折主干",
+          "zh": "然而每一步都在帮着塑造规则"
+        },
+        {
+          "en": "whether you realize it or not",
+          "role": "让步从句",
+          "zh": "不管你是否意识到这一点"
+        }
+      ],
+      "vocab": [
+        {
+          "word": "procedural",
+          "pos": "adj.",
+          "zh": "程序上的、流程的",
+          "note": "由 procedure 派生，对应第二层谈判方式"
+        }
+      ],
+      "phrases": [
+        {
+          "en": "escape notice",
+          "zh": "逃过注意、被忽略",
+          "note": "固定搭配，比 be ignored 更形象"
+        }
+      ],
+      "grammar": [
+        {
+          "label": "限定词 often 与 unless 条件陷阱",
+          "tag": "限定词避坑",
+          "focus": "often escapes notice unless people deal across cultural differences",
+          "body": "unless（除非）说明只有遇到跨文化差异时，程序层才容易被察觉——切勿误读成“只有跨文化谈判才有元博弈”。"
+        }
+      ]
+    },
+    "p4s1": {
+      "translation": "在哈佛谈判项目，作者们开发出一种名为“原则式谈判”（又称“就事论事谈判”）的替代方案，它围绕四个基本要点建立。",
+      "readingSteps": [
+        {
+          "en": "At the Harvard Negotiation Project",
+          "role": "地点状语",
+          "zh": "在哈佛谈判项目"
+        },
+        {
+          "en": "the authors developed an alternative called principled negotiation, or negotiation on the merits",
+          "role": "主句主干及过去分词定语",
+          "zh": "作者们研发出名为原则式谈判（或就事论事谈判）的替代方案"
+        },
+        {
+          "en": "built around four basic points",
+          "role": "过去分词后置定语",
+          "zh": "围绕四个基本要点构建"
+        }
+      ],
+      "vocab": [
+        {
+          "word": "alternative",
+          "pos": "n.",
+          "zh": "替代方案、备选方法",
+          "note": "此处作名词，指立场式谈判之外的新路径"
+        }
+      ],
+      "phrases": [
+        {
+          "en": "on the merits",
+          "zh": "就事论事、依据实质是非",
+          "note": "法律与谈判高频表达，指按事情本身的是非曲直而非意气"
+        }
+      ],
+      "grammar": [
+        {
+          "label": "双层过去分词后置定语",
+          "focus": "an alternative called principled negotiation, or negotiation on the merits, built around four basic points",
+          "body": "called ... 和 built around ... 两个过去分词短语依次修饰 an alternative，信息紧凑清晰。"
+        }
+      ]
+    },
+    "p4s2": {
+      "translation": "第一，把人与问题分开，因为人类带有强烈的情绪和不同的看法，很容易与实质是非缠绕在一起。",
+      "readingSteps": [
+        {
+          "en": "First, separate the people from the problem",
+          "role": "祈使句主干",
+          "zh": "第一，把人与问题分开"
+        },
+        {
+          "en": "because human beings carry strong emotions and differing perceptions",
+          "role": "原因从句",
+          "zh": "因为人带有强烈情绪和不同感知"
+        },
+        {
+          "en": "that easily get tangled with substantive merits",
+          "role": "定语从句",
+          "zh": "这些情绪与看法很容易和实质是非纠缠"
+        }
+      ],
+      "vocab": [
+        {
+          "word": "separate",
+          "pos": "v.",
+          "zh": "分开、分离",
+          "note": "Anki 活跃词；separate A from B 表示把 A 与 B 剥离"
+        },
+        {
+          "word": "perceptions",
+          "pos": "n.",
+          "zh": "感知、看法",
+          "note": "指主观对事实的认知角度"
+        }
+      ],
+      "phrases": [
+        {
+          "en": "get tangled with",
+          "zh": "与……纠缠在一起",
+          "note": "tangle 表示打结、纠缠，形象说明人与事混成一团"
+        }
+      ],
+      "grammar": [
+        {
+          "label": "祈使句要点与定语从句",
+          "tag": "Anki 复现",
+          "focus": "human beings carry strong emotions and differing perceptions that easily get tangled with substantive merits",
+          "body": "复现动词 separate；that 引导定语从句修饰前面的 strong emotions and differing perceptions。"
+        }
+      ]
+    },
+    "p4s3": {
+      "translation": "“为了关系”而作让步会奖励固执并滋生最终损害关系的怨恨。",
+      "readingSteps": [
+        {
+          "en": "Making concessions “for the relationship”",
+          "role": "动名词主语",
+          "zh": "“为了关系”而作让步"
+        },
+        {
+          "en": "can reward stubbornness and breed resentment",
+          "role": "主句谓语与宾语",
+          "zh": "可能奖赏固执并滋生怨恨"
+        },
+        {
+          "en": "that ends up damaging ties",
+          "role": "定语从句",
+          "zh": "这种怨恨最终会伤及关系"
+        }
+      ],
+      "vocab": [
+        {
+          "word": "stubbornness",
+          "pos": "n.",
+          "zh": "固执、顽固",
+          "note": "形容词 stubborn + -ness 构成抽象名词"
+        },
+        {
+          "word": "resentment",
+          "pos": "n.",
+          "zh": "怨恨、不满",
+          "note": "breed resentment 表示“滋生怨气”"
+        }
+      ],
+      "phrases": [
+        {
+          "en": "ends up",
+          "zh": "最终落得、结果变成",
+          "note": "高频短语动词，后接动名词 damaging，表示未曾料到的反效果"
+        }
+      ],
+      "grammar": [
+        {
+          "label": "动名词主语与 end up 短语",
+          "tag": "重点复现",
+          "focus": "breed resentment that ends up damaging ties",
+          "body": "can 提醒“可能带来反效果”；that 修饰 resentment，ends up damaging 表示“到头来反而毁了关系”。"
+        }
+      ]
+    },
+    "p4s4": {
+      "translation": "因此，参与者应当并肩对付问题，而不是互相攻击。",
+      "readingSteps": [
+        {
+          "en": "Therefore, participants should work side by side against the problem",
+          "role": "主句主干",
+          "zh": "因此参与者应当并肩对付问题"
+        },
+        {
+          "en": "rather than attacking each other",
+          "role": "对比状语",
+          "zh": "而不是互相攻击"
+        }
+      ],
+      "vocab": [
+        {
+          "word": "participants",
+          "pos": "n.",
+          "zh": "参与者",
+          "note": "指参与谈判的各方人员"
+        }
+      ],
+      "phrases": [
+        {
+          "en": "side by side",
+          "zh": "并肩地",
+          "note": "原书核心画面：谈判双方并肩面对共同问题"
+        },
+        {
+          "en": "rather than",
+          "zh": "而不是",
+          "note": "此处后接动名词 attacking，与前面 work 的动作形成对比"
+        }
+      ],
+      "grammar": [
+        {
+          "label": "并肩隐喻与 rather than 对比",
+          "focus": "work side by side against the problem rather than attacking each other",
+          "body": "should work side by side against ... 给出行动建议，rather than 后接动名词短语排除对抗做法。"
+        }
+      ]
+    },
+    "p4s5": {
+      "translation": "第二，着眼于利益而非立场，因为明面上的要求往往掩盖了人们真正想要的东西，而在立场之间各让一半很少能满足深层需求。",
+      "readingSteps": [
+        {
+          "en": "Second, focus on interests rather than positions",
+          "role": "祈使句主干",
+          "zh": "第二，关注利益而非立场"
+        },
+        {
+          "en": "since a stated demand often hides what people truly want",
+          "role": "原因从句",
+          "zh": "因为明说出来的要求常掩盖人们真正想要的"
+        },
+        {
+          "en": "and splitting the difference rarely satisfies underlying needs",
+          "role": "并列原因分句",
+          "zh": "而且折中各退一半很少能满足深层需求"
+        }
+      ],
+      "vocab": [
+        {
+          "word": "underlying",
+          "pos": "adj.",
+          "zh": "深层的、潜在的",
+          "note": "under-（在下面）+ lying（躺着），指藏在表面立场之下的真实利益"
+        }
+      ],
+      "phrases": [
+        {
+          "en": "splitting the difference",
+          "zh": "折中、各退一半",
+          "note": "立场式讨价还价的典型妥协方式"
+        }
+      ],
+      "grammar": [
+        {
+          "label": "否定副词 rarely 与名词性从句",
+          "tag": "限定词避坑",
+          "focus": "splitting the difference rarely satisfies underlying needs",
+          "body": "what people truly want 作 hides 的宾语；rarely（极少）与前面的 often 形成对比，准确传达作者的分寸。"
+        }
+      ]
+    },
+    "p5s1": {
+      "translation": "第三，在试图达成协议之前先构思互利方案，因为高利害关系与压力很容易抑制创造力。",
+      "readingSteps": [
+        {
+          "en": "Third, invent options for mutual gain",
+          "role": "祈使句主干",
+          "zh": "第三，构思互利方案"
+        },
+        {
+          "en": "before trying to reach an agreement",
+          "role": "时间状语",
+          "zh": "在试图达成协议之前"
+        },
+        {
+          "en": "because high stakes and pressure easily inhibit creativity",
+          "role": "原因状语从句",
+          "zh": "因为高利害关系与压力易抑制创造力"
+        }
+      ],
+      "vocab": [
+        {
+          "word": "stakes",
+          "pos": "n.",
+          "zh": "利害关系、赌注",
+          "note": "high stakes 指“利益重大、输不起的局面”"
+        },
+        {
+          "word": "inhibit",
+          "pos": "v.",
+          "zh": "抑制、阻碍",
+          "note": "与激发、促进（encourage）相对"
+        }
+      ],
+      "phrases": [
+        {
+          "en": "mutual gain",
+          "zh": "共同获益、双赢",
+          "note": "核心谈判术语，与“零和博弈”相对"
+        }
+      ],
+      "grammar": [
+        {
+          "label": "时间限定 before 与因果说明",
+          "focus": "invent options for mutual gain before trying to reach an agreement",
+          "body": "before 强调动作顺序：先发散构思方案，再收敛拍板；because 从句交代之所以要提前留白的心理原因。"
+        }
+      ]
+    },
+    "p5s2": {
+      "translation": "在对手面前拍板或只搜寻唯一的“正确”答案会收窄你的视野，因此专门留出时间去想出多种方案有助于发掘共同收益。",
+      "readingSteps": [
+        {
+          "en": "Deciding in front of an adversary or hunting for a single “right” solution",
+          "role": "并列动名词主语",
+          "zh": "在对手面前决定或搜寻唯一“正确”答案"
+        },
+        {
+          "en": "narrows your vision",
+          "role": "主句谓语与宾语",
+          "zh": "会收窄你的视野"
+        },
+        {
+          "en": "so setting aside time to generate multiple options helps uncover shared gains",
+          "role": "结果分句",
+          "zh": "因此留出时间生成多种方案有助发现共同收益"
+        }
+      ],
+      "vocab": [
+        {
+          "word": "uncover",
+          "pos": "v.",
+          "zh": "发掘、揭开",
+          "note": "un-（打开）+ cover（盖子），意为发现原本被遮住的共同利益"
+        }
+      ],
+      "phrases": [
+        {
+          "en": "setting aside",
+          "zh": "专门留出、拨出",
+          "note": "set aside time 表示不受评判压力地留出头脑风暴时间"
+        }
+      ],
+      "grammar": [
+        {
+          "label": "动名词主语用单数谓语",
+          "focus": "Deciding in front of an adversary or hunting for a single “right” solution narrows your vision",
+          "body": "两个动名词短语用 or 连接作主语，谓语动词用单数 narrows；后半句同样用动名词 setting aside time 作主语，配单数 helps。"
+        }
+      ]
+    },
+    "p5s3": {
+      "translation": "第四，坚持采用客观标准，而不是让某一方单凭拒绝让步就取得任意结果。",
+      "readingSteps": [
+        {
+          "en": "Fourth, insist on using objective criteria",
+          "role": "祈使句主干",
+          "zh": "第四，坚持使用客观标准"
+        },
+        {
+          "en": "rather than letting one side gain an arbitrary result",
+          "role": "对比状语",
+          "zh": "而不是让一方得到武断任意的结果"
+        },
+        {
+          "en": "simply by refusing to budge",
+          "role": "方式状语",
+          "zh": "仅仅靠拒绝挪动半分"
+        }
+      ],
+      "vocab": [
+        {
+          "word": "arbitrary",
+          "pos": "adj.",
+          "zh": "武断的、任意的",
+          "note": "指毫无公正依据、全凭个人任性的结果"
+        },
+        {
+          "word": "budge",
+          "pos": "v.",
+          "zh": "微微移动、让步",
+          "note": "refuse to budge 是非常地道的“死硬不让步”"
+        }
+      ],
+      "phrases": [
+        {
+          "en": "insist on",
+          "zh": "坚持要求",
+          "note": "后接动名词 using，criteria 为 criterion 的复数形式"
+        }
+      ],
+      "grammar": [
+        {
+          "label": "方式状语 by + 动名词",
+          "focus": "letting one side gain an arbitrary result simply by refusing to budge",
+          "body": "rather than 后接动名词 letting；simply by refusing to budge 说明强硬方获胜靠的不是道理，而是顽固。"
+        }
+      ]
+    },
+    "p5s4": {
+      "translation": "当利益直接冲突时，双方都必须服从独立于个人意志的公正标准，例如市场价值、专家意见、惯例或法律。",
+      "readingSteps": [
+        {
+          "en": "When interests directly clash",
+          "role": "时间/条件从句",
+          "zh": "当利益直接冲突时"
+        },
+        {
+          "en": "both sides must defer to a fair standard independent of personal will",
+          "role": "主句主干",
+          "zh": "双方必须服从独立于个人意志的公正标准"
+        },
+        {
+          "en": "such as market value, expert opinion, custom, or law",
+          "role": "举例同位成分",
+          "zh": "如市场价值、专家意见、惯例或法律"
+        }
+      ],
+      "vocab": [
+        {
+          "word": "clash",
+          "pos": "v.",
+          "zh": "直接冲突、碰撞",
+          "note": "Anki 活跃词；与 interests 搭配表示双方利益正面相撞"
+        }
+      ],
+      "phrases": [
+        {
+          "en": "defer to",
+          "zh": "服从、遵从",
+          "note": "后接权威、标准或公正规则"
+        },
+        {
+          "en": "independent of",
+          "zh": "独立于……之外的",
+          "note": "形容词短语作后置定语修饰 standard"
+        }
+      ],
+      "grammar": [
+        {
+          "label": "情态词 must 与 Anki 词汇",
+          "tag": "Anki 复现",
+          "focus": "When interests directly clash, both sides must defer to a fair standard independent of personal will",
+          "body": "复现动词 clash；must 强调在利益正面冲突时，唯有求助独立公正标准才能避免意志较量。"
+        }
+      ]
+    },
+    "p5s5": {
+      "translation": "通过依赖这类标准，任何一方都不必向对方屈服。",
+      "readingSteps": [
+        {
+          "en": "By relying on such criteria",
+          "role": "方式状语",
+          "zh": "通过依赖这类标准"
+        },
+        {
+          "en": "neither party has to surrender to the other",
+          "role": "主句主干",
+          "zh": "任何一方都不必向对方屈服"
+        }
+      ],
+      "vocab": [
+        {
+          "word": "surrender",
+          "pos": "v.",
+          "zh": "屈服、投降",
+          "note": "向客观标准低头不算向对方个人屈服"
+        }
+      ],
+      "phrases": [
+        {
+          "en": "relying on",
+          "zh": "依赖、依靠",
+          "note": "rely on 的动名词形式，作介词 by 的宾语"
+        }
+      ],
+      "grammar": [
+        {
+          "label": "否定主语 neither 与情态结构",
+          "focus": "neither party has to surrender to the other",
+          "body": "neither party 表示“双方均不”，作主语时谓语动词用第三人称单数 has to。"
+        }
+      ]
+    },
+    "p6s1": {
+      "translation": "与软性和硬性立场式讨价还价相比，原则式谈判把参与者视为问题解决者——他们追求明智结果，并且对人温和、对事强硬。",
+      "readingSteps": [
+        {
+          "en": "Contrasted with soft and hard positional bargaining",
+          "role": "过去分词作状语",
+          "zh": "与软硬立场式讨价还价相比"
+        },
+        {
+          "en": "principled negotiation treats participants as problem-solvers",
+          "role": "主句主干",
+          "zh": "原则式谈判把参与者视为问题解决者"
+        },
+        {
+          "en": "who seek a wise outcome and remain soft on the people yet hard on the problem",
+          "role": "定语从句",
+          "zh": "他们寻求明智结果并对人温和、对事强硬"
+        }
+      ],
+      "vocab": [
+        {
+          "word": "outcome",
+          "pos": "n.",
+          "zh": "结果、结局",
+          "note": "out + come，常指谈判或博弈最终产出的协议结果"
+        }
+      ],
+      "phrases": [
+        {
+          "en": "Contrasted with",
+          "zh": "与……形成对比",
+          "note": "过去分词短语放句首，逻辑主语为后面的 principled negotiation"
+        },
+        {
+          "en": "soft on the people yet hard on the problem",
+          "zh": "对人温和、对事强硬",
+          "note": "全书最著名的原则式谈判核心口诀"
+        }
+      ],
+      "grammar": [
+        {
+          "label": "过去分词对比状语与定语从句",
+          "focus": "who seek a wise outcome and remain soft on the people yet hard on the problem",
+          "body": "who 修饰 problem-solvers，从句内用 yet 形成精准对照：对人温和（soft）与对事坚持原则（hard）并行不悖。"
+        }
+      ]
+    },
+    "p6s2": {
+      "translation": "原则式谈判者既不公开底线也不在底线上误导他人，而是不依赖信任推进谈判、探明深层利益，并服从理性而非压力。",
+      "readingSteps": [
+        {
+          "en": "Instead of disclosing or misleading others about a bottom line",
+          "role": "介词短语作状语",
+          "zh": "既不透露也不在底线上误导他人"
+        },
+        {
+          "en": "principled negotiators proceed independent of trust",
+          "role": "主句第一谓语",
+          "zh": "原则式谈判者不依赖信任推进"
+        },
+        {
+          "en": "explore underlying interests, and yield to reason rather than pressure",
+          "role": "并列谓语",
+          "zh": "探索深层利益，并向理性而非压力让步"
+        }
+      ],
+      "vocab": [
+        {
+          "word": "disclosing",
+          "pos": "v.",
+          "zh": "披露、公开",
+          "note": "dis-（揭开）+ close（关闭），软方常轻易公开底线"
+        }
+      ],
+      "phrases": [
+        {
+          "en": "bottom line",
+          "zh": "底线",
+          "note": "原书对照表中“避免预设底线”的对应概念"
+        },
+        {
+          "en": "independent of trust",
+          "zh": "不以信任为前提",
+          "note": "既不盲目轻信（软），也不一味猜疑（硬）"
+        }
+      ],
+      "grammar": [
+        {
+          "label": "三项并列谓语对照三方风格",
+          "focus": "proceed independent of trust, explore underlying interests, and yield to reason rather than pressure",
+          "body": "proceed、explore、yield 三个原形动词并列，概括原则式谈判在信任、利益和让步依据上的独特做法。"
+        }
+      ]
+    },
+    "p6s3": {
+      "translation": "这四个要点指导着谈判的全部三个阶段：分析感知与利益、规划现实目标，以及在谈判桌上讨论互利方案。",
+      "readingSteps": [
+        {
+          "en": "These four points guide all three stages of negotiation",
+          "role": "主句主干",
+          "zh": "这四个要点指导谈判的全部三个阶段"
+        },
+        {
+          "en": "analyzing perceptions and interests, planning realistic objectives, and discussing mutually advantageous options at the table",
+          "role": "同位列举短语",
+          "zh": "分析感知与利益、规划现实目标、在桌上讨论互利方案"
+        }
+      ],
+      "vocab": [
+        {
+          "word": "objectives",
+          "pos": "n.",
+          "zh": "目标、指标",
+          "note": "此处作名词，与形容词“客观的”同形，注意词性区分"
+        },
+        {
+          "word": "advantageous",
+          "pos": "adj.",
+          "zh": "有利的、互惠的",
+          "note": "由 advantage 派生，mutually advantageous 即“对双方都有利的”"
+        }
+      ],
+      "phrases": [
+        {
+          "en": "at the table",
+          "zh": "在谈判桌上",
+          "note": "谈判领域常见简略说法，指正式会谈阶段"
+        }
+      ],
+      "grammar": [
+        {
+          "label": "冒号后三项动名词平行",
+          "focus": "analyzing perceptions and interests, planning realistic objectives, and discussing mutually advantageous options",
+          "body": "冒号后用三个动名词短语分别对应原书的 analysis、planning、discussion 三阶段。"
+        }
+      ]
+    },
+    "p6s4": {
+      "translation": "通过聚焦基本利益、创造性方案和公正标准，双方能够友好地逐步达成共识，而无需承担先死守僵硬立场再费力抽身的高昂交易成本。",
+      "readingSteps": [
+        {
+          "en": "By focusing on basic interests, creative options, and fair standards",
+          "role": "方式状语",
+          "zh": "通过聚焦基本利益、创意方案和公正标准"
+        },
+        {
+          "en": "both sides can build a gradual consensus amicably",
+          "role": "主句主干",
+          "zh": "双方能够友好地逐步建立共识"
+        },
+        {
+          "en": "without the heavy transactional costs of digging into rigid positions only to dig out later",
+          "role": "否定伴随状语",
+          "zh": "而无需承担先钻进死立场再费力爬出的高昂交易成本"
+        }
+      ],
+      "vocab": [
+        {
+          "word": "consensus",
+          "pos": "n.",
+          "zh": "共识、一致意见",
+          "note": "词根 con-（共同）+ sens-（感觉），gradual consensus 指逐步成形的共识"
+        },
+        {
+          "word": "amicably",
+          "pos": "adv.",
+          "zh": "友好地、和气地",
+          "note": "对应原书目标：明智且友好地（wise and amicable）"
+        }
+      ],
+      "phrases": [
+        {
+          "en": "dig into",
+          "zh": "深挖、固守（立场）",
+          "note": "与后面的 dig out（把自己拔出来）形成形象对比"
+        }
+      ],
+      "grammar": [
+        {
+          "label": "结果不定式 only to",
+          "focus": "digging into rigid positions only to dig out later",
+          "body": "only to dig out later 表示白费力气的折腾结果：“先死死扎进立场里，到头来还得把自己拔出来”。"
+        }
+      ]
+    }
+  },
+  "queued": true,
+  "answers": {},
+  "notes": [],
+  "addedAt": "2026-12-09T16:21:33.056065+08:00"
+}

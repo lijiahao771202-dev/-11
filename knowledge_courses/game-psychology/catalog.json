@@ -1,0 +1,150 @@
+{
+  "name": "博弈心理学",
+  "description": "24 篇英语精读，把经典博弈论规则与行为博弈论心理实验结合起来，读懂合作、竞争、协调失败与规则设计。",
+  "stages": [
+    {
+      "title": "01 · 策略直觉与理性博弈基础",
+      "description": "认识占优策略、逆向归纳、纳什均衡、谢林点、可信承诺与随机出牌，理解双方相互牵制时局势怎样定型。",
+      "lessons": [
+        {
+          "number": 1,
+          "title": "第 1 课｜为什么聪明人也会双双受损？囚徒困境与占优策略",
+          "articleId": "knowledge-game-psychology-001"
+        },
+        {
+          "number": 2,
+          "title": "第 2 课｜向前看、往后推：逆向归纳为什么常和直觉相反？",
+          "articleId": "knowledge-game-psychology-002"
+        },
+        {
+          "number": 3,
+          "title": "第 3 课｜当谁都没法占便宜时，纳什均衡怎样锁定僵局？",
+          "articleId": "knowledge-game-psychology-003"
+        },
+        {
+          "number": 4,
+          "title": "第 4 课｜没法商量时怎样不约而同？谢林点与协调博弈",
+          "articleId": "knowledge-game-psychology-004"
+        },
+        {
+          "number": 5,
+          "title": "第 5 课｜空话为什么不够用？可信承诺与破釜沉舟",
+          "articleId": "knowledge-game-psychology-005"
+        },
+        {
+          "number": 6,
+          "title": "第 6 课｜什么时候故意让人猜不透反而是最优策略？混合策略与随机化",
+          "articleId": "knowledge-game-psychology-006"
+        }
+      ]
+    },
+    {
+      "title": "02 · 真实人性的心理偏差（行为博弈论）",
+      "description": "走出纯理性假设，用选美博弈、最后通牒、信任、美元拍卖和损失厌恶，看懂真实人类在博弈中怎么思考与失手。",
+      "lessons": [
+        {
+          "number": 7,
+          "title": "第 7 课｜选美博弈：别人往后想两步，你该往后想几步？",
+          "articleId": "knowledge-game-psychology-007"
+        },
+        {
+          "number": 8,
+          "title": "第 8 课｜最后通牒博弈：为什么宁愿一分不要，也要拒绝不公平？",
+          "articleId": "knowledge-game-psychology-008"
+        },
+        {
+          "number": 9,
+          "title": "第 9 课｜信任博弈与互惠心理：人们什么时候愿意先交出信任？",
+          "articleId": "knowledge-game-psychology-009"
+        },
+        {
+          "number": 10,
+          "title": "第 10 课｜美元拍卖陷阱：沉没成本怎样把人拖进越亏越加注的升级？",
+          "articleId": "knowledge-game-psychology-010"
+        },
+        {
+          "number": 11,
+          "title": "第 11 课｜损失厌恶与框架效应：同样的话换个说法，为什么选择就变了？",
+          "articleId": "knowledge-game-psychology-011"
+        },
+        {
+          "number": 12,
+          "title": "第 12 课｜过度自信与冷热共情落差：为什么平静时立下的决定，临场会崩？",
+          "articleId": "knowledge-game-psychology-012"
+        }
+      ]
+    },
+    {
+      "title": "03 · 重复互动、声誉、信号与群体陷阱",
+      "description": "当博弈不止一轮、参与者不止两人时，看清未来的影子、声誉、宽容惩罚、搭便车、信号筛选与从众机制。",
+      "lessons": [
+        {
+          "number": 13,
+          "title": "第 13 课｜未来的影子：为什么只做一次和以后还要见谈法完全不同？",
+          "articleId": "knowledge-game-psychology-013"
+        },
+        {
+          "number": 14,
+          "title": "第 14 课｜一报还一报与宽容：面对误会和噪音，为什么纯硬碰硬会吃亏？",
+          "articleId": "knowledge-game-psychology-014"
+        },
+        {
+          "number": 15,
+          "title": "第 15 课｜公地悲剧与搭便车：每个人都占一点小便宜，集体为什么会崩？",
+          "articleId": "knowledge-game-psychology-015"
+        },
+        {
+          "number": 16,
+          "title": "第 16 课｜猎鹿博弈与银行挤兑：大家怎么因为怕别人先跑而一起踩踏？",
+          "articleId": "knowledge-game-psychology-016"
+        },
+        {
+          "number": 17,
+          "title": "第 17 课｜发信号还是放空炮？昂贵信号怎样把真本事与吹牛分开",
+          "articleId": "knowledge-game-psychology-017"
+        },
+        {
+          "number": 18,
+          "title": "第 18 课｜信息级联与从众：为什么聪明人也会跟着队伍走错路？",
+          "articleId": "knowledge-game-psychology-018"
+        }
+      ]
+    },
+    {
+      "title": "04 · 现实场景应用与改写博弈规则",
+      "description": "把博弈心理学用进竞价、绩效设计、公共合作与日常关系，学会从规则层面改变局势。",
+      "lessons": [
+        {
+          "number": 19,
+          "title": "第 19 课｜边缘策略：为什么故意保留一点失控风险反而能逼退对手？",
+          "articleId": "knowledge-game-psychology-019"
+        },
+        {
+          "number": 20,
+          "title": "第 20 课｜赢家的诅咒：竞拍或抢单中标后，为什么中标的人反而常买贵了？",
+          "articleId": "knowledge-game-psychology-020"
+        },
+        {
+          "number": 21,
+          "title": "第 21 课｜委托—代理与激励扭曲：为什么你奖励什么，往往只得到它的表面指标？",
+          "articleId": "knowledge-game-psychology-021"
+        },
+        {
+          "number": 22,
+          "title": "第 22 课｜奥斯特罗姆的公共资源法则：没有强硬老板，普通人怎样自己管好公地？",
+          "articleId": "knowledge-game-psychology-022"
+        },
+        {
+          "number": 23,
+          "title": "第 23 课｜职场、合作与日常关系中的博弈清单：先看局、再看人、再定出牌顺序",
+          "articleId": "knowledge-game-psychology-023"
+        },
+        {
+          "number": 24,
+          "title": "第 24 课｜总复盘：不靠强迫自己更冷静，怎样用规则设计把坏博弈改成好博弈？",
+          "articleId": "knowledge-game-psychology-024"
+        }
+      ]
+    }
+  ]
+}

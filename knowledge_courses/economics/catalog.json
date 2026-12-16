@@ -1,0 +1,150 @@
+{
+  "name": "经济学",
+  "description": "24 篇英语精读，从机会成本、供需激励到通胀、央行利率与全球贸易，用清晰英文读懂现代经济运行逻辑。",
+  "stages": [
+    {
+      "title": "01 · 微观直觉：稀缺、激励与市场价格",
+      "description": "建立机会成本、边际思维与激励机制三把尺子，读懂供需曲线、价格弹性与自由交换怎样把蛋糕做大。",
+      "lessons": [
+        {
+          "number": 1,
+          "title": "第 1 课｜天下没有免费的午餐：稀缺性、权衡取舍与机会成本",
+          "articleId": "knowledge-economics-001"
+        },
+        {
+          "number": 2,
+          "title": "第 2 课｜理性人看边际：为什么下一杯咖啡才决定你的选择？",
+          "articleId": "knowledge-economics-002"
+        },
+        {
+          "number": 3,
+          "title": "第 3 课｜激励改变一切：为什么好心政策有时反而适得其反？",
+          "articleId": "knowledge-economics-003"
+        },
+        {
+          "number": 4,
+          "title": "第 4 课｜供需曲线与市场均衡：价格为什么总在自动寻找平衡点？",
+          "articleId": "knowledge-economics-004"
+        },
+        {
+          "number": 5,
+          "title": "第 5 课｜价格弹性：为什么有些商品一涨价就滞销，有些却照样畅销？",
+          "articleId": "knowledge-economics-005"
+        },
+        {
+          "number": 6,
+          "title": "第 6 课｜消费者剩余与比较优势：为什么自由交换能把蛋糕做大？",
+          "articleId": "knowledge-economics-006"
+        }
+      ]
+    },
+    {
+      "title": "02 · 市场失灵、信息不对称与公共政策",
+      "description": "看清外部性、公共物品、垄断与柠檬市场如何让市场失灵，理解限价、最低工资与税收转嫁的真实代价。",
+      "lessons": [
+        {
+          "number": 7,
+          "title": "第 7 课｜外部性：当工厂排污或接种疫苗的代价没写进价格里",
+          "articleId": "knowledge-economics-007"
+        },
+        {
+          "number": 8,
+          "title": "第 8 课｜公共物品与搭便车：为什么路灯和国防不能全靠市场卖？",
+          "articleId": "knowledge-economics-008"
+        },
+        {
+          "number": 9,
+          "title": "第 9 课｜垄断与定价权：一家独大怎样少生产、多收钱？",
+          "articleId": "knowledge-economics-009"
+        },
+        {
+          "number": 10,
+          "title": "第 10 课｜信息不对称与“柠檬市场”：为什么二手车买家总怕吃亏？",
+          "articleId": "knowledge-economics-010"
+        },
+        {
+          "number": 11,
+          "title": "第 11 课｜价格上限与最低工资：政府限价会保护谁，又会挤掉谁？",
+          "articleId": "knowledge-economics-011"
+        },
+        {
+          "number": 12,
+          "title": "第 12 课｜税收归宿：税单写在卖家头上，最后到底是谁在掏钱？",
+          "articleId": "knowledge-economics-012"
+        }
+      ]
+    },
+    {
+      "title": "03 · 宏观经济：增长、通胀、失业与货币银行",
+      "description": "读懂 GDP、通胀与失业三大体检指标，理解长期生产率增长、银行信用创造和央行利率调控。",
+      "lessons": [
+        {
+          "number": 13,
+          "title": "第 13 课｜GDP 到底衡量什么？为什么它重要却并不等于幸福感",
+          "articleId": "knowledge-economics-013"
+        },
+        {
+          "number": 14,
+          "title": "第 14 课｜通货膨胀与购买力：钱为什么会变“毛”，温水煮青蛙有多可怕？",
+          "articleId": "knowledge-economics-014"
+        },
+        {
+          "number": 15,
+          "title": "第 15 课｜失业的三种面孔：为什么总有一部分人暂时找不到工作？",
+          "articleId": "knowledge-economics-015"
+        },
+        {
+          "number": 16,
+          "title": "第 16 课｜长期经济增长的引擎：生产率、人力资本与技术进步",
+          "articleId": "knowledge-economics-016"
+        },
+        {
+          "number": 17,
+          "title": "第 17 课｜银行怎样创造货币？部分准备金、信用扩张与挤兑风险",
+          "articleId": "knowledge-economics-017"
+        },
+        {
+          "number": 18,
+          "title": "第 18 课｜央行与利率工具：加息和降息怎样给经济降温或踩油门？",
+          "articleId": "knowledge-economics-018"
+        }
+      ]
+    },
+    {
+      "title": "04 · 周期波动、全球贸易与日常生活决策",
+      "description": "看懂经济周期、财政乘数、汇率关税与资产泡沫，把经济学思维真正用进个人财务与日常判断。",
+      "lessons": [
+        {
+          "number": 19,
+          "title": "第 19 课｜经济周期与衰退：繁荣为什么会过热，萧条又怎样传染？",
+          "articleId": "knowledge-economics-019"
+        },
+        {
+          "number": 20,
+          "title": "第 20 课｜财政政策与乘数效应：政府花 1 块钱，市场能滚出多少需求？",
+          "articleId": "knowledge-economics-020"
+        },
+        {
+          "number": 21,
+          "title": "第 21 课｜汇率、贸易顺差与关税：谁在为一国加征的关税买单？",
+          "articleId": "knowledge-economics-021"
+        },
+        {
+          "number": 22,
+          "title": "第 22 课｜金融市场与资产泡沫：复利、分散风险与“这次不一样”的幻觉",
+          "articleId": "knowledge-economics-022"
+        },
+        {
+          "number": 23,
+          "title": "第 23 课｜个人财务与人生经济学：人力资本投资、通胀对冲与隐性成本",
+          "articleId": "knowledge-economics-023"
+        },
+        {
+          "number": 24,
+          "title": "第 24 课｜经济学思维总复盘：用成本、激励与均衡看懂新闻与人生选择",
+          "articleId": "knowledge-economics-024"
+        }
+      ]
+    }
+  ]
+}

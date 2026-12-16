@@ -1,0 +1,288 @@
+{
+  "id": "article-game-psychology-007-practice-01",
+  "title": "凯恩斯选美竞赛 · 条件、动机与反馈",
+  "level": "其他",
+  "articleId": "knowledge-game-psychology-007",
+  "modes": [
+    "backtranslation",
+    "dictation"
+  ],
+  "requestedAt": "2026-12-16T13:29:19.472979+08:00",
+  "authorship": {
+    "assistant": "Codex"
+  },
+  "learnerRationale": "2026-12-16 用户明确选择回译和听写都要。已读 profile.md 与 game-psychology 实时评估和反馈：保留条件限定与短语边界训练，每句约20–25词，不按阅读查词次数推断产出能力，不把相邻学科的难度反馈直接当作本文结论。先用3句获取真实练习证据。",
+  "source": {
+    "kind": "article-adaptation",
+    "materialLabel": "The Keynesian Beauty Contest: How Many Steps Ahead Should You Think?",
+    "path": "readings/knowledge-game-psychology-007.json",
+    "page": "P4、P5、P6"
+  },
+  "questions": [
+    {
+      "id": "q1",
+      "english": "Knowing the Nash equilibrium does not guarantee a win when other players think only one or two steps ahead.",
+      "chinese": "当其他玩家只往前想一两步时，知道纳什均衡并不能保证获胜。",
+      "dictationChunks": [
+        {
+          "start": 0,
+          "end": 4,
+          "chinese": "知道纳什均衡"
+        },
+        {
+          "start": 4,
+          "end": 7,
+          "chinese": "并不能保证"
+        },
+        {
+          "start": 7,
+          "end": 9,
+          "chinese": "获胜"
+        },
+        {
+          "start": 9,
+          "end": 12,
+          "chinese": "当其他玩家"
+        },
+        {
+          "start": 12,
+          "end": 14,
+          "chinese": "只往前考虑"
+        },
+        {
+          "start": 14,
+          "end": 19,
+          "chinese": "一两步时"
+        }
+      ],
+      "learningFocus": "动名词作主语；does not guarantee；when 引出适用条件。",
+      "adaptationReason": "删去比喻性的 room，改为明确的 other players；保留“知道理论均衡不保证赢”以及其他玩家思考步数的条件。",
+      "hints": [
+        "先想清楚：知道理论结果，是否就一定赢？",
+        "把“并不能保证”和后面的条件分开组织。"
+      ],
+      "vocabulary": [
+        {
+          "term": "guarantee",
+          "meaning": "保证；确保"
+        },
+        {
+          "term": "think ahead",
+          "meaning": "提前考虑；往前推想"
+        }
+      ],
+      "explanation": "Knowing... 整体作主语，指“知道纳什均衡这件事”；does not guarantee 只是否定保证，并非断言一定会输。when 从句交代其他玩家只推想一两步的条件，only 限定步数。",
+      "source": {
+        "kind": "article-adaptation",
+        "materialLabel": "The Keynesian Beauty Contest: How Many Steps Ahead Should You Think?",
+        "path": "readings/knowledge-game-psychology-007.json",
+        "page": "P4",
+        "sid": "p4s4",
+        "originalEnglish": "The paradox is revealing: knowing the textbook Nash equilibrium does not guarantee victory when the rest of the room stops after one or two steps."
+      },
+      "dictationPhonetics": [
+        {
+          "index": 11,
+          "word": "players",
+          "ipa": "ˈpleɪərz",
+          "source": "CMUdict 美音词形条目，依据 ARPABET 人工转写；https://github.com/cmusphinx/cmudict；本地源 SHA-256 81917843c7f44ce2b094ac63873c2c7a4cf802040792c455ba3ca406891c3d22"
+        },
+        {
+          "index": 17,
+          "word": "steps",
+          "ipa": "stɛps",
+          "source": "CMUdict 美音词形条目，依据 ARPABET 人工转写；https://github.com/cmusphinx/cmudict；本地源 SHA-256 81917843c7f44ce2b094ac63873c2c7a4cf802040792c455ba3ca406891c3d22"
+        }
+      ]
+    },
+    {
+      "id": "q2",
+      "english": "Traders may buy an overpriced asset not because they trust its long-term value, but because they expect others to pay more.",
+      "chinese": "交易者可能买入价格过高的资产，并不是因为他们相信它的长期价值，而是因为他们预期其他人会出更高的价钱。",
+      "dictationChunks": [
+        {
+          "start": 0,
+          "end": 1,
+          "chinese": "交易者"
+        },
+        {
+          "start": 1,
+          "end": 3,
+          "chinese": "可能买入"
+        },
+        {
+          "start": 3,
+          "end": 6,
+          "chinese": "价格过高的资产"
+        },
+        {
+          "start": 6,
+          "end": 8,
+          "chinese": "并不是因为"
+        },
+        {
+          "start": 8,
+          "end": 10,
+          "chinese": "他们相信"
+        },
+        {
+          "start": 10,
+          "end": 14,
+          "chinese": "它的长期价值"
+        },
+        {
+          "start": 14,
+          "end": 16,
+          "chinese": "而是因为"
+        },
+        {
+          "start": 16,
+          "end": 19,
+          "chinese": "他们预期其他人"
+        },
+        {
+          "start": 19,
+          "end": 22,
+          "chinese": "会出更高的价钱"
+        }
+      ],
+      "learningFocus": "may 保留可能性；not because...but because... 对照两个动机。",
+      "adaptationReason": "将 bid it higher 与 before the music stops 改为更直接的 pay more，去掉修辞；用 may 表示这类动机可能存在，不断言所有交易者如此。",
+      "hints": [
+        "这里对比的是买入的两个原因。",
+        "保留“可能”的语气，两个原因用并列结构连接。"
+      ],
+      "vocabulary": [
+        {
+          "term": "overpriced",
+          "meaning": "价格过高的"
+        },
+        {
+          "term": "asset",
+          "meaning": "资产"
+        },
+        {
+          "term": "long-term value",
+          "meaning": "长期价值"
+        }
+      ],
+      "explanation": "not because A, but because B 否定第一种原因并指出第二种原因，不是否定 buy。may 限定行为只是可能发生；expect others to pay more 中 others 是 expect 的宾语，to pay more 说明预期他们做什么。",
+      "source": {
+        "kind": "article-adaptation",
+        "materialLabel": "The Keynesian Beauty Contest: How Many Steps Ahead Should You Think?",
+        "path": "readings/knowledge-game-psychology-007.json",
+        "page": "P6",
+        "sid": "p6s2",
+        "originalEnglish": "Traders often buy an overpriced asset not because they believe in its long-term value, but because they expect another wave of buyers to bid it higher before the music stops."
+      },
+      "dictationPhonetics": [
+        {
+          "index": 0,
+          "word": "Traders",
+          "ipa": "ˈtreɪdərz",
+          "source": "CMUdict 美音词形条目，依据 ARPABET 人工转写；https://github.com/cmusphinx/cmudict；本地源 SHA-256 81917843c7f44ce2b094ac63873c2c7a4cf802040792c455ba3ca406891c3d22"
+        },
+        {
+          "index": 18,
+          "word": "others",
+          "ipa": "ˈʌðərz",
+          "source": "CMUdict 美音词形条目，依据 ARPABET 人工转写；https://github.com/cmusphinx/cmudict；本地源 SHA-256 81917843c7f44ce2b094ac63873c2c7a4cf802040792c455ba3ca406891c3d22"
+        }
+      ]
+    },
+    {
+      "id": "q3",
+      "english": "As the same group plays more rounds and sees the results, its guesses tend to move closer to zero.",
+      "chinese": "随着同一组人进行更多轮游戏并看到结果，他们猜的数字往往会逐渐接近零。",
+      "dictationChunks": [
+        {
+          "start": 0,
+          "end": 4,
+          "chinese": "随着同一组人"
+        },
+        {
+          "start": 4,
+          "end": 7,
+          "chinese": "进行更多轮游戏"
+        },
+        {
+          "start": 7,
+          "end": 11,
+          "chinese": "并看到结果"
+        },
+        {
+          "start": 11,
+          "end": 13,
+          "chinese": "他们猜的数字"
+        },
+        {
+          "start": 13,
+          "end": 15,
+          "chinese": "往往会"
+        },
+        {
+          "start": 15,
+          "end": 19,
+          "chinese": "逐渐接近零"
+        }
+      ],
+      "learningFocus": "as 表示随过程变化；tend to；move closer to。",
+      "adaptationReason": "将 winning target 和 march steadily downward 换成清楚的 results 与 move closer to zero；保留同一组人反复玩、观察反馈与猜测逐步靠近零的语境，不说一轮后必定到零。",
+      "hints": [
+        "这是一个随着反复游戏而逐渐变化的过程。",
+        "注意“往往会”不等于“必定会”。"
+      ],
+      "vocabulary": [
+        {
+          "term": "round",
+          "meaning": "一轮游戏"
+        },
+        {
+          "term": "tend to",
+          "meaning": "往往会；倾向于"
+        },
+        {
+          "term": "move closer to",
+          "meaning": "逐渐靠近"
+        }
+      ],
+      "explanation": "As 引出随时间推进的过程，不是“因为”；plays 与 sees 共用主语 the same group。its 指这组人的，guesses 在这里是猜出的数字。tend to 表趋势，closer 是 close 的比较级，to zero 表示接近的目标。",
+      "source": {
+        "kind": "article-adaptation",
+        "materialLabel": "The Keynesian Beauty Contest: How Many Steps Ahead Should You Think?",
+        "path": "readings/knowledge-game-psychology-007.json",
+        "page": "P5",
+        "sid": "p5s4",
+        "originalEnglish": "Crucially, however, this ceiling is not fixed: when the same group plays repeated rounds and observes each round’s winning target, guesses march steadily downward toward zero."
+      },
+      "dictationPhonetics": [
+        {
+          "index": 4,
+          "word": "plays",
+          "ipa": "pleɪz",
+          "source": "CMUdict 美音词形条目，依据 ARPABET 人工转写；https://github.com/cmusphinx/cmudict；本地源 SHA-256 81917843c7f44ce2b094ac63873c2c7a4cf802040792c455ba3ca406891c3d22"
+        },
+        {
+          "index": 6,
+          "word": "rounds",
+          "ipa": "raʊndz",
+          "source": "CMUdict 美音词形条目，依据 ARPABET 人工转写；https://github.com/cmusphinx/cmudict；本地源 SHA-256 81917843c7f44ce2b094ac63873c2c7a4cf802040792c455ba3ca406891c3d22"
+        },
+        {
+          "index": 8,
+          "word": "sees",
+          "ipa": "siːz",
+          "source": "CMUdict 美音词形条目，依据 ARPABET 人工转写；https://github.com/cmusphinx/cmudict；本地源 SHA-256 81917843c7f44ce2b094ac63873c2c7a4cf802040792c455ba3ca406891c3d22"
+        },
+        {
+          "index": 10,
+          "word": "results",
+          "ipa": "rɪˈzʌlts",
+          "source": "CMUdict 美音词形条目，依据 ARPABET 人工转写；https://github.com/cmusphinx/cmudict；本地源 SHA-256 81917843c7f44ce2b094ac63873c2c7a4cf802040792c455ba3ca406891c3d22"
+        }
+      ]
+    }
+  ],
+  "createdAt": "2026-12-16T13:36:17.681158+08:00",
+  "importedAt": "2026-12-16T13:36:17.681158+08:00"
+}

@@ -1,0 +1,1160 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>英语学习 · 互动阅读</title>
+  <script>
+    try {
+      const savedTheme = localStorage.getItem('reading-studio.theme.v1');
+      if (['light','cloud','paper','cream','linen','oat','sepia','sand','apricot','peach','rose','lavender','mint','sage','matcha','mist','glacier','sky','silver','dark','forest','dusk','nord','espresso','crimson','plum','eink','obsidian'].includes(savedTheme)) {
+        document.documentElement.dataset.theme = savedTheme;
+      }
+      const savedTypo = JSON.parse(localStorage.getItem('reading-studio.typography.v1') || 'null');
+      if (savedTypo && typeof savedTypo === 'object') {
+        const fonts = {
+          serif: '"New York","Iowan Old Style","Palatino",Georgia,"Charter",serif',
+          classic: '"Charter",Georgia,"Times New Roman",serif',
+          literary: '"Baskerville","Palatino","Hoefler Text",Georgia,serif',
+          georgia: 'Georgia,"Times New Roman",serif',
+          sans: '-apple-system,BlinkMacSystemFont,"SF Pro Text","Inter","Helvetica Neue","PingFang SC",sans-serif',
+          humanist: '"Optima","Gill Sans","Segoe UI",-apple-system,sans-serif',
+          soft: '"Avenir Next","Avenir","PingFang SC",-apple-system,sans-serif',
+          slab: '"Rockwell","American Typewriter",Georgia,serif',
+          mono: '"SF Mono","JetBrains Mono","Menlo",ui-monospace,monospace'
+        };
+        const lines = { tight: '1.72', comfy: '2.02', roomy: '2.36' };
+        const paras = { compact: '22px', normal: '28px', wide: '36px' };
+        const widths = { narrow: '720px', medium: '860px', wide: '1040px' };
+        const rootStyle = document.documentElement.style;
+        if (fonts[savedTypo.font]) rootStyle.setProperty('--reader-font', fonts[savedTypo.font]);
+        if (Number.isFinite(savedTypo.size) && savedTypo.size >= 15 && savedTypo.size <= 24) rootStyle.setProperty('--reader-size', savedTypo.size + 'px');
+        if (lines[savedTypo.line]) rootStyle.setProperty('--reader-line-height', lines[savedTypo.line]);
+        if (paras[savedTypo.para]) rootStyle.setProperty('--reader-para-gap', paras[savedTypo.para]);
+        if (widths[savedTypo.width]) rootStyle.setProperty('--reader-max-width', widths[savedTypo.width]);
+        if (savedTypo.align === 'justify') rootStyle.setProperty('--reader-align', 'justify');
+        if (savedTypo.indent === true) rootStyle.setProperty('--reader-indent', '1.6em');
+        if (savedTypo.tracking === 'loose') {
+          rootStyle.setProperty('--reader-letter-spacing', '0.02em');
+          rootStyle.setProperty('--reader-word-spacing', '0.06em');
+        }
+      }
+    } catch {}
+  </script>
+  <style>
+    :root { --background:#f5f7fb; --card:#fff; --foreground:#182235; --muted-foreground:#64748b; --border:#dce3ec; --primary:#2859a5; --primary-foreground:#fff; --secondary:#eef3fa; --success:#18764a; --warning:#985d0b; --error:#b23b42; }
+    @media (prefers-color-scheme:dark) { :root { --background:#111827; --card:#1c2738; --foreground:#eef3fa; --muted-foreground:#aab8ca; --border:#39485c; --primary:#8bbaff; --primary-foreground:#101827; --secondary:#25354c; --success:#75d6a5; --warning:#ffd08a; --error:#ff999e; } }
+    * { box-sizing:border-box; }
+    body { margin:0; background:var(--background); color:var(--foreground); font:16px/1.65 -apple-system,BlinkMacSystemFont,"PingFang SC","Microsoft YaHei",sans-serif; }
+    button,input { font:inherit; }
+    button { cursor:pointer; }
+    button:disabled { opacity:.55; cursor:default; }
+    .top { padding:18px clamp(16px,3vw,34px); border-bottom:1px solid var(--border); background:var(--card); }
+    h1 { margin:0; font-size:clamp(21px,2.5vw,29px); line-height:1.25; }
+    .meta { color:var(--muted-foreground); font-size:13px; margin-top:5px; }
+    .layout { display:grid; grid-template-columns:minmax(0,1.16fr) minmax(330px,.84fr); gap:20px; max-width:1400px; padding:22px; margin:auto; align-items:start; }
+    .card { background:var(--card); border:1px solid var(--border); border-radius:14px; box-shadow:0 3px 14px #07182a0b; }
+    .reader { padding:22px 26px; max-height:calc(100dvh - 155px); overflow:auto; }
+    .side { padding:22px; position:sticky; top:16px; max-height:calc(100dvh - 155px); overflow:auto; }
+    .eyebrow { color:var(--primary); font-size:12px; font-weight:750; letter-spacing:.09em; text-transform:uppercase; }
+    .reader h2,.side h2 { margin:3px 0 15px; font-size:18px; }
+    .para { display:grid; grid-template-columns:36px 1fr; gap:10px; margin:0 0 18px; }
+    .para-label { color:var(--primary); font-size:12px; font-weight:750; padding-top:4px; }
+    .para-text { margin:0; font-family:Georgia,"Times New Roman",serif; font-size:18px; line-height:1.9; }
+    .sentence { border-radius:4px; transition:background .2s; }
+    .sentence.evidence { background:color-mix(in srgb,var(--primary) 18%,transparent); box-shadow:0 2px 0 var(--primary); }
+    input[type=text] { flex:1; min-width:0; border:1px solid var(--border); border-radius:8px; background:var(--card); color:var(--foreground); padding:8px 10px; }
+    .nav { display:flex; gap:7px; flex-wrap:wrap; margin-bottom:18px; }
+    .nav button { border:1px solid var(--border); border-radius:8px; background:var(--card); color:var(--foreground); min-width:41px; padding:6px; font-size:13px; }
+    .nav button.active { background:var(--primary); color:var(--primary-foreground); border-color:var(--primary); }
+    .nav button.done { border-color:var(--success); }
+    .progress { margin-bottom:13px; color:var(--muted-foreground); font-size:13px; }
+    .bar { height:5px; border-radius:9px; background:var(--secondary); overflow:hidden; margin:6px 0 0; }
+    .bar > span { display:block; height:100%; background:var(--primary); transition:width .2s; }
+    .prompt { border-left:4px solid var(--primary); padding:11px 14px; background:var(--secondary); border-radius:8px; font-size:17px; font-weight:650; line-height:1.5; }
+    .question-translation { margin-top:4px; }
+    .question-translation summary { width:fit-content; padding:8px 5px; border-radius:5px; color:var(--primary); cursor:pointer; font-size:13px; font-weight:650; }
+    .question-translation summary:focus-visible { outline:2px solid var(--primary); outline-offset:2px; }
+    .question-translation .collapse-label,.question-translation[open] .expand-label { display:none; }
+    .question-translation[open] .collapse-label { display:inline; }
+    .question-translation p { margin:0; padding:9px 12px; border-radius:8px; background:var(--secondary); font-size:14px; line-height:1.65; }
+    .options { display:grid; gap:9px; margin:15px 0; }
+    .question-translation + .options { margin-top:8px; }
+    .option { display:flex; gap:10px; align-items:flex-start; padding:10px 12px; border:1px solid var(--border); border-radius:9px; cursor:pointer; line-height:1.5; font-family:Georgia,"Times New Roman",serif; }
+    .option-text { flex:1; min-width:0; }
+    .option-translation { display:none; margin-top:4px; color:var(--muted-foreground); font:14px/1.6 -apple-system,BlinkMacSystemFont,"PingFang SC","Microsoft YaHei",sans-serif; }
+    .question-translation[open] + .options .option-translation { display:block; }
+    .option:has(input:checked) { border-color:var(--primary); background:var(--secondary); }
+    .option input { margin-top:5px; accent-color:var(--primary); }
+    .actions { display:flex; gap:8px; flex-wrap:wrap; align-items:center; margin-top:14px; }
+    .btn { border:1px solid var(--border); border-radius:8px; background:var(--card); color:var(--foreground); padding:7px 12px; font-size:13px; font-weight:650; }
+    .btn.primary { background:var(--primary); color:var(--primary-foreground); border-color:var(--primary); }
+    .btn.warn.active { color:var(--warning); border-color:var(--warning); background:var(--secondary); }
+    .hint,.feedback,.summary { margin-top:15px; border-radius:9px; padding:12px 14px; }
+    .hint { background:var(--secondary); border-left:4px solid var(--warning); }
+    .hint strong { color:var(--warning); }
+    .feedback { border-left:4px solid var(--success); background:var(--secondary); }
+    .feedback.bad { border-left-color:var(--error); }
+    .feedback strong.good { color:var(--success); }
+    .feedback strong.bad { color:var(--error); }
+    .feedback p,.hint p { margin:5px 0 0; }
+    .answer-line { margin-top:10px; border-top:1px solid var(--border); padding-top:8px; font-family:Georgia,"Times New Roman",serif; }
+    .summary { background:var(--secondary); border-left:4px solid var(--primary); }
+    .summary h3 { margin:0 0 5px; }
+    .summary p { margin:5px 0; }
+    .status { color:var(--muted-foreground); font-size:12px; margin-top:10px; min-height:20px; }
+    .source-frame { width:100%; height:74vh; min-height:540px; border:1px solid var(--border); border-radius:8px; background:var(--card); }
+    .source-info { margin:0 0 12px; font-size:13px; color:var(--muted-foreground); }
+    .source-info a,.source-library a { color:var(--primary); }
+    .source-library { margin-top:12px; font-size:13px; }
+    .source-library a { display:block; padding:4px 0; }
+    .hidden { display:none !important; }
+    .paragraph-analysis .collapse-label { display:none; }
+    .paragraph-analysis[open] .expand-label { display:none; }
+    .paragraph-analysis[open] .collapse-label { display:inline; }
+    @media (max-width:850px) { .layout { display:block; padding:12px; } .side { position:static; margin-top:14px; } .reader,.side { padding:18px; max-height:none; overflow:visible; } .para-text { font-size:17px; } }
+  </style>
+  <link rel="stylesheet" href="/reading_listening.css">
+  <link rel="stylesheet" href="/reading_lookup.css">
+  <link rel="stylesheet" href="/knowledge_courses.css">
+  <link rel="stylesheet" href="/backtranslation_compare.css?v=20261205-inline-editor-2">
+  <link rel="stylesheet" href="/article_practice.css?v=20261216-phonetics-1">
+</head>
+<body>
+  <header class="top">
+    <nav class="study-navigation" aria-label="学习入口">
+      <span class="study-navigation-brand">英语学习</span>
+      <a href="#reading" data-study-view="reading">阅读</a>
+      <a href="#videos" data-study-view="videos">视频</a>
+      <a href="#video-course" data-study-view="video-course">视频精读课</a>
+      <a href="#knowledge" data-study-view="knowledge">用AIX英语学知识</a>
+    </nav>
+    <div class="top-line">
+      <div><a class="knowledge-back" id="course-return" hidden>← 返回课程</a><h1 id="title">英语学习 · 互动阅读</h1><div class="meta" id="meta">正在读取文章……</div></div>
+      <div class="top-actions">
+        <details class="typo-menu" id="typography-switcher">
+          <summary title="调节阅读字体与间距" aria-label="调节阅读字体与间距"><span class="typo-icon" aria-hidden="true">Aa</span><span>排版</span><span class="theme-caret" aria-hidden="true">▾</span></summary>
+          <div class="typo-popover" role="group" aria-label="阅读字体与间距">
+            <div class="typo-section">
+              <div class="typo-label">排版风格预设（15）</div>
+              <div class="typo-presets" role="group" aria-label="选择排版风格预设">
+                <button type="button" data-typo-preset="editorial" aria-pressed="true" title="默认报刊精读风格">报刊精读</button>
+                <button type="button" data-typo-preset="book" aria-pressed="false" title="纸质书两端对齐与首行缩进">纸书沉浸</button>
+                <button type="button" data-typo-preset="notes" aria-pressed="false" title="大行距宽段距，方便行间做笔记">精读批注</button>
+                <button type="button" data-typo-preset="clean" aria-pressed="false" title="轻快现代无衬线通读">极简现代</button>
+                <button type="button" data-typo-preset="focus" aria-pressed="false" title="窄栏文学衬线专注阅读">学术窄栏</button>
+                <button type="button" data-typo-preset="kindle" aria-pressed="false" title="电子书经典纸感排版">Kindle 纸感</button>
+                <button type="button" data-typo-preset="nyt" aria-pressed="false" title="英伦衬线紧凑报刊风">纽约时报</button>
+                <button type="button" data-typo-preset="economist" aria-pressed="false" title="文艺衬线窄栏两端对齐">经济学人</button>
+                <button type="button" data-typo-preset="magazine" aria-pressed="false" title="大字舒展长文阅读">长文杂志</button>
+                <button type="button" data-typo-preset="paper" aria-pressed="false" title="高密度宽屏论文精读">论文精读</button>
+                <button type="button" data-typo-preset="skim" aria-pressed="false" title="紧凑无衬线快速扫读">速读扫览</button>
+                <button type="button" data-typo-preset="ipad" aria-pressed="false" title="圆润大字稍松字距，适合平板">iPad 舒适</button>
+                <button type="button" data-typo-preset="handwrite" aria-pressed="false" title="人文无衬线超大留白，方便 Pencil 手写">手写大留白</button>
+                <button type="button" data-typo-preset="grammar" aria-pressed="false" title="等宽字体配大行距，专攻长难句拆解">长难句拆解</button>
+                <button type="button" data-typo-preset="typewriter" aria-pressed="false" title="复古雕版粗衬线手稿质感">复古打字机</button>
+              </div>
+            </div>
+            <div class="typo-section">
+              <div class="typo-label">字体（9）</div>
+              <div class="typo-font-grid" role="group" aria-label="选择阅读字体">
+                <button type="button" data-typo-font="serif" aria-pressed="true"><strong class="font-preview-serif">Aa</strong><span>雅致衬线</span></button>
+                <button type="button" data-typo-font="classic" aria-pressed="false"><strong class="font-preview-classic">Aa</strong><span>经典报刊</span></button>
+                <button type="button" data-typo-font="literary" aria-pressed="false"><strong class="font-preview-literary">Aa</strong><span>文艺衬线</span></button>
+                <button type="button" data-typo-font="georgia" aria-pressed="false"><strong class="font-preview-georgia">Aa</strong><span>英伦经典</span></button>
+                <button type="button" data-typo-font="sans" aria-pressed="false"><strong class="font-preview-sans">Aa</strong><span>现代无衬线</span></button>
+                <button type="button" data-typo-font="humanist" aria-pressed="false"><strong class="font-preview-humanist">Aa</strong><span>人文无衬线</span></button>
+                <button type="button" data-typo-font="soft" aria-pressed="false"><strong class="font-preview-soft">Aa</strong><span>圆润易读</span></button>
+                <button type="button" data-typo-font="slab" aria-pressed="false"><strong class="font-preview-slab">Aa</strong><span>雕版衬线</span></button>
+                <button type="button" data-typo-font="mono" aria-pressed="false"><strong class="font-preview-mono">Aa</strong><span>等宽清晰</span></button>
+              </div>
+            </div>
+            <div class="typo-section typo-row">
+              <div class="typo-label">字号</div>
+              <div class="typo-stepper">
+                <button type="button" id="typo-size-dec" aria-label="减小字号">A−</button>
+                <span id="typo-size-value">19px</span>
+                <button type="button" id="typo-size-inc" aria-label="增大字号">A+</button>
+              </div>
+            </div>
+            <div class="typo-section">
+              <div class="typo-label">行距</div>
+              <div class="typo-seg" role="group" aria-label="选择行距">
+                <button type="button" data-typo-line="tight" aria-pressed="false">紧凑</button>
+                <button type="button" data-typo-line="comfy" aria-pressed="true">舒适</button>
+                <button type="button" data-typo-line="roomy" aria-pressed="false">记笔记</button>
+              </div>
+            </div>
+            <div class="typo-section">
+              <div class="typo-label">段距</div>
+              <div class="typo-seg" role="group" aria-label="选择段距">
+                <button type="button" data-typo-para="compact" aria-pressed="false">标准</button>
+                <button type="button" data-typo-para="normal" aria-pressed="true">舒展</button>
+                <button type="button" data-typo-para="wide" aria-pressed="false">宽敞</button>
+              </div>
+            </div>
+            <div class="typo-section">
+              <div class="typo-label">专注版心宽度</div>
+              <div class="typo-seg" role="group" aria-label="选择专注阅读宽度">
+                <button type="button" data-typo-width="narrow" aria-pressed="false">窄栏</button>
+                <button type="button" data-typo-width="medium" aria-pressed="true">适中</button>
+                <button type="button" data-typo-width="wide" aria-pressed="false">宽屏</button>
+              </div>
+            </div>
+            <div class="typo-section typo-row">
+              <div class="typo-label">对齐</div>
+              <div class="typo-seg typo-seg-compact" role="group" aria-label="选择对齐方式">
+                <button type="button" data-typo-align="left" aria-pressed="true">左对齐</button>
+                <button type="button" data-typo-align="justify" aria-pressed="false">两端对齐</button>
+              </div>
+            </div>
+            <div class="typo-section typo-row">
+              <div class="typo-label">首行缩进</div>
+              <div class="typo-seg typo-seg-compact" role="group" aria-label="选择首行缩进">
+                <button type="button" data-typo-indent="off" aria-pressed="true">关闭</button>
+                <button type="button" data-typo-indent="on" aria-pressed="false">纸书缩进</button>
+              </div>
+            </div>
+            <div class="typo-section typo-row">
+              <div class="typo-label">字词间距</div>
+              <div class="typo-seg typo-seg-compact" role="group" aria-label="选择字词间距">
+                <button type="button" data-typo-tracking="normal" aria-pressed="true">自然</button>
+                <button type="button" data-typo-tracking="loose" aria-pressed="false">稍松</button>
+              </div>
+            </div>
+            <div class="typo-section">
+              <div class="typo-label">解析位置（隐藏题目时）</div>
+              <div class="typo-seg" role="group" aria-label="选择中英解析位置">
+                <button type="button" data-dock-mode="left" aria-pressed="false">左侧栏</button>
+                <button type="button" data-dock-mode="below" aria-pressed="false">段落下方</button>
+                <button type="button" data-dock-mode="right" aria-pressed="true">右侧栏</button>
+              </div>
+            </div>
+            <div class="typo-footer">
+              <button type="button" id="typo-reset" class="typo-reset-btn">恢复默认排版</button>
+            </div>
+          </div>
+        </details>
+        <details class="theme-menu" id="theme-switcher">
+          <summary title="切换阅读主题" aria-label="切换阅读主题"><span class="theme-swatch" id="theme-active-swatch" aria-hidden="true"></span><span id="theme-active-name">浅色</span><span class="theme-caret" aria-hidden="true">▾</span></summary>
+          <div class="theme-popover" role="group" aria-label="界面主题">
+            <div class="theme-group-label">浅色阅读（19）</div>
+            <button type="button" data-theme-choice="light" aria-pressed="false" title="清雅浅色"><i class="theme-swatch swatch-light" aria-hidden="true"></i><span>浅色</span></button>
+            <button type="button" data-theme-choice="cloud" aria-pressed="false" title="极简高透云白"><i class="theme-swatch swatch-cloud" aria-hidden="true"></i><span>云白</span></button>
+            <button type="button" data-theme-choice="paper" aria-pressed="false" title="杂志米白棉纸"><i class="theme-swatch swatch-paper" aria-hidden="true"></i><span>米白</span></button>
+            <button type="button" data-theme-choice="cream" aria-pressed="false" title="柔和奶油暖黄"><i class="theme-swatch swatch-cream" aria-hidden="true"></i><span>奶油</span></button>
+            <button type="button" data-theme-choice="linen" aria-pressed="false" title="法式素麻书页"><i class="theme-swatch swatch-linen" aria-hidden="true"></i><span>素麻</span></button>
+            <button type="button" data-theme-choice="oat" aria-pressed="false" title="自然燕麦纸色"><i class="theme-swatch swatch-oat" aria-hidden="true"></i><span>燕麦</span></button>
+            <button type="button" data-theme-choice="sepia" aria-pressed="false" title="暖纸护眼"><i class="theme-swatch swatch-sepia" aria-hidden="true"></i><span>护眼</span></button>
+            <button type="button" data-theme-choice="sand" aria-pressed="false" title="地中海暖陶沙"><i class="theme-swatch swatch-sand" aria-hidden="true"></i><span>陶沙</span></button>
+            <button type="button" data-theme-choice="apricot" aria-pressed="false" title="温润暖杏纸"><i class="theme-swatch swatch-apricot" aria-hidden="true"></i><span>杏仁</span></button>
+            <button type="button" data-theme-choice="peach" aria-pressed="false" title="柔淡蜜桃珊瑚"><i class="theme-swatch swatch-peach" aria-hidden="true"></i><span>白桃</span></button>
+            <button type="button" data-theme-choice="rose" aria-pressed="false" title="温润浅樱粉"><i class="theme-swatch swatch-rose" aria-hidden="true"></i><span>浅樱</span></button>
+            <button type="button" data-theme-choice="lavender" aria-pressed="false" title="柔和丁香紫"><i class="theme-swatch swatch-lavender" aria-hidden="true"></i><span>丁香</span></button>
+            <button type="button" data-theme-choice="mint" aria-pressed="false" title="淡雅竹青"><i class="theme-swatch swatch-mint" aria-hidden="true"></i><span>竹青</span></button>
+            <button type="button" data-theme-choice="sage" aria-pressed="false" title="莫兰迪鼠尾草绿"><i class="theme-swatch swatch-sage" aria-hidden="true"></i><span>鼠尾草</span></button>
+            <button type="button" data-theme-choice="matcha" aria-pressed="false" title="日式淡抹茶纸"><i class="theme-swatch swatch-matcha" aria-hidden="true"></i><span>抹茶</span></button>
+            <button type="button" data-theme-choice="mist" aria-pressed="false" title="清透晨雾青蓝"><i class="theme-swatch swatch-mist" aria-hidden="true"></i><span>晨雾</span></button>
+            <button type="button" data-theme-choice="glacier" aria-pressed="false" title="清冽冰川浅蓝"><i class="theme-swatch swatch-glacier" aria-hidden="true"></i><span>冰川</span></button>
+            <button type="button" data-theme-choice="sky" aria-pressed="false" title="清爽晴蓝"><i class="theme-swatch swatch-sky" aria-hidden="true"></i><span>晴蓝</span></button>
+            <button type="button" data-theme-choice="silver" aria-pressed="false" title="极简期刊素银"><i class="theme-swatch swatch-silver" aria-hidden="true"></i><span>素银</span></button>
+            <div class="theme-group-label">深色夜间（9）</div>
+            <button type="button" data-theme-choice="dark" aria-pressed="false" title="松墨深色"><i class="theme-swatch swatch-dark" aria-hidden="true"></i><span>深色</span></button>
+            <button type="button" data-theme-choice="forest" aria-pressed="false" title="深夜苔绿"><i class="theme-swatch swatch-forest" aria-hidden="true"></i><span>苔绿</span></button>
+            <button type="button" data-theme-choice="dusk" aria-pressed="false" title="静谧暮蓝"><i class="theme-swatch swatch-dusk" aria-hidden="true"></i><span>暮蓝</span></button>
+            <button type="button" data-theme-choice="nord" aria-pressed="false" title="北欧极光蓝灰"><i class="theme-swatch swatch-nord" aria-hidden="true"></i><span>北欧</span></button>
+            <button type="button" data-theme-choice="espresso" aria-pressed="false" title="暖调咖棕书房"><i class="theme-swatch swatch-espresso" aria-hidden="true"></i><span>咖棕</span></button>
+            <button type="button" data-theme-choice="crimson" aria-pressed="false" title="复古酒红皮面"><i class="theme-swatch swatch-crimson" aria-hidden="true"></i><span>酒红</span></button>
+            <button type="button" data-theme-choice="plum" aria-pressed="false" title="暗夜紫檀"><i class="theme-swatch swatch-plum" aria-hidden="true"></i><span>夜樱</span></button>
+            <button type="button" data-theme-choice="eink" aria-pressed="false" title="极简水墨灰阶"><i class="theme-swatch swatch-eink" aria-hidden="true"></i><span>水墨</span></button>
+            <button type="button" data-theme-choice="obsidian" aria-pressed="false" title="纯粹墨黑"><i class="theme-swatch swatch-obsidian" aria-hidden="true"></i><span>墨黑</span></button>
+          </div>
+        </details>
+        <details class="reading-history" id="reading-history">
+        <summary>历史文章</summary>
+        <div class="history-panel">
+          <div class="history-panel-heading"><strong>我的文章</strong><span>保存每一次阅读</span></div>
+          <div id="history-status-filters" class="history-status-filters" role="group" aria-label="按阅读状态筛选">
+            <button type="button" data-reading-status="all" aria-pressed="true">全部</button>
+            <button type="button" data-reading-status="unread" aria-pressed="false">未读</button>
+            <button type="button" data-reading-status="read" aria-pressed="false">已读</button>
+            <button type="button" data-reading-status="deleted" aria-pressed="false">已删除</button>
+          </div>
+          <div id="history-filters" class="history-filters" role="group" aria-label="按考试分类">
+            <button type="button" data-exam="all" aria-pressed="true">全部 <span></span></button>
+            <button type="button" data-exam="CET-4" aria-pressed="false">四级 <span></span></button>
+            <button type="button" data-exam="CET-6" aria-pressed="false">六级 <span></span></button>
+            <button type="button" data-exam="IELTS" aria-pressed="false">雅思 <span></span></button>
+            <button type="button" data-exam="other" aria-pressed="false">其他 <span></span></button>
+          </div>
+          <div class="history-category-row">
+            <label for="history-category">分类 <select id="history-category"><option value="all">全部分类</option><option value="uncategorized">未分类</option></select></label>
+            <button type="button" id="history-new-category" class="history-text-button">＋ 新建分类</button>
+          </div>
+          <form id="history-category-form" class="history-category-form" hidden>
+            <input id="history-category-name" type="text" aria-label="新分类名称" placeholder="例如：精读、待复习、科技" maxlength="40" required autocomplete="off">
+            <button type="submit" class="btn primary">创建</button><button type="button" id="history-category-cancel" class="history-text-button">取消</button>
+          </form>
+          <div class="history-sort-row">
+            <span id="history-count" role="status"></span>
+            <label for="history-sort">排序 <select id="history-sort">
+              <option value="added">最新加入</option>
+              <option value="pending">待练优先</option>
+              <option value="completed">完成日期</option>
+              <option value="exam">考试考期</option>
+            </select></label>
+          </div>
+          <p id="history-error" class="history-error" role="status" hidden></p>
+          <div id="history-list" class="history-list" aria-busy="false">正在读取……</div>
+          <p id="history-message" class="history-message" role="status" hidden></p>
+        </div>
+      </details>
+      </div>
+    </div>
+  </header>
+  <main class="layout">
+    <article class="card reader" aria-label="阅读文章">
+      <div class="eyebrow">READING PASSAGE</div><h2>先读文章，再作答</h2>
+      <div id="passage"></div>
+      <div id="knowledge-article-feedback" hidden></div>
+    </article>
+    <section class="card side" id="questions-section" aria-label="阅读题目">
+      <div class="side-head"><div><div class="eyebrow">QUESTIONS</div><h2>理解检测</h2></div><button type="button" class="side-close-btn" id="questions-close" aria-label="隐藏右侧题目" title="隐藏右侧题目，专注阅读">收起 ×</button></div>
+      <div class="progress" id="progress"></div><div class="nav" id="nav"></div>
+      <div id="question"><div id="question-paper"><div id="question-content"></div></div><div class="actions" id="actions"></div><div id="detail"></div></div><div id="summary"></div><div class="status" id="status"></div>
+    </section>
+    <aside class="card analysis-dock" id="analysis-dock" aria-label="中英与语法解析侧栏" hidden></aside>
+  </main>
+  <button type="button" class="mobile-jump" id="mobile-jump" aria-label="在文章和题目之间跳转">去作答 ↓</button>
+  <main class="knowledge-library" id="knowledge-library" hidden></main>
+  <main class="video-course" id="video-course" hidden>
+    <p class="video-course-status" id="video-course-status" role="status" aria-live="polite">正在读取学习计划……</p>
+    <div id="video-course-content"></div>
+  </main>
+  <main class="video-library" id="video-library" hidden>
+    <div class="video-library-heading">
+      <div><div class="eyebrow">WATCH & LISTEN</div><h1>视频听力</h1><p>选一段感兴趣的，去原站听听。</p></div>
+      <span id="video-count" class="video-count" role="status"></span>
+    </div>
+    <div class="video-filters" id="video-filters" role="group" aria-label="视频来源筛选">
+      <button type="button" data-video-filter="all" aria-pressed="true">全部</button>
+      <button type="button" data-video-filter="TED" aria-pressed="false">TED</button>
+      <button type="button" data-video-filter="YouTube" aria-pressed="false">YouTube</button>
+      <button type="button" data-video-filter="British Council" aria-pressed="false">British Council</button>
+    </div>
+    <p class="video-library-status" id="video-library-status" role="status" hidden></p>
+    <div class="video-grid" id="video-grid" aria-busy="false"></div>
+    <p class="video-library-footnote">难度为学习建议；TED 视频已核对中英字幕，卡片时长按 TED 版标注。播放、字幕切换和观看进度在原站管理，YouTube 版本时长可能不同。</p>
+  </main>
+  <main class="backtranslation" id="backtranslation" hidden>
+    <div class="bt-heading">
+      <div><h1>回译练习</h1></div>
+      <span class="bt-save" id="bt-status" role="status" aria-live="polite"></span>
+    </div>
+    <div class="bt-record-message" id="bt-record-message" role="status" aria-live="polite" hidden></div>
+    <div class="bt-layout" id="bt-layout">
+      <aside class="bt-sidebar" aria-label="回译历史">
+        <details id="bt-sidebar-details" open>
+          <summary class="bt-sidebar-heading" title="收起练习记录"><span class="bt-sidebar-label">练习记录</span><span class="bt-sidebar-count" id="bt-set-count"></span><svg class="bt-sidebar-icon" viewBox="0 0 20 20" fill="none" aria-hidden="true"><rect x="2.5" y="3.5" width="15" height="13" rx="2"/><path d="M7 4v12m6-9-3 3 3 3"/></svg></summary>
+          <p class="bt-overview" id="bt-overview"></p>
+          <div id="bt-sets" class="bt-set-list"><p class="bt-muted">正在读取练习……</p></div>
+          <details class="bt-trash" id="bt-trash-details" hidden>
+            <summary>已删除<span id="bt-trash-count"></span></summary>
+            <p class="bt-trash-help">练习和作答均保留，可随时恢复。</p>
+            <div id="bt-trash" class="bt-set-list"></div>
+          </details>
+        </details>
+      </aside>
+      <section class="bt-main" aria-label="回译题目">
+        <div id="bt-content"><p class="bt-muted">请选择一组练习。</p></div>
+      </section>
+    </div>
+  </main>
+  <script src="/reading_listening.js"></script>
+  <script src="/reading_lookup.js"></script>
+  <script>
+    let session, current = 0, retrying = false, selectedIndex = null, hintCount = 0, guessed = false;
+    const $ = id => document.getElementById(id);
+    const escapeHtml = value => String(value).replace(/[&<>"']/g, ch => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[ch]));
+    function decorate(value) {
+      const text=String(value); let result='',cursor=0;
+      for(const match of text.matchAll(/[A-Za-z]+(?:['’][A-Za-z]+)*/g)) {
+        const word=escapeHtml(match[0]);
+        result+=escapeHtml(text.slice(cursor,match.index))+`<span class="lookup-word" role="button" tabindex="0" data-word="${word}" aria-label="查词 ${word}">${word}</span>`;
+        cursor=match.index+match[0].length;
+      }
+      return result+escapeHtml(text.slice(cursor));
+    }
+    function roleTone(role='') {
+      if(/主干|谓语|祈使/.test(role))return 'core';
+      if(/定语|修饰|同位|补语/.test(role))return 'mod';
+      if(/从句|条件|转折|让步|因果|对比|目的|状语|宾语|主语|表语/.test(role))return 'clause';
+      return 'neutral';
+    }
+    function renderAnalysisCardContent(paragraph, card, sid) {
+      const sentences=[...paragraph.querySelectorAll('.para-text .sentence')].filter(s=>session.sentenceAnalysis?.[s.id]);
+      if(!sentences.length)return;
+      const activeIndex=Math.max(0,sentences.findIndex(s=>s.id===sid));
+      const activeSentence=sentences[activeIndex];
+      const activeSid=activeSentence.id;
+      const data=session.sentenceAnalysis[activeSid] || {};
+      card.dataset.activeSid=activeSid;
+      for(const s of paragraph.querySelectorAll('.para-text .sentence')) {
+        const match=s.id===activeSid;
+        s.classList.toggle('analysis-focused',match);
+        const badge=s.querySelector('.analysis-sent-trigger');
+        if(badge)badge.setAttribute('aria-pressed',String(match));
+      }
+      const tabs=sentences.map((s,i)=>`<button type="button" class="analysis-tab" data-card-sid="${escapeHtml(s.id)}" aria-selected="${s.id===activeSid}" role="tab">第 ${i+1} 句</button>`).join('');
+      const steps=(Array.isArray(data.readingSteps)?data.readingSteps:[]).filter(st=>st?.en && st?.zh);
+      const vocab=(Array.isArray(data.vocab)?data.vocab:[]).filter(v=>v?.word && v?.zh);
+      const phrases=(Array.isArray(data.phrases)?data.phrases:[]).filter(p=>p?.en && p?.zh);
+      const grammar=(Array.isArray(data.grammar)?data.grammar:[]).filter(g=>g?.label && g?.body);
+
+      const stepsHtml=steps.length?`<div class="an-block an-skeleton"><div class="an-kicker">句子骨架</div><ol class="an-steps">${steps.map((st,i)=>`<li class="an-step"><span class="an-role tone-${roleTone(st.role)}">${escapeHtml(st.role || `片段 ${i+1}`)}</span><span class="an-step-text"><strong class="an-en">${escapeHtml(st.en)}</strong><span class="an-sep" aria-hidden="true">·</span><span class="an-zh">${escapeHtml(st.zh)}</span></span></li>`).join('')}</ol></div>`:'';
+
+      const lexItems=[
+        ...phrases.map(p=>`<li class="an-lex-item is-phrase"><span class="an-lex-tag">短语</span><strong class="an-lex-term">${escapeHtml(p.en)}</strong><span class="an-lex-zh">${escapeHtml(p.zh)}</span>${p.note?`<span class="an-lex-note">${escapeHtml(p.note)}</span>`:''}</li>`),
+        ...vocab.map(v=>`<li class="an-lex-item is-vocab"><strong class="an-lex-term">${escapeHtml(v.word)}</strong>${v.pos?`<span class="an-lex-pos">${escapeHtml(v.pos)}</span>`:''}<span class="an-lex-zh">${escapeHtml(v.zh)}</span>${v.note?`<span class="an-lex-note">${escapeHtml(v.note)}</span>`:''}</li>`)
+      ];
+      const lexHtml=lexItems.length?`<div class="an-block an-lex"><div class="an-kicker">难词与特殊短语</div><ul class="an-lex-list">${lexItems.join('')}</ul></div>`:'';
+
+      const grammarHtml=grammar.length?`<div class="an-block an-grammar"><div class="an-kicker">语法与易错点</div><ul class="an-grammar-list">${grammar.map(g=>`<li class="an-grammar-item"><div class="an-grammar-head"><span class="an-grammar-label">${escapeHtml(g.label)}</span>${g.tag?`<span class="an-grammar-tag">${escapeHtml(g.tag)}</span>`:''}${g.focus?`<span class="an-grammar-focus">${escapeHtml(g.focus)}</span>`:''}</div><p class="an-grammar-body">${escapeHtml(g.body)}</p></li>`).join('')}</ul></div>`:'';
+
+      const dockSwitchHtml=`<div class="an-dock-switch" role="group" aria-label="切换解析显示位置"><button type="button" data-dock-mode="left" aria-pressed="${analysisDockMode==='left'}" title="解析放左侧">左</button><button type="button" data-dock-mode="below" aria-pressed="${analysisDockMode==='below'}" title="解析放段落下方">下</button><button type="button" data-dock-mode="right" aria-pressed="${analysisDockMode==='right'}" title="解析放右侧">右</button></div>`;
+      const isDockedCard=card.closest('#analysis-dock')!==null;
+      const paraLabel=paragraph.id.replace(/^paragraph-/,'');
+      const visualsCount=window.ReadingVisuals?.getCount?.()||0;
+      const visualsJumpBtn=visualsCount?`<button type="button" class="kv-mode-tab" data-open-visuals aria-selected="false">知识图解 (${visualsCount})</button>`:'';
+      const dockBar=isDockedCard?`<div class="an-dock-bar"><div class="kv-mode-tabs"><span class="an-dock-title"><span class="an-dock-para">${escapeHtml(paraLabel)}</span><span>中英解析</span></span>${visualsJumpBtn}</div>${dockSwitchHtml}</div>`:'';
+      const plainExplain=typeof data.plainExplain==='string'?data.plainExplain.trim():'';
+      const plainHtml=plainExplain?`<div class="an-plain"><div class="an-plain-kicker">大白话点拨</div><p class="an-plain-body">${escapeHtml(plainExplain)}</p></div>`:'';
+      const headHtml=`<div class="an-head"><div class="an-tabs" role="tablist" aria-label="选择本段句子">${tabs}</div><div class="an-nav">${isDockedCard?'':dockSwitchHtml}<button type="button" class="an-nav-btn" data-card-step="-1" ${activeIndex===0?'disabled':''} aria-label="上一句" title="上一句">‹</button><button type="button" class="an-nav-btn" data-card-step="1" ${activeIndex===sentences.length-1?'disabled':''} aria-label="下一句" title="下一句">›</button><button type="button" class="an-nav-btn an-close" data-card-close aria-label="收起解析" title="收起解析">×</button></div></div>`;
+      const topBlock=isDockedCard?`<div class="an-dock-sticky">${dockBar}${headHtml}</div>`:headHtml;
+      card.innerHTML=`${topBlock}<div class="an-body">${data.translation?`<p class="an-translation">${escapeHtml(data.translation)}</p>`:''}${plainHtml}${stepsHtml}${lexHtml}${grammarHtml}</div>`;
+    }
+    const analysisDockKey='reading-studio.analysis-dock.v1';
+    let analysisDockMode=(()=>{try{const v=localStorage.getItem(analysisDockKey);return ['left','below','right'].includes(v)?v:'right';}catch{return 'right';}})();
+    let activeDockedParaId='';
+    const activeSidByPara=new Map();
+    function shouldDockAnalysis() {
+      return document.body.classList.contains('questions-hidden') && window.innerWidth>850 && analysisDockMode!=='below' && document.body.dataset.readerMode!=='listening';
+    }
+    function syncDockButtons() {
+      document.querySelectorAll('[data-dock-mode]').forEach(btn=>btn.setAttribute('aria-pressed',String(btn.dataset.dockMode===analysisDockMode)));
+    }
+    function updateDockedPanel() {
+      const dock=$('analysis-dock');
+      if(!dock)return;
+      if(window.ReadingVisuals?.isDockedOpen?.())return;
+      dock.style.marginTop='';
+      if(!shouldDockAnalysis()) {
+        dock.hidden=true;
+        dock.replaceChildren();
+        document.body.classList.remove('has-analysis-dock');
+        delete document.body.dataset.analysisDock;
+        return;
+      }
+      const openParas=[...document.querySelectorAll('#passage .paragraph-analysis[open]')].map(d=>d.closest('.para')).filter(Boolean);
+      if(!openParas.length) {
+        activeDockedParaId='';
+        dock.hidden=true;
+        dock.replaceChildren();
+        document.body.classList.remove('has-analysis-dock');
+        delete document.body.dataset.analysisDock;
+        return;
+      }
+      const targetPara=openParas.find(p=>p.id===activeDockedParaId) || openParas.at(-1);
+      activeDockedParaId=targetPara.id;
+      let card=dock.querySelector('.analysis-card');
+      if(!card) {
+        card=document.createElement('section');
+        card.className='analysis-card';
+        dock.replaceChildren(card);
+      }
+      card.dataset.paraId=targetPara.id;
+      card.setAttribute('aria-label',`${targetPara.id.replace('paragraph-','')} 中英与语法解析`);
+      const sentences=[...targetPara.querySelectorAll('.para-text .sentence')].filter(s=>session.sentenceAnalysis?.[s.id]);
+      if(!sentences.length)return;
+      const savedSid=activeSidByPara.get(targetPara.id);
+      const targetSid=sentences.some(s=>s.id===savedSid)?savedSid:sentences[0].id;
+      activeSidByPara.set(targetPara.id,targetSid);
+      // Clear focus on non-active open paragraphs so only the docked sentence is highlighted
+      for(const p of openParas) {
+        if(p!==targetPara) {
+          p.querySelectorAll('.para-text .sentence').forEach(s=>{
+            s.classList.remove('analysis-focused');
+            const t=s.querySelector(':scope > .analysis-sent-trigger');
+            if(t)t.setAttribute('aria-pressed','false');
+          });
+        }
+      }
+      renderAnalysisCardContent(targetPara,card,targetSid);
+      dock.hidden=false;
+      dock.scrollTop=0;
+      document.body.classList.add('has-analysis-dock');
+      document.body.dataset.analysisDock=analysisDockMode;
+    }
+    // Keep sentence DOM, lookup words, and listening offsets intact: append one subtle badge per sentence and render a clean marginalia panel below the paragraph or in the side dock.
+    function setInlineAnalysis(paragraph, enabled, preferredSid='') {
+      const content=paragraph.querySelector('.para-content') || paragraph.lastElementChild;
+      const paraText=content?.querySelector('.para-text');
+      if(!enabled) {
+        for(const sentence of paragraph.querySelectorAll('.para-text .sentence')) {
+          sentence.classList.remove('analysis-focused');
+          sentence.querySelectorAll(':scope > .analysis-sent-trigger').forEach(el=>el.remove());
+        }
+        paragraph.querySelector('.analysis-card')?.remove();
+        if(activeDockedParaId===paragraph.id)activeDockedParaId='';
+        updateDockedPanel();
+        return;
+      }
+      const sentences=[...paragraph.querySelectorAll('.para-text .sentence')].filter(s=>session.sentenceAnalysis?.[s.id]);
+      if(!sentences.length || !paraText)return;
+      sentences.forEach((sentence,index)=>{
+        if(!sentence.querySelector(':scope > .analysis-sent-trigger')) {
+          const trigger=document.createElement('button');
+          trigger.type='button';trigger.className='analysis-trigger analysis-sent-trigger';
+          trigger.dataset.number=String(index+1);
+          trigger.dataset.analysisSid=sentence.id;
+          trigger.setAttribute('aria-label',`查看第 ${index+1} 句深度解析`);
+          trigger.setAttribute('aria-pressed','false');
+          sentence.append(trigger);
+        }
+      });
+      const existingCard=paragraph.querySelector('.analysis-card');
+      const targetSid=preferredSid || activeSidByPara.get(paragraph.id) || existingCard?.dataset.activeSid || sentences[0].id;
+      activeSidByPara.set(paragraph.id,targetSid);
+      if(shouldDockAnalysis()) {
+        existingCard?.remove();
+        window.ReadingVisuals?.onAnalysisOpened?.();
+        activeDockedParaId=paragraph.id;
+        updateDockedPanel();
+        return;
+      }
+      let card=existingCard;
+      if(!card) {
+        card=document.createElement('section');
+        card.className='analysis-card';
+        card.setAttribute('aria-label',`${paragraph.id.replace('paragraph-','')} 中英与语法解析`);
+        paraText.after(card);
+      }
+      renderAnalysisCardContent(paragraph,card,targetSid);
+      updateDockedPanel();
+    }
+    function sourceLink(raw, anchor) {
+      try {
+        const url=new URL(raw);
+        if(!['https:','http:'].includes(url.protocol))return '';
+        if(anchor)url.hash=anchor;
+        return url.href;
+      } catch {return '';}
+    }
+    function renderPassage() {
+      $('title').textContent = session.title;
+      const courseReader = /^#knowledge\/([a-z0-9-]+)\/read$/.exec(location.hash);
+      const returnLink = $('course-return');
+      const course = session.knowledgeCourse;
+      if (courseReader && courseReader[1] !== course) {
+        location.replace(`#knowledge/${courseReader[1]}`);
+      }
+      returnLink.hidden = !course;
+      if (course) returnLink.href = `#knowledge/${course}`;
+      if ((document.body.dataset.studyView || 'reading') === 'reading') document.title = `${session.title} · 英语学习`;
+      $('meta').textContent = [session.level,session.subtitle].filter(Boolean).join(' · ');
+      const source=session.source||{}, exam=session.exam||{};
+      const qNumbers=session.questions.map((q,i)=>q.number??i+1);
+      const questionLabel=qNumbers.length>1?`第 ${qNumbers[0]}—${qNumbers.at(-1)} 题`:qNumbers.length?`第 ${qNumbers[0]} 题`:'';
+      const sourceKind=source.kind==='live-original-exam'?'past-paper':source.kind||(source.liveUrl||source.pdfUrl?'past-paper':'');
+      const sourceNames={'past-paper':'真题原文','official-sample':'官方样题','published-practice':'出版习题',original:'原创练习','user-material':'学习者提供的资料'};
+      const sourceName=session.originalAudio?.mediaType==='video'?'官方视频听力':session.originalAudio?'官方听力素材':sourceKind==='original' && !qNumbers.length?'原创知识文章':sourceNames[sourceKind]||'学习资料';
+      document.querySelector('.reader .eyebrow').textContent=session.originalAudio?'LISTENING PRACTICE':'READING PASSAGE';
+      const infoLink=(raw,label,anchor)=>{const href=sourceLink(raw,anchor);return href?`<a href="${escapeHtml(href)}" target="_blank" rel="noopener">${escapeHtml(label)}</a>`:'';};
+      if (source.pdfUrl && !source.liveUrl && !session.paragraphs?.length) {
+        const pages=Array.isArray(source.pages)?source.pages:[], pdfAnchor=pages.length?`page=${pages[0]}`:'';
+        const pdf=sourceLink(source.pdfUrl,pdfAnchor?`${pdfAnchor}&view=FitH`:'');
+        const links=[infoLink(source.pdfUrl,'单独打开原卷',pdfAnchor),infoLink(source.landingUrl,'查看发布来源')].filter(Boolean).join(' · ');
+        document.querySelector('.reader h2').textContent = [sourceName,'原卷'].join(' · ');
+        $('passage').innerHTML = `<p class="source-info">${[source.publisher,pages.length?`原卷第 ${pages.join('、')} 页`:'',questionLabel].filter(Boolean).map(escapeHtml).join(' · ')}。右侧按原题号作答。<br>${links}</p>${pdf?`<iframe class="source-frame" title="${escapeHtml(session.title)}原卷" src="${escapeHtml(pdf)}"></iframe>`:''}${source.library?.length?`<details class="source-library"><summary>查看已收集资料</summary>${source.library.map(p=>infoLink(p.url,p.label)).join('')}</details>`:''}`;
+        return;
+      }
+      $('passage').innerHTML = session.paragraphs.map(p => {
+        const original = `<p class="para-text">${p.sentences.map(s=>`<span class="sentence${s.speaker?' dialogue-turn':''}"${s.speaker?` data-speaker="${escapeHtml(s.speaker)}"`:''} id="${escapeHtml(s.sid)}">${decorate(s.html)}</span>`).join(' ')}</p>`;
+        const prepared = p.sentences.some(s=>session.sentenceAnalysis?.[s.sid]);
+        const analysis = prepared ? `<details class="paragraph-analysis" id="analysis-${escapeHtml(p.label)}"><summary title="展开 / 收起 ${escapeHtml(p.label)} 中英解析"><svg class="ui-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M2 6a2 2 0 0 1 2-2h6a4 4 0 0 1 4 4v12a3 3 0 0 0-3-3H4a2 2 0 0 1-2-2z"/><path d="M22 6a2 2 0 0 0-2-2h-6a4 4 0 0 0-4 4v12a3 3 0 0 1 3-3h7a2 2 0 0 0 2-2z"/></svg><span class="sr-only expand-label">展开 ${escapeHtml(p.label)} 中英解析</span><span class="sr-only collapse-label">收起 ${escapeHtml(p.label)} 中英解析</span></summary></details>` : '';
+        const speakerToggle = `<button type="button" class="paragraph-speak-toggle" data-para-speak-toggle="${escapeHtml(p.label)}" aria-pressed="false" title="开启 / 关闭 ${escapeHtml(p.label)} 句子朗读小喇叭" aria-label="开启 ${escapeHtml(p.label)} 句子朗读小喇叭"><svg class="ui-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M11 5 6 9H3v6h3l5 4V5ZM15 9a5 5 0 0 1 0 6M18 6a9 9 0 0 1 0 12"/></svg></button>`;
+        return `<div class="para" id="paragraph-${escapeHtml(p.label)}"><div class="para-rail"><div class="para-label">${escapeHtml(p.label)}</div>${analysis}${speakerToggle}</div><div>${original}</div></div>`;
+      }).join('');
+      if (sourceKind||source.url) {
+        document.querySelector('.reader h2').textContent = [sourceName,source.passageLabel].filter(Boolean).join(' · ');
+        const info = document.createElement('details');
+        info.className = 'source-info';
+        const period=source.examLabel||(exam.year?`${exam.year} 年${exam.month?` ${exam.month} 月`:''}`:'');
+        const setNumber=exam.set??source.sourceSet;
+        const labels=[source.materialLabel,period,setNumber?`第 ${setNumber} 套`:'',questionLabel,'资料说明'];
+        const references=Array.isArray(source.library)?source.library.map(item=>infoLink(item.url,item.label)):[];
+        const links=[infoLink(source.liveUrl||source.url,sourceKind==='original'?'概念延伸阅读':'核对资料来源',source.anchor),infoLink(source.crossCheckPaper||source.pdfUrl,'查看原卷'),infoLink(source.answerUrl,'参考答案出处'),...references].filter(Boolean).join(' · ');
+        const note=[source.publisher,source.setNumberNote].filter(Boolean).map(escapeHtml).join(' · ');
+        info.innerHTML = `<summary>${labels.filter(Boolean).map(escapeHtml).join(' · ')}</summary><p>${note?`${note}<br>`:''}${!session.questions.length?(session.originalAudio?'段落编号用于阅读定位；解析为学习辅助。':'段落编号用于阅读定位；解析及 AI 朗读为学习辅助。'):session.originalAudio?`${session.originalAudio.mediaType==='video'?'视频':'录音'}、英文对话及选择题来自原站；中文、提示和解析由 AI 补充。`:'段落编号为练习排版。提示、解析及 AI 朗读为学习辅助。'}${links?` ${links}`:''}</p>`;
+        $('passage').prepend(info);
+      }
+    }
+    function wireAnalysis() {
+      const passage=$('passage');
+      const dock=$('analysis-dock');
+      const syncLayout=()=>{
+        requestAnimationFrame(()=>{
+          window.readingListening?.renderMarkLines();
+          window.readingListening?.renderInk();
+        });
+      };
+      const close=()=>{};
+      const setDockMode=(mode)=>{
+        if(!['left','below','right'].includes(mode))return;
+        analysisDockMode=mode;
+        try{localStorage.setItem(analysisDockKey,mode);}catch{}
+        syncDockButtons();
+        refresh();
+      };
+      const refresh=()=>{
+        const reading=document.body.dataset.readerMode!=='listening';
+        const openDetails=[...passage.querySelectorAll('.paragraph-analysis[open]')];
+        for(const details of openDetails) {
+          setInlineAnalysis(details.closest('.para'),reading);
+        }
+        if(!reading || !openDetails.length) updateDockedPanel();
+        syncDockButtons();
+        syncLayout();
+      };
+      window.ReadingAnalysis={close,refresh,setDockMode};
+      const handleCardAction=(event, defaultPara)=>{
+        if(event.target.closest('[data-open-visuals]')) {
+          window.ReadingVisuals?.open?.();
+          return true;
+        }
+        const dockBtn=event.target.closest('[data-dock-mode]');
+        if(dockBtn) {
+          setDockMode(dockBtn.dataset.dockMode);
+          return true;
+        }
+        const tab=event.target.closest('[data-card-sid]');
+        if(tab) {
+          const card=tab.closest('.analysis-card');
+          const paragraph=defaultPara || (card?.dataset.paraId ? $(card.dataset.paraId) : tab.closest('.para'));
+          if(paragraph && card){activeSidByPara.set(paragraph.id,tab.dataset.cardSid);renderAnalysisCardContent(paragraph,card,tab.dataset.cardSid);if(card.closest('#analysis-dock'))dock.scrollTop=0;syncLayout();}
+          return true;
+        }
+        const stepBtn=event.target.closest('[data-card-step]');
+        if(stepBtn) {
+          const card=stepBtn.closest('.analysis-card');
+          const paragraph=defaultPara || (card?.dataset.paraId ? $(card.dataset.paraId) : stepBtn.closest('.para'));
+          if(!paragraph || !card)return true;
+          const sids=[...paragraph.querySelectorAll('.para-text .sentence')].filter(s=>session.sentenceAnalysis?.[s.id]).map(s=>s.id);
+          const idx=sids.indexOf(card.dataset.activeSid);
+          const next=sids[idx+Number(stepBtn.dataset.cardStep)];
+          if(next){activeSidByPara.set(paragraph.id,next);renderAnalysisCardContent(paragraph,card,next);if(card.closest('#analysis-dock'))dock.scrollTop=0;syncLayout();}
+          return true;
+        }
+        const closeBtn=event.target.closest('[data-card-close]');
+        if(closeBtn) {
+          const card=closeBtn.closest('.analysis-card');
+          const paragraph=defaultPara || (card?.dataset.paraId ? $(card.dataset.paraId) : closeBtn.closest('.para'));
+          const details=paragraph?.querySelector('.paragraph-analysis');
+          if(details){details.open=false;setInlineAnalysis(paragraph,false);syncLayout();details.querySelector('summary')?.focus({preventScroll:true});}
+          return true;
+        }
+        return false;
+      };
+      passage.addEventListener('click',event=>{
+        if(window.readingListening?.mode==='listening')return;
+        const sentTrigger=event.target.closest('.analysis-sent-trigger');
+        if(sentTrigger) {
+          event.preventDefault();event.stopPropagation();
+          const paragraph=sentTrigger.closest('.para');
+          if(!paragraph)return;
+          const sid=sentTrigger.dataset.analysisSid;
+          activeSidByPara.set(paragraph.id,sid);
+          if(shouldDockAnalysis()) {
+            activeDockedParaId=paragraph.id;
+            updateDockedPanel();
+            syncLayout();
+            return;
+          }
+          const card=paragraph.querySelector('.analysis-card');
+          if(card) {
+            renderAnalysisCardContent(paragraph,card,sid);
+            syncLayout();
+            const rect=card.getBoundingClientRect();
+            if(rect.bottom>innerHeight || rect.top<60)card.scrollIntoView({behavior:'smooth',block:'nearest'});
+          }
+          return;
+        }
+        handleCardAction(event, null);
+      });
+      dock?.addEventListener('click',event=>{
+        if(window.readingListening?.mode==='listening')return;
+        handleCardAction(event, null);
+      });
+      dock?.addEventListener('keydown',event=>{
+        if(event.key!=='Escape')return;
+        const card=dock.querySelector('.analysis-card');
+        const paragraph=card?.dataset.paraId ? $(card.dataset.paraId) : null;
+        const details=paragraph?.querySelector('.paragraph-analysis');
+        if(details){details.open=false;setInlineAnalysis(paragraph,false);syncLayout();details.querySelector('summary')?.focus({preventScroll:true});}
+      });
+      document.querySelectorAll('#typography-switcher [data-dock-mode]').forEach(btn=>btn.addEventListener('click',()=>setDockMode(btn.dataset.dockMode)));
+      let lastWide=window.innerWidth>850;
+      window.addEventListener('resize',()=>{
+        const nowWide=window.innerWidth>850;
+        if(nowWide!==lastWide){lastWide=nowWide;refresh();}
+      },{passive:true});
+      syncDockButtons();
+      passage.addEventListener('keydown',event=>{
+        if(event.key!=='Escape')return;
+        const card=event.target.closest?.('.analysis-card');
+        if(!card)return;
+        const paragraph=card.closest('.para'),details=paragraph?.querySelector('.paragraph-analysis');
+        if(details){details.open=false;setInlineAnalysis(paragraph,false);syncLayout();details.querySelector('summary')?.focus({preventScroll:true});}
+      });
+      passage.addEventListener('toggle',event=>{
+        if(!event.target.matches('.paragraph-analysis'))return;
+        const paragraph=event.target.closest('.para');
+        const opening=event.target.open && document.body.dataset.readerMode!=='listening';
+        setInlineAnalysis(paragraph,opening);
+        syncLayout();
+        if(opening && session?.id && paragraph?.id) {
+          const label=paragraph.id.replace(/^paragraph-/,'');
+          fetch('/api/reading-signal',{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify({sessionId:session.id,type:'analysis',label})}).catch(()=>{});
+        }
+      },true);
+    }
+    function answered() { return Object.keys(session.answers || {}).length; }
+    function renderNav() {
+      $('progress').innerHTML = `已答 ${answered()} / ${session.questions.length}<div class="bar"><span style="width:${answered()/session.questions.length*100}%"></span></div>`;
+      $('nav').innerHTML = session.questions.map((q, i) => `<button class="${i===current?'active ':''}${session.answers[String(i)]?'done':''}" data-index="${i}" aria-label="第 ${q.number||i+1} 题${session.answers[String(i)]?'，已答':''}">${q.number||i+1}</button>`).join('');
+      $('nav').querySelectorAll('button').forEach(b => b.addEventListener('click', () => { current=Number(b.dataset.index); retrying=false; selectedIndex=null; hintCount=0; guessed=false; renderQuestion(); }));
+      window.readingListening?.syncQuestionBadges?.();
+    }
+    function renderQuestion() {
+      if(!session.questions.length)return;
+      renderNav();
+      const q = session.questions[current], saved = session.answers[String(current)], showing = saved && !retrying;
+      const paper = $('question-paper'), card = $('question-content');
+      const translation = typeof q.promptZh === 'string' ? q.promptZh.trim() : '';
+      const optionsZh = Array.isArray(q.optionsZh) && q.optionsZh.length === q.options.length && q.optionsZh.every(text => typeof text === 'string' && text.trim()) ? q.optionsZh : null;
+      const anchor = `question-${current}`;
+      const translationOpen = paper.dataset.inkAnchor === anchor && !!card.querySelector('.question-translation[open]');
+      const disclosure = translation || optionsZh ? `<details class="question-translation"${translationOpen?' open':''}><summary><span class="expand-label">看题目翻译</span><span class="collapse-label">收起题目翻译</span></summary>${translation?`<p data-ink-part="translation">${escapeHtml(translation)}</p>`:''}</details>` : '';
+      document.querySelectorAll('.sentence.evidence').forEach(el=>el.classList.remove('evidence'));
+      paper.dataset.inkAnchor = anchor;
+      card.innerHTML = `<div class="eyebrow">${escapeHtml(q.pill||'')}</div><div class="prompt" data-ink-part="prompt">${escapeHtml(q.prompt)}</div>${disclosure}<div class="options">${q.options.map((opt,i) => `<label class="option" data-ink-part="option-${i}"><input type="radio" name="answer" value="${i}" ${showing&&saved.chosenIdx===i?'checked':''} ${showing?'disabled':''}><span class="option-text"><span>${escapeHtml(opt)}</span>${optionsZh?`<span class="option-translation" data-ink-part="option-translation-${i}">${escapeHtml(optionsZh[i])}</span>`:''}</span></label>`).join('')}</div>`;
+      $('detail').replaceChildren();
+      window.readingListening?.renderQuestionInk();
+      if (showing) {
+        const good = saved.ok && !saved.guess;
+        $('actions').innerHTML = `${q.evidenceSid?'<button class="btn" id="evidence">📍 定位原文</button>':''}<button class="btn" id="retry">🔄 重做本题</button><button class="btn primary" id="next">下一题</button>`;
+        $('detail').innerHTML = `<div class="feedback ${good?'':'bad'}"><strong class="${good?'good':'bad'}">${saved.guess?'🎲 已标记为蒙的':saved.ok?'✓ 答对了':'✗ 再看一下原文'}</strong><p>${escapeHtml(q.explain)}</p><div class="answer-line"><b>参考答案：</b>${escapeHtml(q.options[q.answerIndex])}</div></div>`;
+        if(q.evidenceSid) $('evidence').onclick=()=>{ document.querySelectorAll('.sentence.evidence').forEach(e=>e.classList.remove('evidence')); const el=$(q.evidenceSid); if(el){el.classList.add('evidence');el.scrollIntoView({behavior:'smooth',block:'center'});} };
+        $('retry').onclick=()=>{ retrying=true; selectedIndex=null; hintCount=0; guessed=false; renderQuestion(); };
+        $('next').onclick=()=>{ const next=session.questions.findIndex((_,i)=>!session.answers[String(i)]); current=next>=0?next:(current+1)%session.questions.length; retrying=false; selectedIndex=null; hintCount=0; guessed=false; renderQuestion(); };
+      } else {
+        $('actions').innerHTML = `<button class="btn" id="hint">💡 提示 (${hintCount}/${(q.hints||[]).length})</button><button class="btn warn ${guessed?'active':''}" id="guess">🎲 ${guessed?'已标蒙的':'这题是蒙的'}</button><button class="btn primary" id="submit">检查答案</button>`;
+        if(hintCount) $('detail').innerHTML=`<div class="hint"><strong>${escapeHtml(q.hints[hintCount-1].title)}</strong><p>${escapeHtml(q.hints[hintCount-1].body)}</p></div>`;
+        document.querySelectorAll('input[name=answer]').forEach(el=>el.addEventListener('change',()=>{ selectedIndex=Number(el.value); }));
+        if(selectedIndex!==null){ const el=document.querySelector(`input[name=answer][value="${selectedIndex}"]`); if(el)el.checked=true; }
+        $('hint').onclick=()=>{ if(hintCount<(q.hints||[]).length){hintCount++;renderQuestion();} };
+        $('guess').onclick=()=>{guessed=!guessed;renderQuestion();};
+        $('submit').onclick=submitAnswer;
+      }
+      renderSummary();
+    }
+    function renderSummary() {
+      if(answered()!==session.questions.length){$('summary').innerHTML='';return;}
+      const values=Object.values(session.answers), solid=values.filter(a=>a.ok&&!a.guess&&!a.hintsUsed).length;
+      $('summary').innerHTML=`<div class="summary"><h3>本篇已完成</h3><p>无提示且未标“蒙的”的正确题：<b>${solid} / ${values.length}</b></p><p>可以重做任意题；想要我进一步诊断，点击下面按钮复制结果发到聊天框。</p><button class="btn" id="copy-result">📋 复制答题结果</button></div>`;
+      $('copy-result').onclick=async()=>{const lines=session.questions.map((q,i)=>{const a=session.answers[String(i)];return `Q${q.number||i+1}: ${q.options[a.chosenIdx]}｜${a.ok?'正确':'错误'}｜提示 ${a.hintsUsed} 次${a.guess?'｜蒙的':''}`;}); const text=`【阅读练习结果】${session.title}\n${lines.join('\n')}`;try{await navigator.clipboard.writeText(text);$('status').textContent='已复制，可粘贴到聊天框。';}catch{$('status').textContent=text;}};
+    }
+    async function submitAnswer() {
+      if(selectedIndex===null){$('status').textContent='请先选一个答案。';return;}
+      $('submit').disabled=true; $('status').textContent='正在保存答题记录……';
+      try {
+        const response=await fetch('/api/answer',{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify({sessionId:session.id,questionIndex:current,chosenIndex:selectedIndex,guess:guessed,hintsUsed:hintCount})});
+        const data=await response.json(); if(!response.ok)throw Error(data.error||'保存失败');
+        session.answers[String(current)]=data.answer; retrying=false; $('status').textContent='答题记录已保存。';renderQuestion();
+      } catch(error) { $('status').textContent=`保存失败：${error.message}`; $('submit').disabled=false; }
+    }
+    function wireHistory() {
+      const history=$('reading-history'),list=$('history-list'),filterBar=$('history-filters');
+      const filterButtons=[...filterBar.querySelectorAll('button')],select=$('history-sort'),errorBox=$('history-error');
+      const statusBar=$('history-status-filters'),categorySelect=$('history-category'),categoryForm=$('history-category-form');
+      const names={'CET-4':'四级','CET-6':'六级',IELTS:'雅思',other:'其他'};
+      const preferenceKey='reading-studio.history.v2';
+      let filter='all',status='all',category='all',rows=null,deleted=[],categories=[],busy=false,request=0,editing=null,confirming=null;
+      try {
+        const stored=JSON.parse(localStorage.getItem(preferenceKey));
+        if(filterButtons.some(button=>button.dataset.exam===stored?.filter))filter=stored.filter;
+        if([...select.options].some(option=>option.value===stored?.sort))select.value=stored.sort;
+        if(['all','read','unread','deleted'].includes(stored?.status))status=stored.status;
+        if(typeof stored?.category==='string')category=stored.category;
+      } catch {}
+      function storePreferences() {
+        try {localStorage.setItem(preferenceKey,JSON.stringify({filter,status,category,sort:select.value}));} catch {}
+      }
+      function progressLabel(item) {
+        if(!item.total)return item.isRead?'已读':'未读';
+        if(item.completedDate){
+          const date=escapeHtml(item.completedDate);
+          return `完成于 <time datetime="${date}">${date}</time> · ${item.answered}/${item.total}`;
+        }
+        if(item.complete)return `已完成 · 日期未记录 · ${item.answered}/${item.total}`;
+        return item.answered?`已答 ${item.answered}/${item.total}`:`未开始 · ${item.answered}/${item.total}`;
+      }
+      function historyExamLabel(item) {
+        const [year,month]=(item.examPeriod||'').split('-');
+        return [year?`${year} 年${month?` ${Number(month)} 月`:''}`:'',item.examSet?`第 ${item.examSet} 套`:'',item.examPassage?`第 ${item.examPassage} 篇`:''].filter(Boolean).map(escapeHtml).join(' · ');
+      }
+      function compare(a,b) {
+        const recent=(b.addedAt||'').localeCompare(a.addedAt||'') || a.title.localeCompare(b.title,'zh-CN');
+        const completed=(b.completedAt||b.completedDate||'').localeCompare(a.completedAt||a.completedDate||'');
+        if(status==='deleted')return (b.deletedAt||'').localeCompare(a.deletedAt||'') || recent;
+        if(select.value==='added')return recent;
+        if(select.value==='completed')return completed || Number(b.complete)-Number(a.complete) || recent;
+        if(select.value==='exam')return (b.examPeriod||'').localeCompare(a.examPeriod||'') ||
+          (a.examSet??1000)-(b.examSet??1000) || (a.examPassage??1000)-(b.examPassage??1000) || recent;
+        if(a.complete!==b.complete)return Number(a.complete)-Number(b.complete);
+        if(a.complete)return completed || recent;
+        return Number(b.current)-Number(a.current) || Number(b.answered>0)-Number(a.answered>0) || recent;
+      }
+      function setError(message='') {
+        errorBox.hidden=!message;
+        errorBox.textContent=message;
+      }
+      function message(text='') {$('history-message').hidden=!text;$('history-message').textContent=text;}
+      function closeEditor(){editing=null;confirming=null;}
+      function dateLabel(value){const date=new Date(value);return Number.isNaN(date.getTime())?'':date.toLocaleDateString('zh-CN',{timeZone:'Asia/Shanghai',year:'numeric',month:'2-digit',day:'2-digit'}).replaceAll('/','-');}
+      function accept(data){
+        const normalize=item=>({...item,isRead:item.complete===true||item.isRead===true});
+        rows=data.articles.map(normalize);deleted=(data.deletedArticles||[]).map(normalize);categories=data.categories||[];
+      }
+      function render() {
+        const base=status==='deleted'?deleted:(rows||[]).filter(item=>status==='all'||(status==='read')===item.isRead);
+        const counts={all:base.length};
+        for(const item of base)counts[item.examType]=(counts[item.examType]||0)+1;
+        filterButtons.forEach(button=>{
+          button.disabled=busy;
+          button.setAttribute('aria-pressed',String(filter===button.dataset.exam));
+          button.querySelector('span').textContent=rows?counts[button.dataset.exam]||0:'';
+        });
+        statusBar.querySelectorAll('button').forEach(button=>{button.disabled=busy;button.setAttribute('aria-pressed',String(status===button.dataset.readingStatus));});
+        categorySelect.innerHTML='<option value="all">全部分类</option><option value="uncategorized">未分类</option>'+categories.map(c=>`<option value="${escapeHtml(c.id)}">${escapeHtml(c.name)}</option>`).join('');
+        if(rows&&![...categorySelect.options].some(option=>option.value===category))category='all';
+        categorySelect.value=category;
+        for(const control of [select,categorySelect,$('history-new-category'),...categoryForm.querySelectorAll('input,button')])control.disabled=busy;
+        if(!rows)return;
+        const visible=base.filter(item=>(filter==='all'||filter===item.examType)&&(category==='all'||(category==='uncategorized'?!(item.categoryIds||[]).length:(item.categoryIds||[]).includes(category)))).sort(compare);
+        $('history-count').textContent=`${visible.length} 篇`;
+        list.innerHTML=visible.map(item=>{
+          const state=item.complete?'done':item.answered>0?'progress':'pending';
+          const disabled=busy?'disabled':'';
+          const tags=(item.categoryIds||[]).map(id=>categories.find(c=>c.id===id)).filter(Boolean).map(c=>`<span class="history-category-tag">${escapeHtml(c.name)}</span>`).join('');
+          const readLabel=item.complete?'已完成，自动标为已读':item.isRead?'标为未读':'标为已读';
+          const controls=item.deletedAt?`<span class="history-deleted-date">删除于 ${escapeHtml(dateLabel(item.deletedAt))}</span><button type="button" class="history-text-button" data-history-action="restore" ${disabled}>恢复文章</button>`:`<button type="button" class="history-read-tag" data-read="${item.isRead}" data-history-action="read" aria-label="${readLabel}：${escapeHtml(item.title)}" title="${readLabel}" ${item.complete?'disabled':disabled}>${item.isRead?'✓ 已读':'○ 未读'}</button><span class="history-row-spacer"></span><button type="button" class="history-more" data-history-action="manage" aria-expanded="${editing===item.id}" aria-label="管理文章：${escapeHtml(item.title)}" ${disabled}>···</button>`;
+          let editor='';
+          if(editing===item.id){
+            const choices=categories.map(c=>`<label><input type="checkbox" data-category-id="${escapeHtml(c.id)}" ${(item.categoryIds||[]).includes(c.id)?'checked':''} ${disabled}><span>${escapeHtml(c.name)}</span></label>`).join('');
+            editor=`<div class="history-editor"><fieldset><legend>文章分类 · 可多选</legend><div class="history-category-choices">${choices||'<span class="history-empty">先点上方“新建分类”</span>'}</div></fieldset><div class="history-editor-actions"><button type="button" class="btn" data-history-action="save-categories" ${disabled}>保存分类</button><button type="button" class="history-text-button" data-history-action="close" ${disabled}>收起</button><button type="button" class="history-delete" data-history-action="delete" ${disabled}>删除文章</button></div>${confirming===item.id?'<div class="history-delete-confirm"><p>移到“已删除”？作答、笔记和笔迹会保留，可随时恢复。</p><button type="button" class="history-delete" data-history-action="confirm-delete">确认删除</button><button type="button" class="history-text-button" data-history-action="cancel-delete">取消</button></div>':''}</div>`;
+          }
+          return `<article class="history-card" data-article-id="${escapeHtml(item.id)}"><button type="button" class="history-item" data-history-id="${escapeHtml(item.id)}" data-state="${state}" ${item.current||item.deletedAt||busy?'disabled':''} ${item.current?'aria-current="true"':''}><span class="history-item-head"><span>${escapeHtml(item.title)}${item.authorLabel?` · ${escapeHtml(item.authorLabel)}`:''}</span><span class="history-badge">${escapeHtml(names[item.examType]||'其他')}</span></span><small>${[item.current?'正在阅读':'',historyExamLabel(item)].filter(Boolean).join(' · ')}</small><small>${progressLabel(item)}${item.addedAt?` · 加入于 ${escapeHtml(dateLabel(item.addedAt))}`:''}${item.savedOffline?'':' · 正文待缓存'}</small></button>${tags?`<div class="history-category-tags">${tags}</div>`:''}<div class="history-row-actions">${controls}</div>${editor}</article>`;
+        }).join('')||`<p class="history-empty">${status==='deleted'?'暂无已删除文章':'没有符合筛选条件的文章'}</p>`;
+      }
+      filterBar.addEventListener('click',event=>{
+        const button=event.target.closest('[data-exam]');
+        if(!button || busy)return;
+        filter=button.dataset.exam;closeEditor();
+        storePreferences();render();
+      });
+      statusBar.addEventListener('click',event=>{const button=event.target.closest('[data-reading-status]');if(!button||busy)return;status=button.dataset.readingStatus;closeEditor();message();storePreferences();render();});
+      categorySelect.addEventListener('change',()=>{category=categorySelect.value;closeEditor();storePreferences();render();});
+      select.addEventListener('change',()=>{storePreferences();render();});
+      $('history-new-category').addEventListener('click',()=>{categoryForm.hidden=false;$('history-category-name').focus();});
+      $('history-category-cancel').addEventListener('click',()=>{categoryForm.hidden=true;categoryForm.reset();});
+      async function mutate(action,payload){
+        ++request;busy=true;setError();message();render();
+        try{
+          const response=await fetch(`/api/history/${action}`,{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify(payload)});
+          const data=await response.json();if(!response.ok)throw Error(data.error||'保存失败');
+          accept(data);closeEditor();return data;
+        }finally{busy=false;render();}
+      }
+      categoryForm.addEventListener('submit',async event=>{
+        event.preventDefault();if(busy)return;
+        try{const data=await mutate('categories',{name:$('history-category-name').value});categoryForm.hidden=true;categoryForm.reset();message(`已创建分类“${data.category.name}”，可从文章右下角的 ··· 分配。`);}
+        catch(error){setError(error.message);}
+      });
+      history.addEventListener('toggle',async()=>{
+        if(!history.open||busy)return;
+        const active=++request;
+        setError();list.setAttribute('aria-busy','true');
+        try {
+          const response=await fetch('/api/history'),data=await response.json();
+          if(!response.ok)throw Error(data.error||'无法读取历史文章');
+          if(active!==request)return;
+          accept(data);render();
+        } catch(error) {if(active===request){if(!rows)list.textContent='';setError(error.message);}}
+        finally {if(active===request)list.setAttribute('aria-busy','false');}
+      });
+      list.addEventListener('click',async event=>{
+        const button=event.target.closest('button');if(!button||busy||button.disabled)return;
+        const card=button.closest('[data-article-id]'),id=card?.dataset.articleId;
+        const item=[...(rows||[]),...deleted].find(row=>row.id===id);if(!item)return;
+        const action=button.dataset.historyAction;
+        if(action){
+          if(action==='manage'){editing=editing===id?null:id;confirming=null;render();return;}
+          if(action==='close'){closeEditor();render();return;}
+          if(action==='delete'){confirming=id;render();return;}
+          if(action==='cancel-delete'){confirming=null;render();return;}
+          const selected=[...card.querySelectorAll('[data-category-id]:checked')].map(input=>input.dataset.categoryId);
+          try{
+            if(action==='confirm-delete')await window.readingListening?.prepareSwitch();
+            const data=await mutate(action==='read'||action==='save-categories'?'update':action==='confirm-delete'?'delete':action,
+              {sessionId:id,...(action==='read'?{isRead:!item.isRead}:action==='save-categories'?{categoryIds:selected}:{currentSessionId:session.id})});
+            if(data.switched){location.reload();return;}
+            message(action==='confirm-delete'?'已移到“已删除”，可以随时恢复。':action==='restore'?'文章已恢复。':'已保存。');
+          }catch(error){setError(error.message);}
+          return;
+        }
+        if(!button.dataset.historyId)return;
+        busy=true;setError();render();
+        try {
+          await window.readingListening?.prepareSwitch();
+          const response=await fetch('/api/history/open',{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify({sessionId:button.dataset.historyId,currentSessionId:session.id})});
+          const data=await response.json();if(!response.ok)throw Error(data.error||'打开失败');
+          if (location.hash.startsWith('#knowledge/')) window.history.replaceState(null, '', '#reading');
+          location.reload();
+        } catch(error) {
+          busy=false;
+          render();setError(error.message);
+        }
+      });
+      document.addEventListener('click',event=>{if(history.open&&!event.composedPath().includes(history))history.open=false;});
+      history.addEventListener('keydown',event=>{
+        if(event.key==='Escape' && history.open){history.open=false;history.querySelector('summary').focus();}
+      });
+      render();
+    }
+    function wireThemeAndMobileJump(){
+      const key='reading-studio.theme.v1';
+      const questionsKey='reading-studio.questions-hidden.v1';
+      const themeNames={light:'浅色',cloud:'云白',paper:'米白',cream:'奶油',linen:'素麻',oat:'燕麦',sepia:'护眼',sand:'陶沙',apricot:'杏仁',peach:'白桃',rose:'浅樱',lavender:'丁香',mint:'竹青',sage:'鼠尾草',matcha:'抹茶',mist:'晨雾',glacier:'冰川',sky:'晴蓝',silver:'素银',dark:'深色',forest:'苔绿',dusk:'暮蓝',nord:'北欧',espresso:'咖棕',crimson:'酒红',plum:'夜樱',eink:'水墨',obsidian:'墨黑'};
+      const root=document.documentElement;
+      const themeMenu=$('theme-switcher');
+      const activeSwatch=$('theme-active-swatch'),activeName=$('theme-active-name');
+      const buttons=[...document.querySelectorAll('#theme-switcher [data-theme-choice]')];
+      const media=window.matchMedia?.('(prefers-color-scheme:dark)');
+      const activeTheme=()=>root.dataset.theme||(media?.matches?'dark':'light');
+      const sync=()=>{
+        const currentTheme=activeTheme();
+        buttons.forEach(btn=>btn.setAttribute('aria-pressed',String(btn.dataset.themeChoice===currentTheme)));
+        if(activeName)activeName.textContent=themeNames[currentTheme]||'浅色';
+        if(activeSwatch)activeSwatch.className=`theme-swatch swatch-${currentTheme}`;
+        window.ReadingVisuals?.syncTheme?.();
+      };
+      buttons.forEach(btn=>btn.addEventListener('click',()=>{
+        const next=btn.dataset.themeChoice;
+        root.dataset.theme=next;
+        try{localStorage.setItem(key,next);}catch{}
+        if(themeMenu)themeMenu.open=false;
+        sync();
+      }));
+      document.addEventListener('click',event=>{if(themeMenu?.open && !themeMenu.contains(event.target))themeMenu.open=false;});
+      themeMenu?.addEventListener('keydown',event=>{if(event.key==='Escape' && themeMenu.open){themeMenu.open=false;themeMenu.querySelector('summary')?.focus();}});
+      media?.addEventListener?.('change',sync);
+      sync();
+
+      const typoKey='reading-studio.typography.v1';
+      const typoMenu=$('typography-switcher');
+      const typoFonts={
+        serif:'"New York","Iowan Old Style","Palatino",Georgia,"Charter",serif',
+        classic:'"Charter",Georgia,"Times New Roman",serif',
+        literary:'"Baskerville","Palatino","Hoefler Text",Georgia,serif',
+        georgia:'Georgia,"Times New Roman",serif',
+        sans:'-apple-system,BlinkMacSystemFont,"SF Pro Text","Inter","Helvetica Neue","PingFang SC",sans-serif',
+        humanist:'"Optima","Gill Sans","Segoe UI",-apple-system,sans-serif',
+        soft:'"Avenir Next","Avenir","PingFang SC",-apple-system,sans-serif',
+        slab:'"Rockwell","American Typewriter",Georgia,serif',
+        mono:'"SF Mono","JetBrains Mono","Menlo",ui-monospace,monospace'
+      };
+      const typoLines={tight:'1.72',comfy:'2.02',roomy:'2.36'};
+      const typoParas={compact:'22px',normal:'28px',wide:'36px'};
+      const typoWidths={narrow:'720px',medium:'860px',wide:'1040px'};
+      const typoPresets={
+        editorial:{font:'serif',size:19,line:'comfy',para:'normal',width:'medium',align:'left',indent:false,tracking:'normal'},
+        book:{font:'classic',size:19,line:'comfy',para:'compact',width:'narrow',align:'justify',indent:true,tracking:'normal'},
+        notes:{font:'serif',size:19,line:'roomy',para:'wide',width:'medium',align:'left',indent:false,tracking:'loose'},
+        clean:{font:'sans',size:18,line:'comfy',para:'normal',width:'medium',align:'left',indent:false,tracking:'normal'},
+        focus:{font:'literary',size:18,line:'comfy',para:'compact',width:'narrow',align:'left',indent:false,tracking:'normal'},
+        kindle:{font:'classic',size:18,line:'comfy',para:'compact',width:'narrow',align:'justify',indent:true,tracking:'normal'},
+        nyt:{font:'georgia',size:18,line:'tight',para:'compact',width:'narrow',align:'left',indent:false,tracking:'normal'},
+        economist:{font:'literary',size:18,line:'comfy',para:'compact',width:'narrow',align:'justify',indent:false,tracking:'normal'},
+        magazine:{font:'serif',size:20,line:'comfy',para:'wide',width:'medium',align:'left',indent:false,tracking:'normal'},
+        paper:{font:'georgia',size:17,line:'tight',para:'compact',width:'wide',align:'justify',indent:false,tracking:'normal'},
+        skim:{font:'sans',size:17,line:'tight',para:'compact',width:'wide',align:'left',indent:false,tracking:'normal'},
+        ipad:{font:'soft',size:21,line:'comfy',para:'normal',width:'medium',align:'left',indent:false,tracking:'loose'},
+        handwrite:{font:'humanist',size:20,line:'roomy',para:'wide',width:'wide',align:'left',indent:false,tracking:'loose'},
+        grammar:{font:'mono',size:17,line:'roomy',para:'normal',width:'wide',align:'left',indent:false,tracking:'normal'},
+        typewriter:{font:'slab',size:18,line:'comfy',para:'normal',width:'narrow',align:'left',indent:true,tracking:'loose'}
+      };
+      const defaultTypo={...typoPresets.editorial};
+      const matchPreset=(state)=>Object.keys(typoPresets).find(name=>Object.entries(typoPresets[name]).every(([k,v])=>state[k]===v))||'';
+      const loadTypo=()=>{
+        try{
+          const raw=JSON.parse(localStorage.getItem(typoKey)||'null');
+          if(!raw || typeof raw!=='object')return {...defaultTypo};
+          return {
+            font:typoFonts[raw.font]?raw.font:defaultTypo.font,
+            size:Number.isFinite(raw.size)?Math.min(24,Math.max(15,Math.round(raw.size))):defaultTypo.size,
+            line:typoLines[raw.line]?raw.line:defaultTypo.line,
+            para:typoParas[raw.para]?raw.para:defaultTypo.para,
+            width:typoWidths[raw.width]?raw.width:defaultTypo.width,
+            align:raw.align==='justify'?'justify':'left',
+            indent:raw.indent===true,
+            tracking:raw.tracking==='loose'?'loose':'normal'
+          };
+        }catch{return {...defaultTypo};}
+      };
+      let typoState=loadTypo();
+      const applyTypo=(persist=true)=>{
+        root.style.setProperty('--reader-font',typoFonts[typoState.font]);
+        root.style.setProperty('--reader-size',typoState.size+'px');
+        root.style.setProperty('--reader-line-height',typoLines[typoState.line]);
+        root.style.setProperty('--reader-para-gap',typoParas[typoState.para]);
+        root.style.setProperty('--reader-max-width',typoWidths[typoState.width]);
+        root.style.setProperty('--reader-align',typoState.align);
+        root.style.setProperty('--reader-indent',typoState.indent?'1.6em':'0em');
+        root.style.setProperty('--reader-letter-spacing',typoState.tracking==='loose'?'0.02em':'0.006em');
+        root.style.setProperty('--reader-word-spacing',typoState.tracking==='loose'?'0.06em':'0.025em');
+        if(persist){try{localStorage.setItem(typoKey,JSON.stringify(typoState));}catch{}}
+        const activePreset=matchPreset(typoState);
+        document.querySelectorAll('#typography-switcher [data-typo-preset]').forEach(btn=>btn.setAttribute('aria-pressed',String(btn.dataset.typoPreset===activePreset)));
+        document.querySelectorAll('#typography-switcher [data-typo-font]').forEach(btn=>btn.setAttribute('aria-pressed',String(btn.dataset.typoFont===typoState.font)));
+        document.querySelectorAll('#typography-switcher [data-typo-line]').forEach(btn=>btn.setAttribute('aria-pressed',String(btn.dataset.typoLine===typoState.line)));
+        document.querySelectorAll('#typography-switcher [data-typo-para]').forEach(btn=>btn.setAttribute('aria-pressed',String(btn.dataset.typoPara===typoState.para)));
+        document.querySelectorAll('#typography-switcher [data-typo-width]').forEach(btn=>btn.setAttribute('aria-pressed',String(btn.dataset.typoWidth===typoState.width)));
+        document.querySelectorAll('#typography-switcher [data-typo-align]').forEach(btn=>btn.setAttribute('aria-pressed',String(btn.dataset.typoAlign===typoState.align)));
+        document.querySelectorAll('#typography-switcher [data-typo-indent]').forEach(btn=>btn.setAttribute('aria-pressed',String((btn.dataset.typoIndent==='on')===typoState.indent)));
+        document.querySelectorAll('#typography-switcher [data-typo-tracking]').forEach(btn=>btn.setAttribute('aria-pressed',String(btn.dataset.typoTracking===typoState.tracking)));
+        const sizeLabel=$('typo-size-value');
+        if(sizeLabel)sizeLabel.textContent=typoState.size+'px';
+        const decBtn=$('typo-size-dec'),incBtn=$('typo-size-inc');
+        if(decBtn)decBtn.disabled=typoState.size<=15;
+        if(incBtn)incBtn.disabled=typoState.size>=24;
+        window.ReadingAnalysis?.refresh?.();
+        requestAnimationFrame(()=>{
+          window.readingListening?.renderMarkLines?.();
+          window.readingListening?.renderInk?.();
+        });
+      };
+      document.querySelectorAll('#typography-switcher [data-typo-preset]').forEach(btn=>btn.addEventListener('click',()=>{
+        const preset=typoPresets[btn.dataset.typoPreset];
+        if(preset){typoState={...preset};applyTypo();}
+      }));
+      document.querySelectorAll('#typography-switcher [data-typo-font]').forEach(btn=>btn.addEventListener('click',()=>{typoState.font=btn.dataset.typoFont;applyTypo();}));
+      document.querySelectorAll('#typography-switcher [data-typo-line]').forEach(btn=>btn.addEventListener('click',()=>{typoState.line=btn.dataset.typoLine;applyTypo();}));
+      document.querySelectorAll('#typography-switcher [data-typo-para]').forEach(btn=>btn.addEventListener('click',()=>{typoState.para=btn.dataset.typoPara;applyTypo();}));
+      document.querySelectorAll('#typography-switcher [data-typo-width]').forEach(btn=>btn.addEventListener('click',()=>{typoState.width=btn.dataset.typoWidth;applyTypo();}));
+      document.querySelectorAll('#typography-switcher [data-typo-align]').forEach(btn=>btn.addEventListener('click',()=>{typoState.align=btn.dataset.typoAlign;applyTypo();}));
+      document.querySelectorAll('#typography-switcher [data-typo-indent]').forEach(btn=>btn.addEventListener('click',()=>{typoState.indent=btn.dataset.typoIndent==='on';applyTypo();}));
+      document.querySelectorAll('#typography-switcher [data-typo-tracking]').forEach(btn=>btn.addEventListener('click',()=>{typoState.tracking=btn.dataset.typoTracking;applyTypo();}));
+      $('typo-size-dec')?.addEventListener('click',()=>{if(typoState.size>15){typoState.size-=1;applyTypo();}});
+      $('typo-size-inc')?.addEventListener('click',()=>{if(typoState.size<24){typoState.size+=1;applyTypo();}});
+      $('typo-reset')?.addEventListener('click',()=>{typoState={...defaultTypo};applyTypo();});
+      document.addEventListener('click',event=>{if(typoMenu?.open && !typoMenu.contains(event.target))typoMenu.open=false;});
+      typoMenu?.addEventListener('keydown',event=>{if(event.key==='Escape' && typoMenu.open){typoMenu.open=false;typoMenu.querySelector('summary')?.focus();}});
+      applyTypo(false);
+
+      const setQuestionsHidden=(hidden,persist=true)=>{
+        if(session && !session.questions.length){hidden=true;persist=false;}
+        document.body.classList.toggle('questions-hidden',!!hidden);
+        if(persist){try{localStorage.setItem(questionsKey,hidden?'1':'0');}catch{}}
+        const toggleBtn=document.querySelector('#listening-toolbar [data-toggle="questions"]');
+        if(toggleBtn){
+          toggleBtn.setAttribute('aria-pressed',String(!hidden));
+          const span=toggleBtn.querySelector('span');
+          if(span)span.textContent=hidden?'显示题目':'隐藏题目';
+          toggleBtn.title=hidden?'展开右侧题目':'隐藏右侧题目，专注阅读';
+        }
+        window.ReadingAnalysis?.refresh?.();
+        requestAnimationFrame(()=>{
+          window.readingListening?.renderMarkLines?.();
+          window.readingListening?.renderInk?.();
+        });
+      };
+      window.ReadingQuestions={
+        isHidden:()=>document.body.classList.contains('questions-hidden'),
+        setHidden:setQuestionsHidden,
+        toggle:()=>setQuestionsHidden(!document.body.classList.contains('questions-hidden')),
+        sync:()=>setQuestionsHidden(document.body.classList.contains('questions-hidden'),false)
+      };
+      let savedHidden=false;
+      try{savedHidden=localStorage.getItem(questionsKey)==='1';}catch{}
+      setQuestionsHidden(savedHidden,false);
+      $('questions-close')?.addEventListener('click',()=>setQuestionsHidden(true));
+
+      const immersiveKey='reading-studio.immersive.v1';
+      const setImmersive=(on,persist=true)=>{
+        document.body.classList.toggle('immersive-mode',!!on);
+        if(persist){try{localStorage.setItem(immersiveKey,on?'1':'0');}catch{}}
+        const btn=document.querySelector('#listening-toolbar [data-toggle="immersive"]');
+        if(btn){
+          btn.setAttribute('aria-pressed',String(!!on));
+          const span=btn.querySelector('span');
+          if(span)span.textContent=on?'退出沉浸':'沉浸';
+          btn.title=on?'退出沉浸模式，显示顶部导航与标题':'沉浸阅读：隐藏顶部导航与标题，最大化正文与解析空间';
+        }
+        window.readingListening?.syncToolbarHeight?.();
+        window.ReadingAnalysis?.refresh?.();
+        requestAnimationFrame(()=>{
+          window.readingListening?.syncToolbarHeight?.();
+          window.readingListening?.renderMarkLines?.();
+          window.readingListening?.renderInk?.();
+        });
+      };
+      window.ReadingImmersive={
+        isActive:()=>document.body.classList.contains('immersive-mode'),
+        set:setImmersive,
+        toggle:()=>setImmersive(!document.body.classList.contains('immersive-mode')),
+        sync:()=>setImmersive(document.body.classList.contains('immersive-mode'),false)
+      };
+      let savedImmersive=false;
+      try{savedImmersive=localStorage.getItem(immersiveKey)==='1';}catch{}
+      setImmersive(savedImmersive,false);
+
+      const jump=$('mobile-jump'),side=$('questions-section'),passage=$('passage');
+      if(jump && side && passage){
+        const updateJump=()=>{
+          if(window.innerWidth>850)return;
+          const rect=side.getBoundingClientRect();
+          const inQuestions=rect.top<window.innerHeight*0.55;
+          jump.textContent=inQuestions?'看原文 ↑':'去作答 ↓';
+          jump.dataset.target=inQuestions?'passage':'questions';
+        };
+        jump.addEventListener('click',()=>{
+          const target=jump.dataset.target==='passage'?document.querySelector('.reader'):side;
+          target?.scrollIntoView({behavior:'smooth',block:'start'});
+        });
+        window.addEventListener('scroll',updateJump,{passive:true});
+        window.addEventListener('resize',updateJump,{passive:true});
+        updateJump();
+      }
+    }
+    async function start(){wireThemeAndMobileJump();try{const response=await fetch('/api/session');const data=await response.json();if(!response.ok)throw Error(data.error||'无法读取会话');session=data;session.answers||={};session.questions||=[];const noQuestions=!session.questions.length;document.body.classList.toggle('questions-unavailable',noQuestions);if(noQuestions)window.ReadingQuestions.setHidden(true,false);current=Math.max(0,session.questions.findIndex((_,index)=>!session.answers[String(index)]));renderPassage();renderQuestion();wireHistory();if(session.paragraphs?.length)window.readingListening=ReadingListening.mount(session);ReadingLookup.mount($('passage'),session.id);wireAnalysis();window.readingSessionForFeedback=session;window.dispatchEvent(new CustomEvent('reading-session-ready',{detail:session}));}catch(error){$('meta').textContent=error.message;}}
+    start();
+  </script>
+  <script src="/backtranslation_compare.js?v=20261205-inline-editor-2"></script>
+  <script src="/knowledge_courses.js"></script>
+  <script src="/knowledge_visuals.js"></script>
+  <script src="/backtranslation.js?v=20261216-article"></script>
+  <script src="/article_practice.js?v=20261216-phonetics-1"></script>
+  <script src="/video_resources.js"></script>
+</body>
+</html>

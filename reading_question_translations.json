@@ -1,0 +1,772 @@
+{
+  "cet4-real-202312-set2-rivalry": {
+    "How can competitive rivalry benefit entrepreneurs according to the passage?": {
+      "promptZh": "根据文章，与对手竞争能给创业者带来什么好处？",
+      "options": [
+        "A. By enabling them to outcompete other entrepreneurs.",
+        "B. By enabling them to make their venture a success.",
+        "C. By helping them to reach long-term goals.",
+        "D. By helping them to stay goal-oriented."
+      ],
+      "optionsZh": [
+        "让他们在竞争中胜过其他创业者。",
+        "让他们的创业项目取得成功。",
+        "帮助他们实现长期目标。",
+        "帮助他们始终把注意力放在目标上。"
+      ]
+    },
+    "What is one of the traps entrepreneurs may often fall into when competing with rivals?": {
+      "promptZh": "创业者与对手竞争时，常容易落入哪一种陷阱？",
+      "options": [
+        "A. They may adopt strategies that are bound to ruin their venture.",
+        "B. They may resort to unethical means to outperform their rivals.",
+        "C. They may be too eager to succeed while ignoring the huge labor cost.",
+        "D. They may be intently focused on winning at the current market level."
+      ],
+      "optionsZh": [
+        "他们可能采取注定会毁掉自己创业项目的策略。",
+        "他们可能用不道德的手段胜过对手。",
+        "他们可能急于成功，而忽视了高昂的用工成本。",
+        "他们可能一心只想在当前所处的市场层级中取胜。"
+      ]
+    },
+    "What are entrepreneurs advised to do to avoid traps that often accompany rivalry?": {
+      "promptZh": "为了避开竞争中常见的陷阱，文章建议创业者怎么做？",
+      "options": [
+        "A. Deliberate on what really matters.",
+        "B. Prioritize reaping immediate benefits.",
+        "C. Estimate the long-term consequences.",
+        "D. Reflect on what successes are achievable."
+      ],
+      "optionsZh": [
+        "仔细想想真正重要的是什么。",
+        "优先获取眼前的收益。",
+        "估计长期后果。",
+        "考虑哪些成果是能够实现的。"
+      ]
+    },
+    "How can entrepreneurs avoid making impulsive and insensible decisions?": {
+      "promptZh": "创业者怎样才能避免做出冲动、不理智的决定？",
+      "options": [
+        "A. By engaging themselves in critical reasoning.",
+        "B. By developing a habit of keeping their integrity.",
+        "C. By criticizing themselves for previous poor performances.",
+        "D. By refraining from being too excited about their successes."
+      ],
+      "optionsZh": [
+        "通过进行批判性推理。",
+        "通过养成坚持诚实正直的习惯。",
+        "通过批评自己过去糟糕的表现。",
+        "通过避免为自己的成功过度兴奋。"
+      ]
+    },
+    "How can entrepreneurs overcome the risk-inducing effects of rivalry?": {
+      "promptZh": "创业者怎样才能避免因竞争而更容易冒险？",
+      "options": [
+        "A. By paying close attention to their current performance.",
+        "B. By taking steps that stand to endanger their rivals' success.",
+        "C. By monitoring how their decision-making impacts their mentality.",
+        "D. By keeping their emotions in check to avoid making poor decisions."
+      ],
+      "optionsZh": [
+        "密切关注自己当前的表现。",
+        "采取可能危及对手成功的措施。",
+        "留意自己的决策如何影响心态。",
+        "控制自己的情绪，以免做出糟糕的决定。"
+      ]
+    }
+  },
+  "cet4-real-202406-science-funding-html": {
+    "What does the passage mainly discuss regarding scientific research?": {
+      "promptZh": "关于科学研究，文章主要讨论了什么？",
+      "options": [
+        "A. Its foundation.",
+        "B. Its rewards.",
+        "C. Its prospect.",
+        "D. Its funding."
+      ],
+      "optionsZh": [
+        "科学研究的基础。",
+        "科学研究带来的回报。",
+        "科学研究的发展前景。",
+        "科学研究的经费。"
+      ]
+    },
+    "What do we learn from the passage about researchers like birdwatchers and rock collectors?": {
+      "promptZh": "从文章中，我们可以了解到观鸟者和岩石收藏者这类研究者的什么情况？",
+      "options": [
+        "A. They have little access to government funding.",
+        "B. They can do research with limited resources.",
+        "C. They can do amateur work in their own fields.",
+        "D. They have no means for large-scale research."
+      ],
+      "optionsZh": [
+        "他们很难获得政府资助。",
+        "他们能用有限的资源开展研究。",
+        "他们可以在各自领域做业余研究。",
+        "他们缺乏开展大规模研究的条件。"
+      ]
+    },
+    "What would scientific studies look like in a perfect world according to the author?": {
+      "promptZh": "在作者看来，理想情况下的科学研究会是什么样的？",
+      "options": [
+        "A. They would be totally unbiased.",
+        "B. They would be independently funded.",
+        "C. They would be responsibly conducted.",
+        "D. They would be strictly supervised."
+      ],
+      "optionsZh": [
+        "这些研究将完全不带偏见。",
+        "这些研究的经费将来自独立渠道。",
+        "这些研究会以负责任的方式开展。",
+        "这些研究会受到严格监督。"
+      ]
+    },
+    "What does the author say about companies and special interest groups?": {
+      "promptZh": "作者是怎么谈论企业和特殊利益团体的？",
+      "options": [
+        "A. They try hard to pull down the safeguards for research.",
+        "B. They make extra efforts to research their own products.",
+        "C. They provide valuable resources for scientific research.",
+        "D. They reap the most benefits from scientific research."
+      ],
+      "optionsZh": [
+        "他们努力撤掉研究的保障措施。",
+        "他们格外努力地研究自己的产品。",
+        "他们为科学研究提供宝贵的资源。",
+        "他们从科学研究中获益最多。"
+      ]
+    },
+    "What does the author think of research funded by industry or special interest groups?": {
+      "promptZh": "作者如何看待由业界或特殊利益团体资助的研究？",
+      "options": [
+        "A. Its recommendations should be examined for feasibility.",
+        "B. Its misleading results should be corrected in time.",
+        "C. Its validity should be checked with additional care.",
+        "D. Its hidden biases should be identified independently."
+      ],
+      "optionsZh": [
+        "应审查其建议是否可行。",
+        "应及时纠正其误导性的研究结果。",
+        "应格外仔细地核查其有效性。",
+        "应由独立方面找出其中隐藏的偏见。"
+      ]
+    }
+  },
+  "cet4-real-202406-willpower-html": {
+    "What does the author say we need to do to strengthen our willpower?": {
+      "promptZh": "作者说，要增强意志力，我们需要做什么？",
+      "options": [
+        "A. Keep it under control.",
+        "B. Apply it continuously.",
+        "C. Learn from entrepreneurs.",
+        "D. Aim at success determinedly."
+      ],
+      "optionsZh": [
+        "控制好意志力。",
+        "持续运用意志力。",
+        "向创业者学习。",
+        "坚定地以成功为目标。"
+      ]
+    },
+    "How are almost half of our daily actions performed according to the passage?": {
+      "promptZh": "根据文章，我们每天约有一半的行为是以什么方式做出来的？",
+      "options": [
+        "A. Out of habit.",
+        "B. With determination.",
+        "C. Like muscle building.",
+        "D. By self-discipline."
+      ],
+      "optionsZh": [
+        "出于习惯。",
+        "凭借决心。",
+        "像锻炼肌肉一样。",
+        "依靠自律。"
+      ]
+    },
+    "What will help people stick to doing something constructive automatically?": {
+      "promptZh": "什么能帮助人们坚持下去，自然而然地做有益的事？",
+      "options": [
+        "A. Practising it on a day-to-day basis.",
+        "B. Associating it with improving health.",
+        "C. Possessing a reasonable amount of talent.",
+        "D. Foreseeing the desired outcome it will yield."
+      ],
+      "optionsZh": [
+        "每天练习做这件事。",
+        "把这件事与改善健康联系起来。",
+        "具备一定的天赋。",
+        "预想到这件事会带来的理想结果。"
+      ]
+    },
+    "How does the art of self-control help us succeed?": {
+      "promptZh": "掌握自我控制的技巧如何帮助我们取得成功？",
+      "options": [
+        "A. By allowing us to remain clear-headed permanently.",
+        "B. By enabling us to alter our behaviors constantly.",
+        "C. By enabling us to take positive actions.",
+        "D. By allowing us to avoid taking risks."
+      ],
+      "optionsZh": [
+        "让我们始终保持头脑清醒。",
+        "使我们能够不断改变自己的行为。",
+        "使我们能够采取积极行动。",
+        "让我们避免冒险。"
+      ]
+    },
+    "Why can it be difficult for us to maintain self-control?": {
+      "promptZh": "为什么我们有时很难一直保持自我控制？",
+      "options": [
+        "A. Most of us are not in the habit of exercising self-control.",
+        "B. We may not get immediate rewards from self-control.",
+        "C. Self-control tends to be associated with pains.",
+        "D. Self-control only brings about small benefits."
+      ],
+      "optionsZh": [
+        "我们大多数人没有自我控制的习惯。",
+        "我们可能无法立刻从自我控制中得到回报。",
+        "自我控制往往让人联想到痛苦。",
+        "自我控制只能带来一点好处。"
+      ]
+    }
+  },
+  "cet4-real-202406-set1-self-worth-html": {
+    "What can we conclude from Lao Zi's quotation?": {
+      "promptZh": "从老子的这句话中，我们可以得出什么结论？",
+      "options": [
+        "A. We should see through other people's attempt to make a prisoner of us.",
+        "B. We can never really please other people even if we try as hard as we can.",
+        "C. We can never be truly free if taking to heart others' opinion of us.",
+        "D. We should care about other people's view as much as they care about our own."
+      ],
+      "optionsZh": [
+        "我们应该看穿别人试图把我们变成囚徒的用意。",
+        "即使我们竭尽全力，也无法真正让别人满意。",
+        "如果把别人对我们的看法放在心上，我们就永远无法获得真正的自由。",
+        "别人有多在意我们的看法，我们就应该多在意他们的看法。"
+      ]
+    },
+    "What will happen if we base our self-worth on other people's approval?": {
+      "promptZh": "如果我们靠别人的认可来衡量自己的价值，会发生什么？",
+      "options": [
+        "A. Our desire to be loved will be fulfilled.",
+        "B. Our life will be unfruitful and exhausting.",
+        "C. Our identity as social beings will be affected.",
+        "D. Our sense of self will be sharpened and enhanced."
+      ],
+      "optionsZh": [
+        "我们渴望被爱的愿望会实现。",
+        "我们的生活会让人疲惫不堪，却没有什么收获。",
+        "我们作为社会成员的身份认同会受到影响。",
+        "我们的自我意识会变得更敏锐、更强烈。"
+      ]
+    },
+    "What may account for our need to be liked or approved of?": {
+      "promptZh": "是什么让我们希望得到别人的喜欢或认可？",
+      "options": [
+        "A. Our desperate longing for interactions with others.",
+        "B. Our understanding of the workings of the world.",
+        "C. Our knowledge about the pain of abandonment.",
+        "D. Our early childhood fear of being deserted."
+      ],
+      "optionsZh": [
+        "我们极度渴望与他人交往。",
+        "我们对世界如何运转的理解。",
+        "我们对被抛弃所带来的痛苦的认识。",
+        "我们幼年时对被抛弃的恐惧。"
+      ]
+    },
+    "What can we do when we become better able to provide ourselves with the desired approval?": {
+      "promptZh": "当我们更能给自己想要的认可时，就能做到什么？",
+      "options": [
+        "A. Enjoy a happier life.",
+        "B. Exercise self-restraint.",
+        "C. Receive more external validation.",
+        "D. Strengthen our power of imagination."
+      ],
+      "optionsZh": [
+        "过得更幸福。",
+        "做到自我克制。",
+        "获得更多来自外界的认可。",
+        "增强想象力。"
+      ]
+    },
+    "What does the author advise us to do in the last paragraph?": {
+      "promptZh": "作者在最后一段建议我们做什么？",
+      "options": [
+        "A. Embrace life for ourselves and for others.",
+        "B. Base our worth on others' opinions.",
+        "C. See our experiences as assets.",
+        "D. Love ourselves as we are."
+      ],
+      "optionsZh": [
+        "为了自己也为了他人，积极面对生活。",
+        "用别人的看法衡量自己的价值。",
+        "把自己的经历视为财富。",
+        "接纳并爱真实的自己。"
+      ]
+    }
+  },
+  "cet4-real-202412-set1-nature-html": {
+    "What does the author want to emphasise in the first paragraph?": {
+      "promptZh": "作者想在第一段强调什么？",
+      "options": [
+        "A. The year 2020 was a big turning point in human history.",
+        "B. Economic growth benefits people little in the long run.",
+        "C. It is unwise to weaken the human connection to nature.",
+        "D. It is harmful to mankind to use human-made materials."
+      ],
+      "optionsZh": [
+        "2020 年是人类历史上的一个重大转折点。",
+        "从长远来看，经济增长给人们带来的好处很少。",
+        "削弱人与自然的联系是不明智的。",
+        "使用人造材料对人类有害。"
+      ]
+    },
+    "What did researchers find about popular culture?": {
+      "promptZh": "研究人员对流行文化有什么发现？",
+      "options": [
+        "A. It is increasingly detached from the natural world.",
+        "B. It is filled with all kinds of video game characters.",
+        "C. It is especially appealing to the taste of teenagers.",
+        "D. It is still impacted by the hit songs of the 1950s."
+      ],
+      "optionsZh": [
+        "它与自然世界越来越脱节。",
+        "其中充斥着各种电子游戏角色。",
+        "它特别合青少年的口味。",
+        "它仍受到 20 世纪 50 年代热门歌曲的影响。"
+      ]
+    },
+    "What does the author propose people do?": {
+      "promptZh": "作者建议人们做什么？",
+      "options": [
+        "A. Take measures to ensure sustainable food development.",
+        "B. Reconnect with nature through the right to grow.",
+        "C. Stand by the parliament in fighting social diseases.",
+        "D. Cover public spaces with fruit trees and vegetable plants."
+      ],
+      "optionsZh": [
+        "采取措施确保食物生产可持续发展。",
+        "通过行使种植的权利重新与自然建立联系。",
+        "支持议会解决社会弊病。",
+        "在公共空间种满果树和蔬菜。"
+      ]
+    },
+    "What do we learn from the passage about vegetable planting?": {
+      "promptZh": "关于种菜，我们从文章中了解到什么？",
+      "options": [
+        "A. It all started in 1649 in Southern England.",
+        "B. It is protected by US government regulations.",
+        "C. It has long been used to increase food supply and improve urban landscape.",
+        "D. It has been popularised worldwide with the increasing influence of social media."
+      ],
+      "optionsZh": [
+        "种菜始于 1649 年的英格兰南部。",
+        "种菜受到美国政府法规的保护。",
+        "种菜长期被用来增加食物供应和改善城市景观。",
+        "随着社交媒体的影响力不断扩大，种菜在全世界普及开来。"
+      ]
+    },
+    "What can publicly accessible fruit and vegetable gardens do apart from their practical functions?": {
+      "promptZh": "向公众开放的果蔬园除了实用功能，还能起到什么作用？",
+      "options": [
+        "A. Raise people's environmental awareness.",
+        "B. Add to the great variety of plant species.",
+        "C. Act as the first defence against natural disasters.",
+        "D. Enhance people's community spirit."
+      ],
+      "optionsZh": [
+        "提高人们的环保意识。",
+        "进一步丰富植物种类。",
+        "成为抵御自然灾害的第一道防线。",
+        "增强社区成员的团结感。"
+      ]
+    }
+  },
+  "cet4-real-202406-set3-passage1-html": {
+    "What does the author think of the book Dress Codes: How the Laws of Fashion Made History?": {
+      "promptZh": "作者如何评价《着装规范：时尚法规如何塑造历史》这本书？",
+      "options": [
+        "A. It is read by people for entirely different reasons.",
+        "B. It is meant for those interested in fashion history.",
+        "C. It makes enjoyable as well as informative reading.",
+        "D. It converts fashion into something for deliberation."
+      ],
+      "optionsZh": [
+        "人们出于截然不同的理由读这本书。",
+        "这本书是为对时尚史感兴趣的人写的。",
+        "读起来既有趣，又能增长知识。",
+        "它把时尚变成了值得认真思考的话题。"
+      ]
+    },
+    "How can people best understand a particular fashion in an era, according to Ford?": {
+      "promptZh": "福特认为，要理解某个时代的一种时尚风潮，最好的方法是什么？",
+      "options": [
+        "A. By examining the restraints imposed on it.",
+        "B. By looking at what the nobility were wearing.",
+        "C. By glancing at its fabrics, colors and ornaments.",
+        "D. By doing a survey of the upper and middle classes."
+      ],
+      "optionsZh": [
+        "通过考察这一时尚受到的限制。",
+        "通过看贵族当时穿什么。",
+        "通过大致看看它的面料、颜色和饰物。",
+        "通过调查上层阶级和中产阶级。"
+      ]
+    },
+    "What was the aim of the first laws passed regarding fashion in the 1200s?": {
+      "promptZh": "13 世纪最早通过的那些有关衣着的法律，目的是什么？",
+      "options": [
+        "A. To facilitate the rise of the middle class.",
+        "B. To loosen restrictions on dress codes.",
+        "C. To help initiate some novel fashions.",
+        "D. To preserve the status of the nobles."
+      ],
+      "optionsZh": [
+        "推动中产阶级崛起。",
+        "放宽对穿着的限制。",
+        "帮助开创新的时尚潮流。",
+        "维护贵族的地位。"
+      ]
+    },
+    "What does the author think of Ford's writing?": {
+      "promptZh": "作者如何评价福特的写作？",
+      "options": [
+        "A. It uses comparison and contrast in describing fashions of different eras.",
+        "B. It makes heavy reading but is not lacking in humor or appeal.",
+        "C. It is filled with interesting episodes to spare readers intolerable boredom.",
+        "D. It is characteristic of academics in presenting arguments."
+      ],
+      "optionsZh": [
+        "他通过比较和对照描写不同时代的时尚。",
+        "他的作品比较难读，但不乏幽默感和吸引力。",
+        "他的作品里有许多有趣的小故事，让读者不至于觉得特别无聊。",
+        "他陈述论点的方式带有学者的典型风格。"
+      ]
+    },
+    "What does the author say is the greatest strength of Ford's book?": {
+      "promptZh": "作者认为福特这本书最大的优点是什么？",
+      "options": [
+        "A. Plentiful information.",
+        "B. Meaningful choices.",
+        "C. Evolved thinking.",
+        "D. Intellectual depth."
+      ],
+      "optionsZh": [
+        "丰富的信息。",
+        "有意义的选择。",
+        "日益成熟的思考。",
+        "思想深度。"
+      ]
+    }
+  },
+  "cet4-micro-breaks": {
+    "According to Paragraph 1, why does \"marathon studying\" often backfire?": {
+      "promptZh": "根据第一段，为什么长时间连续学习往往会适得其反？",
+      "options": [
+        "A. Students spend too much time walking around the library.",
+        "B. Heavy reading lists usually contain too many new words.",
+        "C. Long continuous study causes mental exhaustion and reduces results.",
+        "D. Feeling guilty stops students from reading fast enough."
+      ],
+      "optionsZh": [
+        "学生花太多时间在图书馆里走来走去。",
+        "太长的阅读清单里通常有太多生词。",
+        "长时间连续学习会让大脑疲惫，降低学习成效。",
+        "内疚感让学生读得不够快。"
+      ]
+    },
+    "What happens to students after studying non-stop for about forty minutes (Paragraph 2)?": {
+      "promptZh": "根据第二段，学生连续学习大约 40 分钟后会怎么样？",
+      "options": [
+        "A. Remember every detail easily without taking notes.",
+        "B. Find it difficult to stay focused on what they are reading.",
+        "C. Finish the whole reading list three times faster.",
+        "D. Feel excited about reading long sentences repeatedly."
+      ],
+      "optionsZh": [
+        "不用做笔记也能轻松记住每个细节。",
+        "发现很难把注意力集中在正在读的内容上。",
+        "会以原先三倍的速度读完整份清单。",
+        "会因为反复读长句而感到兴奋。"
+      ]
+    },
+    "Why does the author advise against checking social media during a micro-break?": {
+      "promptZh": "为什么作者不建议在短暂休息时刷社交媒体？",
+      "options": [
+        "A. It takes at least thirty-five minutes to open social media apps.",
+        "B. Short walks make students forget what they have just learned.",
+        "C. Fast videos overload the brain with noise and hurt the return to study.",
+        "D. Looking out of the window is less effective than watching short videos."
+      ],
+      "optionsZh": [
+        "打开社交媒体应用至少需要 35 分钟。",
+        "短暂散步会让学生忘掉刚学的东西。",
+        "节奏快的视频会让大脑接收太多杂乱刺激，妨碍恢复学习。",
+        "看窗外不如刷短视频有效。"
+      ]
+    },
+    "The word \"thorough\" in the last sentence is closest in meaning to ______.": {
+      "promptZh": "最后一句里的 thorough 和哪个选项的意思最接近？",
+      "options": [
+        "A. Finished quickly in a single night.",
+        "B. Careful, deep, and complete.",
+        "C. Easy to skip without taking notes.",
+        "D. Done mainly through watching videos."
+      ],
+      "optionsZh": [
+        "一晚上就能快速完成的。",
+        "仔细、深入且完整的。",
+        "很容易略过而无须记笔记的。",
+        "主要靠看视频完成的。"
+      ]
+    },
+    "What is the main message of the passage?": {
+      "promptZh": "这篇文章主要想传达什么？",
+      "options": [
+        "A. Studying for three hours straight is essential for passing CET-4.",
+        "B. A sustainable rhythm with short breaks works better than forcing long hours.",
+        "C. Raw willpower is the only factor that decides exam performance.",
+        "D. Students should avoid resting until they finish the entire reading list."
+      ],
+      "optionsZh": [
+        "连续学习三小时对通过四级至关重要。",
+        "学习中穿插短暂休息、保持可持续的节奏，比强迫自己长时间学习更有效。",
+        "能不能考好只取决于个人的意志力。",
+        "学生应该在读完整份清单之后才休息。"
+      ]
+    }
+  },
+  "cet4-real-202412-set1-engineering-html": {
+    "What does the passage say about the engineering profession in the United States?": {
+      "promptZh": "文章是怎么描述美国工程师这个行业的？",
+      "options": [
+        "A. It has seen a change in attitude towards women engineers since 1979.",
+        "B. It witnessed a significant increase in women engineers in the 1970s.",
+        "C. It has experienced the gradual weakening of male dominance.",
+        "D. It boasted the largest number of engineering majors in 2000."
+      ],
+      "optionsZh": [
+        "自 1979 年以来，美国工程界对女工程师的态度发生了变化。",
+        "20 世纪 70 年代，女工程师人数显著增加。",
+        "男性的主导地位逐渐减弱。",
+        "2000 年，这个领域拥有最多的工程专业学生。"
+      ]
+    },
+    "What does one survey taker say was her greatest challenge?": {
+      "promptZh": "一位受访者说，她遇到的最大挑战是什么？",
+      "options": [
+        "A. Not to feel superior to less qualified male engineers.",
+        "B. Not to take seriously all the messages she was getting.",
+        "C. Not to think highly of her qualifications when promoted or given a pay raise.",
+        "D. Not to lose self-confidence though constantly discouraged or unfairly treated."
+      ],
+      "optionsZh": [
+        "不觉得自己比资质较差的男工程师高一等。",
+        "不把收到的各种消息都当真。",
+        "在升职或加薪时不高估自己的资历。",
+        "即使经常受到打击或不公待遇，也不失去自信。"
+      ]
+    },
+    "How do women engineers frequently feel according to the two civil engineers?": {
+      "promptZh": "根据这两位土木工程师的说法，女工程师经常有什么感受？",
+      "options": [
+        "A. Disqualified on many levels.",
+        "B. Excluded from the group.",
+        "C. Overworked by their organizations.",
+        "D. Looked down upon by male colleagues."
+      ],
+      "optionsZh": [
+        "在许多方面不够格。",
+        "被排斥在团队之外。",
+        "被所在单位安排了过多的工作。",
+        "被男同事看不起。"
+      ]
+    },
+    "What probably makes young women engineers more accepted nowadays?": {
+      "promptZh": "如今，年轻的女工程师可能因为什么更容易获得接纳？",
+      "options": [
+        "A. Their success in gaining an equal footing.",
+        "B. Their ability to balance work and family.",
+        "C. The change in their responsibilities.",
+        "D. The increase in their number."
+      ],
+      "optionsZh": [
+        "她们争取到了平等的地位。",
+        "她们能够兼顾工作和家庭。",
+        "她们的工作职责发生了变化。",
+        "她们的人数增加了。"
+      ]
+    },
+    "What can we conclude about many female engineers from the statement of a mechanical engineer?": {
+      "promptZh": "根据一位机械工程师的说法，关于许多女工程师，我们能得出什么结论？",
+      "options": [
+        "A. They take great pride in their chosen career.",
+        "B. They have reaped the benefits of being flexible.",
+        "C. They enjoy doing engineering to the best degree.",
+        "D. They have proved capable of doing almost anything."
+      ],
+      "optionsZh": [
+        "她们为自己选择的职业深感自豪。",
+        "她们得益于自己能够灵活应变。",
+        "她们喜欢尽全力做好工程工作。",
+        "她们已经证明自己几乎什么都能做。"
+      ]
+    }
+  },
+  "cet4-library-of-things-20261203": {
+    "What did the student survey suggest?": {
+      "promptZh": "对学生的调查结果说明了什么？",
+      "options": [
+        "A. Students needed larger cupboards for their books.",
+        "B. Many useful objects were unused for much of the time.",
+        "C. Most students preferred to buy electrical tools.",
+        "D. Repairing household items usually took a whole week."
+      ],
+      "optionsZh": [
+        "学生需要更大的柜子来放书。",
+        "许多有用的物品大部分时间都闲置着。",
+        "大多数学生更愿意购买电动工具。",
+        "修理家用品通常要花整整一周。"
+      ]
+    },
+    "What does “In terms of cost” do in Paragraph 2?": {
+      "promptZh": "第二段里的 In terms of cost 起什么作用？",
+      "options": [
+        "A. It gives the reason the survey was conducted.",
+        "B. It limits the discussion to the financial aspect of borrowing.",
+        "C. It states a condition that members must meet.",
+        "D. It says that saving money is the library’s only goal."
+      ],
+      "optionsZh": [
+        "它解释了做这项调查的原因。",
+        "它把讨论限定在借用物品的经济层面。",
+        "它说明了会员必须满足的一项条件。",
+        "它说省钱是图书馆唯一的目标。"
+      ]
+    },
+    "What currently limits the library’s opening hours?": {
+      "promptZh": "目前是什么限制了图书馆的开放时间？",
+      "options": [
+        "A. There are not enough trained volunteers.",
+        "B. Students refuse to take safety lessons.",
+        "C. Electrical tools cost too much to repair.",
+        "D. The student survey has not been completed."
+      ],
+      "optionsZh": [
+        "受过训练的志愿者不够多。",
+        "学生拒绝上安全培训课。",
+        "修理电动工具费用太高。",
+        "学生调查还没有完成。"
+      ]
+    },
+    "What does the sentence about first-time borrowers mean?": {
+      "promptZh": "文中关于首次借用物品的人那句话是什么意思？",
+      "options": [
+        "A. Some new borrowers struggle to trust an item they do not own.",
+        "B. New borrowers think the volunteers are difficult to work with.",
+        "C. Most borrowers buy an item before they can trust it.",
+        "D. Volunteers find it difficult to borrow from the library."
+      ],
+      "optionsZh": [
+        "有些新借用者很难放心使用不属于自己的物品。",
+        "新借用者觉得志愿者很难相处。",
+        "大多数借用者在信任某件物品之前会先买下它。",
+        "志愿者发现从图书馆借东西很难。"
+      ]
+    },
+    "What does Maya’s return to the library suggest?": {
+      "promptZh": "玛雅再次来到图书馆，这说明了什么？",
+      "options": [
+        "A. She regretted borrowing the drill because it was broken.",
+        "B. She decided that only owning tools could save money.",
+        "C. Borrowing helped her discover the value of repairing and sharing.",
+        "D. She became responsible for checking every electrical tool."
+      ],
+      "optionsZh": [
+        "她后悔借了这把电钻，因为它坏了。",
+        "她认定只有自己拥有工具才能省钱。",
+        "借用工具让她体会到了修理和共享的价值。",
+        "她开始负责检查所有电动工具。"
+      ]
+    }
+  },
+  "cet4-real-202406-set3-passage2-html": {
+    "What does the author say about the ability to be persuasive in the first paragraph?": {
+      "promptZh": "作者在第一段是怎么谈说服他人的能力的？",
+      "options": [
+        "A. People may either be born with it or be able to cultivate it.",
+        "B. It proves crucial in making others follow one's course of action.",
+        "C. It refers to the natural and instinctive power of influencing one's coworkers.",
+        "D. People may view it as both a means to convince others and an art of communication."
+      ],
+      "optionsZh": [
+        "人们可能天生具有这种能力，也可能通过后天培养获得。",
+        "事实证明，要让别人遵循自己的做法，这种能力很关键。",
+        "它指的是影响同事的一种天生、本能的能力。",
+        "人们可能既把它看成说服别人的手段，又把它看作一种沟通艺术。"
+      ]
+    },
+    "Why are persuasion skills greatly valued in the workplace?": {
+      "promptZh": "为什么职场很看重说服他人的技巧？",
+      "options": [
+        "A. They enable employees to be convinced of their long-term gains.",
+        "B. They enable employees to trust their leaders unconditionally.",
+        "C. They help motivate coworkers to strive for a common goal.",
+        "D. They help an organization to broaden its vision effectively."
+      ],
+      "optionsZh": [
+        "它们能让员工相信自己会获得长远利益。",
+        "它们能让员工无条件信任领导。",
+        "它们有助于激励同事为共同目标努力。",
+        "它们有助于一个组织有效拓宽视野。"
+      ]
+    },
+    "What should people do to learn the art of persuasion at the workplace?": {
+      "promptZh": "要学会在职场中说服他人，人们应该怎么做？",
+      "options": [
+        "A. Acquire effective communication skills.",
+        "B. Avoid getting involved in conflicts with others.",
+        "C. Understand the reason for pursuing their goals.",
+        "D. Commit themselves fully to their ideas and plans."
+      ],
+      "optionsZh": [
+        "掌握有效的沟通技巧。",
+        "避免卷入与他人的冲突。",
+        "理解自己追求目标的原因。",
+        "全力投入自己的想法和计划。"
+      ]
+    },
+    "When are you more likely to succeed in persuading your coworkers?": {
+      "promptZh": "在什么情况下，你更有可能成功说服同事？",
+      "options": [
+        "A. When they are convinced you work in their interests while sacrificing your own.",
+        "B. When they become aware of the potential strength of the judgements you make.",
+        "C. When they become aware of the meaningful relationships you keep with them.",
+        "D. When they are convinced they will make achievements together with you."
+      ],
+      "optionsZh": [
+        "当他们确信你为了他们的利益而牺牲自己的利益时。",
+        "当他们意识到你所作的判断可能有相当大的影响力时。",
+        "当他们意识到你与他们保持着有意义的关系时。",
+        "当他们确信与你合作能取得成果时。"
+      ]
+    },
+    "Why are organizations and leaders advised to adopt powerful persuasion skills to bring about necessary changes?": {
+      "promptZh": "为什么文章建议组织和领导者运用有效的说服技巧，推动必要的改变？",
+      "options": [
+        "A. To convince employees of the value of collaboration.",
+        "B. To allow for the preferences of most people of today.",
+        "C. To improve on traditional organizational structures.",
+        "D. To adapt to employees' ever-changing working styles."
+      ],
+      "optionsZh": [
+        "让员工相信合作的价值。",
+        "顾及当今大多数人的偏好。",
+        "改进传统的组织结构。",
+        "适应员工不断变化的工作方式。"
+      ]
+    }
+  }
+}

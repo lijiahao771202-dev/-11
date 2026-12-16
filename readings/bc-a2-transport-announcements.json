@@ -1,0 +1,704 @@
+{
+  "id": "bc-a2-transport-announcements",
+  "title": "Transport announcements · 交通广播",
+  "level": "其他 · British Council A2 听力",
+  "subtitle": "官方学习素材（非四级真题）· 原站录音 · Task 1 · 8题",
+  "exam": {
+    "type": "other"
+  },
+  "source": {
+    "kind": "published-practice",
+    "publisher": "British Council · LearnEnglish",
+    "materialLabel": "A2 Listening · 官方学习素材",
+    "url": "https://learnenglish.britishcouncil.org/free-resources/listening/a2/transport-announcements",
+    "pdfUrl": "https://learnenglish.britishcouncil.org/sites/podcasts/files/LearnEnglish-Listening-A2-Transport-announcements.pdf",
+    "answerUrl": "https://learnenglish.britishcouncil.org/sites/podcasts/files/LearnEnglish-Listening-A2-Transport-announcements.pdf#page=4",
+    "path": "output/LearnEnglish-Listening-A2-Transport-announcements.pdf",
+    "setNumberNote": "本站接入原站 Task 1 的8道原题；Preparation 词汇配对和 Task 2 数字填空保留在原站。录音在线播放，需要联网；中文、提示和语法为 AI 教学补充，默认隐藏。",
+    "verifiedAt": "2026-12-06",
+    "verification": "逐项核对官方课程 Transcript 和官方 Worksheet；答案对照第4页，保留原题与选项顺序。"
+  },
+  "originalAudio": {
+    "url": "https://learnenglish.britishcouncil.org/sites/podcasts/files/LE_listening_A2_Transport_announcements.mp3",
+    "paragraph": "P1",
+    "publisher": "British Council"
+  },
+  "paragraphs": [
+    {
+      "label": "P1",
+      "sentences": [
+        {
+          "sid": "transportannouncementss1",
+          "speaker": "Announcement A",
+          "html": "The next train to arrive at Platform 2 is the 12.20 to Bristol Temple Meads, calling at Reading, Oxford and Bristol Parkway."
+        },
+        {
+          "sid": "transportannouncementss2",
+          "speaker": "Announcement A",
+          "html": "Platform 2 for the 12.20 to Bristol. First class is in the rear carriage."
+        },
+        {
+          "sid": "transportannouncementss3",
+          "speaker": "Announcement B",
+          "html": "This is a platform announcement for passengers for the 12.20 service to Bristol Temple Meads."
+        },
+        {
+          "sid": "transportannouncementss4",
+          "speaker": "Announcement B",
+          "html": "This train is delayed by approximately 8 minutes. The train will now depart from Platform 9."
+        },
+        {
+          "sid": "transportannouncementss5",
+          "speaker": "Announcement B",
+          "html": "Passengers for the 12.20 train to Bristol, please make your way to Platform 9."
+        },
+        {
+          "sid": "transportannouncementss6",
+          "speaker": "Announcement C",
+          "html": "Passengers for Flight EB380 to Paris please make your way to Gate 13 for boarding. Gate 13 for flight EB380 to Paris."
+        },
+        {
+          "sid": "transportannouncementss7",
+          "speaker": "Announcement C",
+          "html": "Please have your passports and boarding passes ready. Your flight is ready to board."
+        },
+        {
+          "sid": "transportannouncementss8",
+          "speaker": "Announcement D",
+          "html": "This is a London Underground service to Liverpool Street. The next station is Liverpool Street."
+        },
+        {
+          "sid": "transportannouncementss9",
+          "speaker": "Announcement D",
+          "html": "Upon arrival, the first set of doors will not open. Customers in the first carriage, please move towards the rear doors to leave the train."
+        },
+        {
+          "sid": "transportannouncementss10",
+          "speaker": "Announcement D",
+          "html": "The next station is Liverpool Street. Change here for Central Line, Circle Line, Hammersmith & City Line and Metropolitan Line and Main Line Suburban rail services."
+        },
+        {
+          "sid": "transportannouncementss11",
+          "speaker": "Announcement D",
+          "html": "Please mind the gap between the train and the platform."
+        },
+        {
+          "sid": "transportannouncementss12",
+          "speaker": "Announcement D",
+          "html": "This train terminates at Redbridge."
+        }
+      ]
+    }
+  ],
+  "questions": [
+    {
+      "type": "choice",
+      "number": 1,
+      "prompt": "The Bristol train is at 20.12.",
+      "promptZh": "去 Bristol 的列车时间是20点12分。",
+      "options": [
+        "True",
+        "False"
+      ],
+      "optionsZh": [
+        "正确",
+        "错误"
+      ],
+      "answerIndex": 1,
+      "evidenceSid": "transportannouncementss1",
+      "cat": "British Council A2 听力 · Transport announcements",
+      "pill": "原站 Task 1 · 时刻辨听",
+      "hints": [
+        {
+          "title": "先听什么",
+          "body": "听第一则广播的车次时间。"
+        },
+        {
+          "title": "再核对",
+          "body": "区分12点20分与20点12分。"
+        }
+      ],
+      "explain": "【AI 讲解；答案核对官方 Worksheet】广播说 the 12.20，不是20.12，题干把时和分倒置。"
+    },
+    {
+      "type": "choice",
+      "number": 2,
+      "prompt": "First class is at the back of the train.",
+      "promptZh": "头等座在列车后部。",
+      "options": [
+        "True",
+        "False"
+      ],
+      "optionsZh": [
+        "正确",
+        "错误"
+      ],
+      "answerIndex": 0,
+      "evidenceSid": "transportannouncementss2",
+      "cat": "British Council A2 听力 · Transport announcements",
+      "pill": "原站 Task 1 · 同义改写",
+      "hints": [
+        {
+          "title": "先听什么",
+          "body": "留意 first class 后的车厢方位。"
+        },
+        {
+          "title": "再核对",
+          "body": "rear 与 back 表示相同方向。"
+        }
+      ],
+      "explain": "【AI 讲解；答案核对官方 Worksheet】in the rear carriage 与 at the back of the train 意思一致，均指后部。"
+    },
+    {
+      "type": "choice",
+      "number": 3,
+      "prompt": "Passengers for Oxford are delayed by 8 minutes.",
+      "promptZh": "前往 Oxford 的乘客会延误8分钟。",
+      "options": [
+        "True",
+        "False"
+      ],
+      "optionsZh": [
+        "正确",
+        "错误"
+      ],
+      "answerIndex": 0,
+      "evidenceSid": "transportannouncementss4",
+      "cat": "British Council A2 听力 · Transport announcements",
+      "pill": "原站 Task 1 · 跨广播关联",
+      "hints": [
+        {
+          "title": "先听什么",
+          "body": "先确认这班车是否停 Oxford，再听更新。"
+        },
+        {
+          "title": "再核对",
+          "body": "第二则广播说的是同一班12.20列车；时长前有 approximately。"
+        }
+      ],
+      "explain": "【AI 讲解；答案核对官方 Worksheet】A 列出的停站包括 Oxford；B 通知同一列车约延误8分钟，因此去 Oxford 的乘客也受影响。"
+    },
+    {
+      "type": "choice",
+      "number": 4,
+      "prompt": "The Paris flight is EV318.",
+      "promptZh": "去巴黎的航班是 EV318。",
+      "options": [
+        "True",
+        "False"
+      ],
+      "optionsZh": [
+        "正确",
+        "错误"
+      ],
+      "answerIndex": 1,
+      "evidenceSid": "transportannouncementss6",
+      "cat": "British Council A2 听力 · Transport announcements",
+      "pill": "原站 Task 1 · 字母与数字",
+      "hints": [
+        {
+          "title": "先听什么",
+          "body": "听第三则广播的航班号。"
+        },
+        {
+          "title": "再核对",
+          "body": "号码重复出现，可以核对字母和后三位数字。"
+        }
+      ],
+      "explain": "【AI 讲解；答案核对官方 Worksheet】原文重复的航班号是 EB380，题干 EV318 的字母和数字均不符。"
+    },
+    {
+      "type": "choice",
+      "number": 5,
+      "prompt": "People in the front of the train carriage can get out easily at Liverpool Street.",
+      "promptZh": "在车厢前部的乘客在 Liverpool Street 可以轻松下车。",
+      "options": [
+        "True",
+        "False"
+      ],
+      "optionsZh": [
+        "正确",
+        "错误"
+      ],
+      "answerIndex": 1,
+      "evidenceSid": "transportannouncementss9",
+      "cat": "British Council A2 听力 · Transport announcements",
+      "pill": "原站 Task 1 · 否定与行动指令",
+      "hints": [
+        {
+          "title": "先听什么",
+          "body": "听到站时哪些门打不开，以及乘客需要做什么。"
+        },
+        {
+          "title": "再核对",
+          "body": "如果能在前部直接下车，还需要向后移动吗？"
+        }
+      ],
+      "explain": "【AI 讲解；答案核对官方 Worksheet】前面一组车门不开，第一节车厢乘客要向后门移动，所以不能在前部轻松直接下车。"
+    },
+    {
+      "type": "choice",
+      "number": 6,
+      "prompt": "The back doors won’t open.",
+      "promptZh": "后门不会打开。",
+      "options": [
+        "True",
+        "False"
+      ],
+      "optionsZh": [
+        "正确",
+        "错误"
+      ],
+      "answerIndex": 1,
+      "evidenceSid": "transportannouncementss9",
+      "cat": "British Council A2 听力 · Transport announcements",
+      "pill": "原站 Task 1 · 前后方位",
+      "hints": [
+        {
+          "title": "先听什么",
+          "body": "题干问的是 back doors。"
+        },
+        {
+          "title": "再核对",
+          "body": "区分广播中不开放的门和建议使用的门。"
+        }
+      ],
+      "explain": "【AI 讲解；答案核对官方 Worksheet】不开的是 the first set of doors；广播让乘客移向 rear doors，后门是下车通道。"
+    },
+    {
+      "type": "choice",
+      "number": 7,
+      "prompt": "Liverpool Street has lots of other underground lines.",
+      "promptZh": "Liverpool Street 有许多其他地铁线路。",
+      "options": [
+        "True",
+        "False"
+      ],
+      "optionsZh": [
+        "正确",
+        "错误"
+      ],
+      "answerIndex": 0,
+      "evidenceSid": "transportannouncementss10",
+      "cat": "British Council A2 听力 · Transport announcements",
+      "pill": "原站 Task 1 · 换乘信息",
+      "hints": [
+        {
+          "title": "先听什么",
+          "body": "听 Change here for 后面的清单。"
+        },
+        {
+          "title": "再核对",
+          "body": "关注并列出现的多个 Line。"
+        }
+      ],
+      "explain": "【AI 讲解；答案核对官方 Worksheet】广播列出 Central、Circle、Hammersmith & City、Metropolitan 等地铁线，说明此站可换乘多条线路。"
+    },
+    {
+      "type": "choice",
+      "number": 8,
+      "prompt": "Redbridge is the last stop.",
+      "promptZh": "Redbridge 是终点站。",
+      "options": [
+        "True",
+        "False"
+      ],
+      "optionsZh": [
+        "正确",
+        "错误"
+      ],
+      "answerIndex": 0,
+      "evidenceSid": "transportannouncementss12",
+      "cat": "British Council A2 听力 · Transport announcements",
+      "pill": "原站 Task 1 · 终点同义改写",
+      "hints": [
+        {
+          "title": "先听什么",
+          "body": "留意最后一句的站名。"
+        },
+        {
+          "title": "再核对",
+          "body": "terminate at 在交通广播里表示什么？"
+        }
+      ],
+      "explain": "【AI 讲解；答案核对官方 Worksheet】This train terminates at Redbridge 与 Redbridge is the last stop 意思一致。"
+    }
+  ],
+  "sentenceAnalysis": {
+    "transportannouncementss1": {
+      "translation": "下一班到达2号站台的列车，是12点20分开往 Bristol Temple Meads 的列车，沿途停靠 Reading、Oxford 和 Bristol Parkway。",
+      "readingSteps": [
+        {
+          "en": "The next train",
+          "zh": "下一班列车"
+        },
+        {
+          "en": "to arrive at Platform 2",
+          "zh": "即将到达2号站台的"
+        },
+        {
+          "en": "is the 12.20 to Bristol Temple Meads,",
+          "zh": "是12点20分开往 Bristol Temple Meads 的列车，"
+        },
+        {
+          "en": "calling at Reading, Oxford and Bristol Parkway.",
+          "zh": "沿途停靠 Reading、Oxford 和 Bristol Parkway。"
+        }
+      ],
+      "grammar": [
+        {
+          "focus": "to arrive at Platform 2",
+          "label": "不定式后置修饰 train",
+          "body": "先抓主干 The next train is the 12.20...；to arrive... 说明是哪班列车。"
+        },
+        {
+          "focus": "the 12.20 to Bristol Temple Meads",
+          "label": "the + 时刻：该时刻的那班车",
+          "body": "省略了 train；12.20 是12点20分，不是20点12分。to 后是目的地。"
+        },
+        {
+          "focus": "calling at",
+          "label": "call at：沿途停靠",
+          "body": "列车广播中的 call at 指停站，不是打电话。现在分词补充说明这班列车停哪些站。"
+        }
+      ]
+    },
+    "transportannouncementss2": {
+      "translation": "12点20分去 Bristol 的列车在2号站台。头等座在后部车厢。",
+      "readingSteps": [
+        {
+          "en": "Platform 2 for the 12.20 to Bristol.",
+          "zh": "12点20分去 Bristol 的列车在2号站台。"
+        },
+        {
+          "en": "First class",
+          "zh": "头等座"
+        },
+        {
+          "en": "is in the rear carriage.",
+          "zh": "在后部车厢。"
+        }
+      ],
+      "grammar": [
+        {
+          "focus": "Platform 2 for the 12.20 to Bristol.",
+          "label": "广播中的省略句",
+          "body": "完整意思是去 Bristol 的12点20分这班车使用2号站台；for 表示该站台服务的车次。"
+        },
+        {
+          "focus": "First class",
+          "label": "first class：头等座",
+          "body": "这里是座席等级，不是第一节课，也不是第一节车厢。"
+        },
+        {
+          "focus": "rear carriage",
+          "label": "rear：后部；carriage：车厢",
+          "body": "rear 与 front 相反；rear carriage 表示列车后部的车厢。"
+        }
+      ]
+    },
+    "transportannouncementss3": {
+      "translation": "这是给乘坐12点20分开往 Bristol Temple Meads 列车的旅客的站台广播。",
+      "readingSteps": [
+        {
+          "en": "This is a platform announcement",
+          "zh": "这是一则站台广播"
+        },
+        {
+          "en": "for passengers",
+          "zh": "面向旅客"
+        },
+        {
+          "en": "for the 12.20 service to Bristol Temple Meads.",
+          "zh": "乘坐12点20分开往 Bristol Temple Meads 的车次的。"
+        }
+      ],
+      "grammar": [
+        {
+          "focus": "for passengers for the 12.20 service",
+          "label": "两个 for 分层连接",
+          "body": "第一个 for 说明广播面向谁；第二个 for 说明这些旅客要乘哪一班车。"
+        },
+        {
+          "focus": "service",
+          "label": "service：定期运行的交通班次",
+          "body": "在列车语境中指车次，不是一般意义的服务态度。"
+        }
+      ]
+    },
+    "transportannouncementss4": {
+      "translation": "这班车大约晚点8分钟。列车现在改从9号站台发车。",
+      "readingSteps": [
+        {
+          "en": "This train is delayed",
+          "zh": "这班列车晚点了"
+        },
+        {
+          "en": "by approximately 8 minutes.",
+          "zh": "大约8分钟。"
+        },
+        {
+          "en": "The train will now depart",
+          "zh": "列车现在将改为发车"
+        },
+        {
+          "en": "from Platform 9.",
+          "zh": "从9号站台。"
+        }
+      ],
+      "grammar": [
+        {
+          "focus": "is delayed by",
+          "label": "be delayed by + 时长：延误多久",
+          "body": "by 引出延误量8分钟，不是新的发车时刻；approximately 表示大约。"
+        },
+        {
+          "focus": "will now depart from Platform 9",
+          "label": "depart from：从……出发",
+          "body": "will 表示接下来的安排；now 在变更广播中提示以新安排为准，站台从2改为9。"
+        }
+      ]
+    },
+    "transportannouncementss5": {
+      "translation": "乘坐12点20分去 Bristol 列车的旅客，请前往9号站台。",
+      "readingSteps": [
+        {
+          "en": "Passengers for the 12.20 train to Bristol,",
+          "zh": "乘坐12点20分去 Bristol 列车的旅客，"
+        },
+        {
+          "en": "please make your way to Platform 9.",
+          "zh": "请前往9号站台。"
+        }
+      ],
+      "grammar": [
+        {
+          "focus": "Passengers for the 12.20 train to Bristol",
+          "label": "句首呼语：广播在叫谁",
+          "body": "passengers... 是被通知的乘客；真正的指令从 please 后开始。"
+        },
+        {
+          "focus": "make your way to",
+          "label": "make your way to：前往",
+          "body": "整组短语表示朝某地走去，不要逐词译成“制造你的道路”；to 后接目的地。"
+        }
+      ]
+    },
+    "transportannouncementss6": {
+      "translation": "乘坐 EB380 航班前往巴黎的旅客，请到13号登机口登机。EB380 飞往巴黎的航班在13号登机口。",
+      "readingSteps": [
+        {
+          "en": "Passengers for Flight EB380 to Paris",
+          "zh": "乘坐 EB380 航班去巴黎的旅客"
+        },
+        {
+          "en": "please make your way to Gate 13 for boarding.",
+          "zh": "请到13号登机口登机。"
+        },
+        {
+          "en": "Gate 13 for flight EB380 to Paris.",
+          "zh": "EB380 飞往巴黎的航班在13号登机口。"
+        }
+      ],
+      "grammar": [
+        {
+          "focus": "Flight EB380 to Paris",
+          "label": "航班号与目的地",
+          "body": "Flight 后的字母和数字共同构成编号；注意 EB，不是 EV。to Paris 指飞往巴黎。"
+        },
+        {
+          "focus": "for boarding",
+          "label": "for + 动名词：说明用途",
+          "body": "boarding 来自 board（登上飞机或车辆）；这里表示去登机，而不是去领登机牌。"
+        }
+      ]
+    },
+    "transportannouncementss7": {
+      "translation": "请准备好护照和登机牌。您的航班可以登机了。",
+      "readingSteps": [
+        {
+          "en": "Please have your passports and boarding passes ready.",
+          "zh": "请准备好护照和登机牌。"
+        },
+        {
+          "en": "Your flight is ready to board.",
+          "zh": "您的航班可以登机了。"
+        }
+      ],
+      "grammar": [
+        {
+          "focus": "have your passports and boarding passes ready",
+          "label": "have + 宾语 + 形容词",
+          "body": "ready 补充说明护照和登机牌应处于准备好的状态；have 这里不是完成时助动词。"
+        },
+        {
+          "focus": "boarding passes",
+          "label": "boarding pass：登机牌",
+          "body": "pass 在这里是通行凭证；复数 passes，不是动词“经过”。"
+        },
+        {
+          "focus": "is ready to board",
+          "label": "be ready to do：已可以……",
+          "body": "航空广播里 Your flight is ready to board 表示这个航班已经开放旅客登机。"
+        }
+      ]
+    },
+    "transportannouncementss8": {
+      "translation": "这是一班开往 Liverpool Street 的伦敦地铁列车。下一站是 Liverpool Street。",
+      "readingSteps": [
+        {
+          "en": "This is a London Underground service",
+          "zh": "这是一班伦敦地铁列车"
+        },
+        {
+          "en": "to Liverpool Street.",
+          "zh": "开往 Liverpool Street。"
+        },
+        {
+          "en": "The next station is Liverpool Street.",
+          "zh": "下一站是 Liverpool Street。"
+        }
+      ],
+      "grammar": [
+        {
+          "focus": "London Underground",
+          "label": "Underground：伦敦地铁",
+          "body": "大写时常指伦敦地铁系统，不要只译成地底下。"
+        },
+        {
+          "focus": "to Liverpool Street",
+          "label": "站名不能只听一半",
+          "body": "Liverpool Street 是站名，不是在说列车去利物浦市；Street 属于完整名称。"
+        }
+      ]
+    },
+    "transportannouncementss9": {
+      "translation": "到站时，第一组车门不会打开。第一节车厢的乘客，请往后门移动下车。",
+      "readingSteps": [
+        {
+          "en": "Upon arrival,",
+          "zh": "到站时，"
+        },
+        {
+          "en": "the first set of doors will not open.",
+          "zh": "第一组车门不会打开。"
+        },
+        {
+          "en": "Customers in the first carriage,",
+          "zh": "第一节车厢的乘客，"
+        },
+        {
+          "en": "please move towards the rear doors",
+          "zh": "请向后门移动"
+        },
+        {
+          "en": "to leave the train.",
+          "zh": "以便下车。"
+        }
+      ],
+      "grammar": [
+        {
+          "focus": "Upon arrival",
+          "label": "upon + 名词：一……时",
+          "body": "arrival 是 arrive 的名词，upon arrival 表示到达时，相当于 when the train arrives。"
+        },
+        {
+          "focus": "the first set of doors",
+          "label": "a set of：一组",
+          "body": "主语中心是 set；这里说前面一组车门不开，不是后门不开。"
+        },
+        {
+          "focus": "move towards the rear doors",
+          "label": "towards：朝着；rear：后面的",
+          "body": "move 给出移动指令，rear doors 是建议使用的后门。to leave... 说明移动的目的。"
+        }
+      ]
+    },
+    "transportannouncementss10": {
+      "translation": "下一站是 Liverpool Street。可在此换乘 Central Line、Circle Line、Hammersmith & City Line、Metropolitan Line，以及干线郊区铁路。",
+      "readingSteps": [
+        {
+          "en": "The next station is Liverpool Street.",
+          "zh": "下一站是 Liverpool Street。"
+        },
+        {
+          "en": "Change here for",
+          "zh": "在这里换乘"
+        },
+        {
+          "en": "Central Line, Circle Line, Hammersmith & City Line and Metropolitan Line",
+          "zh": "Central、Circle、Hammersmith & City 和 Metropolitan 地铁线"
+        },
+        {
+          "en": "and Main Line Suburban rail services.",
+          "zh": "以及干线郊区铁路。"
+        }
+      ],
+      "grammar": [
+        {
+          "focus": "Change here for",
+          "label": "change for：换乘到……",
+          "body": "这里 change 是交通换乘，不是改时间；后面列的是可换乘线路。"
+        },
+        {
+          "focus": "Central Line, Circle Line, Hammersmith & City Line and Metropolitan Line",
+          "label": "并列线路清单",
+          "body": "几个 Line 并列，听清“很多换乘线”的整体信息；不必把每个专名都翻译才能判断。"
+        },
+        {
+          "focus": "Suburban",
+          "label": "suburban：郊区的",
+          "body": "suburb 是郊区，suburban 作形容词修饰 rail services。"
+        }
+      ]
+    },
+    "transportannouncementss11": {
+      "translation": "请小心列车与站台之间的空隙。",
+      "readingSteps": [
+        {
+          "en": "Please mind the gap",
+          "zh": "请小心空隙"
+        },
+        {
+          "en": "between the train and the platform.",
+          "zh": "列车与站台之间的。"
+        }
+      ],
+      "grammar": [
+        {
+          "focus": "mind the gap",
+          "label": "mind：留意、小心",
+          "body": "祈使句中 mind 常用来提醒注意危险；不是“介意这个空隙”。"
+        },
+        {
+          "focus": "between the train and the platform",
+          "label": "between A and B：在A和B之间",
+          "body": "这个介词短语修饰 gap，说明空隙在哪里。"
+        }
+      ]
+    },
+    "transportannouncementss12": {
+      "translation": "本次列车的终点是 Redbridge。",
+      "readingSteps": [
+        {
+          "en": "This train",
+          "zh": "本次列车"
+        },
+        {
+          "en": "terminates at Redbridge.",
+          "zh": "终点是 Redbridge。"
+        }
+      ],
+      "grammar": [
+        {
+          "focus": "terminates at",
+          "label": "terminate at：在……终止运行",
+          "body": "交通广播里表示该站为终点，相当于 this is the last stop；不是列车刚刚经过的站。"
+        }
+      ]
+    }
+  },
+  "queued": true,
+  "answers": {},
+  "notes": []
+}

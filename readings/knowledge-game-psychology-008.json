@@ -1,0 +1,1848 @@
+{
+  "id": "knowledge-game-psychology-008",
+  "title": "The Ultimatum Game: Why People Reject Free Money to Punish Unfairness",
+  "level": "博弈心理学 · 第 08 课",
+  "subtitle": "行为博弈论 · 最后通牒博弈与公平惩罚",
+  "knowledgeCourse": "game-psychology",
+  "exam": {
+    "type": "other"
+  },
+  "authorship": {
+    "assistant": "Antigravity"
+  },
+  "source": {
+    "kind": "original",
+    "materialLabel": "博弈心理学 · 最后通牒博弈与公平惩罚",
+    "passageLabel": "第 08 课 · 行为博弈论与社会偏好",
+    "publisher": "参考 Güth, Schmittberger & Schwarze (1982)、Camerer (2003)、Kahneman et al. (1986)、Forsythe et al. (1994)、Fehr & Schmidt (1999)、Sanfey et al. (2003)、Henrich et al. (2001/2005)、Cameron (1999) 及 Slonim & Roth (1998)",
+    "library": [
+      {
+        "url": "https://doi.org/10.1016/0167-2681(82)90011-7",
+        "label": "Güth, Schmittberger & Schwarze (1982) · Journal of Economic Behavior & Organization"
+      },
+      {
+        "url": "https://doi.org/10.1162/003355399556151",
+        "label": "Fehr & Schmidt (1999) · Quarterly Journal of Economics (Inequity Aversion)"
+      },
+      {
+        "url": "https://doi.org/10.1126/science.1082976",
+        "label": "Sanfey et al. (2003) · Science (Neural Basis of Economic Decision-Making in the Ultimatum Game)"
+      },
+      {
+        "url": "https://doi.org/10.1017/S0140525X05000142",
+        "label": "Henrich et al. (2005) · Behavioral and Brain Sciences (15 Small-Scale Societies)"
+      }
+    ],
+    "setNumberNote": "本课以最后通牒博弈为主线，对照独裁者博弈、不公平厌恶模型、脑成像证据、十五个小规模社会跨文化田野实验及高赌注边界实验，解释人们为何宁愿空手而归也要惩罚不公平分配。"
+  },
+  "paragraphs": [
+    {
+      "label": "P1",
+      "sentences": [
+        {
+          "sid": "p1s1",
+          "html": "Suppose a stranger is handed ten dollars and told to split the windfall with you on a take-it-or-leave-it basis."
+        },
+        {
+          "sid": "p1s2",
+          "html": "If you accept the offer, you both keep your agreed shares; if you turn it down, neither of you leaves with a single cent."
+        },
+        {
+          "sid": "p1s3",
+          "html": "Standard game theory, relying on backward induction and narrow self-interest, predicts that the proposer should offer the smallest possible unit—say, one penny—and the responder should accept it, because a penny still beats nothing."
+        },
+        {
+          "sid": "p1s4",
+          "html": "Yet when Werner Güth, Rolf Schmittberger, and Bernd Schwarze first ran this ultimatum game in a 1982 laboratory study, real human players shattered that neat prediction."
+        },
+        {
+          "sid": "p1s5",
+          "html": "Across hundreds of replications since then, Colin Camerer’s 2003 survey shows that proposers most often offer roughly forty to fifty percent, while offers below twenty percent are rejected around half the time."
+        }
+      ]
+    },
+    {
+      "label": "P2",
+      "sentences": [
+        {
+          "sid": "p2s1",
+          "html": "Seeing proposers hand over nearly half the pot, an observer might conclude that humans are simply wired to be generous."
+        },
+        {
+          "sid": "p2s2",
+          "html": "To separate genuine fairness norms from strategic fear, researchers removed the responder’s veto power in a streamlined variant called the dictator game."
+        },
+        {
+          "sid": "p2s3",
+          "html": "In landmark experiments by Daniel Kahneman, Jack Knetsch, and Richard Thaler in 1986—and later refined by Robert Forsythe and colleagues in 1994—average transfers dropped sharply once the recipient could no longer retaliate."
+        },
+        {
+          "sid": "p2s4",
+          "html": "Even so, many dictators still shared a noticeable slice rather than pocketing everything, proving that ultimatum generosity reflects a blend of internalized fairness and rational caution against costly punishment."
+        }
+      ]
+    },
+    {
+      "label": "P3",
+      "sentences": [
+        {
+          "sid": "p3s1",
+          "html": "The deeper puzzle, however, sits on the responder’s side: why would anyone burn real cash just to spite an anonymous stranger?"
+        },
+        {
+          "sid": "p3s2",
+          "html": "Economists Ernst Fehr and Klaus Schmidt formalized one influential answer in 1999 through their model of inequity aversion, arguing that people derive genuine disutility from lopsided outcomes—especially when they come out on the short end."
+        },
+        {
+          "sid": "p3s3",
+          "html": "Under this view, rejecting a stingy offer is a form of costly punishment that enforces social norms even at a personal loss."
+        },
+        {
+          "sid": "p3s4",
+          "html": "Brain-imaging work by Alan Sanfey and colleagues in 2003 added a striking twist: unfair offers triggered strong activity in the anterior insula, a region tied to visceral disgust and anger."
+        },
+        {
+          "sid": "p3s5",
+          "html": "Crucially, that neural flare-up was far weaker when the exact same stingy split came from a computer rather than a human partner, showing that perceived intent stings far more than an unequal payoff alone."
+        }
+      ]
+    },
+    {
+      "label": "P4",
+      "sentences": [
+        {
+          "sid": "p4s1",
+          "html": "If fairness intuitions feel universal inside university labs, cross-cultural fieldwork reveals that they are anything but fixed in stone."
+        },
+        {
+          "sid": "p4s2",
+          "html": "Between 2001 and 2005, anthropologist Joseph Henrich and an interdisciplinary team brought the ultimatum game to fifteen small-scale societies across Africa, Amazonia, Oceania, and Asia."
+        },
+        {
+          "sid": "p4s3",
+          "html": "Nowhere did participants behave like the purely selfish benchmark of textbook theory, yet average offers and rejection rates varied dramatically from one community to the next."
+        },
+        {
+          "sid": "p4s4",
+          "html": "Among the Machiguenga of Peru, where households largely fend for themselves, proposers offered barely a quarter of the stake and responders almost never rejected low splits."
+        },
+        {
+          "sid": "p4s5",
+          "html": "By contrast, in whale-hunting communities like the Lamalera of Indonesia—whose survival depends on tightly coordinated sharing—offers frequently exceeded half the pot, linking everyday market integration and cooperation directly to fairness norms."
+        }
+      ]
+    },
+    {
+      "label": "P5",
+      "sentences": [
+        {
+          "sid": "p5s1",
+          "html": "Critics naturally wondered whether moral outrage survives when the stakes climb from pocket money to a month’s rent."
+        },
+        {
+          "sid": "p5s2",
+          "html": "High-stakes experiments conducted by Lisa Cameron in Indonesia in 1999 and by Robert Slonim and Alvin Roth in Slovakia in 1998 put that doubt to the test."
+        },
+        {
+          "sid": "p5s3",
+          "html": "When the pot swelled to several weeks of local wages, responders became noticeably less willing to turn down unequal offers, confirming that principle does bend under severe financial pressure."
+        },
+        {
+          "sid": "p5s4",
+          "html": "Yet even at those towering stakes, proposers still rarely dared to offer mere pennies, suggesting that fairness expectations and fear of retaliation continue to anchor bargaining long after the numbers grow serious."
+        }
+      ]
+    },
+    {
+      "label": "P6",
+      "sentences": [
+        {
+          "sid": "p6s1",
+          "html": "Far from being a laboratory curiosity, this same dynamic plays out whenever companies draft salary offers, platforms raise commission fees, or partners divide joint credit."
+        },
+        {
+          "sid": "p6s2",
+          "html": "On a tidy spreadsheet, an insulting wage or a one-sided contract may still look strictly better than walking away empty-handed."
+        },
+        {
+          "sid": "p6s3",
+          "html": "In practice, deals that violate a counterparty’s sense of basic fairness often collapse because people would rather absorb a short-term loss than endorse exploitation."
+        },
+        {
+          "sid": "p6s4",
+          "html": "Understanding the ultimatum game therefore equips a strategist with a vital lesson: sustainable agreements must clear not only the hurdle of material gain, but also the psychological threshold of perceived respect."
+        }
+      ]
+    }
+  ],
+  "questions": [],
+  "sentenceAnalysis": {
+    "p1s1": {
+      "translation": "假设有人递给一个陌生人十美元，并要求他以“要么接受、要么拉倒”的方式和你瓜分这笔意外之财。",
+      "plainExplain": "说白了就是：先别讲公式，想象一个街头分钱游戏——天上掉下来 10 块钱交到陌生人手里，由他定分法，你不能讨价还价，只能说“行”或“不行”。这是全文开篇，用来把读者直接拉进最后通牒博弈的核心规则。",
+      "readingSteps": [
+        {
+          "role": "祈使句引导假设",
+          "en": "Suppose",
+          "zh": "假设"
+        },
+        {
+          "role": "宾语从句主语与第一被动谓语",
+          "en": "a stranger is handed ten dollars",
+          "zh": "一个陌生人被递给十美元"
+        },
+        {
+          "role": "并列被动谓语与不定式补语",
+          "en": "and told to split the windfall with you",
+          "zh": "并被告知要和你瓜分这笔意外之财"
+        },
+        {
+          "role": "方式介词短语",
+          "en": "on a take-it-or-leave-it basis.",
+          "zh": "以“要么接受、要么放弃”的方式。"
+        }
+      ],
+      "vocab": [
+        {
+          "word": "windfall",
+          "pos": "n.",
+          "zh": "意外之财；横财",
+          "note": "本义指被风吹落的果子，引申为不费吹灰之力得到的意外收入，正好贴合实验里免费发放的奖金"
+        },
+        {
+          "word": "split",
+          "pos": "v.",
+          "zh": "分配；平分；瓜分",
+          "note": "在博弈语境中常指把一笔总额切分给多方，后常接 with sb."
+        }
+      ],
+      "phrases": [
+        {
+          "en": "on a take-it-or-leave-it basis",
+          "zh": "以“爱要不要、不容讨价还价”的方式",
+          "note": "take-it-or-leave-it 作复合定语修饰 basis，用来精准概括最后通牒“只有一次表态机会”的规则"
+        },
+        {
+          "en": "split ... with",
+          "zh": "与……分摊／瓜分……",
+          "note": "动词与介词搭配，这里指陌生人与你共同分配这十美元"
+        }
+      ],
+      "grammar": [
+        {
+          "label": "并列被动语态共享助动词",
+          "tag": "省略陷阱",
+          "focus": "is handed ten dollars and told to split",
+          "body": "主语 a stranger 后接两个并列的被动谓语 is handed 和 (is) told，第二个被动省略了重复的助动词 is；不要把 told 误看成陌生人主动去“告诉”别人，它实际是“被告知去分钱”。"
+        }
+      ]
+    },
+    "p1s2": {
+      "translation": "如果你接受这个提议，你们俩就各自拿走商定好的份额；如果你拒绝，你们俩谁也别想拿走哪怕一分钱。",
+      "plainExplain": "说白了就是：你手里握着一张“同归于尽卡”——点头就按他说的分，摇头就谁都拿不到钱，一拍两散。这句紧承上一句的“不容讨价还价”，把博弈的收益后果彻底交代清楚。",
+      "readingSteps": [
+        {
+          "role": "第一分句条件状语从句",
+          "en": "If you accept the offer,",
+          "zh": "如果你接受这个提议，"
+        },
+        {
+          "role": "第一分句主句",
+          "en": "you both keep your agreed shares;",
+          "zh": "你们俩各自保留商定的份额；"
+        },
+        {
+          "role": "第二分句条件状语从句",
+          "en": "if you turn it down,",
+          "zh": "如果你拒绝它，"
+        },
+        {
+          "role": "第二分句主句",
+          "en": "neither of you leaves with a single cent.",
+          "zh": "你们俩谁也不能带着一分钱离开。"
+        }
+      ],
+      "vocab": [
+        {
+          "word": "share",
+          "pos": "n.",
+          "zh": "份额；一份",
+          "note": "此处是可数名词，指总奖金里各自拿到的那一份，而非动词“分享”"
+        }
+      ],
+      "phrases": [
+        {
+          "en": "turn it down",
+          "zh": "拒绝（提议、报价等）",
+          "note": "代词 it 必须夹在 turn 和 down 中间，回指前面的 the offer"
+        },
+        {
+          "en": "neither of you",
+          "zh": "你们俩都不……",
+          "note": "指两者全否定，在正式书面语中作主语时谓语通常用单数 leaves"
+        },
+        {
+          "en": "a single cent",
+          "zh": "区区一分钱；哪怕一分钱",
+          "note": "single 放在否定句中用来加强“连一丁点都没有”的语气"
+        }
+      ],
+      "grammar": [
+        {
+          "label": "分号并列对比条件句 + neither 单数一致",
+          "tag": "限定词避坑",
+          "focus": "neither of you leaves with a single cent",
+          "body": "分号把“接受”与“拒绝”两种镜像结局整齐对仗；后半句主语 neither of you 虽含复数代词 you，但核心词是单数限定词 neither（两者都不），因此谓语动词用第三人称单数 leaves。"
+        }
+      ]
+    },
+    "p1s3": {
+      "translation": "依赖逆向归纳法和狭隘自利假设的标准博弈论预测：提议者应该只给出最小的正数单位——比如一美分——而回应者应该接受，因为一美分总比一无所有强。",
+      "plainExplain": "说白了就是：按冷冰冰的纯算账逻辑，对方知道你拿 1 分钱也比拿 0 元划算，所以他会只分你 1 分、自己独吞 9 块 9 毛 9，而你照理也该含泪收下。这句先立起“传统理论的靶子”，好让下一句的真实实验结果形成强烈反差。",
+      "readingSteps": [
+        {
+          "role": "主句主语",
+          "en": "Standard game theory,",
+          "zh": "标准博弈论，"
+        },
+        {
+          "role": "现在分词插入语作定语",
+          "en": "relying on backward induction and narrow self-interest,",
+          "zh": "依靠逆向归纳法与狭隘自利假设，"
+        },
+        {
+          "role": "主句谓语与并列宾语从句",
+          "en": "predicts that the proposer should offer the smallest possible unit—say, one penny—and the responder should accept it,",
+          "zh": "预测提议者应给出最小可能单位——比如一美分——而回应者应当接受它，"
+        },
+        {
+          "role": "原因状语从句",
+          "en": "because a penny still beats nothing.",
+          "zh": "因为一美分仍然胜过一无所有。"
+        }
+      ],
+      "vocab": [
+        {
+          "word": "proposer",
+          "pos": "n.",
+          "zh": "提议者；出价方",
+          "note": "最后通牒博弈的固定角色名，与 responder（回应者）成对出现"
+        },
+        {
+          "word": "responder",
+          "pos": "n.",
+          "zh": "回应者；接受与否的决定方",
+          "note": "在实验中负责决定 accept 或 reject 的一方"
+        },
+        {
+          "word": "beat",
+          "pos": "v.",
+          "zh": "胜过；强于",
+          "note": "熟词僻义：这里不是“敲打”，而是口语与论说文常用的“比……更划算／更好”"
+        }
+      ],
+      "phrases": [
+        {
+          "en": "rely on",
+          "zh": "依赖；依托",
+          "note": "现在分词 relying on 作插入修饰语，说明标准博弈论背后的两大前提假设"
+        },
+        {
+          "en": "backward induction",
+          "zh": "逆向归纳法",
+          "note": "动态博弈核心术语：从最后一步的最优选择倒推第一步该怎么出招"
+        },
+        {
+          "en": "narrow self-interest",
+          "zh": "狭隘自利",
+          "note": "指只关心自己账面金钱收益、不计较公平或他人得失的简化假设"
+        }
+      ],
+      "grammar": [
+        {
+          "label": "现在分词插入语 + 破折号举例 + 并列宾语从句",
+          "tag": "重点复现",
+          "focus": "relying on backward induction and narrow self-interest, predicts that",
+          "body": "逗号间的 relying on ... 修饰主语 Standard game theory，真正主干是 Standard game theory predicts that ...；破折号内的 say 意为“比方说”，是插入语而非动词谓语，and 连接两个由 that 统领的预测结果。"
+        }
+      ]
+    },
+    "p1s4": {
+      "translation": "然而，当维尔纳·居特、罗尔夫·施密特贝格尔和贝恩德·施瓦策在 1982 年的实验室研究中首次开展这一最后通牒博弈时，真实的人类参与者彻底击碎了那个工整的预测。",
+      "plainExplain": "说白了就是：数学纸面推演得天衣无缝，可 1982 年德国学者真拉来活人一做实验，结果当场翻车。这句用转折词 Yet 引出历史性的首个实验，正式打破前一句的理性人假设。",
+      "readingSteps": [
+        {
+          "role": "转折连词与时间状语从句",
+          "en": "Yet when Werner Güth, Rolf Schmittberger, and Bernd Schwarze first ran this ultimatum game in a 1982 laboratory study,",
+          "zh": "然而，当维尔纳·居特、罗尔夫·施密特贝格尔和贝恩德·施瓦策在 1982 年一项实验室研究中首次运行这个最后通牒博弈时，"
+        },
+        {
+          "role": "主句主语",
+          "en": "real human players",
+          "zh": "真实的人类玩家"
+        },
+        {
+          "role": "主句谓语与宾语",
+          "en": "shattered that neat prediction.",
+          "zh": "彻底击碎了那个工整的预测。"
+        }
+      ],
+      "vocab": [
+        {
+          "word": "shatter",
+          "pos": "v.",
+          "zh": "击碎；彻底打破",
+          "note": "比 disprove 更有画面感，形容原本看似完美的理论预言被现实撞得粉碎"
+        },
+        {
+          "word": "neat",
+          "pos": "adj.",
+          "zh": "工整的；利落的；看似严丝合缝的",
+          "note": "在学术评述中常带轻微反讽，指理论模型在纸面上很整齐，但经不起现实考验"
+        }
+      ],
+      "phrases": [
+        {
+          "en": "ultimatum game",
+          "zh": "最后通牒博弈",
+          "note": "行为博弈论最经典的实验范式之一，由 Güth 等人于 1982 年正式命名并发表"
+        },
+        {
+          "en": "run a game / study",
+          "zh": "开展、实施（实验或博弈）",
+          "note": "实验科学高频动词搭配，run 在此处意为“组织运行”"
+        }
+      ],
+      "grammar": [
+        {
+          "label": "Yet 强转折 + 指示代词回指",
+          "tag": "指代",
+          "focus": "shattered that neat prediction",
+          "body": "句首 Yet 承接上句形成强转折，when 引导较长的时间状语从句交代经典文献出处；主句宾语中的 that neat prediction 整体回指 p1s3 中“给一美分并被接受”的标准博弈论预测。"
+        }
+      ]
+    },
+    "p1s5": {
+      "translation": "科林·卡默勒在 2003 年的综述中指出，自那以后的数百次重复实验显示，提议者最常给出大约 40% 到 50% 的份额，而低于 20% 的报价约有一半会遭到拒绝。",
+      "plainExplain": "说白了就是：1982 年那次绝不是偶然——后来几百场复现实验都发现，大家普遍愿意对半分或四六开，要是有人抠门到只给不到两成，差不多有一半人会直接掀桌子。这句用大样本汇总数据，把第一段的反常现象坐实成稳固规律。",
+      "readingSteps": [
+        {
+          "role": "范围状语",
+          "en": "Across hundreds of replications since then,",
+          "zh": "在自那以来的数百次重复实验中，"
+        },
+        {
+          "role": "主句主谓",
+          "en": "Colin Camerer’s 2003 survey shows",
+          "zh": "科林·卡默勒 2003 年的综述显示"
+        },
+        {
+          "role": "宾语从句第一分句",
+          "en": "that proposers most often offer roughly forty to fifty percent,",
+          "zh": "提议者最常给出大约百分之四十到五十，"
+        },
+        {
+          "role": "对比状语从句",
+          "en": "while offers below twenty percent are rejected around half the time.",
+          "zh": "而低于百分之二十的报价大约有一半时候遭到拒绝。"
+        }
+      ],
+      "vocab": [
+        {
+          "word": "replication",
+          "pos": "n.",
+          "zh": "重复实验；复现研究",
+          "note": "实证科学核心词，指不同研究者在不同时间地点重做同一实验以检验结论是否稳健"
+        },
+        {
+          "word": "survey",
+          "pos": "n.",
+          "zh": "综述；系统梳理",
+          "note": "熟词僻义：在学术语境中常指对大量既有研究的汇总评述，这里指 Camerer 的名著《行为博弈论》"
+        }
+      ],
+      "phrases": [
+        {
+          "en": "since then",
+          "zh": "从那时起；自那以后",
+          "note": "回指前一句的 1982 年首次实验，放在 replications 后作后置定语"
+        },
+        {
+          "en": "around half the time",
+          "zh": "大约有一半的时候；约五成概率",
+          "note": "名词短语直接作频率状语，比 fifty percent of the time 更自然地道"
+        }
+      ],
+      "grammar": [
+        {
+          "label": "while 对比从句 + 介词短语后置定语",
+          "tag": "重点复现",
+          "focus": "while offers below twenty percent are rejected around half the time",
+          "body": "这里的 while 不是“当……时”，而是表鲜明对比的“而”；分句主语是复数名词 offers，below twenty percent 作后置定语限定报价区间，因此谓语用复数被动 are rejected。"
+        }
+      ]
+    },
+    "p2s1": {
+      "translation": "看到提议者交出将近一半的奖金，旁观者可能会得出结论：人类天生就生来慷慨。",
+      "plainExplain": "说白了就是：乍一看大家都大方地对半分，你很容易觉得“还是好人多、人性本善”。这句先顺着常识抛出一个看似合理的猜想，为下一句用对照实验拆穿它做好铺垫。",
+      "readingSteps": [
+        {
+          "role": "现在分词时间／原因状语",
+          "en": "Seeing proposers hand over nearly half the pot,",
+          "zh": "看到提议者交出将近一半的总奖金，"
+        },
+        {
+          "role": "主句主谓",
+          "en": "an observer might conclude",
+          "zh": "旁观者可能会得出结论"
+        },
+        {
+          "role": "that 宾语从句",
+          "en": "that humans are simply wired to be generous.",
+          "zh": "人类天生就被设定成慷慨的。"
+        }
+      ],
+      "vocab": [
+        {
+          "word": "pot",
+          "pos": "n.",
+          "zh": "彩池；总奖金池",
+          "note": "熟词僻义：源自牌桌术语，在博弈实验里指待分配的全部金额，不是“锅”"
+        },
+        {
+          "word": "wired",
+          "pos": "adj.",
+          "zh": "天生的；内在设定好的",
+          "note": "借用电路布线的比喻，be wired to do 指某行为像是出厂自带的本能"
+        }
+      ],
+      "phrases": [
+        {
+          "en": "hand over",
+          "zh": "交出；让渡",
+          "note": "动词短语，强调把原本握在自己手里的钱转交给对方"
+        },
+        {
+          "en": "be wired to",
+          "zh": "天生倾向于；本能地会……",
+          "note": "科普与心理学高频表达，用来描述看似与生俱来的心理倾向"
+        }
+      ],
+      "grammar": [
+        {
+          "label": "现在分词短语作状语 + 感官动词宾补",
+          "tag": "限定词避坑",
+          "focus": "Seeing proposers hand over nearly half the pot, an observer might conclude",
+          "body": "句首 Seeing 的逻辑主语与主句主语 an observer 一致，表示“当旁观者看到……”；感官动词 see 后接不带 to 的动词原形 hand over 作宾补，主句情态动词 might 暗示这一推论未必站得住脚。"
+        }
+      ]
+    },
+    "p2s2": {
+      "translation": "为了把真正的公平规范与策略性恐惧区分开来，研究者在一个名为“独裁者博弈”的精简变体中取消了回应者的否决权。",
+      "plainExplain": "说白了就是：提议者给一半，到底是真心善良，还是怕你翻脸拒绝、自己一分拿不到？为了剥离这两种动机，学者把你的否决权拔掉了——现在他说分多少就分多少，你只能照单全收。这句引出关键的对照实验设计。",
+      "readingSteps": [
+        {
+          "role": "不定式目的状语",
+          "en": "To separate genuine fairness norms from strategic fear,",
+          "zh": "为了把真正的公平规范与策略性恐惧区分开来，"
+        },
+        {
+          "role": "主句主干",
+          "en": "researchers removed the responder’s veto power",
+          "zh": "研究者取消了回应者的否决权"
+        },
+        {
+          "role": "地点／情境状语与过去分词定语",
+          "en": "in a streamlined variant called the dictator game.",
+          "zh": "在一个被称为“独裁者博弈”的精简变体中。"
+        }
+      ],
+      "vocab": [
+        {
+          "word": "streamlined",
+          "pos": "adj.",
+          "zh": "精简的；去掉多余环节的",
+          "note": "由 streamline（流线化、精简）转化而来，形容独裁者博弈砍掉了拒绝环节，只剩单向分配"
+        },
+        {
+          "word": "variant",
+          "pos": "n.",
+          "zh": "变体；改编版本",
+          "note": "实验经济学常用词，指在原实验基础上改动单个变量形成的新版本"
+        }
+      ],
+      "phrases": [
+        {
+          "en": "separate A from B",
+          "zh": "把 A 与 B 区分／剥离开来",
+          "note": "对照实验最常用的因果拆解表达，这里用来区分真实公平心与策略害怕"
+        },
+        {
+          "en": "veto power",
+          "zh": "否决权；一票否决的能力",
+          "note": "准确概括回应者在最后通牒博弈中“只要说不就双双归零”的筹码"
+        },
+        {
+          "en": "dictator game",
+          "zh": "独裁者博弈",
+          "note": "行为经济学经典对照实验：分配者单方面决定怎么分，接收者无权拒绝"
+        }
+      ],
+      "grammar": [
+        {
+          "label": "不定式表目的 + 过去分词后置定语",
+          "focus": "in a streamlined variant called the dictator game",
+          "body": "句首 To separate ... 作目的状语点明实验设计的用意；句末 called the dictator game 是过去分词短语作后置定语，等价于 which is called the dictator game，简洁命名这一对照范式。"
+        }
+      ]
+    },
+    "p2s3": {
+      "translation": "在丹尼尔·卡尼曼、杰克·克内奇和理查德·塞勒于 1986 年开展的里程碑实验——以及罗伯特·福赛斯等人于 1994 年进一步完善的实验——中，一旦接收者再也无法报复，平均让渡金额便大幅下降。",
+      "plainExplain": "说白了就是：一旦对方没法掀桌子，提议者立刻就不那么大方了，分出去的钱明显缩水。这句用 1986 年和 1994 年两项经典实验结果，直接证明了之前的“慷慨”里掺着不少“怕被报复”的算计。",
+      "readingSteps": [
+        {
+          "role": "实验背景介词短语",
+          "en": "In landmark experiments by Daniel Kahneman, Jack Knetsch, and Richard Thaler in 1986",
+          "zh": "在丹尼尔·卡尼曼、杰克·克内奇和理查德·塞勒 1986 年的里程碑实验中"
+        },
+        {
+          "role": "破折号补充修饰",
+          "en": "—and later refined by Robert Forsythe and colleagues in 1994—",
+          "zh": "——并在 1994 年由罗伯特·福赛斯及其同事进一步完善——"
+        },
+        {
+          "role": "主句主干",
+          "en": "average transfers dropped sharply",
+          "zh": "平均转账／分出金额大幅下降"
+        },
+        {
+          "role": "once 引导时间／条件状语从句",
+          "en": "once the recipient could no longer retaliate.",
+          "zh": "一旦接收者不再能够报复。"
+        }
+      ],
+      "vocab": [
+        {
+          "word": "landmark",
+          "pos": "adj.",
+          "zh": "里程碑式的；开创性的",
+          "note": "名词作定语修饰 experiments，指在学科史上确立基准的奠基之作"
+        },
+        {
+          "word": "refine",
+          "pos": "v.",
+          "zh": "改进；精细化；完善",
+          "note": "指 Forsythe 等人在 1994 年进一步控制了实验流程和激励细节，使结论更严谨"
+        },
+        {
+          "word": "retaliate",
+          "pos": "v.",
+          "zh": "报复；反击",
+          "note": "在博弈语境中特指通过拒绝报价让对方也空手而归的惩罚动作"
+        }
+      ],
+      "phrases": [
+        {
+          "en": "drop sharply",
+          "zh": "急剧下降；大幅滑落",
+          "note": "描述实验数据明显变化的经典动副搭配"
+        },
+        {
+          "en": "no longer",
+          "zh": "不再；再也不",
+          "note": "位于情态动词 could 与实义动词 retaliate 之间，突出前后规则变化"
+        }
+      ],
+      "grammar": [
+        {
+          "label": "长前置状语 + 破折号插叙 + once 状语从句",
+          "tag": "省略陷阱",
+          "focus": "—and later refined by Robert Forsythe and colleagues in 1994—average transfers dropped sharply",
+          "body": "本句真正主干推迟到破折号之后的 average transfers dropped sharply；破折号内的 refined 是过去分词，承接前面修饰 landmark experiments（省略了 which were），不要被长串人名带偏而找不到主句动词 dropped。"
+        }
+      ]
+    },
+    "p2s4": {
+      "translation": "即便如此，仍有许多“独裁者”分出了相当可观的一份，而不是全部揣进自己腰包，这证明最后通牒博弈中的慷慨兼有内化的公平感与防范高代价惩罚的理性审慎。",
+      "plainExplain": "说白了就是：话也不能说死——就算对方完全拿你没办法，还是有不少人主动分出一块而不是一毛不拔。所以最后通牒里的大方其实是两股力量合体：一半是心里真讲公平，一半是理智上怕挨揍。这句给第二段的“人性 vs 算计”之争下了精准结论。",
+      "readingSteps": [
+        {
+          "role": "让步过渡短语",
+          "en": "Even so,",
+          "zh": "即便如此，"
+        },
+        {
+          "role": "主句主干",
+          "en": "many dictators still shared a noticeable slice",
+          "zh": "许多独裁者仍然分出了显眼的一块"
+        },
+        {
+          "role": "对比排除结构",
+          "en": "rather than pocketing everything,",
+          "zh": "而不是把全部揣进自己兜里，"
+        },
+        {
+          "role": "现在分词结果状语与宾语从句",
+          "en": "proving that ultimatum generosity reflects a blend of internalized fairness and rational caution against costly punishment.",
+          "zh": "证明最后通牒中的慷慨反映了内化公平感与防范代价高昂惩罚的理性审慎的结合。"
+        }
+      ],
+      "vocab": [
+        {
+          "word": "pocket",
+          "pos": "v.",
+          "zh": "把……揣进腰包；独吞",
+          "note": "熟词僻义：此处作动词，生动形容把本该分配的钱全部据为己有"
+        },
+        {
+          "word": "internalized",
+          "pos": "adj.",
+          "zh": "内化的；融入自身准则的",
+          "note": "心理学核心词，指外部社会规范已经变成自己发自内心的自觉约束"
+        }
+      ],
+      "phrases": [
+        {
+          "en": "even so",
+          "zh": "即便如此；尽管这样",
+          "note": "承接上句“平均额大降”的事实，转折引出“但并没有降到零”的关键细节"
+        },
+        {
+          "en": "rather than",
+          "zh": "而不是",
+          "note": "此处后接动名词 pocketing，与前面的动作 shared 形成鲜明对照"
+        },
+        {
+          "en": "a blend of A and B",
+          "zh": "A 与 B 的混合／结合",
+          "note": "精准表达双因素共同作用，避免非黑即白的单一归因"
+        },
+        {
+          "en": "costly punishment",
+          "zh": "代价高昂的惩罚；利他性惩罚",
+          "note": "行为博弈核心概念：惩罚者自己也要承受损失，却仍愿意惩罚违规者"
+        }
+      ],
+      "grammar": [
+        {
+          "label": "现在分词作结果状语",
+          "focus": "proving that ultimatum generosity reflects a blend of internalized fairness and rational caution against costly punishment",
+          "body": "逗号后的 proving that ... 以整个前半句事实作逻辑主语，表示自然推导出的结论；介词短语 against costly punishment 紧跟在 rational caution 之后作后置定语，说明这种理性谨慎防备的对象是什么。"
+        }
+      ]
+    },
+    "p3s1": {
+      "translation": "然而，更深层的谜题落在回应者这一边：为什么会有人宁愿烧掉真金白银，只为了跟一个匿名陌生人赌气？",
+      "plainExplain": "说白了就是：提议者多给点还能用“怕被拒”解释，可真正让人想不通的是回应者——拒绝意味着自己一分钱也拿不到，为什么宁可自损一千，也要让素昧平生的对方不好过？这句顺滑地把焦点从提议者切到第三段的核心：回应者的心理机制。",
+      "readingSteps": [
+        {
+          "role": "主句主干（含转折插入语）",
+          "en": "The deeper puzzle, however, sits on the responder’s side:",
+          "zh": "然而，更深层的谜题在回应者这一边："
+        },
+        {
+          "role": "冒号后特殊疑问句主干",
+          "en": "why would anyone burn real cash",
+          "zh": "为什么会有人烧掉真金白银"
+        },
+        {
+          "role": "不定式目的状语",
+          "en": "just to spite an anonymous stranger?",
+          "zh": "仅仅为了跟一个匿名陌生人作对？"
+        }
+      ],
+      "vocab": [
+        {
+          "word": "spite",
+          "pos": "v.",
+          "zh": "刁难；故意让……难堪；跟……赌气",
+          "note": "常用作名词（in spite of），这里作动词，精准传神地写出“宁愿自己吃亏也要让你不痛快”的心态"
+        },
+        {
+          "word": "anonymous",
+          "pos": "adj.",
+          "zh": "匿名的；不知姓名的",
+          "note": "强调双方互不相识、未来也不会再见面，排除了“为了长远声誉而拒绝”的借口"
+        }
+      ],
+      "phrases": [
+        {
+          "en": "sit on ... side",
+          "zh": "落在……这一边；存在于……一方",
+          "note": "比喻用法，用动词 sit 替代平淡的 be，让问题落点更有空间感"
+        },
+        {
+          "en": "burn real cash",
+          "zh": "白白烧掉真金白银",
+          "note": "形象比喻拒绝报价时，回应者亲手放弃了原本稳稳到手的现金"
+        }
+      ],
+      "grammar": [
+        {
+          "label": "冒号引出设问 + 虚拟／情态 would",
+          "focus": "why would anyone burn real cash just to spite an anonymous stranger?",
+          "body": "冒号前先点明谜题所在，冒号后直接用完整问句展开具体问题；情态动词 would 带有强烈的不可思议与反问语气（“怎么会有人愿意……”），just to do 突出代价与动机之间的悬殊反差。"
+        }
+      ]
+    },
+    "p3s2": {
+      "translation": "经济学家恩斯特·费尔和克劳斯·施密特在 1999 年通过他们的“不公平厌恶”模型给出了一个颇具影响力的解释，认为人们会从失衡的结果中感受到实实在在的负效用——尤其是当自己吃亏的时候。",
+      "plainExplain": "说白了就是：传统经济学以为人只在乎口袋里多了几块钱，但这两位学者指出，人在乎“分得公不公平”本身——只要看着对方拿大头、自己拿小头，心里那种窝火劲儿就是实打实的痛苦，甚至比那两块钱的快乐还大。这句正式给出理论层面的核心答案。",
+      "readingSteps": [
+        {
+          "role": "主句主干",
+          "en": "Economists Ernst Fehr and Klaus Schmidt formalized one influential answer in 1999",
+          "zh": "经济学家恩斯特·费尔和克劳斯·施密特于 1999 年将一种有影响力的答案形式化"
+        },
+        {
+          "role": "方式介词短语",
+          "en": "through their model of inequity aversion,",
+          "zh": "通过他们的不公平厌恶模型，"
+        },
+        {
+          "role": "现在分词伴随状语与宾语从句",
+          "en": "arguing that people derive genuine disutility from lopsided outcomes",
+          "zh": "主张人们会从一边倒的失衡结果中产生真实的负效用"
+        },
+        {
+          "role": "破折号递进补充",
+          "en": "—especially when they come out on the short end.",
+          "zh": "——尤其是当他们落到吃亏那头的时候。"
+        }
+      ],
+      "vocab": [
+        {
+          "word": "formalize",
+          "pos": "v.",
+          "zh": "将……数学化／模型化；正式确立",
+          "note": "经济学高频词，指把心理直觉写成可计算、可检验的数学效用函数"
+        },
+        {
+          "word": "disutility",
+          "pos": "n.",
+          "zh": "负效用；不快感；心理损失",
+          "note": "dis-（负面）+ utility（效用），与“获得满足”相反，指让人难受的心理成本"
+        },
+        {
+          "word": "lopsided",
+          "pos": "adj.",
+          "zh": "一边倒的；严重失衡的",
+          "note": "原指物体一侧下垂倾斜，此处形象形容 9 比 1 这类悬殊分配"
+        }
+      ],
+      "phrases": [
+        {
+          "en": "inequity aversion",
+          "zh": "不公平厌恶",
+          "note": "Fehr & Schmidt (1999) 的标志性术语，包含“自己吃亏时的嫉妒厌恶”与“自己占便宜时的愧疚厌恶”"
+        },
+        {
+          "en": "derive ... from",
+          "zh": "从……中获得／产生……",
+          "note": "学术写作高频搭配，常与 utility、benefit、disutility 连用"
+        },
+        {
+          "en": "come out on the short end",
+          "zh": "落到吃亏的一头；分得最少",
+          "note": "地道英语习语（源自 draw the short end of the stick），生动指代处于劣势的分配结果"
+        }
+      ],
+      "grammar": [
+        {
+          "label": "现在分词补充论点 + 破折号限定条件",
+          "focus": "arguing that people derive genuine disutility from lopsided outcomes—especially when they come out on the short end",
+          "body": "arguing that ... 作伴随状语，展开说明模型的核心主张；破折号后省略了主句部分，只保留 especially when ... 时间／条件从句，精准刻画模型中“吃亏型不公平比占便宜型不公平更让人难受”的不对称性。"
+        }
+      ]
+    },
+    "p3s3": {
+      "translation": "按照这一观点，拒绝抠门的报价是一种代价高昂的惩罚，即便个人要承受损失，它依然在维护社会规范。",
+      "plainExplain": "说白了就是：拒绝那两块钱并不是“犯傻”，而是在花自己的钱给对方上一课，守住“不能欺负人”的规矩。这句承接上句的不公平厌恶模型，点出拒绝行为在群体层面维护公平秩序的功能。",
+      "readingSteps": [
+        {
+          "role": "视角介词短语",
+          "en": "Under this view,",
+          "zh": "在这一观点下，"
+        },
+        {
+          "role": "动名词主语",
+          "en": "rejecting a stingy offer",
+          "zh": "拒绝一份抠门的报价"
+        },
+        {
+          "role": "主句系表结构",
+          "en": "is a form of costly punishment",
+          "zh": "是一种代价高昂的惩罚"
+        },
+        {
+          "role": "that 定语从句",
+          "en": "that enforces social norms even at a personal loss.",
+          "zh": "即便以个人损失为代价也在维系社会规范。"
+        }
+      ],
+      "vocab": [
+        {
+          "word": "stingy",
+          "pos": "adj.",
+          "zh": "小气的；吝啬的；抠门的",
+          "note": "发音注意 g 发 /dʒ/，口语与书面皆宜，比 small 更能传达“给得太寒酸”的评价色彩"
+        },
+        {
+          "word": "enforce",
+          "pos": "v.",
+          "zh": "执行；强制维护；使……得以遵守",
+          "note": "常与 law、rule、social norms 搭配，强调靠惩戒机制让规矩真正长出牙齿"
+        }
+      ],
+      "phrases": [
+        {
+          "en": "under this view",
+          "zh": "按照这一观点；从这一视角来看",
+          "note": "this view 回指前一句 Fehr 与 Schmidt 的不公平厌恶模型"
+        },
+        {
+          "en": "at a personal loss",
+          "zh": "以个人损失为代价；自己吃着亏",
+          "note": "at a ... loss / cost 是表代价的固定介词结构，前面加 even 强化牺牲感"
+        }
+      ],
+      "grammar": [
+        {
+          "label": "动名词短语作主语 + 限制性定语从句",
+          "tag": "重点复现",
+          "focus": "rejecting a stingy offer is a form of costly punishment that enforces social norms",
+          "body": "动名词短语 rejecting a stingy offer 整体充当单数主语，故系动词用 is；定语从句 that enforces social norms 修饰先行词 costly punishment，解释这种自损式惩罚为何具有社会意义。"
+        }
+      ]
+    },
+    "p3s4": {
+      "translation": "艾伦·桑菲及其同事在 2003 年的脑成像研究又增添了一个引人注目的转折：不公平的报价强烈激活了前脑岛——一个与生理厌恶和愤怒紧密相关的脑区。",
+      "plainExplain": "说白了就是：不光经济学家这么建模型，神经科学家把人推进核磁共振仪里一扫，发现看到侮辱性低价时，大脑里管“恶心、反胃、冒火”的部位会瞬间亮起来。这句把论证从经济学模型推进到硬核神经科学证据。",
+      "readingSteps": [
+        {
+          "role": "主句主干",
+          "en": "Brain-imaging work by Alan Sanfey and colleagues in 2003 added a striking twist:",
+          "zh": "艾伦·桑菲及其同事 2003 年的脑成像研究增添了一个引人注目的转折："
+        },
+        {
+          "role": "冒号后解释句主干",
+          "en": "unfair offers triggered strong activity in the anterior insula,",
+          "zh": "不公平报价在前脑岛中触发了强烈活动，"
+        },
+        {
+          "role": "同位语与过去分词定语",
+          "en": "a region tied to visceral disgust and anger.",
+          "zh": "一个与发自肺腑的厌恶和愤怒相关的脑区。"
+        }
+      ],
+      "vocab": [
+        {
+          "word": "trigger",
+          "pos": "v.",
+          "zh": "触发；激起；引发",
+          "note": "神经科学与心理学高频动词，强调外界刺激迅速点燃内在生理或情绪反应"
+        },
+        {
+          "word": "visceral",
+          "pos": "adj.",
+          "zh": "发自肺腑的；本能的；生理性的",
+          "note": "原指“内脏的”，常与 disgust、reaction、fear 搭配，形容不经理性思考就涌上来的强烈感受"
+        }
+      ],
+      "phrases": [
+        {
+          "en": "anterior insula",
+          "zh": "前脑岛",
+          "note": "大脑皮层深处与厌恶感、痛觉情绪及不公平感受密切相关的关键区域"
+        },
+        {
+          "en": "be tied to",
+          "zh": "与……紧密相关／绑定",
+          "note": "此处以过去分词短语 tied to 作后置定语，说明前脑岛的功能归属"
+        }
+      ],
+      "grammar": [
+        {
+          "label": "冒号解释 + 名词同位语 + 过去分词定语",
+          "focus": "the anterior insula, a region tied to visceral disgust and anger",
+          "body": "冒号后的完整分句具体交代 twist 的内容；逗号后的 a region ... 是专业术语 the anterior insula 的同位语，用通俗功能说明帮非医学读者立刻读懂该脑区的作用，tied to 省略了 which is。"
+        }
+      ]
+    },
+    "p3s5": {
+      "translation": "关键在于，当一模一样的抠门分法来自电脑而非人类搭档时，这种神经剧烈反应要弱得多，这表明被感知到的意图比单纯的收益不均本身刺痛得多。",
+      "plainExplain": "说白了就是：同样只分你 1 块钱，如果是电脑随机抽出来的，你顶多觉得倒霉；可如果是活生生的人故意这么分，你立马觉得受到了羞辱。这句揭示了全课最核心的心理洞察：让人掀桌子的往往不是少拿那几块钱，而是“你居然敢这么轻视我”的意图。",
+      "readingSteps": [
+        {
+          "role": "评注副词与主句主干",
+          "en": "Crucially, that neural flare-up was far weaker",
+          "zh": "关键的是，那种神经剧烈激活要弱得多"
+        },
+        {
+          "role": "when 时间／条件状语从句",
+          "en": "when the exact same stingy split came from a computer rather than a human partner,",
+          "zh": "当一模一样的抠门分法来自一台电脑而非人类搭档时，"
+        },
+        {
+          "role": "现在分词结果状语与宾语从句",
+          "en": "showing that perceived intent stings far more than an unequal payoff alone.",
+          "zh": "表明被感知到的意图比单纯的不均收益本身要刺痛得多。"
+        }
+      ],
+      "vocab": [
+        {
+          "word": "flare-up",
+          "pos": "n.",
+          "zh": "骤然爆发；剧烈增强",
+          "note": "常用于形容火势、炎症或大脑活动突然飙升，精准回指前句前脑岛的强烈激活"
+        },
+        {
+          "word": "sting",
+          "pos": "v.",
+          "zh": "刺痛；令人难受",
+          "note": "原指蜜蜂蜇刺，引申为心理上被侮辱、被轻视时的扎心感"
+        },
+        {
+          "word": "payoff",
+          "pos": "n.",
+          "zh": "收益；回报",
+          "note": "博弈论最基础的术语，指参与者在某一结局下获得的最终得失"
+        }
+      ],
+      "phrases": [
+        {
+          "en": "perceived intent",
+          "zh": "被感知到的意图；对方显得怀有的居心",
+          "note": "过去分词 perceived 作前置定语，强调决定情绪的是“接收者解读出的恶意”"
+        },
+        {
+          "en": "far more than",
+          "zh": "远胜于；比……强得多",
+          "note": "far 修饰比较级 more，加强“意图比钱本身更伤人”的对比力度"
+        }
+      ],
+      "grammar": [
+        {
+          "label": "比较级修饰 + 副词 alone 后置限定",
+          "tag": "限定词避坑",
+          "focus": "showing that perceived intent stings far more than an unequal payoff alone",
+          "body": "句末 alone 紧跟在名词短语 an unequal payoff 之后，意为“仅仅、单靠”，不是“孤独的”；它精准划定了边界：并不是钱分得不均毫无影响，而是单靠结果不均远不足以引发同等程度的愤怒。"
+        }
+      ]
+    },
+    "p4s1": {
+      "translation": "如果说公平直觉在大学实验室里显得放之四海而皆准，那么跨文化田野调查则揭示出它们绝非一成不变。",
+      "plainExplain": "说白了就是：前面这些实验大多是欧美大学生做的，你可能会以为全世界人类对公平的标准都差不多——但走出象牙塔去不同文化里一测，差别大得惊人。这句作为第四段总起句，把视角从实验室拉向全球跨文化边界。",
+      "readingSteps": [
+        {
+          "role": "If 让步对比从句",
+          "en": "If fairness intuitions feel universal inside university labs,",
+          "zh": "如果说公平直觉在大学实验室里显得普遍一致，"
+        },
+        {
+          "role": "主句主谓",
+          "en": "cross-cultural fieldwork reveals",
+          "zh": "跨文化田野调查揭示出"
+        },
+        {
+          "role": "that 宾语从句",
+          "en": "that they are anything but fixed in stone.",
+          "zh": "它们绝非一成不变。"
+        }
+      ],
+      "vocab": [
+        {
+          "word": "intuition",
+          "pos": "n.",
+          "zh": "直觉；本能判断",
+          "note": "复数 intuitions 指人们不假思索就能冒出来的公平感受"
+        },
+        {
+          "word": "fieldwork",
+          "pos": "n.",
+          "zh": "田野调查；实地考察",
+          "note": "人类学与社会学核心词，与前文的 university labs 形成空间对比"
+        }
+      ],
+      "phrases": [
+        {
+          "en": "anything but",
+          "zh": "绝不；根本不是",
+          "note": "高频易错否定短语！不是“除了……任何东西”，而是强烈否定后面的形容词或名词"
+        },
+        {
+          "en": "fixed in stone",
+          "zh": "一成不变；板上钉钉（常作 set/fixed in stone）",
+          "note": "比喻像刻在石头上一样无法更改，与 anything but 连用表示“大有弹性、随文化而变”"
+        }
+      ],
+      "grammar": [
+        {
+          "label": "修辞性 If 让步对照 + anything but 强否定",
+          "tag": "限定词避坑",
+          "focus": "If fairness intuitions feel universal inside university labs, cross-cultural fieldwork reveals that they are anything but fixed in stone",
+          "body": "句首 If 并非表达条件假设，而是学术议论文常用的“如果说前者如此，那么后者则……”的让步对照；从句中的 they 回指 fairness intuitions，切忌把 anything but 误译成肯定含义。"
+        }
+      ]
+    },
+    "p4s2": {
+      "translation": "在 2001 至 2005 年间，人类学家约瑟夫·亨里奇和一支跨学科团队把最后通牒博弈带到了横跨非洲、亚马孙流域、大洋洲和亚洲的十五个小规模社会。",
+      "plainExplain": "说白了就是：为了检验“公平观到底是不是天生的”，人类学家和经济学家组队背着实验工具，跑遍四大洲十五个远离现代大都市的部落和村落做实地测试。这句交代这项著名跨文化研究的时间、团队与覆盖范围。",
+      "readingSteps": [
+        {
+          "role": "时间状语",
+          "en": "Between 2001 and 2005,",
+          "zh": "在 2001 年至 2005 年间，"
+        },
+        {
+          "role": "主句主语",
+          "en": "anthropologist Joseph Henrich and an interdisciplinary team",
+          "zh": "人类学家约瑟夫·亨里奇和一支跨学科团队"
+        },
+        {
+          "role": "主句谓语与宾语",
+          "en": "brought the ultimatum game to fifteen small-scale societies",
+          "zh": "把最后通牒博弈带到了十五个小规模社会"
+        },
+        {
+          "role": "地理范围后置定语",
+          "en": "across Africa, Amazonia, Oceania, and Asia.",
+          "zh": "横跨非洲、亚马孙流域、大洋洲和亚洲。"
+        }
+      ],
+      "vocab": [
+        {
+          "word": "interdisciplinary",
+          "pos": "adj.",
+          "zh": "跨学科的",
+          "note": "inter-（之间）+ discipline（学科）+ -ary，指人类学家与经济学家联手合作"
+        },
+        {
+          "word": "anthropologist",
+          "pos": "n.",
+          "zh": "人类学家",
+          "note": "词根 anthrop-（人类）+ -log-（研究）+ -ist（专家）"
+        }
+      ],
+      "phrases": [
+        {
+          "en": "small-scale societies",
+          "zh": "小规模社会（如狩猎采集、游牧或小农社区）",
+          "note": "人类学标准术语，用来与工业化大城市样本相对照"
+        },
+        {
+          "en": "bring ... to",
+          "zh": "把……带到／引入……",
+          "note": "这里指把原本只限于高校机房的博弈实验带到偏远社区实地开展"
+        }
+      ],
+      "grammar": [
+        {
+          "label": "介词短语作后置定语 + 并列专有名词",
+          "focus": "fifteen small-scale societies across Africa, Amazonia, Oceania, and Asia",
+          "body": "across 引导的地理介词短语紧跟在 fifteen small-scale societies 之后作后置定语，说明这些社区的广泛分布，避免让读者误以为样本只局限在某一个偏远地区。"
+        }
+      ]
+    },
+    "p4s3": {
+      "translation": "没有任何一个地方的参与者表现得像教科书理论中纯粹自利的基准那样，但平均报价和拒绝率在不同社区之间差异极大。",
+      "plainExplain": "说白了就是：这场全球实验得出两个同时成立的结论——第一，全世界没有哪个族群真像传统经济学假设的那样极端自私；第二，各个地方怎么出价、容不容忍低价，差别却天壤之别。这句先总括宏观发现，下面两句马上举一低一高两个极端社区的例子。",
+      "readingSteps": [
+        {
+          "role": "否定副词前置引发部分倒装",
+          "en": "Nowhere did participants behave",
+          "zh": "没有任何地方的参与者表现得"
+        },
+        {
+          "role": "方式比较状语",
+          "en": "like the purely selfish benchmark of textbook theory,",
+          "zh": "像教科书理论中纯粹自利的基准那样，"
+        },
+        {
+          "role": "yet 转折并列分句",
+          "en": "yet average offers and rejection rates varied dramatically from one community to the next.",
+          "zh": "但平均报价和拒绝率在不同社区之间差异极大。"
+        }
+      ],
+      "vocab": [
+        {
+          "word": "benchmark",
+          "pos": "n.",
+          "zh": "基准；参照标准",
+          "note": "原指测量高程的水准点，在科学论文里常指拿来做对比的理论基线"
+        },
+        {
+          "word": "dramatically",
+          "pos": "adv.",
+          "zh": "显著地；剧烈地；悬殊地",
+          "note": "在数据描述中不指“戏剧性地”，而是指数值跨度非常大"
+        }
+      ],
+      "phrases": [
+        {
+          "en": "from one ... to the next",
+          "zh": "从一个……到另一个……；在各个……之间",
+          "note": "地道表达群体间差异的短语，比 between different communities 更有流动性"
+        },
+        {
+          "en": "rejection rate",
+          "zh": "拒绝率",
+          "note": "实验指标术语，与 average offers（平均报价）成对衡量博弈行为"
+        }
+      ],
+      "grammar": [
+        {
+          "label": "否定副词 Nowhere 置于句首引起部分倒装",
+          "tag": "重点复现",
+          "focus": "Nowhere did participants behave like the purely selfish benchmark",
+          "body": "否定意义副词 Nowhere 提前到句首强调“无一例外”，必须把助动词 did 提到主语 participants 之前构成部分倒装，原顺序为 participants behaved nowhere like ...；后半句用 yet 转折引出文化差异。"
+        }
+      ]
+    },
+    "p4s4": {
+      "translation": "在秘鲁的马奇根加人中——那里的家庭大多各自谋生——提议者只给出勉强四分之一的份额，而回应者几乎从不拒绝低报价。",
+      "plainExplain": "说白了就是：秘鲁马奇根加人平时各过各的小日子，很少跟外人合作分东西，所以到了博弈里，出价方只给大概四分之一，接招方也觉得“白捡的干嘛不要”，几乎不拒绝。这句给出跨文化谱系的“低分享、低拒绝”一端。",
+      "readingSteps": [
+        {
+          "role": "社区背景介词短语",
+          "en": "Among the Machiguenga of Peru,",
+          "zh": "在秘鲁的马奇根加人当中，"
+        },
+        {
+          "role": "非限制性定语从句",
+          "en": "where households largely fend for themselves,",
+          "zh": "那里的家庭大多各自谋生、"
+        },
+        {
+          "role": "第一并列主句",
+          "en": "proposers offered barely a quarter of the stake",
+          "zh": "提议者只给出勉强四分之一的赌注／奖金"
+        },
+        {
+          "role": "第二并列主句",
+          "en": "and responders almost never rejected low splits.",
+          "zh": "而回应者几乎从不拒绝低分额。"
+        }
+      ],
+      "vocab": [
+        {
+          "word": "barely",
+          "pos": "adv.",
+          "zh": "勉强；仅仅；几乎不到",
+          "note": "带向下限定的语气，强调 25% 已经很低，远低于西方实验室常见的 40%–50%"
+        },
+        {
+          "word": "stake",
+          "pos": "n.",
+          "zh": "赌注；待分配的总金额",
+          "note": "与前文的 pot 同义替换，在博弈实验中指放在桌上待分配的钱"
+        }
+      ],
+      "phrases": [
+        {
+          "en": "fend for themselves",
+          "zh": "自谋生路；各自顾各自",
+          "note": "固定动词短语 fend for oneself，形象说明该社区家庭高度独立、缺乏日常对外合作"
+        },
+        {
+          "en": "a quarter of",
+          "zh": "四分之一",
+          "note": "分数表达，与前文 forty to fifty percent 形成直观数字落差"
+        }
+      ],
+      "grammar": [
+        {
+          "label": "where 引导非限制性定语从句解释背景",
+          "focus": "Among the Machiguenga of Peru, where households largely fend for themselves,",
+          "body": "逗号后的 where 修饰前文社区 the Machiguenga of Peru，等价于 in which，在进入主句数据前先交代“家庭各自为政”的生态经济背景，为后面的低出价与低拒绝埋下因果线索。"
+        }
+      ]
+    },
+    "p4s5": {
+      "translation": "相比之下，在印度尼西亚拉马莱拉等捕鲸社区——其生存依赖于紧密协作的分配——报价常常超过奖金池的一半，这把日常市场融入度与协作习惯直接和公平规范联系了起来。",
+      "plainExplain": "说白了就是：反过来，印尼拉马莱拉人靠大伙儿一起出海捕鲸活命，打到鲸鱼必须按规矩分给全村，所以他们玩游戏时甚至经常给出超过一半的钱！这句与前一句形成强烈对照，点透了跨文化研究的大结论：公平感不是凭空冒出来的，而是跟着日常怎么合作、怎么交易长出来的。",
+      "readingSteps": [
+        {
+          "role": "对比衔接短语与地点状语",
+          "en": "By contrast, in whale-hunting communities like the Lamalera of Indonesia",
+          "zh": "相比之下，在印尼拉马莱拉这样的捕鲸社区中"
+        },
+        {
+          "role": "破折号内 whose 定语从句",
+          "en": "—whose survival depends on tightly coordinated sharing—",
+          "zh": "——他们的生存依赖于紧密协作的分配——"
+        },
+        {
+          "role": "主句主干",
+          "en": "offers frequently exceeded half the pot,",
+          "zh": "报价常常超过奖金池的一半，"
+        },
+        {
+          "role": "现在分词结果状语",
+          "en": "linking everyday market integration and cooperation directly to fairness norms.",
+          "zh": "将日常的市场融入与合作直接和公平规范联系起来。"
+        }
+      ],
+      "vocab": [
+        {
+          "word": "exceed",
+          "pos": "v.",
+          "zh": "超过；超出",
+          "note": "及物动词，直接接宾语 half the pot，不要多加介词 over"
+        },
+        {
+          "word": "coordinated",
+          "pos": "adj.",
+          "zh": "协调一致的；协同配合的",
+          "note": "过去分词作定语修饰 sharing，体现集体捕鲸后严格按角色分肉的协作秩序"
+        }
+      ],
+      "phrases": [
+        {
+          "en": "by contrast",
+          "zh": "相比之下；与之相反",
+          "note": "精准衔接上句的马奇根加人，拉出光谱的另一端"
+        },
+        {
+          "en": "depend on",
+          "zh": "依赖；取决于",
+          "note": "说明捕鲸社区的生死存亡与协作分配密不可分"
+        },
+        {
+          "en": "market integration",
+          "zh": "市场融入度",
+          "note": "Henrich 等人研究的核心解释变量之一：社区日常参与市场交换越频繁，越容易形成面向陌生人的公平规范"
+        },
+        {
+          "en": "link A to B",
+          "zh": "把 A 与 B 联系起来",
+          "note": "linking ... directly to ... 作结果状语，收束整段跨文化论证"
+        }
+      ],
+      "grammar": [
+        {
+          "label": "whose 所属格定语从句 + 现在分词收束结论",
+          "tag": "重点复现",
+          "focus": "—whose survival depends on tightly coordinated sharing—offers frequently exceeded half the pot, linking",
+          "body": "破折号内的 whose 指代前面的 whale-hunting communities，作 survival 的定语；主句后逗号接现在分词 linking ...，把整个“社区日常协作与实验高报价并行”的现象升华为“日常经济形态塑造公平规范”的普遍规律。"
+        }
+      ]
+    },
+    "p5s1": {
+      "translation": "批评者自然会怀疑：当赌注从零花钱一路涨到一个月的房租时，这种道德义愤还能撑得住吗？",
+      "plainExplain": "说白了就是：有人马上会挑刺——“10 块钱里拒掉 2 块当然硬气，反正也就少喝半杯咖啡；要是桌上摆着一整月工资，分你两成你也舍得不要吗？”这句顺理成章地引出第五段对“高赌注边界”的检验。",
+      "readingSteps": [
+        {
+          "role": "主句主谓",
+          "en": "Critics naturally wondered",
+          "zh": "批评者自然感到怀疑"
+        },
+        {
+          "role": "whether 宾语从句",
+          "en": "whether moral outrage survives",
+          "zh": "道德义愤是否还能存续"
+        },
+        {
+          "role": "when 时间／条件状语从句",
+          "en": "when the stakes climb from pocket money to a month’s rent.",
+          "zh": "当赌注从零花钱攀升到一个月房租的时候。"
+        }
+      ],
+      "vocab": [
+        {
+          "word": "outrage",
+          "pos": "n.",
+          "zh": "义愤；震怒；强烈不满",
+          "note": "比 anger 更强调“因触犯公平或道德底线而燃起的愤怒”"
+        },
+        {
+          "word": "survive",
+          "pos": "v.",
+          "zh": "经受住；留存下来",
+          "note": "熟词僻义：这里不是“活下来”，而是指“公平义愤在高额金钱面前是否依然扛得住”"
+        }
+      ],
+      "phrases": [
+        {
+          "en": "moral outrage",
+          "zh": "道德义愤",
+          "note": "概括回应者面对不公分配时的情绪冲动"
+        },
+        {
+          "en": "pocket money",
+          "zh": "零花钱；小钱",
+          "note": "与后面的 a month’s rent 形成鲜明的金额量级对比"
+        },
+        {
+          "en": "climb from A to B",
+          "zh": "从 A 攀升至 B",
+          "note": "动词 climb 生动写出实验金额大幅抬升的过程"
+        }
+      ],
+      "grammar": [
+        {
+          "label": "whether 引导宾语从句 + 一般现在时表普遍检验",
+          "focus": "wondered whether moral outrage survives when the stakes climb",
+          "body": "主句用过去时 wondered 叙述学界历史质疑，但 whether 从句与 when 从句使用一般现在时 survives 和 climb，突出这是一个跨越具体实验、关乎人性普遍边界的持续性问题。"
+        }
+      ]
+    },
+    "p5s2": {
+      "translation": "莉萨·卡梅伦于 1999 年在印度尼西亚开展的高赌注实验，以及罗伯特·斯洛尼姆和阿尔文·罗斯于 1998 年在斯洛伐克进行的实验，把这一质疑送上了考场。",
+      "plainExplain": "说白了就是：为了回答这个质疑，学者们专程跑到当时物价和工资较低的印尼和斯洛伐克，用有限的科研经费摆出相当于当地人好几周甚至几个月收入的巨款，真刀真枪测了一把。这句交代检验高赌注边界的两项经典实证研究。",
+      "readingSteps": [
+        {
+          "role": "主语核心",
+          "en": "High-stakes experiments",
+          "zh": "高赌注实验"
+        },
+        {
+          "role": "并列过去分词后置定语",
+          "en": "conducted by Lisa Cameron in Indonesia in 1999 and by Robert Slonim and Alvin Roth in Slovakia in 1998",
+          "zh": "由莉萨·卡梅伦 1999 年在印尼开展、以及由罗伯特·斯洛尼姆和阿尔文·罗斯 1998 年在斯洛伐克开展的"
+        },
+        {
+          "role": "主句谓语与宾语",
+          "en": "put that doubt to the test.",
+          "zh": "把那个质疑付诸检验。"
+        }
+      ],
+      "vocab": [
+        {
+          "word": "high-stakes",
+          "pos": "adj.",
+          "zh": "高赌注的；利害重大的",
+          "note": "复合形容词作前置定语，注意 stakes 保留复数形式"
+        }
+      ],
+      "phrases": [
+        {
+          "en": "put ... to the test",
+          "zh": "把……付诸检验；考验……",
+          "note": "学术与新闻写作常用习语，that doubt 回指前一句“高额金钱下义愤是否还会存续”的疑问"
+        }
+      ],
+      "grammar": [
+        {
+          "label": "长后置定语隔开主谓 + 共享过去分词",
+          "tag": "省略陷阱",
+          "focus": "High-stakes experiments conducted by Lisa Cameron in Indonesia in 1999 and by Robert Slonim and Alvin Roth in Slovakia in 1998 put",
+          "body": "本句主语是 High-stakes experiments，真正谓语动词是句末的过去式 put（不要误以为 conducted 是主句谓语）；conducted 同时管辖 and 连接的两个 by 介词短语，清晰列出两项独立实验的作者、地点与年份。"
+        }
+      ]
+    },
+    "p5s3": {
+      "translation": "当奖金池膨胀到相当于当地数周工资时，回应者拒绝不公平报价的意愿明显降低，这证实原则在沉重的经济压力下确实会弯腰。",
+      "plainExplain": "说白了就是：钱真大到能顶半个月甚至一个月工资时，大家确实没那么容易甩手走人了——哪怕觉得分得不公平，咬咬牙收下的人还是变多了。这句如实呈现了原则的现实边界：金钱压力够大时，骨气确实会打折。",
+      "readingSteps": [
+        {
+          "role": "when 时间状语从句",
+          "en": "When the pot swelled to several weeks of local wages,",
+          "zh": "当奖金池膨胀到当地数周工资时，"
+        },
+        {
+          "role": "主句主干",
+          "en": "responders became noticeably less willing to turn down unequal offers,",
+          "zh": "回应者变得明显不那么愿意拒绝不公平的报价，"
+        },
+        {
+          "role": "现在分词结果状语与宾语从句",
+          "en": "confirming that principle does bend under severe financial pressure.",
+          "zh": "证实原则在沉重的经济压力下确实会妥协弯曲。"
+        }
+      ],
+      "vocab": [
+        {
+          "word": "swell",
+          "pos": "v.",
+          "zh": "膨胀；大幅增大",
+          "note": "比 increase 更有体量感，形容桌上的钱像雪球一样滚大到不容忽视"
+        },
+        {
+          "word": "bend",
+          "pos": "v.",
+          "zh": "弯曲；退让；妥协",
+          "note": "比喻用法，指原则并非彻底折断消失，而是在重压之下发生松动与退让"
+        }
+      ],
+      "phrases": [
+        {
+          "en": "be willing to",
+          "zh": "愿意做……",
+          "note": "前面加上 noticeably less，精准表达“拒绝意愿显著下降（但并非归零）”的渐变趋势"
+        },
+        {
+          "en": "turn down",
+          "zh": "拒绝",
+          "note": "与 p1s2 呼应复现，指回应者否决提议"
+        },
+        {
+          "en": "under severe financial pressure",
+          "zh": "在沉重的经济压力下",
+          "note": "under + 压力类名词，说明原则松动的具体外部条件"
+        }
+      ],
+      "grammar": [
+        {
+          "label": "助动词 does 强调谓语 + 比较级限定",
+          "tag": "限定词避坑",
+          "focus": "confirming that principle does bend under severe financial pressure",
+          "body": "宾语从句中的 does 并非疑问或否定助动词，而是放在实义动词原形 bend 前加强肯定语气，意为“确实会弯腰”；注意主句用的是 less willing 而非 unwilling，保留了“只是比例下降、并非人人妥协”的严谨度。"
+        }
+      ]
+    },
+    "p5s4": {
+      "translation": "然而，即便面对如此高耸的赌注，提议者依然极少敢只给出区区几分钱，这说明即便金额变得十分严肃，公平预期和对报复的忌惮仍然牢牢锚定着讨价还价。",
+      "plainExplain": "说白了就是：别以为大钱面前公平就彻底失效了——提议者心里清楚，就算对方拒绝率变低，万一真把人惹毛了，自己可是要赔掉一整月工资！所以他们照样不敢开出离谱的低价。这句给第五段收了个漂亮的回马枪，完整界定了高赌注下的博弈均衡。",
+      "readingSteps": [
+        {
+          "role": "转折与让步状语",
+          "en": "Yet even at those towering stakes,",
+          "zh": "然而，即便在那样高耸的赌注下，"
+        },
+        {
+          "role": "主句主干",
+          "en": "proposers still rarely dared to offer mere pennies,",
+          "zh": "提议者仍然极少敢只给区区几分钱，"
+        },
+        {
+          "role": "现在分词结果状语与宾语从句",
+          "en": "suggesting that fairness expectations and fear of retaliation continue to anchor bargaining",
+          "zh": "表明公平预期与对报复的忌惮继续锚定着讨价还价"
+        },
+        {
+          "role": "时间状语从句",
+          "en": "long after the numbers grow serious.",
+          "zh": "即便在金额变得严肃庞大很久之后。"
+        }
+      ],
+      "vocab": [
+        {
+          "word": "towering",
+          "pos": "adj.",
+          "zh": "高耸的；极其庞大的",
+          "note": "原指高大耸立的建筑或山峰，此处生动比喻高达数周工资的巨额赌注"
+        },
+        {
+          "word": "anchor",
+          "pos": "v.",
+          "zh": "锚定；稳固支撑；定下基准",
+          "note": "熟词僻义：作动词指像船锚一样把谈判双方的出价范围牢牢固定在合理区间附近"
+        }
+      ],
+      "phrases": [
+        {
+          "en": "mere pennies",
+          "zh": "区区几美分；微不足道的零头",
+          "note": "mere 强调金额小到寒酸，呼应第一段标准理论预测的“一美分”"
+        },
+        {
+          "en": "fear of retaliation",
+          "zh": "对报复的忌惮／恐惧",
+          "note": "与第二段的 retaliate 同族复现，说明报复威慑在高赌注下反而代价更吓人"
+        },
+        {
+          "en": "long after",
+          "zh": "在……很久之后；远远超出……之后",
+          "note": "引导时间状语从句，强调公平锚定效应的持久性，并不会随着金额放大而消失"
+        }
+      ],
+      "grammar": [
+        {
+          "label": "否定副词 rarely 限定 + 现在分词推论",
+          "tag": "限定词避坑",
+          "focus": "proposers still rarely dared to offer mere pennies, suggesting that",
+          "body": "副词 rarely（极少）与 still 叠用，严谨说明“并非绝对没人试探，而是绝大多数提议者不敢冒这个险”；宾语从句主语由 fairness expectations 和 fear of retaliation 并列构成，故谓语用复数 continue。"
+        }
+      ]
+    },
+    "p6s1": {
+      "translation": "这种机制绝不只是实验室里的奇闻趣事——每当公司拟定薪资方案、平台提高抽成比例，或者合伙人分配共同功劳时，同样的动态都在现实中上演。",
+      "plainExplain": "说白了就是：别把最后通牒博弈当成象牙塔里的纸上游戏——你平时找工作谈薪水、外卖平台涨抽成、同事合伙分功劳，背后全是同一套“公平底线被踩穿就会谈崩”的剧本。这句开启收尾段，把实验结论无缝拉回日常生活与商业场景。",
+      "readingSteps": [
+        {
+          "role": "句首否定状语",
+          "en": "Far from being a laboratory curiosity,",
+          "zh": "远非只是实验室里的奇闻，"
+        },
+        {
+          "role": "主句主谓",
+          "en": "this same dynamic plays out",
+          "zh": "这同一套动态机制就会上演"
+        },
+        {
+          "role": "whenever 并列时间状语从句",
+          "en": "whenever companies draft salary offers, platforms raise commission fees, or partners divide joint credit.",
+          "zh": "每当公司拟定薪资报价、平台提高抽成费用，或合伙人分配共同功劳时。"
+        }
+      ],
+      "vocab": [
+        {
+          "word": "curiosity",
+          "pos": "n.",
+          "zh": "奇闻；稀奇玩意儿",
+          "note": "熟词僻义：作可数名词带 a 时不是“好奇心”，而是指“仅供猎奇的稀罕现象”"
+        },
+        {
+          "word": "commission",
+          "pos": "n.",
+          "zh": "佣金；抽成",
+          "note": "平台经济高频词，commission fees 指网约车、外卖或应用商店抽取的服务提成"
+        },
+        {
+          "word": "credit",
+          "pos": "n.",
+          "zh": "功劳；荣誉归属",
+          "note": "熟词僻义：这里不是“信用”或“学分”，joint credit 指合作项目共同赢得的功劳"
+        }
+      ],
+      "phrases": [
+        {
+          "en": "far from being",
+          "zh": "远非……；绝不是……",
+          "note": "句首强否定转折结构，迅速扭转“实验离现实很远”的刻板印象"
+        },
+        {
+          "en": "play out",
+          "zh": "上演；发生并展开",
+          "note": "不及物动词短语，常用来形容某种博弈机制在真实世界里反复重演"
+        }
+      ],
+      "grammar": [
+        {
+          "label": "Far from doing 状语 + whenever 三重并列从句",
+          "focus": "whenever companies draft salary offers, platforms raise commission fees, or partners divide joint credit",
+          "body": "句首 Far from being ... 的逻辑主语与主句主语 this same dynamic 一致；whenever 后用逗号与 or 并列了三个结构工整的主谓宾短句（职场、平台、合作），节奏利落地把理论映射到三大现实场景。"
+        }
+      ]
+    },
+    "p6s2": {
+      "translation": "在一张整洁的电子表格上，一份带有侮辱性的低薪或一边倒的合同看起来可能仍然严格优于空手而归。",
+      "plainExplain": "说白了就是：只看 Excel 账本的话，老板压价给你的低薪、平台给你的苛刻合同，哪怕再不厚道，好歹也比没工作、没单子多赚点钱，按纯算账逻辑你似乎该签字。这句把第一段的“一美分胜过零”搬进商业表格，为下一句的现实崩盘做反差铺垫。",
+      "readingSteps": [
+        {
+          "role": "视角地点状语",
+          "en": "On a tidy spreadsheet,",
+          "zh": "在一张整洁的电子表格上，"
+        },
+        {
+          "role": "并列主语",
+          "en": "an insulting wage or a one-sided contract",
+          "zh": "一份侮辱性的薪资或一份一边倒的合同"
+        },
+        {
+          "role": "系表结构",
+          "en": "may still look strictly better",
+          "zh": "可能看起来仍然严格更优"
+        },
+        {
+          "role": "比较状语",
+          "en": "than walking away empty-handed.",
+          "zh": "比空手而归更好。"
+        }
+      ],
+      "vocab": [
+        {
+          "word": "insulting",
+          "pos": "adj.",
+          "zh": "侮辱性的；令人难堪的",
+          "note": "形容报价低到仿佛在羞辱对方的专业价值"
+        },
+        {
+          "word": "one-sided",
+          "pos": "adj.",
+          "zh": "一边倒的；单方面占便宜的",
+          "note": "与前文 lopsided 呼应，常修饰 contract、deal、argument"
+        }
+      ],
+      "phrases": [
+        {
+          "en": "strictly better than",
+          "zh": "严格优于……",
+          "note": "借用博弈论与数学偏好里的术语 strictly better，与前文的 tidy spreadsheet 一起营造“纯纸面算账”的冰冷感"
+        },
+        {
+          "en": "walk away empty-handed",
+          "zh": "空手而归；谈崩走人",
+          "note": "walk away 常指退出谈判，empty-handed 作主语补足语描述离开时的状态"
+        }
+      ],
+      "grammar": [
+        {
+          "label": "or 并列主语 + 动名词作比较对象",
+          "tag": "限定词避坑",
+          "focus": "may still look strictly better than walking away empty-handed",
+          "body": "情态动词 may 与系动词 look 叠用，暗示这种“看起来更划算”只停留在表格表面；比较连词 than 后接动名词短语 walking away empty-handed，与前面隐含的“接受低薪或霸王合同”形成行为对比。"
+        }
+      ]
+    },
+    "p6s3": {
+      "translation": "在现实中，触犯对手基本公平感的交易往往会崩盘，因为人们宁愿承受短期损失，也不愿为剥削背书。",
+      "plainExplain": "说白了就是：纸面算盘打得再精，真到签字那一步，让人觉得被当冤大头宰的交易照样会黄——因为很多人宁可暂时少赚一笔，也不肯点头纵容对方占自己便宜。这句用现实结果直接反驳了上一句的“表格幻觉”。",
+      "readingSteps": [
+        {
+          "role": "对比状语",
+          "en": "In practice,",
+          "zh": "在实践中，"
+        },
+        {
+          "role": "主语与 that 定语从句",
+          "en": "deals that violate a counterparty’s sense of basic fairness",
+          "zh": "违背交易对手基本公平感的交易"
+        },
+        {
+          "role": "主句谓语",
+          "en": "often collapse",
+          "zh": "往往会崩盘"
+        },
+        {
+          "role": "because 原因状语从句",
+          "en": "because people would rather absorb a short-term loss than endorse exploitation.",
+          "zh": "因为人们宁愿承受短期损失，也不愿为剥削背书。"
+        }
+      ],
+      "vocab": [
+        {
+          "word": "counterparty",
+          "pos": "n.",
+          "zh": "交易对手；合同另一方",
+          "note": "商业与谈判规范用词，精准对应博弈中的另一位决策者"
+        },
+        {
+          "word": "endorse",
+          "pos": "v.",
+          "zh": "认可；赞同；为……背书",
+          "note": "这里用 endorse exploitation（纵容／默认剥削）而非简单的 accept，凸显拒绝背后的尊严与立场地带"
+        },
+        {
+          "word": "exploitation",
+          "pos": "n.",
+          "zh": "剥削；压榨；趁火打劫",
+          "note": "由动词 exploit（剥削、利用）派生，指一方凭借优势强占绝大部分收益"
+        }
+      ],
+      "phrases": [
+        {
+          "en": "in practice",
+          "zh": "在实践中；在现实里",
+          "note": "与前一句的 On a tidy spreadsheet 形成鲜明对比"
+        },
+        {
+          "en": "would rather ... than ...",
+          "zh": "宁愿……也不愿……",
+          "note": "前后必须接动词原形（absorb 与 endorse），精准刻画回应者“宁可吃亏也要拒绝”的偏好排序"
+        },
+        {
+          "en": "absorb a loss",
+          "zh": "承受／消化损失",
+          "note": "商业与金融高频搭配，比 suffer a loss 更带主动扛下来的意味"
+        }
+      ],
+      "grammar": [
+        {
+          "label": "would rather do A than do B 偏好结构",
+          "tag": "重点复现",
+          "focus": "because people would rather absorb a short-term loss than endorse exploitation",
+          "body": "主句中 that violate ... 作定语从句修饰复数主语 deals，所以谓语用 collapse；because 从句用 would rather + 动词原形 + than + 动词原形，把“自损（absorb）”与“默认剥削（endorse）”摆在天平两端，一语道破交易崩盘的深层原因。"
+        }
+      ]
+    },
+    "p6s4": {
+      "translation": "因此，理解最后通牒博弈能给策略家带来一堂至关重要的课：可持续的协议不仅必须跨过物质收益的门槛，还必须越过“被尊重感”这道心理红线。",
+      "plainExplain": "说白了就是：学完这一课最实用的一条谈判铁律是——想让合作长久谈成，光算清“对方能多赚一点钱”远远不够，还得让对方觉得方案体面、自己受到了尊重。这句作为全篇点睛之笔，把整课的博弈原理凝练成可落地的策略原则。",
+      "readingSteps": [
+        {
+          "role": "动名词主语与因果副词",
+          "en": "Understanding the ultimatum game therefore",
+          "zh": "因此，理解最后通牒博弈"
+        },
+        {
+          "role": "主句谓语与宾语",
+          "en": "equips a strategist with a vital lesson:",
+          "zh": "为策略家装备了一堂至关重要的课："
+        },
+        {
+          "role": "冒号后核心结论主谓",
+          "en": "sustainable agreements must clear",
+          "zh": "可持续的协议必须跨过"
+        },
+        {
+          "role": "not only ... but also 并列宾语",
+          "en": "not only the hurdle of material gain, but also the psychological threshold of perceived respect.",
+          "zh": "不仅是物质收益的门槛，还有被感知到的尊重这道心理阈值。"
+        }
+      ],
+      "vocab": [
+        {
+          "word": "clear",
+          "pos": "v.",
+          "zh": "跨过；达到（标准／门槛）",
+          "note": "熟词僻义：源自跨栏运动，clear a hurdle / threshold 指顺利跨过某道障碍或最低标准"
+        },
+        {
+          "word": "hurdle",
+          "pos": "n.",
+          "zh": "栏架；门槛；障碍",
+          "note": "与后面的 threshold（阈值、门槛）形成同义递进，一实一虚，增强收尾句的修辞张力"
+        },
+        {
+          "word": "threshold",
+          "pos": "n.",
+          "zh": "门槛；阈值；临界点",
+          "note": "指触发接受或拒绝的心理底线，低于此线合作即告破裂"
+        }
+      ],
+      "phrases": [
+        {
+          "en": "equip ... with",
+          "zh": "使……具备；为……配备（知识、工具等）",
+          "note": "比 give 更有“武装头脑、赋能实战”的画面感"
+        },
+        {
+          "en": "not only ... but also ...",
+          "zh": "不仅……而且……",
+          "note": "连接两个结构对称的 of 名词短语，强调“物质回报”和“心理尊重”缺一不可"
+        },
+        {
+          "en": "perceived respect",
+          "zh": "被感知到的尊重",
+          "note": "呼应第三段的 perceived intent，再次强调决定结果的是对方主观感受到的尊重与公平"
+        }
+      ],
+      "grammar": [
+        {
+          "label": "动名词主语 + 冒号揭示教训 + not only ... but also 对仗",
+          "focus": "sustainable agreements must clear not only the hurdle of material gain, but also the psychological threshold of perceived respect",
+          "body": "句首动名词短语 Understanding the ultimatum game 作单数主语，谓语用第三人称单数 equips；冒号后用 not only ... but also ... 把物质与心理两道门槛工整并列作 clear 的宾语，有力收束全篇主旨。"
+        }
+      ]
+    }
+  },
+  "queued": true,
+  "answers": {},
+  "notes": [],
+  "addedAt": "2026-12-15T00:00:38.429419+08:00",
+  "visuals": [
+    {
+      "id": "ultimatum-sim",
+      "title": "最后通牒 vs 独裁者：分 $10 模拟器",
+      "kind": "interactive",
+      "badge": "交互实验",
+      "anchorPara": "P2",
+      "summary": "拖动分配滑块并切换“有无否决权 / 人类还是电脑 / 常规还是高额赌注”，直观对比对方拒绝率、前脑岛反应与你的预期收益。",
+      "height": 430,
+      "css": "\n.sim{display:flex;flex-direction:column;gap:10px;padding:10px;}\n.toggles{display:grid;grid-template-columns:1fr;gap:6px;}\n.trow{display:flex;align-items:center;justify-content:space-between;gap:8px;font-size:11.5px;}\n.trow .lbl{color:var(--muted-foreground);font-weight:600;white-space:nowrap;}\n.seg{display:inline-flex;gap:4px;}\n.seg button{padding:4px 9px;border:1px solid var(--border);border-radius:999px;background:var(--card);color:var(--muted-foreground);font-size:11px;font-weight:600;min-height:28px;}\n.seg button.on{background:var(--primary);border-color:var(--primary);color:var(--primary-foreground);}\n.split-card{padding:10px 12px;border-radius:10px;background:color-mix(in srgb,var(--secondary) 55%,var(--card));border:1px solid var(--border);display:flex;flex-direction:column;gap:7px;}\n.split-bar{display:flex;height:14px;border-radius:999px;overflow:hidden;border:1px solid var(--border);}\n.bar-me{background:var(--primary);transition:width .18s;}\n.bar-other{background:var(--success);transition:width .18s;}\n.split-nums{display:flex;justify-content:space-between;font-size:12px;font-weight:700;font-variant-numeric:tabular-nums;}\n.metrics{display:grid;grid-template-columns:repeat(3,1fr);gap:6px;}\n.m{padding:8px 6px;border-radius:9px;border:1px solid var(--border);background:var(--card);text-align:center;}\n.m small{display:block;font-size:10.5px;color:var(--muted-foreground);margin-bottom:2px;}\n.m strong{font-size:15px;font-variant-numeric:tabular-nums;}\n.explain{padding:9px 11px;border-radius:9px;border-left:3px solid var(--primary);background:color-mix(in srgb,var(--primary) 8%,transparent);font-size:12px;line-height:1.58;}\n.note{font-size:10.5px;color:var(--muted-foreground);margin:0;}\n",
+      "html": "\n<div class=\"sim\">\n  <div class=\"toggles\">\n    <div class=\"trow\"><span class=\"lbl\">博弈规则</span><div class=\"seg\" data-g=\"rule\"><button type=\"button\" data-v=\"ultimatum\" class=\"on\">最后通牒（可否决）</button><button type=\"button\" data-v=\"dictator\">独裁者（无否决权）</button></div></div>\n    <div class=\"trow\"><span class=\"lbl\">出价来源</span><div class=\"seg\" data-g=\"source\"><button type=\"button\" data-v=\"human\" class=\"on\">人类提议者</button><button type=\"button\" data-v=\"computer\">电脑随机出价</button></div></div>\n    <div class=\"trow\"><span class=\"lbl\">赌注规模</span><div class=\"seg\" data-g=\"stake\"><button type=\"button\" data-v=\"low\" class=\"on\">常规 $10</button><button type=\"button\" data-v=\"high\">高额（一个月工资）</button></div></div>\n  </div>\n  <div class=\"split-card\">\n    <div class=\"split-nums\">\n      <span style=\"color:var(--primary)\">你留给自己：<span id=\"keepTxt\">$6</span></span>\n      <span style=\"color:var(--success)\">分给对方：<span id=\"offerTxt\">$4 (40%)</span></span>\n    </div>\n    <div class=\"split-bar\"><div class=\"bar-me\" id=\"barMe\" style=\"width:60%\"></div><div class=\"bar-other\" id=\"barOther\" style=\"width:40%\"></div></div>\n    <input type=\"range\" id=\"offerSlider\" min=\"0\" max=\"5\" step=\"0.5\" value=\"4\" aria-label=\"分给对方的金额\">\n  </div>\n  <div class=\"metrics\">\n    <div class=\"m\"><small>估计拒绝率</small><strong id=\"rejVal\">—</strong></div>\n    <div class=\"m\"><small>你的预期收益</small><strong id=\"evVal\" style=\"color:var(--primary)\">—</strong></div>\n    <div class=\"m\"><small>前脑岛厌恶激活</small><strong id=\"insulaVal\">—</strong></div>\n  </div>\n  <div class=\"explain\" id=\"explain\"></div>\n  <p class=\"note\">注：拒绝率与收益为基于 Camerer (2003)、Sanfey 等 (2003) 与 Cameron (1999) 实验规律的教学模型。</p>\n</div>\n",
+      "js": "\nconst st = { rule: 'ultimatum', source: 'human', stake: 'low', offer: 4 };\nconst slider = document.getElementById('offerSlider');\nconst keepTxt = document.getElementById('keepTxt');\nconst offerTxt = document.getElementById('offerTxt');\nconst barMe = document.getElementById('barMe');\nconst barOther = document.getElementById('barOther');\nconst rejVal = document.getElementById('rejVal');\nconst evVal = document.getElementById('evVal');\nconst insulaVal = document.getElementById('insulaVal');\nconst explain = document.getElementById('explain');\n\nfunction rejectProb(offer, rule, source, stake) {\n  if (rule === 'dictator') return 0;\n  const pct = offer / 10;\n  let base = 0;\n  if (pct >= 0.45) base = 0.02;\n  else if (pct >= 0.35) base = 0.08;\n  else if (pct >= 0.25) base = 0.24;\n  else if (pct >= 0.15) base = 0.50;\n  else if (pct >= 0.05) base = 0.78;\n  else base = 0.95;\n  if (source === 'computer') base *= 0.42;\n  if (stake === 'high') base *= 0.55;\n  return Math.min(0.98, Math.max(0, base));\n}\n\nfunction render() {\n  const offer = st.offer;\n  const keep = 10 - offer;\n  const pct = Math.round(offer * 10);\n  keepTxt.textContent = '$' + keep.toFixed(keep % 1 ? 1 : 0);\n  offerTxt.textContent = '$' + offer.toFixed(offer % 1 ? 1 : 0) + ' (' + pct + '%)';\n  barMe.style.width = (100 - pct) + '%';\n  barOther.style.width = pct + '%';\n\n  const rp = rejectProb(offer, st.rule, st.source, st.stake);\n  const ev = keep * (1 - rp);\n  rejVal.textContent = st.rule === 'dictator' ? '无否决权' : Math.round(rp * 100) + '%';\n  rejVal.style.color = rp >= 0.45 ? 'var(--error)' : rp >= 0.18 ? 'var(--warning)' : 'var(--success)';\n  evVal.textContent = '$' + ev.toFixed(2);\n\n  let insula = '低';\n  let insColor = 'var(--success)';\n  if (pct <= 20) {\n    if (st.source === 'human') { insula = '高（愤怒/不公）'; insColor = 'var(--error)'; }\n    else { insula = '中低（无恶意）'; insColor = 'var(--warning)'; }\n  } else if (pct <= 30 && st.source === 'human') {\n    insula = '中等'; insColor = 'var(--warning)';\n  }\n  insulaVal.textContent = insula;\n  insulaVal.style.color = insColor;\n\n  if (st.rule === 'dictator') {\n    explain.innerHTML = `<strong>独裁者对照：</strong>拿掉否决权后，拒绝风险归零，你的收益直接等于留下的 $${keep.toFixed(1)}。现实中仍有不少人会分出 20%–30%，说明最后通牒里的“大方”是<strong>真实公平感 + 害怕被否决</strong>的混合产物。`;\n  } else if (st.source === 'computer' && pct <= 20) {\n    explain.innerHTML = `<strong>意图比钱本身更关键（Sanfey 2003）：</strong>同样只给 ${pct}%，当对方知道是“电脑随机”而非“人类故意亏待”时，前脑岛厌恶激活明显下降，拒绝率大幅降低。`;\n  } else if (st.stake === 'high' && pct <= 20) {\n    explain.innerHTML = `<strong>高额赌注边界（Cameron 1999）：</strong>当赌注放大到一个月工资时，惩罚不公的代价变得极高，响应者拒绝率显著下降——但大多数提议者仍不敢冒失去大钱的风险只给 1 分钱。`;\n  } else if (pct >= 40) {\n    explain.innerHTML = `<strong>高概率成交区（典型 40%–50%）：</strong>虽然你让出了 $${offer.toFixed(1)}，但几乎不会被否决，预期收益 $${ev.toFixed(2)} 反而高于贪心只给 $1–$2。`;\n  } else {\n    explain.innerHTML = `<strong>代价高昂的惩罚区：</strong>账面上“拿 $${offer.toFixed(1)} 总比 $0 强”，但在人类实验里低于 20% 的方案约有一半会被当场否决，双方同归于尽。`;\n  }\n}\n\ndocument.querySelectorAll('.seg').forEach(group => {\n  group.addEventListener('click', e => {\n    const b = e.target.closest('button[data-v]');\n    if (!b) return;\n    st[group.dataset.g] = b.dataset.v;\n    group.querySelectorAll('button').forEach(x => x.classList.toggle('on', x === b));\n    render();\n  });\n});\nslider.addEventListener('input', () => { st.offer = Number(slider.value); render(); });\nrender();\n"
+    },
+    {
+      "id": "ultimatum-culture-svg",
+      "title": "公平感不是天生的统一标准：15 个社会跨文化光谱",
+      "kind": "svg",
+      "badge": "跨文化光谱",
+      "anchorPara": "P4",
+      "summary": "基于 Henrich 等 (2001/2005) 跨文化研究与 Camerer (2003) 汇总，展示纯理性预测与真实人类社会在出价与拒绝行为上的巨大跨度。",
+      "svg": "<svg viewBox=\"0 0 540 295\" xmlns=\"http://www.w3.org/2000/svg\" font-family=\"-apple-system,BlinkMacSystemFont,'PingFang SC',sans-serif\">\n  <!-- Spectrum axis -->\n  <text x=\"270\" y=\"24\" text-anchor=\"middle\" font-size=\"13\" font-weight=\"700\" fill=\"var(--foreground)\">最后通牒典型出价比例（占总金额 %）</text>\n  <line x1=\"36\" y1=\"68\" x2=\"504\" y2=\"68\" stroke=\"var(--border)\" stroke-width=\"4\" stroke-linecap=\"round\"/>\n\n  <!-- Scale ticks -->\n  <text x=\"36\" y=\"86\" text-anchor=\"middle\" font-size=\"10.5\" fill=\"var(--muted-foreground)\">0%</text>\n  <text x=\"153\" y=\"86\" text-anchor=\"middle\" font-size=\"10.5\" fill=\"var(--muted-foreground)\">25%</text>\n  <text x=\"270\" y=\"86\" text-anchor=\"middle\" font-size=\"10.5\" fill=\"var(--muted-foreground)\">50%</text>\n  <text x=\"387\" y=\"86\" text-anchor=\"middle\" font-size=\"10.5\" fill=\"var(--muted-foreground)\">75%</text>\n  <text x=\"504\" y=\"86\" text-anchor=\"middle\" font-size=\"10.5\" fill=\"var(--muted-foreground)\">100%</text>\n\n  <!-- Markers -->\n  <!-- Pure rational ~1% -->\n  <circle cx=\"42\" cy=\"68\" r=\"6\" fill=\"var(--error)\"/>\n  <line x1=\"42\" y1=\"58\" x2=\"42\" y2=\"42\" stroke=\"var(--error)\" stroke-width=\"1.4\"/>\n  <text x=\"42\" y=\"38\" text-anchor=\"start\" font-size=\"10.5\" font-weight=\"700\" fill=\"var(--error)\">纯自利预测 (~1%)</text>\n\n  <!-- Machiguenga ~26% -->\n  <circle cx=\"158\" cy=\"68\" r=\"7\" fill=\"var(--warning)\"/>\n  <line x1=\"158\" y1=\"76\" x2=\"158\" y2=\"108\" stroke=\"var(--warning)\" stroke-width=\"1.5\"/>\n\n  <!-- Industrial lab 40-50% -->\n  <rect x=\"223\" y=\"61\" width=\"47\" height=\"14\" rx=\"7\" fill=\"var(--primary)\"/>\n  <line x1=\"246\" y1=\"76\" x2=\"246\" y2=\"108\" stroke=\"var(--primary)\" stroke-width=\"1.5\"/>\n\n  <!-- Lamalera ~58% -->\n  <circle cx=\"308\" cy=\"68\" r=\"7\" fill=\"var(--success)\"/>\n  <line x1=\"308\" y1=\"76\" x2=\"308\" y2=\"108\" stroke=\"var(--success)\" stroke-width=\"1.5\"/>\n\n  <!-- Three society cards -->\n  <rect x=\"16\" y=\"108\" width=\"160\" height=\"106\" rx=\"10\" fill=\"var(--card)\" stroke=\"var(--warning)\" stroke-opacity=\"0.6\"/>\n  <text x=\"28\" y=\"128\" font-size=\"12\" font-weight=\"700\" fill=\"var(--warning)\">秘鲁 Machiguenga</text>\n  <text x=\"28\" y=\"146\" font-size=\"11\" font-weight=\"600\" fill=\"var(--foreground)\">均值约 26% · 极少拒绝</text>\n  <text x=\"28\" y=\"164\" font-size=\"10.5\" fill=\"var(--muted-foreground)\">家庭高度自给自足，</text>\n  <text x=\"28\" y=\"179\" font-size=\"10.5\" fill=\"var(--muted-foreground)\">日常极少与陌生人交易，</text>\n  <text x=\"28\" y=\"194\" font-size=\"10.5\" fill=\"var(--muted-foreground)\">对低出价视为运气而非冒犯</text>\n\n  <rect x=\"190\" y=\"108\" width=\"160\" height=\"106\" rx=\"10\" fill=\"var(--primary)\" fill-opacity=\"0.08\" stroke=\"var(--primary)\"/>\n  <text x=\"202\" y=\"128\" font-size=\"12\" font-weight=\"700\" fill=\"var(--primary)\">工业社会实验室</text>\n  <text x=\"202\" y=\"146\" font-size=\"11\" font-weight=\"600\" fill=\"var(--foreground)\">众数 40–50% · &lt;20%常拒</text>\n  <text x=\"202\" y=\"164\" font-size=\"10.5\" fill=\"var(--muted-foreground)\">高度市场化交易规范，</text>\n  <text x=\"202\" y=\"179\" font-size=\"10.5\" fill=\"var(--muted-foreground)\">“体面平分”成默认锚点，</text>\n  <text x=\"202\" y=\"194\" font-size=\"10.5\" fill=\"var(--muted-foreground)\">不公出价触发昂贵惩罚</text>\n\n  <rect x=\"364\" y=\"108\" width=\"160\" height=\"106\" rx=\"10\" fill=\"var(--card)\" stroke=\"var(--success)\" stroke-opacity=\"0.7\"/>\n  <text x=\"376\" y=\"128\" font-size=\"12\" font-weight=\"700\" fill=\"var(--success)\">印尼 Lamalera 捕鲸者</text>\n  <text x=\"376\" y=\"146\" font-size=\"11\" font-weight=\"600\" fill=\"var(--foreground)\">常超 50% · 高度分享</text>\n  <text x=\"376\" y=\"164\" font-size=\"10.5\" fill=\"var(--muted-foreground)\">出海捕鲸依赖团队协作，</text>\n  <text x=\"376\" y=\"179\" font-size=\"10.5\" fill=\"var(--muted-foreground)\">猎物按严格惯例分享，</text>\n  <text x=\"376\" y=\"194\" font-size=\"10.5\" fill=\"var(--muted-foreground)\">“慷慨回馈”嵌入社会规则</text>\n\n  <!-- Bottom takeaway -->\n  <rect x=\"16\" y=\"230\" width=\"508\" height=\"52\" rx=\"10\" fill=\"var(--secondary)\" stroke=\"var(--border)\"/>\n  <text x=\"270\" y=\"250\" text-anchor=\"middle\" font-size=\"12\" font-weight=\"700\" fill=\"var(--foreground)\">结论：没有任何一个社会完全符合“只给 1 分钱”的纯自利预测</text>\n  <text x=\"270\" y=\"268\" text-anchor=\"middle\" font-size=\"10.8\" fill=\"var(--muted-foreground)\">同时，人们认为“什么叫公平”强烈取决于日常合作依赖度与市场交换习惯</text>\n</svg>"
+    }
+  ]
+}

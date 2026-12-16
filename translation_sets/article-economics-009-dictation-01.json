@@ -1,0 +1,288 @@
+{
+  "id": "article-economics-009-dictation-01",
+  "title": "垄断与定价权 · 降价效应、价格歧视与政策权衡",
+  "level": "其他",
+  "articleId": "knowledge-economics-009",
+  "modes": [
+    "dictation"
+  ],
+  "requestedAt": "2026-12-16T15:47:01+08:00",
+  "authorship": {
+    "assistant": "Antigravity"
+  },
+  "learnerRationale": "2026-12-16 用户明确要求为经济学第 07–10 课配备听写（未授权回译）。本组选 3 句约 18–22 词，聚焦 must cut / drag down / rather than / no longer 等限定与转折结构，巩固垄断核心推导 MR < P 与价格歧视逻辑。",
+  "source": {
+    "kind": "article-adaptation",
+    "materialLabel": "Monopoly and Pricing Power: How a Sole Seller Restricts Output to Raise Profit",
+    "path": "readings/knowledge-economics-009.json",
+    "page": "P3、P4、P5"
+  },
+  "questions": [
+    {
+      "id": "q1",
+      "english": "Cutting the price on earlier units drags down extra income, so a monopolist's marginal revenue always stays below its price.",
+      "chinese": "压低先前所有单位的价格会拉低额外收入，因此垄断者的边际收益总是低于其售价。",
+      "dictationChunks": [
+        {
+          "start": 0,
+          "end": 3,
+          "chinese": "压低价格"
+        },
+        {
+          "start": 3,
+          "end": 6,
+          "chinese": "在先前所有单位上"
+        },
+        {
+          "start": 6,
+          "end": 10,
+          "chinese": "会拉低额外收入"
+        },
+        {
+          "start": 10,
+          "end": 15,
+          "chinese": "因此垄断者的边际收益"
+        },
+        {
+          "start": 15,
+          "end": 18,
+          "chinese": "总是低于"
+        },
+        {
+          "start": 18,
+          "end": 20,
+          "chinese": "它的售价"
+        }
+      ],
+      "learningFocus": "动名词短语作主语；动词短语 drag down；so 引出核心因果结论。",
+      "adaptationReason": "把 which is why 从句简化为更流畅的 so 并列句，把 lies below 改为 stays below，完整保留 MR < P 的机制与因果。",
+      "hints": [
+        "主语是动名词短语 Cutting the price on earlier units，谓语用单数 drags down。",
+        "后半句用 so 引出“边际收益总是低于售价”的结论。"
+      ],
+      "vocabulary": [
+        {
+          "term": "drag down",
+          "meaning": "拉低；拖累"
+        },
+        {
+          "term": "marginal revenue",
+          "meaning": "边际收益"
+        }
+      ],
+      "explanation": "Cutting... 整体作主语，单数谓语 drags down；always stays below its price 准确表达了单一定价垄断下 MR < P 的必然结果。",
+      "source": {
+        "kind": "article-adaptation",
+        "materialLabel": "Monopoly and Pricing Power: How a Sole Seller Restricts Output to Raise Profit",
+        "path": "readings/knowledge-economics-009.json",
+        "page": "P3",
+        "sid": "p3s3",
+        "originalEnglish": "That price cut on earlier units drags down extra income, which is why a monopolist’s marginal revenue always lies below the price it charges."
+      },
+      "dictationPhonetics": [
+        {
+          "index": 4,
+          "word": "earlier",
+          "ipa": "ˈɜːrliər",
+          "source": "CMUdict 美音词形条目，依据 ARPABET 人工转写；https://github.com/cmusphinx/cmudict；本地源 SHA-256 81917843c7f44ce2b094ac63873c2c7a4cf802040792c455ba3ca406891c3d22"
+        },
+        {
+          "index": 5,
+          "word": "units",
+          "ipa": "ˈjuːnəts",
+          "source": "CMUdict 美音词形条目，依据 ARPABET 人工转写；https://github.com/cmusphinx/cmudict；本地源 SHA-256 81917843c7f44ce2b094ac63873c2c7a4cf802040792c455ba3ca406891c3d22"
+        },
+        {
+          "index": 12,
+          "word": "monopolist's",
+          "ipa": "məˈnɒpəlɪsts",
+          "source": "Cambridge monopolist 英音 /məˈnɒpəlɪst/，所有格按清辅音 /t/ 后加 /s/；https://dictionary.cambridge.org/dictionary/english/monopolist"
+        },
+        {
+          "index": 16,
+          "word": "stays",
+          "ipa": "steɪz",
+          "source": "CMUdict 美音词形条目，依据 ARPABET 人工转写；https://github.com/cmusphinx/cmudict；本地源 SHA-256 81917843c7f44ce2b094ac63873c2c7a4cf802040792c455ba3ca406891c3d22"
+        }
+      ]
+    },
+    {
+      "id": "q2",
+      "english": "High monopoly profits by themselves are mainly a transfer of income from buyers to owners rather than a pure loss of value.",
+      "chinese": "高额垄断利润本身主要只是收入从买家向企业所有者的转移，而不是经济价值的纯粹消失。",
+      "dictationChunks": [
+        {
+          "start": 0,
+          "end": 3,
+          "chinese": "高额垄断利润"
+        },
+        {
+          "start": 3,
+          "end": 5,
+          "chinese": "就其本身而言"
+        },
+        {
+          "start": 5,
+          "end": 11,
+          "chinese": "主要是收入的转移"
+        },
+        {
+          "start": 11,
+          "end": 15,
+          "chinese": "从买家到所有者"
+        },
+        {
+          "start": 15,
+          "end": 17,
+          "chinese": "而不是"
+        },
+        {
+          "start": 17,
+          "end": 22,
+          "chinese": "价值的纯粹损失"
+        }
+      ],
+      "learningFocus": "by themselves 副词短语；mainly 限定；from A to B 与 rather than 对比结构。",
+      "adaptationReason": "将 pure disappearance of economic value 调整为更精炼的 pure loss of value，保留 mainly 限定与“收入转移 vs 价值消失”的关键区分。",
+      "hints": [
+        "注意主语后面插了 by themselves，谓语是 are mainly。",
+        "后半句包含 from ... to ... 以及 rather than 引出的对比项。"
+      ],
+      "vocabulary": [
+        {
+          "term": "by themselves",
+          "meaning": "单独来看；就其本身而言"
+        },
+        {
+          "term": "rather than",
+          "meaning": "而不是"
+        }
+      ],
+      "explanation": "by themselves 限定“单看高利润本身”；mainly 避免绝对化；from buyers to owners 说明转移方向，rather than 引出真正区分无谓损失的对照项。",
+      "source": {
+        "kind": "article-adaptation",
+        "materialLabel": "Monopoly and Pricing Power: How a Sole Seller Restricts Output to Raise Profit",
+        "path": "readings/knowledge-economics-009.json",
+        "page": "P4",
+        "sid": "p4s2",
+        "originalEnglish": "High profits by themselves are mainly a transfer of income from buyers to the firm’s owners rather than a pure disappearance of economic value."
+      },
+      "dictationPhonetics": [
+        {
+          "index": 2,
+          "word": "profits",
+          "ipa": "ˈprɑːfɪts",
+          "source": "CMUdict 美音词形条目，依据 ARPABET 人工转写；https://github.com/cmusphinx/cmudict；本地源 SHA-256 81917843c7f44ce2b094ac63873c2c7a4cf802040792c455ba3ca406891c3d22"
+        },
+        {
+          "index": 12,
+          "word": "buyers",
+          "ipa": "ˈbaɪərz",
+          "source": "CMUdict 美音词形条目，依据 ARPABET 人工转写；https://github.com/cmusphinx/cmudict；本地源 SHA-256 81917843c7f44ce2b094ac63873c2c7a4cf802040792c455ba3ca406891c3d22"
+        },
+        {
+          "index": 14,
+          "word": "owners",
+          "ipa": "ˈoʊnərz",
+          "source": "CMUdict 美音词形条目，依据 ARPABET 人工转写；https://github.com/cmusphinx/cmudict；本地源 SHA-256 81917843c7f44ce2b094ac63873c2c7a4cf802040792c455ba3ca406891c3d22"
+        }
+      ]
+    },
+    {
+      "id": "q3",
+      "english": "When offering student discounts no longer forces a firm to cut prices for business travelers, it may serve more customers.",
+      "chinese": "当提供学生折扣不再迫使企业给商旅客户降价时，企业就可能服务更多顾客。",
+      "dictationChunks": [
+        {
+          "start": 0,
+          "end": 4,
+          "chinese": "当提供学生折扣"
+        },
+        {
+          "start": 4,
+          "end": 9,
+          "chinese": "不再迫使企业"
+        },
+        {
+          "start": 9,
+          "end": 12,
+          "chinese": "去降价"
+        },
+        {
+          "start": 12,
+          "end": 15,
+          "chinese": "针对商旅客户"
+        },
+        {
+          "start": 15,
+          "end": 18,
+          "chinese": "它就可能服务"
+        },
+        {
+          "start": 18,
+          "end": 20,
+          "chinese": "更多顾客"
+        }
+      ],
+      "learningFocus": "When + 动名词主语；no longer force sb. to do；may 保留可能性限定。",
+      "adaptationReason": "把原句较长的 Because 从句与 would otherwise exclude 改为更清晰的 When 条件句，并用 may 保留企业是否扩大服务的限定语气。",
+      "hints": [
+        "When 从句的主语是 offering student discounts，动词是 no longer forces。",
+        "主句用 it may serve more customers 交代结果。"
+      ],
+      "vocabulary": [
+        {
+          "term": "no longer",
+          "meaning": "不再"
+        },
+        {
+          "term": "force ... to do",
+          "meaning": "迫使……做某事"
+        }
+      ],
+      "explanation": "When 从句中 offering student discounts 作主语，no longer forces a firm to cut prices 点明价格歧视解除了统一降价的束缚；may 保持严谨限定。",
+      "source": {
+        "kind": "article-adaptation",
+        "materialLabel": "Monopoly and Pricing Power: How a Sole Seller Restricts Output to Raise Profit",
+        "path": "readings/knowledge-economics-009.json",
+        "page": "P5",
+        "sid": "p5s3",
+        "originalEnglish": "Because lowering the price for budget-conscious students no longer forces the seller to discount tickets for business travelers, the firm becomes willing to serve customers it would otherwise exclude."
+      },
+      "dictationPhonetics": [
+        {
+          "index": 3,
+          "word": "discounts",
+          "ipa": "ˈdɪsˌkaʊnts",
+          "source": "CMUdict 美音词形条目，依据 ARPABET 人工转写；https://github.com/cmusphinx/cmudict；本地源 SHA-256 81917843c7f44ce2b094ac63873c2c7a4cf802040792c455ba3ca406891c3d22；名词 discounts(2) 的重音，非动词读法"
+        },
+        {
+          "index": 6,
+          "word": "forces",
+          "ipa": "ˈfɔːrsɪz",
+          "source": "CMUdict 美音词形条目，依据 ARPABET 人工转写；https://github.com/cmusphinx/cmudict；本地源 SHA-256 81917843c7f44ce2b094ac63873c2c7a4cf802040792c455ba3ca406891c3d22"
+        },
+        {
+          "index": 11,
+          "word": "prices",
+          "ipa": "ˈpraɪsəz",
+          "source": "CMUdict 美音词形条目，依据 ARPABET 人工转写；https://github.com/cmusphinx/cmudict；本地源 SHA-256 81917843c7f44ce2b094ac63873c2c7a4cf802040792c455ba3ca406891c3d22"
+        },
+        {
+          "index": 14,
+          "word": "travelers",
+          "ipa": "ˈtrævələrz",
+          "source": "CMUdict 美音词形条目，依据 ARPABET 人工转写；https://github.com/cmusphinx/cmudict；本地源 SHA-256 81917843c7f44ce2b094ac63873c2c7a4cf802040792c455ba3ca406891c3d22"
+        },
+        {
+          "index": 19,
+          "word": "customers",
+          "ipa": "ˈkʌstəmərz",
+          "source": "CMUdict 美音词形条目，依据 ARPABET 人工转写；https://github.com/cmusphinx/cmudict；本地源 SHA-256 81917843c7f44ce2b094ac63873c2c7a4cf802040792c455ba3ca406891c3d22"
+        }
+      ]
+    }
+  ],
+  "createdAt": "2026-12-16T15:54:40.781950+08:00",
+  "importedAt": "2026-12-16T15:54:40.781950+08:00"
+}

@@ -1,0 +1,1162 @@
+{
+  "id": "knowledge-negotiation-001-extended",
+  "title": "Why Bargaining Over Positions Can Get Stuck",
+  "level": "谈判心理学 · Getting to Yes · 第 01 篇",
+  "subtitle": "原书第 1 章上 · 立场式讨价还价",
+  "knowledgeCourse": "negotiation",
+  "exam": {
+    "type": "other"
+  },
+  "source": {
+    "kind": "original",
+    "materialLabel": "依原书改写 · 第 1 章上 · 扩展精读",
+    "passageLabel": "原书第 1 章 · PDF 19–21 页",
+    "publisher": "Getting to Yes · Roger Fisher、William Ury、Bruce Patton · Penguin Books 2011 年第三修订版",
+    "library": [
+      {
+        "url": "https://penguinrandomhousehighereducation.com/book/?isbn=9781101539545",
+        "label": "Penguin 官方电子版与试读"
+      },
+      {
+        "url": "https://iucat.iu.edu/catalog/13307799",
+        "label": "印第安纳大学馆藏目录 · 第三修订版"
+      }
+    ],
+    "setNumberNote": "原书范围为开篇二手店案例、谈判方法的三个标准、围绕立场争论对实质结果的影响，末段衔接效率与关系。对应项目 PDF 第 19–21 页。",
+    "path": "knowledge_courses/negotiation/sources/getting-to-yes-2011-third-edition.pdf"
+  },
+  "paragraphs": [
+    {
+      "label": "P1",
+      "sentences": [
+        {
+          "sid": "p1s1",
+          "html": "At a secondhand shop, a customer asks the price of a brass dish."
+        },
+        {
+          "sid": "p1s2",
+          "html": "The shopkeeper asks for 75 dollars, and the customer offers 15 because the dish is dented."
+        },
+        {
+          "sid": "p1s2a1",
+          "html": "The customer then raises her bid, and the shopkeeper comes down to 60 dollars on the condition that she pay cash immediately."
+        },
+        {
+          "sid": "p1s2a2",
+          "html": "When the customer says 37.50 dollars is her limit, the shopkeeper points to the engraving and claims next year the dish will be worth twice what she pays for it this year."
+        },
+        {
+          "sid": "p1s3",
+          "html": "As they trade offers, each side defends a price and moves a little to keep the conversation going."
+        },
+        {
+          "sid": "p1s3a1",
+          "html": "The exchange continues without telling us where the price will eventually land or even whether the shop will make a sale."
+        },
+        {
+          "sid": "p1s4",
+          "html": "The authors call this pattern positional bargaining."
+        }
+      ]
+    },
+    {
+      "label": "P2",
+      "sentences": [
+        {
+          "sid": "p2s1",
+          "html": "An opening offer gives the other side a reference point and shows what someone wants."
+        },
+        {
+          "sid": "p2s1a1",
+          "html": "Putting a figure on the table can give the discussion a starting point, especially when the eventual outcome is uncertain."
+        },
+        {
+          "sid": "p2s2",
+          "html": "The authors judge a negotiation by whether it can produce a sound agreement where one is possible, how much time and effort it takes, and how it affects the relationship."
+        },
+        {
+          "sid": "p2quality",
+          "html": "As for the relationship, a good process should improve it or at least leave it intact."
+        },
+        {
+          "sid": "p2s3",
+          "html": "A sound agreement addresses reasonable needs on both sides as far as possible, handles conflicts fairly, lasts, and takes account of the wider community."
+        },
+        {
+          "sid": "p2s3a1",
+          "html": "An exchange of offers can lead to acceptable terms, so the question is how well that process performs against all three criteria."
+        }
+      ]
+    },
+    {
+      "label": "P3",
+      "sentences": [
+        {
+          "sid": "p3s1",
+          "html": "The more someone publicly defends a demand, the harder it may become to change it."
+        },
+        {
+          "sid": "p3s2",
+          "html": "Changing course can feel like admitting defeat, so saving face becomes a concern of its own."
+        },
+        {
+          "sid": "p3s2a1",
+          "html": "A negotiator who has repeatedly said that a demand cannot be changed must now explain how a different decision fits those earlier statements."
+        },
+        {
+          "sid": "p3s2a2",
+          "html": "That extra concern can take attention away from the interests that brought both parties to the table in the first place."
+        }
+      ]
+    },
+    {
+      "label": "P4",
+      "sentences": [
+        {
+          "sid": "p4s1",
+          "html": "The authors describe talks in 1961 about banning nuclear tests."
+        },
+        {
+          "sid": "p4s1a1",
+          "html": "The proposed visits would allow each side to investigate suspicious signs of underground activity on the other country’s territory."
+        },
+        {
+          "sid": "p4s2",
+          "html": "The Soviet Union agreed to three on-site inspections a year, while the United States wanted at least ten."
+        },
+        {
+          "sid": "p4s3",
+          "html": "The talks broke down over the number, even though the parties still had little idea what an inspection would involve."
+        },
+        {
+          "sid": "p4s3a1",
+          "html": "A brief visit by one inspector and a month-long investigation by a large group would place very different burdens on the country being inspected."
+        },
+        {
+          "sid": "p4s4",
+          "html": "A useful procedure would have had to make verification credible while keeping the intrusion limited."
+        }
+      ]
+    },
+    {
+      "label": "P5",
+      "sentences": [
+        {
+          "sid": "p5s1",
+          "html": "Another case in the book concerns Iraqi farmers who were told to leave land after oil was discovered underneath it."
+        },
+        {
+          "sid": "p5s1a1",
+          "html": "The farmers had rented the land from the government and put their savings and borrowed money into planting crops."
+        },
+        {
+          "sid": "p5s1a2",
+          "html": "The company wanted them to leave immediately under the terms of the lease, while the farmers insisted on staying."
+        },
+        {
+          "sid": "p5s2",
+          "html": "An official learned that the farmers’ harvest was six weeks away and that the oil company expected to start producing oil in about three years."
+        },
+        {
+          "sid": "p5s2a1",
+          "html": "In the coming months, the company mainly needed to map the site and survey what lay below the surface."
+        },
+        {
+          "sid": "p5s3",
+          "html": "The two sides found that the farmers could harvest their crops without interfering with the company’s preparation for production."
+        },
+        {
+          "sid": "p5s3a1",
+          "html": "The company even hoped to employ some of the farmers later, when construction began."
+        }
+      ]
+    },
+    {
+      "label": "P6",
+      "sentences": [
+        {
+          "sid": "p6s1",
+          "html": "Starting far apart and making small concessions gives both parties a reason to wait for the other to move."
+        },
+        {
+          "sid": "p6s2",
+          "html": "Each round costs time, and people may grow resentful if their concerns are left unanswered."
+        },
+        {
+          "sid": "p6s2a1",
+          "html": "When concessions are treated as signals that more may follow, each decision to move can create fresh pressure to move again."
+        },
+        {
+          "sid": "p6s3",
+          "html": "Even when the parties reach a compromise, its quality still depends on how well it meets their actual needs."
+        }
+      ]
+    }
+  ],
+  "questions": [
+    {
+      "number": 1,
+      "prompt": "What is the passage mainly about?",
+      "promptZh": "文章主要讨论什么？",
+      "options": [
+        "A. Why a negotiator should make the first offer in most situations.",
+        "B. How the number of inspections determined whether a treaty was fair.",
+        "C. Why bargaining over stated demands can waste time, damage relationships, and leave needs unmet.",
+        "D. How to find the right price for a damaged antique."
+      ],
+      "optionsZh": [
+        "为什么谈判者在大多数情况下都应先出价。",
+        "核查次数如何决定条约是否公平。",
+        "为什么围绕已提出的要求讨价还价会耗时、损害关系，并使需要得不到满足。",
+        "如何为一件损坏的古董确定合适的价格。"
+      ],
+      "answerIndex": 2,
+      "evidenceSid": "p6s3",
+      "cat": "主旨与观点",
+      "pill": "主旨与观点",
+      "hints": [
+        {
+          "title": "找线索",
+          "body": "看第二段的衡量标准，再看最后一段如何回应这些标准。"
+        }
+      ],
+      "explain": "作者用结果、效率和关系衡量谈判，后文依次说明固定立场怎样损害这些结果。二手店的古董只是引入概念的案例。",
+      "assessment": "reading"
+    },
+    {
+      "number": 2,
+      "prompt": "How can a public commitment make an agreement harder to reach?",
+      "promptZh": "公开承诺怎样让达成协议变难？",
+      "options": [
+        "A. It can make a change of position feel like a personal defeat.",
+        "B. It guarantees that the other party will make the next concession.",
+        "C. It gives both sides a shared understanding of their main interests.",
+        "D. It forces both parties to reveal what they are willing to accept."
+      ],
+      "optionsZh": [
+        "它会让改变立场像是在个人层面认输。",
+        "它保证对方会做出下一次让步。",
+        "它让双方都能了解彼此的主要利益。",
+        "它迫使双方透露自己愿意接受的条件。"
+      ],
+      "answerIndex": 0,
+      "evidenceSid": "p3s2",
+      "cat": "因果与同义改写",
+      "pill": "因果与同义改写",
+      "hints": [
+        {
+          "title": "找线索",
+          "body": "在第三段找 saving face 前面的因果关系。"
+        }
+      ],
+      "explain": "第三段表明，为公开维护的要求改口可能让人感到认输。谈判者因此多了保住面子的顾虑。A 的 personal defeat 对应 feel like admitting defeat。",
+      "assessment": "reading"
+    },
+    {
+      "number": 3,
+      "prompt": "What issue had received too little attention in the 1961 talks?",
+      "promptZh": "1961 年的谈判有哪项问题受到的关注太少？",
+      "options": [
+        "A. The original purpose of banning nuclear tests.",
+        "B. How many inspections the Soviet Union had agreed to.",
+        "C. Which side had first proposed an inspection system.",
+        "D. What the inspectors would actually do during a visit."
+      ],
+      "optionsZh": [
+        "禁止核试验的原始目的。",
+        "苏联已同意进行多少次核查。",
+        "哪一方首先提出核查制度。",
+        "核查人员在一次现场核查中具体会做什么。"
+      ],
+      "answerIndex": 3,
+      "evidenceSid": "p4s3",
+      "cat": "证据与限定条件",
+      "pill": "证据与限定条件",
+      "hints": [
+        {
+          "title": "找线索",
+          "body": "对照谈判双方已争论的事和 little idea 后面的事。"
+        }
+      ],
+      "explain": "what an inspection would involve 指一次核查具体涉及哪些活动，与 D 的改写一致。双方已经围绕次数进行争论，所以 B 不是关注不足的事项。",
+      "assessment": "reading"
+    },
+    {
+      "number": 4,
+      "prompt": "Why could the Iraqi farmers and the oil company reach an agreement?",
+      "promptZh": "为什么伊拉克农民和石油公司能够达成协议？",
+      "options": [
+        "A. The oil company postponed all work on the land for about three years.",
+        "B. The harvest could go ahead while the company prepared for production.",
+        "C. The farmers no longer needed to harvest their crops that year.",
+        "D. The official persuaded both sides to divide the land into equal parts."
+      ],
+      "optionsZh": [
+        "石油公司把在这片土地上的所有工作都推迟了约三年。",
+        "农民可以照常收割，公司同时可以做生产准备。",
+        "农民那年已经不需要收割作物。",
+        "官员说服双方平均分配土地。"
+      ],
+      "answerIndex": 1,
+      "evidenceSid": "p5s3",
+      "cat": "细节与限制",
+      "pill": "细节与限制",
+      "hints": [
+        {
+          "title": "找线索",
+          "body": "区分开始产油与为生产做准备这两件事。"
+        }
+      ],
+      "explain": "书中案例说明，农民收割不会影响公司的前期准备。三年是预计开始产油的时间，A 把它错误扩大为公司推迟所有工作。",
+      "assessment": "reading"
+    },
+    {
+      "number": 5,
+      "prompt": "Two organizations disagree over whether a report should be delivered in two weeks or four. Which question best applies the lesson of the passage?",
+      "promptZh": "两个组织在报告应两周还是四周交付上有分歧。哪个问题最符合本文给出的思路？",
+      "options": [
+        "A. Would meeting halfway always satisfy both organizations?",
+        "B. Which organization has defended its demand more firmly?",
+        "C. What will each organization use the report for, and when does it need each part?",
+        "D. How can each organization avoid changing its initial demand?"
+      ],
+      "optionsZh": [
+        "取中间值一定能让两个组织都满意吗？",
+        "哪个组织更坚定地捍卫了自己的要求？",
+        "各组织分别拿这份报告做什么，又在什么时候需要哪部分？",
+        "各组织怎样才能避免改变最初的要求？"
+      ],
+      "answerIndex": 2,
+      "evidenceSid": "p6s3",
+      "cat": "概念理解",
+      "pill": "概念理解",
+      "hints": [
+        {
+          "title": "找线索",
+          "body": "把期限看成双方提出的条件，然后想还需要知道哪些工作需求。"
+        }
+      ],
+      "explain": "C 问报告的用途和各部分实际需要的日期，有助于了解两个时间要求背后的需要。只关注折中位置或谁更坚定，仍缺少判断交付方案所需的信息。",
+      "assessment": "application"
+    }
+  ],
+  "sentenceAnalysis": {
+    "p1s1": {
+      "translation": "在一家二手店，顾客询问一只黄铜盘子的价格。",
+      "readingSteps": [
+        {
+          "en": "At a secondhand shop",
+          "zh": "在一家二手店"
+        },
+        {
+          "en": "a customer asks the price",
+          "zh": "一位顾客询问价格"
+        },
+        {
+          "en": "of a brass dish",
+          "zh": "一只黄铜盘子的"
+        }
+      ],
+      "grammar": [
+        {
+          "label": "词句用法",
+          "body": "ask the price of sth 表示询问某物售价。brass 是黄铜，作定语修饰 dish。",
+          "focus": "asks the price of a brass dish"
+        }
+      ]
+    },
+    "p1s2": {
+      "translation": "店主开价 75 美元，顾客因为盘子有凹痕，只出 15 美元。",
+      "readingSteps": [
+        {
+          "en": "The shopkeeper asks for 75 dollars",
+          "zh": "店主开价 75 美元"
+        },
+        {
+          "en": "the customer offers 15",
+          "zh": "顾客出价 15 美元"
+        },
+        {
+          "en": "because the dish is dented",
+          "zh": "因为盘子有凹痕"
+        }
+      ],
+      "grammar": [
+        {
+          "label": "词句用法",
+          "body": "ask for 指索价，offer 指愿意支付的金额。is dented 在这里描述盘子凹陷的状态。",
+          "focus": "asks for 75 dollars"
+        }
+      ]
+    },
+    "p1s3": {
+      "translation": "两人来回出价，各自辩护，同时稍微让步，好让谈话继续。",
+      "readingSteps": [
+        {
+          "en": "As they trade offers",
+          "zh": "两人来回出价时"
+        },
+        {
+          "en": "each side defends a price",
+          "zh": "双方各自为自己的价位辩护"
+        },
+        {
+          "en": "and moves a little",
+          "zh": "并且稍让一步"
+        },
+        {
+          "en": "to keep the conversation going",
+          "zh": "让谈话继续下去"
+        }
+      ],
+      "grammar": [
+        {
+          "label": "词句用法",
+          "body": "keep + 宾语 + doing 表示让某件事继续进行。move 在这里指调整报价。",
+          "focus": "keep the conversation going"
+        }
+      ]
+    },
+    "p1s4": {
+      "translation": "作者把这种模式称为立场式讨价还价。",
+      "readingSteps": [
+        {
+          "en": "The authors call this pattern",
+          "zh": "作者称这种模式为"
+        },
+        {
+          "en": "positional bargaining",
+          "zh": "立场式讨价还价"
+        }
+      ],
+      "grammar": [
+        {
+          "label": "词句用法",
+          "body": "call + 宾语 + 名称，表示把某事叫作什么。positional 来自 position，指双方公开提出并维护的要求。",
+          "focus": "call this pattern positional bargaining"
+        }
+      ]
+    },
+    "p2s1": {
+      "translation": "开价给对方一个参照点，也表明开价的人想要什么。",
+      "readingSteps": [
+        {
+          "en": "An opening offer",
+          "zh": "一方的开价"
+        },
+        {
+          "en": "gives the other side a reference point",
+          "zh": "给对方一个参照点"
+        },
+        {
+          "en": "and shows what someone wants",
+          "zh": "也表明开价的人想要什么"
+        }
+      ],
+      "grammar": [
+        {
+          "label": "词句用法",
+          "body": "what 引导名词性从句，作 shows 的宾语。它指开价方想拿到的条件。",
+          "focus": "what someone wants"
+        }
+      ]
+    },
+    "p2s2": {
+      "translation": "作者用三方面衡量谈判。在有可能达成协议时，能否得到合理的协议。谈判耗费多少时间和精力。它会怎样影响双方关系。",
+      "readingSteps": [
+        {
+          "en": "The authors judge a negotiation by",
+          "zh": "作者用这些方面来衡量谈判"
+        },
+        {
+          "en": "whether it can produce a sound agreement where one is possible",
+          "zh": "在有可能谈成时，能否达成合理的协议"
+        },
+        {
+          "en": "how much time and effort it takes",
+          "zh": "需要耗费多少时间和精力"
+        },
+        {
+          "en": "and how it affects the relationship",
+          "zh": "对双方关系有什么影响"
+        }
+      ],
+      "grammar": [
+        {
+          "label": "词句用法",
+          "body": "where 在这里引出“在什么情况下”。one 指一份协议。by 后有三个并列的间接问句，对应作者的三个标准。",
+          "focus": "where one is possible"
+        }
+      ]
+    },
+    "p2s3": {
+      "translation": "合理的协议会尽可能兼顾双方的正当需要，公平处理冲突，经得住时间考验，也考虑更广泛群体的利益。",
+      "readingSteps": [
+        {
+          "en": "A sound agreement addresses reasonable needs on both sides as far as possible",
+          "zh": "合理的协议会尽可能照顾双方的正当需求"
+        },
+        {
+          "en": "handles conflicts fairly",
+          "zh": "公正处理分歧"
+        },
+        {
+          "en": "lasts",
+          "zh": "能够维持"
+        },
+        {
+          "en": "and takes account of the wider community",
+          "zh": "也考虑更广泛的群体"
+        }
+      ],
+      "grammar": [
+        {
+          "label": "词句用法",
+          "body": "表示“把……考虑进去”。四个并列谓语都在解释什么叫 sound agreement。sound 在这里是合理、稳妥的意思。",
+          "focus": "takes account of"
+        },
+        {
+          "label": "程度限制",
+          "body": "as far as possible 表示在可行的范围内尽量做到。作者给兼顾两方的要求加了程度限制。",
+          "focus": "as far as possible"
+        }
+      ]
+    },
+    "p3s1": {
+      "translation": "一个人越是公开为自己的要求辩护，要改变这个要求就可能越难。",
+      "readingSteps": [
+        {
+          "en": "The more someone publicly defends a demand",
+          "zh": "越是公开为一项要求辩护"
+        },
+        {
+          "en": "the harder it may become",
+          "zh": "就可能越难"
+        },
+        {
+          "en": "to change it",
+          "zh": "改变这项要求"
+        }
+      ],
+      "grammar": [
+        {
+          "label": "词句用法",
+          "body": "the more …, the harder … 表示“越……就越……”。may 保留可能性。第一个 it 是形式主语，最后一个 it 指 demand。",
+          "focus": "the harder it may become to change it"
+        }
+      ]
+    },
+    "p3s2": {
+      "translation": "改弦更张可能让人觉得是在认输，于是保住面子本身也成了一个顾虑。",
+      "readingSteps": [
+        {
+          "en": "Changing course can feel like admitting defeat",
+          "zh": "改变做法可能让人觉得像认输"
+        },
+        {
+          "en": "so saving face becomes",
+          "zh": "于是保住面子成了"
+        },
+        {
+          "en": "a concern of its own",
+          "zh": "一个独立的顾虑"
+        }
+      ],
+      "grammar": [
+        {
+          "label": "词句用法",
+          "body": "save face 表示“保住面子”。作为动名词在后半句作主语。of its own 表示它本身构成了一个额外顾虑。",
+          "focus": "saving face"
+        }
+      ]
+    },
+    "p4s1": {
+      "translation": "作者讲到 1961 年围绕禁止核试验进行的谈判。",
+      "readingSteps": [
+        {
+          "en": "The authors describe talks in 1961",
+          "zh": "作者描述 1961 年的谈判"
+        },
+        {
+          "en": "about banning nuclear tests",
+          "zh": "商谈禁止核试验"
+        }
+      ],
+      "grammar": [
+        {
+          "label": "词句用法",
+          "body": "talks 在这里指正式谈判。about 后用 banning 作介词宾语。",
+          "focus": "talks in 1961 about banning nuclear tests"
+        }
+      ]
+    },
+    "p4s2": {
+      "translation": "苏联同意每年进行三次现场核查，美国要求至少十次。",
+      "readingSteps": [
+        {
+          "en": "The Soviet Union agreed to three on-site inspections a year",
+          "zh": "苏联同意每年三次现场核查"
+        },
+        {
+          "en": "while the United States wanted at least ten",
+          "zh": "而美国要求至少十次"
+        }
+      ],
+      "grammar": [
+        {
+          "label": "词句用法",
+          "body": "at least 是“至少”。ten 后省略了 on-site inspections a year。while 在这句连接双方的要求。",
+          "focus": "at least ten"
+        }
+      ]
+    },
+    "p4s3": {
+      "translation": "谈判因次数谈崩了，尽管双方对一次核查具体涉及什么还知之甚少。",
+      "readingSteps": [
+        {
+          "en": "The talks broke down over the number",
+          "zh": "谈判因次数谈崩"
+        },
+        {
+          "en": "even though the parties still had little idea",
+          "zh": "尽管双方当时还不太清楚"
+        },
+        {
+          "en": "what an inspection would involve",
+          "zh": "核查具体会涉及什么"
+        }
+      ],
+      "grammar": [
+        {
+          "label": "让步和词组",
+          "body": "even though 引出让步。从句中的 have little idea + 间接疑问表示对某事知之甚少。broke down 在此表示谈判破裂。",
+          "focus": "even though the parties still had little idea"
+        }
+      ]
+    },
+    "p4s4": {
+      "translation": "一套可行的程序原本需要让核查结果可信，同时限制对对方的干扰。",
+      "readingSteps": [
+        {
+          "en": "A useful procedure would have had to",
+          "zh": "一套可行的程序原本需要"
+        },
+        {
+          "en": "make verification credible",
+          "zh": "使核查可信"
+        },
+        {
+          "en": "while keeping the intrusion limited",
+          "zh": "同时把干扰控制在较小范围"
+        }
+      ],
+      "grammar": [
+        {
+          "label": "词句用法",
+          "body": "while 加动词 -ing，表示为实现前一目标时同时兼顾后一目标。intrusion 指进入对方境内实施核查带来的干扰。",
+          "focus": "while keeping the intrusion limited"
+        }
+      ]
+    },
+    "p5s1": {
+      "translation": "书里的另一个案例关于伊拉克农民。农地下面发现石油后，他们被要求离开。",
+      "readingSteps": [
+        {
+          "en": "Another case in the book concerns Iraqi farmers",
+          "zh": "书里另一个案例涉及伊拉克农民"
+        },
+        {
+          "en": "who were told to leave land",
+          "zh": "他们被要求离开土地"
+        },
+        {
+          "en": "after oil was discovered underneath it",
+          "zh": "在那片地下面发现石油后"
+        }
+      ],
+      "grammar": [
+        {
+          "label": "词句用法",
+          "body": "who 从句修饰 farmers。were told to leave 是被动结构，表示有人要求他们离开。after 交代何时收到要求。",
+          "focus": "who were told to leave land"
+        }
+      ]
+    },
+    "p5s2": {
+      "translation": "一名官员获知，农民还要六周才能收割，石油公司预计约三年后才会开始产油。",
+      "readingSteps": [
+        {
+          "en": "An official learned",
+          "zh": "一位官员了解到"
+        },
+        {
+          "en": "that the farmers’ harvest was six weeks away",
+          "zh": "距离农民收割还有六周"
+        },
+        {
+          "en": "and that the oil company expected to start producing oil in about three years",
+          "zh": "石油公司预计约三年后开始产油"
+        }
+      ],
+      "grammar": [
+        {
+          "label": "词句用法",
+          "body": "表示距离某事件还有六周。两个 that 从句并列，都是 learned 的宾语。about 保留时间估计。",
+          "focus": "was six weeks away"
+        }
+      ]
+    },
+    "p5s3": {
+      "translation": "双方发现，农民可以收割作物，同时不妨碍公司为生产做准备。",
+      "readingSteps": [
+        {
+          "en": "The two sides found that",
+          "zh": "双方发现"
+        },
+        {
+          "en": "the farmers could harvest their crops",
+          "zh": "农民可以收割作物"
+        },
+        {
+          "en": "without interfering with the company’s preparation for production",
+          "zh": "而且不会妨碍公司为生产做准备"
+        }
+      ],
+      "grammar": [
+        {
+          "label": "词句用法",
+          "body": "without 后接动名词，interfere with 指干扰或妨碍一项活动。",
+          "focus": "without interfering with"
+        }
+      ]
+    },
+    "p6s1": {
+      "translation": "双方起初的条件相差很远，而且每次只让一点，这会让双方都想等对方先退一步。",
+      "readingSteps": [
+        {
+          "en": "Starting far apart and making small concessions",
+          "zh": "从相差很远的要求开始、每次只让一点"
+        },
+        {
+          "en": "gives both parties a reason",
+          "zh": "给了双方一个理由"
+        },
+        {
+          "en": "to wait for the other to move",
+          "zh": "等对方先作调整"
+        }
+      ],
+      "grammar": [
+        {
+          "label": "词句用法",
+          "body": "两个并列动名词合起来描述一种谈判方式。far apart 指双方要求差距大。",
+          "focus": "Starting far apart and making small concessions"
+        }
+      ]
+    },
+    "p6s2": {
+      "translation": "每一轮都要花时间。如果自己的顾虑一直得不到回应，人还可能积攒不满。",
+      "readingSteps": [
+        {
+          "en": "Each round costs time",
+          "zh": "每一轮都耗时间"
+        },
+        {
+          "en": "and people may grow resentful",
+          "zh": "人也可能逐渐心生不满"
+        },
+        {
+          "en": "if their concerns are left unanswered",
+          "zh": "如果他们的顾虑一直没有得到回应"
+        }
+      ],
+      "grammar": [
+        {
+          "label": "词句用法",
+          "body": "leave sth unanswered 指让某事处于未获回应的状态。这里用了被动，强调顾虑仍没得到处理。",
+          "focus": "are left unanswered"
+        }
+      ]
+    },
+    "p6s3": {
+      "translation": "即使双方达成了妥协，妥协的质量依然取决于它能在多大程度上满足双方的实际需要。",
+      "readingSteps": [
+        {
+          "en": "Even when the parties reach a compromise",
+          "zh": "即使双方达成妥协"
+        },
+        {
+          "en": "its quality still depends on",
+          "zh": "妥协的质量还是取决于"
+        },
+        {
+          "en": "how well it meets their actual needs",
+          "zh": "它满足双方实际需要的程度"
+        }
+      ],
+      "grammar": [
+        {
+          "label": "词句用法",
+          "body": "how well 问的是程度。it 指 compromise，their 指谈判各方。",
+          "focus": "how well it meets their actual needs"
+        }
+      ]
+    },
+    "p1s2a1": {
+      "translation": "顾客随后提高出价，店主降到 60 美元，条件是她立即付现金。",
+      "readingSteps": [
+        {
+          "en": "The customer then raises her bid",
+          "zh": "顾客随后提高出价"
+        },
+        {
+          "en": "the shopkeeper comes down to 60 dollars",
+          "zh": "店主把价降到 60 美元"
+        },
+        {
+          "en": "on the condition that she pay cash immediately",
+          "zh": "条件是她马上付现金"
+        }
+      ],
+      "grammar": [
+        {
+          "label": "词句用法",
+          "body": "on the condition that 表示“条件是”。pay 用动词原形，表达一项要求。comes down to 在这里讲价格降到某个数。",
+          "focus": "on the condition that she pay cash immediately"
+        }
+      ]
+    },
+    "p1s2a2": {
+      "translation": "顾客说自己最多出 37.50 美元时，店主指着盘子的雕纹，说这只盘子明年的价值会是她今年付价的两倍。",
+      "readingSteps": [
+        {
+          "en": "When the customer says 37.50 dollars is her limit",
+          "zh": "顾客说 37.50 美元是她愿出的最高价时"
+        },
+        {
+          "en": "the shopkeeper points to the engraving",
+          "zh": "店主指着盘子上的雕纹"
+        },
+        {
+          "en": "claims next year the dish will be worth twice what she pays for it this year",
+          "zh": "声称到了明年，盘子的价值将是她今年付价的两倍"
+        }
+      ],
+      "grammar": [
+        {
+          "label": "倍数与报价",
+          "body": "what she pays for it this year 指顾客今年为盘子付的钱。twice what … 表示这个金额的两倍。claims 引出店主的说法。",
+          "focus": "twice what she pays for it this year"
+        }
+      ]
+    },
+    "p1s3a1": {
+      "translation": "双方接着还价。最终价格会到多少，甚至这单能不能成交，都还没有答案。",
+      "readingSteps": [
+        {
+          "en": "The exchange continues",
+          "zh": "这场还价继续"
+        },
+        {
+          "en": "without telling us where the price will eventually land",
+          "zh": "我们仍不知道最终价格会落在哪儿"
+        },
+        {
+          "en": "or even whether the shop will make a sale",
+          "zh": "甚至不知道店家能否成交"
+        }
+      ],
+      "grammar": [
+        {
+          "label": "词句用法",
+          "body": "where 问最后的价格位置，whether 问能否成交。两个间接问句并列作 telling us 的内容。",
+          "focus": "where the price will eventually land or even whether the shop will make a sale"
+        }
+      ]
+    },
+    "p2s1a1": {
+      "translation": "先摆出一个数字能让双方有个可谈的起点，尤其是在最后能谈出什么结果还不确定的时候。",
+      "readingSteps": [
+        {
+          "en": "Putting a figure on the table",
+          "zh": "把一个数字摆出来"
+        },
+        {
+          "en": "can give the discussion a starting point",
+          "zh": "能给讨论提供一个起点"
+        },
+        {
+          "en": "especially when the eventual outcome is uncertain",
+          "zh": "尤其是最终结果还不明确时"
+        }
+      ],
+      "grammar": [
+        {
+          "label": "词句用法",
+          "body": "动名词短语作主语。figure 是“数额”，on the table 在这里指把条件公开提出，供双方讨论。",
+          "focus": "Putting a figure on the table"
+        }
+      ]
+    },
+    "p2s3a1": {
+      "translation": "来回报价也可能谈出可接受的条件，因此要问的是，这个过程按三项标准衡量分别表现如何。",
+      "readingSteps": [
+        {
+          "en": "An exchange of offers can lead to acceptable terms",
+          "zh": "来回报价可能谈出可接受的条件"
+        },
+        {
+          "en": "the question is how well that process performs",
+          "zh": "问题在于这种过程表现如何"
+        },
+        {
+          "en": "against all three criteria",
+          "zh": "按全部三项标准衡量"
+        }
+      ],
+      "grammar": [
+        {
+          "label": "词句用法",
+          "body": "against 在这里表示参照某些标准衡量。criteria 是 criterion 的复数。terms 指协议的条件。",
+          "focus": "performs against all three criteria"
+        }
+      ]
+    },
+    "p3s2a1": {
+      "translation": "一个谈判者如果反复说某项要求不能变，如今要改主意，就得说清新决定怎么和早先的说法相容。",
+      "readingSteps": [
+        {
+          "en": "A negotiator who has repeatedly said that a demand cannot be changed",
+          "zh": "一位曾反复说某项要求不能变的谈判者"
+        },
+        {
+          "en": "must now explain",
+          "zh": "现在就得解释"
+        },
+        {
+          "en": "how a different decision fits those earlier statements",
+          "zh": "新决定怎样和早先的说法相容"
+        }
+      ],
+      "grammar": [
+        {
+          "label": "词句用法",
+          "body": "who 修饰谈判者，that 引出这个人说的话。主干是 A negotiator must now explain，后面再用 how 从句交代要解释什么。",
+          "focus": "who has repeatedly said that a demand cannot be changed"
+        }
+      ]
+    },
+    "p3s2a2": {
+      "translation": "这项额外顾虑可能分走双方的注意力，使他们忽略最初把彼此带到谈判桌上的利益。",
+      "readingSteps": [
+        {
+          "en": "That extra concern",
+          "zh": "刚才说的额外顾虑"
+        },
+        {
+          "en": "can take attention away from the interests",
+          "zh": "可能把注意力从一些利益上移开"
+        },
+        {
+          "en": "that brought both parties to the table in the first place",
+          "zh": "正是这些利益一开始让双方来谈"
+        }
+      ],
+      "grammar": [
+        {
+          "label": "词句用法",
+          "body": "that 修饰 interests。take attention away from 表示使注意力离开某个对象。in the first place 是“一开始”。",
+          "focus": "that brought both parties to the table in the first place"
+        }
+      ]
+    },
+    "p4s1a1": {
+      "translation": "提议中的现场核查允许双方去对方境内调查可疑的地下活动迹象。",
+      "readingSteps": [
+        {
+          "en": "The proposed visits would allow each side",
+          "zh": "提议的现场核查将允许双方"
+        },
+        {
+          "en": "to investigate suspicious signs of underground activity",
+          "zh": "调查可疑的地下活动迹象"
+        },
+        {
+          "en": "on the other country’s territory",
+          "zh": "地点是对方国家境内"
+        }
+      ],
+      "grammar": [
+        {
+          "label": "词句用法",
+          "body": "allow + 人 + to do。would 表示该安排是谈判中的提议。",
+          "focus": "would allow each side to investigate"
+        }
+      ]
+    },
+    "p4s3a1": {
+      "translation": "一人短暂到访和一大群人调查一个月，对被检查国造成的负担会很不一样。",
+      "readingSteps": [
+        {
+          "en": "A brief visit by one inspector",
+          "zh": "一名核查员的短暂到访"
+        },
+        {
+          "en": "and a month-long investigation by a large group",
+          "zh": "以及大批人员进行为期一月的调查"
+        },
+        {
+          "en": "would place very different burdens on the country being inspected",
+          "zh": "会给接受核查的国家带来很不同的负担"
+        }
+      ],
+      "grammar": [
+        {
+          "label": "词句用法",
+          "body": "being inspected 是进行中的被动，修饰 country。place a burden on 表示给某方造成负担。",
+          "focus": "the country being inspected"
+        }
+      ]
+    },
+    "p5s1a1": {
+      "translation": "农民从政府手里租了地，把积蓄和借来的钱都投入种植。",
+      "readingSteps": [
+        {
+          "en": "The farmers had rented the land from the government",
+          "zh": "农民已从政府租下这片地"
+        },
+        {
+          "en": "and put their savings and borrowed money into planting crops",
+          "zh": "把积蓄和借来的钱投进了种植"
+        }
+      ],
+      "grammar": [
+        {
+          "label": "词句用法",
+          "body": "put money into doing 表示投入资金做某事。had rented 和省略了 had 的 put 都发生在要求他们离开之前。",
+          "focus": "put their savings and borrowed money into planting crops"
+        }
+      ]
+    },
+    "p5s1a2": {
+      "translation": "公司根据租约要求农民马上离开，而农民坚持留下。",
+      "readingSteps": [
+        {
+          "en": "The company wanted them to leave immediately",
+          "zh": "公司要求他们马上离开"
+        },
+        {
+          "en": "under the terms of the lease",
+          "zh": "根据租约里的条款"
+        },
+        {
+          "en": "while the farmers insisted on staying",
+          "zh": "而农民坚持留下"
+        }
+      ],
+      "grammar": [
+        {
+          "label": "词句用法",
+          "body": "under 表示按照某项规则或条款。insist on 后接动名词 staying，表示坚持留下。",
+          "focus": "under the terms of the lease"
+        }
+      ]
+    },
+    "p5s2a1": {
+      "translation": "接下来几个月，公司主要是给现场测绘并勘察地表之下的情况。",
+      "readingSteps": [
+        {
+          "en": "In the coming months",
+          "zh": "未来几个月里"
+        },
+        {
+          "en": "the company mainly needed to map the site",
+          "zh": "公司主要需要给现场测绘"
+        },
+        {
+          "en": "and survey what lay below the surface",
+          "zh": "并勘察地下有什么"
+        }
+      ],
+      "grammar": [
+        {
+          "label": "词句用法",
+          "body": "what 引出 survey 的对象。lay 是 lie 的过去式，表示处在某个位置。",
+          "focus": "what lay below the surface"
+        }
+      ]
+    },
+    "p5s3a1": {
+      "translation": "公司甚至希望在动工后聘用部分农民。",
+      "readingSteps": [
+        {
+          "en": "The company even hoped to employ some of the farmers later",
+          "zh": "公司甚至希望之后聘用部分农民"
+        },
+        {
+          "en": "when construction began",
+          "zh": "时间是工程开始时"
+        }
+      ],
+      "grammar": [
+        {
+          "label": "词句用法",
+          "body": "hope to do 表示希望做某事。even 标记一个比允许收割更出人意料的结果。",
+          "focus": "hoped to employ"
+        }
+      ]
+    },
+    "p6s2a1": {
+      "translation": "当让步被理解为还可能再退一步的信号时，每次决定退让都可能带来继续让步的新压力。",
+      "readingSteps": [
+        {
+          "en": "When concessions are treated as signals that more may follow",
+          "zh": "当让步被看作还可能有更多让步的信号时"
+        },
+        {
+          "en": "each decision to move",
+          "zh": "每个退让的决定"
+        },
+        {
+          "en": "can create fresh pressure to move again",
+          "zh": "都可能带来再次退让的新压力"
+        }
+      ],
+      "grammar": [
+        {
+          "label": "词句用法",
+          "body": "that 引出的从句解释信号的内容，more 指更多让步。follow 表示接下来发生。",
+          "focus": "signals that more may follow"
+        }
+      ]
+    },
+    "p2quality": {
+      "translation": "至于双方关系，良好的谈判过程应该改善它，或者至少不损害它。",
+      "readingSteps": [
+        {
+          "en": "As for the relationship",
+          "zh": "至于双方关系"
+        },
+        {
+          "en": "a good process should improve it",
+          "zh": "良好的谈判过程应该改善它"
+        },
+        {
+          "en": "or at least leave it intact",
+          "zh": "或者至少保持它不受损"
+        }
+      ],
+      "grammar": [
+        {
+          "label": "最低要求",
+          "body": "or at least 引出最低要求。leave + 宾语 + 形容词表示让某事物维持某个状态。it 指双方关系。",
+          "focus": "or at least leave it intact"
+        }
+      ]
+    }
+  },
+  "queued": true,
+  "answers": {},
+  "notes": [],
+  "addedAt": "2026-12-08T17:42:33.772138+08:00"
+}

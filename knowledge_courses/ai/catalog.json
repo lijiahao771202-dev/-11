@@ -1,0 +1,577 @@
+{
+  "name": "人工智能",
+  "description": "用 100 篇英文阅读理解人工智能。从搜索、概率与机器学习，走到大模型、社会影响和真实研究。",
+  "stages": [
+    {
+      "title": "01 · 日常 AI 与问题定义",
+      "description": "从邮件、学校通知和推荐系统认识任务、数据、模型与证据，理解 AI 在日常生活中解决了哪些不同的问题。",
+      "lessons": [
+        {
+          "number": 1,
+          "title": "垃圾邮件过滤器怎样从例子中学习？",
+          "articleId": "knowledge-ai-001"
+        },
+        {
+          "number": 2,
+          "title": "ChatGPT 怎样一步步写出答案？",
+          "articleId": "knowledge-ai-002"
+        },
+        {
+          "number": 3,
+          "title": "AI 能根据一份学校通知答对吗？",
+          "articleId": "knowledge-ai-003"
+        },
+        {
+          "number": 4,
+          "title": "自动补全、搜索引擎和聊天机器人各在做什么？",
+          "articleId": "knowledge-ai-004"
+        },
+        {
+          "number": 5,
+          "title": "人工智能、机器学习和深度学习有什么关系？",
+          "articleId": "knowledge-ai-005"
+        },
+        {
+          "number": 6,
+          "title": "系统怎样分清一张照片里是猫还是狗？",
+          "articleId": "knowledge-ai-006"
+        },
+        {
+          "number": 7,
+          "title": "推荐系统为什么既看你点了什么，也看你看见了什么？",
+          "articleId": "knowledge-ai-007"
+        },
+        {
+          "number": 8,
+          "title": "从下棋到生成图片，AI 的问题和方法怎样变化？",
+          "articleId": "knowledge-ai-008"
+        },
+        {
+          "number": 9,
+          "title": "一个准确率很高的 AI，为什么还要跟简单规则比较？",
+          "articleId": "knowledge-ai-009"
+        },
+        {
+          "number": 10,
+          "title": "为什么一个校园服务既需要搜索和生成，有时也需要一条固定规则？",
+          "articleId": "knowledge-ai-010"
+        }
+      ]
+    },
+    {
+      "title": "02 · 搜索、约束与规划",
+      "description": "通过校园配送、排课和棋类案例理解图搜索、约束、逻辑推理与规划，看看最优解如何随条件变化。",
+      "lessons": [
+        {
+          "number": 11,
+          "title": "怎样把找路线变成状态、动作、目标和代价？",
+          "articleId": "knowledge-ai-011"
+        },
+        {
+          "number": 12,
+          "title": "广度优先与深度优先会先找到哪条路？",
+          "articleId": "knowledge-ai-012"
+        },
+        {
+          "number": 13,
+          "title": "每条路的代价不同，怎样找到最便宜的路线？",
+          "articleId": "knowledge-ai-013"
+        },
+        {
+          "number": 14,
+          "title": "A* 怎样用启发式估计减少搜索，又何时能保证最优？",
+          "articleId": "knowledge-ai-014"
+        },
+        {
+          "number": 15,
+          "title": "课程排表怎样用约束与回溯排除冲突？",
+          "articleId": "knowledge-ai-015"
+        },
+        {
+          "number": 16,
+          "title": "AI 下棋时怎样考虑对手下一步会怎么走？",
+          "articleId": "knowledge-ai-016"
+        },
+        {
+          "number": 17,
+          "title": "事实、规则与逻辑推理怎样推出新的结论？",
+          "articleId": "knowledge-ai-017"
+        },
+        {
+          "number": 18,
+          "title": "知识图谱怎样表示人物、地点及其关系？",
+          "articleId": "knowledge-ai-018"
+        },
+        {
+          "number": 19,
+          "title": "规划系统怎样把动作的前提和结果连成计划？",
+          "articleId": "knowledge-ai-019"
+        },
+        {
+          "number": 20,
+          "title": "当校园的一条路临时关闭，配送系统怎样重新规划？",
+          "articleId": "knowledge-ai-020"
+        }
+      ]
+    },
+    {
+      "title": "03 · 概率推理、决策与强化学习",
+      "description": "从误报、信息价值和送货机器人理解贝叶斯推理、长期回报与强化学习。",
+      "lessons": [
+        {
+          "number": 21,
+          "title": "基准率怎样改变你对一次报警的理解？",
+          "articleId": "knowledge-ai-021"
+        },
+        {
+          "number": 22,
+          "title": "观察到新证据，怎样用贝叶斯规则更新判断？",
+          "articleId": "knowledge-ai-022"
+        },
+        {
+          "number": 23,
+          "title": "贝叶斯网络怎样表示多个变量间的依赖？",
+          "articleId": "knowledge-ai-023"
+        },
+        {
+          "number": 24,
+          "title": "看不到真实状态时，怎样用连续的观测估计它？",
+          "articleId": "knowledge-ai-024"
+        },
+        {
+          "number": 25,
+          "title": "还要不要查一次资料？用期望效用衡量信息价值",
+          "articleId": "knowledge-ai-025"
+        },
+        {
+          "number": 26,
+          "title": "有限的尝试机会，应该探索新选项还是使用已知好选项？",
+          "articleId": "knowledge-ai-026"
+        },
+        {
+          "number": 27,
+          "title": "状态、行动、转移和奖励怎样组成马尔可夫决策过程？",
+          "articleId": "knowledge-ai-027"
+        },
+        {
+          "number": 28,
+          "title": "眼前得分与长期回报冲突时，怎样比较策略？",
+          "articleId": "knowledge-ai-028"
+        },
+        {
+          "number": 29,
+          "title": "Q 学习怎样从试错经验更新行动价值？",
+          "articleId": "knowledge-ai-029"
+        },
+        {
+          "number": 30,
+          "title": "送货机器人为什么会为了多得分而做出不合预期的事？",
+          "articleId": "knowledge-ai-030"
+        }
+      ]
+    },
+    {
+      "title": "04 · 监督学习与模型评估",
+      "description": "从回归、分类和树模型认识监督学习，读懂模型成绩和未见数据之间的关系，以及不同错误带来的代价。",
+      "lessons": [
+        {
+          "number": 31,
+          "title": "如何用特征和标签描述一个监督学习问题？",
+          "articleId": "knowledge-ai-031"
+        },
+        {
+          "number": 32,
+          "title": "线性回归怎样用损失和梯度下降拟合房价？",
+          "articleId": "knowledge-ai-032"
+        },
+        {
+          "number": 33,
+          "title": "逻辑回归怎样从分数得到类别概率？",
+          "articleId": "knowledge-ai-033"
+        },
+        {
+          "number": 34,
+          "title": "决策树怎样选择问题来做分类，随机森林为何组合多棵树？",
+          "articleId": "knowledge-ai-034"
+        },
+        {
+          "number": 35,
+          "title": "训练、验证和测试各用哪份数据，交叉验证何时有用？",
+          "articleId": "knowledge-ai-035"
+        },
+        {
+          "number": 36,
+          "title": "为什么训练分数高，换一批数据反而容易出错？",
+          "articleId": "knowledge-ai-036"
+        },
+        {
+          "number": 37,
+          "title": "怎样发现数据泄漏与虚高的测试成绩？",
+          "articleId": "knowledge-ai-037"
+        },
+        {
+          "number": 38,
+          "title": "用混淆矩阵、精确率和召回率解释模型错在哪里",
+          "articleId": "knowledge-ai-038"
+        },
+        {
+          "number": 39,
+          "title": "类别不平衡时，怎样按错误代价挑阈值，并检验概率校准？",
+          "articleId": "knowledge-ai-039"
+        },
+        {
+          "number": 40,
+          "title": "邮件过滤器多拦住一些垃圾邮件，代价是什么？",
+          "articleId": "knowledge-ai-040"
+        }
+      ]
+    },
+    {
+      "title": "05 · 数据、表示与无监督学习",
+      "description": "从向量、聚类和推荐系统理解数据如何表达。借推荐结果看清抽样偏差、分布变化与因果结论。",
+      "lessons": [
+        {
+          "number": 41,
+          "title": "词语和用户怎样变成向量，相似度怎样计算？",
+          "articleId": "knowledge-ai-041"
+        },
+        {
+          "number": 42,
+          "title": "没有标签时，聚类怎样凭距离找到相似群组？",
+          "articleId": "knowledge-ai-042"
+        },
+        {
+          "number": 43,
+          "title": "主成分分析压缩掉了什么，又保留了什么？",
+          "articleId": "knowledge-ai-043"
+        },
+        {
+          "number": 44,
+          "title": "推荐系统怎样同时利用内容和相似用户的行为？",
+          "articleId": "knowledge-ai-044"
+        },
+        {
+          "number": 45,
+          "title": "抽样、标签和测量方法怎样改变模型学到的东西？",
+          "articleId": "knowledge-ai-045"
+        },
+        {
+          "number": 46,
+          "title": "为什么去年验证过的模型今年仍可能失效？",
+          "articleId": "knowledge-ai-046"
+        },
+        {
+          "number": 47,
+          "title": "模型抓住了背景线索，怎样发现这种捷径？",
+          "articleId": "knowledge-ai-047"
+        },
+        {
+          "number": 48,
+          "title": "推荐后点击率上升，怎样检验是不是推荐造成的？",
+          "articleId": "knowledge-ai-048"
+        },
+        {
+          "number": 49,
+          "title": "一份数据集说明怎样交代来源、授权、覆盖范围与适用限制？",
+          "articleId": "knowledge-ai-049"
+        },
+        {
+          "number": 50,
+          "title": "为什么推荐系统可能越来越懂你，也让你看到的越来越少？",
+          "articleId": "knowledge-ai-050"
+        }
+      ]
+    },
+    {
+      "title": "06 · 神经网络与生成式模型",
+      "description": "从神经网络和训练曲线读到视觉、语音、图像生成和多模态，理解同样的学习方法怎样解决不同任务。",
+      "lessons": [
+        {
+          "number": 51,
+          "title": "神经网络的线性层和激活函数怎样组合？",
+          "articleId": "knowledge-ai-051"
+        },
+        {
+          "number": 52,
+          "title": "反向传播怎样算出每层参数该怎样更新？",
+          "articleId": "knowledge-ai-052"
+        },
+        {
+          "number": 53,
+          "title": "怎样从学习曲线判断欠拟合、过拟合与训练不稳定？",
+          "articleId": "knowledge-ai-053"
+        },
+        {
+          "number": 54,
+          "title": "卷积怎样从像素中发现边缘、纹理和物体？",
+          "articleId": "knowledge-ai-054"
+        },
+        {
+          "number": 55,
+          "title": "语音识别怎样从声音信号得到文字，如何衡量听错多少？",
+          "articleId": "knowledge-ai-055"
+        },
+        {
+          "number": 56,
+          "title": "为什么序列模型要记住先前的信息？",
+          "articleId": "knowledge-ai-056"
+        },
+        {
+          "number": 57,
+          "title": "生成模型怎样通过不同的目标学习数据分布？",
+          "articleId": "knowledge-ai-057"
+        },
+        {
+          "number": 58,
+          "title": "扩散模型怎样从噪声逐步生成图像？",
+          "articleId": "knowledge-ai-058"
+        },
+        {
+          "number": 59,
+          "title": "对比学习怎样让图片与文字在同一表示空间相遇？",
+          "articleId": "knowledge-ai-059"
+        },
+        {
+          "number": 60,
+          "title": "看图、听音与生成图片，怎样才算做对了？",
+          "articleId": "knowledge-ai-060"
+        }
+      ]
+    },
+    {
+      "title": "07 · 大语言模型的训练与生成",
+      "description": "沿分词、Transformer、训练、对齐和解码追踪一次回答，理解语言覆盖、生成质量和推理成本的取舍。",
+      "lessons": [
+        {
+          "number": 61,
+          "title": "分词器怎样把文字切成 token，不同语言的切法有什么影响？",
+          "articleId": "knowledge-ai-061"
+        },
+        {
+          "number": 62,
+          "title": "模型怎样根据上下文预测下一个 token？",
+          "articleId": "knowledge-ai-062"
+        },
+        {
+          "number": 63,
+          "title": "自注意力怎样决定每个位置该参考哪些信息？",
+          "articleId": "knowledge-ai-063"
+        },
+        {
+          "number": 64,
+          "title": "Transformer 怎样保留词序，并在生成时遮住未来位置？",
+          "articleId": "knowledge-ai-064"
+        },
+        {
+          "number": 65,
+          "title": "预训练数据怎样筛选，为什么规模之外还要看数据质量？",
+          "articleId": "knowledge-ai-065"
+        },
+        {
+          "number": 66,
+          "title": "高度重复的数据和算力预算怎样影响训练取舍？",
+          "articleId": "knowledge-ai-066"
+        },
+        {
+          "number": 67,
+          "title": "监督微调怎样教模型遵循指令，什么时候适合用 LoRA？",
+          "articleId": "knowledge-ai-067"
+        },
+        {
+          "number": 68,
+          "title": "人的偏好怎样影响模型回答，RLHF 和 DPO 有什么区别？",
+          "articleId": "knowledge-ai-068"
+        },
+        {
+          "number": 69,
+          "title": "为什么同一个问题会得到不同答案？从解码、采样到推理成本",
+          "articleId": "knowledge-ai-069"
+        },
+        {
+          "number": 70,
+          "title": "为什么同一个问题，用不同语言提问会得到质量不同的答案？",
+          "articleId": "knowledge-ai-070"
+        }
+      ]
+    },
+    {
+      "title": "08 · 检索增强、工具与智能体",
+      "description": "从学校通知和真实文档问答理解 RAG、工具调用、固定工作流与智能体，了解每个环节的用处和局限。",
+      "lessons": [
+        {
+          "number": 71,
+          "title": "提示里的任务、例子和输出格式分别有什么用？",
+          "articleId": "knowledge-ai-071"
+        },
+        {
+          "number": 72,
+          "title": "文档太长时，怎样利用上下文窗口而不漏掉关键条件？",
+          "articleId": "knowledge-ai-072"
+        },
+        {
+          "number": 73,
+          "title": "资料怎样分块，关键词检索和向量检索各擅长什么？",
+          "articleId": "knowledge-ai-073"
+        },
+        {
+          "number": 74,
+          "title": "检索结果怎样重排，怎样测关键证据有没有被找到？",
+          "articleId": "knowledge-ai-074"
+        },
+        {
+          "number": 75,
+          "title": "RAG 如何把检索证据交给模型，引用怎样才算支持答案？",
+          "articleId": "knowledge-ai-075"
+        },
+        {
+          "number": 76,
+          "title": "工具调用怎样验证参数、结果和权限？",
+          "articleId": "knowledge-ai-076"
+        },
+        {
+          "number": 77,
+          "title": "固定工作流与智能体分别怎样选择下一步？",
+          "articleId": "knowledge-ai-077"
+        },
+        {
+          "number": 78,
+          "title": "多步任务怎样记录状态、处理失败并让人复核？",
+          "articleId": "knowledge-ai-078"
+        },
+        {
+          "number": 79,
+          "title": "怎样测试无答案、资料冲突和工具失效，并统计失败类型？",
+          "articleId": "knowledge-ai-079"
+        },
+        {
+          "number": 80,
+          "title": "同样一份学校通知，直接生成和检索后回答会在哪里出错？",
+          "articleId": "knowledge-ai-080"
+        }
+      ]
+    },
+    {
+      "title": "09 · 可靠性、部署与社会影响",
+      "description": "用实际案例理解分组表现、隐私、人类复核、上线成本与持续监测，看看 AI 会怎样影响不同使用者。",
+      "lessons": [
+        {
+          "number": 81,
+          "title": "模型为什么会编造答案，什么时候应该说不知道？",
+          "articleId": "knowledge-ai-081"
+        },
+        {
+          "number": 82,
+          "title": "排行榜上的高分能代表真实用户的任务吗？",
+          "articleId": "knowledge-ai-082"
+        },
+        {
+          "number": 83,
+          "title": "整体准确率一样，为什么不同群体可能承担不同风险？",
+          "articleId": "knowledge-ai-083"
+        },
+        {
+          "number": 84,
+          "title": "怎样让人检查 AI 建议，并在失败时接管流程？",
+          "articleId": "knowledge-ai-084"
+        },
+        {
+          "number": 85,
+          "title": "怎样减少 AI 系统收集和保留的个人数据？",
+          "articleId": "knowledge-ai-085"
+        },
+        {
+          "number": 86,
+          "title": "怎样用信任边界、最小权限和人工审批保护 AI 应用？",
+          "articleId": "knowledge-ai-086"
+        },
+        {
+          "number": 87,
+          "title": "选择部署方式时，延迟、吞吐、成本和能耗怎样一起衡量？",
+          "articleId": "knowledge-ai-087"
+        },
+        {
+          "number": 88,
+          "title": "上线后怎样监测漂移、记录事故、回滚和重新验证？",
+          "articleId": "knowledge-ai-088"
+        },
+        {
+          "number": 89,
+          "title": "AI 进入教育、医疗与工作场所后，谁受益、谁承担后果？",
+          "articleId": "knowledge-ai-089"
+        },
+        {
+          "number": 90,
+          "title": "为什么实验室里表现良好的 AI，到了真实机构还要持续监测？",
+          "articleId": "knowledge-ai-090"
+        }
+      ]
+    },
+    {
+      "title": "10 · 英文论文与真实世界案例",
+      "description": "沿英文论文和技术报告的证据阅读天气预报、语音识别和 AI 家教，在熟悉的机制之外理解新的现实问题。",
+      "lessons": [
+        {
+          "number": 91,
+          "title": "怎样从摘要和引言中找出研究问题与核心主张？",
+          "articleId": "knowledge-ai-091"
+        },
+        {
+          "number": 92,
+          "title": "怎样从方法部分画出数据、模型与实验的流程？",
+          "articleId": "knowledge-ai-092"
+        },
+        {
+          "number": 93,
+          "title": "怎样读懂实验表的基线、指标、比较条件与误差范围？",
+          "articleId": "knowledge-ai-093"
+        },
+        {
+          "number": 94,
+          "title": "消融实验怎样检验某个组件的作用？",
+          "articleId": "knowledge-ai-094"
+        },
+        {
+          "number": 95,
+          "title": "从论文结论搬到新场景，需要检查哪些条件？",
+          "articleId": "knowledge-ai-095"
+        },
+        {
+          "number": 96,
+          "title": "怎样对照论文、技术报告和新闻，识别结论被改写的地方？",
+          "articleId": "knowledge-ai-096"
+        },
+        {
+          "number": 97,
+          "title": "GraphCast 怎样用历史天气数据预测未来，研究者又怎样判断它更准？",
+          "articleId": "knowledge-ai-097"
+        },
+        {
+          "number": 98,
+          "title": "同一个语音识别系统，为什么对不同人群的识别准确率不同？",
+          "articleId": "knowledge-ai-098"
+        },
+        {
+          "number": 99,
+          "title": "AI 家教能让学生学得更好吗？两项随机试验分别测到了什么？",
+          "articleId": "knowledge-ai-099"
+        },
+        {
+          "number": 100,
+          "title": "从天气预报到 AI 家教，为什么模型进步和社会受益需要不同的证据？",
+          "articleId": "knowledge-ai-100"
+        }
+      ]
+    },
+    {
+      "title": "专题阅读",
+      "description": "从具体问题出发，阅读人工智能研究中的重要观点。",
+      "lessons": [
+        {
+          "number": 101,
+          "title": "压缩即智能？预测怎样帮助我们缩短编码",
+          "articleId": "knowledge-ai-compression-intelligence"
+        }
+      ]
+    }
+  ]
+}

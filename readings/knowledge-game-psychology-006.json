@@ -1,0 +1,1752 @@
+{
+  "id": "knowledge-game-psychology-006",
+  "title": "When Being Unpredictable Wins: Mixed Strategies and Randomization",
+  "level": "博弈心理学 · 第 06 课",
+  "subtitle": "策略直觉 · 混合策略与随机化",
+  "knowledgeCourse": "game-psychology",
+  "exam": {
+    "type": "other"
+  },
+  "source": {
+    "kind": "original",
+    "materialLabel": "博弈心理学基础 · 混合策略与随机化",
+    "passageLabel": "第 06 课 · 策略直觉与理性博弈",
+    "publisher": "参考 John von Neumann & Oskar Morgenstern 混合策略理论及行为博弈随机性实验",
+    "library": [
+      {
+        "url": "https://plato.stanford.edu/entries/game-theory/",
+        "label": "Stanford Encyclopedia of Philosophy · Game Theory"
+      },
+      {
+        "url": "https://plato.stanford.edu/entries/prisoner-dilemma/",
+        "label": "Stanford Encyclopedia of Philosophy · Prisoner's Dilemma"
+      }
+    ],
+    "setNumberNote": "本课讲解零和对抗中为何“让人猜不透”反而是最优解，说明混合策略的概率平衡，并结合心理实验揭示人类为何不擅长靠自己真正随机出牌。"
+  },
+  "paragraphs": [
+    {
+      "label": "P1",
+      "sentences": [
+        {
+          "sid": "p1s1",
+          "html": "Picture a soccer penalty kick, a fast tennis serve, or a simple game of rock-paper-scissors."
+        },
+        {
+          "sid": "p1s2",
+          "html": "In terms of payoffs, these are zero-sum contests where one player’s gain is directly the other player’s loss."
+        },
+        {
+          "sid": "p1s3",
+          "html": "If a penalty kicker always aims for the left corner, a sharp goalkeeper will soon spot the habit and dive left every time."
+        },
+        {
+          "sid": "p1s4",
+          "html": "In any strict duel, a predictable routine quickly turns into an easy target for your opponent."
+        },
+        {
+          "sid": "p1s5",
+          "html": "Whenever two sides have opposite interests, being easy to read means handing your rival a free advantage before the play even begins."
+        }
+      ]
+    },
+    {
+      "label": "P2",
+      "sentences": [
+        {
+          "sid": "p2s1",
+          "html": "To keep rivals guessing under pressure, game theorists recommend using a mixed strategy rather than sticking to one fixed action."
+        },
+        {
+          "sid": "p2s2",
+          "html": "Instead of picking a single pure move every round, you deliberately randomize between choices according to stable probabilities."
+        },
+        {
+          "sid": "p2s3",
+          "html": "For example, a tennis server may hit wide sixty percent of the time and down the middle forty percent of the time."
+        },
+        {
+          "sid": "p2s4",
+          "html": "Even though each single serve goes to one clear spot, keeping an unpredictable mix prevents the receiver from leaning early in one direction."
+        }
+      ]
+    },
+    {
+      "label": "P3",
+      "sentences": [
+        {
+          "sid": "p3s1",
+          "html": "Notice that a smart mixed strategy does not usually mean splitting your choices fifty-fifty."
+        },
+        {
+          "sid": "p3s2",
+          "html": "Suppose a penalty kicker is naturally stronger shooting left than right: if the kicker shoots left too often, the keeper waits there, and if too rarely, the keeper happily guards the right."
+        },
+        {
+          "sid": "p3s3",
+          "html": "Through careful calculation, a player searches for the exact balance that leaves the rival with no profitable counter-move."
+        },
+        {
+          "sid": "p3s4",
+          "html": "At that balanced point, an opponent finds it impossible to gain a steady edge no matter which side they choose to cover."
+        }
+      ]
+    },
+    {
+      "label": "P4",
+      "sentences": [
+        {
+          "sid": "p4s1",
+          "html": "Randomization also matters outside sports, such as when competing stores schedule weekend promotions or tax agencies pick files to audit."
+        },
+        {
+          "sid": "p4s2",
+          "html": "If a shop runs its big discount on the first Friday of every month, shoppers usually delay buying until that exact weekend."
+        },
+        {
+          "sid": "p4s3",
+          "html": "In spite of the appeal of a neat calendar, irregular timing keeps bargain hunters from gaming the store’s schedule."
+        },
+        {
+          "sid": "p4s4",
+          "html": "Similarly, unpredictable spot checks must keep rules effective without forcing inspectors to examine every single case."
+        },
+        {
+          "sid": "p4s5",
+          "html": "Without a random element, both bargain shoppers and rule-breakers can easily plan around fixed routines and weaken the whole system."
+        }
+      ]
+    },
+    {
+      "label": "P5",
+      "sentences": [
+        {
+          "sid": "p5s1",
+          "html": "However, behavioral experiments uncover a surprising catch: human beings are naturally poor at producing true randomness on their own."
+        },
+        {
+          "sid": "p5s2",
+          "html": "When people try to invent a random list of heads and tails in their minds, they usually switch sides too often because three heads in a row feels unnatural."
+        },
+        {
+          "sid": "p5s3",
+          "html": "Clever rivals can detect these unconscious habits through careful tracking over several rounds."
+        },
+        {
+          "sid": "p5s4",
+          "html": "Unless players guard against their own mental biases, what feels random inside their heads may still look predictable from across the table."
+        },
+        {
+          "sid": "p5s5",
+          "html": "In laboratory tests, researchers repeatedly confirm that human intuition produces far more alternations and far fewer streaks than true chance."
+        }
+      ]
+    },
+    {
+      "label": "P6",
+      "sentences": [
+        {
+          "sid": "p6s1",
+          "html": "Because human intuition leaks hidden patterns, serious players sometimes rely on outside randomizers—such as flipping a coin, drawing cards, or checking the last digit of a stopwatch—before high-stakes moves."
+        },
+        {
+          "sid": "p6s2",
+          "html": "At the same time, knowing how other people fail at true randomness helps you spot predictable patterns in a rival’s choices and exploit their timing."
+        },
+        {
+          "sid": "p6s3",
+          "html": "Still, randomizing makes sense only in competitive zero-sum settings where being read hurts you, not in everyday teamwork where partners need clear, dependable signals."
+        },
+        {
+          "sid": "p6s4",
+          "html": "True strategic skill lies in knowing when to be crystal clear and when to let chance protect your next move."
+        }
+      ]
+    }
+  ],
+  "questions": [
+    {
+      "number": 1,
+      "prompt": "Why does the author say a fixed habit becomes a problem in a penalty kick or tennis serve?",
+      "promptZh": "为什么作者说在点球或网球发球中，固定习惯会成为问题？",
+      "options": [
+        "A. Opponents can spot the pattern in a zero-sum contest and prepare to counter it.",
+        "B. Fixed habits make players lose physical strength after the first round.",
+        "C. Referees forbid players from aiming at the same corner twice.",
+        "D. Teammates cannot understand a fixed signal during a solo match."
+      ],
+      "optionsZh": [
+        "在零和对抗中，对手能看穿这种规律并提前做出针对。",
+        "固定习惯会让选手在第一轮之后失去体力。",
+        "裁判禁止选手连续两次瞄准同一个角落。",
+        "在单人比赛中，队友无法理解固定的信号。"
+      ],
+      "answerIndex": 0,
+      "evidenceSid": "p1s3",
+      "cat": "因果细节与零和对抗",
+      "pill": "因果与细节",
+      "hints": [
+        {
+          "title": "看第一段后两句",
+          "body": "注意“总是踢左边”的射手在零和对抗中会遇到门将怎样的反应。"
+        }
+      ],
+      "explain": "第一段指出点球、发球等属于“你赢我就输”的零和对抗；一旦形成固定套路，对手很快就会察觉并专门针对，使你成为容易被击破的目标。",
+      "assessment": "reading"
+    },
+    {
+      "number": 2,
+      "prompt": "What does the third paragraph explain about choosing probabilities in a mixed strategy?",
+      "promptZh": "第三段关于“在混合策略中选择概率比例”解释了什么？",
+      "options": [
+        "A. Every player must always split options fifty-fifty to stay fair.",
+        "B. The ideal mix depends on finding the balance that leaves the opponent with no better counter-move.",
+        "C. A stronger kicker should shoot only to the stronger side every time.",
+        "D. Mathematical calculation is useless because goalkeepers guess blindly."
+      ],
+      "optionsZh": [
+        "每位选手都必须永远按 50% 对 50% 分配选择以保持公平。",
+        "理想比例取决于找到让对手占不到任何更好便宜的平衡点。",
+        "踢得更强的选手每次都应该只踢自己更强的一侧。",
+        "数学计算毫无用处，因为守门员只会盲目乱猜。"
+      ],
+      "answerIndex": 1,
+      "evidenceSid": "p3s3",
+      "cat": "核心概念与条件辨析",
+      "pill": "概念与条件",
+      "hints": [
+        {
+          "title": "对照第三段开头与中间",
+          "body": "看 does not usually mean splitting your choices fifty-fifty 以及 exact balance 的作用。"
+        }
+      ],
+      "explain": "p3s1 明确否定“永远五五开”的说法，p3s3–p3s4 说明需要通过权衡双方强弱找到精确比例，使对手无论守哪一边都占不到稳定便宜。A 中的 always 与原文直接相反。",
+      "assessment": "reading"
+    },
+    {
+      "number": 3,
+      "prompt": "What do behavioral experiments in the fifth paragraph reveal about human players?",
+      "promptZh": "第五段提到的行为实验揭示了人类玩家什么特点？",
+      "options": [
+        "A. People naturally create perfectly random sequences when they concentrate.",
+        "B. People tend to switch choices too often because streaks feel unnatural, leaving subtle patterns.",
+        "C. Most players prefer repeating the same move three times in a row.",
+        "D. Opponents can never detect mental biases unless they use a computer."
+      ],
+      "optionsZh": [
+        "人们只要集中注意力，就能自然产出完全随机的序列。",
+        "人们往往因为觉得连出相同结果“不自然”而过于频繁地切换，从而留下细微规律。",
+        "大多数玩家更喜欢连续三次重复同一个动作。",
+        "除非使用电脑，否则对手永远无法察觉心理偏差。"
+      ],
+      "answerIndex": 1,
+      "evidenceSid": "p5s2",
+      "cat": "实验发现与心理偏差",
+      "pill": "实验与细节",
+      "hints": [
+        {
+          "title": "定位第五段实验发现",
+          "body": "看人们在脑海里编“正反面序列”时，为什么会 switch sides too often。"
+        }
+      ],
+      "explain": "p5s1–p5s3 指出人类不擅长自己制造真随机：因为觉得连续三个正面“不自然”，人们倾向于过于频繁地换边，而敏锐的对手能通过几轮观察捕捉到这种无意识规律。",
+      "assessment": "reading"
+    },
+    {
+      "number": 4,
+      "prompt": "According to the last paragraph, when should you avoid using a mixed strategy?",
+      "promptZh": "根据最后一段，什么时候不应当使用混合策略？",
+      "options": [
+        "A. In high-stakes competitive games where rivals watch your habits.",
+        "B. When you have a stopwatch or coin available nearby.",
+        "C. In cooperative teamwork where partners rely on clear, predictable signals.",
+        "D. When you want to spot patterns in an opponent’s behavior."
+      ],
+      "optionsZh": [
+        "在对手会盯紧你习惯的高风险竞争博弈中。",
+        "当你手边正好有秒表或硬币可用时。",
+        "在伙伴需要清晰、可预期信号的合作团队任务中。",
+        "当你想从对手的行为中找出规律时。"
+      ],
+      "answerIndex": 2,
+      "evidenceSid": "p6s3",
+      "cat": "限定范围与作者观点",
+      "pill": "观点与限定",
+      "hints": [
+        {
+          "title": "看最后一段第三句的对比",
+          "body": "注意 only in ... not in ... 对混合策略适用边界的限定。"
+        }
+      ],
+      "explain": "p6s3 明确限定了混合策略的适用范围：只适用于“被看穿会吃亏”的零和竞争场景，而不适用于需要伙伴清晰配合与可预期信号的团队合作。",
+      "assessment": "reading"
+    },
+    {
+      "number": 5,
+      "prompt": "A small café notices that regular customers have started waiting until every Wednesday afternoon because the café has offered “half-price coffee every Wednesday” for six months. Meanwhile, a new manager wants to keep discounts exciting without training everyone to skip full-price days. Which plan best uses this lesson?",
+      "promptZh": "一家小咖啡馆发现，过去半年“每周三咖啡半价”让老顾客养成习惯，全都等到周三下午才来买。新店长既想保留促销的吸引力，又不想把大家训练成只在打折日才消费。哪项方案最符合本课的思路？",
+      "options": [
+        "A. Keep the Wednesday half-price rule forever, since customers enjoy neat schedules.",
+        "B. Offer surprise discount days at irregular intervals—for example, chosen randomly—so shoppers cannot safely wait for one fixed day.",
+        "C. Use a random coin flip to decide whether to greet customers politely each morning.",
+        "D. Alternate discounts strictly between Tuesday and Thursday every other week."
+      ],
+      "optionsZh": [
+        "永远保留周三半价规则，因为顾客喜欢整齐的时间表。",
+        "改用不定期的惊喜折扣日（例如随机抽取日期），让顾客无法稳稳等到某一个固定日子。",
+        "每天早上掷硬币随机决定要不要礼貌问候顾客。",
+        "严格按照隔周在周二和周四之间轮流打折。"
+      ],
+      "answerIndex": 1,
+      "evidenceSid": "p4s3",
+      "cat": "概念应用 · 随机化节奏",
+      "pill": "概念应用",
+      "hints": [
+        {
+          "title": "对照第 4 段商店促销案例",
+          "body": "固定每周三或隔周轮流都能被顾客摸透；哪种做法既保留促销又防止“卡点等待”？"
+        }
+      ],
+      "explain": "A 和 D 都是固定或可预测的周期，顾客仍能卡点等待；C 把随机化用在了不该随机的日常服务礼仪上（违背第 6 段边界）。B 通过不规则、随机化的促销节奏防止顾客“卡表薅羊毛”，符合第 4 段的商业随机化策略。",
+      "assessment": "application"
+    }
+  ],
+  "sentenceAnalysis": {
+    "p1s1": {
+      "translation": "想象一记足球点球、一记高速网球发球，或者一局简单的石头剪刀布。",
+      "readingSteps": [
+        {
+          "en": "Picture a soccer penalty kick",
+          "zh": "想象一记足球点球",
+          "role": "祈使主干"
+        },
+        {
+          "en": "a fast tennis serve",
+          "zh": "一记高速网球发球",
+          "role": "并列宾语"
+        },
+        {
+          "en": "or a simple game of rock-paper-scissors",
+          "zh": "或一局简单的石头剪刀布",
+          "role": "并列宾语"
+        }
+      ],
+      "vocab": [
+        {
+          "word": "picture",
+          "pos": "v.",
+          "zh": "想象、在脑海中勾勒",
+          "note": "熟词僻义：放句首作祈使动词相当于 imagine，而非名词“图片”"
+        },
+        {
+          "word": "serve",
+          "pos": "n.",
+          "zh": "发球",
+          "note": "熟词僻义：网球等球类运动中作名词指“发球”，不是动词“服务”"
+        }
+      ],
+      "phrases": [
+        {
+          "en": "penalty kick",
+          "zh": "罚点球",
+          "note": "足球术语，经典的双方同时决策博弈案例"
+        },
+        {
+          "en": "rock-paper-scissors",
+          "zh": "石头剪刀布",
+          "note": "零和随机博弈的最直观原型"
+        }
+      ],
+      "grammar": [
+        {
+          "label": "祈使句开篇与三项并列宾语",
+          "focus": "Picture a soccer penalty kick, a fast tennis serve, or a simple game of rock-paper-scissors",
+          "body": "动词原形 Picture 开头构成祈使句，后接由逗号和 or 连接的三个并列名词短语，迅速把读者带入双方直接对抗的情境。"
+        }
+      ]
+    },
+    "p1s2": {
+      "translation": "就收益而言，这些都是零和对抗，其中一方的所得直接就是另一方的所失。",
+      "readingSteps": [
+        {
+          "en": "In terms of payoffs",
+          "zh": "就收益而言",
+          "role": "话题状语"
+        },
+        {
+          "en": "these are zero-sum contests",
+          "zh": "这些都是零和对抗",
+          "role": "主干"
+        },
+        {
+          "en": "where one player’s gain is directly the other player’s loss",
+          "zh": "其中一方的所得直接就是另一方的所失",
+          "role": "定语从句"
+        }
+      ],
+      "vocab": [
+        {
+          "word": "payoff",
+          "pos": "n.",
+          "zh": "收益、回报",
+          "note": "博弈论核心术语，指每个结局给玩家带来的得失结果"
+        },
+        {
+          "word": "contest",
+          "pos": "n.",
+          "zh": "竞赛、对抗",
+          "note": "重音在第一音节作名词，强调胜负直接对立"
+        }
+      ],
+      "phrases": [
+        {
+          "en": "In terms of",
+          "zh": "就……而言、在……方面",
+          "note": "阅读高频信号词，明确切入分析的角度"
+        },
+        {
+          "en": "zero-sum",
+          "zh": "零和的",
+          "note": "复合形容词，指双方得失相加为零、不存在双赢"
+        }
+      ],
+      "grammar": [
+        {
+          "label": "高频信号词 In terms of",
+          "tag": "重点复现",
+          "focus": "In terms of payoffs",
+          "body": "In terms of 固定译为“就……而言”，秒懂句子是从“收益结构”这个维度给前文三个例子定性。"
+        },
+        {
+          "label": "抽象地点关系副词 where 引导定语从句",
+          "focus": "where one player’s gain is directly the other player’s loss",
+          "body": "where 不仅修饰具体地点，也可修饰 contest / situation / case 等抽象场景名词，相当于 in which，此处精准定义何为“零和”。"
+        }
+      ]
+    },
+    "p1s3": {
+      "translation": "如果罚点球的人总是瞄准左角，敏锐的守门员很快就会发现这个习惯，并且每次都往左扑。",
+      "readingSteps": [
+        {
+          "en": "If a penalty kicker always aims for the left corner",
+          "zh": "如果点球手总是瞄准左角",
+          "role": "条件从句"
+        },
+        {
+          "en": "a sharp goalkeeper will soon spot the habit",
+          "zh": "敏锐的守门员很快会发现这个习惯",
+          "role": "主干"
+        },
+        {
+          "en": "and dive left every time",
+          "zh": "并每次都向左侧扑救",
+          "role": "并列谓语"
+        }
+      ],
+      "vocab": [
+        {
+          "word": "sharp",
+          "pos": "adj.",
+          "zh": "敏锐的、机警的",
+          "note": "熟词僻义：修饰人时不指“锋利”，指观察迅速、反应灵敏"
+        },
+        {
+          "word": "spot",
+          "pos": "v.",
+          "zh": "察觉、一眼发现",
+          "note": "熟词僻义：作动词指从细节中捕捉出规律或目标"
+        },
+        {
+          "word": "dive",
+          "pos": "v.",
+          "zh": "扑救、纵身跃向",
+          "note": "足球守门员飞身扑球的常用动词"
+        }
+      ],
+      "phrases": [
+        {
+          "en": "aim for",
+          "zh": "瞄准、以……为目标",
+          "note": "此处指射门瞄准球门具体角度"
+        }
+      ],
+      "grammar": [
+        {
+          "label": "条件句中的绝对频率词 always 与并列谓语",
+          "tag": "限定词避坑",
+          "focus": "If a penalty kicker always aims for the left corner",
+          "body": "从句用 always 设定“死守单一纯策略”的极端前提，因此主句才出现与之呼应的 every time；主句助动词 will 同时统领 spot ... 和 dive ... 两个并列动作。"
+        }
+      ]
+    },
+    "p1s4": {
+      "translation": "在任何严格的对决中，可预测的套路都会迅速变成对手眼中的现成靶子。",
+      "readingSteps": [
+        {
+          "en": "In any strict duel",
+          "zh": "在任何严格的对决中",
+          "role": "场景状语"
+        },
+        {
+          "en": "a predictable routine quickly turns into an easy target",
+          "zh": "可预测的套路会迅速变成现成靶子",
+          "role": "主干"
+        },
+        {
+          "en": "for your opponent",
+          "zh": "成为你对手的靶子",
+          "role": "后置定语"
+        }
+      ],
+      "vocab": [
+        {
+          "word": "duel",
+          "pos": "n.",
+          "zh": "对决、一对一较量",
+          "note": "注意不要与 dual（双重的）拼写混淆"
+        },
+        {
+          "word": "predictable",
+          "pos": "adj.",
+          "zh": "可预测的、容易猜透的",
+          "note": "在零和对抗中属于致命弱点"
+        },
+        {
+          "word": "routine",
+          "pos": "n.",
+          "zh": "固定套路、惯常做法",
+          "note": "此处不是贬义“枯燥日常”，而是可被对手摸清的固定模式"
+        }
+      ],
+      "phrases": [
+        {
+          "en": "turn into",
+          "zh": "变成、转化为",
+          "note": "说明固定习惯在对抗中迅速恶化为弱点"
+        }
+      ],
+      "grammar": [
+        {
+          "label": "抽象主语概括规律与介词后置定语",
+          "focus": "a predictable routine quickly turns into an easy target for your opponent",
+          "body": "全句从前文的足球个案上升为一般结论；for your opponent 紧跟 an easy target 作后置修饰，点明“容易被谁击破”。"
+        }
+      ]
+    },
+    "p1s5": {
+      "translation": "每当双方利益完全相反时，容易被看穿就意味着交手还没真正开始，你就先白送了对手一个优势。",
+      "readingSteps": [
+        {
+          "en": "Whenever two sides have opposite interests",
+          "zh": "每当双方利益相反时",
+          "role": "时间从句"
+        },
+        {
+          "en": "being easy to read",
+          "zh": "容易被看穿",
+          "role": "动名词主语"
+        },
+        {
+          "en": "means handing your rival a free advantage",
+          "zh": "就意味着白送对手一个优势",
+          "role": "主干谓语"
+        },
+        {
+          "en": "before the play even begins",
+          "zh": "甚至在交手开始之前",
+          "role": "时间从句"
+        }
+      ],
+      "vocab": [
+        {
+          "word": "interest",
+          "pos": "n.",
+          "zh": "利益、利害关系",
+          "note": "熟词僻义：复数 interests 在博弈与政治经济文章中常指“利益”，而非“兴趣”"
+        },
+        {
+          "word": "read",
+          "pos": "v.",
+          "zh": "看穿、读懂意图",
+          "note": "熟词僻义：easy to read 在对抗语境中指行为意图一目了然"
+        }
+      ],
+      "phrases": [
+        {
+          "en": "hand sb. a free advantage",
+          "zh": "白送某人一个优势",
+          "note": "hand 作动词表“亲手递上”，强化主动送礼的讽刺感"
+        }
+      ],
+      "grammar": [
+        {
+          "label": "动名词短语作主语与 mean doing",
+          "focus": "being easy to read means handing your rival a free advantage",
+          "body": "being easy to read 作主语（单数概念），谓语用 means；注意 mean + doing 意为“意味着”，区别于 mean + to do（“打算做”）。before 从句强调对手在开局前就已稳占上风。"
+        }
+      ]
+    },
+    "p2s1": {
+      "translation": "为了让对手在压力下持续猜测，博弈论学者建议使用混合策略，而不是死守一种固定动作。",
+      "readingSteps": [
+        {
+          "en": "To keep rivals guessing under pressure",
+          "zh": "为了让对手在压力下持续猜测",
+          "role": "目的状语"
+        },
+        {
+          "en": "game theorists recommend using a mixed strategy",
+          "zh": "博弈论学者建议使用混合策略",
+          "role": "主干"
+        },
+        {
+          "en": "rather than sticking to one fixed action",
+          "zh": "而不是固守一种固定动作",
+          "role": "对比状语"
+        }
+      ],
+      "vocab": [
+        {
+          "word": "theorist",
+          "pos": "n.",
+          "zh": "理论家、学者",
+          "note": "game theorists 即博弈论学者"
+        },
+        {
+          "word": "fixed",
+          "pos": "adj.",
+          "zh": "固定的、一成不变的",
+          "note": "与 mixed（混合变化的）形成直接对照"
+        }
+      ],
+      "phrases": [
+        {
+          "en": "keep sb. guessing",
+          "zh": "让某人一直猜不透",
+          "note": "keep + 宾语 + 现在分词，强调持续处于不确定状态"
+        },
+        {
+          "en": "stick to",
+          "zh": "固守、坚持不改",
+          "note": "后接名词或动名词，这里指死守单一招式"
+        }
+      ],
+      "grammar": [
+        {
+          "label": "recommend doing 与 rather than 平行对比",
+          "focus": "recommend using a mixed strategy rather than sticking to one fixed action",
+          "body": "recommend 后直接接动名词 using（不可用 recommend sb. to do）；rather than 作为对比连接词，前后形态严格对称，连接两个动名词短语 using... 与 sticking to...。"
+        }
+      ]
+    },
+    "p2s2": {
+      "translation": "你不再每轮只选单一的纯策略动作，而是按照稳定的概率在不同选项之间刻意随机切换。",
+      "readingSteps": [
+        {
+          "en": "Instead of picking a single pure move every round",
+          "zh": "不再每轮只选单一的纯策略动作",
+          "role": "对比状语"
+        },
+        {
+          "en": "you deliberately randomize between choices",
+          "zh": "你刻意在不同选择之间随机切换",
+          "role": "主干"
+        },
+        {
+          "en": "according to stable probabilities",
+          "zh": "按照稳定的概率",
+          "role": "方式状语"
+        }
+      ],
+      "vocab": [
+        {
+          "word": "deliberately",
+          "pos": "adv.",
+          "zh": "刻意地、有意识地",
+          "note": "强调随机化是主动设计的策略，不是糊里糊涂乱选"
+        },
+        {
+          "word": "randomize",
+          "pos": "v.",
+          "zh": "随机化、随机选择",
+          "note": "后缀 -ize 构成动词，意为“使……随机化”"
+        },
+        {
+          "word": "probability",
+          "pos": "n.",
+          "zh": "概率、可能性",
+          "note": "stable probabilities 说明各选项背后有计算好的固定配比"
+        }
+      ],
+      "phrases": [
+        {
+          "en": "Instead of",
+          "zh": "而不是、替代",
+          "note": "介词短语，后接动名词 picking，引出被弃用的旧做法"
+        },
+        {
+          "en": "according to",
+          "zh": "按照、依据",
+          "note": "说明随机化并非无章法，而是依概率分布执行"
+        }
+      ],
+      "grammar": [
+        {
+          "label": "介词短语 Instead of 引导对比",
+          "focus": "Instead of picking a single pure move every round",
+          "body": "Instead of 是介词短语，后接动名词短语 picking... 作宾语，用来把“纯策略（pure move）”放在句首作反衬，突出主句的“按稳定概率刻意随机”。"
+        }
+      ]
+    },
+    "p2s3": {
+      "translation": "例如，网球发球手也许会有 60% 的时间打向外角，40% 的时间发向中路。",
+      "readingSteps": [
+        {
+          "en": "For example, a tennis server may hit wide",
+          "zh": "例如，网球发球手也许会打向外角",
+          "role": "主干"
+        },
+        {
+          "en": "sixty percent of the time",
+          "zh": "百分之六十的时间",
+          "role": "频率状语"
+        },
+        {
+          "en": "and down the middle forty percent of the time",
+          "zh": "以及百分之四十的时间发向中路",
+          "role": "并列补语"
+        }
+      ],
+      "vocab": [
+        {
+          "word": "wide",
+          "pos": "adv.",
+          "zh": "向外角、大角度偏边",
+          "note": "网球术语 hit wide 指把球打向远离中线的边角，而非“宽广的”"
+        }
+      ],
+      "phrases": [
+        {
+          "en": "down the middle",
+          "zh": "沿中路、打向中间",
+          "note": "与 wide 相对的发球落点方向"
+        },
+        {
+          "en": "sixty percent of the time",
+          "zh": "60% 的时候",
+          "note": "直接作频率状语，前面不加介词"
+        }
+      ],
+      "grammar": [
+        {
+          "label": "情态词 may 表举例可能性",
+          "tag": "限定词避坑",
+          "focus": "a tennis server may hit wide",
+          "body": "may 在此引出一种举例性的可能配比（60%/40%），并非规定所有发球手都必须采用这一固定比例。"
+        },
+        {
+          "label": "并列成分承前省略动词",
+          "tag": "省略陷阱",
+          "focus": "and down the middle forty percent of the time",
+          "body": "and 后承前省略了重复谓语动词 hit，完整形式为 and (hit) down the middle forty percent of the time，与前面的 hit wide 构成对称。"
+        }
+      ]
+    },
+    "p2s4": {
+      "translation": "尽管每一记单独的发球都落在一个明确位置，但保持难以捉摸的配比能防止接发球手提前向一侧移动。",
+      "readingSteps": [
+        {
+          "en": "Even though each single serve goes to one clear spot",
+          "zh": "尽管每一记单独的发球都落在一个明确位置",
+          "role": "让步从句"
+        },
+        {
+          "en": "keeping an unpredictable mix prevents the receiver",
+          "zh": "保持不可预测的组合能防止接球手",
+          "role": "主干"
+        },
+        {
+          "en": "from leaning early in one direction",
+          "zh": "提前向某一方向倾斜预判",
+          "role": "结果状语"
+        }
+      ],
+      "vocab": [
+        {
+          "word": "receiver",
+          "pos": "n.",
+          "zh": "接发球手",
+          "note": "与前句 server（发球手）成对呼应"
+        },
+        {
+          "word": "lean",
+          "pos": "v.",
+          "zh": "倾斜、提前偏向一侧",
+          "note": "熟词僻义：此处指接球手把重心提前压向某一边去赌落点"
+        }
+      ],
+      "phrases": [
+        {
+          "en": "prevent ... from doing",
+          "zh": "阻止……做某事",
+          "note": "与后文 keep ... from doing 同义，from 后接动名词 leaning"
+        }
+      ],
+      "grammar": [
+        {
+          "label": "马甲词辨析 Even though（对比 In spite of）",
+          "tag": "重点复现",
+          "focus": "Even though each single serve goes to one clear spot",
+          "body": "Even though 为让步连词，后接完整主谓从句（主语 each single serve + 谓语 goes），不能换成介词短语 In spite of；主句以动名词短语 keeping an unpredictable mix 作主语，谓语 prevents 用单数。"
+        }
+      ]
+    },
+    "p3s1": {
+      "translation": "请注意，聪明的混合策略通常并不意味着把你的选择对半五五分。",
+      "readingSteps": [
+        {
+          "en": "Notice",
+          "zh": "请注意",
+          "role": "祈使主干"
+        },
+        {
+          "en": "that a smart mixed strategy does not usually mean splitting your choices fifty-fifty",
+          "zh": "聪明的混合策略通常并不意味着把选择五五平分",
+          "role": "宾语从句"
+        }
+      ],
+      "vocab": [
+        {
+          "word": "split",
+          "pos": "v.",
+          "zh": "分配、对半分开",
+          "note": "过去式与过去分词均为 split；mean 后接动名词 splitting"
+        }
+      ],
+      "phrases": [
+        {
+          "en": "fifty-fifty",
+          "zh": "五五开、各占一半",
+          "note": "既可作副词修饰分配比例，也可作形容词"
+        }
+      ],
+      "grammar": [
+        {
+          "label": "部分否定 does not usually",
+          "tag": "限定词避坑",
+          "focus": "does not usually mean splitting your choices fifty-fifty",
+          "body": "not usually 是部分否定（“通常并不意味着”），切忌误读成“绝不能五五分”——当双方条件完全对称时五五开依然可能成立；mean + doing 再次表示“意味着”。"
+        }
+      ]
+    },
+    "p3s2": {
+      "translation": "假设一名罚球手天生踢左边比踢右边更有把握：如果他踢左边太频繁，门将就会蹲守左边；如果太少踢左边，门将就会乐得守住右边。",
+      "readingSteps": [
+        {
+          "en": "Suppose a penalty kicker is naturally stronger shooting left than right",
+          "zh": "假设一名点球手天生踢左边比踢右边更强",
+          "role": "假设主干"
+        },
+        {
+          "en": "if the kicker shoots left too often, the keeper waits there",
+          "zh": "如果点球手太频繁踢左边，门将就守在那里",
+          "role": "条件分句"
+        },
+        {
+          "en": "and if too rarely, the keeper happily guards the right",
+          "zh": "而如果太少踢左边，门将就会乐得守住右边",
+          "role": "对比条件分句"
+        }
+      ],
+      "vocab": [
+        {
+          "word": "guard",
+          "pos": "v.",
+          "zh": "防守、盯守",
+          "note": "此处作及物动词，宾语 the right 指球门右侧"
+        }
+      ],
+      "phrases": [
+        {
+          "en": "naturally stronger",
+          "zh": "天生更擅长、更有把握",
+          "note": "引出左右脚能力不对称的现实前提"
+        }
+      ],
+      "grammar": [
+        {
+          "label": "条件从句承前省略",
+          "tag": "省略陷阱",
+          "focus": "and if too rarely, the keeper happily guards the right",
+          "body": "if too rarely 承前省略了主谓宾 the kicker shoots left，还原后为 if (the kicker shoots left) too rarely；冒号前的 shooting left than right 同样承前省略了 shooting。"
+        }
+      ]
+    },
+    "p3s3": {
+      "translation": "通过周密的计算，选手会寻找那个让对手找不到有利反制招数的精确平衡。",
+      "readingSteps": [
+        {
+          "en": "Through careful calculation",
+          "zh": "通过周密的计算",
+          "role": "方式状语"
+        },
+        {
+          "en": "a player searches for the exact balance",
+          "zh": "选手寻找那个精确的平衡",
+          "role": "主干"
+        },
+        {
+          "en": "that leaves the rival with no profitable counter-move",
+          "zh": "那个让对手没有任何有利可图的反制招数的平衡",
+          "role": "定语从句"
+        }
+      ],
+      "vocab": [
+        {
+          "word": "calculation",
+          "pos": "n.",
+          "zh": "计算、测算",
+          "note": "点明混合策略的比例不是瞎猜，而是精密算出来的"
+        },
+        {
+          "word": "profitable",
+          "pos": "adj.",
+          "zh": "有利可图的、占便宜的",
+          "note": "在博弈中指能提高期望收益的应对招数"
+        },
+        {
+          "word": "counter-move",
+          "pos": "n.",
+          "zh": "反制招数、对策",
+          "note": "前缀 counter- 表示“反击、对抗”"
+        }
+      ],
+      "phrases": [
+        {
+          "en": "search for",
+          "zh": "寻找、探寻",
+          "note": "比 look for 更偏向系统性地求索目标"
+        },
+        {
+          "en": "leave sb. with ...",
+          "zh": "使某人落得/只剩下……",
+          "note": "此处指让对手无便宜可占"
+        }
+      ],
+      "grammar": [
+        {
+          "label": "形近词 Through（对比 though / thought）",
+          "tag": "形近词避坑",
+          "focus": "Through careful calculation",
+          "body": "Through（含字母 r，介词，“通过、凭借”）不要看成 though（虽然）或 thought（想法）。"
+        },
+        {
+          "label": "that 引导限制性定语从句",
+          "focus": "that leaves the rival with no profitable counter-move",
+          "body": "that 指代先行词 the exact balance 并在从句中作主语，谓语 leaves 用单数，精确界定混合策略纳什均衡的核心特征。"
+        }
+      ]
+    },
+    "p3s4": {
+      "translation": "在那个平衡点上，无论对手选择防守哪一边，都会发现自己不可能占到稳定优势。",
+      "readingSteps": [
+        {
+          "en": "At that balanced point",
+          "zh": "在那个平衡点上",
+          "role": "情境状语"
+        },
+        {
+          "en": "an opponent finds it impossible",
+          "zh": "对手会发现这不可能",
+          "role": "主干"
+        },
+        {
+          "en": "to gain a steady edge",
+          "zh": "去获得稳定的优势",
+          "role": "真正宾语"
+        },
+        {
+          "en": "no matter which side they choose to cover",
+          "zh": "无论他们选择防守哪一边",
+          "role": "让步从句"
+        }
+      ],
+      "vocab": [
+        {
+          "word": "edge",
+          "pos": "n.",
+          "zh": "优势、上风",
+          "note": "熟词僻义：不是“边缘”，gain an edge 固定指“占到优势/便宜”"
+        },
+        {
+          "word": "cover",
+          "pos": "v.",
+          "zh": "防守、盯防",
+          "note": "熟词僻义：球类运动中指看护某个区域，不是“覆盖/报道”"
+        }
+      ],
+      "phrases": [
+        {
+          "en": "gain a steady edge",
+          "zh": "获得稳定优势",
+          "note": "说明对手单轮也许能碰巧猜中，但长期无法稳占便宜"
+        },
+        {
+          "en": "no matter which",
+          "zh": "无论哪一个",
+          "note": "引导让步状语从句，相当于 whichever"
+        }
+      ],
+      "grammar": [
+        {
+          "label": "形式宾语 find it + adj. + to do",
+          "tag": "重点复现",
+          "focus": "finds it impossible to gain a steady edge",
+          "body": "it 为形式宾语，impossible 为宾补，真正的宾语是后面的不定式 to gain a steady edge；从句中 they 为现代英语泛指单数 an opponent 的无性别代词。"
+        }
+      ]
+    },
+    "p4s1": {
+      "translation": "随机化在体育之外同样重要，比如竞争商店安排周末促销，或税务机构挑选文件进行审计。",
+      "readingSteps": [
+        {
+          "en": "Randomization also matters outside sports",
+          "zh": "随机化在体育之外同样重要",
+          "role": "主干"
+        },
+        {
+          "en": "such as when competing stores schedule weekend promotions",
+          "zh": "比如竞争商店安排周末促销时",
+          "role": "举例从句"
+        },
+        {
+          "en": "or tax agencies pick files to audit",
+          "zh": "或税务机构挑选文件来审计时",
+          "role": "并列举例从句"
+        }
+      ],
+      "vocab": [
+        {
+          "word": "matter",
+          "pos": "v.",
+          "zh": "重要、起关键作用",
+          "note": "熟词僻义：作不及物动词而非名词“事情”"
+        },
+        {
+          "word": "promotion",
+          "pos": "n.",
+          "zh": "促销活动",
+          "note": "熟词僻义：商业零售语境指打折促销，而非职场“升职”"
+        },
+        {
+          "word": "audit",
+          "pos": "v.",
+          "zh": "审计、稽查账目",
+          "note": "此处不定式 to audit 修饰 files，表挑选文件的目的"
+        }
+      ],
+      "phrases": [
+        {
+          "en": "such as when",
+          "zh": "例如当……时",
+          "note": "引出具体生活与商业场景的例证"
+        }
+      ],
+      "grammar": [
+        {
+          "label": "such as when 引导并列情境例证",
+          "focus": "such as when competing stores schedule weekend promotions or tax agencies pick files to audit",
+          "body": "such as 后接 when 引导的并列从句，用 or 连接商业定价（stores）与监管稽查（tax agencies）两大领域，顺滑拓宽文章的应用视野。"
+        }
+      ]
+    },
+    "p4s2": {
+      "translation": "如果一家商店固定在每月第一个周五推出大折扣，顾客通常会推迟购买，一直等到那个周末。",
+      "readingSteps": [
+        {
+          "en": "If a shop runs its big discount on the first Friday of every month",
+          "zh": "如果一家商店固定在每月第一个周五搞大折扣",
+          "role": "条件从句"
+        },
+        {
+          "en": "shoppers usually delay buying until that exact weekend",
+          "zh": "顾客通常会推迟购买直到那个周末",
+          "role": "主干"
+        }
+      ],
+      "vocab": [
+        {
+          "word": "run",
+          "pos": "v.",
+          "zh": "举办、开展",
+          "note": "熟词僻义：run a discount / campaign 指“开展活动/促销”，而非“奔跑”"
+        },
+        {
+          "word": "delay",
+          "pos": "v.",
+          "zh": "推迟、延后",
+          "note": "及物动词，后面必须接动名词（delay doing），不能接 to do"
+        }
+      ],
+      "phrases": [
+        {
+          "en": "delay buying",
+          "zh": "推迟购买",
+          "note": "对应消费者“卡点等打折”的策略反应"
+        }
+      ],
+      "grammar": [
+        {
+          "label": "频率限定词 usually 与 delay doing",
+          "tag": "限定词避坑",
+          "focus": "shoppers usually delay buying until that exact weekend",
+          "body": "usually 将结论限定在“普遍消费倾向”，不意味着绝对每个急需商品的顾客都会等；delay 后接动名词 buying 作宾语，until 短语点明等待的精确节点。"
+        }
+      ]
+    },
+    "p4s3": {
+      "translation": "尽管整齐的日程表很有吸引力，但不规律的时间安排能防止爱捡便宜的顾客钻商店时间表的空子。",
+      "readingSteps": [
+        {
+          "en": "In spite of the appeal of a neat calendar",
+          "zh": "尽管整齐的日程表很有吸引力",
+          "role": "让步状语"
+        },
+        {
+          "en": "irregular timing keeps bargain hunters",
+          "zh": "不规律的时间安排能阻止淘便宜货的人",
+          "role": "主干"
+        },
+        {
+          "en": "from gaming the store’s schedule",
+          "zh": "钻商店时间表的空子",
+          "role": "结果状语"
+        }
+      ],
+      "vocab": [
+        {
+          "word": "appeal",
+          "pos": "n.",
+          "zh": "吸引力、诱惑力",
+          "note": "此处作不可数名词，不是动词“呼吁/上诉”"
+        },
+        {
+          "word": "irregular",
+          "pos": "adj.",
+          "zh": "不规律的、不定期的",
+          "note": "否定前缀 ir- + regular，对应随机化节奏"
+        },
+        {
+          "word": "game",
+          "pos": "v.",
+          "zh": "钻……空子、投机利用",
+          "note": "熟词僻义：作动词指摸透规则并借此套利，不是“玩游戏”"
+        }
+      ],
+      "phrases": [
+        {
+          "en": "In spite of",
+          "zh": "尽管、不管",
+          "note": "介词短语，后接名词短语 the appeal of a neat calendar"
+        },
+        {
+          "en": "bargain hunter",
+          "zh": "专门捡便宜的顾客",
+          "note": "bargain 指“划算的便宜货”，hunter 指专门搜寻者"
+        }
+      ],
+      "grammar": [
+        {
+          "label": "马甲词辨析 In spite of（对比 Even though）与 A of B 倒译",
+          "tag": "重点复现",
+          "focus": "In spite of the appeal of a neat calendar",
+          "body": "In spite of 后接名词短语而非完整句子（对照第 2 段的 Even though 接从句）；同时 the appeal of a neat calendar 是经典 A of B 结构，应倒译为“整齐日程表的吸引力”。主句 keep ... from doing 意为“阻止……做某事”。"
+        }
+      ]
+    },
+    "p4s4": {
+      "translation": "同样地，不可预测的抽查必须在不必迫使检查人员核查每一份案卷的情况下，让规则保持有效威慑。",
+      "readingSteps": [
+        {
+          "en": "Similarly, unpredictable spot checks must keep rules effective",
+          "zh": "同样地，不可预测的抽查必须让规则保持有效",
+          "role": "主干"
+        },
+        {
+          "en": "without forcing inspectors to examine every single case",
+          "zh": "而不必迫使检查员核查每一份案卷",
+          "role": "方式状语"
+        }
+      ],
+      "vocab": [
+        {
+          "word": "unpredictable",
+          "pos": "adj.",
+          "zh": "不可预测的、难以摸透的",
+          "note": "前缀 un- + predictable，体现抽查威慑力的来源"
+        },
+        {
+          "word": "inspector",
+          "pos": "n.",
+          "zh": "检查员、稽查人员",
+          "note": "词根 spect（看）+ in-（深入）+ -or（人）"
+        }
+      ],
+      "phrases": [
+        {
+          "en": "spot check",
+          "zh": "随机抽查、突击抽检",
+          "note": "监管与质检领域高频固定搭配"
+        },
+        {
+          "en": "keep ... effective",
+          "zh": "使……保持有效",
+          "note": "keep + 宾语 + 形容词宾补结构"
+        }
+      ],
+      "grammar": [
+        {
+          "label": "情态词 must 与 without doing 状语",
+          "tag": "限定词避坑",
+          "focus": "must keep rules effective without forcing inspectors to examine every single case",
+          "body": "must 强调监管制度设计的核心任务；without 后接动名词短语 forcing inspectors to examine... 作方式/伴随状语，点出随机抽查既保威慑又省人力的关键优势。"
+        }
+      ]
+    },
+    "p4s5": {
+      "translation": "如果没有随机因素，爱捡便宜的顾客和投机违规者都能轻松绕开固定套路，从而削弱整个机制。",
+      "readingSteps": [
+        {
+          "en": "Without a random element",
+          "zh": "如果没有随机因素",
+          "role": "条件状语"
+        },
+        {
+          "en": "both bargain shoppers and rule-breakers can easily plan around fixed routines",
+          "zh": "捡便宜的顾客和违规者都能轻松绕开固定套路",
+          "role": "主干"
+        },
+        {
+          "en": "and weaken the whole system",
+          "zh": "并削弱整个系统",
+          "role": "并列谓语"
+        }
+      ],
+      "vocab": [
+        {
+          "word": "element",
+          "pos": "n.",
+          "zh": "因素、成分",
+          "note": "a random element 指规则里保留的随机成分"
+        },
+        {
+          "word": "weaken",
+          "pos": "v.",
+          "zh": "削弱、破坏",
+          "note": "形容词 weak + 后缀 -en 构成动词，与 plan around 并列"
+        }
+      ],
+      "phrases": [
+        {
+          "en": "plan around",
+          "zh": "绕开……提前筹划、针对……卡点安排",
+          "note": "指摸清规律后专门规避检查或专等折扣"
+        }
+      ],
+      "grammar": [
+        {
+          "label": "介词短语 Without 含蓄条件",
+          "focus": "Without a random element",
+          "body": "Without a random element 相当于条件从句 If there is no random element；主句用 both ... and ... 总结前文商业与监管两类对象，can 统领并列谓语 plan around 与 weaken。"
+        }
+      ]
+    },
+    "p5s1": {
+      "translation": "然而，行为实验揭示了一个令人意外的隐患：人类天生很不擅长靠自己制造真正的随机性。",
+      "readingSteps": [
+        {
+          "en": "However, behavioral experiments uncover a surprising catch",
+          "zh": "然而，行为实验揭示了一个令人意外的隐患",
+          "role": "主干"
+        },
+        {
+          "en": "human beings are naturally poor at producing true randomness on their own",
+          "zh": "人类天生很不擅长靠自己产出真正的随机性",
+          "role": "同位解释"
+        }
+      ],
+      "vocab": [
+        {
+          "word": "uncover",
+          "pos": "v.",
+          "zh": "揭示、揭露",
+          "note": "un-（揭开）+ cover（盖子），常用于实验或调查发现真相"
+        },
+        {
+          "word": "catch",
+          "pos": "n.",
+          "zh": "隐藏的隐患、暗藏麻烦",
+          "note": "熟词僻义：作名词不是动词“抓住”，特指表面好主意背后潜伏的问题"
+        }
+      ],
+      "phrases": [
+        {
+          "en": "be poor at",
+          "zh": "不擅长……",
+          "note": "介词 at 后接动名词 producing"
+        },
+        {
+          "en": "on their own",
+          "zh": "靠自己、独自",
+          "note": "强调不借助外部工具时人类直觉的局限"
+        }
+      ],
+      "grammar": [
+        {
+          "label": "转折过渡 However 与冒号同位解释",
+          "focus": "uncover a surprising catch: human beings are naturally poor at producing true randomness on their own",
+          "body": "However 将文章从“理论上的随机优势”转向“人类心理局限”；冒号后完整句子具体解释 a surprising catch 的内容，at 后接动名词短语 producing true randomness。"
+        }
+      ]
+    },
+    "p5s2": {
+      "translation": "当人们试图在脑海里编出一串随机的正反面序列时，他们通常会过于频繁地换边，因为连出三次正面让他们觉得不自然。",
+      "readingSteps": [
+        {
+          "en": "When people try to invent a random list of heads and tails in their minds",
+          "zh": "当人们试图在脑海里编出随机的正反面序列时",
+          "role": "时间从句"
+        },
+        {
+          "en": "they usually switch sides too often",
+          "zh": "他们通常会过于频繁地换边",
+          "role": "主干"
+        },
+        {
+          "en": "because three heads in a row feels unnatural",
+          "zh": "因为连续三次正面让人感觉不自然",
+          "role": "原因从句"
+        }
+      ],
+      "vocab": [
+        {
+          "word": "invent",
+          "pos": "v.",
+          "zh": "编造、凭空想出",
+          "note": "熟词僻义：此处指在脑子里随意编一串序列，不是“发明新机器”"
+        },
+        {
+          "word": "unnatural",
+          "pos": "adj.",
+          "zh": "不自然的、违背直觉的",
+          "note": "点明心理错觉：真随机其实经常出现短连串"
+        }
+      ],
+      "phrases": [
+        {
+          "en": "heads and tails",
+          "zh": "硬币的正面与反面",
+          "note": "英语固定搭配，head 指人头面，tail 指背面"
+        },
+        {
+          "en": "in a row",
+          "zh": "连续地、接连不断",
+          "note": "three heads in a row 即“连出三次正面”"
+        }
+      ],
+      "grammar": [
+        {
+          "label": "频率限定词 usually 与整体概念主谓一致",
+          "tag": "限定词避坑",
+          "focus": "they usually switch sides too often because three heads in a row feels unnatural",
+          "body": "usually 说明这是人群中的普遍心理偏差而非个例绝对；原因从句中 three heads in a row 虽然表面是复数名词 heads，但指代“连出三次正面这一整体现象”，因此系动词用单数 feels。"
+        }
+      ]
+    },
+    "p5s3": {
+      "translation": "聪明的对手能够通过连续几轮的仔细追踪，察觉到这些无意识的习惯。",
+      "readingSteps": [
+        {
+          "en": "Clever rivals can detect these unconscious habits",
+          "zh": "聪明的对手能够察觉这些无意识的习惯",
+          "role": "主干"
+        },
+        {
+          "en": "through careful tracking over several rounds",
+          "zh": "通过连续几轮的仔细追踪",
+          "role": "方式状语"
+        }
+      ],
+      "vocab": [
+        {
+          "word": "detect",
+          "pos": "v.",
+          "zh": "察觉、侦测出",
+          "note": "比 see 更强调发现细微、隐蔽的规律"
+        },
+        {
+          "word": "unconscious",
+          "pos": "adj.",
+          "zh": "无意识的、下意识的",
+          "note": "说明玩家自己往往毫无察觉，对手却能看出来"
+        },
+        {
+          "word": "tracking",
+          "pos": "n.",
+          "zh": "追踪记录",
+          "note": "源自 track，指逐轮统计对手出招频率"
+        }
+      ],
+      "phrases": [
+        {
+          "en": "over several rounds",
+          "zh": "经过连续几轮",
+          "note": "介词 over 表示跨越一段时间或若干回合"
+        }
+      ],
+      "grammar": [
+        {
+          "label": "形近词 through（对比 though / thought）",
+          "tag": "形近词避坑",
+          "focus": "through careful tracking over several rounds",
+          "body": "through（含字母 r，意为“通过、借助”）再次复现，注意不要误读成 though 或 thought；句中 these unconscious habits 回指前句“过于频繁地切换正反面”。"
+        }
+      ]
+    },
+    "p5s4": {
+      "translation": "除非玩家警惕自己的心理偏差，否则在自己脑中感觉随机的出牌，在牌桌对面看来依然可能是可预测的。",
+      "readingSteps": [
+        {
+          "en": "Unless players guard against their own mental biases",
+          "zh": "除非玩家防备自己的心理偏差",
+          "role": "条件从句"
+        },
+        {
+          "en": "what feels random inside their heads",
+          "zh": "在他们脑子里感觉随机的东西",
+          "role": "主语从句"
+        },
+        {
+          "en": "may still look predictable from across the table",
+          "zh": "从牌桌对面看去依然可能是可预测的",
+          "role": "主干谓语"
+        }
+      ],
+      "vocab": [
+        {
+          "word": "bias",
+          "pos": "n.",
+          "zh": "偏差、心理偏误",
+          "note": "行为心理学高频词，mental biases 指人脑固有的判断偏差"
+        }
+      ],
+      "phrases": [
+        {
+          "en": "guard against",
+          "zh": "防备、警惕",
+          "note": "及物动词短语，后接需要防范的风险或弱点"
+        },
+        {
+          "en": "from across the table",
+          "zh": "从牌桌对面看、在对手视角下",
+          "note": "形象对比“自己脑内主观感觉”与“对手外部观察”"
+        }
+      ],
+      "grammar": [
+        {
+          "label": "否定条件 Unless 与情态词 may",
+          "tag": "限定词避坑",
+          "focus": "Unless players guard against their own mental biases, what feels random inside their heads may still look predictable",
+          "body": "Unless = if ... not（“除非……否则……”）；主句用情态动词 may 保持客观谨慎，说明主观随机仍有被对手看穿的风险。"
+        },
+        {
+          "label": "what 引导主语从句",
+          "focus": "what feels random inside their heads",
+          "body": "what 相当于 the thing that，引导整个名词性从句充当主句主语（单数概念），后接谓语 may still look predictable；注意不要把 feels 误判为全句主谓语。"
+        }
+      ]
+    },
+    "p5s5": {
+      "translation": "在实验室测试中，研究者反复证实，人类直觉产生的正反交替远多于真正的随机，而连续相同结果则少得多。",
+      "readingSteps": [
+        {
+          "en": "In laboratory tests, researchers repeatedly confirm",
+          "zh": "在实验室测试中，研究者反复证实",
+          "role": "主干"
+        },
+        {
+          "en": "that human intuition produces far more alternations",
+          "zh": "人类直觉产生的交替多得多",
+          "role": "宾语从句"
+        },
+        {
+          "en": "and far fewer streaks than true chance",
+          "zh": "而连续相同结果比真正的随机少得多",
+          "role": "比较状语"
+        }
+      ],
+      "vocab": [
+        {
+          "word": "intuition",
+          "pos": "n.",
+          "zh": "直觉",
+          "note": "指不靠数学计算或随机工具、凭感觉做出的判断"
+        },
+        {
+          "word": "alternation",
+          "pos": "n.",
+          "zh": "交替、来回切换",
+          "note": "源自 alternate（轮流、交替），如“正-反-正-反”"
+        },
+        {
+          "word": "streak",
+          "pos": "n.",
+          "zh": "连续相同结果、连串",
+          "note": "如连胜（winning streak）或连出三次正面"
+        }
+      ],
+      "phrases": [
+        {
+          "en": "true chance",
+          "zh": "真正的随机概率",
+          "note": "chance 在此指数学意义上的客观随机性"
+        }
+      ],
+      "grammar": [
+        {
+          "label": "程度副词 far 修饰双比较级",
+          "focus": "far more alternations and far fewer streaks than true chance",
+          "body": "副词 far 修饰比较级 more 和 fewer，表示“远多于 / 远少于”（不可用 very 修饰比较级）；两组并列比较共享同一个比较对象 than true chance，把实验差异说得十分精准。"
+        }
+      ]
+    },
+    "p6s1": {
+      "translation": "正因为人类直觉会泄露隐藏的规律，认真的玩家有时会在高风险动作前借助外部随机工具——例如掷硬币、抽牌或看秒表的最后一位数字。",
+      "readingSteps": [
+        {
+          "en": "Because human intuition leaks hidden patterns",
+          "zh": "因为人类直觉会泄露隐藏的规律",
+          "role": "原因从句"
+        },
+        {
+          "en": "serious players sometimes rely on outside randomizers",
+          "zh": "认真的玩家有时会借助外部随机工具",
+          "role": "主干"
+        },
+        {
+          "en": "such as flipping a coin, drawing cards, or checking the last digit of a stopwatch",
+          "zh": "例如掷硬币、抽牌或查看秒表的末位数字",
+          "role": "同位举例"
+        },
+        {
+          "en": "before high-stakes moves",
+          "zh": "在高风险关键行动之前",
+          "role": "时间状语"
+        }
+      ],
+      "vocab": [
+        {
+          "word": "leak",
+          "pos": "v.",
+          "zh": "泄露、不自觉暴露",
+          "note": "熟词僻义：不是“漏水”，指在不知情中把信息或规律透给对手"
+        },
+        {
+          "word": "randomizer",
+          "pos": "n.",
+          "zh": "随机化工具、随机发生器",
+          "note": "由 randomize + -er 派生，指客观生成随机数的外部载体"
+        },
+        {
+          "word": "digit",
+          "pos": "n.",
+          "zh": "数字、数位",
+          "note": "the last digit of a stopwatch 即秒表的最后一位数字"
+        }
+      ],
+      "phrases": [
+        {
+          "en": "rely on",
+          "zh": "依靠、借助",
+          "note": "指把决策随机性外包给客观工具"
+        },
+        {
+          "en": "high-stakes moves",
+          "zh": "高风险关键动作",
+          "note": "stake 原指“赌注”，high-stakes 指利害重大、输不起的决策"
+        }
+      ],
+      "grammar": [
+        {
+          "label": "破折号插入语与频率限定 sometimes",
+          "tag": "限定词避坑",
+          "focus": "serious players sometimes rely on outside randomizers—such as flipping a coin, drawing cards, or checking the last digit of a stopwatch—before high-stakes moves",
+          "body": "两个破折号之间用 such as 插入三个并列动名词举例；阅读长句时先跳过插入语，就能一眼连出主干 rely on outside randomizers before high-stakes moves。sometimes 精准限定为“有时采用”，避免过度绝对。"
+        }
+      ]
+    },
+    "p6s2": {
+      "translation": "与此同时，了解别人容易在真正的随机性上失手，也能帮你从对手的选择中发现可预测的规律，并利用他们的时机节奏。",
+      "readingSteps": [
+        {
+          "en": "At the same time",
+          "zh": "与此同时",
+          "role": "过渡状语"
+        },
+        {
+          "en": "knowing how other people fail at true randomness",
+          "zh": "了解其他人如何在真随机上失手",
+          "role": "动名词主语"
+        },
+        {
+          "en": "helps you spot predictable patterns in a rival’s choices",
+          "zh": "能帮你发现对手选择中可预测的规律",
+          "role": "主干谓语"
+        },
+        {
+          "en": "and exploit their timing",
+          "zh": "并利用他们的时机节奏",
+          "role": "并列宾补"
+        }
+      ],
+      "vocab": [
+        {
+          "word": "exploit",
+          "pos": "v.",
+          "zh": "利用、抓住弱点获利",
+          "note": "博弈中常指针对对手可预测习惯发动反制，中性偏策略义"
+        },
+        {
+          "word": "timing",
+          "pos": "n.",
+          "zh": "时机、出招节奏",
+          "note": "指对手什么时候切换动作或促销的时间规律"
+        }
+      ],
+      "phrases": [
+        {
+          "en": "At the same time",
+          "zh": "与此同时",
+          "note": "从“防守（自己用随机工具）”切向“进攻（反向利用对手偏差）”"
+        },
+        {
+          "en": "fail at",
+          "zh": "在……方面做不好",
+          "note": "后接名词或动名词，指人类靠直觉模拟随机的失败"
+        }
+      ],
+      "grammar": [
+        {
+          "label": "长动名词主语与并列省 to 不定式",
+          "focus": "knowing how other people fail at true randomness helps you spot predictable patterns in a rival’s choices and exploit their timing",
+          "body": "主语是包含 how 宾语从句的整个动名词短语 knowing how...，视为单数故谓语用 helps；help sb. (to) do A and (to) do B 结构中，spot 与 exploit 并列作宾语补足语。"
+        }
+      ]
+    },
+    "p6s3": {
+      "translation": "不过，随机化只有在“被看穿就会吃亏”的零和竞争场景中才有意义，在伙伴需要清晰、可靠信号的日常团队合作中并不适用。",
+      "readingSteps": [
+        {
+          "en": "Still, randomizing makes sense only in competitive zero-sum settings",
+          "zh": "不过，随机化只在零和竞争场景中有意义",
+          "role": "主干"
+        },
+        {
+          "en": "where being read hurts you",
+          "zh": "在那种被看穿会伤害你的场景里",
+          "role": "定语从句"
+        },
+        {
+          "en": "not in everyday teamwork",
+          "zh": "而不是在日常团队合作中",
+          "role": "对比状语"
+        },
+        {
+          "en": "where partners need clear, dependable signals",
+          "zh": "在那种伙伴需要清晰可靠信号的合作里",
+          "role": "定语从句"
+        }
+      ],
+      "vocab": [
+        {
+          "word": "setting",
+          "pos": "n.",
+          "zh": "场景、环境",
+          "note": "抽象场景词，后常接 where 引导定语从句"
+        },
+        {
+          "word": "dependable",
+          "pos": "adj.",
+          "zh": "可靠的、值得信赖的",
+          "note": "源自 depend + -able，与 zero-sum 中的 unpredictable 形成鲜明对照"
+        }
+      ],
+      "phrases": [
+        {
+          "en": "make sense",
+          "zh": "有道理、行得通",
+          "note": "常用搭配，这里指随机化策略是否适用"
+        }
+      ],
+      "grammar": [
+        {
+          "label": "适用边界限定 only in ... not in ... 与被动动名词",
+          "tag": "限定词避坑",
+          "focus": "only in competitive zero-sum settings where being read hurts you, not in everyday teamwork",
+          "body": "句首 Still 表转折；only in ... not in ... 划清混合策略的严格适用边界（第 4 题关键依据）。两个 where 定语从句分别修饰 settings 和 teamwork，其中 being read 为被动动名词作主语，意为“被对手看穿”。"
+        }
+      ]
+    },
+    "p6s4": {
+      "translation": "真正的策略本领，在于懂得何时该一清二楚，又在何时该让随机性来保护你的下一步棋。",
+      "readingSteps": [
+        {
+          "en": "True strategic skill lies in knowing",
+          "zh": "真正的策略本领在于懂得",
+          "role": "主干"
+        },
+        {
+          "en": "when to be crystal clear",
+          "zh": "何时该清晰无比",
+          "role": "并列宾语"
+        },
+        {
+          "en": "and when to let chance protect your next move",
+          "zh": "以及何时该让随机性保护你的下一步棋",
+          "role": "并列宾语"
+        }
+      ],
+      "vocab": [
+        {
+          "word": "chance",
+          "pos": "n.",
+          "zh": "随机性、偶然概率",
+          "note": "熟词僻义：此处不是“机会”，指由概率或随机工具来决定"
+        }
+      ],
+      "phrases": [
+        {
+          "en": "lie in",
+          "zh": "在于、存在于",
+          "note": "学术结尾总结主旨的高频动词短语"
+        },
+        {
+          "en": "crystal clear",
+          "zh": "一清二楚、透明不含糊",
+          "note": "比喻合作沟通中毫不含混的清晰信号"
+        }
+      ],
+      "grammar": [
+        {
+          "label": "并列“疑问词 + 不定式”与使役动词 let",
+          "focus": "when to be crystal clear and when to let chance protect your next move",
+          "body": "两个 when to ... 结构由 and 并列作 knowing 的宾语；let chance protect... 采用使役动词 let + 宾语 + 动词原形结构，高度凝练地收束全篇“合作要透明、零和要随机”的双重智慧。"
+        }
+      ]
+    }
+  },
+  "queued": true,
+  "answers": {},
+  "notes": [],
+  "addedAt": "2026-12-09T19:04:20.676640+08:00"
+}

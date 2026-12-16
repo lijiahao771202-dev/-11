@@ -1,0 +1,1593 @@
+{
+  "id": "knowledge-economics-007",
+  "title": "Externalities: When Market Prices Miss the Hidden Costs and Benefits",
+  "level": "经济学 · 第 07 课",
+  "subtitle": "市场失灵 · 外部性、庇古税与科斯定理",
+  "knowledgeCourse": "economics",
+  "exam": {
+    "type": "other"
+  },
+  "authorship": {
+    "assistant": "Antigravity"
+  },
+  "source": {
+    "kind": "original",
+    "materialLabel": "微观经济学 · 市场失灵与外部性",
+    "passageLabel": "第 07 课 · 外部性：当工厂排污或接种疫苗的代价没写进价格里",
+    "publisher": "参考 Mankiw《经济学原理》、CORE Econ《The Economy 2.0》、IMF Finance & Development 及 Coase (1960)",
+    "library": [
+      {
+        "url": "https://www.core-econ.org/",
+        "label": "CORE Econ · The Economy 2.0 (Market Failures & Externalities)"
+      },
+      {
+        "url": "https://www.imf.org/en/Publications/fandd",
+        "label": "IMF Finance & Development · Externalities: Prices Do Not Capture All Costs"
+      },
+      {
+        "url": "https://www.nobelprize.org/prizes/economic-sciences/1991/summary/",
+        "label": "The Nobel Prize in Economic Sciences 1991 · Ronald H. Coase"
+      }
+    ],
+    "setNumberNote": "本课以造纸厂排污（负外部性）与流感疫苗接种（正外部性）为双主线，区分私人边际成本/收益与社会边际成本/收益，梳理庇古税、补贴、总量管制与交易（Cap-and-Trade）及科斯定理的机制与现实边界。"
+  },
+  "paragraphs": [
+    {
+      "label": "P1",
+      "sentences": [
+        {
+          "sid": "p1s1",
+          "html": "Imagine an upstream paper mill that dumps untreated chemical waste into a clear river simply to save money on filtration equipment."
+        },
+        {
+          "sid": "p1s2",
+          "html": "Thanks to those lower expenses, the mill sells cheaper paper to publishing houses, and both sides walk away satisfied from a completely voluntary trade."
+        },
+        {
+          "sid": "p1s3",
+          "html": "Downstream, however, local fishers haul up shrinking catches, and riverside towns must spend extra public funds purifying their drinking water."
+        },
+        {
+          "sid": "p1s4",
+          "html": "Economists call this unpriced spillover a negative externality: a real cost imposed on uninvolved bystanders that never shows up in the market price."
+        }
+      ]
+    },
+    {
+      "label": "P2",
+      "sentences": [
+        {
+          "sid": "p2s1",
+          "html": "In standard textbooks such as Gregory Mankiw’s Principles of Economics and CORE Econ’s The Economy 2.0, this gap splits cost into two layers."
+        },
+        {
+          "sid": "p2s2",
+          "html": "The mill calculates only its private marginal cost—the wood pulp, electricity, and wages needed to produce one extra ton of paper."
+        },
+        {
+          "sid": "p2s3",
+          "html": "Yet the true social marginal cost equals that private cost plus the environmental damage inflicted on every community downstream."
+        },
+        {
+          "sid": "p2s4",
+          "html": "Because the mill ignores the unpaid bill, it sets prices too low and keeps churning out paper well past the socially optimal level."
+        },
+        {
+          "sid": "p2s5",
+          "html": "Every extra ton produced beyond that optimal point costs society more than buyers are willing to pay for it, creating a classic deadweight loss."
+        }
+      ]
+    },
+    {
+      "label": "P3",
+      "sentences": [
+        {
+          "sid": "p3s1",
+          "html": "Externalities also run in the opposite direction whenever a private choice generates unpaid benefits for people outside the transaction."
+        },
+        {
+          "sid": "p3s2",
+          "html": "Consider a daily commuter who pays for an annual flu shot mainly to avoid spending a miserable week stuck in bed."
+        },
+        {
+          "sid": "p3s3",
+          "html": "By breaking a chain of transmission, that single vaccination also lowers the infection risk for coworkers, elderly relatives, and strangers on the subway."
+        },
+        {
+          "sid": "p3s4",
+          "html": "Similar positive externalities appear when beekeepers’ hives pollinate neighboring orchards or when universities publish open basic research that startups turn into new products."
+        },
+        {
+          "sid": "p3s5",
+          "html": "Because individuals weigh only their private benefit while ignoring the wider social benefit, an unregulated market systematically underproduces these valuable activities."
+        }
+      ]
+    },
+    {
+      "label": "P4",
+      "sentences": [
+        {
+          "sid": "p4s1",
+          "html": "How can a society bring hidden spillovers back inside the price system so that decision-makers face the full consequences of their actions?"
+        },
+        {
+          "sid": "p4s2",
+          "html": "In 1920, British economist Arthur Pigou proposed charging a corrective fee—now called a Pigouvian tax—equal to the external damage of each unit produced."
+        },
+        {
+          "sid": "p4s3",
+          "html": "A carbon tax forces factories to internalize pollution costs, while a matching subsidy lowers vaccine prices so more citizens choose to get protected."
+        },
+        {
+          "sid": "p4s4",
+          "html": "Governments can also use cap-and-trade programs, setting a strict total pollution limit and letting firms buy and sell emission permits among themselves."
+        },
+        {
+          "sid": "p4s5",
+          "html": "The United States used this permit market in the 1990s to slash sulfur dioxide emissions from power plants at a far lower cost than rigid mandates."
+        }
+      ]
+    },
+    {
+      "label": "P5",
+      "sentences": [
+        {
+          "sid": "p5s1",
+          "html": "Still, government intervention is not the only conceivable fix, as Ronald Coase argued in his landmark 1960 paper in the Journal of Law and Economics."
+        },
+        {
+          "sid": "p5s2",
+          "html": "According to the Coase Theorem, if property rights are clearly defined and bargaining is virtually costless, private parties can negotiate an efficient solution on their own."
+        },
+        {
+          "sid": "p5s3",
+          "html": "If downstream fishers legally own clean water, the mill must pay them for permission to pollute; if the mill holds the right, fishers can pay it to install filters."
+        },
+        {
+          "sid": "p5s4",
+          "html": "Either way, the two sides strike a deal whenever cutting pollution costs less than the damage it prevents, regardless of who initially holds the legal right."
+        },
+        {
+          "sid": "p5s5",
+          "html": "In real-world air pollution, however, millions of dispersed citizens cannot easily organize or bargain with thousands of factories, so high transaction costs quickly break the theorem down."
+        }
+      ]
+    },
+    {
+      "label": "P6",
+      "sentences": [
+        {
+          "sid": "p6s1",
+          "html": "Externalities therefore stand as one of the clearest reminders that market prices are powerful coordination signals, yet never infallible measures of true social value."
+        },
+        {
+          "sid": "p6s2",
+          "html": "Even so, fixing a market failure is rarely effortless, because regulators struggle to measure the exact dollar damage of one ton of smoke and face real administrative costs."
+        },
+        {
+          "sid": "p6s3",
+          "html": "Sound economic policy thus weighs an imperfect market against an imperfect remedy, choosing taxes, subsidies, permits, or bargaining tools that fit the actual scale of the spillover."
+        }
+      ]
+    }
+  ],
+  "questions": [],
+  "sentenceAnalysis": {
+    "p1s1": {
+      "translation": "设想上游有一家造纸厂，为了省下过滤设备的钱，把未经处理的化学废水直接排进一条清澈的河流。",
+      "plainExplain": "说白了，这家厂为了省成本偷懒不买净水设备，直接把污水排进河里。这句用最直观的生活场景开篇，先摆出“省钱排污”的起因，为下文引出谁在替它买单埋下伏笔。",
+      "readingSteps": [
+        {
+          "role": "祈使句主干",
+          "en": "Imagine an upstream paper mill",
+          "zh": "设想一家上游造纸厂"
+        },
+        {
+          "role": "定语从句",
+          "en": "that dumps untreated chemical waste into a clear river",
+          "zh": "把未经处理的化学废水排入清澈河流"
+        },
+        {
+          "role": "目的状语",
+          "en": "simply to save money on filtration equipment.",
+          "zh": "仅仅为了省下过滤设备的钱。"
+        }
+      ],
+      "vocab": [
+        {
+          "word": "upstream",
+          "pos": "adj.",
+          "zh": "上游的",
+          "note": "由 up + stream 构成，与第 3 句的 downstream（下游）形成空间因果对照"
+        },
+        {
+          "word": "untreated",
+          "pos": "adj.",
+          "zh": "未经处理的",
+          "note": "前缀 un- + treated，在环保语境中常指“未经净化/消毒的”"
+        }
+      ],
+      "phrases": [
+        {
+          "en": "dump ... into ...",
+          "zh": "把……倾倒/排入……",
+          "note": "动词搭配，语气比 pour 更强，带有“随意丢弃废料”的贬义"
+        },
+        {
+          "en": "save money on",
+          "zh": "在……方面省钱",
+          "note": "固定介词搭配，on 后接具体花钱的项目或设备"
+        }
+      ],
+      "grammar": [
+        {
+          "label": "祈使句 + that 定语从句 + 不定式目的状语",
+          "tag": "重点复现",
+          "focus": "that dumps untreated chemical waste into a clear river simply to save money on filtration equipment",
+          "body": "主句是省略主语 you 的祈使句 Imagine...；关系代词 that 引导限制性定语从句修饰 an upstream paper mill 并在从句中作主语；句末 simply to save... 是不定式作目的状语，simply 强调工厂动机之单一纯粹。"
+        }
+      ]
+    },
+    "p1s2": {
+      "translation": "凭借这些压低了的开支，造纸厂把更便宜的纸卖给出版社，买卖双方都在这场完全自愿的交易中满意离场。",
+      "plainExplain": "说白了，单看造纸厂和买纸的出版社，一个赚了钱，一个买到便宜纸，纯属你情我愿的双赢买卖。这句故意先强调“交易双方都开心”，为下一句反转揭露隐形受害者做铺垫。",
+      "readingSteps": [
+        {
+          "role": "原因介词短语",
+          "en": "Thanks to those lower expenses,",
+          "zh": "由于这些更低的开支，"
+        },
+        {
+          "role": "并列分句一",
+          "en": "the mill sells cheaper paper to publishing houses,",
+          "zh": "造纸厂向出版社出售更便宜的纸张，"
+        },
+        {
+          "role": "并列分句二",
+          "en": "and both sides walk away satisfied from a completely voluntary trade.",
+          "zh": "双方都在一场完全自愿的交易中满意离开。"
+        }
+      ],
+      "vocab": [
+        {
+          "word": "voluntary",
+          "pos": "adj.",
+          "zh": "自愿的",
+          "note": "经济学核心前提：正常市场交易是双方自愿的，但“自愿”不代表没有伤害第三方"
+        }
+      ],
+      "phrases": [
+        {
+          "en": "thanks to",
+          "zh": "多亏；由于",
+          "note": "介词短语作原因状语，这里略带客观中性甚至反讽意味"
+        },
+        {
+          "en": "walk away satisfied",
+          "zh": "满意地离开；皆大欢喜收场",
+          "note": "过去分词 satisfied 作主语补足语，描述离开时的状态"
+        }
+      ],
+      "grammar": [
+        {
+          "label": "过去分词作主语补足语（伴随状态）",
+          "tag": "重点复现",
+          "focus": "both sides walk away satisfied from a completely voluntary trade",
+          "body": "walk away 在此不仅表“走开”，而是“从交易中抽身离开”；形容词化的过去分词 satisfied 紧跟其后作主语补足语，说明 both sides 的心理状态，不可误解为修饰后面的 trade。"
+        }
+      ]
+    },
+    "p1s3": {
+      "translation": "然而在下游，当地渔民捞上来的鱼获越来越少，河畔城镇还不得不额外花公共财政去净化饮用水。",
+      "plainExplain": "说白了，上游买卖双方省下的钱并没有凭空消失，而是转嫁成了下游渔民的减收和居民的治水账单。这句用 however 强转折，把镜头拉向交易桌外的真正受害者。",
+      "readingSteps": [
+        {
+          "role": "地点副词与转折",
+          "en": "Downstream, however,",
+          "zh": "然而在下游，"
+        },
+        {
+          "role": "并列分句一",
+          "en": "local fishers haul up shrinking catches,",
+          "zh": "当地渔民打捞上越来越少的鱼获，"
+        },
+        {
+          "role": "并列分句二",
+          "en": "and riverside towns must spend extra public funds purifying their drinking water.",
+          "zh": "河畔城镇必须额外花费公共资金来净化饮用水。"
+        }
+      ],
+      "vocab": [
+        {
+          "word": "shrinking",
+          "pos": "adj.",
+          "zh": "不断缩水的；越来越少的",
+          "note": "由动词 shrink（缩水、减少）的现在分词转化而来，突出持续恶化的动态感"
+        },
+        {
+          "word": "purify",
+          "pos": "v.",
+          "zh": "净化；提纯",
+          "note": "词根 pur（纯净）+ 后缀 -ify（使……化），此处用动名词 purifying"
+        }
+      ],
+      "phrases": [
+        {
+          "en": "haul up",
+          "zh": "拉起；拖上来（渔网等）",
+          "note": "生动动词短语，描绘渔民收网时的费力动作"
+        },
+        {
+          "en": "spend ... doing sth.",
+          "zh": "花费（金钱/时间）做某事",
+          "note": "固定句型，spend 后接金钱 extra public funds，再直接接动名词 purifying"
+        }
+      ],
+      "grammar": [
+        {
+          "label": "spend + 金钱 + (in) doing 结构与插入转折",
+          "tag": "省略陷阱",
+          "focus": "must spend extra public funds purifying their drinking water",
+          "body": "spend money (in) doing sth. 常省略介词 in，因此 purifying 并非修饰 funds 的后置定语，而是说明花钱的用途“用来净化饮用水”；句首 Downstream, however, 用逗号隔开，形成与首句 upstream 的强对比。"
+        }
+      ]
+    },
+    "p1s4": {
+      "translation": "经济学家把这种未计入价格的外溢影响称为“负外部性”：一种强加给无关旁观者、却从未体现在市场价格中的真实成本。",
+      "plainExplain": "说白了，只要你的交易给局外人添了堵、花了钱，但商品标价里一分钱都没算进去，这就叫“负外部性”。这句给前三句的故事正式贴上经济学标签，点出全课第一个核心概念。",
+      "readingSteps": [
+        {
+          "role": "主句主干",
+          "en": "Economists call this unpriced spillover a negative externality:",
+          "zh": "经济学家称这种未定价的外溢为负外部性："
+        },
+        {
+          "role": "冒号同位语核心",
+          "en": "a real cost imposed on uninvolved bystanders",
+          "zh": "一种强加给无关旁观者的真实成本"
+        },
+        {
+          "role": "定语从句",
+          "en": "that never shows up in the market price.",
+          "zh": "且从未出现在市场价格中。"
+        }
+      ],
+      "vocab": [
+        {
+          "word": "spillover",
+          "pos": "n.",
+          "zh": "外溢效应；波及影响",
+          "note": "由 spill（洒出）+ over 合成，形象比喻交易影响像水一样溢到外面"
+        },
+        {
+          "word": "bystander",
+          "pos": "n.",
+          "zh": "旁观者；局外人",
+          "note": "指既非买家也非卖家的第三方，即没有参与交易却承受后果的人"
+        }
+      ],
+      "phrases": [
+        {
+          "en": "negative externality",
+          "zh": "负外部性",
+          "note": "微观经济学核心术语，指市场交易给第三方造成的未补偿损害"
+        },
+        {
+          "en": "imposed on",
+          "zh": "强加于……",
+          "note": "过去分词短语作后置定语修饰 cost，强调旁观者是被迫承受的"
+        },
+        {
+          "en": "show up in",
+          "zh": "出现在……中；体现在……里",
+          "note": "口语与学术通用的动词短语，比 appear 更自然有力"
+        }
+      ],
+      "grammar": [
+        {
+          "label": "冒号同位语 + 过去分词后置定语 + 定语从句",
+          "tag": "重点复现",
+          "focus": "a real cost imposed on uninvolved bystanders that never shows up in the market price",
+          "body": "冒号后的名词短语作 a negative externality 的同位语；注意 that 引导的定语从句谓语是单数 shows up，因此先行词是单数核心词 a real cost，而非紧挨着的复数 bystanders，避免就近误判主语。"
+        }
+      ]
+    },
+    "p2s1": {
+      "translation": "在格里高利·曼昆的《经济学原理》和 CORE Econ 的《经济学 2.0》等标准教材中，这一缺口把成本拆成了两个层面。",
+      "plainExplain": "说白了，主流经济学教材都用“把成本拆成两笔账”来分析排污问题。这句从第 1 段的具体故事过渡到第 2 段的理论框架，准备引出私人成本和社会成本的对照。",
+      "readingSteps": [
+        {
+          "role": "地点/来源状语",
+          "en": "In standard textbooks such as Gregory Mankiw’s Principles of Economics and CORE Econ’s The Economy 2.0,",
+          "zh": "在曼昆《经济学原理》和 CORE Econ《经济学 2.0》等标准教材中，"
+        },
+        {
+          "role": "主句主干",
+          "en": "this gap splits cost into two layers.",
+          "zh": "这一缺口把成本拆分为两个层面。"
+        }
+      ],
+      "vocab": [
+        {
+          "word": "split",
+          "pos": "v.",
+          "zh": "拆分；分成",
+          "note": "此处构成 split A into B，比 divide 更干脆利落"
+        }
+      ],
+      "phrases": [
+        {
+          "en": "such as",
+          "zh": "例如；诸如",
+          "note": "列举同类事物，其后接名词性短语，不可直接接完整句子"
+        },
+        {
+          "en": "split ... into ...",
+          "zh": "把……拆成……",
+          "note": "动介搭配，引出下文“私人”与“社会”两层成本"
+        }
+      ],
+      "grammar": [
+        {
+          "label": "长介词状语前置与所有格并列",
+          "tag": "指代",
+          "focus": "this gap splits cost into two layers",
+          "body": "句首 In standard textbooks... 是较长的介词状语，主句主语 this gap 回指第 1 段末尾“真实成本与市场价格之间的缺口”；such as 后用 and 并列了两本带作者所有格 ’s 的教材名。"
+        }
+      ]
+    },
+    "p2s2": {
+      "translation": "造纸厂只计算自己的私人边际成本——也就是多生产一吨纸所需的木浆、电费和工人工资。",
+      "plainExplain": "说白了，厂长算账时只看自己掏腰包的开销：多造一吨纸要买多少木浆、交多少电费、发多少工资。这句拆解“两层成本”里的第一层，即企业账本上看得到的私人成本。",
+      "readingSteps": [
+        {
+          "role": "主句主干",
+          "en": "The mill calculates only its private marginal cost—",
+          "zh": "造纸厂只计算它的私人边际成本——"
+        },
+        {
+          "role": "破折号同位语",
+          "en": "the wood pulp, electricity, and wages",
+          "zh": "即木浆、电费和工资"
+        },
+        {
+          "role": "过去分词后置定语",
+          "en": "needed to produce one extra ton of paper.",
+          "zh": "（这些是）多生产一吨纸所需要的。"
+        }
+      ],
+      "vocab": [
+        {
+          "word": "pulp",
+          "pos": "n.",
+          "zh": "纸浆；木浆",
+          "note": "造纸的核心原料，与 electricity、wages 并列体现真实生产要素"
+        }
+      ],
+      "phrases": [
+        {
+          "en": "private marginal cost",
+          "zh": "私人边际成本",
+          "note": "微观经济学核心术语：企业每多生产一单位产品自己承担的新增成本"
+        },
+        {
+          "en": "one extra ton of",
+          "zh": "额外一吨……",
+          "note": "用具体数量解释“边际（marginal）”即“多生产一单位”的含义"
+        }
+      ],
+      "grammar": [
+        {
+          "label": "破折号解释同位语 + 过去分词后置定语",
+          "tag": "省略陷阱",
+          "focus": "the wood pulp, electricity, and wages needed to produce one extra ton of paper",
+          "body": "破折号后的三项并列名词作 private marginal cost 的具体同位语；needed to produce... 是过去分词短语作后置定语，相当于 which are needed to produce...，修饰前面三项投入要素整体。"
+        }
+      ]
+    },
+    "p2s3": {
+      "translation": "然而，真正的社会边际成本等于那笔私人成本，再加上强加给下游每一个社区的环境损害。",
+      "plainExplain": "说白了，如果站在全社会的上帝视角算总账，多造一吨纸的真实代价 = 厂里花的钱 + 下游遭的罪。这句用 Yet 引出第二层成本，和上句形成清晰公式对照。",
+      "readingSteps": [
+        {
+          "role": "转折与主语",
+          "en": "Yet the true social marginal cost",
+          "zh": "然而真正的社会边际成本"
+        },
+        {
+          "role": "谓语与宾语一",
+          "en": "equals that private cost",
+          "zh": "等于那笔私人成本"
+        },
+        {
+          "role": "介词叠加项",
+          "en": "plus the environmental damage inflicted on every community downstream.",
+          "zh": "加上施加给下游每个社区的环境损害。"
+        }
+      ],
+      "vocab": [
+        {
+          "word": "inflict",
+          "pos": "v.",
+          "zh": "使遭受；把（痛苦、损害）强加于",
+          "note": "常用于 inflict damage/harm on sb.，此处用过去分词 inflicted 作后置定语"
+        }
+      ],
+      "phrases": [
+        {
+          "en": "social marginal cost",
+          "zh": "社会边际成本",
+          "note": "核心术语：私人边际成本 + 外部边际成本"
+        },
+        {
+          "en": "inflicted on",
+          "zh": "强加在……身上的",
+          "note": "介词固定用 on，与第 1 段 imposed on 同义替换，避免用词重复"
+        }
+      ],
+      "grammar": [
+        {
+          "label": "介词 plus 连接数学式结构与后置副词 downstream",
+          "tag": "重点复现",
+          "focus": "equals that private cost plus the environmental damage inflicted on every community downstream",
+          "body": "plus 在此作介词“加上”，把 that private cost 与 the environmental damage 组成直观的加法公式；句末 downstream 作后置定语修饰 every community，意为“位于下游的每个社区”。"
+        }
+      ]
+    },
+    "p2s4": {
+      "translation": "由于造纸厂无视那张未付的账单，它把价格定得过低，并不断生产纸张，远远超出了对社会最有利的产量水平。",
+      "plainExplain": "说白了，既然排污不用花钱，纸卖得便宜、产量就猛冲，结果造了太多本不该造的纸。这句从“成本算少”推导出第一个市场后果：定价过低、过度生产。",
+      "readingSteps": [
+        {
+          "role": "原因状语从句",
+          "en": "Because the mill ignores the unpaid bill,",
+          "zh": "因为造纸厂无视这张未付的账单，"
+        },
+        {
+          "role": "主句谓语一",
+          "en": "it sets prices too low",
+          "zh": "它把价格定得太低"
+        },
+        {
+          "role": "主句谓语二",
+          "en": "and keeps churning out paper well past the socially optimal level.",
+          "zh": "并且持续大量生产纸张，远超社会最优水平。"
+        }
+      ],
+      "vocab": [
+        {
+          "word": "optimal",
+          "pos": "adj.",
+          "zh": "最优的；最理想的",
+          "note": "词根 optim- 表“最好”，socially optimal level 指“社会最优产量”"
+        }
+      ],
+      "phrases": [
+        {
+          "en": "churn out",
+          "zh": "大量赶制；源源不断地生产",
+          "note": "动词短语，常带有“只顾冲量、不顾质量或后果”的画面感"
+        },
+        {
+          "en": "well past",
+          "zh": "远远超过",
+          "note": "副词 well 修饰介词 past，表示程度之大，不要把 well 误译为“很好地”"
+        }
+      ],
+      "grammar": [
+        {
+          "label": "副词 well 修饰介词短语与并列谓语",
+          "tag": "限定词避坑",
+          "focus": "keeps churning out paper well past the socially optimal level",
+          "body": "主句主语 it（指 the mill）带两个并列谓语 sets 和 keeps；keep doing 表示持续做某事；well past 里的 well 不是“好”，而是程度副词“远远地”，加强 past（超过）的幅度。"
+        }
+      ]
+    },
+    "p2s5": {
+      "translation": "超过那个最优点后每多生产的一吨纸，让社会付出的代价都大于买家愿意为它支付的价值，从而造成经典的无谓损失。",
+      "plainExplain": "说白了，超产出来的那些纸，全社会搭进去的成本（比如 10 块）比买家觉得值（比如 7 块）还要高，每多造一吨就净亏 3 块，这就是经济学里的“无谓损失”。这句给负外部性的效率损失盖章定论。",
+      "readingSteps": [
+        {
+          "role": "主语（含后置定语）",
+          "en": "Every extra ton produced beyond that optimal point",
+          "zh": "超过那个最优点后每多生产的一吨纸"
+        },
+        {
+          "role": "谓语与比较结构",
+          "en": "costs society more than buyers are willing to pay for it,",
+          "zh": "让社会付出的代价高于买家愿意为它支付的钱，"
+        },
+        {
+          "role": "结果状语",
+          "en": "creating a classic deadweight loss.",
+          "zh": "从而造成经典的无谓损失。"
+        }
+      ],
+      "vocab": [
+        {
+          "word": "deadweight",
+          "pos": "n./adj.",
+          "zh": "无谓的；纯损失的",
+          "note": "原指船上的死重，经济学中 deadweight loss 指谁也没得到、凭空蒸发的社会净福利损失"
+        }
+      ],
+      "phrases": [
+        {
+          "en": "be willing to pay for",
+          "zh": "愿意为……支付",
+          "note": "高频经济学表达，直接对应买家的边际估值"
+        },
+        {
+          "en": "deadweight loss",
+          "zh": "无谓损失",
+          "note": "市场失灵的核心衡量指标，指社会总剩余相对最优状态的净减少"
+        }
+      ],
+      "grammar": [
+        {
+          "label": "过去分词作后置定语 + 现在分词作结果状语",
+          "tag": "重点复现",
+          "focus": "Every extra ton produced beyond that optimal point costs society more than buyers are willing to pay for it, creating a classic deadweight loss.",
+          "body": "主语核心是单数 Every extra ton，produced beyond... 是过去分词短语作后置定语，切勿把 produced 当成主句谓语；真正的谓语是三单 costs；逗号后的 creating... 是现在分词短语作自然结果状语。"
+        }
+      ]
+    },
+    "p3s1": {
+      "translation": "每当一项私人选择为交易之外的人带来无需付费的好处时，外部性也会朝相反方向发挥作用。",
+      "plainExplain": "说白了，外部性不全是“坑别人”，有时候你为自己做的一件事，顺带让周围人也白沾了光。这句把话题从第 1–2 段的负外部性自然翻转到正外部性。",
+      "readingSteps": [
+        {
+          "role": "主句主干",
+          "en": "Externalities also run in the opposite direction",
+          "zh": "外部性也朝相反方向运行"
+        },
+        {
+          "role": "时间/条件状语从句",
+          "en": "whenever a private choice generates unpaid benefits for people outside the transaction.",
+          "zh": "每当一项私人选择为交易之外的人产生免费好处时。"
+        }
+      ],
+      "vocab": [
+        {
+          "word": "generate",
+          "pos": "v.",
+          "zh": "产生；带来",
+          "note": "学术写作高频动词，此处搭配 unpaid benefits 表示“无意中创造出好处”"
+        }
+      ],
+      "phrases": [
+        {
+          "en": "in the opposite direction",
+          "zh": "朝相反方向",
+          "note": "承上启下的转折衔接短语，预告正外部性登场"
+        },
+        {
+          "en": "outside the transaction",
+          "zh": "在交易之外的",
+          "note": "介词短语作后置定语修饰 people，指未参与买卖的第三方"
+        }
+      ],
+      "grammar": [
+        {
+          "label": "whenever 引导泛指条件/时间状语从句",
+          "tag": "重点复现",
+          "focus": "whenever a private choice generates unpaid benefits for people outside the transaction",
+          "body": "whenever 相当于 every time that，在定义句中表示“只要出现这种情况就一定如此”，语气比单次假设的 if 更具普遍规律性；outside the transaction 紧跟 people 作后置定语。"
+        }
+      ]
+    },
+    "p3s2": {
+      "translation": "想想一位每天通勤的上班族，他花钱打年度流感疫苗，主要是为了避免惨兮兮地卧床一周。",
+      "plainExplain": "说白了，普通人花钱打流感疫苗，出发点很实在——就是自己不想发烧难受、耽误上班。这句先用通勤族的日常动机切入，为下一句引出“顺便保护别人”的外部效应做铺垫。",
+      "readingSteps": [
+        {
+          "role": "祈使句主干",
+          "en": "Consider a daily commuter",
+          "zh": "想想一位每日通勤者"
+        },
+        {
+          "role": "定语从句",
+          "en": "who pays for an annual flu shot",
+          "zh": "他花钱打一针年度流感疫苗"
+        },
+        {
+          "role": "目的状语",
+          "en": "mainly to avoid spending a miserable week stuck in bed.",
+          "zh": "主要是为了避免惨兮兮地困在床上度过一周。"
+        }
+      ],
+      "vocab": [
+        {
+          "word": "commuter",
+          "pos": "n.",
+          "zh": "通勤者；上下班往返的人",
+          "note": "词根 commute（往返通勤），选这个角色正好呼应下句的同事和地铁陌生人"
+        },
+        {
+          "word": "miserable",
+          "pos": "adj.",
+          "zh": "痛苦的；难受的",
+          "note": "比 bad 更有体感，形象描绘得流感浑身酸痛的状态"
+        }
+      ],
+      "phrases": [
+        {
+          "en": "flu shot",
+          "zh": "流感疫苗注射",
+          "note": "美式英语地道高频表达，比 influenza vaccination 更生活化"
+        },
+        {
+          "en": "stuck in bed",
+          "zh": "困在床上；卧床不起",
+          "note": "过去分词短语补充说明 spending a miserable week 的状态"
+        }
+      ],
+      "grammar": [
+        {
+          "label": "avoid doing + spend + 时间 + 过去分词状态补语",
+          "tag": "重点复现",
+          "focus": "mainly to avoid spending a miserable week stuck in bed",
+          "body": "avoid 后必须接动名词 spending（不可接 to spend）；spending a miserable week 后接过去分词短语 stuck in bed 作补语，表示“在一周里都动弹不得地躺在床上”。"
+        }
+      ]
+    },
+    "p3s3": {
+      "translation": "通过切断一条传播链，这单独一针疫苗也同时降低了同事、年迈亲属以及地铁陌生人的感染风险。",
+      "plainExplain": "说白了，你没得流感，就不会把病毒传给工位旁的同事、家里的老人和早高峰地铁里的路人——你打的是一针，保护的是一串人。这句点明疫苗正外部性的核心机制：阻断传播链。",
+      "readingSteps": [
+        {
+          "role": "方式状语",
+          "en": "By breaking a chain of transmission,",
+          "zh": "通过切断一条传播链，"
+        },
+        {
+          "role": "主句主干",
+          "en": "that single vaccination also lowers the infection risk",
+          "zh": "那一针疫苗也降低了感染风险"
+        },
+        {
+          "role": "对象介词短语",
+          "en": "for coworkers, elderly relatives, and strangers on the subway.",
+          "zh": "对同事、年迈亲属和地铁上的陌生人而言。"
+        }
+      ],
+      "vocab": [
+        {
+          "word": "transmission",
+          "pos": "n.",
+          "zh": "传播；传染",
+          "note": "动词 transmit（传递、传染）的名词形式，医学与公共卫生核心词"
+        }
+      ],
+      "phrases": [
+        {
+          "en": "a chain of transmission",
+          "zh": "传播链",
+          "note": "流行病学经典搭配，break a chain of transmission 意为“切断传播链”"
+        },
+        {
+          "en": "infection risk",
+          "zh": "感染风险",
+          "note": "名词作定语修饰名词，简洁地道"
+        }
+      ],
+      "grammar": [
+        {
+          "label": "By doing 方式状语 + 三项并列介词宾语",
+          "tag": "指代",
+          "focus": "By breaking a chain of transmission, that single vaccination also lowers the infection risk",
+          "body": "句首 By + 动名词短语说明实现结果的机制；主语 that single vaccination 回指上句的 an annual flu shot；for 后接三类受惠群体，on the subway 仅修饰最后一项 strangers。"
+        }
+      ]
+    },
+    "p3s4": {
+      "translation": "类似的正外部性还会出现在养蜂人的蜂箱为邻近果园授粉，或大学发表开放基础研究、随后被初创公司转化为新产品之时。",
+      "plainExplain": "说白了，正外部性不只在打疫苗时有——养蜂顺带帮隔壁果园增产、大学搞基础科研让创业公司免费借鉴，都是“自己干活、别人顺带发财”的经典案例。这句横向拓展，帮你把概念举一反三。",
+      "readingSteps": [
+        {
+          "role": "主句主干",
+          "en": "Similar positive externalities appear",
+          "zh": "类似的正外部性会出现"
+        },
+        {
+          "role": "时间状语从句一",
+          "en": "when beekeepers’ hives pollinate neighboring orchards",
+          "zh": "当养蜂人的蜂箱为邻近果园授粉时"
+        },
+        {
+          "role": "时间状语从句二",
+          "en": "or when universities publish open basic research that startups turn into new products.",
+          "zh": "或者当大学发表初创公司转化为新产品的开放基础研究时。"
+        }
+      ],
+      "vocab": [
+        {
+          "word": "pollinate",
+          "pos": "v.",
+          "zh": "给……授粉",
+          "note": "源自 pollen（花粉），养蜂与果园是经济学教材中正外部性的最经典案例"
+        },
+        {
+          "word": "orchard",
+          "pos": "n.",
+          "zh": "果园",
+          "note": "与 beekeepers’ hives 配对出现"
+        }
+      ],
+      "phrases": [
+        {
+          "en": "positive externalities",
+          "zh": "正外部性",
+          "note": "与负外部性对称的核心术语"
+        },
+        {
+          "en": "basic research",
+          "zh": "基础研究",
+          "note": "不直接指向商业专利、但为全行业打底的科学探索"
+        },
+        {
+          "en": "turn ... into ...",
+          "zh": "把……转化为……",
+          "note": "在定语从句中宾语 that（指 research）提前，变成 startups turn (that) into new products"
+        }
+      ],
+      "grammar": [
+        {
+          "label": "or 连接两个并列 when 从句 + 宾语前置定语从句",
+          "tag": "重点复现",
+          "focus": "when universities publish open basic research that startups turn into new products",
+          "body": "主句 appear 后由 or 并列引导两个 when 从句，列举两类并行的正外部性场景；第二个从句里 that 修饰 open basic research，在定语从句中作 turn 的宾语，因此 turn 与 into 之间没有再出现宾语。"
+        }
+      ]
+    },
+    "p3s5": {
+      "translation": "由于个人只权衡自己的私人收益而忽略了更广泛的社会收益，不受管制的市场会系统性地导致这类有价值的活动供给不足。",
+      "plainExplain": "说白了，打疫苗、做基础科研虽然对全社会好处极大，但掏钱的人只算自己那点小账，觉得不划算就不干了，所以光靠市场自由发挥，这类好事永远做得不够多。这句把正外部性与第 2 段负外部性对称收束：一个是“做太多”，一个是“做太少”。",
+      "readingSteps": [
+        {
+          "role": "原因状语从句",
+          "en": "Because individuals weigh only their private benefit",
+          "zh": "因为个人只权衡自己的私人收益"
+        },
+        {
+          "role": "从句内伴随状语",
+          "en": "while ignoring the wider social benefit,",
+          "zh": "而忽略更广泛的社会收益，"
+        },
+        {
+          "role": "主句主干",
+          "en": "an unregulated market systematically underproduces these valuable activities.",
+          "zh": "不受管制的市场会系统性地对这些有价值活动供给不足。"
+        }
+      ],
+      "vocab": [
+        {
+          "word": "weigh",
+          "pos": "v.",
+          "zh": "权衡；衡量",
+          "note": "熟词僻义：不只是“称体重”，在决策语境中常指“权衡利弊”"
+        },
+        {
+          "word": "underproduce",
+          "pos": "v.",
+          "zh": "生产不足；供给不足",
+          "note": "前缀 under-（不足）+ produce，与负外部性的“过度生产”精准对称"
+        }
+      ],
+      "phrases": [
+        {
+          "en": "private benefit",
+          "zh": "私人收益",
+          "note": "交易当事人自己能独享的好处"
+        },
+        {
+          "en": "social benefit",
+          "zh": "社会收益",
+          "note": "私人收益 + 外部收益的总和"
+        }
+      ],
+      "grammar": [
+        {
+          "label": "while + 现在分词省略结构与系统副词修饰",
+          "tag": "省略陷阱",
+          "focus": "while ignoring the wider social benefit",
+          "body": "while ignoring... 是时间/对比状语从句的省略形式，完整为 while they are ignoring...，因主语与前面的 individuals 一致而省去 they are；主句副词 systematically 说明供给不足不是偶然失误，而是激励机制必然导致的常态。"
+        }
+      ]
+    },
+    "p4s1": {
+      "translation": "社会怎样才能把隐藏的外溢影响重新拉回价格体系内部，让决策者直面自己行为的全部后果呢？",
+      "plainExplain": "说白了，既然病根在于“价格没把外部代价算进去”，那药方就是想办法把这笔账重新写进价格里。这句用设问开启第 4 段，从“诊断市场失灵”转入“公共政策工具箱”。",
+      "readingSteps": [
+        {
+          "role": "疑问主干",
+          "en": "How can a society bring hidden spillovers back inside the price system",
+          "zh": "社会如何能把隐藏的外溢拉回价格体系之内"
+        },
+        {
+          "role": "目的状语从句",
+          "en": "so that decision-makers face the full consequences of their actions?",
+          "zh": "从而让决策者直面自身行为的全部后果？"
+        }
+      ],
+      "vocab": [
+        {
+          "word": "consequence",
+          "pos": "n.",
+          "zh": "后果；结果",
+          "note": "在经济学语境中既可指负面代价，也可泛指行为引发的全部正负结果"
+        }
+      ],
+      "phrases": [
+        {
+          "en": "bring ... back inside ...",
+          "zh": "把……重新纳入……内部",
+          "note": "形象对应经济学专词 internalize（外部性内部化）"
+        },
+        {
+          "en": "so that",
+          "zh": "以便；从而",
+          "note": "引导目的状语从句，点明价格校正的最终目标"
+        }
+      ],
+      "grammar": [
+        {
+          "label": "设问句 + so that 目的状语从句",
+          "tag": "重点复现",
+          "focus": "so that decision-makers face the full consequences of their actions",
+          "body": "本句以特殊疑问句承上启下；so that 引导目的状语从句，说明将外溢影响重新纳入价格体系的目标不是为了惩罚谁，而是让 decision-makers 在做决定前就看到完整账单。"
+        }
+      ]
+    },
+    "p4s2": {
+      "translation": "1920 年，英国经济学家阿瑟·庇古提议征收一种校正性费用——如今被称为“庇古税”——其金额正好等于每生产一单位所造成的外部损害。",
+      "plainExplain": "说白了，庇古的主意特别直接：你多排一吨污给下游造成 4 块钱损失，政府就正好收你 4 块钱税，让你花钱买单时自动算清社会总账。这句介绍历史上最经典的外部性税制工具。",
+      "readingSteps": [
+        {
+          "role": "时间与主句主干",
+          "en": "In 1920, British economist Arthur Pigou proposed charging a corrective fee",
+          "zh": "1920 年，英国经济学家阿瑟·庇古提议征收一笔校正性费用"
+        },
+        {
+          "role": "双破折号插入语",
+          "en": "—now called a Pigouvian tax—",
+          "zh": "——如今被称为庇古税——"
+        },
+        {
+          "role": "形容词短语作后置定语",
+          "en": "equal to the external damage of each unit produced.",
+          "zh": "其数额等于每生产一单位的外部损害。"
+        }
+      ],
+      "vocab": [
+        {
+          "word": "corrective",
+          "pos": "adj.",
+          "zh": "校正性的；纠正的",
+          "note": "强调这种税的目的不是单纯筹集财政收入，而是校正扭曲的价格信号"
+        }
+      ],
+      "phrases": [
+        {
+          "en": "Pigouvian tax",
+          "zh": "庇古税",
+          "note": "以 Arthur Pigou 命名的经典外部性校正税，如碳税、烟草税"
+        },
+        {
+          "en": "equal to",
+          "zh": "等于……",
+          "note": "形容词短语作后置定语，跨过双破折号修饰前面的 a corrective fee"
+        }
+      ],
+      "grammar": [
+        {
+          "label": "双破折号插入语 + 跨距离形容词后置定语",
+          "tag": "省略陷阱",
+          "focus": "charging a corrective fee—now called a Pigouvian tax—equal to the external damage of each unit produced",
+          "body": "propose 后接动名词 charging；双破折号内的 now called... 是过去分词插入说明；跳过破折号就能看到 equal to... 实际修饰前面的 a corrective fee；句末 produced 是单个过去分词后置修饰 each unit。"
+        }
+      ]
+    },
+    "p4s3": {
+      "translation": "碳税迫使工厂把污染成本内部化，而与之对称的补贴则拉低疫苗价格，让更多市民选择接种防护。",
+      "plainExplain": "说白了，这套思路一正一反都能用：对排污收碳税，是让坏事变贵；给疫苗发补贴，是让好事变便宜，两头都在把扭曲的价格拉回正轨。这句用碳税和疫苗补贴把庇古方案落到现实。",
+      "readingSteps": [
+        {
+          "role": "并列分句一（税）",
+          "en": "A carbon tax forces factories to internalize pollution costs,",
+          "zh": "碳税迫使工厂将污染成本内部化，"
+        },
+        {
+          "role": "对比连词与分句二（补）",
+          "en": "while a matching subsidy lowers vaccine prices",
+          "zh": "而相应的补贴则降低疫苗价格"
+        },
+        {
+          "role": "结果状语从句",
+          "en": "so more citizens choose to get protected.",
+          "zh": "从而让更多市民选择获得防护。"
+        }
+      ],
+      "vocab": [
+        {
+          "word": "internalize",
+          "pos": "v.",
+          "zh": "使内部化",
+          "note": "经济学高频动词：把原本甩给外界的外部成本/收益拉回当事人的自身账本"
+        },
+        {
+          "word": "subsidy",
+          "pos": "n.",
+          "zh": "补贴；补助金",
+          "note": "针对正外部性的“负庇古税”，由政府分担部分价格以鼓励更多消费或生产"
+        }
+      ],
+      "phrases": [
+        {
+          "en": "carbon tax",
+          "zh": "碳税",
+          "note": "按温室气体排放量征收的典型庇古税"
+        },
+        {
+          "en": "get protected",
+          "zh": "获得保护（指接种疫苗）",
+          "note": "get + 过去分词构成动态被动，比 be protected 更强调“去采取行动获得保护”"
+        }
+      ],
+      "grammar": [
+        {
+          "label": "while 对比并列句 + force sb. to do",
+          "tag": "重点复现",
+          "focus": "while a matching subsidy lowers vaccine prices so more citizens choose to get protected",
+          "body": "while 在此不表“当……时”，而是对比连词“而、相比之下”，把负外部性的 carbon tax 与正外部性的 matching subsidy 精准对仗；so 后省略了 that，引导结果/目的状语从句。"
+        }
+      ]
+    },
+    "p4s4": {
+      "translation": "政府还可以采用总量管制与交易项目，设定严格的排污总上限，并让企业在彼此之间买卖排放许可。",
+      "plainExplain": "说白了，除了直接收税，政府还能换个思路：先锁死全国今年最多只能排多少吨，再发排放指标让企业自由买卖——治污便宜的厂多减排、把多余指标卖给治污贵的厂。这句引出第二种公共政策工具：Cap-and-Trade。",
+      "readingSteps": [
+        {
+          "role": "主句主干",
+          "en": "Governments can also use cap-and-trade programs,",
+          "zh": "政府也可以采用总量管制与交易项目，"
+        },
+        {
+          "role": "现在分词伴随一",
+          "en": "setting a strict total pollution limit",
+          "zh": "设定严格的污染总上限"
+        },
+        {
+          "role": "现在分词伴随二",
+          "en": "and letting firms buy and sell emission permits among themselves.",
+          "zh": "并让企业在彼此间买卖排放许可。"
+        }
+      ],
+      "vocab": [
+        {
+          "word": "emission",
+          "pos": "n.",
+          "zh": "排放；排放物",
+          "note": "动词 emit（排放）的名词形式，emission permits 指“排污许可证/碳配额”"
+        }
+      ],
+      "phrases": [
+        {
+          "en": "cap-and-trade",
+          "zh": "总量管制与交易",
+          "note": "cap 指总排放上限，trade 指配额交易，合起来作复合定语修饰 programs"
+        },
+        {
+          "en": "among themselves",
+          "zh": "在它们彼此之间",
+          "note": "反身代词短语，说明交易在企业群体内部自发完成"
+        }
+      ],
+      "grammar": [
+        {
+          "label": "双现在分词短语作方式/解释状语",
+          "tag": "重点复现",
+          "focus": "setting a strict total pollution limit and letting firms buy and sell emission permits among themselves",
+          "body": "逗号后由 and 连接的两个现在分词短语 setting... 和 letting... 具体解释 cap-and-trade programs 的运作方式，逻辑主语均为主句的 Governments；let sb. do 后接不带 to 的并列动词原形 buy and sell。"
+        }
+      ]
+    },
+    "p4s5": {
+      "translation": "美国在 20 世纪 90 年代就利用这种配额市场，以远低于僵化行政命令的成本，大幅削减了发电厂的二氧化硫排放。",
+      "plainExplain": "说白了，这招不是纸上谈兵——美国 90 年代治理酸雨时真用过，效果很好而且比“一刀切强行命令每家厂减排同样比例”省钱得多。这句用真实历史案例给总量交易制度提供实证支撑。",
+      "readingSteps": [
+        {
+          "role": "主句主干",
+          "en": "The United States used this permit market in the 1990s",
+          "zh": "美国在 20 世纪 90 年代利用了这种配额市场"
+        },
+        {
+          "role": "目的状语",
+          "en": "to slash sulfur dioxide emissions from power plants",
+          "zh": "以大幅削减发电厂的二氧化硫排放"
+        },
+        {
+          "role": "方式/成本比较状语",
+          "en": "at a far lower cost than rigid mandates.",
+          "zh": "且成本远低于僵化的行政指令。"
+        }
+      ],
+      "vocab": [
+        {
+          "word": "slash",
+          "pos": "v.",
+          "zh": "大幅削减；猛砍",
+          "note": "新闻与经济学高频词，比 reduce 语气更强，突出减排幅度之大"
+        },
+        {
+          "word": "mandate",
+          "pos": "n.",
+          "zh": "强制指令；硬性规定",
+          "note": "这里指政府“命令所有电厂装同款设备”式的僵化直接规制"
+        }
+      ],
+      "phrases": [
+        {
+          "en": "sulfur dioxide",
+          "zh": "二氧化硫（SO₂）",
+          "note": "导致酸雨的主要工业污染物，美国 1990 年《清洁空气法》修正案的核心治理对象"
+        },
+        {
+          "en": "at a far lower cost than",
+          "zh": "以远低于……的成本",
+          "note": "far 修饰比较级 lower，强调成本优势悬殊"
+        }
+      ],
+      "grammar": [
+        {
+          "label": "不定式表目的 + 比较级修饰语 far",
+          "tag": "重点复现",
+          "focus": "to slash sulfur dioxide emissions from power plants at a far lower cost than rigid mandates",
+          "body": "不定式 to slash... 说明使用配额市场的目标；句末 at a far lower cost than rigid mandates 省略了重复成分，完整逻辑是“比僵化行政命令所带来的成本低得多”，far 是程度副词，专门用于修饰比较级。"
+        }
+      ]
+    },
+    "p5s1": {
+      "translation": "不过，正如罗纳德·科斯在 1960 年发表于《法律与经济学杂志》的里程碑论文中所论证的那样，政府干预并不是唯一能想到的解决之道。",
+      "plainExplain": "说白了，遇到外部性，非得政府出手收税发补贴吗？诺奖得主科斯在 1960 年提出了一个反直觉的新思路：有时候当事人自己坐下来谈也能解决。这句用 Still 巧妙转向第 5 段的私下谈判路径。",
+      "readingSteps": [
+        {
+          "role": "转折与主句主干",
+          "en": "Still, government intervention is not the only conceivable fix,",
+          "zh": "不过，政府干预并非唯一可设想的解决办法，"
+        },
+        {
+          "role": "as 引导非限制性定语从句",
+          "en": "as Ronald Coase argued in his landmark 1960 paper in the Journal of Law and Economics.",
+          "zh": "正如罗纳德·科斯在他 1960 年《法律与经济学杂志》的里程碑论文中所论证的。"
+        }
+      ],
+      "vocab": [
+        {
+          "word": "conceivable",
+          "pos": "adj.",
+          "zh": "可设想的；想得到的",
+          "note": "由 conceive（构想）+ -able 构成，not the only conceivable fix 意为“不是唯一出路”"
+        },
+        {
+          "word": "landmark",
+          "pos": "adj.",
+          "zh": "里程碑式的；划时代的",
+          "note": "名词作定语修饰 paper，指《社会成本问题》（The Problem of Social Cost）"
+        }
+      ],
+      "phrases": [
+        {
+          "en": "government intervention",
+          "zh": "政府干预",
+          "note": "经济学高频搭配，涵盖税收、补贴与行政管制"
+        }
+      ],
+      "grammar": [
+        {
+          "label": "as 引导非限制性定语从句指代整句",
+          "tag": "指代",
+          "focus": "as Ronald Coase argued in his landmark 1960 paper",
+          "body": "句首 Still 在句首加逗号时作转折副词“不过、尽管如此”，不表“仍然”；逗号后的关系代词 as 指代前面整句观点“政府干预不是唯一办法”，译作“正如……所论证的”。"
+        }
+      ]
+    },
+    "p5s2": {
+      "translation": "根据科斯定理，如果产权界定清晰且谈判几乎没有成本，私人当事方就能自行协商出有效率的解决方案。",
+      "plainExplain": "说白了，科斯定理只有两个前提：第一，先说清楚这条河到底归谁；第二，双方坐下来谈生意别太费劲。只要满足这两条，根本不用政府插手，大家自己就能谈出最划算的方案。这句准确给出了科斯定理的核心定义。",
+      "readingSteps": [
+        {
+          "role": "依据状语",
+          "en": "According to the Coase Theorem,",
+          "zh": "根据科斯定理，"
+        },
+        {
+          "role": "条件状语从句",
+          "en": "if property rights are clearly defined and bargaining is virtually costless,",
+          "zh": "如果产权界定清晰且谈判几乎无成本，"
+        },
+        {
+          "role": "主句主干",
+          "en": "private parties can negotiate an efficient solution on their own.",
+          "zh": "私人当事方可以自行协商出有效率的解决方案。"
+        }
+      ],
+      "vocab": [
+        {
+          "word": "virtually",
+          "pos": "adv.",
+          "zh": "几乎；实质上",
+          "note": "高频学术副词，不要误译为“虚拟地”，virtually costless 意为“几乎零成本”"
+        }
+      ],
+      "phrases": [
+        {
+          "en": "Coase Theorem",
+          "zh": "科斯定理",
+          "note": "制度经济学基石，揭示产权与交易成本对外部性解决的决定作用"
+        },
+        {
+          "en": "property rights",
+          "zh": "产权；所有权",
+          "note": "法律上明确谁有权使用某项资源（如清洁河水或排污权）"
+        },
+        {
+          "en": "on their own",
+          "zh": "靠他们自己；自行",
+          "note": "强调无需政府充当裁判或收税者"
+        }
+      ],
+      "grammar": [
+        {
+          "label": "if 引导双并列条件从句",
+          "tag": "限定词避坑",
+          "focus": "if property rights are clearly defined and bargaining is virtually costless",
+          "body": "if 从句中用 and 连接两个必须同时成立的硬前提（产权清晰 + 谈判几乎无成本），缺一不可；其中 are clearly defined 为被动语态，说明产权需要法律或制度事先明确界定。"
+        }
+      ]
+    },
+    "p5s3": {
+      "translation": "如果下游渔民依法拥有清洁河水的权利，造纸厂就必须付钱向他们买排污许可；如果造纸厂拥有排污权，渔民也可以出钱请它安装过滤设备。",
+      "plainExplain": "说白了，不管是法律把水判给渔民（厂子给渔民赔钱），还是把排污权判给厂子（渔民凑钱请厂子装滤网），双方都可以用钱把事情谈妥。这句用对称的两手情形，把科斯定理最反直觉的机制演给你看。",
+      "readingSteps": [
+        {
+          "role": "分号前半句（渔民持权）",
+          "en": "If downstream fishers legally own clean water, the mill must pay them for permission to pollute;",
+          "zh": "如果下游渔民依法拥有清洁水权，造纸厂必须付钱获得排污许可；"
+        },
+        {
+          "role": "分号后半句（厂方持权）",
+          "en": "if the mill holds the right, fishers can pay it to install filters.",
+          "zh": "如果造纸厂持有该权利，渔民可以付钱请它安装过滤器。"
+        }
+      ],
+      "vocab": [
+        {
+          "word": "permission",
+          "pos": "n.",
+          "zh": "许可；准许",
+          "note": "不可数名词，后常接不定式 to do，表示“做某事的许可”"
+        }
+      ],
+      "phrases": [
+        {
+          "en": "pay sb. for ...",
+          "zh": "为……向某人付钱",
+          "note": "前半句表购买排污许可，与后半句 pay sb. to do（花钱请某人做某事）形成结构呼应"
+        },
+        {
+          "en": "install filters",
+          "zh": "安装过滤设备",
+          "note": "呼应第 1 段首句的 filtration equipment，首尾闭环"
+        }
+      ],
+      "grammar": [
+        {
+          "label": "分号并列对称条件句与代词回指",
+          "tag": "指代",
+          "focus": "if the mill holds the right, fishers can pay it to install filters",
+          "body": "分号两侧结构完全镜像对称，分别测试初始产权归属不同时的谈判方向；后半句中的 the right 指排污/用河权，代词 it 明确回指前面的 the mill，避免误看成指代 the right。"
+        }
+      ]
+    },
+    "p5s4": {
+      "translation": "无论哪种情况，只要削减污染的花费低于它所避免的损失，双方就会达成协议，而与最初谁掌握法定权利无关。",
+      "plainExplain": "说白了，只要装滤网花 10 万能省下 30 万渔业损失，这笔 20 万的净赚空间就会驱使双方把滤网装上——产权归谁只决定谁掏腰包（分配问题），不改变河水最终变干净的结果（效率问题）。这句点透科斯定理最精髓的结论。",
+      "readingSteps": [
+        {
+          "role": "让步副词短语",
+          "en": "Either way,",
+          "zh": "无论哪种方式，"
+        },
+        {
+          "role": "主句主干",
+          "en": "the two sides strike a deal",
+          "zh": "双方都会达成协议"
+        },
+        {
+          "role": "条件状语从句",
+          "en": "whenever cutting pollution costs less than the damage it prevents,",
+          "zh": "只要减排成本低于它所避免的损失，"
+        },
+        {
+          "role": "补充让步短语",
+          "en": "regardless of who initially holds the legal right.",
+          "zh": "而不管最初是谁持有这项法定权利。"
+        }
+      ],
+      "vocab": [
+        {
+          "word": "initially",
+          "pos": "adv.",
+          "zh": "最初；起初",
+          "note": "强调法律一开始把权利判给哪一方，并不影响最终的资源配置效率"
+        }
+      ],
+      "phrases": [
+        {
+          "en": "either way",
+          "zh": "无论哪种情况；不管怎样",
+          "note": "承接上句分号两侧的两种产权分配方案"
+        },
+        {
+          "en": "strike a deal",
+          "zh": "达成协议；成交",
+          "note": "地道商贸与谈判搭配，比 make a deal 更生动"
+        },
+        {
+          "en": "regardless of",
+          "zh": "不管；不顾",
+          "note": "复合介词，后接名词或由疑问词引导的名词性从句 who initially holds..."
+        }
+      ],
+      "grammar": [
+        {
+          "label": "动名词作主语 + 省关系代词定语从句 + 宾语从句",
+          "tag": "省略陷阱",
+          "focus": "whenever cutting pollution costs less than the damage it prevents, regardless of who initially holds the legal right",
+          "body": "whenever 从句中，动名词短语 cutting pollution 作主语，谓语用单数 costs；the damage 后省略了关系代词 that/which，it 回指 cutting pollution；句末 regardless of 后接 who 引导的宾语从句。"
+        }
+      ]
+    },
+    "p5s5": {
+      "translation": "然而，在现实世界的空气污染中，数百万分散的市民很难组织起来与成千上万家工厂谈判，因此高昂的交易成本很快会让这条定理失灵。",
+      "plainExplain": "说白了，科斯定理在“一家厂对一条村”时挺管用，但放到雾霾和碳排放上就彻底行不通——你不可能让几百万市民挨家挨户凑份子去跟几千家工厂签合同。这句立刻亮出科斯定理的现实边界：交易成本太高。",
+      "readingSteps": [
+        {
+          "role": "场景状语与转折",
+          "en": "In real-world air pollution, however,",
+          "zh": "然而在现实世界的空气污染中，"
+        },
+        {
+          "role": "因果分句一（原因）",
+          "en": "millions of dispersed citizens cannot easily organize or bargain with thousands of factories,",
+          "zh": "数百万分散的市民很难组织起来或与数千家工厂谈判，"
+        },
+        {
+          "role": "因果分句二（结果）",
+          "en": "so high transaction costs quickly break the theorem down.",
+          "zh": "因此高昂的交易成本很快使该定理失灵。"
+        }
+      ],
+      "vocab": [
+        {
+          "word": "dispersed",
+          "pos": "adj.",
+          "zh": "分散的；散布各处的",
+          "note": "与集中在一起的小渔村相对，说明受害者人数众多且地理分散"
+        }
+      ],
+      "phrases": [
+        {
+          "en": "transaction costs",
+          "zh": "交易成本",
+          "note": "科斯经济学核心概念：找人、沟通、签合同、监督履约所耗费的一切时间与费用"
+        },
+        {
+          "en": "break ... down",
+          "zh": "使……瓦解；使……失灵",
+          "note": "动词短语，此处指现实摩擦击穿了理想定理的成立条件"
+        }
+      ],
+      "grammar": [
+        {
+          "label": "so 连接因果并列句与数量夸张对照",
+          "tag": "重点复现",
+          "focus": "millions of dispersed citizens cannot easily organize or bargain with thousands of factories, so high transaction costs quickly break the theorem down",
+          "body": "前半句用 millions of 与 thousands of 的悬殊数量级直观呈现组织协调之难；organize 和 bargain 共用情态否定 cannot easily；so 引出必然推论，其中 the theorem 回指第 2 句的 Coase Theorem。"
+        }
+      ]
+    },
+    "p6s1": {
+      "translation": "因此，外部性是最清晰的提醒之一：市场价格虽是强大的协调信号，却绝非衡量真实社会价值的万无一失的尺子。",
+      "plainExplain": "说白了，平时市场价格像交通灯一样好用，但只要出现外部性，这盏灯就会报错信号——便宜的纸背后藏着脏河水，没人买的疫苗背后藏着公共安全。这句作为尾段开篇，提炼全课的第一层大结论。",
+      "readingSteps": [
+        {
+          "role": "主句主干",
+          "en": "Externalities therefore stand as one of the clearest reminders",
+          "zh": "因此，外部性是最清晰的提醒之一"
+        },
+        {
+          "role": "同位语从句（肯定面）",
+          "en": "that market prices are powerful coordination signals,",
+          "zh": "即市场价格是强大的协调信号，"
+        },
+        {
+          "role": "转折表语（边界面）",
+          "en": "yet never infallible measures of true social value.",
+          "zh": "却绝非衡量真实社会价值的万无一失的标准。"
+        }
+      ],
+      "vocab": [
+        {
+          "word": "infallible",
+          "pos": "adj.",
+          "zh": "绝无错误的；万无一失的",
+          "note": "前缀 in-（不）+ fall（犯错）+ -ible，常用于破除对某种机制的盲目迷信"
+        }
+      ],
+      "phrases": [
+        {
+          "en": "stand as",
+          "zh": "作为……存在；堪称……",
+          "note": "比普通的 be 更有分量，常用于总结段给出定性评价"
+        },
+        {
+          "en": "coordination signals",
+          "zh": "协调信号",
+          "note": "呼应前几课价格机制的核心功能：价格汇总稀缺信息、协调供需"
+        }
+      ],
+      "grammar": [
+        {
+          "label": "that 同位语从句 + yet 省略主谓对比",
+          "tag": "省略陷阱",
+          "focus": "one of the clearest reminders that market prices are powerful coordination signals, yet never infallible measures of true social value",
+          "body": "that 引导同位语从句具体解释 reminders 的内容（that 不在从句中作成分）；yet 后省略了重复的主语和系动词 they are，直接把 never infallible measures 与前面的 powerful coordination signals 形成强对比。"
+        }
+      ]
+    },
+    "p6s2": {
+      "translation": "即便如此，修补市场失灵也极少轻而易举，因为监管者很难精确测算一吨浓烟究竟值多少美元的损害，而且还面临实实在在的行政成本。",
+      "plainExplain": "说白了，发现市场失灵不等于政府出手就能自动满分——你怎么精准算出“一吨烟害了多少钱”？定低了管不住，定高了伤经济，再加上征税和监管本身都要花钱。这句客观补上政策本身的现实难点，避免非黑即白。",
+      "readingSteps": [
+        {
+          "role": "让步转折与主句",
+          "en": "Even so, fixing a market failure is rarely effortless,",
+          "zh": "即便如此，修补市场失灵也很少不费吹灰之力，"
+        },
+        {
+          "role": "原因从句谓语一",
+          "en": "because regulators struggle to measure the exact dollar damage of one ton of smoke",
+          "zh": "因为监管者难以精确衡量一吨烟雾的美元损害"
+        },
+        {
+          "role": "原因从句谓语二",
+          "en": "and face real administrative costs.",
+          "zh": "并且面临真实的行政成本。"
+        }
+      ],
+      "vocab": [
+        {
+          "word": "effortless",
+          "pos": "adj.",
+          "zh": "不费力的；轻而易举的",
+          "note": "effort + -less，与否定副词 rarely 连用构成委婉双重否定“绝非易事”"
+        },
+        {
+          "word": "administrative",
+          "pos": "adj.",
+          "zh": "行政的；管理的",
+          "note": "指政策制定、监测排放、征税执法等政府运作开销"
+        }
+      ],
+      "phrases": [
+        {
+          "en": "even so",
+          "zh": "即便如此；尽管这样",
+          "note": "承接上句“市场会失灵”，转入“政府修补也有代价”的平衡视角"
+        },
+        {
+          "en": "market failure",
+          "zh": "市场失灵",
+          "note": "宏观与微观核心术语：自由市场自身无法实现资源最优配置的情形"
+        },
+        {
+          "en": "struggle to",
+          "zh": "费力做某事；难以做到",
+          "note": "比 cannot 更客观精准，表达“很难算准”而非完全不能算"
+        }
+      ],
+      "grammar": [
+        {
+          "label": "动名词作主语 + because 从句双并列谓语",
+          "tag": "重点复现",
+          "focus": "fixing a market failure is rarely effortless, because regulators struggle to measure the exact dollar damage of one ton of smoke and face real administrative costs",
+          "body": "主句用动名词短语 fixing a market failure 作单数主语，谓语用 is；because 从句中主语 regulators 带两个并列谓语 struggle 和 face，分别点出“信息测算难”与“行政成本高”两大政策掣肘。"
+        }
+      ]
+    },
+    "p6s3": {
+      "translation": "因此，稳健的经济政策会把不完美的现实市场与不完美的补救工具放在一起权衡，挑选与外溢实际规模相匹配的税收、补贴、配额或谈判工具。",
+      "plainExplain": "说白了，现实里没有 100 分的完美方案，真正高明的政策是在“有缺陷的市场”和“有成本的干预”之间做务实权衡——小范围纠纷靠科斯谈判，全社会排污靠碳税或配额，对症下药才最管用。这句以务实决策框架收束全文。",
+      "readingSteps": [
+        {
+          "role": "主句主干",
+          "en": "Sound economic policy thus weighs an imperfect market against an imperfect remedy,",
+          "zh": "因此，稳健的经济政策将不完美的市场与不完美的补救方案加以权衡，"
+        },
+        {
+          "role": "现在分词伴随状语",
+          "en": "choosing taxes, subsidies, permits, or bargaining tools",
+          "zh": "选择税收、补贴、配额或谈判工具"
+        },
+        {
+          "role": "定语从句",
+          "en": "that fit the actual scale of the spillover.",
+          "zh": "以匹配外溢影响的实际规模。"
+        }
+      ],
+      "vocab": [
+        {
+          "word": "sound",
+          "pos": "adj.",
+          "zh": "稳健的；合理可靠的",
+          "note": "熟词僻义：作形容词时不指“声音”，而是“扎实、明智、站得住脚的”"
+        },
+        {
+          "word": "remedy",
+          "pos": "n.",
+          "zh": "补救措施；疗法",
+          "note": "常与 market failure 搭配，把政策工具比作对症下药的“药方”"
+        }
+      ],
+      "phrases": [
+        {
+          "en": "weigh A against B",
+          "zh": "把 A 和 B 放在一起权衡比较",
+          "note": "高频决策搭配，强调双方各有优劣而非一边倒"
+        },
+        {
+          "en": "the actual scale of",
+          "zh": "……的实际规模",
+          "note": "呼应前文“两方小范围 vs 百万市民大范围”的尺度差异"
+        }
+      ],
+      "grammar": [
+        {
+          "label": "weigh A against B + 现在分词伴随 + that 定语从句",
+          "tag": "重点复现",
+          "focus": "choosing taxes, subsidies, permits, or bargaining tools that fit the actual scale of the spillover",
+          "body": "主句副词 thus 总结全文；choosing... 是现在分词短语作伴随/方式状语，一口气复盘本课讲过的四类工具；that 引导定语从句修饰前面四类工具整体，谓语 fit 用复数形式与并列先行词保持一致。"
+        }
+      ]
+    }
+  },
+  "visuals": [
+    {
+      "id": "externality-calibrator",
+      "title": "外部性价格校准器：庇古税与疫苗补贴怎样修补市场失灵？",
+      "kind": "interactive",
+      "badge": "价格校准器",
+      "anchorPara": "P4",
+      "summary": "切换「负外部性：工厂排污」与「正外部性：接种疫苗」，拖动税收或补贴滑块（$0–$6），观察市场产量、外部性缺口与无谓损失如何实时收敛到社会最优。",
+      "height": 440,
+      "css": "\n.ec-wrap{display:flex;flex-direction:column;gap:10px;padding:10px;color:var(--foreground);}\n.ec-tabs{display:grid;grid-template-columns:1fr 1fr;gap:6px;}\n.ec-tabs button{padding:7px 10px;border:1px solid var(--border);border-radius:9px;background:var(--card);color:var(--muted-foreground);font-size:12px;font-weight:700;min-height:34px;cursor:pointer;transition:all .15s;}\n.ec-tabs button.on{background:var(--primary);border-color:var(--primary);color:var(--primary-foreground);}\n.ec-ctrl{display:flex;flex-direction:column;gap:6px;padding:10px 12px;border-radius:10px;background:color-mix(in srgb,var(--secondary) 55%,var(--card));border:1px solid var(--border);}\n.ec-ctrl-top{display:flex;justify-content:space-between;align-items:baseline;font-size:12px;font-weight:600;}\n.ec-val{font-size:20px;font-weight:800;color:var(--primary);font-variant-numeric:tabular-nums;}\n.ec-presets{display:flex;flex-wrap:wrap;gap:5px;}\n.ec-presets button{padding:3px 9px;border:1px solid var(--border);border-radius:6px;background:var(--card);color:var(--foreground);font-size:11px;min-height:28px;cursor:pointer;}\n.ec-presets button:hover{border-color:var(--primary);color:var(--primary);}\n.ec-chart{padding:8px 8px 4px;border:1px solid var(--border);border-radius:10px;background:var(--card);}\n.ec-stats{display:grid;grid-template-columns:repeat(3,1fr);gap:6px;}\n.ec-stat{padding:7px 6px;border-radius:8px;background:color-mix(in srgb,var(--secondary) 55%,var(--card));text-align:center;border:1px solid var(--border);}\n.ec-stat small{display:block;font-size:10.5px;color:var(--muted-foreground);margin-bottom:2px;}\n.ec-stat strong{font-size:14.5px;font-variant-numeric:tabular-nums;}\n.ec-verdict{padding:9px 11px;border-radius:9px;border-left:3px solid var(--primary);background:color-mix(in srgb,var(--primary) 9%,transparent);font-size:12px;line-height:1.58;}\n.ec-note{font-size:10.5px;color:var(--muted-foreground);margin:0;line-height:1.45;}\n",
+      "html": "\n<div class=\"ec-wrap\">\n  <div class=\"ec-tabs\" id=\"ecTabs\" role=\"group\" aria-label=\"选择外部性场景\">\n    <button type=\"button\" data-mode=\"neg\" class=\"on\">负外部性：工厂排污（庇古税）</button>\n    <button type=\"button\" data-mode=\"pos\">正外部性：接种疫苗（补贴）</button>\n  </div>\n  <div class=\"ec-ctrl\">\n    <div class=\"ec-ctrl-top\"><span id=\"sliderLabel\">庇古税率（每单位排污收费）</span><span class=\"ec-val\" id=\"rateVal\">$0.0</span></div>\n    <input type=\"range\" id=\"rateSlider\" min=\"0\" max=\"6\" step=\"0.5\" value=\"0\" aria-label=\"税收或补贴力度\">\n    <div class=\"ec-presets\" id=\"ecPresets\">\n      <button type=\"button\" data-v=\"0\">$0 · 自由市场</button>\n      <button type=\"button\" data-v=\"2\">$2 · 部分校准</button>\n      <button type=\"button\" data-v=\"4\">$4 · 精准庇古最优</button>\n      <button type=\"button\" data-v=\"6\">$6 · 矫枉过正</button>\n    </div>\n  </div>\n  <div class=\"ec-chart\">\n    <svg id=\"ecSvg\" viewBox=\"0 0 460 182\" width=\"100%\" style=\"display:block;height:auto;\"></svg>\n  </div>\n  <div class=\"ec-stats\">\n    <div class=\"ec-stat\"><small>当前产量 / 最优产量</small><strong id=\"qStat\">—</strong></div>\n    <div class=\"ec-stat\"><small id=\"gapLabel\">外部性产量缺口</small><strong id=\"gapStat\">—</strong></div>\n    <div class=\"ec-stat\"><small>无谓损失 (DWL)</small><strong id=\"dwlStat\">—</strong></div>\n  </div>\n  <div class=\"ec-verdict\" id=\"ecVerdict\"></div>\n  <p class=\"ec-note\">注：本沙盒使用线性供需教学模拟模型（设每单位外部成本/收益为 $4），用于直观演示庇古税、补贴与测算误差对产量及无谓损失的影响，非特定工厂实测数据。</p>\n</div>\n",
+      "js": "\nlet mode = 'neg';\nlet rate = 0;\n\nconst slider = document.getElementById('rateSlider');\nconst sliderLabel = document.getElementById('sliderLabel');\nconst rateVal = document.getElementById('rateVal');\nconst qStat = document.getElementById('qStat');\nconst gapStat = document.getElementById('gapStat');\nconst dwlStat = document.getElementById('dwlStat');\nconst verdict = document.getElementById('ecVerdict');\nconst svg = document.getElementById('ecSvg');\n\nconst X0 = 48, X1 = 428, Y0 = 152, Y1 = 18;\nconst mapX = q => X0 + (q / 10) * (X1 - X0);\nconst mapY = p => Y0 - (p / 14) * (Y0 - Y1);\n\nfunction render() {\n  slider.value = rate;\n  rateVal.textContent = '$' + rate.toFixed(1);\n  sliderLabel.textContent = mode === 'neg'\n    ? '庇古税率（每吨排污加征税收）'\n    : '接种补贴（每针疫苗财政补贴）';\n\n  let qCur, qOpt, dwl, gap;\n  let s = '';\n\n  // Axes\n  s += `<line x1=\"${X0}\" y1=\"${Y0}\" x2=\"${X1}\" y2=\"${Y0}\" stroke=\"var(--border)\" stroke-width=\"1.3\"/>`;\n  s += `<line x1=\"${X0}\" y1=\"${Y0}\" x2=\"${X0}\" y2=\"${Y1}\" stroke=\"var(--border)\" stroke-width=\"1.3\"/>`;\n  s += `<text x=\"${X1}\" y=\"${Y0 + 16}\" text-anchor=\"end\" font-size=\"10\" fill=\"var(--muted-foreground)\">产量 Q（单位）</text>`;\n  s += `<text x=\"${X0 - 6}\" y=\"${Y1 + 2}\" text-anchor=\"end\" font-size=\"10\" fill=\"var(--muted-foreground)\">价格/成本 ($)</text>`;\n\n  // Grid ticks\n  [2, 4, 6, 8].forEach(q => {\n    const x = mapX(q);\n    s += `<line x1=\"${x.toFixed(1)}\" y1=\"${Y0}\" x2=\"${x.toFixed(1)}\" y2=\"${Y0 + 4}\" stroke=\"var(--border)\"/>`;\n    s += `<text x=\"${x.toFixed(1)}\" y=\"${Y0 + 14}\" text-anchor=\"middle\" font-size=\"9.5\" fill=\"var(--muted-foreground)\">${q}</text>`;\n  });\n\n  if (mode === 'neg') {\n    // MB: P = 12 - Q; PMC: P = 2 + Q; SMC: P = 6 + Q; PMC+t: P = 2 + rate + Q\n    qOpt = 3;\n    qCur = 5 - 0.5 * rate;\n    gap = qCur - qOpt;\n    dwl = (qCur - qOpt) * (qCur - qOpt);\n\n    const pCurMB = 12 - qCur;\n    const pCurSMC = 6 + qCur;\n    const pOpt = 9;\n\n    // DWL triangle between qOpt and qCur\n    if (Math.abs(gap) > 0.01) {\n      const pts = `${mapX(qOpt).toFixed(1)},${mapY(pOpt).toFixed(1)} ${mapX(qCur).toFixed(1)},${mapY(pCurMB).toFixed(1)} ${mapX(qCur).toFixed(1)},${mapY(pCurSMC).toFixed(1)}`;\n      s += `<polygon points=\"${pts}\" fill=\"var(--error)\" fill-opacity=\"0.22\" stroke=\"var(--error)\" stroke-opacity=\"0.6\" stroke-width=\"1\"/>`;\n    }\n\n    // Demand (MB): Q=0..9 -> P=12..3\n    s += `<line x1=\"${mapX(0).toFixed(1)}\" y1=\"${mapY(12).toFixed(1)}\" x2=\"${mapX(9).toFixed(1)}\" y2=\"${mapY(3).toFixed(1)}\" stroke=\"var(--foreground)\" stroke-width=\"2\"/>`;\n    s += `<text x=\"${mapX(8.8).toFixed(1)}\" y=\"${mapY(3.6).toFixed(1)}\" font-size=\"10\" font-weight=\"600\" fill=\"var(--foreground)\">需求 MB</text>`;\n\n    // PMC: Q=0..9 -> P=2..11\n    s += `<line x1=\"${mapX(0).toFixed(1)}\" y1=\"${mapY(2).toFixed(1)}\" x2=\"${mapX(9).toFixed(1)}\" y2=\"${mapY(11).toFixed(1)}\" stroke=\"var(--muted-foreground)\" stroke-width=\"1.6\" stroke-dasharray=\"4 3\"/>`;\n    s += `<text x=\"${mapX(8.2).toFixed(1)}\" y=\"${mapY(9.6).toFixed(1)}\" font-size=\"9.8\" fill=\"var(--muted-foreground)\">私人成本 PMC</text>`;\n\n    // SMC: Q=0..8 -> P=6..14\n    s += `<line x1=\"${mapX(0).toFixed(1)}\" y1=\"${mapY(6).toFixed(1)}\" x2=\"${mapX(7.5).toFixed(1)}\" y2=\"${mapY(13.5).toFixed(1)}\" stroke=\"var(--success)\" stroke-width=\"2.2\"/>`;\n    s += `<text x=\"${mapX(6.9).toFixed(1)}\" y=\"${mapY(13.7).toFixed(1)}\" font-size=\"10\" font-weight=\"700\" fill=\"var(--success)\">社会成本 SMC</text>`;\n\n    // Shifted PMC + tax\n    const qMaxT = Math.min(8.5, 13.5 - (2 + rate));\n    if (rate > 0) {\n      s += `<line x1=\"${mapX(0).toFixed(1)}\" y1=\"${mapY(2 + rate).toFixed(1)}\" x2=\"${mapX(qMaxT).toFixed(1)}\" y2=\"${mapY(2 + rate + qMaxT).toFixed(1)}\" stroke=\"var(--primary)\" stroke-width=\"2.2\"/>`;\n      s += `<text x=\"${mapX(0.3).toFixed(1)}\" y=\"${mapY(2 + rate + 0.5).toFixed(1)}\" font-size=\"9.8\" font-weight=\"700\" fill=\"var(--primary)\">含税成本 PMC+$${rate.toFixed(1)}</text>`;\n    }\n\n    // Social optimum point\n    s += `<line x1=\"${mapX(qOpt).toFixed(1)}\" y1=\"${mapY(pOpt).toFixed(1)}\" x2=\"${mapX(qOpt).toFixed(1)}\" y2=\"${Y0}\" stroke=\"var(--success)\" stroke-width=\"1.2\" stroke-dasharray=\"3 3\"/>`;\n    s += `<circle cx=\"${mapX(qOpt).toFixed(1)}\" cy=\"${mapY(pOpt).toFixed(1)}\" r=\"4.5\" fill=\"var(--success)\"/>`;\n    s += `<text x=\"${mapX(qOpt).toFixed(1)}\" y=\"${mapY(pOpt) - 8}\" text-anchor=\"middle\" font-size=\"10\" font-weight=\"700\" fill=\"var(--success)\">社会最优 Q*=3</text>`;\n\n    // Current market point\n    s += `<line x1=\"${mapX(qCur).toFixed(1)}\" y1=\"${mapY(pCurMB).toFixed(1)}\" x2=\"${mapX(qCur).toFixed(1)}\" y2=\"${Y0}\" stroke=\"var(--primary)\" stroke-width=\"1.4\" stroke-dasharray=\"3 2\"/>`;\n    s += `<circle cx=\"${mapX(qCur).toFixed(1)}\" cy=\"${mapY(pCurMB).toFixed(1)}\" r=\"5\" fill=\"var(--primary)\"/>`;\n    if (Math.abs(qCur - qOpt) > 0.25) {\n      s += `<text x=\"${mapX(qCur) + 6}\" y=\"${mapY(pCurMB) + 4}\" font-size=\"10\" font-weight=\"700\" fill=\"var(--primary)\">实际 Q=${qCur.toFixed(1)}</text>`;\n    }\n  } else {\n    // MC: P = 2 + Q; PMB: P = 10 - Q; SMB: P = 14 - Q; PMB+s: P = 10 + rate - Q\n    qOpt = 6;\n    qCur = 4 + 0.5 * rate;\n    gap = qCur - qOpt;\n    dwl = (qCur - qOpt) * (qCur - qOpt);\n\n    const pCurMC = 2 + qCur;\n    const pCurSMB = 14 - qCur;\n    const pOpt = 8;\n\n    // DWL triangle\n    if (Math.abs(gap) > 0.01) {\n      const pts = `${mapX(qOpt).toFixed(1)},${mapY(pOpt).toFixed(1)} ${mapX(qCur).toFixed(1)},${mapY(pCurMC).toFixed(1)} ${mapX(qCur).toFixed(1)},${mapY(pCurSMB).toFixed(1)}`;\n      s += `<polygon points=\"${pts}\" fill=\"var(--warning)\" fill-opacity=\"0.25\" stroke=\"var(--warning)\" stroke-opacity=\"0.7\" stroke-width=\"1\"/>`;\n    }\n\n    // Supply MC: Q=0..9 -> P=2..11\n    s += `<line x1=\"${mapX(0).toFixed(1)}\" y1=\"${mapY(2).toFixed(1)}\" x2=\"${mapX(9).toFixed(1)}\" y2=\"${mapY(11).toFixed(1)}\" stroke=\"var(--foreground)\" stroke-width=\"2\"/>`;\n    s += `<text x=\"${mapX(8.4).toFixed(1)}\" y=\"${mapY(11.3).toFixed(1)}\" font-size=\"10\" font-weight=\"600\" fill=\"var(--foreground)\">供给 MC</text>`;\n\n    // PMB: Q=0..9 -> P=10..1\n    s += `<line x1=\"${mapX(0).toFixed(1)}\" y1=\"${mapY(10).toFixed(1)}\" x2=\"${mapX(9).toFixed(1)}\" y2=\"${mapY(1).toFixed(1)}\" stroke=\"var(--muted-foreground)\" stroke-width=\"1.6\" stroke-dasharray=\"4 3\"/>`;\n    s += `<text x=\"${mapX(0.3).toFixed(1)}\" y=\"${mapY(9.2).toFixed(1)}\" font-size=\"9.8\" fill=\"var(--muted-foreground)\">私人收益 PMB</text>`;\n\n    // SMB: Q=0.5..9.5 -> P=13.5..4.5\n    s += `<line x1=\"${mapX(0.5).toFixed(1)}\" y1=\"${mapY(13.5).toFixed(1)}\" x2=\"${mapX(9.5).toFixed(1)}\" y2=\"${mapY(4.5).toFixed(1)}\" stroke=\"var(--success)\" stroke-width=\"2.2\"/>`;\n    s += `<text x=\"${mapX(7.7).toFixed(1)}\" y=\"${mapY(6.8).toFixed(1)}\" font-size=\"10\" font-weight=\"700\" fill=\"var(--success)\">社会收益 SMB</text>`;\n\n    // Shifted PMB + subsidy\n    if (rate > 0) {\n      const qStart = Math.max(0, (10 + rate) - 13.8);\n      const qEnd = Math.min(9.5, 10 + rate - 1);\n      s += `<line x1=\"${mapX(qStart).toFixed(1)}\" y1=\"${mapY(10 + rate - qStart).toFixed(1)}\" x2=\"${mapX(qEnd).toFixed(1)}\" y2=\"${mapY(10 + rate - qEnd).toFixed(1)}\" stroke=\"var(--primary)\" stroke-width=\"2.2\"/>`;\n      s += `<text x=\"${mapX(qStart + 0.3).toFixed(1)}\" y=\"${mapY(10 + rate - qStart - 0.5).toFixed(1)}\" font-size=\"9.8\" font-weight=\"700\" fill=\"var(--primary)\">含补贴需求 +$${rate.toFixed(1)}</text>`;\n    }\n\n    // Social optimum point\n    s += `<line x1=\"${mapX(qOpt).toFixed(1)}\" y1=\"${mapY(pOpt).toFixed(1)}\" x2=\"${mapX(qOpt).toFixed(1)}\" y2=\"${Y0}\" stroke=\"var(--success)\" stroke-width=\"1.2\" stroke-dasharray=\"3 3\"/>`;\n    s += `<circle cx=\"${mapX(qOpt).toFixed(1)}\" cy=\"${mapY(pOpt).toFixed(1)}\" r=\"4.5\" fill=\"var(--success)\"/>`;\n    s += `<text x=\"${mapX(qOpt).toFixed(1)}\" y=\"${mapY(pOpt) - 8}\" text-anchor=\"middle\" font-size=\"10\" font-weight=\"700\" fill=\"var(--success)\">社会最优 Q*=6</text>`;\n\n    // Current market point\n    s += `<line x1=\"${mapX(qCur).toFixed(1)}\" y1=\"${mapY(pCurMC).toFixed(1)}\" x2=\"${mapX(qCur).toFixed(1)}\" y2=\"${Y0}\" stroke=\"var(--primary)\" stroke-width=\"1.4\" stroke-dasharray=\"3 2\"/>`;\n    s += `<circle cx=\"${mapX(qCur).toFixed(1)}\" cy=\"${mapY(pCurMC).toFixed(1)}\" r=\"5\" fill=\"var(--primary)\"/>`;\n    if (Math.abs(qCur - qOpt) > 0.25) {\n      s += `<text x=\"${mapX(qCur) - 4}\" y=\"${mapY(pCurMC) + 15}\" text-anchor=\"middle\" font-size=\"10\" font-weight=\"700\" fill=\"var(--primary)\">实际 Q=${qCur.toFixed(1)}</text>`;\n    }\n  }\n\n  svg.innerHTML = s;\n  qStat.textContent = `${qCur.toFixed(1)} / ${qOpt}`;\n  const sign = gap > 0.01 ? '+' : '';\n  gapStat.textContent = Math.abs(gap) < 0.01 ? '0（已对齐）' : `${sign}${gap.toFixed(1)} 单位`;\n  gapStat.style.color = Math.abs(gap) < 0.01 ? 'var(--success)' : 'var(--warning)';\n  dwlStat.textContent = '$' + dwl.toFixed(2);\n  dwlStat.style.color = dwl < 0.01 ? 'var(--success)' : dwl <= 1.5 ? 'var(--warning)' : 'var(--error)';\n\n  if (mode === 'neg') {\n    if (rate === 0) {\n      verdict.innerHTML = '<strong>自由市场过度生产：</strong>造纸厂只按 PMC 算账，产出 Q=5 高于社会最优 Q*=3，红色三角形即超产 2 单位造成的 <strong>$4.00 无谓损失</strong>。试着把庇古税拉到 $4！';\n    } else if (Math.abs(rate - 4) < 0.01) {\n      verdict.innerHTML = '<strong>精准内部化！</strong>每单位 $4 的庇古税正好等于外部环境损害，含税成本线与社会成本 SMC 重合，产量回到 Q*=3，无谓损失归零。';\n    } else if (rate < 4) {\n      verdict.innerHTML = `<strong>部分校正：</strong>$${rate.toFixed(1)} 的税率已把产量压到 ${qCur.toFixed(1)}，无谓损失大幅缩减至 $${dwl.toFixed(2)}，但仍未完全覆盖 $4 的外部损害。`;\n    } else {\n      verdict.innerHTML = `<strong>征税过重（测算误差警示）：</strong>税率 $${rate.toFixed(1)} 超过了真实外部损害 $4，导致产量被过度压缩至 ${qCur.toFixed(1)}，反而制造出 $${dwl.toFixed(2)} 的新无谓损失——呼应第 6 段的政策测算难题。`;\n    }\n  } else {\n    if (rate === 0) {\n      verdict.innerHTML = '<strong>自由市场供给不足：</strong>个人只算私人收益 PMB，接种量 Q=4 低于社会最优 Q*=6，黄色三角形即错失群体防护的 <strong>$4.00 福利损失</strong>。试着把补贴调到 $4！';\n    } else if (Math.abs(rate - 4) < 0.01) {\n      verdict.innerHTML = '<strong>精准补齐正外部性！</strong>每针 $4 补贴正好反映对邻居和同事的保护价值，需求抬升至社会收益 SMB，接种量达到 Q*=6，无谓损失清零。';\n    } else if (rate < 4) {\n      verdict.innerHTML = `<strong>激励不足：</strong>$${rate.toFixed(1)} 补贴将接种量提升至 ${qCur.toFixed(1)}，福利缺口缩小至 $${dwl.toFixed(2)}，但距离社会最优 Q*=6 还差 ${(6 - qCur).toFixed(1)} 单位。`;\n    } else {\n      verdict.innerHTML = `<strong>补贴过度：</strong>$${rate.toFixed(1)} 的补贴高于真实外部收益 $4，刺激出 Q=${qCur.toFixed(1)} 的过度消费（边际成本高于社会收益），产生 $${dwl.toFixed(2)} 财政浪费。`;\n    }\n  }\n}\n\ndocument.getElementById('ecTabs').addEventListener('click', e => {\n  const b = e.target.closest('button[data-mode]');\n  if (!b) return;\n  mode = b.dataset.mode;\n  rate = 0;\n  document.querySelectorAll('#ecTabs button').forEach(x => x.classList.toggle('on', x === b));\n  render();\n});\nslider.addEventListener('input', () => { rate = Number(slider.value); render(); });\ndocument.getElementById('ecPresets').addEventListener('click', e => {\n  const b = e.target.closest('button[data-v]');\n  if (!b) return;\n  rate = Number(b.dataset.v);\n  render();\n});\nrender();\n"
+    },
+    {
+      "id": "externality-remedies-svg",
+      "title": "私人成本 vs 社会成本与四种治理工具",
+      "kind": "svg",
+      "badge": "机制对照图",
+      "anchorPara": "P5",
+      "summary": "上方对比负外部性（生产过多）与正外部性（供给不足）的价格缺口；下方汇总四种主流治理工具的运作机制与现实适用边界。",
+      "svg": "<svg viewBox=\"0 0 540 315\" xmlns=\"http://www.w3.org/2000/svg\" font-family=\"-apple-system,BlinkMacSystemFont,'PingFang SC',sans-serif\">\n  <!-- Top section: Two externality wedges -->\n  <rect x=\"12\" y=\"10\" width=\"250\" height=\"106\" rx=\"10\" fill=\"var(--error)\" fill-opacity=\"0.08\" stroke=\"var(--error)\" stroke-opacity=\"0.4\"/>\n  <text x=\"24\" y=\"30\" font-size=\"12.5\" font-weight=\"700\" fill=\"var(--error)\">负外部性（如工厂排污）</text>\n  <text x=\"24\" y=\"49\" font-size=\"11.2\" fill=\"var(--foreground)\">社会边际成本 SMC &gt; 私人边际成本 PMC</text>\n  <rect x=\"24\" y=\"59\" width=\"226\" height=\"22\" rx=\"5\" fill=\"var(--card)\" stroke=\"var(--border)\"/>\n  <text x=\"137\" y=\"74\" text-anchor=\"middle\" font-size=\"10.8\" font-weight=\"600\" fill=\"var(--foreground)\">价格偏低 → 市场过度生产 (Q市场 &gt; Q*)</text>\n  <text x=\"24\" y=\"102\" font-size=\"10.5\" fill=\"var(--muted-foreground)\">症结：下游渔民与居民的治水账单未入价</text>\n\n  <rect x=\"278\" y=\"10\" width=\"250\" height=\"106\" rx=\"10\" fill=\"var(--success)\" fill-opacity=\"0.08\" stroke=\"var(--success)\" stroke-opacity=\"0.4\"/>\n  <text x=\"290\" y=\"30\" font-size=\"12.5\" font-weight=\"700\" fill=\"var(--success)\">正外部性（如接种疫苗 / 基础科研）</text>\n  <text x=\"290\" y=\"49\" font-size=\"11.2\" fill=\"var(--foreground)\">社会边际收益 SMB &gt; 私人边际收益 PMB</text>\n  <rect x=\"290\" y=\"59\" width=\"226\" height=\"22\" rx=\"5\" fill=\"var(--card)\" stroke=\"var(--border)\"/>\n  <text x=\"403\" y=\"74\" text-anchor=\"middle\" font-size=\"10.8\" font-weight=\"600\" fill=\"var(--foreground)\">回报偏低 → 市场供给不足 (Q市场 &lt; Q*)</text>\n  <text x=\"290\" y=\"102\" font-size=\"10.5\" fill=\"var(--muted-foreground)\">症结：阻断传染链的群体防护收益未获补偿</text>\n\n  <!-- Section divider title -->\n  <text x=\"270\" y=\"136\" text-anchor=\"middle\" font-size=\"12\" font-weight=\"700\" fill=\"var(--foreground)\">四种核心治理工具：运作机制与适用边界</text>\n\n  <!-- 2x2 grid of 4 remedies -->\n  <!-- 1. Pigouvian tax / subsidy -->\n  <rect x=\"12\" y=\"146\" width=\"250\" height=\"74\" rx=\"9\" fill=\"var(--card)\" stroke=\"var(--primary)\" stroke-opacity=\"0.55\"/>\n  <rect x=\"22\" y=\"154\" width=\"76\" height=\"18\" rx=\"9\" fill=\"var(--primary)\" fill-opacity=\"0.15\"/>\n  <text x=\"60\" y=\"166.5\" text-anchor=\"middle\" font-size=\"10\" font-weight=\"700\" fill=\"var(--primary)\">价格型工具</text>\n  <text x=\"106\" y=\"167\" font-size=\"12\" font-weight=\"700\" fill=\"var(--foreground)\">1. 庇古税 / 补贴</text>\n  <text x=\"22\" y=\"187\" font-size=\"10.8\" fill=\"var(--foreground)\">机制：按每单位外部损益征税（碳税）或补贴</text>\n  <text x=\"22\" y=\"205\" font-size=\"10.3\" fill=\"var(--muted-foreground)\">边界：需较准确测算每吨污染的美元损害</text>\n\n  <!-- 2. Cap and trade -->\n  <rect x=\"278\" y=\"146\" width=\"250\" height=\"74\" rx=\"9\" fill=\"var(--card)\" stroke=\"var(--primary)\" stroke-opacity=\"0.55\"/>\n  <rect x=\"288\" y=\"154\" width=\"76\" height=\"18\" rx=\"9\" fill=\"var(--primary)\" fill-opacity=\"0.15\"/>\n  <text x=\"326\" y=\"166.5\" text-anchor=\"middle\" font-size=\"10\" font-weight=\"700\" fill=\"var(--primary)\">数量型市场</text>\n  <text x=\"372\" y=\"167\" font-size=\"12\" font-weight=\"700\" fill=\"var(--foreground)\">2. 总量管制与交易</text>\n  <text x=\"288\" y=\"187\" font-size=\"10.8\" fill=\"var(--foreground)\">机制：锁死总排污上限，企业自由买卖配额</text>\n  <text x=\"288\" y=\"205\" font-size=\"10.3\" fill=\"var(--muted-foreground)\">边界：如美国 SO₂ 市场；依赖监测与执法</text>\n\n  <!-- 3. Coase bargaining -->\n  <rect x=\"12\" y=\"230\" width=\"250\" height=\"74\" rx=\"9\" fill=\"var(--card)\" stroke=\"var(--border)\"/>\n  <rect x=\"22\" y=\"238\" width=\"76\" height=\"18\" rx=\"9\" fill=\"var(--secondary)\"/>\n  <text x=\"60\" y=\"250.5\" text-anchor=\"middle\" font-size=\"10\" font-weight=\"700\" fill=\"var(--foreground)\">私人协商</text>\n  <text x=\"106\" y=\"251\" font-size=\"12\" font-weight=\"700\" fill=\"var(--foreground)\">3. 科斯谈判（1960）</text>\n  <text x=\"22\" y=\"271\" font-size=\"10.8\" fill=\"var(--foreground)\">机制：产权明晰后，当事方私下付费达成协议</text>\n  <text x=\"22\" y=\"289\" font-size=\"10.3\" fill=\"var(--muted-foreground)\">边界：仅限交易成本低、参与人数少的纠纷</text>\n\n  <!-- 4. Direct regulation -->\n  <rect x=\"278\" y=\"230\" width=\"250\" height=\"74\" rx=\"9\" fill=\"var(--card)\" stroke=\"var(--border)\"/>\n  <rect x=\"288\" y=\"238\" width=\"76\" height=\"18\" rx=\"9\" fill=\"var(--secondary)\"/>\n  <text x=\"326\" y=\"250.5\" text-anchor=\"middle\" font-size=\"10\" font-weight=\"700\" fill=\"var(--foreground)\">行政底线</text>\n  <text x=\"372\" y=\"251\" font-size=\"12\" font-weight=\"700\" fill=\"var(--foreground)\">4. 直接规制 / 禁令</text>\n  <text x=\"288\" y=\"271\" font-size=\"10.8\" fill=\"var(--foreground)\">机制：设定统一技术标准或直接禁止剧毒排放</text>\n  <text x=\"288\" y=\"289\" font-size=\"10.3\" fill=\"var(--muted-foreground)\">边界：遇高危剧毒最稳妥，但减排成本偏高</text>\n</svg>"
+    }
+  ],
+  "queued": true,
+  "answers": {},
+  "notes": [],
+  "addedAt": "2026-12-16T15:53:43.622084+08:00"
+}

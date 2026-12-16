@@ -1,0 +1,243 @@
+{
+  "id": "article-game-psychology-008-dictation-01",
+  "title": "最后通牒博弈 · 拒绝、代价与公平",
+  "level": "其他",
+  "articleId": "knowledge-game-psychology-008",
+  "modes": [
+    "dictation"
+  ],
+  "requestedAt": "2026-12-16T15:24:02.213493+08:00",
+  "authorship": {
+    "assistant": "Codex",
+    "model": "GPT-6"
+  },
+  "learnerRationale": "2026-12-16 用户明确要求第8课听写，未要求回译。已于15:24更新评估：新增18条划线与12个Anki生词，本文卡点包括turn down、walking away empty-handed与高额赌注下的选择。第7课听写成绩有中文、答案或字母辅助，且部分操作涉及界面问题，不能当作独立掌握或稳定能力等级。先用3句、每句14–19词，按游戏规则、赌注变化、账面收益与公平的顺序组织；保留less willing及may，不改变事实限定。中文意群和难词按需显示，真实作答后再调整难度。",
+  "source": {
+    "kind": "article-adaptation",
+    "materialLabel": "The Ultimatum Game: Why People Reject Free Money to Punish Unfairness",
+    "path": "readings/knowledge-game-psychology-008.json",
+    "page": "P1、P5、P6"
+  },
+  "questions": [
+    {
+      "id": "q1",
+      "english": "If you accept the offer, both players keep their shares; if you turn it down, neither gets any money.",
+      "chinese": "如果你接受这个方案，两位玩家就各自拿到分配给自己的份额；如果你拒绝，两个人都拿不到钱。",
+      "dictationChunks": [
+        {
+          "start": 0,
+          "end": 5,
+          "chinese": "如果你接受这个方案"
+        },
+        {
+          "start": 5,
+          "end": 7,
+          "chinese": "两位玩家"
+        },
+        {
+          "start": 7,
+          "end": 10,
+          "chinese": "各自拿到分配的份额"
+        },
+        {
+          "start": 10,
+          "end": 15,
+          "chinese": "如果你拒绝它"
+        },
+        {
+          "start": 15,
+          "end": 19,
+          "chinese": "两个人都拿不到钱"
+        }
+      ],
+      "learningFocus": "if引出的两种条件与结果；代词放在turn与down之间；neither表示两者都不。",
+      "adaptationReason": "将you both和neither of you换成明确的both players和neither，去掉agreed及a single cent的强调；保留接受时按提议分钱、拒绝时双方都拿不到钱的规则，不把个人拒绝改成只有自己没钱。",
+      "hints": [
+        "先听清分号前后对应的是哪两种选择，以及每种选择对双方的后果。",
+        "拒绝方案用可拆的动词短语；宾语是代词时要放中间。末尾表示两个人都拿不到钱。"
+      ],
+      "vocabulary": [
+        {
+          "term": "share",
+          "meaning": "分配给某人的一份；份额"
+        },
+        {
+          "term": "turn down",
+          "meaning": "拒绝（提议、邀请等）；turn it down中it放在中间"
+        },
+        {
+          "term": "neither",
+          "meaning": "两者都不；这里指两位玩家都不"
+        }
+      ],
+      "explanation": "两个if从句分别给出接受和拒绝的条件，主句说明博弈规则，因此使用一般现在时。both players与neither都涵盖双方；neither作主语按单数接gets，句末any money与否定含义配合。turn it down中的it指the offer，代词不能放成turn down it。",
+      "source": {
+        "kind": "article-adaptation",
+        "materialLabel": "The Ultimatum Game: Why People Reject Free Money to Punish Unfairness",
+        "path": "readings/knowledge-game-psychology-008.json",
+        "page": "P1",
+        "sid": "p1s2",
+        "originalEnglish": "If you accept the offer, you both keep your agreed shares; if you turn it down, neither of you leaves with a single cent."
+      },
+      "dictationPhonetics": [
+        {
+          "index": 6,
+          "word": "players",
+          "ipa": "ˈpleɪərz",
+          "source": "CMUdict 美音词形条目，依据 ARPABET 人工转写；https://github.com/cmusphinx/cmudict；本地源 SHA-256 81917843c7f44ce2b094ac63873c2c7a4cf802040792c455ba3ca406891c3d22"
+        },
+        {
+          "index": 9,
+          "word": "shares",
+          "ipa": "ʃɛrz",
+          "source": "CMUdict 美音词形条目，依据 ARPABET 人工转写；https://github.com/cmusphinx/cmudict；本地源 SHA-256 81917843c7f44ce2b094ac63873c2c7a4cf802040792c455ba3ca406891c3d22"
+        },
+        {
+          "index": 16,
+          "word": "gets",
+          "ipa": "ɡɛts",
+          "source": "CMUdict 美音词形条目，依据 ARPABET 人工转写；https://github.com/cmusphinx/cmudict；本地源 SHA-256 81917843c7f44ce2b094ac63873c2c7a4cf802040792c455ba3ca406891c3d22"
+        }
+      ]
+    },
+    {
+      "id": "q2",
+      "english": "When the amount rose to several weeks of wages, responders became less willing to turn down unfair offers.",
+      "chinese": "当金额增加到相当于几周工资的水平时，接受方案的一方变得更不愿意拒绝不公平的分配方案。",
+      "dictationChunks": [
+        {
+          "start": 0,
+          "end": 5,
+          "chinese": "当金额增加到"
+        },
+        {
+          "start": 5,
+          "end": 9,
+          "chinese": "相当于几周工资的水平时"
+        },
+        {
+          "start": 9,
+          "end": 11,
+          "chinese": "接受方案的一方变得"
+        },
+        {
+          "start": 11,
+          "end": 14,
+          "chinese": "更不愿意"
+        },
+        {
+          "start": 14,
+          "end": 18,
+          "chinese": "拒绝不公平的方案"
+        }
+      ],
+      "learningFocus": "rose to表示增加到；less willing to表示意愿降低，保留比较范围；turn down与unfair offers的搭配。",
+      "adaptationReason": "把pot swelled换成直接的amount rose，删去noticeably及句末对原则的概括，保留responders这一角色、数周工资的赌注条件和less willing这一趋势。原文local的语境由“数周工资”承接，不做不同地区或普遍行为的外推。",
+      "hints": [
+        "先听赌注增加到什么量级，再听接受方的意愿怎样变化。",
+        "这句说的是拒绝的意愿降低，不是完全不再拒绝；表示增加的动词用过去式。"
+      ],
+      "vocabulary": [
+        {
+          "term": "responder",
+          "meaning": "在博弈中回应提议、决定接受还是拒绝的一方"
+        },
+        {
+          "term": "wages",
+          "meaning": "工资；这里用几周工资衡量赌注大小"
+        },
+        {
+          "term": "be willing to",
+          "meaning": "愿意做；less willing to表示更不愿意做"
+        }
+      ],
+      "explanation": "When从句交代观察到变化时的高赌注条件，rose是rise的过去式，rose to表示增加到的水平，不是增加了多少。主句became后接less willing，意为“意愿比之前低”；to turn down说明不愿做的事。比较趋势不等于所有人都接受，也不证明金钱一定压过公平感。",
+      "source": {
+        "kind": "article-adaptation",
+        "materialLabel": "The Ultimatum Game: Why People Reject Free Money to Punish Unfairness",
+        "path": "readings/knowledge-game-psychology-008.json",
+        "page": "P5",
+        "sid": "p5s3",
+        "originalEnglish": "When the pot swelled to several weeks of local wages, responders became noticeably less willing to turn down unequal offers, confirming that principle does bend under severe financial pressure."
+      },
+      "dictationPhonetics": [
+        {
+          "index": 8,
+          "word": "wages",
+          "ipa": "ˈweɪdʒəz",
+          "source": "CMUdict 美音词形条目，依据 ARPABET 人工转写；https://github.com/cmusphinx/cmudict；本地源 SHA-256 81917843c7f44ce2b094ac63873c2c7a4cf802040792c455ba3ca406891c3d22"
+        },
+        {
+          "index": 9,
+          "word": "responders",
+          "ipa": "rɪˈspɑːndərz",
+          "source": "CMUdict 美音词形条目，依据 ARPABET 人工转写；https://github.com/cmusphinx/cmudict；本地源 SHA-256 81917843c7f44ce2b094ac63873c2c7a4cf802040792c455ba3ca406891c3d22"
+        },
+        {
+          "index": 17,
+          "word": "offers",
+          "ipa": "ˈɔːfərz",
+          "source": "CMUdict 美音词形条目，依据 ARPABET 人工转写；https://github.com/cmusphinx/cmudict；本地源 SHA-256 81917843c7f44ce2b094ac63873c2c7a4cf802040792c455ba3ca406891c3d22"
+        }
+      ]
+    },
+    {
+      "id": "q3",
+      "english": "On paper, an unfair deal may still look better than walking away empty-handed.",
+      "chinese": "只从账面收益看，一项不公平的交易可能仍显得比两手空空地离开更划算。",
+      "dictationChunks": [
+        {
+          "start": 0,
+          "end": 2,
+          "chinese": "只从账面上看"
+        },
+        {
+          "start": 2,
+          "end": 5,
+          "chinese": "一项不公平的交易"
+        },
+        {
+          "start": 5,
+          "end": 10,
+          "chinese": "可能仍比……显得更划算"
+        },
+        {
+          "start": 10,
+          "end": 14,
+          "chinese": "两手空空地离开"
+        }
+      ],
+      "learningFocus": "on paper限定账面视角；may保留可能性；better than的比较对象；walk away empty-handed。",
+      "adaptationReason": "将tidy spreadsheet压缩为on paper，把insulting wage或one-sided contract概括为unfair deal，删去strictly的强调。保留may、账面比较和walking away empty-handed，不把金钱收益上的比较改写为“任何不公平交易都值得接受”的价值判断。",
+      "hints": [
+        "开头限定比较的视角；后面是在比较一项交易与空手离开。",
+        "注意“可能仍然”的语气，以及最后描述离开时没有拿到东西的表达。"
+      ],
+      "vocabulary": [
+        {
+          "term": "on paper",
+          "meaning": "从账面上看；这里指只看可计算的金钱收益"
+        },
+        {
+          "term": "deal",
+          "meaning": "交易；协议"
+        },
+        {
+          "term": "walk away empty-handed",
+          "meaning": "两手空空地离开；没有拿到任何收益"
+        }
+      ],
+      "explanation": "On paper先限定这只是账面金钱收益的比较，呼应下一句现实中公平感会影响交易。may still look中的may表示可能，不能听写或理解成必定；look在这里意为“显得”，后接比较级better。than后用walking引出的动名词短语作比较对象，empty-handed说明离开时一无所获的状态。",
+      "source": {
+        "kind": "article-adaptation",
+        "materialLabel": "The Ultimatum Game: Why People Reject Free Money to Punish Unfairness",
+        "path": "readings/knowledge-game-psychology-008.json",
+        "page": "P6",
+        "sid": "p6s2",
+        "originalEnglish": "On a tidy spreadsheet, an insulting wage or a one-sided contract may still look strictly better than walking away empty-handed."
+      }
+    }
+  ],
+  "createdAt": "2026-12-16T15:26:28.158151+08:00",
+  "importedAt": "2026-12-16T15:26:28.158151+08:00"
+}

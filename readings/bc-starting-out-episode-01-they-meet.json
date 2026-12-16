@@ -1,0 +1,879 @@
+{
+  "id": "bc-starting-out-episode-01-they-meet",
+  "title": "Starting Out 01 · They meet · 初次相遇",
+  "level": "其他 · British Council A1–A2 视频听力",
+  "subtitle": "官方情景短剧（非四六级真题）· Episode 01 · 原站视频 · Task 1",
+  "exam": {
+    "type": "other"
+  },
+  "source": {
+    "kind": "published-practice",
+    "publisher": "British Council · LearnEnglish",
+    "materialLabel": "Starting Out · A1–A2 官方视频课程",
+    "url": "https://learnenglish.britishcouncil.org/free-resources/general/video-series/starting-out/episode-01-they-meet",
+    "pdfUrl": "https://learnenglish.britishcouncil.org/sites/podcasts/files/LearnEnglish-Starting-Out-episode-01-support-pack_1.pdf",
+    "answerUrl": "https://learnenglish.britishcouncil.org/sites/podcasts/files/LearnEnglish-Starting-Out-episode-01-support-pack_1.pdf#page=3",
+    "path": "output/LearnEnglish-Starting-Out-episode-01-support-pack_1.pdf",
+    "setNumberNote": "本站接入官方 Support pack Task 1 的1道三选一原题；其他填空、配对和排序题保留在原站。对话保留官方原文，中文、提示和语法由 AI 补充。视频在线播放需联网；没有逐词时间轴，不提供伪造字幕或 KTV。",
+    "verifiedAt": "2026-12-06",
+    "verification": "核对官方课程视频标签、Transcript 和 Support pack 第1页原题、第3页答案B。2016为版权日期，不是考试年份。"
+  },
+  "originalAudio": {
+    "url": "https://learnenglish.britishcouncil.org/video/le_starting-out_s01e01.m3u8",
+    "paragraph": "P1",
+    "publisher": "British Council",
+    "mediaType": "video",
+    "poster": "https://learnenglish.britishcouncil.org/video/Starting-Out/le_starting-out_s01e01/le_starting-out_s01e01.jpg"
+  },
+  "paragraphs": [
+    {
+      "label": "P1",
+      "sentences": [
+        {
+          "sid": "starting01s1",
+          "speaker": "Julia",
+          "html": "Hey! You! Watch out!"
+        },
+        {
+          "sid": "starting01s2",
+          "speaker": "Sammy",
+          "html": "I'm sorry."
+        },
+        {
+          "sid": "starting01s3",
+          "speaker": "Julia",
+          "html": "This is a bike path."
+        },
+        {
+          "sid": "starting01s4",
+          "speaker": "Sammy",
+          "html": "I'm sorry!"
+        },
+        {
+          "sid": "starting01s5",
+          "speaker": "Julia",
+          "html": "It's for bikes."
+        },
+        {
+          "sid": "starting01s6",
+          "speaker": "Sammy",
+          "html": "I'm sorry."
+        },
+        {
+          "sid": "starting01s7",
+          "speaker": "Julia",
+          "html": "It isn't for people."
+        },
+        {
+          "sid": "starting01s8",
+          "speaker": "Sammy",
+          "html": "Erm ... sorry?"
+        },
+        {
+          "sid": "starting01s9",
+          "speaker": "Julia",
+          "html": "People run over there in the park."
+        },
+        {
+          "sid": "starting01s10",
+          "speaker": "Sammy",
+          "html": "Oh! Right!"
+        },
+        {
+          "sid": "starting01s11",
+          "speaker": "Julia",
+          "html": "People don't run here."
+        },
+        {
+          "sid": "starting01s12",
+          "speaker": "Sammy",
+          "html": "Erm ... sorry."
+        },
+        {
+          "sid": "starting01s13",
+          "speaker": "Julia",
+          "html": "Dangerous."
+        },
+        {
+          "sid": "starting01s14",
+          "speaker": "Sammy",
+          "html": "I'm very sorry."
+        },
+        {
+          "sid": "starting01s15",
+          "speaker": "Julia and Sammy",
+          "html": "Taxi!"
+        },
+        {
+          "sid": "starting01s16",
+          "speaker": "Julia",
+          "html": "This is my taxi."
+        },
+        {
+          "sid": "starting01s17",
+          "speaker": "Sammy",
+          "html": "No, this is my taxi."
+        },
+        {
+          "sid": "starting01s18",
+          "speaker": "Julia",
+          "html": "Look, I ... Oh, it's you!"
+        },
+        {
+          "sid": "starting01s19",
+          "speaker": "Sammy",
+          "html": "Oh, it's you!"
+        },
+        {
+          "sid": "starting01s20",
+          "speaker": "Taxi driver",
+          "html": "Where are you going?"
+        },
+        {
+          "sid": "starting01s21",
+          "speaker": "Julia and Sammy",
+          "html": "To 15 Lancaster Road."
+        },
+        {
+          "sid": "starting01s22",
+          "speaker": "Taxi driver",
+          "html": "Lancaster Road. OK, get in."
+        },
+        {
+          "sid": "starting01s23",
+          "speaker": "Julia",
+          "html": "Well ..."
+        },
+        {
+          "sid": "starting01s24",
+          "speaker": "Sammy",
+          "html": "Ladies first!"
+        },
+        {
+          "sid": "starting01s25",
+          "speaker": "Julia",
+          "html": "Oh, erm ... thanks."
+        },
+        {
+          "sid": "starting01s26",
+          "speaker": "Sammy",
+          "html": "Are you going to Tom's party?"
+        },
+        {
+          "sid": "starting01s27",
+          "speaker": "Julia",
+          "html": "Yes, I am. Are you going, too?"
+        },
+        {
+          "sid": "starting01s28",
+          "speaker": "Sammy",
+          "html": "Yes, I am. Tom's my friend."
+        },
+        {
+          "sid": "starting01s29",
+          "speaker": "Julia",
+          "html": "Tom's my friend, too!"
+        },
+        {
+          "sid": "starting01s30",
+          "speaker": "Sammy",
+          "html": "I'm Sammy."
+        },
+        {
+          "sid": "starting01s31",
+          "speaker": "Julia",
+          "html": "Hi, Sammy. My name's Julia."
+        },
+        {
+          "sid": "starting01s32",
+          "speaker": "Sammy",
+          "html": "Hi, Julia. Pleased to meet you."
+        }
+      ]
+    }
+  ],
+  "questions": [
+    {
+      "type": "choice",
+      "number": 1,
+      "prompt": "Watch the video. Choose A, B or C.",
+      "promptZh": "观看视频，选择A、B或C。",
+      "options": [
+        "A. The man's name is Tom and the woman's name is Julia.",
+        "B. The man's name is Sammy and the woman's name is Julia.",
+        "C. The man's name is Sammy and the woman's name is Maria."
+      ],
+      "optionsZh": [
+        "男士叫Tom，女士叫Julia。",
+        "男士叫Sammy，女士叫Julia。",
+        "男士叫Sammy，女士叫Maria。"
+      ],
+      "answerIndex": 1,
+      "evidenceSid": "starting01s30",
+      "cat": "British Council 视频听力 · Starting Out 01",
+      "pill": "官方 Task 1 · 人物身份",
+      "hints": [
+        {
+          "title": "先听什么",
+          "body": "先看清三组名字的区别，再听人物怎样介绍自己。"
+        },
+        {
+          "title": "再定位",
+          "body": "两人在车里交谈的最后一段有直接的自我介绍；区分谈到的朋友与正在说话的人。"
+        }
+      ],
+      "explain": "【AI 讲解；答案核对官方 Support pack 第3页】男子自我介绍 I’m Sammy，女子随后说 My name’s Julia，故选B。Tom 是两人共同的朋友；Maria 不属于这两位人物的姓名。"
+    }
+  ],
+  "sentenceAnalysis": {
+    "starting01s1": {
+      "translation": "喂！你！小心！",
+      "readingSteps": [
+        {
+          "en": "Hey! You!",
+          "zh": "喂！你！"
+        },
+        {
+          "en": "Watch out!",
+          "zh": "小心！"
+        }
+      ],
+      "grammar": [
+        {
+          "focus": "Watch out",
+          "label": "watch out：当心、小心",
+          "body": "用于突然提醒危险；此处提醒骑车的人留神前方，不是“向外看”。"
+        }
+      ]
+    },
+    "starting01s2": {
+      "translation": "对不起。",
+      "readingSteps": [
+        {
+          "en": "I'm sorry.",
+          "zh": "对不起。"
+        }
+      ],
+      "grammar": [
+        {
+          "focus": "I'm sorry",
+          "label": "sorry：对自己的行为道歉",
+          "body": "I'm = I am；这里是因险些撞到人而道歉，不能机械译成“我很悲伤”。"
+        }
+      ]
+    },
+    "starting01s3": {
+      "translation": "这是一条自行车道。",
+      "readingSteps": [
+        {
+          "en": "This is",
+          "zh": "这是一条"
+        },
+        {
+          "en": "a bike path.",
+          "zh": "自行车道。"
+        }
+      ],
+      "grammar": [
+        {
+          "focus": "a bike path",
+          "label": "bike 修饰 path",
+          "body": "bike 是自行车，path 是道路；名词 bike 放在 path 前说明道路用途。This 指他们所在的这条路。"
+        }
+      ]
+    },
+    "starting01s4": {
+      "translation": "对不起！",
+      "readingSteps": [
+        {
+          "en": "I'm sorry!",
+          "zh": "对不起！"
+        }
+      ],
+      "grammar": [
+        {
+          "focus": "I'm sorry",
+          "label": "be sorry：表示歉意",
+          "body": "和前面的道歉相同，感叹号表示语气更强。"
+        }
+      ]
+    },
+    "starting01s5": {
+      "translation": "它是供自行车通行的。",
+      "readingSteps": [
+        {
+          "en": "It's",
+          "zh": "它是"
+        },
+        {
+          "en": "for bikes.",
+          "zh": "供自行车通行的。"
+        }
+      ],
+      "grammar": [
+        {
+          "focus": "It's",
+          "label": "it 指前面的 bike path",
+          "body": "It's = It is；不是所有格 its。"
+        },
+        {
+          "focus": "for bikes",
+          "label": "for：供……使用",
+          "body": "这里表示道路的用途和使用对象，不是“因为自行车”。"
+        }
+      ]
+    },
+    "starting01s6": {
+      "translation": "对不起。",
+      "readingSteps": [
+        {
+          "en": "I'm sorry.",
+          "zh": "对不起。"
+        }
+      ],
+      "grammar": [
+        {
+          "focus": "I'm sorry",
+          "label": "sorry：对自己的行为道歉",
+          "body": "I'm = I am；这里是因险些撞到人而道歉，不能机械译成“我很悲伤”。"
+        }
+      ]
+    },
+    "starting01s7": {
+      "translation": "它不是供行人通行的。",
+      "readingSteps": [
+        {
+          "en": "It isn't",
+          "zh": "它不是"
+        },
+        {
+          "en": "for people.",
+          "zh": "供行人通行的。"
+        }
+      ],
+      "grammar": [
+        {
+          "focus": "isn't",
+          "label": "is not 的缩写",
+          "body": "否定放在 be 动词后；it 仍指 bike path。people 在这个场景指行人，和 bikes 对照。"
+        }
+      ]
+    },
+    "starting01s8": {
+      "translation": "呃……你说什么？",
+      "readingSteps": [
+        {
+          "en": "Erm ...",
+          "zh": "呃……"
+        },
+        {
+          "en": "sorry?",
+          "zh": "你说什么？"
+        }
+      ],
+      "grammar": [
+        {
+          "focus": "sorry?",
+          "label": "Sorry?：没听清，请再说一遍",
+          "body": "带疑问语气时，可以表示请求对方重复。要结合语气区分道歉的 sorry 与没听清的 Sorry?。"
+        }
+      ]
+    },
+    "starting01s9": {
+      "translation": "人们在那边的公园里跑步。",
+      "readingSteps": [
+        {
+          "en": "People run",
+          "zh": "人们跑步"
+        },
+        {
+          "en": "over there",
+          "zh": "在那边"
+        },
+        {
+          "en": "in the park.",
+          "zh": "在公园里。"
+        }
+      ],
+      "grammar": [
+        {
+          "focus": "over there",
+          "label": "over there：在那边",
+          "body": "over 和 there 合在一起指稍远处的地方，通常配合手势；不是“越过那里”。"
+        },
+        {
+          "focus": "People run",
+          "label": "people 是复数",
+          "body": "一般现在时中主语 people 用动词原形 run；这里说通常应在哪里跑步。"
+        }
+      ]
+    },
+    "starting01s10": {
+      "translation": "哦！明白了！",
+      "readingSteps": [
+        {
+          "en": "Oh!",
+          "zh": "哦！"
+        },
+        {
+          "en": "Right!",
+          "zh": "明白了！"
+        }
+      ],
+      "grammar": [
+        {
+          "focus": "Right",
+          "label": "right：明白、知道了",
+          "body": "表示理解对方的说明；这里不是“右边”或一项权利。"
+        }
+      ]
+    },
+    "starting01s11": {
+      "translation": "人们不在这里跑步。",
+      "readingSteps": [
+        {
+          "en": "People",
+          "zh": "人们"
+        },
+        {
+          "en": "don't run",
+          "zh": "不跑步"
+        },
+        {
+          "en": "here.",
+          "zh": "在这里。"
+        }
+      ],
+      "grammar": [
+        {
+          "focus": "don't run",
+          "label": "do not + 动词原形",
+          "body": "一般现在时否定，主语 people 是复数，所以用 do not，不用 does not。"
+        },
+        {
+          "focus": "here",
+          "label": "here 与 over there 对照",
+          "body": "here 指他们站的这条路；over there 指刚才指出的公园那边。"
+        }
+      ]
+    },
+    "starting01s12": {
+      "translation": "呃……对不起。",
+      "readingSteps": [
+        {
+          "en": "Erm ...",
+          "zh": "呃……"
+        },
+        {
+          "en": "sorry.",
+          "zh": "对不起。"
+        }
+      ],
+      "grammar": [
+        {
+          "focus": "sorry.",
+          "label": "这里再次道歉",
+          "body": "Erm 是迟疑的语气词；这次 sorry 以陈述语气表示歉意，与前面请求重复的 sorry? 区分。"
+        }
+      ]
+    },
+    "starting01s13": {
+      "translation": "很危险。",
+      "readingSteps": [
+        {
+          "en": "Dangerous.",
+          "zh": "很危险。"
+        }
+      ],
+      "grammar": [
+        {
+          "focus": "Dangerous",
+          "label": "口语中的省略句",
+          "body": "相当于 That is dangerous，指刚才的骑车行为危险；不是在给道路正式命名。"
+        }
+      ]
+    },
+    "starting01s14": {
+      "translation": "真是非常抱歉。",
+      "readingSteps": [
+        {
+          "en": "I'm",
+          "zh": "我感到"
+        },
+        {
+          "en": "very sorry.",
+          "zh": "非常抱歉。"
+        }
+      ],
+      "grammar": [
+        {
+          "focus": "very sorry",
+          "label": "very + 形容词",
+          "body": "very 加强 sorry 的程度，表示更郑重地道歉。"
+        }
+      ]
+    },
+    "starting01s15": {
+      "translation": "出租车！",
+      "readingSteps": [
+        {
+          "en": "Taxi!",
+          "zh": "出租车！"
+        }
+      ],
+      "grammar": [
+        {
+          "focus": "Taxi",
+          "label": "用名词呼喊招车",
+          "body": "两人同时喊出租车；这是口语情境中的呼喊，没有完整主谓结构。"
+        }
+      ]
+    },
+    "starting01s16": {
+      "translation": "这是我叫的出租车。",
+      "readingSteps": [
+        {
+          "en": "This is",
+          "zh": "这是"
+        },
+        {
+          "en": "my taxi.",
+          "zh": "我叫的出租车。"
+        }
+      ],
+      "grammar": [
+        {
+          "focus": "my taxi",
+          "label": "my：我的，这里指我叫到的",
+          "body": "my 修饰 taxi；结合抢车情境，不是说出租车产权属于她。"
+        }
+      ]
+    },
+    "starting01s17": {
+      "translation": "不，这是我叫的出租车。",
+      "readingSteps": [
+        {
+          "en": "No,",
+          "zh": "不，"
+        },
+        {
+          "en": "this is my taxi.",
+          "zh": "这是我叫的出租车。"
+        }
+      ],
+      "grammar": [
+        {
+          "focus": "No",
+          "label": "No：反驳前面的说法",
+          "body": "对方说“这是我的车”，他用 No 否定这个归属说法，然后提出自己的主张。"
+        }
+      ]
+    },
+    "starting01s18": {
+      "translation": "你听我说，我……哦，是你！",
+      "readingSteps": [
+        {
+          "en": "Look, I ...",
+          "zh": "你听我说，我……"
+        },
+        {
+          "en": "Oh, it's you!",
+          "zh": "哦，是你！"
+        }
+      ],
+      "grammar": [
+        {
+          "focus": "Look",
+          "label": "look：引起对方注意",
+          "body": "句首单独用 Look 常表示“听我说、你看”，不一定要求对方去看某个东西。"
+        },
+        {
+          "focus": "it's you",
+          "label": "it is you：原来是你",
+          "body": "用来认出对方身份；不是把人叫作无生命的“它”。"
+        }
+      ]
+    },
+    "starting01s19": {
+      "translation": "哦，是你！",
+      "readingSteps": [
+        {
+          "en": "Oh, it's you!",
+          "zh": "哦，是你！"
+        }
+      ],
+      "grammar": [
+        {
+          "focus": "it's you",
+          "label": "认出对方时的表达",
+          "body": "it is you 用来表示这次遇见的竟然是刚才那个人；语气表现惊讶。"
+        }
+      ]
+    },
+    "starting01s20": {
+      "translation": "你们要去哪里？",
+      "readingSteps": [
+        {
+          "en": "Where",
+          "zh": "哪里"
+        },
+        {
+          "en": "are you going?",
+          "zh": "你们要去？"
+        }
+      ],
+      "grammar": [
+        {
+          "focus": "Where are you going",
+          "label": "where + be + 主语 + doing",
+          "body": "现在进行时在这里问即将到达的目的地；you 同时指两位乘客。"
+        }
+      ]
+    },
+    "starting01s21": {
+      "translation": "去 Lancaster Road 15号。",
+      "readingSteps": [
+        {
+          "en": "To",
+          "zh": "去"
+        },
+        {
+          "en": "15 Lancaster Road.",
+          "zh": "Lancaster Road 15号。"
+        }
+      ],
+      "grammar": [
+        {
+          "focus": "To 15 Lancaster Road",
+          "label": "回答 where 的省略句",
+          "body": "完整意思是 We are going to 15 Lancaster Road。英语地址通常先说门牌号，再说道路名称。"
+        }
+      ]
+    },
+    "starting01s22": {
+      "translation": "Lancaster Road。好，上车吧。",
+      "readingSteps": [
+        {
+          "en": "Lancaster Road.",
+          "zh": "Lancaster Road。"
+        },
+        {
+          "en": "OK,",
+          "zh": "好，"
+        },
+        {
+          "en": "get in.",
+          "zh": "上车吧。"
+        }
+      ],
+      "grammar": [
+        {
+          "focus": "get in",
+          "label": "get in：进入、上车",
+          "body": "对出租车等较小车辆，常用 get in；这里请两人进入车里，不是“到达”某个地方。"
+        }
+      ]
+    },
+    "starting01s23": {
+      "translation": "嗯……",
+      "readingSteps": [
+        {
+          "en": "Well ...",
+          "zh": "嗯……"
+        }
+      ],
+      "grammar": [
+        {
+          "focus": "Well",
+          "label": "well：犹豫或组织话语",
+          "body": "这里是语气词，用来停顿思考，不是形容身体健康或动作做得好。"
+        }
+      ]
+    },
+    "starting01s24": {
+      "translation": "女士优先！",
+      "readingSteps": [
+        {
+          "en": "Ladies first!",
+          "zh": "女士优先！"
+        }
+      ],
+      "grammar": [
+        {
+          "focus": "Ladies first",
+          "label": "固定礼貌表达",
+          "body": "完整意思是让女士先上车；ladies 是 lady 的复数，first 表示先行。"
+        }
+      ]
+    },
+    "starting01s25": {
+      "translation": "哦，呃……谢谢。",
+      "readingSteps": [
+        {
+          "en": "Oh, erm ...",
+          "zh": "哦，呃……"
+        },
+        {
+          "en": "thanks.",
+          "zh": "谢谢。"
+        }
+      ],
+      "grammar": [
+        {
+          "focus": "thanks",
+          "label": "thanks：谢谢",
+          "body": "是 thank you 的口语表达；这里感谢对方让她先上车。"
+        }
+      ]
+    },
+    "starting01s26": {
+      "translation": "你要去参加 Tom 的聚会吗？",
+      "readingSteps": [
+        {
+          "en": "Are you going",
+          "zh": "你要去吗"
+        },
+        {
+          "en": "to Tom's party?",
+          "zh": "参加 Tom 的聚会？"
+        }
+      ],
+      "grammar": [
+        {
+          "focus": "going to",
+          "label": "这里的 to 是表示目的地的介词",
+          "body": "后面是名词 Tom's party，因此是“去某个聚会”；不同于 be going to + 动词原形表示计划。"
+        },
+        {
+          "focus": "Tom's party",
+          "label": "名词所有格 's",
+          "body": "Tom's = Tom 的；这里的 's 不是 is。"
+        }
+      ]
+    },
+    "starting01s27": {
+      "translation": "是的，我去。你也去吗？",
+      "readingSteps": [
+        {
+          "en": "Yes, I am.",
+          "zh": "是的，我去。"
+        },
+        {
+          "en": "Are you going, too?",
+          "zh": "你也去吗？"
+        }
+      ],
+      "grammar": [
+        {
+          "focus": "Yes, I am.",
+          "label": "简短回答保留 be 动词",
+          "body": "省略 going to Tom’s party。肯定简答末尾的 I am 通常不缩写成 I’m。"
+        },
+        {
+          "focus": "too",
+          "label": "too：也",
+          "body": "句末表示“也”；这里不是“太、过于”。"
+        }
+      ]
+    },
+    "starting01s28": {
+      "translation": "是的，我去。Tom 是我的朋友。",
+      "readingSteps": [
+        {
+          "en": "Yes, I am.",
+          "zh": "是的，我去。"
+        },
+        {
+          "en": "Tom's my friend.",
+          "zh": "Tom 是我的朋友。"
+        }
+      ],
+      "grammar": [
+        {
+          "focus": "Tom's my friend",
+          "label": "Tom's = Tom is",
+          "body": "后面是 my friend，所以 's 是 is 的缩写。对照 Tom's party 中的所有格，不能见到 's 就一律译成“的”。"
+        }
+      ]
+    },
+    "starting01s29": {
+      "translation": "Tom 也是我的朋友！",
+      "readingSteps": [
+        {
+          "en": "Tom's my friend,",
+          "zh": "Tom 是我的朋友，"
+        },
+        {
+          "en": "too!",
+          "zh": "也是！"
+        }
+      ],
+      "grammar": [
+        {
+          "focus": "Tom's",
+          "label": "Tom's = Tom is",
+          "body": "这里 's 是 be 动词 is；too 说明两个人与 Tom 都有朋友关系。"
+        }
+      ]
+    },
+    "starting01s30": {
+      "translation": "我叫 Sammy。",
+      "readingSteps": [
+        {
+          "en": "I'm Sammy.",
+          "zh": "我叫 Sammy。"
+        }
+      ],
+      "grammar": [
+        {
+          "focus": "I'm Sammy",
+          "label": "I am + 姓名：介绍自己",
+          "body": "这是男士报名字。I am 在口语中缩成 I’m，常用来介绍身份或姓名。"
+        }
+      ]
+    },
+    "starting01s31": {
+      "translation": "你好，Sammy。我叫 Julia。",
+      "readingSteps": [
+        {
+          "en": "Hi, Sammy.",
+          "zh": "你好，Sammy。"
+        },
+        {
+          "en": "My name's Julia.",
+          "zh": "我叫 Julia。"
+        }
+      ],
+      "grammar": [
+        {
+          "focus": "My name's",
+          "label": "My name's = My name is",
+          "body": "name 后面的 's 是 is；name 是主语中心词，my 是“我的”。这里女士报自己的名字。"
+        }
+      ]
+    },
+    "starting01s32": {
+      "translation": "你好，Julia。很高兴认识你。",
+      "readingSteps": [
+        {
+          "en": "Hi, Julia.",
+          "zh": "你好，Julia。"
+        },
+        {
+          "en": "Pleased to meet you.",
+          "zh": "很高兴认识你。"
+        }
+      ],
+      "grammar": [
+        {
+          "focus": "Pleased to meet you",
+          "label": "首次见面时的礼貌表达",
+          "body": "省略 I am；pleased 表示高兴，to meet you 说明为何高兴。相当于 Nice to meet you。"
+        }
+      ]
+    }
+  },
+  "queued": true,
+  "answers": {},
+  "notes": []
+}

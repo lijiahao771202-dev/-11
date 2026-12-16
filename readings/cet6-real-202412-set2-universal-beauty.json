@@ -1,0 +1,901 @@
+{
+  "id": "cet6-real-202412-set2-universal-beauty",
+  "title": "2024年12月六级真题 · 审美中有普遍原则吗",
+  "level": "六级 · 仔细阅读",
+  "subtitle": "第2套 · Section C · Passage Two · 第51–55题",
+  "exam": {
+    "type": "CET-6",
+    "year": 2024,
+    "month": 12,
+    "set": 2,
+    "passage": 2
+  },
+  "source": {
+    "kind": "past-paper",
+    "path": "六级真题/2024年12月英语六级真题及答案解析（三套全）/2024年12月第2套英语六级真题.pdf",
+    "answerPath": "六级真题/2024年12月英语六级真题及答案解析（三套全）/2024年12月第2套英语六级真题解析.pdf",
+    "page": "原卷 PDF 第 7–8 页",
+    "materialLabel": "2024年12月六级第2套 · 本地真题原卷",
+    "setNumberNote": "原卷 PDF 第 7–8 页。答案依据同套配套解析。"
+  },
+  "paragraphs": [
+    {
+      "label": "P1",
+      "sentences": [
+        {
+          "sid": "p1s1",
+          "html": "Statements, like “beauty is in the eye of the beholder (观看者)” are rarely questioned."
+        },
+        {
+          "sid": "p1s2",
+          "html": "They've become so embedded in our consciousness that people think it's absurd to think otherwise."
+        },
+        {
+          "sid": "p1s3",
+          "html": "It might be useful, however, to at least push back on this assumption because people evaluate environment, situations, and people aesthetically."
+        },
+        {
+          "sid": "p1s4",
+          "html": "We may find that we still believe it is correct, but we may also find that there is a lot more to the situation than you suppose."
+        }
+      ]
+    },
+    {
+      "label": "P2",
+      "sentences": [
+        {
+          "sid": "p2s1",
+          "html": "A recent study exploring aesthetic taste was published in Cognition."
+        },
+        {
+          "sid": "p2s2",
+          "html": "The results from this study show that people agree very much in their aesthetic evaluation of natural objects, but they disagree more about artifacts, or human-made objects."
+        }
+      ]
+    },
+    {
+      "label": "P3",
+      "sentences": [
+        {
+          "sid": "p3s1",
+          "html": "The study found that shared taste was most common for faces and natural landscapes, but least common among works of architecture and art."
+        },
+        {
+          "sid": "p3s2",
+          "html": "The hypothesis is the commonly pleasing features, like proportion or symmetry, are at work."
+        }
+      ]
+    },
+    {
+      "label": "P4",
+      "sentences": [
+        {
+          "sid": "p4s1",
+          "html": "Preferences for natural scenes might be learned through life experiences."
+        },
+        {
+          "sid": "p4s2",
+          "html": "Factors like habitability, safety, and openness might be preferred as people develop."
+        },
+        {
+          "sid": "p4s3",
+          "html": "Some of the details of landscapes change, but the basics are more common, e.g., water, open spaces, and signs of care."
+        }
+      ]
+    },
+    {
+      "label": "P5",
+      "sentences": [
+        {
+          "sid": "p5s1",
+          "html": "Art and architecture, unlike natural spaces, do not have the same level of exposure."
+        },
+        {
+          "sid": "p5s2",
+          "html": "So, people do not have the same level of shared taste."
+        }
+      ]
+    },
+    {
+      "label": "P6",
+      "sentences": [
+        {
+          "sid": "p6s1",
+          "html": "It's possible that the lower amount of agreement in the shared taste of artifacts has to do more with elements of style, rather than “behavioral consequences”."
+        }
+      ]
+    },
+    {
+      "label": "P7",
+      "sentences": [
+        {
+          "sid": "p7s1",
+          "html": "All of the consequences seem reasonable (or at least possible), but I think there might be an interesting philosophical conclusion that they did not draw."
+        },
+        {
+          "sid": "p7s2",
+          "html": "It seems that there is an objective ground to our aesthetic preferences or evaluations."
+        },
+        {
+          "sid": "p7s3",
+          "html": "I am not saying this would mean beauty is completely objective, just that there could possibly be general objective principles at work, i.e., beauty is not simply in the eye of the beholder."
+        }
+      ]
+    },
+    {
+      "label": "P8",
+      "sentences": [
+        {
+          "sid": "p8s1",
+          "html": "Nature exhibits some of the universal aesthetic features, such as radiance, in a common way throughout the world."
+        },
+        {
+          "sid": "p8s2",
+          "html": "It's not exactly the same everywhere, but it is common."
+        },
+        {
+          "sid": "p8s3",
+          "html": "For example, a sunset is similar enough in different places to warrant almost universal appeal."
+        }
+      ]
+    },
+    {
+      "label": "P9",
+      "sentences": [
+        {
+          "sid": "p9s1",
+          "html": "Possible universal principles of beauty—such as proportion, fittingness, radiance, and others—are general categories, which allow for a wide array of embodiments."
+        },
+        {
+          "sid": "p9s2",
+          "html": "When people get involved in making artifacts in architecture or art, they apply these very general concepts in unique ways."
+        },
+        {
+          "sid": "p9s3",
+          "html": "But the way they applied the principle may not have universal appeal."
+        }
+      ]
+    },
+    {
+      "label": "P10",
+      "sentences": [
+        {
+          "sid": "p10s1",
+          "html": "This is why it's important to experience diverse cultures and their artifacts because it opens us up to different ways of approaching or constructing beauty."
+        },
+        {
+          "sid": "p10s2",
+          "html": "And it is always good to question our assumptions."
+        }
+      ]
+    }
+  ],
+  "questions": [
+    {
+      "number": 51,
+      "prompt": "What does the passage say about the statement “beauty is in the eye of the beholder”?",
+      "options": [
+        "A) It has hardly ever been disputed.",
+        "B) It can be interpreted aesthetically.",
+        "C) Many people have found it absurd.",
+        "D) People have long been misled by it."
+      ],
+      "promptZh": "文中怎样描述「美在欣赏者眼中」这句话？",
+      "optionsZh": [
+        "几乎从未受过质疑。",
+        "可以从审美角度解读。",
+        "许多人觉得它很荒谬。",
+        "长期以来，人们被它误导了。"
+      ],
+      "answerIndex": 0,
+      "evidenceSid": "p1s1",
+      "cat": "审美中有普遍原则吗 · 同义改写",
+      "pill": "同义改写",
+      "hints": [
+        {
+          "title": "回到原文",
+          "body": "看首段前两句，分清大家觉得荒谬的是哪一种想法。"
+        }
+      ],
+      "explain": "原文的 rarely questioned 直接对应 hardly ever been disputed。荒谬是人们对不同观点的评价。"
+    },
+    {
+      "number": 52,
+      "prompt": "What does a recent study exploring aesthetic taste show?",
+      "options": [
+        "A) Aesthetic tastes tend to differ from person to person.",
+        "B) Natural beauty is rarely surpassed by artificial beauty.",
+        "C) There is less consensus on objects shaped by human craft.",
+        "D) There is general agreement on what is pleasing to the eye."
+      ],
+      "promptZh": "最近探讨审美偏好的研究得出了什么结论？",
+      "optionsZh": [
+        "人们的审美品味因人而异。",
+        "人造美很少胜过自然美。",
+        "人们对手工创造的物体共识较少。",
+        "人们对什么赏心悦目普遍意见一致。"
+      ],
+      "answerIndex": 2,
+      "evidenceSid": "p2s2",
+      "cat": "审美中有普遍原则吗 · 研究结论",
+      "pill": "研究结论",
+      "hints": [
+        {
+          "title": "回到原文",
+          "body": "研究比较了天然对象和人工物体，关注 but 后的比较方向。"
+        }
+      ],
+      "explain": "人们对自然物评价相对一致，对人工物体更容易分歧。研究比较的是共识程度。"
+    },
+    {
+      "number": 53,
+      "prompt": "Why do people differ in their aesthetic appraisal of artifacts?",
+      "options": [
+        "A) They come out in a great variety of designs.",
+        "B) They lead to varying behavioral consequences.",
+        "C) They take up much less natural space than landscapes.",
+        "D) They come into people's view less often than natural spaces."
+      ],
+      "promptZh": "为何人们对人工制品有不同的审美评价？",
+      "optionsZh": [
+        "设计样式变化多。",
+        "它们导致不同的行为后果。",
+        "比起自然景观，它们占用的自然空间小得多。",
+        "人们没那么常看到它们。"
+      ],
+      "answerIndex": 3,
+      "evidenceSid": "p5s1",
+      "cat": "审美中有普遍原则吗 · 原因定位",
+      "pill": "原因定位",
+      "hints": [
+        {
+          "title": "回到原文",
+          "body": "定位 exposure，先辨别它是实际占据空间还是接触机会。"
+        }
+      ],
+      "explain": "文章用艺术、建筑的接触频率相对不高解释共同审美较弱。"
+    },
+    {
+      "number": 54,
+      "prompt": "What does the example of sunset tell about nature?",
+      "options": [
+        "A) It creates a powerful appeal through its brilliant radiance.",
+        "B) It displays aesthetic traits in a similar way the world over.",
+        "C) It embodies beauty with a wide array of aesthetic features.",
+        "D) It establishes the principles of beauty in a number of ways."
+      ],
+      "promptZh": "日落的例子说明了大自然的什么特点？",
+      "optionsZh": [
+        "它通过灿烂光辉产生强烈吸引力。",
+        "它在世界各地以相似方式展现美学特征。",
+        "它通过多种审美特征体现美。",
+        "它以多种方式确立美的原则。"
+      ],
+      "answerIndex": 1,
+      "evidenceSid": "p8s3",
+      "cat": "审美中有普遍原则吗 · 例证",
+      "pill": "例证",
+      "hints": [
+        {
+          "title": "回到原文",
+          "body": "读日落例子及前面的 in a common way。"
+        }
+      ],
+      "explain": "日落在不同地点足够相似，因此能吸引世界各地的人。例子强调相似性。"
+    },
+    {
+      "number": 55,
+      "prompt": "Why do artifacts not always hold universal appeal?",
+      "options": [
+        "A) The appreciation of their beauty is not subject to objective standards.",
+        "B) The universal principle of beauty prevents a wide array of embodiments.",
+        "C) The way their creators apply the principle of beauty may not be pleasing to everybody.",
+        "D) Their creators interpret the universal principle of beauty each in their preferred way."
+      ],
+      "promptZh": "为什么人工制品不一定有普遍吸引力？",
+      "optionsZh": [
+        "欣赏它们的美不受客观标准约束。",
+        "普遍的美学原则阻碍多样的呈现。",
+        "创作者应用美学原则的方式未必人人喜欢。",
+        "每个创作者都偏向用自己的方式解读普遍原则。"
+      ],
+      "answerIndex": 2,
+      "evidenceSid": "p9s3",
+      "cat": "审美中有普遍原则吗 · 因果理解",
+      "pill": "因果理解",
+      "hints": [
+        {
+          "title": "回到原文",
+          "body": "看倒数第二段最后一句，区分人们怎样应用原则与怎样解读。"
+        }
+      ],
+      "explain": "普遍原则允许很多体现方式，创作者选的具体运用方式不一定合每个人的口味。"
+    }
+  ],
+  "sentenceAnalysis": {
+    "p1s1": {
+      "translation": "「美在欣赏者眼中」这样的话很少受到质疑。",
+      "readingSteps": [
+        {
+          "en": "beauty is in the eye of the beholder",
+          "zh": "美取决于观看者的眼光"
+        },
+        {
+          "en": "are rarely questioned",
+          "zh": "很少遭到质疑"
+        }
+      ],
+      "grammar": [
+        {
+          "label": "用法",
+          "focus": "beauty is in the eye of the beholder",
+          "body": "英语习语，beholder 指观看者，通常用于说美感有主观性。"
+        },
+        {
+          "label": "用法",
+          "focus": "are rarely questioned",
+          "body": "rarely 是频率副词，question 在这里作动词。"
+        }
+      ]
+    },
+    "p1s2": {
+      "translation": "这些说法已经如此深入人心，以至于人们觉得持其他看法很荒谬。",
+      "readingSteps": [
+        {
+          "en": "so embedded in our consciousness that",
+          "zh": "如此根植于我们的观念，以至于……"
+        },
+        {
+          "en": "it's absurd to think otherwise",
+          "zh": "换种想法很荒谬"
+        }
+      ],
+      "grammar": [
+        {
+          "label": "用法",
+          "focus": "so embedded in our consciousness that",
+          "body": "so...that 连接程度和结果，embedded 表深深扎根。"
+        },
+        {
+          "label": "用法",
+          "focus": "it's absurd to think otherwise",
+          "body": "it 是形式主语，otherwise 指不同于之前的说法。"
+        }
+      ]
+    },
+    "p1s3": {
+      "translation": "不过，至少质疑一下这个前提可能有用，因为人们会用审美眼光评价环境、场景和他人。",
+      "readingSteps": [
+        {
+          "en": "to at least push back on this assumption",
+          "zh": "至少对这个假设提出异议"
+        },
+        {
+          "en": "evaluate environment, situations, and people aesthetically",
+          "zh": "从审美角度评价环境、场景和人"
+        }
+      ],
+      "grammar": [
+        {
+          "label": "用法",
+          "focus": "to at least push back on this assumption",
+          "body": "push back on 在观点语境表示抵制或挑战。"
+        },
+        {
+          "label": "用法",
+          "focus": "evaluate environment, situations, and people aesthetically",
+          "body": "aesthetically 修饰 evaluate，说明评价的角度。"
+        }
+      ]
+    },
+    "p1s4": {
+      "translation": "我们可能仍认为它是对的，也可能发现事情远比你想的复杂。",
+      "readingSteps": [
+        {
+          "en": "we still believe it is correct",
+          "zh": "我们仍认为这个说法是对的"
+        },
+        {
+          "en": "there is a lot more to the situation than you suppose",
+          "zh": "事情比你以为的复杂得多"
+        }
+      ],
+      "grammar": [
+        {
+          "label": "用法",
+          "focus": "we still believe it is correct",
+          "body": "it 指前面的假设。"
+        },
+        {
+          "label": "用法",
+          "focus": "there is a lot more to the situation than you suppose",
+          "body": "there is more to something 表某事还有更深的一层，than 给出比较。"
+        }
+      ]
+    },
+    "p2s1": {
+      "translation": "《认知》期刊发表了近期一项关于审美品味的研究。",
+      "readingSteps": [
+        {
+          "en": "A recent study exploring aesthetic taste",
+          "zh": "最近一项探讨审美偏好的研究"
+        }
+      ],
+      "grammar": [
+        {
+          "label": "用法",
+          "focus": "A recent study exploring aesthetic taste",
+          "body": "exploring 修饰 study，交代研究主题。"
+        }
+      ]
+    },
+    "p2s2": {
+      "translation": "研究结果显示，人们评价天然物体时看法颇为一致，对人工制品的评价却更容易分歧。",
+      "readingSteps": [
+        {
+          "en": "agree very much in their aesthetic evaluation",
+          "zh": "在审美评价上很一致"
+        },
+        {
+          "en": "artifacts, or human-made objects",
+          "zh": "人工制品，即人所制造的物体"
+        }
+      ],
+      "grammar": [
+        {
+          "label": "用法",
+          "focus": "agree very much in their aesthetic evaluation",
+          "body": "in 引出一致的方面。"
+        },
+        {
+          "label": "用法",
+          "focus": "artifacts, or human-made objects",
+          "body": "or 在这里表示换一种说法解释 artifacts。"
+        }
+      ]
+    },
+    "p3s1": {
+      "translation": "研究发现，人们在脸孔和自然景观上的偏好最一致，在建筑和艺术品方面最不一致。",
+      "readingSteps": [
+        {
+          "en": "shared taste was most common for",
+          "zh": "共同品味在……中最常见"
+        },
+        {
+          "en": "but least common among",
+          "zh": "但在……中最少见"
+        }
+      ],
+      "grammar": [
+        {
+          "label": "用法",
+          "focus": "shared taste was most common for",
+          "body": "shared 是共同认可的，for 标明对象。"
+        },
+        {
+          "label": "用法",
+          "focus": "but least common among",
+          "body": "but 后省略 shared taste was。"
+        }
+      ]
+    },
+    "p3s2": {
+      "translation": "研究者推测，比例、对称等普遍悦目的特征在起作用。",
+      "readingSteps": [
+        {
+          "en": "commonly pleasing features",
+          "zh": "普遍让人感觉赏心悦目的特征"
+        },
+        {
+          "en": "are at work",
+          "zh": "在起作用"
+        }
+      ],
+      "grammar": [
+        {
+          "label": "用法",
+          "focus": "commonly pleasing features",
+          "body": "commonly 修饰 pleasing，表示很多人喜欢。"
+        },
+        {
+          "label": "用法",
+          "focus": "are at work",
+          "body": "at work 形容某种因素在发挥影响。"
+        }
+      ]
+    },
+    "p4s1": {
+      "translation": "对自然景观的偏好，可能是从生活经验中习得的。",
+      "readingSteps": [
+        {
+          "en": "might be learned through life experiences",
+          "zh": "可能通过生活经验学来"
+        }
+      ],
+      "grammar": [
+        {
+          "label": "用法",
+          "focus": "might be learned through life experiences",
+          "body": "might 表推测，be learned 用被动。"
+        }
+      ]
+    },
+    "p4s2": {
+      "translation": "人在成长中可能逐渐偏好适居性、安全和开阔度等条件。",
+      "readingSteps": [
+        {
+          "en": "habitability, safety, and openness",
+          "zh": "适居性、安全和开阔度"
+        },
+        {
+          "en": "as people develop",
+          "zh": "随着人成长"
+        }
+      ],
+      "grammar": [
+        {
+          "label": "用法",
+          "focus": "habitability, safety, and openness",
+          "body": "habitability 指一处环境适合居住的程度。"
+        },
+        {
+          "label": "用法",
+          "focus": "as people develop",
+          "body": "as 表两个变化同步推进。"
+        }
+      ]
+    },
+    "p4s3": {
+      "translation": "景观细节各有不同，但常见的基础元素大致相似，例如水、开阔空间和受到照料的痕迹。",
+      "readingSteps": [
+        {
+          "en": "the basics are more common",
+          "zh": "基础特征更常见"
+        },
+        {
+          "en": "signs of care",
+          "zh": "受到维护、打理的痕迹"
+        }
+      ],
+      "grammar": [
+        {
+          "label": "用法",
+          "focus": "the basics are more common",
+          "body": "the basics 指多种景观共有的基本元素。"
+        },
+        {
+          "label": "用法",
+          "focus": "signs of care",
+          "body": "care 在此指管理和维护环境。"
+        }
+      ]
+    },
+    "p5s1": {
+      "translation": "艺术和建筑不像自然空间那样常被人们接触到。",
+      "readingSteps": [
+        {
+          "en": "do not have the same level of exposure",
+          "zh": "接触程度达不到同样水平"
+        }
+      ],
+      "grammar": [
+        {
+          "label": "用法",
+          "focus": "do not have the same level of exposure",
+          "body": "exposure 指人们多常见到这些对象。"
+        }
+      ]
+    },
+    "p5s2": {
+      "translation": "所以人们也没有那么多共有的审美偏好。",
+      "readingSteps": [
+        {
+          "en": "the same level of shared taste",
+          "zh": "同样程度的共同品味"
+        }
+      ],
+      "grammar": [
+        {
+          "label": "用法",
+          "focus": "the same level of shared taste",
+          "body": "same 的比较对象是对自然环境的偏好。"
+        }
+      ]
+    },
+    "p6s1": {
+      "translation": "人们对人工制品的偏好较少一致，这可能更多与风格元素有关，而非所谓的「行为后果」。",
+      "readingSteps": [
+        {
+          "en": "the lower amount of agreement",
+          "zh": "较低的共识"
+        },
+        {
+          "en": "has to do more with elements of style",
+          "zh": "更与风格元素有关"
+        },
+        {
+          "en": "rather than “behavioral consequences”",
+          "zh": "而非「行为后果」"
+        }
+      ],
+      "grammar": [
+        {
+          "label": "用法",
+          "focus": "the lower amount of agreement",
+          "body": "of agreement 说明程度所针对的内容。"
+        },
+        {
+          "label": "用法",
+          "focus": "has to do more with elements of style",
+          "body": "have to do with 意为与……有关，more 表相对重要性。"
+        },
+        {
+          "label": "用法",
+          "focus": "rather than “behavioral consequences”",
+          "body": "rather than 连接两个可能的影响因素。"
+        }
+      ]
+    },
+    "p7s1": {
+      "translation": "这些可能的后果似乎都合理，至少说得通。我觉得还有一个有意思的哲学结论，研究者并未得出。",
+      "readingSteps": [
+        {
+          "en": "there might be an interesting philosophical conclusion",
+          "zh": "可能存在一个有意思的哲学结论"
+        },
+        {
+          "en": "that they did not draw",
+          "zh": "他们没有得出的"
+        }
+      ],
+      "grammar": [
+        {
+          "label": "用法",
+          "focus": "there might be an interesting philosophical conclusion",
+          "body": "there be 表存在，might 弱化判断。"
+        },
+        {
+          "label": "用法",
+          "focus": "that they did not draw",
+          "body": "that 修饰 conclusion，draw a conclusion 指得出结论。"
+        }
+      ]
+    },
+    "p7s2": {
+      "translation": "我们的审美偏好或评价，似乎有某种客观依据。",
+      "readingSteps": [
+        {
+          "en": "there is an objective ground to",
+          "zh": "……背后有客观依据"
+        }
+      ],
+      "grammar": [
+        {
+          "label": "用法",
+          "focus": "there is an objective ground to",
+          "body": "ground 在这里指基础或依据。"
+        }
+      ]
+    },
+    "p7s3": {
+      "translation": "我的意思是，可能有一些普遍的客观原则在发挥作用，美并非全凭个人眼光。这并不等于说美完全是客观的。",
+      "readingSteps": [
+        {
+          "en": "I am not saying this would mean",
+          "zh": "我并不是说这意味着"
+        },
+        {
+          "en": "just that there could possibly be",
+          "zh": "只是说有可能存在"
+        },
+        {
+          "en": "beauty is not simply in the eye of the beholder",
+          "zh": "美并非只取决于观看者"
+        }
+      ],
+      "grammar": [
+        {
+          "label": "用法",
+          "focus": "I am not saying this would mean",
+          "body": "this 指有客观依据这一命题。"
+        },
+        {
+          "label": "用法",
+          "focus": "just that there could possibly be",
+          "body": "just that 接续 saying 的第二个内容，限定作者主张。"
+        },
+        {
+          "label": "用法",
+          "focus": "beauty is not simply in the eye of the beholder",
+          "body": "simply 的「仅仅」限定否定范围。"
+        }
+      ]
+    },
+    "p8s1": {
+      "translation": "在世界各地，自然以相似方式展现一些普遍的审美特征，例如光辉。",
+      "readingSteps": [
+        {
+          "en": "some of the universal aesthetic features",
+          "zh": "一些具有普遍性的审美特征"
+        },
+        {
+          "en": "in a common way throughout the world",
+          "zh": "在全世界以相似方式"
+        }
+      ],
+      "grammar": [
+        {
+          "label": "用法",
+          "focus": "some of the universal aesthetic features",
+          "body": "some of 表从更大的范围中取一部分。"
+        },
+        {
+          "label": "用法",
+          "focus": "in a common way throughout the world",
+          "body": "common 在这里指共有、相似。"
+        }
+      ]
+    },
+    "p8s2": {
+      "translation": "不同地方并非完全一模一样，但相似特征很普遍。",
+      "readingSteps": [
+        {
+          "en": "not exactly the same everywhere",
+          "zh": "并非处处完全一样"
+        }
+      ],
+      "grammar": [
+        {
+          "label": "用法",
+          "focus": "not exactly the same everywhere",
+          "body": "exactly 强调完全相同，和下文 common 的相近相对。"
+        }
+      ]
+    },
+    "p8s3": {
+      "translation": "例如，各地日落具有足够多的相似性，因此几乎能够吸引所有人。",
+      "readingSteps": [
+        {
+          "en": "similar enough in different places to warrant",
+          "zh": "不同地方足够相似，因而足以带来"
+        },
+        {
+          "en": "almost universal appeal",
+          "zh": "近乎普遍的吸引力"
+        }
+      ],
+      "grammar": [
+        {
+          "label": "用法",
+          "focus": "similar enough in different places to warrant",
+          "body": "enough...to 表程度足以产生结果，warrant 指使……成立。"
+        },
+        {
+          "label": "用法",
+          "focus": "almost universal appeal",
+          "body": "almost 给判断留出例外空间。"
+        }
+      ]
+    },
+    "p9s1": {
+      "translation": "比例、相称、光辉等潜在的普遍美学原则属于一般类别，容许丰富多样的表现形式。",
+      "readingSteps": [
+        {
+          "en": "such as proportion, fittingness, radiance",
+          "zh": "例如比例、相称感和光辉"
+        },
+        {
+          "en": "allow for a wide array of embodiments",
+          "zh": "容许许多种不同的体现方式"
+        }
+      ],
+      "grammar": [
+        {
+          "label": "用法",
+          "focus": "such as proportion, fittingness, radiance",
+          "body": "fittingness 指元素放在一起是否恰当。"
+        },
+        {
+          "label": "用法",
+          "focus": "allow for a wide array of embodiments",
+          "body": "allow for 指为某种可能留出余地，embodiment 是理念的具体体现。"
+        }
+      ]
+    },
+    "p9s2": {
+      "translation": "当人们投身于建筑或艺术创作，会以独特的方式应用这些宽泛的概念。",
+      "readingSteps": [
+        {
+          "en": "get involved in making artifacts",
+          "zh": "参与创作人工制品"
+        },
+        {
+          "en": "apply these very general concepts in unique ways",
+          "zh": "以独特方式应用这些宽泛概念"
+        }
+      ],
+      "grammar": [
+        {
+          "label": "用法",
+          "focus": "get involved in making artifacts",
+          "body": "in 是介词，后接 making。"
+        },
+        {
+          "label": "用法",
+          "focus": "apply these very general concepts in unique ways",
+          "body": "apply 是把抽象原则用于作品。"
+        }
+      ]
+    },
+    "p9s3": {
+      "translation": "但他们运用原则的方式未必会吸引每个人。",
+      "readingSteps": [
+        {
+          "en": "the way they applied the principle",
+          "zh": "他们应用原则的方式"
+        },
+        {
+          "en": "may not have universal appeal",
+          "zh": "可能缺乏普遍吸引力"
+        }
+      ],
+      "grammar": [
+        {
+          "label": "用法",
+          "focus": "the way they applied the principle",
+          "body": "they applied the principle 修饰 the way。"
+        },
+        {
+          "label": "用法",
+          "focus": "may not have universal appeal",
+          "body": "may not 表可能不具备，未作绝对判断。"
+        }
+      ]
+    },
+    "p10s1": {
+      "translation": "所以接触不同文化及其作品很重要，因为它会让我们接纳不同的理解美、创造美的方式。",
+      "readingSteps": [
+        {
+          "en": "experience diverse cultures and their artifacts",
+          "zh": "体验不同文化及其作品"
+        },
+        {
+          "en": "opens us up to different ways",
+          "zh": "让我们打开思路去接触不同方式"
+        }
+      ],
+      "grammar": [
+        {
+          "label": "用法",
+          "focus": "experience diverse cultures and their artifacts",
+          "body": "artifacts 指这些文化中人制作的事物。"
+        },
+        {
+          "label": "用法",
+          "focus": "opens us up to different ways",
+          "body": "open sb up to sth 表让某人更愿接触或考虑某事。"
+        }
+      ]
+    },
+    "p10s2": {
+      "translation": "质疑我们原先的假设总是件好事。",
+      "readingSteps": [
+        {
+          "en": "it is always good to question our assumptions",
+          "zh": "质疑自己的假设总有好处"
+        }
+      ],
+      "grammar": [
+        {
+          "label": "用法",
+          "focus": "it is always good to question our assumptions",
+          "body": "it 是形式主语，to question 指真正有益的行为。"
+        }
+      ]
+    }
+  },
+  "queued": true,
+  "answers": {},
+  "notes": [],
+  "addedAt": "2026-12-07T23:53:18.286715+08:00"
+}

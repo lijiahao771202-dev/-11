@@ -1,0 +1,688 @@
+{
+  "id": "cet4-real-202206-set2-distance-learning",
+  "title": "2022年6月四级真题 · 远程教育能否代替课堂",
+  "level": "四级 · 仔细阅读",
+  "subtitle": "第2套 · Section C · Passage Two · 第51–55题",
+  "exam": {
+    "type": "CET-4",
+    "year": 2022,
+    "month": 6,
+    "set": 2,
+    "passage": 2
+  },
+  "source": {
+    "kind": "past-paper",
+    "path": "四级真题/2022年6月CET4/2022年6月大学英语四级考试真题 卷2 .pdf",
+    "answerPath": "四级真题/2022年6月CET4/2022年6月大学英语四级考试答案及解析 卷2 .pdf",
+    "page": "原卷 PDF 第 6–7 页",
+    "materialLabel": "2022年6月四级第2套 · 本地真题原卷",
+    "setNumberNote": "原卷 PDF 第 6–7 页。答案依据同套配套解析。"
+  },
+  "paragraphs": [
+    {
+      "label": "P1",
+      "sentences": [
+        {
+          "sid": "p1s1",
+          "html": "In the coming era of budget cuts to education, distance learning could become the norm."
+        }
+      ]
+    },
+    {
+      "label": "P2",
+      "sentences": [
+        {
+          "sid": "p2s1",
+          "html": "The temptation for those in charge of education budgets to trade teachers for technology could be so strong that they ignore the disadvantages of distance learning."
+        },
+        {
+          "sid": "p2s2",
+          "html": "School facilities are expensive to build and maintain, and teachers are expensive to employ."
+        },
+        {
+          "sid": "p2s3",
+          "html": "Online classes do not require buildings and each class can host hundreds of people simultaneously, resulting in greater savings, thus increasing the temptation of distance education for those concerned more about budgets than learning."
+        },
+        {
+          "sid": "p2s4",
+          "html": "But moving away from a traditional classroom in which a living, breathing human being teaches and interacts with students daily would be a disaster."
+        },
+        {
+          "sid": "p2s5",
+          "html": "Physically attending school has hidden benefits: getting up every morning, interacting with peers, and building relationships with teachers are essential skills to cultivate in young people."
+        },
+        {
+          "sid": "p2s6",
+          "html": "Moreover, schools should be more than simple institutions of traditional learning."
+        },
+        {
+          "sid": "p2s7",
+          "html": "They are now places that provide meals."
+        },
+        {
+          "sid": "p2s8",
+          "html": "They are places where students receive counseling and other support."
+        }
+      ]
+    },
+    {
+      "label": "P3",
+      "sentences": [
+        {
+          "sid": "p3s1",
+          "html": "Those policy-makers are often fascinated by the latest technology in education and its potential to “transform” education overnight."
+        },
+        {
+          "sid": "p3s2",
+          "html": "But online education does not allow a teacher to keep a struggling student after class and offer help."
+        },
+        {
+          "sid": "p3s3",
+          "html": "Educational videos may deliver academic content, but they are unable to make eye contact or assess a student's level of engagement."
+        },
+        {
+          "sid": "p3s4",
+          "html": "Distance education will never match the personal teaching in a traditional classroom."
+        },
+        {
+          "sid": "p3s5",
+          "html": "In their first 18 years of life, American children spend only 9% of their time in school."
+        },
+        {
+          "sid": "p3s6",
+          "html": "Yet teachers are expected to prepare them to be responsible citizens, cultivate their social skills, encourage successful time management, and enhance their capacity to flourish in an increasingly harsh labor market."
+        },
+        {
+          "sid": "p3s7",
+          "html": "Given these expectations, schools should not become permanently “remote”."
+        }
+      ]
+    },
+    {
+      "label": "P4",
+      "sentences": [
+        {
+          "sid": "p4s1",
+          "html": "The power of the classroom is rooted in the humanity of the people gathered in the same place, at the same time."
+        },
+        {
+          "sid": "p4s2",
+          "html": "Personal teaching is about teachers showing students a higher path, and about young people going through the process together."
+        },
+        {
+          "sid": "p4s3",
+          "html": "Technology, no matter how advanced, should simply be a tool of a good teacher."
+        }
+      ]
+    }
+  ],
+  "questions": [
+    {
+      "number": 51,
+      "prompt": "What mainly accounts for the possibility that distance learning could become the norm?",
+      "options": [
+        "A) Advances in education technology.",
+        "B) Shrinking financial resources.",
+        "C) Shortage of school facilities.",
+        "D) Lack of qualified teachers."
+      ],
+      "promptZh": "远程教育可能成为常态，主要是什么原因？",
+      "optionsZh": [
+        "教育技术进步。",
+        "经费减少。",
+        "校舍短缺。",
+        "缺少合格老师。"
+      ],
+      "answerIndex": 1,
+      "evidenceSid": "p1s1",
+      "cat": "远程教育能否代替课堂 · 原因定位",
+      "pill": "原因定位",
+      "hints": [
+        {
+          "title": "回到原文",
+          "body": "第一段先交代什么背景？第二段的节省开支又说明什么？"
+        }
+      ],
+      "explain": "预算削减是文章开头给出的直接背景。节省设施和师资开支使远程教学更具吸引力。"
+    },
+    {
+      "number": 52,
+      "prompt": "What does the author say is one possible benefit of students attending school physically?",
+      "options": [
+        "A) Developing the habit of getting up early.",
+        "B) Eating nutritionally well-balanced meals.",
+        "C) Growing into living and breathing human beings.",
+        "D) Cultivating relationships with peers and teachers."
+      ],
+      "promptZh": "作者认为学生到学校上课可能有什么好处？",
+      "optionsZh": [
+        "养成早起习惯。",
+        "吃到营养均衡的饭菜。",
+        "成为活生生的人。",
+        "培养与同伴和老师的关系。"
+      ],
+      "answerIndex": 3,
+      "evidenceSid": "p2s5",
+      "cat": "远程教育能否代替课堂 · 细节理解",
+      "pill": "细节理解",
+      "hints": [
+        {
+          "title": "回到原文",
+          "body": "定位 hidden benefits，比较选项有没有额外增加信息。"
+        }
+      ],
+      "explain": "原文明确列出与同学互动和与老师建立关系。getting up every morning 没有说早起，供餐也没评价营养。"
+    },
+    {
+      "number": 53,
+      "prompt": "What does the author think of the latest technology in education?",
+      "options": [
+        "A) It may have potential disadvantages.",
+        "B) It may render many teachers jobless.",
+        "C) It may add to students' financial burden.",
+        "D) It may revolutionize classroom teaching."
+      ],
+      "promptZh": "作者如何看待最新教育技术？",
+      "optionsZh": [
+        "它可能存在缺点。",
+        "它可能导致很多教师失业。",
+        "它可能增加学生负担。",
+        "它可能彻底革新课堂教学。"
+      ],
+      "answerIndex": 0,
+      "evidenceSid": "p3s3",
+      "cat": "远程教育能否代替课堂 · 观点",
+      "pill": "观点",
+      "hints": [
+        {
+          "title": "回到原文",
+          "body": "分清政策制定者的期待和 But 后作者说的话。"
+        }
+      ],
+      "explain": "教学视频虽然能传递知识，却无法眼神交流或评估投入程度。革新教育是政策制定者看中的潜力。"
+    },
+    {
+      "number": 54,
+      "prompt": "What does the author say teachers are expected to do?",
+      "options": [
+        "A) Enhance students' leadership capacity.",
+        "B) Elevate students to managerial positions.",
+        "C) Enable students to adapt to the changes in life.",
+        "D) Prepare students to be competitive in the future."
+      ],
+      "promptZh": "作者说人们期待教师做到什么？",
+      "optionsZh": [
+        "加强学生的领导能力。",
+        "把学生提升到管理岗位。",
+        "使学生适应生活中的变化。",
+        "让学生未来具有竞争力。"
+      ],
+      "answerIndex": 3,
+      "evidenceSid": "p3s6",
+      "cat": "远程教育能否代替课堂 · 同义改写",
+      "pill": "同义改写",
+      "hints": [
+        {
+          "title": "回到原文",
+          "body": "看列出的教师职责最后落到什么场景。"
+        }
+      ],
+      "explain": "作者提到帮助学生在越来越严苛的就业市场上做得好，对应为未来竞争做好准备。"
+    },
+    {
+      "number": 55,
+      "prompt": "Why couldn't technology replace a good teacher?",
+      "options": [
+        "A) It lacks humanity.",
+        "B) It is still immature.",
+        "C) It cannot track students' growth.",
+        "D) It cannot cater to personal needs."
+      ],
+      "promptZh": "技术为什么不能取代优秀老师？",
+      "optionsZh": [
+        "它缺少人情味。",
+        "它尚不成熟。",
+        "它无法跟踪学生成长。",
+        "它无法满足个人需求。"
+      ],
+      "answerIndex": 0,
+      "evidenceSid": "p4s1",
+      "cat": "远程教育能否代替课堂 · 因果理解",
+      "pill": "因果理解",
+      "hints": [
+        {
+          "title": "回到原文",
+          "body": "结尾段直接说课堂的力量来自哪里。"
+        }
+      ],
+      "explain": "课堂价值根植于聚在一起的人之间的联系。作者最后说技术再先进也只是工具，问题不在成熟程度。"
+    }
+  ],
+  "sentenceAnalysis": {
+    "p1s1": {
+      "translation": "在接下来教育预算缩减的时代，远程学习可能成为常态。",
+      "readingSteps": [
+        {
+          "en": "budget cuts to education",
+          "zh": "教育预算削减"
+        },
+        {
+          "en": "could become the norm",
+          "zh": "可能成为常态"
+        }
+      ],
+      "grammar": [
+        {
+          "label": "用法",
+          "focus": "budget cuts to education",
+          "body": "to education 说明被削减的预算用于什么。"
+        },
+        {
+          "label": "用法",
+          "focus": "could become the norm",
+          "body": "could 表可能性，the norm 是普遍做法。"
+        }
+      ]
+    },
+    "p2s1": {
+      "translation": "教育经费负责人以技术替代教师的诱惑可能非常大，以至于忽视远程学习的缺点。",
+      "readingSteps": [
+        {
+          "en": "those in charge of education budgets",
+          "zh": "管理教育预算的人"
+        },
+        {
+          "en": "to trade teachers for technology",
+          "zh": "用技术换下教师"
+        },
+        {
+          "en": "so strong that they ignore",
+          "zh": "强到令他们忽视"
+        }
+      ],
+      "grammar": [
+        {
+          "label": "用法",
+          "focus": "those in charge of education budgets",
+          "body": "those 代指人，in charge of 修饰这些人的职责。"
+        },
+        {
+          "label": "用法",
+          "focus": "to trade teachers for technology",
+          "body": "trade A for B 是放弃 A 而得到 B。"
+        },
+        {
+          "label": "用法",
+          "focus": "so strong that they ignore",
+          "body": "so＋形容词＋that 描述结果。"
+        }
+      ]
+    },
+    "p2s2": {
+      "translation": "学校设施建设和维护成本高，聘用教师也很花钱。",
+      "readingSteps": [
+        {
+          "en": "expensive to build and maintain",
+          "zh": "建造和维护都昂贵"
+        },
+        {
+          "en": "expensive to employ",
+          "zh": "聘用很昂贵"
+        }
+      ],
+      "grammar": [
+        {
+          "label": "用法",
+          "focus": "expensive to build and maintain",
+          "body": "build 和 maintain 的逻辑宾语是 school facilities。"
+        },
+        {
+          "label": "用法",
+          "focus": "expensive to employ",
+          "body": "employ 的对象是前面的 teachers。"
+        }
+      ]
+    },
+    "p2s3": {
+      "translation": "网课无需校舍，一堂课可同时容纳数百人，这会省下更多开支，令更关心预算的人更倾向远程教育。",
+      "readingSteps": [
+        {
+          "en": "can host hundreds of people simultaneously",
+          "zh": "能同时容纳数百人"
+        },
+        {
+          "en": "resulting in greater savings",
+          "zh": "因此节省更多开支"
+        },
+        {
+          "en": "those concerned more about budgets than learning",
+          "zh": "更关心预算而非学习效果的人"
+        }
+      ],
+      "grammar": [
+        {
+          "label": "用法",
+          "focus": "can host hundreds of people simultaneously",
+          "body": "host 表接待或容纳，simultaneously 指同时。"
+        },
+        {
+          "label": "用法",
+          "focus": "resulting in greater savings",
+          "body": "resulting in 指前面两件事产生的结果。"
+        },
+        {
+          "label": "用法",
+          "focus": "those concerned more about budgets than learning",
+          "body": "concerned 短语说明 those 的偏重，more...than 连接对比对象。"
+        }
+      ]
+    },
+    "p2s4": {
+      "translation": "但离开有活生生的教师每天授课并与学生互动的传统课堂，将是一场灾难。",
+      "readingSteps": [
+        {
+          "en": "moving away from a traditional classroom",
+          "zh": "离开传统课堂"
+        },
+        {
+          "en": "in which a living, breathing human being teaches",
+          "zh": "一个活生生的人在其中教学"
+        }
+      ],
+      "grammar": [
+        {
+          "label": "用法",
+          "focus": "moving away from a traditional classroom",
+          "body": "整个动名词结构作主语，谓语是 would be。"
+        },
+        {
+          "label": "用法",
+          "focus": "in which a living, breathing human being teaches",
+          "body": "in which 回指 classroom。"
+        }
+      ]
+    },
+    "p2s5": {
+      "translation": "到实体学校上课有不易察觉的好处。每天起床、和同龄人互动、和老师建立关系，都是年轻人要养成的本领。",
+      "readingSteps": [
+        {
+          "en": "Physically attending school",
+          "zh": "亲自去学校上课"
+        },
+        {
+          "en": "essential skills to cultivate in young people",
+          "zh": "年轻人需要培养的重要技能"
+        }
+      ],
+      "grammar": [
+        {
+          "label": "用法",
+          "focus": "Physically attending school",
+          "body": "physically 在这里表示实际到现场。"
+        },
+        {
+          "label": "用法",
+          "focus": "essential skills to cultivate in young people",
+          "body": "to cultivate 修饰 skills，in young people 是培养对象所在。"
+        }
+      ]
+    },
+    "p2s6": {
+      "translation": "此外，学校的功能应该超出传统授课场所。",
+      "readingSteps": [
+        {
+          "en": "should be more than simple institutions of traditional learning",
+          "zh": "不应只充当传统授课机构"
+        }
+      ],
+      "grammar": [
+        {
+          "label": "用法",
+          "focus": "should be more than simple institutions of traditional learning",
+          "body": "more than 在此指作用应比后面的范围更大。"
+        }
+      ]
+    },
+    "p2s7": {
+      "translation": "它们现在也供餐。",
+      "readingSteps": [
+        {
+          "en": "places that provide meals",
+          "zh": "提供餐食的地方"
+        }
+      ],
+      "grammar": [
+        {
+          "label": "用法",
+          "focus": "places that provide meals",
+          "body": "that 指 places 并在从句中作主语。"
+        }
+      ]
+    },
+    "p2s8": {
+      "translation": "学校也是学生获得辅导和其他支持的场所。",
+      "readingSteps": [
+        {
+          "en": "where students receive counseling and other support",
+          "zh": "学生能得到辅导及其他支持的地方"
+        }
+      ],
+      "grammar": [
+        {
+          "label": "用法",
+          "focus": "where students receive counseling and other support",
+          "body": "where 引出修饰 places 的地点定语从句。"
+        }
+      ]
+    },
+    "p3s1": {
+      "translation": "那些政策制定者常被最新教育技术及其一夜之间改变教育的潜力吸引。",
+      "readingSteps": [
+        {
+          "en": "are often fascinated by",
+          "zh": "常常被……吸引"
+        },
+        {
+          "en": "its potential to “transform” education overnight",
+          "zh": "它一夜之间变革教育的潜力"
+        }
+      ],
+      "grammar": [
+        {
+          "label": "用法",
+          "focus": "are often fascinated by",
+          "body": "被动语态描述对事物着迷。"
+        },
+        {
+          "label": "用法",
+          "focus": "its potential to “transform” education overnight",
+          "body": "its 回指 technology，to transform 说明潜力。"
+        }
+      ]
+    },
+    "p3s2": {
+      "translation": "但在线教学无法让老师在下课后留下遇到困难的学生并给予帮助。",
+      "readingSteps": [
+        {
+          "en": "allow a teacher to keep a struggling student after class",
+          "zh": "让老师课后留下有困难的学生"
+        }
+      ],
+      "grammar": [
+        {
+          "label": "用法",
+          "focus": "allow a teacher to keep a struggling student after class",
+          "body": "allow sb to do 是容许某人做某事，keep 指留在教室。"
+        }
+      ]
+    },
+    "p3s3": {
+      "translation": "教学视频或许能传授知识，却无法和学生进行眼神交流或评估学生的参与程度。",
+      "readingSteps": [
+        {
+          "en": "may deliver academic content",
+          "zh": "也许能传授学科内容"
+        },
+        {
+          "en": "make eye contact or assess a student's level of engagement",
+          "zh": "眼神交流或评估学生的参与程度"
+        }
+      ],
+      "grammar": [
+        {
+          "label": "用法",
+          "focus": "may deliver academic content",
+          "body": "may 在此让步。"
+        },
+        {
+          "label": "用法",
+          "focus": "make eye contact or assess a student's level of engagement",
+          "body": "make 和 assess 都受 unable to 管辖。"
+        }
+      ]
+    },
+    "p3s4": {
+      "translation": "远程教育永远比不上传统课堂中的面对面教学。",
+      "readingSteps": [
+        {
+          "en": "will never match the personal teaching",
+          "zh": "永远比不上面对面教学"
+        }
+      ],
+      "grammar": [
+        {
+          "label": "用法",
+          "focus": "will never match the personal teaching",
+          "body": "match 作动词指达到同等水平。"
+        }
+      ]
+    },
+    "p3s5": {
+      "translation": "美国儿童在生命头 18 年里只有 9% 的时间待在学校。",
+      "readingSteps": [
+        {
+          "en": "spend only 9% of their time in school",
+          "zh": "仅把 9% 的时间花在学校里"
+        }
+      ],
+      "grammar": [
+        {
+          "label": "用法",
+          "focus": "spend only 9% of their time in school",
+          "body": "spend time in 表示在某地度过时间。"
+        }
+      ]
+    },
+    "p3s6": {
+      "translation": "然而，人们期望教师把他们培养成负责任的公民，培养社交能力，鼓励有效管理时间，并提升他们在日益严苛的就业市场中发展的能力。",
+      "readingSteps": [
+        {
+          "en": "are expected to prepare them to be responsible citizens",
+          "zh": "被期望把他们培养成负责任的公民"
+        },
+        {
+          "en": "enhance their capacity to flourish",
+          "zh": "增强他们取得成功的能力"
+        }
+      ],
+      "grammar": [
+        {
+          "label": "用法",
+          "focus": "are expected to prepare them to be responsible citizens",
+          "body": "teacher 接受他人的期待，them 指儿童。"
+        },
+        {
+          "label": "用法",
+          "focus": "enhance their capacity to flourish",
+          "body": "capacity to do 指做某事的能力，flourish 指发展顺利。"
+        }
+      ]
+    },
+    "p3s7": {
+      "translation": "考虑到这些期待，学校不宜永久变为远程。",
+      "readingSteps": [
+        {
+          "en": "Given these expectations",
+          "zh": "考虑到这些期望"
+        }
+      ],
+      "grammar": [
+        {
+          "label": "用法",
+          "focus": "Given these expectations",
+          "body": "given 作介词，引出判断所依据的前提。"
+        }
+      ]
+    },
+    "p4s1": {
+      "translation": "课堂的力量源于人们同一时间聚在同一地点所产生的人情和联系。",
+      "readingSteps": [
+        {
+          "en": "is rooted in the humanity of the people",
+          "zh": "根植于人们所体现的人情"
+        },
+        {
+          "en": "gathered in the same place",
+          "zh": "聚在同一地点的"
+        }
+      ],
+      "grammar": [
+        {
+          "label": "用法",
+          "focus": "is rooted in the humanity of the people",
+          "body": "be rooted in 表示根源在于。"
+        },
+        {
+          "label": "用法",
+          "focus": "gathered in the same place",
+          "body": "过去分词短语修饰 people。"
+        }
+      ]
+    },
+    "p4s2": {
+      "translation": "面对面教学的意义在于老师为学生指引更好的路，也在于年轻人一起经历这段过程。",
+      "readingSteps": [
+        {
+          "en": "is about teachers showing students a higher path",
+          "zh": "关键在于老师给学生指引更好的方向"
+        },
+        {
+          "en": "going through the process together",
+          "zh": "一起经历这一过程"
+        }
+      ],
+      "grammar": [
+        {
+          "label": "用法",
+          "focus": "is about teachers showing students a higher path",
+          "body": "about 后接动名词结构，teachers 发出 showing 的动作。"
+        },
+        {
+          "label": "用法",
+          "focus": "going through the process together",
+          "body": "go through 在这里是经历。"
+        }
+      ]
+    },
+    "p4s3": {
+      "translation": "无论多先进，技术都应该只是优秀教师手中的工具。",
+      "readingSteps": [
+        {
+          "en": "no matter how advanced",
+          "zh": "无论多么先进"
+        }
+      ],
+      "grammar": [
+        {
+          "label": "用法",
+          "focus": "no matter how advanced",
+          "body": "让步结构省去了 it is。"
+        }
+      ]
+    }
+  },
+  "queued": true,
+  "answers": {},
+  "notes": [],
+  "addedAt": "2026-12-07T23:53:18.285727+08:00"
+}

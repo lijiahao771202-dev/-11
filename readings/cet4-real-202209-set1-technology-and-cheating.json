@@ -1,0 +1,619 @@
+{
+  "id": "cet4-real-202209-set1-technology-and-cheating",
+  "title": "2022年9月四级真题 · 技术与学业作弊",
+  "level": "四级 · 仔细阅读",
+  "subtitle": "第1套 · Section C · Passage One · 第46–50题",
+  "exam": {
+    "type": "CET-4",
+    "year": 2022,
+    "month": 9,
+    "set": 1,
+    "passage": 1
+  },
+  "source": {
+    "kind": "past-paper",
+    "path": "四级真题/2022年9月CET4/2022年9月大学英语四级考试真题 全3套 .pdf",
+    "answerPath": "四级真题/2022年9月CET4/2022年9月大学英语四级考试答案及解析 全3套 .pdf",
+    "page": "原卷 PDF 第 7–8 页",
+    "materialLabel": "2022年9月四级第1套 · 本地真题原卷",
+    "setNumberNote": "原卷 PDF 第 7–8 页。答案依据同套配套解析。"
+  },
+  "paragraphs": [
+    {
+      "label": "P1",
+      "sentences": [
+        {
+          "sid": "p1s1",
+          "html": "Academic dishonesty is nothing new."
+        },
+        {
+          "sid": "p1s2",
+          "html": "As long as there have been homework assignments and tests, there have been cheaters."
+        },
+        {
+          "sid": "p1s3",
+          "html": "The way that cheating looks has changed over time, though, particularly now that technology has made it easier than ever."
+        },
+        {
+          "sid": "p1s4",
+          "html": "A study by the Josephson Institute of Ethics interviewed 23,000 high school students and asked them a variety of questions about academic ethics."
+        },
+        {
+          "sid": "p1s5",
+          "html": "Of the teens surveyed, 51 percent said that they had knowingly cheated at some point on an exam but that they did not feel uneasy about the behaviour."
+        },
+        {
+          "sid": "p1s6",
+          "html": "A Common Sense Media survey found that 35 percent of students had cheated via smartphone, though the parents surveyed in that particular study did not believe their kids had ever cheated."
+        },
+        {
+          "sid": "p1s7",
+          "html": "In many cases, students did not realize that strategies like looking up answers on a smartphone were actually cheating at all."
+        }
+      ]
+    },
+    {
+      "label": "P2",
+      "sentences": [
+        {
+          "sid": "p2s1",
+          "html": "In today's classrooms, students who cheat are rarely caught."
+        },
+        {
+          "sid": "p2s2",
+          "html": "There are no formulas written on the insides of hands or students looking across the aisle, or whispering answers to their classmates."
+        },
+        {
+          "sid": "p2s3",
+          "html": "Today's students use smartphones, tablets or even in-class computers to aid their cheating attempts and leave no trace of their crimes."
+        },
+        {
+          "sid": "p2s4",
+          "html": "Since cheating through technology is not listed specifically as being against the rules in many school policies, students do not view the actions unethical."
+        }
+      ]
+    },
+    {
+      "label": "P3",
+      "sentences": [
+        {
+          "sid": "p3s1",
+          "html": "The technology is being adopted so quickly that school districts cannot adequately keep up with cheating policies, or even awareness campaigns that alert students to the problem with using technology to find answers in a certain way."
+        },
+        {
+          "sid": "p3s2",
+          "html": "From a young age, students learn that answers exist conveniently at their fingertips through search engines and expert websites."
+        }
+      ]
+    },
+    {
+      "label": "P4",
+      "sentences": [
+        {
+          "sid": "p4s1",
+          "html": "Schools must develop anti-cheating policies that include technology and these policies must be updated consistently."
+        },
+        {
+          "sid": "p4s2",
+          "html": "Teachers must stay on guard when it comes to what their students are doing in classrooms and how technology could be playing a negative role in the learning process."
+        },
+        {
+          "sid": "p4s3",
+          "html": "Parents must also talk to their kids about the appropriate ways to find academic answers and alert them to unethical behaviours that may seem innocent in their own eyes."
+        }
+      ]
+    }
+  ],
+  "questions": [
+    {
+      "number": 46,
+      "prompt": "What do we learn from the study by the Josephson Institute of Ethics?",
+      "options": [
+        "A) Over half of the students interviewed were unaware they were cheating.",
+        "B) Cheating was becoming a way of life for a majority of high school teens",
+        "C) More than half of the interviewees felt no sense of guilt over cheating.",
+        "D) Cheating was getting more and more difficult for high school students."
+      ],
+      "promptZh": "我们从约瑟夫森伦理研究所的研究中了解到什么？",
+      "optionsZh": [
+        "超过半数受访学生没意识到自己在作弊。",
+        "作弊正在变成大多数高中生的生活方式。",
+        "过半受访者对作弊没有罪疚感。",
+        "高中生越来越难作弊。"
+      ],
+      "answerIndex": 2,
+      "evidenceSid": "p1s5",
+      "cat": "技术与学业作弊 · 数据理解",
+      "pill": "数据理解",
+      "hints": [
+        {
+          "title": "回到原文",
+          "body": "找到研究所的名字，区分 51% 和后面另一项调查的数据。"
+        }
+      ],
+      "explain": "51% 表示曾有意作弊但未感到不安。没意识到作弊来自另一项调查。"
+    },
+    {
+      "number": 47,
+      "prompt": "What did the Common Sense Media survey reveal?",
+      "options": [
+        "A) Most parents tended to overprotect their children.",
+        "B) Many students committed cheating unknowingly.",
+        "C) Students were in urgent need of ethical education.",
+        "D) Parents and kids had conflicting ideas over cheating"
+      ],
+      "promptZh": "常识媒体的调查揭示了什么？",
+      "optionsZh": [
+        "多数家长倾向于过度保护孩子。",
+        "很多学生在不知情的情况下作弊。",
+        "学生急需道德教育。",
+        "家长和孩子对作弊的看法有冲突。"
+      ],
+      "answerIndex": 1,
+      "evidenceSid": "p1s7",
+      "cat": "技术与学业作弊 · 细节理解",
+      "pill": "细节理解",
+      "hints": [
+        {
+          "title": "回到原文",
+          "body": "留意这项调查的段尾如何描述学生对手机查答案的认识。"
+        }
+      ],
+      "explain": "学生没认识到手机查答案也属于作弊，因此有的人在不知不觉中作弊。"
+    },
+    {
+      "number": 48,
+      "prompt": "Why do students rarely get caught cheating nowadays?",
+      "options": [
+        "A) They copy formulas on their palms",
+        "B) They help each other to cover up their acts.",
+        "C) They keep changing their ways of cheating",
+        "D) They make use of modern technology."
+      ],
+      "promptZh": "为什么现在的学生作弊很少被抓到？",
+      "optionsZh": [
+        "他们把公式抄在手心。",
+        "他们彼此帮忙掩盖行为。",
+        "他们不停改变作弊方式。",
+        "他们利用现代技术。"
+      ],
+      "answerIndex": 3,
+      "evidenceSid": "p2s3",
+      "cat": "技术与学业作弊 · 原因定位",
+      "pill": "原因定位",
+      "hints": [
+        {
+          "title": "回到原文",
+          "body": "比较第二段里老方法和现在的方法，找 leave no trace 的原因。"
+        }
+      ],
+      "explain": "手机、平板和电脑让学生作弊后不留明显痕迹。把公式写手上是原文拿来比较的旧方式。"
+    },
+    {
+      "number": 49,
+      "prompt": "What does the author think schools should do to tackle cheating?",
+      "options": [
+        "A) Bring policies against cheating up to date.",
+        "B) Reform their exam methods constantly.",
+        "C) Take advantage of the latest technologies",
+        "D) Alert parents to their children's behaviour."
+      ],
+      "promptZh": "作者认为学校应该怎样应对作弊？",
+      "optionsZh": [
+        "更新反作弊规定。",
+        "不断改革考试方式。",
+        "利用最新技术。",
+        "提醒家长注意孩子的行为。"
+      ],
+      "answerIndex": 0,
+      "evidenceSid": "p4s1",
+      "cat": "技术与学业作弊 · 观点建议",
+      "pill": "观点建议",
+      "hints": [
+        {
+          "title": "回到原文",
+          "body": "找出末段明确要求 schools 做的事。"
+        }
+      ],
+      "explain": "作者要求反作弊规定涵盖技术并持续更新，up to date 对应 updated consistently。"
+    },
+    {
+      "number": 50,
+      "prompt": "What does the author suggest teachers do in the classroom?",
+      "options": [
+        "A) Prevent students from overusing electronic devices.",
+        "B) Develop more effective anti-cheating strategies.",
+        "C) Find more ways to curb students' unethical acts.",
+        "D) Guard against students' misuse of technology."
+      ],
+      "promptZh": "作者建议老师在课堂上做什么？",
+      "optionsZh": [
+        "防止学生过度使用电子设备。",
+        "制定更有效的反作弊策略。",
+        "找更多办法制止学生的不道德行为。",
+        "警惕学生不当使用技术。"
+      ],
+      "answerIndex": 3,
+      "evidenceSid": "p4s2",
+      "cat": "技术与学业作弊 · 观点建议",
+      "pill": "观点建议",
+      "hints": [
+        {
+          "title": "回到原文",
+          "body": "分清末段给学校、老师、家长分别提出的建议。"
+        }
+      ],
+      "explain": "老师要留意学生行为与技术可能带来的负面作用。原文关注用途是否不当，没有提出具体使用时长。"
+    }
+  ],
+  "sentenceAnalysis": {
+    "p1s1": {
+      "translation": "学业上的不诚实由来已久。",
+      "readingSteps": [
+        {
+          "en": "is nothing new",
+          "zh": "不是什么新鲜事"
+        }
+      ],
+      "grammar": [
+        {
+          "label": "用法",
+          "focus": "is nothing new",
+          "body": "nothing new 作表语。"
+        }
+      ]
+    },
+    "p1s2": {
+      "translation": "有作业和考试，就一直有人作弊。",
+      "readingSteps": [
+        {
+          "en": "As long as there have been",
+          "zh": "只要一直存在……"
+        }
+      ],
+      "grammar": [
+        {
+          "label": "用法",
+          "focus": "As long as there have been",
+          "body": "as long as 在这里联系时间跨度，两边用现在完成时表明长期共存。"
+        }
+      ]
+    },
+    "p1s3": {
+      "translation": "不过，作弊的形式一直在变，尤其是如今技术让作弊比以往任何时候都容易。",
+      "readingSteps": [
+        {
+          "en": "The way that cheating looks",
+          "zh": "作弊看起来的方式"
+        },
+        {
+          "en": "though, particularly now that",
+          "zh": "不过，尤其是因为现在……"
+        },
+        {
+          "en": "has made it easier than ever",
+          "zh": "把这件事变得前所未有的容易"
+        }
+      ],
+      "grammar": [
+        {
+          "label": "用法",
+          "focus": "The way that cheating looks",
+          "body": "that 引出修饰 way 的从句。"
+        },
+        {
+          "label": "用法",
+          "focus": "though, particularly now that",
+          "body": "though 插在句中表示转折，now that 引入现在的情况及原因。"
+        },
+        {
+          "label": "用法",
+          "focus": "has made it easier than ever",
+          "body": "make＋宾语＋形容词，it 指作弊。"
+        }
+      ]
+    },
+    "p1s4": {
+      "translation": "约瑟夫森伦理研究所访谈了 23,000 名高中生，问了他们各种有关学业道德的问题。",
+      "readingSteps": [
+        {
+          "en": "asked them a variety of questions",
+          "zh": "问了他们各式各样的问题"
+        }
+      ],
+      "grammar": [
+        {
+          "label": "用法",
+          "focus": "asked them a variety of questions",
+          "body": "ask 接人和问题两个宾语，a variety of 是多种多样的。"
+        }
+      ]
+    },
+    "p1s5": {
+      "translation": "被调查的青少年里，51% 表示曾在考试中有意作弊，并未对此感到不安。",
+      "readingSteps": [
+        {
+          "en": "Of the teens surveyed",
+          "zh": "在接受调查的青少年当中"
+        },
+        {
+          "en": "had knowingly cheated at some point",
+          "zh": "曾在某个时候明知而为地作弊"
+        },
+        {
+          "en": "but that they did not feel uneasy",
+          "zh": "但他们没觉得不安"
+        }
+      ],
+      "grammar": [
+        {
+          "label": "用法",
+          "focus": "Of the teens surveyed",
+          "body": "surveyed 修饰 teens，of 给出比例的总体。"
+        },
+        {
+          "label": "用法",
+          "focus": "had knowingly cheated at some point",
+          "body": "过去完成时把作弊放在调查之前，knowingly 表明知道自己在做什么。"
+        },
+        {
+          "label": "用法",
+          "focus": "but that they did not feel uneasy",
+          "body": "两个 that 从句共同作 said 的宾语。"
+        }
+      ]
+    },
+    "p1s6": {
+      "translation": "常识媒体的一项调查发现 35% 的学生曾用手机作弊，尽管那项研究中受访的家长并不相信孩子有过作弊行为。",
+      "readingSteps": [
+        {
+          "en": "had cheated via smartphone",
+          "zh": "曾通过手机作弊"
+        },
+        {
+          "en": "though the parents surveyed",
+          "zh": "尽管受访家长……"
+        }
+      ],
+      "grammar": [
+        {
+          "label": "用法",
+          "focus": "had cheated via smartphone",
+          "body": "via 引出手段，had cheated 早于调查。"
+        },
+        {
+          "label": "用法",
+          "focus": "though the parents surveyed",
+          "body": "though 引出让步，surveyed 修饰 parents。"
+        }
+      ]
+    },
+    "p1s7": {
+      "translation": "很多时候，学生没意识到用手机查答案这类做法其实也算作弊。",
+      "readingSteps": [
+        {
+          "en": "strategies like looking up answers on a smartphone",
+          "zh": "像用手机查答案这样的做法"
+        },
+        {
+          "en": "were actually cheating at all",
+          "zh": "其实就属于作弊"
+        }
+      ],
+      "grammar": [
+        {
+          "label": "用法",
+          "focus": "strategies like looking up answers on a smartphone",
+          "body": "like 举例，look up 指检索信息。"
+        },
+        {
+          "label": "用法",
+          "focus": "were actually cheating at all",
+          "body": "at all 与前面的 did not 形成强调，突出完全没意识到。"
+        }
+      ]
+    },
+    "p2s1": {
+      "translation": "现在课堂上作弊的学生很少被抓到。",
+      "readingSteps": [
+        {
+          "en": "students who cheat are rarely caught",
+          "zh": "作弊的学生很少被抓到"
+        }
+      ],
+      "grammar": [
+        {
+          "label": "用法",
+          "focus": "students who cheat are rarely caught",
+          "body": "who cheat 修饰 students，are caught 为被动。"
+        }
+      ]
+    },
+    "p2s2": {
+      "translation": "人们看不到写在手心的公式，也看不到学生隔着过道偷看或小声给同学报答案。",
+      "readingSteps": [
+        {
+          "en": "formulas written on the insides of hands",
+          "zh": "写在手心的公式"
+        },
+        {
+          "en": "students looking across the aisle",
+          "zh": "朝过道另一边看的学生"
+        }
+      ],
+      "grammar": [
+        {
+          "label": "用法",
+          "focus": "formulas written on the insides of hands",
+          "body": "written 过去分词修饰 formulas。"
+        },
+        {
+          "label": "用法",
+          "focus": "students looking across the aisle",
+          "body": "looking 和后面 whispering 描述两种行为。"
+        }
+      ]
+    },
+    "p2s3": {
+      "translation": "今天的学生利用手机、平板甚至课堂电脑作弊，不留下作案痕迹。",
+      "readingSteps": [
+        {
+          "en": "to aid their cheating attempts and leave no trace",
+          "zh": "用来辅助作弊并且不留下痕迹"
+        }
+      ],
+      "grammar": [
+        {
+          "label": "用法",
+          "focus": "to aid their cheating attempts and leave no trace",
+          "body": "不定式交代使用设备的目的，aid 作动词指帮助。"
+        }
+      ]
+    },
+    "p2s4": {
+      "translation": "由于许多学校没有在规定中明列借助技术作弊属于违规，学生不觉得这类举动不道德。",
+      "readingSteps": [
+        {
+          "en": "Since cheating through technology is not listed specifically",
+          "zh": "由于借助技术作弊没有被明确列出"
+        },
+        {
+          "en": "as being against the rules",
+          "zh": "属于违反规定的行为"
+        }
+      ],
+      "grammar": [
+        {
+          "label": "用法",
+          "focus": "Since cheating through technology is not listed specifically",
+          "body": "since 引出原因，动名词结构作从句主语。"
+        },
+        {
+          "label": "用法",
+          "focus": "as being against the rules",
+          "body": "as 表归类，against the rules 是违规。"
+        }
+      ]
+    },
+    "p3s1": {
+      "translation": "技术采纳太快，以至于学区跟不上，来不及制定相应的作弊政策，甚至来不及宣传某些技术查找答案的方法有什么问题。",
+      "readingSteps": [
+        {
+          "en": "is being adopted so quickly that",
+          "zh": "被采用得如此迅速，以至于……"
+        },
+        {
+          "en": "alert students to the problem with",
+          "zh": "提醒学生注意……的问题"
+        }
+      ],
+      "grammar": [
+        {
+          "label": "用法",
+          "focus": "is being adopted so quickly that",
+          "body": "is being adopted 是进行中的被动，so...that 连到结果。"
+        },
+        {
+          "label": "用法",
+          "focus": "alert students to the problem with",
+          "body": "alert sb to sth 表示让某人意识到风险。"
+        }
+      ]
+    },
+    "p3s2": {
+      "translation": "孩子从小就知道，通过搜索引擎和专业网站，答案唾手可得。",
+      "readingSteps": [
+        {
+          "en": "at their fingertips",
+          "zh": "随手就能获得"
+        }
+      ],
+      "grammar": [
+        {
+          "label": "用法",
+          "focus": "at their fingertips",
+          "body": "字面是「在指尖」，这里指很容易查到。"
+        }
+      ]
+    },
+    "p4s1": {
+      "translation": "学校要制定涵盖技术手段的反作弊规定，并持续更新。",
+      "readingSteps": [
+        {
+          "en": "anti-cheating policies that include technology",
+          "zh": "涵盖技术手段的反作弊规定"
+        },
+        {
+          "en": "must be updated consistently",
+          "zh": "必须持续更新"
+        }
+      ],
+      "grammar": [
+        {
+          "label": "用法",
+          "focus": "anti-cheating policies that include technology",
+          "body": "that 从句限定 policies。"
+        },
+        {
+          "label": "用法",
+          "focus": "must be updated consistently",
+          "body": "must be updated 为情态动词加被动。"
+        }
+      ]
+    },
+    "p4s2": {
+      "translation": "老师要对学生在教室里做什么、技术可能如何妨碍学习保持警惕。",
+      "readingSteps": [
+        {
+          "en": "stay on guard when it comes to",
+          "zh": "面对……时保持警惕"
+        },
+        {
+          "en": "what their students are doing in classrooms",
+          "zh": "学生在教室里做什么"
+        }
+      ],
+      "grammar": [
+        {
+          "label": "用法",
+          "focus": "stay on guard when it comes to",
+          "body": "stay on guard 指保持警惕，when it comes to 引出关注范围。"
+        },
+        {
+          "label": "用法",
+          "focus": "what their students are doing in classrooms",
+          "body": "what 从句与后面的 how 从句并列。"
+        }
+      ]
+    },
+    "p4s3": {
+      "translation": "家长也必须和孩子谈谈用什么方式查找学业答案才合适，并提醒他们有些自己觉得无害的做法其实不道德。",
+      "readingSteps": [
+        {
+          "en": "the appropriate ways to find academic answers",
+          "zh": "查找学业答案的合适方式"
+        },
+        {
+          "en": "that may seem innocent in their own eyes",
+          "zh": "在他们自己眼里可能无害的"
+        }
+      ],
+      "grammar": [
+        {
+          "label": "用法",
+          "focus": "the appropriate ways to find academic answers",
+          "body": "不定式修饰 ways。"
+        },
+        {
+          "label": "用法",
+          "focus": "that may seem innocent in their own eyes",
+          "body": "that 修饰 behaviours，their 指孩子。"
+        }
+      ]
+    }
+  },
+  "queued": true,
+  "answers": {},
+  "notes": [],
+  "addedAt": "2026-12-07T23:53:18.286068+08:00"
+}

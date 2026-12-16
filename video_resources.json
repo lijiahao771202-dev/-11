@@ -1,0 +1,168 @@
+{
+  "version": 1,
+  "course": {
+    "title": "外刊视频精读 · 学习路线",
+    "description": "从熟悉的学习与心理话题出发，逐步读到经济和人工智能。以下是建议顺序，可以按兴趣调整。",
+    "method": [
+      "先跟着老师看懂文章想讲什么，再按需听词句和语法讲解；遇到不确定的观点，可以回到原报道核对。",
+      "每次看一段也可以；只把自己想记的词加入 Anki，不以看完或查词次数判断掌握程度。",
+      "链接打开 YouTube 原视频；不安排题目。视频公开信息与时长已核对，未实际播放；部分视频的中文讲解仍待试听确认。"
+    ],
+    "stages": [
+      {
+        "title": "第一阶段 · 熟悉精读方式",
+        "description": "先用一条有中文逐句解读说明的新闻视频，看看这种听读和讲解方式是否适合自己。",
+        "lessons": [
+          {"id":"news-intro","title":"看新闻学英语：第 1 期","source":"英语这样用 LEC · 新闻精读","url":"https://www.youtube.com/watch?v=4gS13Wswwyk","description":"从短新闻开始，熟悉慢速朗读与逐句解读。","durationSeconds":763,"languageNote":"作者简介注明中文逐句解读；未实播核实。","availabilityNote":"YouTube 公开视频；字幕未核实。"}
+        ]
+      },
+      {
+        "title": "第二阶段 · 学习、行为与大脑",
+        "description": "从熟悉的学习体验进入外刊，把日常现象和研究观点联系起来。",
+        "lessons": [
+          {"id":"procrastination","title":"怎么停止拖延？","source":"英语这样用 LEC · 《经济学人》精读第 192 期","url":"https://www.youtube.com/watch?v=o07Jsq_DNbY","description":"围绕拖延这一常见经历，跟读文章如何解释行为和应对方式。","durationSeconds":1198,"languageNote":"作者介绍为分段朗读与讲解；中文语音待试听确认。","availabilityNote":"公开视频；电子文稿及词汇拓展资料需会员。"},
+          {"id":"bilingual-brain","title":"会说双语真的有益大脑吗？","source":"英语这样用 LEC · 《经济学人》精读第 135 期","url":"https://www.youtube.com/watch?v=e8NF71Eg38E","description":"从语言学习转向大脑研究，留意文章如何描述证据及其限制。","durationSeconds":1129,"languageNote":"频道为中文教学方向；本期口头讲解语言待试听确认。","availabilityNote":"YouTube 公开视频；配套资料条件以原页为准。"},
+          {"id":"language-time","title":"哪些语言需要的学习时间最长？","source":"英语这样用 LEC · 《经济学人》精读第 42 期","url":"https://www.youtube.com/watch?v=YXkGb9VJNw0","description":"比较不同语言的学习时间，注意这些估计的对象和适用范围。","durationSeconds":1371,"languageNote":"频道为中文教学方向；本期口头讲解语言待试听确认。","availabilityNote":"YouTube 公开视频；配套资料条件以原页为准。"}
+        ]
+      },
+      {
+        "title": "第三阶段 · 经济与人工智能",
+        "description": "从投资判断走向技术和社会影响；外刊观点及旧报道须结合时间背景理解。",
+        "lessons": [
+          {"id":"investment-experts","title":"投资大师错在哪里？","source":"英语这样用 LEC · 《经济学人》精读第 189 期","url":"https://www.youtube.com/watch?v=WxV3xw2I5Fk","description":"阅读文章对投资判断的讨论，留意作者给出的理由，而不是把观点当成投资建议。","durationSeconds":1092,"languageNote":"作者介绍为分段朗读与讲解；中文语音待试听确认。","availabilityNote":"公开视频；电子文稿及词汇拓展资料需会员。"},
+          {"id":"google-chatgpt","title":"谷歌搜索的地位会被 ChatGPT 取代吗？","source":"英语这样用 LEC · 《经济学人》精读第 10 期","url":"https://www.youtube.com/watch?v=llYsWIKODp0","description":"阅读生成式 AI 早期对搜索的讨论；这是历史视角，产品与市场情况可能已经变化。","durationSeconds":1615,"languageNote":"频道为中文教学方向；本期口头讲解语言待试听确认。","availabilityNote":"YouTube 公开视频；配套资料条件以原页为准。"},
+          {"id":"ai-worldview","title":"AI 模型的世界观与大多数人截然不同","source":"英语这样用 LEC · 《经济学人》精读第 186 期","url":"https://www.youtube.com/watch?v=X5-ci-moxes","description":"读一读文章如何讨论 AI 模型可能呈现的观点与偏向，并留意论据和范围。","durationSeconds":1332,"languageNote":"作者介绍为分段朗读与讲解；中文语音待试听确认。","availabilityNote":"公开视频；电子文稿及词汇拓展资料需会员。"}
+        ]
+      }
+    ]
+  },
+  "videos": [
+    {
+      "id": "ted-matt-cutts-try-something-new-for-30-days",
+      "title": "Try something new for 30 days",
+      "titleZh": "用30天尝试一件新事",
+      "speaker": "Matt Cutts",
+      "publisher": "TED2011",
+      "platform": "TED",
+      "url": "https://www.ted.com/talks/matt_cutts_try_something_new_for_30_days",
+      "youtubeUrl": "https://www.youtube.com/watch?v=JnfBXjWm7hc",
+      "durationSeconds": 190,
+      "youtubeDurationSeconds": 208,
+      "difficulty": "B1",
+      "subtitleLabel": "中英字幕 · TED",
+      "description": "用30天拍照、写作或改变一个习惯。主题贴近日常，适合先熟悉 TED 的表达。",
+      "recommended": true,
+      "verifiedAt": "2026-12-06",
+      "verification": {
+        "sourcePath": "output/video-sources/matt_cutts_try_something_new_for_30_days.html",
+        "durationField": "videoData.duration",
+        "youtubeField": "videoData.videoPlayerData.external",
+        "subtitleCodes": [
+          "en",
+          "zh-cn",
+          "zh-tw"
+        ]
+      }
+    },
+    {
+      "id": "ted-richard-st-john-8-secrets-of-success",
+      "title": "8 secrets of success",
+      "titleZh": "成功的8个秘诀",
+      "speaker": "Richard St. John",
+      "publisher": "TED2005",
+      "platform": "TED",
+      "url": "https://www.ted.com/talks/richard_st_john_8_secrets_of_success",
+      "youtubeUrl": "https://www.youtube.com/watch?v=Y6bbMQXQ180",
+      "durationSeconds": 196,
+      "youtubeDurationSeconds": 227,
+      "difficulty": "B1–B2",
+      "subtitleLabel": "中英字幕 · TED",
+      "description": "用8个关键词串起成功的经验。篇幅短、重点清楚，可以按关键词分段听。",
+      "recommended": false,
+      "verifiedAt": "2026-12-06",
+      "verification": {
+        "sourcePath": "output/video-sources/richard_st_john_8_secrets_of_success.html",
+        "durationField": "videoData.duration",
+        "youtubeField": "videoData.videoPlayerData.external",
+        "subtitleCodes": [
+          "en",
+          "zh-cn",
+          "zh-tw"
+        ]
+      }
+    },
+    {
+      "id": "ted-drew-dudley-everyday-leadership",
+      "title": "Everyday leadership",
+      "titleZh": "日常生活中的领导力",
+      "speaker": "Drew Dudley",
+      "publisher": "TEDxToronto 2010",
+      "platform": "TED",
+      "url": "https://www.ted.com/talks/drew_dudley_everyday_leadership",
+      "youtubeUrl": "https://www.youtube.com/watch?v=0ITHly-bhJE",
+      "durationSeconds": 360,
+      "youtubeDurationSeconds": 375,
+      "difficulty": "B2",
+      "subtitleLabel": "中英字幕 · TED",
+      "description": "从一件小事讲起，看看不经意的举动如何影响别人。适合练习跟上完整故事。",
+      "recommended": false,
+      "verifiedAt": "2026-12-06",
+      "verification": {
+        "sourcePath": "output/video-sources/drew_dudley_everyday_leadership.html",
+        "durationField": "videoData.duration",
+        "youtubeField": "videoData.videoPlayerData.external",
+        "subtitleCodes": [
+          "en",
+          "zh-cn",
+          "zh-tw"
+        ]
+      }
+    },
+    {
+      "id": "ted-julian-treasure-5-ways-to-listen-better",
+      "title": "5 ways to listen better",
+      "titleZh": "更好倾听的5种方法",
+      "speaker": "Julian Treasure",
+      "publisher": "TEDGlobal 2011",
+      "platform": "TED",
+      "url": "https://www.ted.com/talks/julian_treasure_5_ways_to_listen_better",
+      "youtubeUrl": "https://www.youtube.com/watch?v=cSohjlYQI2A",
+      "durationSeconds": 453,
+      "youtubeDurationSeconds": 471,
+      "difficulty": "B2",
+      "subtitleLabel": "中英字幕 · TED",
+      "description": "从声音、注意力和沟通谈如何倾听。内容是倾听习惯，不是专门的英语听力教程。",
+      "recommended": false,
+      "verifiedAt": "2026-12-06",
+      "verification": {
+        "sourcePath": "output/video-sources/julian_treasure_5_ways_to_listen_better.html",
+        "durationField": "videoData.duration",
+        "youtubeField": "videoData.videoPlayerData.external",
+        "subtitleCodes": [
+          "en",
+          "zh-cn",
+          "zh-tw"
+        ]
+      }
+    },
+    {
+      "id": "bc-starting-out-episode-01",
+      "title": "They meet",
+      "titleZh": "初次相遇 · Starting Out 第1集",
+      "speaker": "British Council · LearnEnglish",
+      "publisher": "British Council",
+      "platform": "British Council",
+      "url": "https://learnenglish.britishcouncil.org/free-resources/general/video-series/starting-out/episode-01-they-meet",
+      "durationSeconds": 164,
+      "difficulty": "A1–A2",
+      "subtitleLabel": "英文原文",
+      "description": "两个人因一次骑车小意外相遇。句子短、情景清楚，想轻松热身可以从这集开始。",
+      "verifiedAt": "2026-12-06",
+      "verification": {
+        "sourcePath": "output/bc-starting-out-episode-01.html",
+        "durationEvidence": "official Chrome player 02:44",
+        "transcriptEvidence": "official Transcript"
+      }
+    }
+  ]
+}

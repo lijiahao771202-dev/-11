@@ -1,0 +1,747 @@
+{
+  "id": "bc-a2-changing-a-meeting-time",
+  "title": "Changing a meeting time · 更改会议时间",
+  "level": "其他 · British Council A2 听力",
+  "subtitle": "官方学习素材（非四级真题）· 原站录音 · Task 1：选出正确句子",
+  "exam": {
+    "type": "other"
+  },
+  "source": {
+    "kind": "published-practice",
+    "publisher": "British Council · LearnEnglish",
+    "materialLabel": "A2 Listening · 官方学习素材",
+    "url": "https://learnenglish.britishcouncil.org/free-resources/listening/a2/changing-meeting-time",
+    "pdfUrl": "https://learnenglish.britishcouncil.org/sites/podcasts/files/LearnEnglish-Listening-A2-Changing-meeting-time.pdf",
+    "answerUrl": "https://learnenglish.britishcouncil.org/sites/podcasts/files/LearnEnglish-Listening-A2-Changing-meeting-time.pdf#page=4",
+    "setNumberNote": "本站接入原站 Task 1 的6道选择题。Preparation 配对和 Task 2 填空保留在原站。录音需联网；对话稿及选择题已保存在本站，供个人学习。",
+    "verifiedAt": "2026-12-06",
+    "verification": "逐项核对官方课程 Transcript 与官方 Worksheet 第1–4页；保留选项顺序。"
+  },
+  "originalAudio": {
+    "url": "https://learnenglish.britishcouncil.org/sites/podcasts/files/LE_listening_A2_Changing_a_meeting_time.mp3",
+    "paragraph": "P1",
+    "publisher": "British Council"
+  },
+  "paragraphs": [
+    {
+      "label": "P1",
+      "sentences": [
+        {
+          "sid": "meeting1",
+          "speaker": "Lucy",
+          "html": "Hi, Anna. Do you have a minute to talk about the meeting next Tuesday?"
+        },
+        {
+          "sid": "meeting2",
+          "speaker": "Anna",
+          "html": "Sure. We said 11, didn't we?"
+        },
+        {
+          "sid": "meeting3",
+          "speaker": "Lucy",
+          "html": "Yeah, we did. But I have a bit of a problem with the time. Would it be possible to move it?"
+        },
+        {
+          "sid": "meeting4",
+          "speaker": "Anna",
+          "html": "Oh, I see. We could postpone it to the afternoon, to 1 p.m., for example. Or bring it forward to earlier in the morning. What would suit you?"
+        },
+        {
+          "sid": "meeting5",
+          "speaker": "Lucy",
+          "html": "Could we make it 9 o'clock? That would really help me. I have another important meeting in the central office at 12."
+        },
+        {
+          "sid": "meeting6",
+          "speaker": "Anna",
+          "html": "No problem. It's important you're there."
+        },
+        {
+          "sid": "meeting7",
+          "speaker": "Lucy",
+          "html": "Thanks a lot, Anna."
+        },
+        {
+          "sid": "meeting8",
+          "speaker": "Anna",
+          "html": "Do you need help with any preparation? Did you get the agenda I sent out?"
+        },
+        {
+          "sid": "meeting9",
+          "speaker": "Lucy",
+          "html": "Yes, I did. And no, that's all fine, thanks. My report is ready and I'm looking forward to presenting it."
+        },
+        {
+          "sid": "meeting10",
+          "speaker": "Anna",
+          "html": "Great."
+        },
+        {
+          "sid": "meeting11",
+          "speaker": "Lucy",
+          "html": "I can tell Sven about the time change. I'll see him later."
+        },
+        {
+          "sid": "meeting12",
+          "speaker": "Anna",
+          "html": "Don't worry about telling Sven. I'll send an email to everyone to confirm the time has changed and with an updated meeting invite."
+        },
+        {
+          "sid": "meeting13",
+          "speaker": "Lucy",
+          "html": "Great. Thanks, Anna."
+        },
+        {
+          "sid": "meeting14",
+          "speaker": "Anna",
+          "html": "OK. I'm happy that works for you. We really need you there and it's good we don't have to cancel it."
+        },
+        {
+          "sid": "meeting15",
+          "speaker": "Lucy",
+          "html": "See you then. Have a good weekend in the meantime."
+        },
+        {
+          "sid": "meeting16",
+          "speaker": "Anna",
+          "html": "You too."
+        }
+      ]
+    }
+  ],
+  "questions": [
+    {
+      "type": "choice",
+      "number": 1,
+      "prompt": "The meeting time",
+      "promptZh": "会议时间",
+      "options": [
+        "a. The meeting was first planned for 9 a.m.",
+        "b. The meeting was first planned for 11 a.m.",
+        "c. The meeting was first planned for 1 p.m."
+      ],
+      "optionsZh": [
+        "会议最初计划在上午9点举行。",
+        "会议最初计划在上午11点举行。",
+        "会议最初计划在下午1点举行。"
+      ],
+      "answerIndex": 1,
+      "evidenceSid": "meeting2",
+      "cat": "British Council A2 听力 · Changing a meeting time",
+      "pill": "原站 Task 1 · 听清最初的时间",
+      "hints": [
+        {
+          "title": "先看听什么",
+          "body": "抓住 first planned，题目问最初安排，而不是改后的时间。"
+        },
+        {
+          "title": "再找依据",
+          "body": "用 Anna 开头确认时间的那句话核对。"
+        }
+      ],
+      "explain": "【AI 讲解；答案核对官方 Worksheet】Anna 用 We said 11, didn’t we? 确认最初定的是11点。9点是后来确定的新时间，1点只是对方提出的备选。"
+    },
+    {
+      "type": "choice",
+      "number": 2,
+      "prompt": "Moving the meeting",
+      "promptZh": "改会议时间",
+      "options": [
+        "a. Lucy wants to cancel the meeting.",
+        "b. Lucy wants to bring the meeting forward.",
+        "c. Lucy wants to postpone the meeting."
+      ],
+      "optionsZh": [
+        "露西想取消会议。",
+        "露西想把会议提前。",
+        "露西想把会议推迟。"
+      ],
+      "answerIndex": 1,
+      "evidenceSid": "meeting5",
+      "cat": "British Council A2 听力 · Changing a meeting time",
+      "pill": "原站 Task 1 · 听懂改期方向",
+      "hints": [
+        {
+          "title": "先看听什么",
+          "body": "比较原来的安排和 Lucy 最后提出的时间。"
+        },
+        {
+          "title": "再找依据",
+          "body": "bring forward 与 postpone 是相反的时间方向。"
+        }
+      ],
+      "explain": "【AI 讲解；答案核对官方 Worksheet】原来11点，Lucy 提议9点，时间变早，所以是 bring the meeting forward（提前）。cancel 是取消，postpone 是推迟，都不符合。"
+    },
+    {
+      "type": "choice",
+      "number": 3,
+      "prompt": "The new meeting time",
+      "promptZh": "新的会议时间",
+      "options": [
+        "a. The new meeting time is 9 a.m.",
+        "b. The new meeting time is 11 a.m.",
+        "c. The new meeting time is 1 p.m."
+      ],
+      "optionsZh": [
+        "新的会议时间是上午9点。",
+        "新的会议时间是上午11点。",
+        "新的会议时间是下午1点。"
+      ],
+      "answerIndex": 0,
+      "evidenceSid": "meeting5",
+      "cat": "British Council A2 听力 · Changing a meeting time",
+      "pill": "原站 Task 1 · 区分建议与确定安排",
+      "hints": [
+        {
+          "title": "先看听什么",
+          "body": "这题问最终的新时间，留意提出请求后的回应。"
+        },
+        {
+          "title": "再找依据",
+          "body": "听 Lucy 的 Could we make it ...?，再看 Anna 是否同意。"
+        }
+      ],
+      "explain": "【AI 讲解；答案核对官方 Worksheet】Lucy 请求定在9点，Anna 随后回答 No problem 表示同意。11点是原安排，下午1点是未被采用的建议。"
+    },
+    {
+      "type": "choice",
+      "number": 4,
+      "prompt": "The agenda",
+      "promptZh": "会议议程",
+      "options": [
+        "a. Anna has already sent the agenda.",
+        "b. Anna is sending the agenda now.",
+        "c. Anna will send the agenda later."
+      ],
+      "optionsZh": [
+        "安娜已经发出了议程。",
+        "安娜现在正在发送议程。",
+        "安娜之后会发送议程。"
+      ],
+      "answerIndex": 0,
+      "evidenceSid": "meeting8",
+      "cat": "British Council A2 听力 · Changing a meeting time",
+      "pill": "原站 Task 1 · 判断动作是否已完成",
+      "hints": [
+        {
+          "title": "先看听什么",
+          "body": "留意发议程这件事发生在何时。"
+        },
+        {
+          "title": "再找依据",
+          "body": "注意 I sent out 与后面的 Yes, I did。"
+        }
+      ],
+      "explain": "【AI 讲解；答案核对官方 Worksheet】Anna 问 Did you get the agenda I sent out?，sent out 表示已经发出；Lucy 也确认收到。正在发与以后再发都不对。"
+    },
+    {
+      "type": "choice",
+      "number": 5,
+      "prompt": "Lucy’s presentation",
+      "promptZh": "露西的展示报告",
+      "options": [
+        "a. Lucy is nervous about her presentation.",
+        "b. Lucy is looking forward to her presentation.",
+        "c. Lucy isn’t ready to give her presentation."
+      ],
+      "optionsZh": [
+        "露西对自己的展示报告感到紧张。",
+        "露西很期待展示自己的报告。",
+        "露西还没准备好展示报告。"
+      ],
+      "answerIndex": 1,
+      "evidenceSid": "meeting9",
+      "cat": "British Council A2 听力 · Changing a meeting time",
+      "pill": "原站 Task 1 · 听懂态度表达",
+      "hints": [
+        {
+          "title": "先看听什么",
+          "body": "留意 Lucy 怎样描述自己的报告及心情。"
+        },
+        {
+          "title": "再找依据",
+          "body": "look forward to 表达一种什么态度？"
+        }
+      ],
+      "explain": "【AI 讲解；答案核对官方 Worksheet】Lucy 说报告已经 ready，并说 looking forward to presenting it，即期待展示，不是紧张或没准备好。"
+    },
+    {
+      "type": "choice",
+      "number": 6,
+      "prompt": "Telling the other people",
+      "promptZh": "通知其他人",
+      "options": [
+        "a. Lucy will tell the others about the time change.",
+        "b. Sven will tell the others about the time change.",
+        "c. Anna will tell the others about the time change."
+      ],
+      "optionsZh": [
+        "露西会把时间变更通知其他人。",
+        "斯文会把时间变更通知其他人。",
+        "安娜会把时间变更通知其他人。"
+      ],
+      "answerIndex": 2,
+      "evidenceSid": "meeting12",
+      "cat": "British Council A2 听力 · Changing a meeting time",
+      "pill": "原站 Task 1 · 跟住后续回应",
+      "hints": [
+        {
+          "title": "先看听什么",
+          "body": "别在 Lucy 提出办法时就做判断，继续听 Anna 的回应。"
+        },
+        {
+          "title": "再找依据",
+          "body": "关注最后是谁说会给 everyone 发邮件。"
+        }
+      ],
+      "explain": "【AI 讲解；答案核对官方 Worksheet】Lucy 最初说可以告诉 Sven；Anna 接着说 Don’t worry，并表示自己会给 everyone 发邮件。最终由 Anna 通知所有人。"
+    }
+  ],
+  "sentenceAnalysis": {
+    "meeting1": {
+      "translation": "嗨，安娜。你有一点时间聊一下下周二的会议吗？",
+      "readingSteps": [
+        {
+          "en": "Hi, Anna.",
+          "zh": "嗨，安娜。"
+        },
+        {
+          "en": "Do you have a minute",
+          "zh": "你有一点时间吗"
+        },
+        {
+          "en": "to talk about the meeting next Tuesday?",
+          "zh": "来聊聊下周二的会议？"
+        }
+      ],
+      "grammar": [
+        {
+          "focus": "have a minute",
+          "label": "have a minute：有空聊一会儿",
+          "body": "minute 字面是“一分钟”，这里是礼貌地问有没有一点空闲，不必限定为恰好60秒。"
+        },
+        {
+          "focus": "to talk about",
+          "label": "to do：说明这点时间用来做什么",
+          "body": "talk about 是“谈论……”，不是 talk to（与某人交谈）。next Tuesday 说明会议是哪一天。"
+        }
+      ]
+    },
+    "meeting2": {
+      "translation": "当然。我们说好的是11点，对吧？",
+      "readingSteps": [
+        {
+          "en": "Sure.",
+          "zh": "当然。"
+        },
+        {
+          "en": "We said 11,",
+          "zh": "我们说好11点，"
+        },
+        {
+          "en": "didn't we?",
+          "zh": "对吧？"
+        }
+      ],
+      "grammar": [
+        {
+          "focus": "didn't we?",
+          "label": "反意疑问句：确认刚才的安排",
+          "body": "前面 We said 是肯定的过去时，后面用 did not 的缩写 didn’t，再接 we，意思是“是这么说好的吧”。不是另问一遍“我们没有吗”。"
+        }
+      ]
+    },
+    "meeting3": {
+      "translation": "对，是的。但这个时间我有点不方便。可以改一下吗？",
+      "readingSteps": [
+        {
+          "en": "Yeah, we did.",
+          "zh": "对，我们是这样说的。"
+        },
+        {
+          "en": "But I have a bit of a problem with the time.",
+          "zh": "但这个时间我有点不方便。"
+        },
+        {
+          "en": "Would it be possible to move it?",
+          "zh": "可以把它改一下吗？"
+        }
+      ],
+      "grammar": [
+        {
+          "focus": "we did",
+          "label": "did 替代前面的动作",
+          "body": "we did = we said 11，避免把前一句完整重复。"
+        },
+        {
+          "focus": "a bit of a problem with the time",
+          "label": "a bit of a problem：有点小问题",
+          "body": "with the time 是“在这个时间安排上”；这里委婉地表示时间冲突。"
+        },
+        {
+          "focus": "Would it be possible to move it?",
+          "label": "礼貌请求；两个 it 不同",
+          "body": "Would it be possible to do...? 是“是否可以……”。第一个 it 是形式主语，真正内容是 to move it；第二个 it 指会议的时间安排，move 是改期，不是搬桌椅。"
+        }
+      ]
+    },
+    "meeting4": {
+      "translation": "哦，我明白了。我们可以把它推迟到下午，比如下午1点；或者提前到上午更早的时候。你觉得哪个时间合适？",
+      "readingSteps": [
+        {
+          "en": "Oh, I see.",
+          "zh": "哦，我明白了。"
+        },
+        {
+          "en": "We could postpone it to the afternoon,",
+          "zh": "我们可以把它推迟到下午，"
+        },
+        {
+          "en": "to 1 p.m., for example.",
+          "zh": "比如下午1点。"
+        },
+        {
+          "en": "Or bring it forward to earlier in the morning.",
+          "zh": "或者把它提前到上午更早的时候。"
+        },
+        {
+          "en": "What would suit you?",
+          "zh": "哪个时间适合你？"
+        }
+      ],
+      "grammar": [
+        {
+          "focus": "postpone it to",
+          "label": "postpone ... to ...：把……推迟到……",
+          "body": "postpone 指改到更晚，to 后面接新时间。it 指这次会议。for example 是“例如”。"
+        },
+        {
+          "focus": "bring it forward",
+          "label": "bring ... forward：把……提前",
+          "body": "时间语境下 bring a meeting forward = 把会议提前。代词 it 放 bring 与 forward 中间；这里不是“把会议往前搬”。Or 后承接省略的 We could。"
+        },
+        {
+          "focus": "What would suit you?",
+          "label": "suit：适合你的安排",
+          "body": "what 问的是哪一个时间。would 让语气委婉，suit 在这里是动词，意思是“适合”，不是名词“西装”。"
+        }
+      ]
+    },
+    "meeting5": {
+      "translation": "我们能定在9点吗？那真的能帮我大忙。我12点在总部还有另一个重要会议。",
+      "readingSteps": [
+        {
+          "en": "Could we make it 9 o'clock?",
+          "zh": "我们能定在9点吗？"
+        },
+        {
+          "en": "That would really help me.",
+          "zh": "那真的能帮我大忙。"
+        },
+        {
+          "en": "I have another important meeting",
+          "zh": "我还有另一个重要会议"
+        },
+        {
+          "en": "in the central office at 12.",
+          "zh": "12点在总部开。"
+        }
+      ],
+      "grammar": [
+        {
+          "focus": "make it 9 o'clock",
+          "label": "make it + 时间：把时间定在……",
+          "body": "这里 make it 是“定在、安排在”，不是常见的“成功做到、及时赶到”。Could we...? 是委婉的建议。"
+        },
+        {
+          "focus": "That would really help me.",
+          "label": "That 指刚才提出的安排",
+          "body": "that 指把会议改到9点；would 表示如果能这样安排，会对她很有帮助。"
+        },
+        {
+          "focus": "another important meeting",
+          "label": "another：另一个",
+          "body": "不是同一会议的新时间。要把本次会议和12点那场另一个会议分开。"
+        }
+      ]
+    },
+    "meeting6": {
+      "translation": "没问题。你到场很重要。",
+      "readingSteps": [
+        {
+          "en": "No problem.",
+          "zh": "没问题。"
+        },
+        {
+          "en": "It's important you're there.",
+          "zh": "你能到场很重要。"
+        }
+      ],
+      "grammar": [
+        {
+          "focus": "It's important you're there.",
+          "label": "形式主语 it；省略 that",
+          "body": "完整意思是 It is important (that) you are there。it 不指某个东西，而先占住主语位置；后面的从句说明“重要的是什么”。there 指出席12点那场会议。"
+        }
+      ]
+    },
+    "meeting7": {
+      "translation": "非常感谢你，安娜。",
+      "readingSteps": [
+        {
+          "en": "Thanks a lot, Anna.",
+          "zh": "非常感谢你，安娜。"
+        }
+      ],
+      "grammar": [
+        {
+          "focus": "Thanks a lot",
+          "label": "thanks a lot：非常感谢",
+          "body": "a lot 在这个感谢表达里表示程度，不译成“很多东西”。Anna 是称呼，不是主语。"
+        }
+      ]
+    },
+    "meeting8": {
+      "translation": "准备工作需要我帮忙吗？我发出去的议程你收到了吗？",
+      "readingSteps": [
+        {
+          "en": "Do you need help with any preparation?",
+          "zh": "准备工作需要帮忙吗？"
+        },
+        {
+          "en": "Did you get the agenda",
+          "zh": "你收到那份议程了吗"
+        },
+        {
+          "en": "I sent out?",
+          "zh": "就是我发出去的那份？"
+        }
+      ],
+      "grammar": [
+        {
+          "focus": "need help with",
+          "label": "need help with + 事情：某事需要帮助",
+          "body": "with 后面接准备工作 preparation，而不是直接接动词原形。"
+        },
+        {
+          "focus": "the agenda I sent out",
+          "label": "名词后面的从句修饰它",
+          "body": "agenda 是会议的议程。I sent out 修饰 agenda，省略了关系代词 that/which；sent 是 send 的过去式，send out 是“发出、群发”。get 在这里是“收到”。"
+        }
+      ]
+    },
+    "meeting9": {
+      "translation": "收到了。准备方面没问题，谢谢。我的报告已准备好，我很期待展示它。",
+      "readingSteps": [
+        {
+          "en": "Yes, I did.",
+          "zh": "是的，我收到了。"
+        },
+        {
+          "en": "And no, that's all fine, thanks.",
+          "zh": "至于是否需要帮忙，不用了，一切都好，谢谢。"
+        },
+        {
+          "en": "My report is ready",
+          "zh": "我的报告已准备好"
+        },
+        {
+          "en": "and I'm looking forward to presenting it.",
+          "zh": "我很期待展示这份报告。"
+        }
+      ],
+      "grammar": [
+        {
+          "focus": "Yes, I did.",
+          "label": "did 替代 get the agenda",
+          "body": "先回答上一轮最后一个问题：议程收到了。接下来的 no 回答是否需要帮忙，不是说没收到。"
+        },
+        {
+          "focus": "looking forward to presenting it",
+          "label": "look forward to + 名词 / 动词 ing：期待",
+          "body": "这里 to 是介词，所以接 presenting，不能写成 present。it 指 report。ready 表示已经准备好；期待也不等于紧张。"
+        }
+      ]
+    },
+    "meeting10": {
+      "translation": "太好了。",
+      "readingSteps": [
+        {
+          "en": "Great.",
+          "zh": "太好了。"
+        }
+      ],
+      "grammar": [
+        {
+          "focus": "Great.",
+          "label": "简短的积极回应",
+          "body": "这里是独立的口语回应，表示对方准备妥当让人满意，不需要硬补成复杂句。"
+        }
+      ]
+    },
+    "meeting11": {
+      "translation": "时间改了的事我可以告诉斯文。我晚些时候会见到他。",
+      "readingSteps": [
+        {
+          "en": "I can tell Sven about the time change.",
+          "zh": "我可以告诉斯文时间改了。"
+        },
+        {
+          "en": "I'll see him later.",
+          "zh": "我晚些时候会见到他。"
+        }
+      ],
+      "grammar": [
+        {
+          "focus": "tell Sven about the time change",
+          "label": "tell sb about sth：把某事告诉某人",
+          "body": "time change 是时间变更，change 在这里是名词。"
+        },
+        {
+          "focus": "I'll see him later.",
+          "label": "I’ll = I will；him 指 Sven",
+          "body": "这是 Lucy 提出的办法，是否最终由她通知还要继续听对方的回应，不能听到此处就停。"
+        }
+      ]
+    },
+    "meeting12": {
+      "translation": "不用操心通知斯文。我会给大家发邮件，确认时间已经改了，并附上更新后的会议邀请。",
+      "readingSteps": [
+        {
+          "en": "Don't worry about telling Sven.",
+          "zh": "不用操心通知斯文。"
+        },
+        {
+          "en": "I'll send an email to everyone",
+          "zh": "我会给所有人发邮件"
+        },
+        {
+          "en": "to confirm the time has changed",
+          "zh": "来确认时间已经改了"
+        },
+        {
+          "en": "and with an updated meeting invite.",
+          "zh": "并附上更新后的会议邀请。"
+        }
+      ],
+      "grammar": [
+        {
+          "focus": "worry about telling",
+          "label": "worry about + 动词 ing：为做某事担心",
+          "body": "about 是介词，后接 telling。Don’t... 是否定祈使句，这里是在接手通知工作。"
+        },
+        {
+          "focus": "to confirm the time has changed",
+          "label": "to confirm：说明发邮件的目的",
+          "body": "confirm 后省略了 that，the time has changed 是确认的内容；has changed 是现在完成时，强调安排现已变更。"
+        },
+        {
+          "focus": "with an updated meeting invite",
+          "label": "with：附带……",
+          "body": "updated 是 update 的过去分词，修饰 meeting invite，指“更新过的会议邀请”。invite 这里是口语名词。真正发邮件通知大家的是这轮说话者 Anna。"
+        }
+      ]
+    },
+    "meeting13": {
+      "translation": "太好了。谢谢你，安娜。",
+      "readingSteps": [
+        {
+          "en": "Great.",
+          "zh": "太好了。"
+        },
+        {
+          "en": "Thanks, Anna.",
+          "zh": "谢谢你，安娜。"
+        }
+      ],
+      "grammar": [
+        {
+          "focus": "Thanks, Anna.",
+          "label": "称呼与感谢",
+          "body": "Thanks 是感谢，逗号后的 Anna 是被称呼的人。这一轮确认接受上一轮的通知安排。"
+        }
+      ]
+    },
+    "meeting14": {
+      "translation": "好的。很高兴这个安排对你合适。我们真的需要你参加，而且不用取消会议也很好。",
+      "readingSteps": [
+        {
+          "en": "OK.",
+          "zh": "好的。"
+        },
+        {
+          "en": "I'm happy that works for you.",
+          "zh": "很高兴那个安排适合你。"
+        },
+        {
+          "en": "We really need you there",
+          "zh": "我们真的需要你参加"
+        },
+        {
+          "en": "and it's good we don't have to cancel it.",
+          "zh": "而且不用取消会议也很好。"
+        }
+      ],
+      "grammar": [
+        {
+          "focus": "that works for you",
+          "label": "that 作主语：那个安排适合你",
+          "body": "这里 that 指改后的会议安排；works 是“行得通、合适”，不是“工作”。I’m happy 后面引出让人高兴的内容。"
+        },
+        {
+          "focus": "don't have to cancel it",
+          "label": "don’t have to：不必",
+          "body": "have to 是“必须”，否定后是“没有必要”，不是“禁止”。cancel it 指取消本次会议；对话最后确认无需取消。"
+        }
+      ]
+    },
+    "meeting15": {
+      "translation": "那到时见。这期间，祝你周末愉快。",
+      "readingSteps": [
+        {
+          "en": "See you then.",
+          "zh": "那到时见。"
+        },
+        {
+          "en": "Have a good weekend",
+          "zh": "周末愉快"
+        },
+        {
+          "en": "in the meantime.",
+          "zh": "在这期间。"
+        }
+      ],
+      "grammar": [
+        {
+          "focus": "See you then.",
+          "label": "then：到那个时候",
+          "body": "then 指下周见面时，口语里省略了 I’ll。"
+        },
+        {
+          "focus": "in the meantime",
+          "label": "in the meantime：与此同时 / 在此期间",
+          "body": "这里指从现在到下次见面之间的这段时间。不是“在平均时间里”。Have a good... 是祝福语。"
+        }
+      ]
+    },
+    "meeting16": {
+      "translation": "你也是。",
+      "readingSteps": [
+        {
+          "en": "You too.",
+          "zh": "也祝你周末愉快。"
+        }
+      ],
+      "grammar": [
+        {
+          "focus": "You too.",
+          "label": "省略重复祝福",
+          "body": "承接 Have a good weekend，完整意思是希望对方也周末愉快。too 是“也”。"
+        }
+      ]
+    }
+  },
+  "queued": true,
+  "answers": {},
+  "notes": []
+}

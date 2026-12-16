@@ -1,0 +1,1362 @@
+{
+  "id": "knowledge-economics-005",
+  "title": "第 5 课｜价格弹性：为什么有些商品一涨价就滞销，有些却照样畅销？",
+  "level": "经济学 · 微观直觉",
+  "subtitle": "同样涨价，顾客为什么反应不同？",
+  "knowledgeCourse": "economics",
+  "exam": {
+    "type": "other"
+  },
+  "source": {
+    "kind": "original",
+    "materialLabel": "原创知识讲解；咖啡店数据为假设，非真实观测",
+    "library": [
+      {
+        "label": "OpenStax, Principles of Economics 3e, 5.1: Price Elasticity of Demand and Price Elasticity of Supply",
+        "url": "https://openstax.org/books/principles-economics-3e/pages/5-1-price-elasticity-of-demand-and-price-elasticity-of-supply"
+      },
+      {
+        "label": "OpenStax, Principles of Economics 3e, 5.3: Elasticity and Pricing",
+        "url": "https://openstax.org/books/principles-economics-3e/pages/5-3-elasticity-and-pricing"
+      }
+    ]
+  },
+  "paragraphs": [
+    {
+      "label": "P1",
+      "sentences": [
+        {
+          "sid": "p1s1",
+          "html": "A coffee shop raises the price of a drink from ten dollars to twelve."
+        },
+        {
+          "sid": "p1s2",
+          "html": "Will the owner earn more money or watch customers disappear?"
+        },
+        {
+          "sid": "p1s3",
+          "html": "The answer depends not just on the new price, but on how strongly customers react to it."
+        },
+        {
+          "sid": "p1s4",
+          "html": "Economists call that responsiveness the price elasticity of demand."
+        }
+      ]
+    },
+    {
+      "label": "P2",
+      "sentences": [
+        {
+          "sid": "p2s1",
+          "html": "Imagine that the shop previously sold 100 drinks a day at ten dollars each, bringing in 1,000 dollars."
+        },
+        {
+          "sid": "p2s2",
+          "html": "In one hypothetical outcome, only 60 drinks sell at the new price, so daily revenue falls to 720 dollars."
+        },
+        {
+          "sid": "p2s3",
+          "html": "The extra two dollars on each drink cannot make up for the forty sales that vanished."
+        },
+        {
+          "sid": "p2s4",
+          "html": "In a different hypothetical outcome, 90 drinks sell, and revenue rises to 1,080 dollars."
+        },
+        {
+          "sid": "p2s5",
+          "html": "The price change is the same; the size of the response makes the difference."
+        }
+      ]
+    },
+    {
+      "label": "P3",
+      "sentences": [
+        {
+          "sid": "p3s1",
+          "html": "Elasticity compares the percentage change in quantity demanded with the percentage change in price, holding other influences constant."
+        },
+        {
+          "sid": "p3s2",
+          "html": "Economists usually report demand elasticity as a positive number, although price and quantity normally move in opposite directions."
+        },
+        {
+          "sid": "p3s3",
+          "html": "Above one means elastic demand: quantity responds proportionally more than price."
+        },
+        {
+          "sid": "p3s4",
+          "html": "Below one means inelastic demand: quantity responds proportionally less; it does not mean that customers do not respond at all."
+        }
+      ]
+    },
+    {
+      "label": "P4",
+      "sentences": [
+        {
+          "sid": "p4s1",
+          "html": "For a change between two prices, the midpoint method uses the average of the starting and ending values as the base for each percentage change."
+        },
+        {
+          "sid": "p4s2",
+          "html": "This gives the same elasticity whether we calculate from ten to twelve dollars or travel back from twelve to ten."
+        },
+        {
+          "sid": "p4s3",
+          "html": "In our first example, the price rises by about 18.2 percent and quantity falls by 50 percent using those midpoint bases."
+        },
+        {
+          "sid": "p4s4",
+          "html": "Dividing 50 by 18.2 gives an elasticity of about 2.75, so demand is elastic over that interval."
+        },
+        {
+          "sid": "p4s5",
+          "html": "In the second example, quantity falls by about 10.5 percent on the same basis, giving an elasticity of about 0.58: demand is inelastic over that interval."
+        }
+      ]
+    },
+    {
+      "label": "P5",
+      "sentences": [
+        {
+          "sid": "p5s1",
+          "html": "The choice of alternatives is a big part of the story."
+        },
+        {
+          "sid": "p5s2",
+          "html": "If another cafe offers a similar drink next door, a customer can switch when the first cafe raises its price."
+        },
+        {
+          "sid": "p5s3",
+          "html": "But if every cafe raises its price, switching between them no longer avoids the increase; customers must instead make coffee at home, buy something else, or go without."
+        },
+        {
+          "sid": "p5s4",
+          "html": "Demand for one cafe's drink may therefore be more elastic than demand for coffee from cafes as a whole."
+        }
+      ]
+    },
+    {
+      "label": "P6",
+      "sentences": [
+        {
+          "sid": "p6s1",
+          "html": "Time also matters: people may have few convenient alternatives today but find more ways to adjust over months or years."
+        },
+        {
+          "sid": "p6s2",
+          "html": "A driver facing higher fuel prices may still drive to work this week, then later choose a more efficient car or move closer to a bus route."
+        },
+        {
+          "sid": "p6s3",
+          "html": "The importance of the expense to a household budget and whether a product feels necessary can matter too."
+        },
+        {
+          "sid": "p6s4",
+          "html": "These are reasons to investigate a particular market, not guarantees that every necessity has the same elasticity."
+        }
+      ]
+    },
+    {
+      "label": "P7",
+      "sentences": [
+        {
+          "sid": "p7s1",
+          "html": "There are two important catches before the shop owner uses this idea."
+        },
+        {
+          "sid": "p7s2",
+          "html": "First, revenue is price times quantity sold, while profit also subtracts costs; a rise in revenue does not by itself prove that profit rose."
+        },
+        {
+          "sid": "p7s3",
+          "html": "Second, a sales drop after a price increase does not prove the price caused the whole drop: bad weather, a new competitor, or a holiday ending could also matter."
+        },
+        {
+          "sid": "p7s4",
+          "html": "To estimate the effect of price, the owner needs evidence that separates its influence from those other changes."
+        },
+        {
+          "sid": "p7s5",
+          "html": "Elasticity is a useful description of a response in a particular market and price range, not a magic number printed on a product forever."
+        }
+      ]
+    }
+  ],
+  "questions": [],
+  "sentenceAnalysis": {
+    "p1s1": {
+      "translation": "一家咖啡店把一款饮品的价格从十美元涨到十二美元。",
+      "readingSteps": [
+        {
+          "role": "主干",
+          "en": "A coffee shop raises the price of a drink",
+          "zh": "一家咖啡店提高一款饮品的价格"
+        },
+        {
+          "role": "价格变化范围",
+          "en": "from ten dollars to twelve.",
+          "zh": "从十美元涨到十二美元"
+        }
+      ],
+      "grammar": [
+        {
+          "label": "价格范围与省略",
+          "focus": "from ten dollars to twelve",
+          "body": "主语 A coffee shop，谓语 raises，宾语是 the price of a drink。from A to B 表示从原价到新价；twelve 后省略了与前面相同的 dollars，不能理解成涨了十二美元。"
+        }
+      ],
+      "vocab": [],
+      "phrases": [
+        {
+          "en": "from ten dollars to twelve",
+          "zh": "从十美元到十二美元",
+          "note": "from 表示起点，to 表示终点；后一个 dollars 省略"
+        }
+      ]
+    },
+    "p1s2": {
+      "translation": "店主会赚到更多收入，还是眼看着顾客流失？",
+      "readingSteps": [
+        {
+          "role": "疑问句 · 第一种结果",
+          "en": "Will the owner earn more money",
+          "zh": "店主会赚到更多钱"
+        },
+        {
+          "role": "并列结果",
+          "en": "or watch customers disappear?",
+          "zh": "还是眼看顾客流失"
+        }
+      ],
+      "grammar": [
+        {
+          "label": "选择疑问句与宾补",
+          "focus": "earn more money or watch customers disappear",
+          "body": "Will 提到主语 the owner 前构成疑问，or 并列 earn 与 watch 两种结果，共用主语和 Will。watch 后的 customers 是宾语，disappear 是不带 to 的动词，表示看着顾客流失。"
+        }
+      ],
+      "vocab": [],
+      "phrases": [
+        {
+          "en": "watch customers disappear",
+          "zh": "眼看顾客流失",
+          "note": "watch + 宾语 + 动词原形，强调看到动作发生"
+        }
+      ]
+    },
+    "p1s3": {
+      "translation": "答案不仅取决于新价格，还取决于顾客对这一价格的反应有多强烈。",
+      "plainExplain": "涨价每卖出一杯能多收钱，但也可能因此少卖出一些。究竟哪股力量更大，要看顾客会减少多少购买。",
+      "readingSteps": [
+        {
+          "role": "主干",
+          "en": "The answer depends not just on the new price,",
+          "zh": "答案不只取决于新价格"
+        },
+        {
+          "role": "并列依赖因素",
+          "en": "but on how strongly customers react to it.",
+          "zh": "还取决于顾客对它的反应强度"
+        }
+      ],
+      "grammar": [
+        {
+          "label": "并列介词短语与间接疑问",
+          "focus": "not just on the new price, but on how strongly customers react to it",
+          "body": "depends on 意为取决于；not just on A, but on B 并列两个因素，第二个 on 的宾语是 how strongly 引导的从句。it 回指 the new price；从句用陈述语序 customers react，不倒装。"
+        }
+      ],
+      "vocab": [],
+      "phrases": [
+        {
+          "en": "depends not just on the new price, but on",
+          "zh": "不仅取决于新价格，还取决于",
+          "note": "not just ... but ... 连接两个并列的 on 短语"
+        }
+      ]
+    },
+    "p1s4": {
+      "translation": "经济学家把这种反应程度称为需求价格弹性。",
+      "readingSteps": [
+        {
+          "role": "主干",
+          "en": "Economists call that responsiveness",
+          "zh": "经济学家把这种反应程度称为"
+        },
+        {
+          "role": "宾语补足语",
+          "en": "the price elasticity of demand.",
+          "zh": "需求价格弹性"
+        }
+      ],
+      "grammar": [
+        {
+          "label": "call 的宾语补足语",
+          "focus": "call that responsiveness the price elasticity of demand",
+          "body": "call A B 是把 A 称为 B：that responsiveness 是宾语，the price elasticity of demand 是给它的名称，不是第二个动作。that 指前句顾客对涨价的反应程度。"
+        }
+      ],
+      "vocab": [
+        {
+          "word": "responsiveness",
+          "pos": "n.",
+          "zh": "反应程度",
+          "note": "这里指需求量对价格变化的敏感程度。"
+        },
+        {
+          "word": "elasticity",
+          "pos": "n.",
+          "zh": "弹性",
+          "note": "衡量一种量对另一种量变化的相对反应。"
+        }
+      ],
+      "phrases": [
+        {
+          "en": "the price elasticity of demand",
+          "zh": "需求价格弹性",
+          "note": "完整术语，指需求量对价格变化的相对敏感程度"
+        }
+      ],
+      "plainExplain": "这里给刚才问的‘顾客对涨价反应有多大’起了专业名称。注意它衡量的是反应强弱，不是饮品本身的价格高低。"
+    },
+    "p2s1": {
+      "translation": "假设这家店之前每天以每杯十美元的价格卖出一百杯饮品，收入为一千美元。",
+      "readingSteps": [
+        {
+          "role": "祈使句引出假设",
+          "en": "Imagine that the shop previously sold 100 drinks a day",
+          "zh": "假设这家店之前每天卖出一百杯"
+        },
+        {
+          "role": "价格",
+          "en": "at ten dollars each,",
+          "zh": "每杯十美元"
+        },
+        {
+          "role": "现在分词 · 结果",
+          "en": "bringing in 1,000 dollars.",
+          "zh": "带来一千美元的收入"
+        }
+      ],
+      "grammar": [
+        {
+          "label": "that 宾语从句与分词结果",
+          "focus": "bringing in 1,000 dollars",
+          "body": "Imagine 后的 that 从句是假设内容，主干是 the shop sold 100 drinks；at ten dollars each 是每杯售价。逗号后的 bringing in 补充前面销售带来的结果，不是另一家店在赚钱。"
+        }
+      ],
+      "vocab": [],
+      "phrases": [
+        {
+          "en": "bring in",
+          "zh": "带来（收入）",
+          "note": "指销售带来的钱，不等同于利润。"
+        },
+        {
+          "en": "bringing in 1,000 dollars",
+          "zh": "带来一千美元收入",
+          "note": "bring in 可指取得收入，不等同于扣除成本后的利润"
+        }
+      ],
+      "plainExplain": "这里先建立涨价前的参照：100 杯乘每杯 10 美元，收入是 1000 美元。后面的两种假设都会拿这个数字比较。"
+    },
+    "p2s2": {
+      "translation": "在一种假设结果中，新价格下只卖出六十杯，因此每天的收入降至七百二十美元。",
+      "readingSteps": [
+        {
+          "role": "假设情景",
+          "en": "In one hypothetical outcome,",
+          "zh": "在一种假设结果中"
+        },
+        {
+          "role": "主干",
+          "en": "only 60 drinks sell at the new price,",
+          "zh": "新价格下只卖出六十杯"
+        },
+        {
+          "role": "结果",
+          "en": "so daily revenue falls to 720 dollars.",
+          "zh": "因此每日收入降到七百二十美元"
+        }
+      ],
+      "grammar": [
+        {
+          "label": "主动形式表达售出与因果并列",
+          "focus": "only 60 drinks sell at the new price, so daily revenue falls to 720 dollars",
+          "body": "only 限定 60 drinks，表示只卖出这么多杯；sell 在此用主动形式表示商品售出。so 连接收入下降的结果，falls to 指降到 720，而不是下降了 720。"
+        }
+      ],
+      "vocab": [
+        {
+          "word": "hypothetical",
+          "pos": "adj.",
+          "zh": "假设的",
+          "note": "这组数字是为了说明机制而设，并非真实店铺数据。"
+        },
+        {
+          "word": "revenue",
+          "pos": "n.",
+          "zh": "收入、营业收入",
+          "note": "本例为售价乘销量，还没有扣除成本。"
+        }
+      ],
+      "phrases": [
+        {
+          "en": "falls to 720 dollars",
+          "zh": "降到 720 美元",
+          "note": "fall to 接最终数值"
+        }
+      ],
+      "plainExplain": "这是作者虚构的第一种涨价结果：12 美元乘 60 杯等于 720 美元。拿前面的 1000 美元一比，收入少了 280 美元。"
+    },
+    "p2s3": {
+      "translation": "每杯多收的两美元，补不回流失的四十杯销量。",
+      "plainExplain": "旧收入是 10 × 100 = 1,000；新收入是 12 × 60 = 720。虽然每杯更贵，但顾客少得太多，总收入反而少了。",
+      "readingSteps": [
+        {
+          "role": "主语",
+          "en": "The extra two dollars on each drink",
+          "zh": "每杯多收的两美元"
+        },
+        {
+          "role": "谓语与宾语",
+          "en": "cannot make up for the forty sales",
+          "zh": "无法弥补流失的四十杯销量"
+        },
+        {
+          "role": "定语从句",
+          "en": "that vanished.",
+          "zh": "这些销量消失了"
+        }
+      ],
+      "grammar": [
+        {
+          "label": "关系代词与指代",
+          "focus": "the forty sales that vanished",
+          "body": "主句主语是 The extra two dollars on each drink，谓语 cannot make up for 意为无法弥补。that 引导定语从句修饰 sales，并在从句中作 vanished 的主语；它指失去的销量，不指美元。"
+        }
+      ],
+      "vocab": [],
+      "phrases": [
+        {
+          "en": "make up for",
+          "zh": "弥补",
+          "note": "这里指高售价带来的额外收入不足以抵消销量减少。"
+        }
+      ]
+    },
+    "p2s4": {
+      "translation": "在另一种假设结果中，卖出九十杯，收入升至一千零八十美元。",
+      "readingSteps": [
+        {
+          "role": "另一种假设情景",
+          "en": "In a different hypothetical outcome,",
+          "zh": "在另一种假设结果中"
+        },
+        {
+          "role": "并列主干",
+          "en": "90 drinks sell, and revenue rises to 1,080 dollars.",
+          "zh": "卖出九十杯，收入升至一千零八十美元"
+        }
+      ],
+      "grammar": [
+        {
+          "label": "and 连接两个完整分句",
+          "focus": "90 drinks sell, and revenue rises to 1,080 dollars",
+          "body": "and 两边各有自己的主语与谓语：90 drinks sell 和 revenue rises。rises to 给出最终收入 1080 美元，不表示增加了 1080；开头的不同假设提醒这不是上一种情况的延续。"
+        }
+      ],
+      "vocab": [],
+      "phrases": [
+        {
+          "en": "rises to 1,080 dollars",
+          "zh": "升到 1080 美元",
+          "note": "to 后是最终值，区别于 rise by 表示增加的数量"
+        }
+      ],
+      "plainExplain": "这次同样从 10 涨到 12 美元，但假设销量只降到 90 杯。12 乘 90 是 1080，比原先的 1000 多，与前一情景形成对照。"
+    },
+    "p2s5": {
+      "translation": "价格变化相同，结果不同是因为顾客反应的幅度不同。",
+      "readingSteps": [
+        {
+          "role": "分号前的分句",
+          "en": "The price change is the same;",
+          "zh": "价格变化相同"
+        },
+        {
+          "role": "分号后的分句",
+          "en": "the size of the response makes the difference.",
+          "zh": "反应的幅度决定了结果的差异"
+        }
+      ],
+      "grammar": [
+        {
+          "label": "名词中心词与分号",
+          "focus": "the size of the response makes the difference",
+          "body": "分号连接两个意义紧密的完整分句。后句主语中心词是 size，of the response 说明什么的幅度；makes the difference 表示造成结果差异，不是字面‘制造差价’。"
+        }
+      ],
+      "vocab": [],
+      "phrases": [
+        {
+          "en": "makes the difference",
+          "zh": "造成结果差异",
+          "note": "这里指顾客反应幅度不同，让收入一升一降"
+        }
+      ],
+      "plainExplain": "两种情况涨价幅度完全一样，差别只在少卖了多少杯。作者借此指出，想知道收入怎样变，要同时看价格和销量。"
+    },
+    "p3s1": {
+      "translation": "在其他影响因素不变的条件下，弹性比较需求量的百分比变化和价格的百分比变化。",
+      "plainExplain": "不是简单比较少卖了多少杯和涨了多少美元，而是看它们相对原有规模各变化了多少。这里先假定天气、竞争等其他因素没有改变。",
+      "readingSteps": [
+        {
+          "role": "主干",
+          "en": "Elasticity compares the percentage change in quantity demanded",
+          "zh": "弹性比较需求量的百分比变化"
+        },
+        {
+          "role": "比较对象",
+          "en": "with the percentage change in price,",
+          "zh": "与价格的百分比变化"
+        },
+        {
+          "role": "独立条件",
+          "en": "holding other influences constant.",
+          "zh": "假定其他影响保持不变"
+        }
+      ],
+      "grammar": [
+        {
+          "label": "现在分词表条件",
+          "focus": "holding other influences constant",
+          "body": "主干是 Elasticity compares A with B，A、B 分别是需求量和价格的百分比变化。句末 holding 表示分析时附带的条件：把其他影响因素视为不变，并不是现实里天气永远不会变化。"
+        }
+      ],
+      "vocab": [
+        {
+          "word": "quantity demanded",
+          "pos": "n.",
+          "zh": "需求量",
+          "note": "在特定价格及其他条件下，消费者愿意并有能力购买的数量。"
+        }
+      ],
+      "phrases": [
+        {
+          "en": "holding other influences constant",
+          "zh": "保持其他影响因素不变",
+          "note": "分析某个因素时暂时固定其他条件，便于单独考察价格的影响"
+        }
+      ]
+    },
+    "p3s2": {
+      "translation": "尽管价格和需求量通常朝相反方向变化，经济学家报告需求弹性时通常使用正数。",
+      "plainExplain": "价格上涨时需求量通常下降，所以相除会得到负数。为了方便比较反应强弱，通常报告它的绝对值。",
+      "readingSteps": [
+        {
+          "role": "主句",
+          "en": "Economists usually report demand elasticity as a positive number,",
+          "zh": "经济学家通常把需求弹性写成正数"
+        },
+        {
+          "role": "让步从句",
+          "en": "although price and quantity normally move in opposite directions.",
+          "zh": "尽管价格和数量通常反向变化"
+        }
+      ],
+      "grammar": [
+        {
+          "label": "although 让步从句",
+          "focus": "although price and quantity normally move in opposite directions",
+          "body": "主句是 Economists report demand elasticity as a positive number；although 引出看似相反的事实：价格和数量通常反向。usually 和 normally 均表示通常，不是所有情形都必然如此。"
+        }
+      ],
+      "vocab": [],
+      "phrases": [
+        {
+          "en": "move in opposite directions",
+          "zh": "朝相反方向变化",
+          "note": "此处指价格通常上涨时需求量下降，反之亦然"
+        }
+      ]
+    },
+    "p3s3": {
+      "translation": "大于一表示需求富有弹性：需求量变化的百分比大于价格变化的百分比。",
+      "readingSteps": [
+        {
+          "role": "主干",
+          "en": "Above one means elastic demand:",
+          "zh": "大于一意味着需求富有弹性"
+        },
+        {
+          "role": "冒号后的解释",
+          "en": "quantity responds proportionally more than price.",
+          "zh": "需求量的相对变化幅度更大"
+        }
+      ],
+      "grammar": [
+        {
+          "label": "比较结构与省略",
+          "focus": "quantity responds proportionally more than price",
+          "body": "冒号前的 Above one 指弹性数值大于 1，并非价格大于 1。后面 more than price 是简化比较，指数量的百分比变化幅度比价格变化幅度大，不是拿杯数直接减美元。"
+        }
+      ],
+      "vocab": [
+        {
+          "word": "elastic",
+          "pos": "adj.",
+          "zh": "富有弹性的",
+          "note": "这里指需求量变化百分比的绝对值大于价格变化百分比。"
+        }
+      ],
+      "phrases": [
+        {
+          "en": "elastic demand",
+          "zh": "富有弹性的需求",
+          "note": "需求量的百分比变化幅度大于价格的百分比变化幅度"
+        }
+      ],
+      "plainExplain": "例如价格相对上涨约 18%，销量却相对下降 50%，反应幅度更大，弹性就超过 1。冒号后是在解释‘富有弹性’的含义。"
+    },
+    "p3s4": {
+      "translation": "小于一表示需求缺乏弹性：需求量的相对变化幅度更小；这并不意味着顾客毫无反应。",
+      "readingSteps": [
+        {
+          "role": "主干",
+          "en": "Below one means inelastic demand:",
+          "zh": "小于一意味着需求缺乏弹性"
+        },
+        {
+          "role": "解释",
+          "en": "quantity responds proportionally less;",
+          "zh": "需求量的相对变化较小"
+        },
+        {
+          "role": "限定",
+          "en": "it does not mean that customers do not respond at all.",
+          "zh": "并不是说顾客完全没有反应"
+        }
+      ],
+      "grammar": [
+        {
+          "label": "否定谓语与宾语从句",
+          "focus": "it does not mean that customers do not respond at all",
+          "body": "it 指前面‘弹性小于一’这一判断。does not mean 否定‘意味着’，that 从句中 do not respond at all 表示‘完全不反应’；整句强调反应较小不等于反应为零。"
+        }
+      ],
+      "vocab": [
+        {
+          "word": "inelastic",
+          "pos": "adj.",
+          "zh": "缺乏弹性的",
+          "note": "反应较小，不等于零反应。"
+        }
+      ],
+      "phrases": [
+        {
+          "en": "respond at all",
+          "zh": "有任何反应",
+          "note": "at all 与否定连用，强调‘一点也不’；并非所有顾客不变"
+        }
+      ],
+      "plainExplain": "‘缺乏弹性’只是说销量的百分比反应较小，不是说涨价后仍然一杯不少。它紧接上一句，纠正对 inelastic 的常见误解。"
+    },
+    "p4s1": {
+      "translation": "计算两个价格之间的变化时，中点法以起始值和终止值的平均数为基数，分别计算价格和需求量的百分比变化。",
+      "plainExplain": "价格的基数是（10 + 12）÷ 2 = 11；第一种销量情景的基数是（100 + 60）÷ 2 = 80。变化量分别除以各自的平均数，再把两个百分比相除。",
+      "readingSteps": [
+        {
+          "role": "适用范围",
+          "en": "For a change between two prices,",
+          "zh": "对于两个价格之间的变化"
+        },
+        {
+          "role": "主干",
+          "en": "the midpoint method uses the average of the starting and ending values",
+          "zh": "中点法使用起始值和终止值的平均数"
+        },
+        {
+          "role": "用途",
+          "en": "as the base for each percentage change.",
+          "zh": "作为各自百分比变化的基数"
+        }
+      ],
+      "grammar": [
+        {
+          "label": "use A as B 与并列修饰",
+          "focus": "uses the average of the starting and ending values as the base",
+          "body": "主干是 the midpoint method uses A as B，意为把 A 用作 B；A 是起始值和终止值的平均数，B 是计算基数。starting 和 ending 并列修饰 values，不能把平均数误当成变化量。"
+        }
+      ],
+      "vocab": [
+        {
+          "word": "midpoint method",
+          "pos": "n.",
+          "zh": "中点法",
+          "note": "对价格和数量分别用起点与终点的平均值作为百分比计算基数。"
+        }
+      ],
+      "phrases": [
+        {
+          "en": "the midpoint method",
+          "zh": "中点法",
+          "note": "价格和数量分别用各自起止值的平均数作为计算百分比的基数"
+        }
+      ]
+    },
+    "p4s2": {
+      "translation": "因此，无论我们从十美元算到十二美元，还是从十二美元反过来算到十美元，算出的弹性都一样。",
+      "readingSteps": [
+        {
+          "role": "主句",
+          "en": "This gives the same elasticity",
+          "zh": "这样会得到相同的弹性"
+        },
+        {
+          "role": "选择情况",
+          "en": "whether we calculate from ten to twelve dollars",
+          "zh": "无论从十美元算到十二美元"
+        },
+        {
+          "role": "并列情况",
+          "en": "or travel back from twelve to ten.",
+          "zh": "还是从十二美元反算到十美元"
+        }
+      ],
+      "grammar": [
+        {
+          "label": "whether ... or ... 让步",
+          "focus": "whether we calculate from ten to twelve dollars or travel back from twelve to ten",
+          "body": "This 指前句用中点作基数的方法；whether A or B 表示无论采用哪一方向。calculate 与 travel back 并列，后者是比喻反向计算，不是真的旅行；两个方向用相同中点。"
+        }
+      ],
+      "vocab": [],
+      "phrases": [
+        {
+          "en": "whether we calculate from ten to twelve dollars or travel back from twelve to ten",
+          "zh": "无论正向算还是反向算",
+          "note": "whether ... or ... 引出两种情况，主句结论对两者都成立"
+        }
+      ],
+      "plainExplain": "因为 10 和 12 的平均数都是 11，反着计算时分母不会变。这样在同一价格区间内，往上算和往回算得到的弹性大小一致。"
+    },
+    "p4s3": {
+      "translation": "在第一种假设中，使用各自的中点基数，价格上涨约 18.2%，需求量下降 50%。",
+      "plainExplain": "价格变化是 2 ÷ 11，约为 18.2%；销量变化的绝对值是 40 ÷ 80，等于 50%。这与拿起始值作分母算出的百分比不同。",
+      "readingSteps": [
+        {
+          "role": "情景",
+          "en": "In our first example,",
+          "zh": "在第一个例子里"
+        },
+        {
+          "role": "并列主干",
+          "en": "the price rises by about 18.2 percent and quantity falls by 50 percent",
+          "zh": "价格上涨约 18.2%，数量下降 50%"
+        },
+        {
+          "role": "计算方法",
+          "en": "using those midpoint bases.",
+          "zh": "使用这些中点基数"
+        }
+      ],
+      "grammar": [
+        {
+          "label": "分词短语说明计算方法",
+          "focus": "using those midpoint bases",
+          "body": "主句有 price rises 和 quantity falls 两个并列分句，by 后是各自变化幅度。using 引出这些百分比的计算方法，those midpoint bases 回指前面价格与销量分别计算的中点。"
+        }
+      ],
+      "vocab": [],
+      "phrases": [
+        {
+          "en": "rises by about 18.2 percent",
+          "zh": "上升约 18.2%",
+          "note": "by 后表示变化幅度，不表示变动后的最终价格"
+        }
+      ]
+    },
+    "p4s4": {
+      "translation": "用 50 除以 18.2，得到约 2.75 的弹性，因此在这一价格区间内需求富有弹性。",
+      "readingSteps": [
+        {
+          "role": "主语 · 动名词",
+          "en": "Dividing 50 by 18.2",
+          "zh": "用 50 除以 18.2"
+        },
+        {
+          "role": "谓语",
+          "en": "gives an elasticity of about 2.75,",
+          "zh": "得到约 2.75 的弹性"
+        },
+        {
+          "role": "结论",
+          "en": "so demand is elastic over that interval.",
+          "zh": "因此该区间需求富有弹性"
+        }
+      ],
+      "grammar": [
+        {
+          "label": "动名词作主语与结果",
+          "focus": "Dividing 50 by 18.2 gives an elasticity of about 2.75",
+          "body": "Dividing 50 by 18.2 整体作主语，表示‘用 50 除以 18.2 这件事’；gives 是谓语。so 引出依据计算得出的结论，that interval 指正在分析的价格区间。"
+        }
+      ],
+      "vocab": [
+        {
+          "word": "interval",
+          "pos": "n.",
+          "zh": "区间",
+          "note": "指这里讨论的两个价格及对应数量之间的范围。"
+        }
+      ],
+      "phrases": [
+        {
+          "en": "Dividing 50 by 18.2",
+          "zh": "用 50 除以 18.2",
+          "note": "divide A by B：A 是被除数，B 是除数"
+        }
+      ],
+      "plainExplain": "把需求量变化的 50% 除以价格变化的约 18.2%，结果约 2.75。这个数大于 1，所以这里的需求被称为富有弹性。"
+    },
+    "p4s5": {
+      "translation": "在第二个例子中，以同样的方法计算，需求量下降约 10.5%，弹性约为 0.58：这一区间的需求缺乏弹性。",
+      "plainExplain": "销量从 100 降到 90，中点是 95，因此下降约 10 ÷ 95 = 10.5%。再除以价格变化约 18.2%，结果约为 0.58。",
+      "readingSteps": [
+        {
+          "role": "情景与变化",
+          "en": "In the second example, quantity falls by about 10.5 percent",
+          "zh": "在第二个例子里，数量下降约 10.5%"
+        },
+        {
+          "role": "计算条件",
+          "en": "on the same basis,",
+          "zh": "使用相同的计算基数方法"
+        },
+        {
+          "role": "结果",
+          "en": "giving an elasticity of about 0.58:",
+          "zh": "得出约 0.58 的弹性"
+        },
+        {
+          "role": "结论",
+          "en": "demand is inelastic over that interval.",
+          "zh": "该区间的需求缺乏弹性"
+        }
+      ],
+      "grammar": [
+        {
+          "label": "分词表结果与冒号解释",
+          "focus": "giving an elasticity of about 0.58",
+          "body": "主句是 quantity falls by about 10.5 percent；on the same basis 指沿用同样的中点算法。giving 引出由此算出的弹性结果，冒号后进一步解释该数值对应的弹性类别。"
+        }
+      ],
+      "vocab": [],
+      "phrases": [
+        {
+          "en": "on the same basis",
+          "zh": "按同样的计算基准",
+          "note": "指沿用中点法，不是把上一情景的数量中点 80 直接套到这里"
+        }
+      ]
+    },
+    "p5s1": {
+      "translation": "有没有替代选择，是其中一个重要原因。",
+      "readingSteps": [
+        {
+          "role": "主语 · 名词短语",
+          "en": "The choice of alternatives",
+          "zh": "替代选项的选择"
+        },
+        {
+          "role": "系动词与表语",
+          "en": "is a big part of the story.",
+          "zh": "是理解这个现象的重要一环"
+        }
+      ],
+      "grammar": [
+        {
+          "label": "of 短语与比喻",
+          "focus": "The choice of alternatives is a big part of the story",
+          "body": "主语中心词是 choice，of alternatives 说明选择的内容，is 连接后面的表语。a big part of the story 是习惯说法，指理解现象的重要部分，不是说真的有一本故事书。"
+        }
+      ],
+      "vocab": [
+        {
+          "word": "alternatives",
+          "pos": "n.",
+          "zh": "替代选择",
+          "note": "顾客为了满足相同需要可以改选的其他商品或做法。"
+        }
+      ],
+      "phrases": [
+        {
+          "en": "a big part of the story",
+          "zh": "解释问题的重要部分",
+          "note": "story 在这里泛指事情的全貌，而非虚构故事"
+        }
+      ],
+      "plainExplain": "前面算出了不同的销量反应，这里开始解释为什么反应会不同：顾客有没有方便的替代品是关键因素之一。"
+    },
+    "p5s2": {
+      "translation": "如果隔壁咖啡馆也卖相似的饮品，第一家店涨价时，顾客就可以换一家。",
+      "readingSteps": [
+        {
+          "role": "条件从句",
+          "en": "If another cafe offers a similar drink next door,",
+          "zh": "如果隔壁另一家咖啡馆提供类似饮品"
+        },
+        {
+          "role": "主句",
+          "en": "a customer can switch",
+          "zh": "顾客可以换一家"
+        },
+        {
+          "role": "时间从句",
+          "en": "when the first cafe raises its price.",
+          "zh": "当第一家店涨价时"
+        }
+      ],
+      "grammar": [
+        {
+          "label": "条件从句、时间从句与指代",
+          "focus": "a customer can switch when the first cafe raises its price",
+          "body": "If 从句先设定隔壁有类似饮品的条件；主句是 a customer can switch，when 从句说明什么时候换店。its 指 the first cafe 的，不是指顾客或隔壁店。"
+        }
+      ],
+      "vocab": [],
+      "phrases": [
+        {
+          "en": "raises its price",
+          "zh": "提高它的价格",
+          "note": "its 回指第一家咖啡馆，price 指该店饮品售价"
+        }
+      ],
+      "plainExplain": "当一家店涨价，而隔壁还有类似选择时，顾客可以转去另一家。替代选项越方便，原店就越可能因为涨价失去顾客。"
+    },
+    "p5s3": {
+      "translation": "但如果所有咖啡馆都涨价，在它们之间换店就不能再避开涨价；顾客得改为在家煮咖啡、买别的东西，或者干脆不买。",
+      "plainExplain": "一间店与整个市场的替代选择不一样：一家涨价时可以换隔壁；大家都涨价，就得考虑咖啡店以外的选择。",
+      "readingSteps": [
+        {
+          "role": "条件从句",
+          "en": "But if every cafe raises its price,",
+          "zh": "但如果每家咖啡馆都涨价"
+        },
+        {
+          "role": "主句",
+          "en": "switching between them no longer avoids the increase;",
+          "zh": "在它们之间换店就无法避开涨价"
+        },
+        {
+          "role": "并列结果",
+          "en": "customers must instead make coffee at home, buy something else, or go without.",
+          "zh": "顾客只能改为在家煮、买其他东西或放弃购买"
+        }
+      ],
+      "grammar": [
+        {
+          "label": "动名词主语、代词和并列",
+          "focus": "switching between them no longer avoids the increase",
+          "body": "if 从句设定所有咖啡馆都涨价；switching between them 整体作主语，them 指咖啡馆，no longer 表示不再。分号后 must 统领并列的 make、buy 和 go，列出其他应对选项。"
+        }
+      ],
+      "vocab": [],
+      "phrases": [
+        {
+          "en": "go without",
+          "zh": "没有也将就；放弃购买",
+          "note": "此处指不买咖啡店的咖啡。"
+        },
+        {
+          "en": "switching between them",
+          "zh": "在它们之间换来换去",
+          "note": "them 指前面的各家咖啡馆，而非不同饮品"
+        }
+      ]
+    },
+    "p5s4": {
+      "translation": "因此，单家咖啡馆饮品的需求可能比咖啡馆咖啡的整体需求更富有弹性。",
+      "readingSteps": [
+        {
+          "role": "主语",
+          "en": "Demand for one cafe's drink",
+          "zh": "对一家咖啡馆饮品的需求"
+        },
+        {
+          "role": "比较判断",
+          "en": "may therefore be more elastic than demand for coffee from cafes as a whole.",
+          "zh": "因此可能比整个咖啡馆市场的咖啡需求更有弹性"
+        }
+      ],
+      "grammar": [
+        {
+          "label": "比较对象与情态词",
+          "focus": "may therefore be more elastic than demand for coffee from cafes as a whole",
+          "body": "主语是 Demand for one cafe's drink；more elastic than 引出比较对象 demand for coffee from cafes as a whole，把单店饮品需求与整个咖啡馆咖啡市场的需求作比较。may 表示可能而非必然，不能理解成对所有市场的保证。"
+        }
+      ],
+      "vocab": [],
+      "phrases": [
+        {
+          "en": "as a whole",
+          "zh": "作为整体",
+          "note": "与前面的单家店形成对比。"
+        }
+      ],
+      "plainExplain": "对单店来说，隔壁咖啡馆也是替代品；对整个咖啡馆市场来说，顾客要换到市场之外。替代范围不同，因此需求反应可能不同。"
+    },
+    "p6s1": {
+      "translation": "时间也很重要：人们今天可能几乎没有方便的替代方案，但几个月或几年后可能找到更多调整办法。",
+      "readingSteps": [
+        {
+          "role": "主句",
+          "en": "Time also matters:",
+          "zh": "时间也很重要"
+        },
+        {
+          "role": "现状",
+          "en": "people may have few convenient alternatives today",
+          "zh": "人们今天可能缺少方便的替代选择"
+        },
+        {
+          "role": "后续变化",
+          "en": "but find more ways to adjust over months or years.",
+          "zh": "但经过几个月或几年能找到更多调整办法"
+        }
+      ],
+      "grammar": [
+        {
+          "label": "并列谓语共用情态动词",
+          "focus": "people may have few convenient alternatives today but find more ways to adjust over months or years",
+          "body": "冒号前 Time matters 提出主题；冒号后 people may 统领并列的 have 和 find，but 对比现在与较长时间后。few 表示很少而非完全没有，over months or years 指几个月或几年间。"
+        }
+      ],
+      "vocab": [],
+      "phrases": [
+        {
+          "en": "ways to adjust",
+          "zh": "调整办法",
+          "note": "to adjust 修饰 ways，说明是哪一类办法"
+        }
+      ],
+      "plainExplain": "短期内改变习惯不容易，但时间长了可能找到新方案。这里把上一段的替代品思路再加上‘需要多久才能调整’这一条件。"
+    },
+    "p6s2": {
+      "translation": "面对油价上涨，一位司机这周可能仍要开车上班，但以后可能选择更省油的车，或搬到离公交线路更近的地方。",
+      "readingSteps": [
+        {
+          "role": "主语及后置修饰",
+          "en": "A driver facing higher fuel prices",
+          "zh": "面对更高油价的一位司机"
+        },
+        {
+          "role": "短期反应",
+          "en": "may still drive to work this week,",
+          "zh": "这周可能仍开车上班"
+        },
+        {
+          "role": "长期选择",
+          "en": "then later choose a more efficient car or move closer to a bus route.",
+          "zh": "以后再选择更省油的车或搬近公交线路"
+        }
+      ],
+      "grammar": [
+        {
+          "label": "分词后置修饰与并列谓语",
+          "focus": "A driver facing higher fuel prices",
+          "body": "facing higher fuel prices 修饰前面的 A driver，可理解为 who faces higher fuel prices，主句谓语是 may drive。then later 后并列 choose 和 move，说明之后可能采取的两种行动，不是已经发生。"
+        }
+      ],
+      "vocab": [
+        {
+          "word": "efficient",
+          "pos": "adj.",
+          "zh": "效率高的；此处指更省油的",
+          "note": "同样的出行距离消耗更少燃油。"
+        }
+      ],
+      "phrases": [
+        {
+          "en": "move closer to a bus route",
+          "zh": "搬到离公交线路更近的地方",
+          "note": "closer to 表示距离更近，不是搬上公交车"
+        }
+      ],
+      "plainExplain": "油价这周上涨时，司机未必能马上换工作或汽车。随着时间推移，换省油车或调整住处才可能让他减少用油。"
+    },
+    "p6s3": {
+      "translation": "这项花费在家庭预算中的重要程度，以及产品是否让人觉得必需，也可能影响弹性。",
+      "readingSteps": [
+        {
+          "role": "主语一",
+          "en": "The importance of the expense to a household budget",
+          "zh": "这笔花费对家庭预算的重要程度"
+        },
+        {
+          "role": "主语二",
+          "en": "and whether a product feels necessary",
+          "zh": "以及产品是否让人觉得必需"
+        },
+        {
+          "role": "谓语",
+          "en": "can matter too.",
+          "zh": "也可能产生影响"
+        }
+      ],
+      "grammar": [
+        {
+          "label": "名词短语与 whether 从句并列作主语",
+          "focus": "The importance of the expense to a household budget and whether a product feels necessary",
+          "body": "and 连接两个主语：一个是 the importance ... budget，另一个是 whether 引导的名词性从句，表示产品是否被认为必需。can matter 是共同谓语，can 表示可能有影响而不是一定决定弹性。"
+        }
+      ],
+      "vocab": [],
+      "phrases": [
+        {
+          "en": "a household budget",
+          "zh": "家庭预算",
+          "note": "指家庭可支配开支的安排；费用占比可能影响消费者的反应"
+        }
+      ],
+      "plainExplain": "商品花费占家庭预算多大，以及人们觉得它有多不可缺少，都可能影响应对涨价的方式。这句补充了替代品和时间之外的因素。"
+    },
+    "p6s4": {
+      "translation": "这些因素提示我们该调查具体市场，并不保证所有必需品的弹性都一样。",
+      "readingSteps": [
+        {
+          "role": "主句",
+          "en": "These are reasons to investigate a particular market,",
+          "zh": "这些是调查具体市场的理由"
+        },
+        {
+          "role": "并列补充",
+          "en": "not guarantees that every necessity has the same elasticity.",
+          "zh": "并不是所有必需品弹性都相同的保证"
+        }
+      ],
+      "grammar": [
+        {
+          "label": "对照省略与 that 同位语从句",
+          "focus": "not guarantees that every necessity has the same elasticity",
+          "body": "These 回指上文提到的替代选择、时间和预算等因素；not guarantees 与 reasons 对照，省略了重复的 These are。that 从句说明 guarantees 的内容：不能保证每种必需品弹性一样。"
+        }
+      ],
+      "vocab": [
+        {
+          "word": "necessity",
+          "pos": "n.",
+          "zh": "必需品",
+          "note": "商品被视为必需，并不能单独确定其需求弹性的具体数值。"
+        }
+      ],
+      "phrases": [
+        {
+          "en": "the same elasticity",
+          "zh": "相同的弹性",
+          "note": "这里比较不同必需品的反应幅度，不能仅凭‘必需’标签认定相同"
+        }
+      ],
+      "plainExplain": "这些因素可以指导我们去调查市场，并不能直接给每种商品贴上同样的弹性标签。结论仍需看具体商品和实际数据。"
+    },
+    "p7s1": {
+      "translation": "店主运用这个思路之前，还要注意两个重要问题。",
+      "readingSteps": [
+        {
+          "role": "主句",
+          "en": "There are two important catches",
+          "zh": "还有两个重要的限制"
+        },
+        {
+          "role": "时间从句",
+          "en": "before the shop owner uses this idea.",
+          "zh": "店主使用这个思路之前要注意"
+        }
+      ],
+      "grammar": [
+        {
+          "label": "时间状语从句",
+          "focus": "before the shop owner uses this idea",
+          "body": "There are 表示‘存在’，真正介绍的内容是 two important catches。before 引导时间从句，意思是店主应用方法前要考虑这些问题；this idea 指用弹性判断顾客对涨价的反应。"
+        }
+      ],
+      "vocab": [
+        {
+          "word": "catches",
+          "pos": "n.",
+          "zh": "需要注意的问题或限制",
+          "note": "此处不是“抓住”的动词。"
+        }
+      ],
+      "phrases": [
+        {
+          "en": "uses this idea",
+          "zh": "运用这个思路",
+          "note": "this idea 回指前文借助价格弹性分析销量反应"
+        }
+      ],
+      "plainExplain": "前面讲了弹性能帮助理解销量变化，这里转向实际使用前必须考虑的两个限制，防止把它当成万能答案。"
+    },
+    "p7s2": {
+      "translation": "第一，收入等于售价乘以销量，而利润还要减去成本；收入增加本身不能证明利润增加。",
+      "plainExplain": "例如收入增加，但原料、房租或人工成本增加得更多，利润仍可能下降。弹性和收入的关系不能代替成本核算。",
+      "readingSteps": [
+        {
+          "role": "第一分句",
+          "en": "First, revenue is price times quantity sold,",
+          "zh": "第一，收入是价格乘以销量"
+        },
+        {
+          "role": "对比",
+          "en": "while profit also subtracts costs;",
+          "zh": "而利润还要扣除成本"
+        },
+        {
+          "role": "结论",
+          "en": "a rise in revenue does not by itself prove that profit rose.",
+          "zh": "收入增长本身不能证明利润增长"
+        }
+      ],
+      "grammar": [
+        {
+          "label": "对比从句与宾语从句",
+          "focus": "a rise in revenue does not by itself prove that profit rose",
+          "body": "while 对比收入和利润；分号后的主句主语是 a rise in revenue，does not prove 是谓语。by itself 表示‘仅凭这一点’，that 从句是要证明的内容；收入上涨不自动等于利润上涨。"
+        }
+      ],
+      "vocab": [
+        {
+          "word": "profit",
+          "pos": "n.",
+          "zh": "利润",
+          "note": "从收入中扣除相应成本后剩下的金额。"
+        }
+      ],
+      "phrases": [
+        {
+          "en": "by itself",
+          "zh": "单凭它本身",
+          "note": "强调仅有收入增长这一条信息，不能推出利润增长"
+        }
+      ]
+    },
+    "p7s3": {
+      "translation": "第二，涨价之后销量下跌，并不能证明跌幅全部是涨价造成的：恶劣天气、新竞争者或假期结束也可能产生影响。",
+      "plainExplain": "时间上先涨价、后销量下降，只说明两件事先后发生。若同期天气变坏或隔壁开了新店，就不能把所有跌幅都算到涨价头上。",
+      "readingSteps": [
+        {
+          "role": "主语",
+          "en": "Second, a sales drop after a price increase",
+          "zh": "第二，涨价之后的销量下跌"
+        },
+        {
+          "role": "谓语与宾语从句",
+          "en": "does not prove the price caused the whole drop:",
+          "zh": "不能证明整个跌幅都由价格造成"
+        },
+        {
+          "role": "其他可能因素",
+          "en": "bad weather, a new competitor, or a holiday ending could also matter.",
+          "zh": "坏天气、新竞争者或假期结束也可能有影响"
+        }
+      ],
+      "grammar": [
+        {
+          "label": "省略 that 的宾语从句",
+          "focus": "does not prove the price caused the whole drop",
+          "body": "主句主语是 a sales drop after a price increase，after 短语限定下跌发生的时间。prove 后省略了引导宾语从句的 that；whole 限定整个跌幅，后面冒号列举可能同时存在的其他原因。"
+        }
+      ],
+      "vocab": [],
+      "phrases": [
+        {
+          "en": "a sales drop after a price increase",
+          "zh": "涨价之后的销量下跌",
+          "note": "after 表示先后顺序，本身不能证明因果关系"
+        }
+      ]
+    },
+    "p7s4": {
+      "translation": "要估计价格的影响，店主需要能将价格影响与其他变化区分开的证据。",
+      "readingSteps": [
+        {
+          "role": "目的不定式",
+          "en": "To estimate the effect of price,",
+          "zh": "为了估计价格的影响"
+        },
+        {
+          "role": "主干",
+          "en": "the owner needs evidence",
+          "zh": "店主需要证据"
+        },
+        {
+          "role": "定语从句",
+          "en": "that separates its influence from those other changes.",
+          "zh": "把价格的影响与其他变化区分开"
+        }
+      ],
+      "grammar": [
+        {
+          "label": "目的不定式、定语从句与指代",
+          "focus": "evidence that separates its influence from those other changes",
+          "body": "To estimate 引出目的；主句为 the owner needs evidence。that 引导定语从句修饰 evidence 并作 separates 的主语；its influence 指价格的影响，those other changes 指天气、竞争等其他变化。"
+        }
+      ],
+      "vocab": [],
+      "phrases": [
+        {
+          "en": "separate A from B",
+          "zh": "把 A 与 B 区分开",
+          "note": "此处 A 是价格影响，B 是其他同时发生的变化。"
+        },
+        {
+          "en": "separates its influence from those other changes",
+          "zh": "把它的影响与其他变化区分开",
+          "note": "its 指价格的，separate A from B 表示把 A 和 B 区别开"
+        }
+      ],
+      "plainExplain": "店主需要找办法排除天气、新店等其他原因，才能更可靠地估计价格本身造成了多少变化。只看涨价前后的销量不足以做到这一点。"
+    },
+    "p7s5": {
+      "translation": "弹性是对特定市场和价格区间内反应的有用描述，而不是永远印在商品上的神奇数字。",
+      "readingSteps": [
+        {
+          "role": "主干",
+          "en": "Elasticity is a useful description of a response",
+          "zh": "弹性是对反应程度的有用描述"
+        },
+        {
+          "role": "适用范围",
+          "en": "in a particular market and price range,",
+          "zh": "适用于特定市场和价格范围"
+        },
+        {
+          "role": "对比",
+          "en": "not a magic number printed on a product forever.",
+          "zh": "不是永远印在商品上的神奇数字"
+        }
+      ],
+      "grammar": [
+        {
+          "label": "过去分词后置定语与对比",
+          "focus": "not a magic number printed on a product forever",
+          "body": "主句 Elasticity is a useful description；not a magic number 与前面的表语形成对照，省略重复的 is。printed on a product 是过去分词短语，修饰 number，意为‘印在商品上的’。"
+        }
+      ],
+      "vocab": [],
+      "phrases": [
+        {
+          "en": "price range",
+          "zh": "价格区间",
+          "note": "说明弹性估计的适用范围，换一个价格区间可能得到不同结果"
+        }
+      ],
+      "plainExplain": "弹性描述的是特定市场和价格区间内的反应，而不是每件商品永远固定不变的属性。这句总结前文关于替代品、时间和估计条件的限制。"
+    }
+  },
+  "queued": true,
+  "answers": {},
+  "notes": [],
+  "addedAt": "2026-12-10T17:44:52.211787+08:00"
+}

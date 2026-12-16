@@ -1,0 +1,1586 @@
+{
+  "id": "knowledge-economics-001",
+  "title": "The Choice Behind Every Choice: Scarcity and Opportunity Cost",
+  "level": "经济学 · 第 01 课",
+  "subtitle": "稀缺性、权衡取舍与机会成本 · 从免费的讲座到城市用地",
+  "knowledgeCourse": "economics",
+  "exam": {
+    "type": "other"
+  },
+  "source": {
+    "kind": "original",
+    "materialLabel": "AI 原创经济学课程 · 依据公开经济学教育资料核对概念",
+    "passageLabel": "第 01 课 · 微观直觉",
+    "library": [
+      {
+        "label": "Federal Reserve Education · Opportunity Cost",
+        "url": "https://www.federalreserveeducation.org/teaching-resources/economics/scarcity/opportunity-cost"
+      },
+      {
+        "label": "St. Louis Fed · 3 Ways to Think Like an Economist",
+        "url": "https://www.stlouisfed.org/open-vault/2020/march/three-ways-think-like-an-economist"
+      }
+    ],
+    "setNumberNote": "正文和全部教学解析为 AI 原创；人物、金额、时段与城市用地均为教学假设，不是真题或实测结果。"
+  },
+  "paragraphs": [
+    {
+      "label": "P1",
+      "sentences": [
+        {
+          "sid": "p1s1",
+          "html": "On Friday evening, Lin can attend a free economics workshop, accept a tutoring job, or rest before an important exam the following morning."
+        },
+        {
+          "sid": "p1s2",
+          "html": "All three activities seem valuable, but the hours overlap, so choosing one means giving up the others."
+        },
+        {
+          "sid": "p1s3",
+          "html": "Economists call this problem scarcity: our available resources cannot support all the different uses we would like to make of them."
+        },
+        {
+          "sid": "p1s4",
+          "html": "Scarcity does not mean that everyone is poor; even a wealthy person has limited time and must decide how to use it."
+        }
+      ]
+    },
+    {
+      "label": "P2",
+      "sentences": [
+        {
+          "sid": "p2s1",
+          "html": "To compare the options, suppose Lin ranks the workshop first, tutoring second, and rest third for this particular evening."
+        },
+        {
+          "sid": "p2s2",
+          "html": "If Lin attends the workshop, the opportunity cost is the value of tutoring, the best available alternative that Lin gives up."
+        },
+        {
+          "sid": "p2s3",
+          "html": "We do not add tutoring and rest together, because Lin could not have done both during the same hours."
+        },
+        {
+          "sid": "p2s4",
+          "html": "The relevant sacrifice is the next best option, and its value depends on the chooser rather than on a universal ranking."
+        },
+        {
+          "sid": "p2s5",
+          "html": "These preferences are an assumption for our example, not evidence that paid work is always the second-best use of an evening."
+        }
+      ]
+    },
+    {
+      "label": "P3",
+      "sentences": [
+        {
+          "sid": "p3s1",
+          "html": "Now imagine that the workshop costs no admission fee but requires a two-hour trip and a bus fare of twenty yuan."
+        },
+        {
+          "sid": "p3s2",
+          "html": "Calling the event free describes its ticket price, not the full sacrifice involved in attending it."
+        },
+        {
+          "sid": "p3s3",
+          "html": "Lin may find the workshop worthwhile, but a careful comparison must include the time and money that attending it uses up."
+        },
+        {
+          "sid": "p3s4",
+          "html": "However, if both alternatives require the same bus journey, that shared fare cancels out when Lin compares them."
+        }
+      ]
+    },
+    {
+      "label": "P4",
+      "sentences": [
+        {
+          "sid": "p4s1",
+          "html": "Money can make the idea easier to see: suppose Lin has two hundred yuan to spend on either a bag or headphones."
+        },
+        {
+          "sid": "p4s2",
+          "html": "If each item costs the full amount, buying the bag means giving up the headphones that the same money could have bought."
+        },
+        {
+          "sid": "p4s3",
+          "html": "Do not count both the two hundred yuan and the lost headphones as two separate costs of spending that very same money."
+        },
+        {
+          "sid": "p4s4",
+          "html": "By contrast, a course fee and wages lost during class concern different resources, so both may matter in evaluating a course."
+        },
+        {
+          "sid": "p4s5",
+          "html": "Keeping these resources separate helps us avoid double counting while still including real sacrifices that have no price tag."
+        }
+      ]
+    },
+    {
+      "label": "P5",
+      "sentences": [
+        {
+          "sid": "p5s1",
+          "html": "The same reasoning applies beyond personal shopping, from students choosing how to study to city planners deciding how to use a piece of land."
+        },
+        {
+          "sid": "p5s2",
+          "html": "A town might consider turning an empty public lot into either a playground or a parking area; assume the two projects cannot share the space."
+        },
+        {
+          "sid": "p5s3",
+          "html": "If parking is the best alternative, choosing the playground gives up the benefits that parking would have provided."
+        },
+        {
+          "sid": "p5s4",
+          "html": "This does not prove that parking is better, because the playground may create greater benefits for children and their families."
+        }
+      ]
+    },
+    {
+      "label": "P6",
+      "sentences": [
+        {
+          "sid": "p6s1",
+          "html": "Opportunity cost also changes when circumstances change: an hour before an exam may be more valuable for revision than an hour during a quiet holiday."
+        },
+        {
+          "sid": "p6s2",
+          "html": "People sometimes find it uncomfortable to name what they are giving up, especially when every option serves a good purpose."
+        },
+        {
+          "sid": "p6s3",
+          "html": "Yet recognizing a sacrifice does not require rejecting the choice; it helps us judge whether the expected gain is worth that sacrifice."
+        },
+        {
+          "sid": "p6s4",
+          "html": "Before your next important decision, list the feasible alternatives, identify the best one you would otherwise choose, and ask what accepting your preferred option really gives up."
+        },
+        {
+          "sid": "p6s5",
+          "html": "This question brings hidden alternatives into view and makes discussion more honest, without pretending that anyone can predict every future outcome."
+        }
+      ]
+    }
+  ],
+  "questions": [
+    {
+      "number": 1,
+      "prompt": "What is the main purpose of the passage?",
+      "promptZh": "本文的主要目的是什么？",
+      "options": [
+        "A. To show that choices should be judged against the best feasible alternative they give up.",
+        "B. To argue that paid work is always more valuable than study or rest.",
+        "C. To recommend adding the value of every rejected activity to a single total.",
+        "D. To explain why public projects should be chosen only by their ticket prices."
+      ],
+      "optionsZh": [
+        "说明评价选择时应考虑所放弃的最佳可行替代方案。",
+        "主张有偿工作总比学习或休息更有价值。",
+        "建议把所有未选活动的价值加成一个总数。",
+        "解释为何公共项目应只依据票价选择。"
+      ],
+      "answerIndex": 0,
+      "evidenceSid": "p2s2",
+      "cat": "主旨概括",
+      "pill": "主旨概括",
+      "assessment": "reading",
+      "hints": [
+        {
+          "title": "看开头和结尾",
+          "body": "找文章反复追问的“选择了什么，同时放弃了什么”。"
+        },
+        {
+          "title": "检查选项范围",
+          "body": "区分“最佳可行替代方案”和“全部未选方案”；也留意 always、only。"
+        }
+      ],
+      "explain": "全文由小林的互斥选择解释稀缺与机会成本，再扩展到金钱和公共用地。A 概括了核心框架。B 把个人排序变成普遍排序；C 与 P2 不把家教和休息相加相反；D 只看票价，漏掉时间和替代用途。"
+    },
+    {
+      "number": 2,
+      "prompt": "Why does the author refuse to add tutoring and rest together when calculating the cost of the workshop?",
+      "promptZh": "计算讲座的机会成本时，作者为何不把家教和休息相加？",
+      "options": [
+        "A. Rest produces no economic value for anyone.",
+        "B. The workshop and tutoring charge the same price.",
+        "C. Lin could not have used the same evening for both rejected activities.",
+        "D. Only activities that pay wages can be alternatives."
+      ],
+      "optionsZh": [
+        "休息对任何人都不产生经济价值。",
+        "讲座与家教收取相同价格。",
+        "小林无法在同一个晚上同时进行这两项被放弃的活动。",
+        "只有支付工资的活动才能成为替代方案。"
+      ],
+      "answerIndex": 2,
+      "evidenceSid": "p2s3",
+      "cat": "因果证据",
+      "pill": "因果证据",
+      "assessment": "reading",
+      "hints": [
+        {
+          "title": "定位 P2",
+          "body": "看 because 后解释了哪两个活动的时间关系。"
+        },
+        {
+          "title": "回到假设",
+          "body": "三项活动占用相同时段；思考不参加讲座时实际能选几个。"
+        }
+      ],
+      "explain": "P2 明确说小林本来也不可能在相同时段既做家教又休息，所以不能把两者价值合计。正确 C。A、D 错把价值等同于工资；B 没有依据，也不是不能相加的原因。"
+    },
+    {
+      "number": 3,
+      "prompt": "Under what condition does the shared bus fare cancel out in Lin’s comparison?",
+      "promptZh": "在什么条件下，共同的公交票价在小林的比较中会抵消？",
+      "options": [
+        "A. Whenever either activity is described as free.",
+        "B. When both alternatives require the same bus journey and fare.",
+        "C. When Lin prefers the activity that is farther away.",
+        "D. Whenever the trip takes longer than the activity itself."
+      ],
+      "optionsZh": [
+        "只要其中一项活动被称为免费。",
+        "当两个方案都需要相同的公交行程和票价时。",
+        "当小林更喜欢距离较远的活动时。",
+        "只要路程耗时比活动本身更长。"
+      ],
+      "answerIndex": 1,
+      "evidenceSid": "p3s4",
+      "cat": "限定条件",
+      "pill": "限定条件",
+      "assessment": "reading",
+      "hints": [
+        {
+          "title": "定位条件词",
+          "body": "查看 P3 的 if 从句，找它对两种方案的共同要求。"
+        },
+        {
+          "title": "区分共同项和差额",
+          "body": "同一费用在两边都发生时，它会不会改变两者的差额？"
+        }
+      ],
+      "explain": "B 保留了 if both alternatives require the same bus journey 的条件。在两个方案里相同的成本不影响差额；只有一个方案需要付费时不能抵消。A、C、D 都不是原文给定条件。"
+    },
+    {
+      "number": 4,
+      "prompt": "Which statement best matches the author’s view about a playground’s opportunity cost?",
+      "promptZh": "哪句话最符合作者关于游乐场机会成本的观点？",
+      "options": [
+        "A. Any project with an opportunity cost must be rejected.",
+        "B. The alternative use of public land is irrelevant if entry is free.",
+        "C. If parking has benefits, it must be better than a playground.",
+        "D. Identifying the forgone parking benefits helps comparison without deciding the result by itself."
+      ],
+      "optionsZh": [
+        "任何有机会成本的项目都必须被否决。",
+        "如果免费入场，公共土地的替代用途就不相关。",
+        "只要停车场有收益，它就一定优于游乐场。",
+        "指出所放弃的停车收益有助于比较，但单凭这一点不能决定结论。"
+      ],
+      "answerIndex": 3,
+      "evidenceSid": "p5s4",
+      "cat": "观点改写",
+      "pill": "观点改写",
+      "assessment": "reading",
+      "hints": [
+        {
+          "title": "连读 P5 末两句",
+          "body": "分开看“放弃了什么”和“哪个方案更好”两个判断。"
+        },
+        {
+          "title": "留意强度",
+          "body": "看看原文是否支持 must、irrelevant 这样的断言。"
+        }
+      ],
+      "explain": "P5 说明机会成本是所放弃的停车收益，但紧接着说这并不能证明停车更好，游乐场可能为家庭创造更大收益。D 保留了比较与结论的区别；A、C 强化为必须，B 漏看土地用途成本。"
+    },
+    {
+      "number": 5,
+      "prompt": "A club can use one room on Saturday for a film night, a coding workshop, or a concert, but only one event can take place. Members rank the film first, the workshop second, and the concert third. Each requires the same room fee. If they choose the film, what is its opportunity cost in this comparison?",
+      "promptZh": "一个社团周六可用同一房间办电影之夜、编程工作坊或音乐会，但只能办一场。成员把电影排第一、工作坊第二、音乐会第三。三项活动的场地费相同。选择电影时，在这项比较中机会成本是什么？",
+      "options": [
+        "A. The combined benefits of both the workshop and the concert.",
+        "B. Zero, because the same room fee applies to all three events.",
+        "C. The value of the coding workshop, the best feasible alternative they give up.",
+        "D. The value of the concert, because it is ranked last."
+      ],
+      "optionsZh": [
+        "工作坊和音乐会两者收益的总和。",
+        "零，因为三场活动场地费相同。",
+        "编程工作坊的价值，即所放弃的最佳可行替代方案。",
+        "音乐会的价值，因为它排名最后。"
+      ],
+      "answerIndex": 2,
+      "evidenceSid": "p2s2",
+      "cat": "机会成本迁移",
+      "pill": "概念迁移",
+      "assessment": "application",
+      "hints": [
+        {
+          "title": "列出真实替代选择",
+          "body": "电影不办时，社团实际最想办哪一场？"
+        },
+        {
+          "title": "分开处理共同费用",
+          "body": "相同场地费会抵消，但被放弃活动的价值是否也消失了？"
+        }
+      ],
+      "explain": "正确 C。三场互斥，电影之外排名最高的可行方案是工作坊；不能把工作坊与音乐会相加。共同场地费不改变方案间的差额，却不会把时间和场地的替代用途价值变成零。D 选了最差而非次优方案。"
+    }
+  ],
+  "sentenceAnalysis": {
+    "p1s1": {
+      "translation": "周五晚上，小林可以参加一场免费的经济学讲座、接一份家教工作，或者在第二天早晨的重要考试前休息。",
+      "readingSteps": [
+        {
+          "role": "时间状语",
+          "en": "On Friday evening",
+          "zh": "在周五晚上"
+        },
+        {
+          "role": "主干 · 情态动词与并列谓语",
+          "en": "Lin can attend a free economics workshop, accept a tutoring job, or rest",
+          "zh": "小林可以参加免费经济学讲座、接家教工作，或者休息"
+        },
+        {
+          "role": "介词短语 · 时间",
+          "en": "before an important exam the following morning",
+          "zh": "在第二天早晨的重要考试前"
+        }
+      ],
+      "vocab": [
+        {
+          "word": "workshop",
+          "pos": "n.",
+          "zh": "研讨课；工作坊",
+          "note": "此处是学习活动，不是工厂车间。"
+        },
+        {
+          "word": "tutoring",
+          "pos": "n.",
+          "zh": "课外辅导；家教",
+          "note": "修饰 job，说明工作内容。"
+        }
+      ],
+      "phrases": [
+        {
+          "en": "attend a workshop",
+          "zh": "参加研讨课",
+          "note": "attend 直接接活动，不加 to。"
+        }
+      ],
+      "grammar": [
+        {
+          "label": "can 后的三个选择",
+          "focus": "can attend a free economics workshop, accept a tutoring job, or rest",
+          "body": "can 同时支配 attend、accept、rest，三个原形动词用 or 连接，表示可选方案，不表示三件事一起做。"
+        }
+      ]
+    },
+    "p1s2": {
+      "translation": "三项活动似乎都有价值，但时间重叠，因此选一项就意味着放弃其余选项。",
+      "readingSteps": [
+        {
+          "role": "并列分句 · 评价",
+          "en": "All three activities seem valuable",
+          "zh": "三项活动似乎都有价值"
+        },
+        {
+          "role": "转折分句",
+          "en": "but the hours overlap",
+          "zh": "但时间重叠"
+        },
+        {
+          "role": "结果分句",
+          "en": "so choosing one means giving up the others",
+          "zh": "所以选择一项意味着放弃其余选项"
+        }
+      ],
+      "vocab": [
+        {
+          "word": "overlap",
+          "pos": "v.",
+          "zh": "时间上重叠",
+          "note": "不是指物体叠放，而是活动占用相同时段。"
+        }
+      ],
+      "phrases": [
+        {
+          "en": "give up",
+          "zh": "放弃",
+          "note": "give up 后接名词或动名词。"
+        }
+      ],
+      "grammar": [
+        {
+          "label": "动名词作主语和宾语",
+          "focus": "choosing one means giving up the others",
+          "body": "choosing one 作结果分句主语；means 后用 giving up 作宾语。the others 指三个方案中没选的其余方案，不是泛指其他人。"
+        }
+      ]
+    },
+    "p1s3": {
+      "translation": "经济学家把这个问题称为稀缺性：可用资源无法满足我们希望赋予它们的所有不同用途。",
+      "readingSteps": [
+        {
+          "role": "主干 · 称呼",
+          "en": "Economists call this problem scarcity",
+          "zh": "经济学家把这个问题称为稀缺性"
+        },
+        {
+          "role": "冒号后解释",
+          "en": "our available resources cannot support all the different uses",
+          "zh": "可用资源无法支持所有不同用途"
+        },
+        {
+          "role": "省略关系词的定语从句",
+          "en": "we would like to make of them",
+          "zh": "我们希望赋予它们的"
+        }
+      ],
+      "vocab": [
+        {
+          "word": "scarcity",
+          "pos": "n.",
+          "zh": "稀缺性",
+          "note": "资源相对于想要实现的用途不足，不等于完全没有资源。"
+        },
+        {
+          "word": "resources",
+          "pos": "n. pl.",
+          "zh": "资源",
+          "note": "包括时间、土地、技能和金钱。"
+        }
+      ],
+      "phrases": [
+        {
+          "en": "make use of",
+          "zh": "利用",
+          "note": "every use ... make of them 将 use 提前，them 指 resources。"
+        }
+      ],
+      "grammar": [
+        {
+          "label": "定语从句中拆开的搭配",
+          "focus": "all the different uses we would like to make of them",
+          "body": "可还原为 we would like to make all the different uses of them。uses 是先行词，后面省略关系代词 that；them 指 resources。cannot support all ... 表示不能全部满足，并不表示所有用途都无法满足。",
+          "tag": "限定词避坑"
+        }
+      ]
+    },
+    "p1s4": {
+      "translation": "稀缺并不意味着人人都贫穷；即使富有的人也只有有限的时间，必须决定如何使用它。",
+      "readingSteps": [
+        {
+          "role": "主干 · 否定定义误区",
+          "en": "Scarcity does not mean",
+          "zh": "稀缺性并不意味着"
+        },
+        {
+          "role": "that 宾语从句",
+          "en": "that everyone is poor",
+          "zh": "人人都贫穷"
+        },
+        {
+          "role": "分号后并列主干",
+          "en": "even a wealthy person has limited time and must decide",
+          "zh": "即使富有的人也有有限时间，且必须决定"
+        },
+        {
+          "role": "疑问词加不定式 · 宾语",
+          "en": "how to use it",
+          "zh": "如何使用它"
+        }
+      ],
+      "vocab": [
+        {
+          "word": "wealthy",
+          "pos": "adj.",
+          "zh": "富有的",
+          "note": "wealth 是财富，wealthy 形容拥有较多财富。"
+        },
+        {
+          "word": "limited",
+          "pos": "adj.",
+          "zh": "有限的",
+          "note": "此处指时间有上限。"
+        }
+      ],
+      "phrases": [
+        {
+          "en": "decide how to",
+          "zh": "决定如何……",
+          "note": "how to use it 作 decide 的宾语。"
+        }
+      ],
+      "grammar": [
+        {
+          "label": "分号连接与 it 指代",
+          "focus": "has limited time and must decide how to use it",
+          "body": "has 与 must decide 共用主语 a wealthy person；it 指 time。must 在这里表示资源约束下必须做选择，不表示必须工作挣钱。"
+        }
+      ]
+    },
+    "p2s1": {
+      "translation": "为比较这些选项，假设在这个特定晚上，小林把讲座排第一、家教排第二、休息排第三。",
+      "readingSteps": [
+        {
+          "role": "目的状语",
+          "en": "To compare the options",
+          "zh": "为了比较各选项"
+        },
+        {
+          "role": "祈使主干 · 设定假设",
+          "en": "suppose",
+          "zh": "假设"
+        },
+        {
+          "role": "宾语从句 · 并列排序",
+          "en": "Lin ranks the workshop first, tutoring second, and rest third",
+          "zh": "小林把讲座排第一、家教第二、休息第三"
+        },
+        {
+          "role": "范围状语",
+          "en": "for this particular evening",
+          "zh": "就这个特定晚上而言"
+        }
+      ],
+      "vocab": [
+        {
+          "word": "rank",
+          "pos": "v.",
+          "zh": "给……排序",
+          "note": "后面的 first/second/third 说明顺位。"
+        },
+        {
+          "word": "particular",
+          "pos": "adj.",
+          "zh": "特定的",
+          "note": "强调并非小林在任何时候都这样排序。"
+        }
+      ],
+      "phrases": [
+        {
+          "en": "compare the options",
+          "zh": "比较可选方案",
+          "note": "option 是实际可以选择的方案。"
+        }
+      ],
+      "grammar": [
+        {
+          "label": "并列中的省略",
+          "focus": "ranks the workshop first, tutoring second, and rest third",
+          "body": "后两项省略重复的 ranks；可分别还原为 ranks tutoring second 和 ranks rest third。for this particular evening 限定整个排序的适用时间。",
+          "tag": "省略陷阱"
+        }
+      ]
+    },
+    "p2s2": {
+      "translation": "如果小林参加讲座，机会成本就是所放弃的最佳可行替代方案——家教——的价值。",
+      "readingSteps": [
+        {
+          "role": "条件从句",
+          "en": "If Lin attends the workshop",
+          "zh": "如果小林参加讲座"
+        },
+        {
+          "role": "主干 · 定义",
+          "en": "the opportunity cost is the value of tutoring",
+          "zh": "机会成本就是家教的价值"
+        },
+        {
+          "role": "同位语及定语从句",
+          "en": "the best available alternative that Lin gives up",
+          "zh": "小林放弃的最佳可行替代方案"
+        }
+      ],
+      "vocab": [
+        {
+          "word": "alternative",
+          "pos": "n.",
+          "zh": "替代方案",
+          "note": "available 表示确实可行，不能把不可能获得的机会算入。"
+        }
+      ],
+      "phrases": [
+        {
+          "en": "opportunity cost",
+          "zh": "机会成本",
+          "note": "指放弃的最佳替代方案的价值，不是所有未选项目的总和。"
+        }
+      ],
+      "grammar": [
+        {
+          "label": "同位语说明与限定",
+          "focus": "the best available alternative that Lin gives up",
+          "body": "这个名词短语补充说明 tutoring；that 引导定语从句，作 gives up 的宾语。best 和 available 都不可漏：只取最佳且可行的替代方案。",
+          "tag": "限定词避坑"
+        }
+      ]
+    },
+    "p2s3": {
+      "translation": "我们不把家教和休息的价值相加，因为小林本来就不可能在同一时段同时做这两件事。",
+      "readingSteps": [
+        {
+          "role": "主干 · 否定计算",
+          "en": "We do not add tutoring and rest together",
+          "zh": "我们不把家教与休息相加"
+        },
+        {
+          "role": "原因从句",
+          "en": "because Lin could not have done both",
+          "zh": "因为小林本来不可能两件都做"
+        },
+        {
+          "role": "时间状语",
+          "en": "during the same hours",
+          "zh": "在同一时段"
+        }
+      ],
+      "vocab": [
+        {
+          "word": "both",
+          "pos": "pron.",
+          "zh": "两者都",
+          "note": "指 tutoring 和 rest；在否定语境中须看整个 cannot ... both 范围。"
+        }
+      ],
+      "phrases": [
+        {
+          "en": "add ... together",
+          "zh": "把……相加",
+          "note": "不能把互不相容的替代方案一起累加。"
+        }
+      ],
+      "grammar": [
+        {
+          "label": "could not have done 的假设",
+          "focus": "could not have done both",
+          "body": "could not have done 表示在假设的过去情境中本来不可能做到；because 解释不能相加的原因。“未选的所有东西”不等于“机会成本”。"
+        }
+      ]
+    },
+    "p2s4": {
+      "translation": "相关的牺牲是次优选项，其价值取决于选择者，而不是一个普遍适用的排序。",
+      "readingSteps": [
+        {
+          "role": "第一分句 · 主干",
+          "en": "The relevant sacrifice is the next best option",
+          "zh": "相关牺牲是次优选项"
+        },
+        {
+          "role": "第二分句 · 主干",
+          "en": "and its value depends on the chooser",
+          "zh": "其价值取决于选择者"
+        },
+        {
+          "role": "rather than 对照",
+          "en": "rather than on a universal ranking",
+          "zh": "而非取决于一个通用排序"
+        }
+      ],
+      "vocab": [
+        {
+          "word": "sacrifice",
+          "pos": "n.",
+          "zh": "牺牲；放弃的东西",
+          "note": "这里是中性分析用语，不必理解为悲壮付出。"
+        },
+        {
+          "word": "universal",
+          "pos": "adj.",
+          "zh": "普遍适用的",
+          "note": "不同人或同一人不同时候可能排序不同。"
+        }
+      ],
+      "phrases": [
+        {
+          "en": "depend on",
+          "zh": "取决于",
+          "note": "rather than 后保留 on，与前面的 on the chooser 平行。"
+        },
+        {
+          "en": "next best",
+          "zh": "次优的",
+          "note": "在已经选中的最佳方案之外，剩余方案中最好的。"
+        }
+      ],
+      "grammar": [
+        {
+          "label": "rather than 的平行介词短语",
+          "focus": "depends on the chooser rather than on a universal ranking",
+          "body": "rather than 连接 on the chooser 和 on a universal ranking，两者都接在 depends 后。its 指 the next best option 的价值，即放弃的最佳替代方案的价值，不是普遍固定价格。"
+        }
+      ]
+    },
+    "p2s5": {
+      "translation": "这些偏好只是本例的假设，并不能证明有偿工作总是晚上的次优用途。",
+      "readingSteps": [
+        {
+          "role": "主干 · 判断",
+          "en": "These preferences are an assumption for our example",
+          "zh": "这些偏好是我们例子的一个假设"
+        },
+        {
+          "role": "否定的并列表语",
+          "en": "not evidence",
+          "zh": "而不是证据"
+        },
+        {
+          "role": "that 同位语从句",
+          "en": "that paid work is always the second-best use of an evening",
+          "zh": "证明有偿工作总是夜晚时间的次优用途"
+        }
+      ],
+      "vocab": [
+        {
+          "word": "preference",
+          "pos": "n.",
+          "zh": "偏好",
+          "note": "说明个人怎样排列可选方案，不等于客观事实。"
+        },
+        {
+          "word": "assumption",
+          "pos": "n.",
+          "zh": "假设",
+          "note": "为了分析而给定的条件，不是实测结论。"
+        }
+      ],
+      "phrases": [
+        {
+          "en": "paid work",
+          "zh": "有偿工作",
+          "note": "paid 修饰 work，表示有报酬的工作。"
+        }
+      ],
+      "grammar": [
+        {
+          "label": "not evidence 后接解释内容",
+          "focus": "not evidence that paid work is always the second-best use of an evening",
+          "body": "not evidence 与前面的 an assumption 形成表语对照，省略了重复的 are。that 从句解释 evidence 的内容，always 位于被否定的推论之内，不是作者自己的断言。",
+          "tag": "限定词避坑"
+        }
+      ]
+    },
+    "p3s1": {
+      "translation": "现在设想，讲座不收门票，但需要往返花两小时，并支付二十元公交费。",
+      "readingSteps": [
+        {
+          "role": "祈使主干",
+          "en": "Now imagine",
+          "zh": "现在设想"
+        },
+        {
+          "role": "that 宾语从句 · 并列谓语",
+          "en": "that the workshop costs no admission fee but requires a two-hour trip and a bus fare of twenty yuan",
+          "zh": "讲座不收门票，但需要两小时路程和二十元公交费"
+        }
+      ],
+      "vocab": [
+        {
+          "word": "admission",
+          "pos": "n.",
+          "zh": "入场；准入",
+          "note": "admission fee 是入场费。"
+        },
+        {
+          "word": "fare",
+          "pos": "n.",
+          "zh": "交通票价",
+          "note": "公交/火车等的票价用 fare，不是 fair。"
+        }
+      ],
+      "phrases": [
+        {
+          "en": "admission fee",
+          "zh": "入场费",
+          "note": "costs no admission fee 只排除了这一项收费。"
+        }
+      ],
+      "grammar": [
+        {
+          "label": "no 的限定范围",
+          "focus": "costs no admission fee but requires a two-hour trip and a bus fare of twenty yuan",
+          "body": "costs 与 requires 共用主语 workshop；no 只修饰 admission fee，没有否定出行时间和公交费用。two-hour 中 hour 用单数，整体作定语。",
+          "tag": "限定词避坑"
+        }
+      ]
+    },
+    "p3s2": {
+      "translation": "称活动免费，描述的是票价，而不是参加活动所涉及的全部牺牲。",
+      "readingSteps": [
+        {
+          "role": "动名词短语 · 主语",
+          "en": "Calling the event free",
+          "zh": "把活动称为免费"
+        },
+        {
+          "role": "主干 · 谓语与对照宾语",
+          "en": "describes its ticket price, not the full sacrifice",
+          "zh": "描述的是其票价，而不是全部牺牲"
+        },
+        {
+          "role": "过去分词后置定语",
+          "en": "involved in attending it",
+          "zh": "参加活动所涉及的"
+        }
+      ],
+      "vocab": [
+        {
+          "word": "involved",
+          "pos": "adj./过去分词",
+          "zh": "涉及的",
+          "note": "修饰 sacrifice，省略 which is。"
+        }
+      ],
+      "phrases": [
+        {
+          "en": "be involved in",
+          "zh": "涉及；包含于",
+          "note": "in 是介词，后接 attending。"
+        }
+      ],
+      "grammar": [
+        {
+          "label": "动名词主语与宾补",
+          "focus": "Calling the event free",
+          "body": "Calling ... 整体作主语，所以谓语用 describes。call 后 event 是宾语，free 是宾语补足语；不能把 Calling 当作句子的谓语。"
+        }
+      ]
+    },
+    "p3s3": {
+      "translation": "小林可能觉得讲座值得参加，但仔细比较时必须把参加所耗费的时间与金钱都算进去。",
+      "readingSteps": [
+        {
+          "role": "第一分句 · 主干",
+          "en": "Lin may find the workshop worthwhile",
+          "zh": "小林可能认为讲座值得参加"
+        },
+        {
+          "role": "转折分句 · 主干",
+          "en": "but a careful comparison must include the time and money",
+          "zh": "但仔细比较必须包括时间与金钱"
+        },
+        {
+          "role": "定语从句",
+          "en": "that attending it uses up",
+          "zh": "参加活动所消耗的"
+        }
+      ],
+      "vocab": [
+        {
+          "word": "worthwhile",
+          "pos": "adj.",
+          "zh": "值得花时间或精力的",
+          "note": "评价可包含知识、兴趣等非金钱收益。"
+        }
+      ],
+      "phrases": [
+        {
+          "en": "use up",
+          "zh": "用掉；耗尽",
+          "note": "that 指 time and money，作 uses up 的宾语；up 属于动词短语。"
+        }
+      ],
+      "grammar": [
+        {
+          "label": "may 与 must 的不同强度",
+          "focus": "may find the workshop worthwhile, but a careful comparison must include",
+          "body": "may 表示评价有可能成立，must 表示比较所需条件。句子没有断言活动一定值得，也没有说计入成本后一定不值得。",
+          "tag": "重点复现"
+        }
+      ]
+    },
+    "p3s4": {
+      "translation": "不过，如果两个备选方案都需要同样的公交行程，小林比较二者时，这笔共同票价就会抵消。",
+      "readingSteps": [
+        {
+          "role": "转折信号",
+          "en": "However",
+          "zh": "不过"
+        },
+        {
+          "role": "条件从句",
+          "en": "if both alternatives require the same bus journey",
+          "zh": "如果两个方案都需要同样的公交行程"
+        },
+        {
+          "role": "主干",
+          "en": "that shared fare cancels out",
+          "zh": "这笔共同票价会抵消"
+        },
+        {
+          "role": "时间从句",
+          "en": "when Lin compares them",
+          "zh": "在小林比较它们时"
+        }
+      ],
+      "vocab": [
+        {
+          "word": "shared",
+          "pos": "adj.",
+          "zh": "共同的",
+          "note": "指两个方案中金额相同的费用。"
+        }
+      ],
+      "phrases": [
+        {
+          "en": "cancel out",
+          "zh": "相互抵消",
+          "note": "这里不及物；不是取消公交车或退票。"
+        }
+      ],
+      "grammar": [
+        {
+          "label": "条件下才能抵消",
+          "focus": "if both alternatives require the same bus journey",
+          "body": "if 限定结论：只有两边都发生且金额相同的票价才能在比较差额时抵消。that shared fare 是指示短语；them 指 alternatives。",
+          "tag": "重点复现"
+        }
+      ]
+    },
+    "p4s1": {
+      "translation": "用金钱更容易看清这个道理：假设小林有二百元，可用来买包或耳机其中之一。",
+      "readingSteps": [
+        {
+          "role": "主干 · 使役结构",
+          "en": "Money can make the idea easier to see",
+          "zh": "金钱能让这个道理更容易看清"
+        },
+        {
+          "role": "冒号后祈使句",
+          "en": "suppose Lin has two hundred yuan",
+          "zh": "假设小林有二百元"
+        },
+        {
+          "role": "不定式后置定语",
+          "en": "to spend on either a bag or headphones",
+          "zh": "可用来买包或耳机其中之一"
+        }
+      ],
+      "vocab": [
+        {
+          "word": "headphones",
+          "pos": "n. pl.",
+          "zh": "耳机",
+          "note": "通常以复数形式出现。"
+        }
+      ],
+      "phrases": [
+        {
+          "en": "either ... or ...",
+          "zh": "二者选其一",
+          "note": "这里给出互斥选择，不是两样都买。"
+        }
+      ],
+      "grammar": [
+        {
+          "label": "make 宾语加形容词补语",
+          "focus": "make the idea easier to see",
+          "body": "the idea 是宾语，easier to see 是补语，表示更容易理解。either a bag or headphones 是 spend on 的两个选择。"
+        }
+      ]
+    },
+    "p4s2": {
+      "translation": "如果每件都要花完这笔钱，买包就意味着放弃本可用同一笔钱买到的耳机。",
+      "readingSteps": [
+        {
+          "role": "条件从句",
+          "en": "If each item costs the full amount",
+          "zh": "如果每件物品都花费全额"
+        },
+        {
+          "role": "主干 · 动名词主语",
+          "en": "buying the bag means giving up the headphones",
+          "zh": "买包意味着放弃耳机"
+        },
+        {
+          "role": "定语从句",
+          "en": "that the same money could have bought",
+          "zh": "本可用同一笔钱买到的"
+        }
+      ],
+      "vocab": [
+        {
+          "word": "amount",
+          "pos": "n.",
+          "zh": "金额；数量",
+          "note": "the full amount 指前句二百元。"
+        }
+      ],
+      "phrases": [
+        {
+          "en": "give up",
+          "zh": "放弃",
+          "note": "giving up 作 means 的宾语。"
+        }
+      ],
+      "grammar": [
+        {
+          "label": "关系代词作 bought 的宾语",
+          "focus": "that the same money could have bought",
+          "body": "that 指 headphones，在从句中作 bought 的宾语；the same money 才是从句主语。could have bought 表示没实现的替代可能。"
+        }
+      ]
+    },
+    "p4s3": {
+      "translation": "不要把这二百元和放弃的耳机，算成花出同一笔钱的两份独立成本。",
+      "readingSteps": [
+        {
+          "role": "主干 · 否定祈使句",
+          "en": "Do not count both the two hundred yuan and the lost headphones",
+          "zh": "不要把二百元和放弃的耳机两者"
+        },
+        {
+          "role": "as 宾补",
+          "en": "as two separate costs",
+          "zh": "算作两份独立成本"
+        },
+        {
+          "role": "介词短语 · 成本的来源",
+          "en": "of spending that very same money",
+          "zh": "花出那同一笔钱的"
+        }
+      ],
+      "vocab": [
+        {
+          "word": "separate",
+          "pos": "adj.",
+          "zh": "独立的；分开的",
+          "note": "这里提醒不要重复计算同一资源的价值。"
+        }
+      ],
+      "phrases": [
+        {
+          "en": "count ... as ...",
+          "zh": "把……算作……",
+          "note": "both A and B 在这里是 count 的并列宾语。"
+        }
+      ],
+      "grammar": [
+        {
+          "label": "both ... and ... 的边界",
+          "focus": "both the two hundred yuan and the lost headphones",
+          "body": "两项分别是金额及同一金额可买的替代品，不是额外两份资源。that very same money 中 very 加强 same，表示“正是同一笔”。"
+        }
+      ]
+    },
+    "p4s4": {
+      "translation": "相比之下，课程费和上课期间放弃的工资涉及不同资源，因此评估课程时二者都可能需要考虑。",
+      "readingSteps": [
+        {
+          "role": "对照状语",
+          "en": "By contrast",
+          "zh": "相比之下"
+        },
+        {
+          "role": "主干 · 并列主语",
+          "en": "a course fee and wages lost during class concern different resources",
+          "zh": "课程费与上课期间损失的工资涉及不同资源"
+        },
+        {
+          "role": "结果分句",
+          "en": "so both may matter in evaluating a course",
+          "zh": "所以评估课程时二者都可能重要"
+        }
+      ],
+      "vocab": [
+        {
+          "word": "concern",
+          "pos": "v.",
+          "zh": "涉及",
+          "note": "此处不是“担忧”。"
+        },
+        {
+          "word": "wages",
+          "pos": "n. pl.",
+          "zh": "工资",
+          "note": "lost during class 为后置修饰，说明因上课不能挣到的工资。"
+        }
+      ],
+      "phrases": [
+        {
+          "en": "in evaluating",
+          "zh": "在评估……时",
+          "note": "in 后用动名词 evaluating。"
+        }
+      ],
+      "grammar": [
+        {
+          "label": "过去分词短语修饰 wages",
+          "focus": "wages lost during class",
+          "body": "lost during class 修饰 wages，可理解为 wages that are lost during class；两者分别来自金钱支出与被占用的时间。may 保留是否确有收入替代机会的条件。",
+          "tag": "限定词避坑"
+        }
+      ]
+    },
+    "p4s5": {
+      "translation": "分清这些资源，可以帮助我们避免重复计算，同时仍把没有标价的真实牺牲纳入考虑。",
+      "readingSteps": [
+        {
+          "role": "动名词主语",
+          "en": "Keeping these resources separate",
+          "zh": "把这些资源分清"
+        },
+        {
+          "role": "主干 · help 加宾语与原形",
+          "en": "helps us avoid double counting",
+          "zh": "帮助我们避免重复计算"
+        },
+        {
+          "role": "while 省略结构",
+          "en": "while still including real sacrifices",
+          "zh": "同时仍纳入真实的牺牲"
+        },
+        {
+          "role": "定语从句",
+          "en": "that have no price tag",
+          "zh": "那些没有标价的"
+        }
+      ],
+      "vocab": [
+        {
+          "word": "sacrifice",
+          "pos": "n.",
+          "zh": "牺牲；放弃的价值",
+          "note": "不一定能直接换算成钱。"
+        }
+      ],
+      "phrases": [
+        {
+          "en": "double counting",
+          "zh": "重复计算",
+          "note": "同一份资源的价值被以不同名称算了两次。"
+        },
+        {
+          "en": "price tag",
+          "zh": "价格标签；标价",
+          "note": "没有市场标价并不代表无价值。"
+        }
+      ],
+      "grammar": [
+        {
+          "label": "keep 加宾语补语与 while 省略",
+          "focus": "Keeping these resources separate",
+          "body": "Keeping 后 resources 为宾语、separate 为形容词补足语。while still including 表示“同时仍纳入”，用省略形式延续前文 us 的动作；that 指 real sacrifices。"
+        }
+      ]
+    },
+    "p5s1": {
+      "translation": "同样的推理也适用于个人购物之外：从学生选择如何学习，到城市规划者决定如何使用一块土地。",
+      "readingSteps": [
+        {
+          "role": "主干",
+          "en": "The same reasoning applies beyond personal shopping",
+          "zh": "同样的推理适用于个人购物之外"
+        },
+        {
+          "role": "from 起点 · 名词加分词",
+          "en": "from students choosing how to study",
+          "zh": "从选择如何学习的学生"
+        },
+        {
+          "role": "to 终点 · 名词加分词",
+          "en": "to city planners deciding how to use a piece of land",
+          "zh": "到决定如何使用一块土地的城市规划者"
+        }
+      ],
+      "vocab": [
+        {
+          "word": "reasoning",
+          "pos": "n.",
+          "zh": "推理过程",
+          "note": "不是 reason“一个原因”，强调思考过程。"
+        },
+        {
+          "word": "planner",
+          "pos": "n.",
+          "zh": "规划者",
+          "note": "city planners 指城市规划人员。"
+        }
+      ],
+      "phrases": [
+        {
+          "en": "from ... to ...",
+          "zh": "从……到……",
+          "note": "连接两个并列的人群及其动作。"
+        },
+        {
+          "en": "a piece of land",
+          "zh": "一块土地",
+          "note": "land 这里不可数，用 piece 表一块。"
+        }
+      ],
+      "grammar": [
+        {
+          "label": "from A doing 到 to B doing",
+          "focus": "from students choosing how to study to city planners deciding how to use a piece of land",
+          "body": "from 与 to 构成范围；A=students，choosing 修饰 students；B=city planners，deciding 修饰 planners。后面的 to city planners 是介词 to，不是不定式；to study 与 to use 才是不定式。",
+          "tag": "重点复现"
+        }
+      ]
+    },
+    "p5s2": {
+      "translation": "一个城镇可能考虑把一块空置公共用地改成游乐场或停车场；假设两个项目无法共用这块空间。",
+      "readingSteps": [
+        {
+          "role": "主干 · 情态动词",
+          "en": "A town might consider",
+          "zh": "一个城镇可能考虑"
+        },
+        {
+          "role": "动名词宾语",
+          "en": "turning an empty public lot into either a playground or a parking area",
+          "zh": "把空置公共用地变成游乐场或停车场"
+        },
+        {
+          "role": "分号后祈使句 · 假设",
+          "en": "assume the two projects cannot share the space",
+          "zh": "假设两项目不能共用空间"
+        }
+      ],
+      "vocab": [
+        {
+          "word": "lot",
+          "pos": "n.",
+          "zh": "一块地；场地",
+          "note": "熟词僻义，不是 a lot of 中的“大量”。"
+        }
+      ],
+      "phrases": [
+        {
+          "en": "turn ... into ...",
+          "zh": "把……变为……",
+          "note": "turning ... 作 consider 宾语。"
+        }
+      ],
+      "grammar": [
+        {
+          "label": "consider 加动名词",
+          "focus": "consider turning an empty public lot into either a playground or a parking area",
+          "body": "consider 后接 turning 而非 to turn。either ... or ... 提供互斥用途；分号后的 assume 是明确的模型假设，不是普遍土地规律。"
+        }
+      ]
+    },
+    "p5s3": {
+      "translation": "如果停车场是最佳替代方案，选择游乐场就放弃了停车场本来能够提供的收益。",
+      "readingSteps": [
+        {
+          "role": "条件从句",
+          "en": "If parking is the best alternative",
+          "zh": "如果停车场是最佳替代方案"
+        },
+        {
+          "role": "主干",
+          "en": "choosing the playground gives up the benefits",
+          "zh": "选择游乐场会放弃收益"
+        },
+        {
+          "role": "定语从句",
+          "en": "that parking would have provided",
+          "zh": "停车场本来能够提供的"
+        }
+      ],
+      "vocab": [
+        {
+          "word": "benefit",
+          "pos": "n.",
+          "zh": "益处；收益",
+          "note": "可以是便利、服务和幸福感，不限于现金。"
+        }
+      ],
+      "phrases": [
+        {
+          "en": "provide benefits",
+          "zh": "提供益处",
+          "note": "would have provided 表示未实施方案的预期结果。"
+        }
+      ],
+      "grammar": [
+        {
+          "label": "would have done 的替代结果",
+          "focus": "that parking would have provided",
+          "body": "that 作 provided 的宾语，parking 是从句主语。would have provided 不是已经发生的事实，而是选择另一方案时本会获得的结果。"
+        }
+      ]
+    },
+    "p5s4": {
+      "translation": "这并不能证明停车场更好，因为游乐场可能为儿童及其家庭带来更大收益。",
+      "readingSteps": [
+        {
+          "role": "主干 · 否定推论",
+          "en": "This does not prove",
+          "zh": "这并不能证明"
+        },
+        {
+          "role": "that 宾语从句",
+          "en": "that parking is better",
+          "zh": "停车场更好"
+        },
+        {
+          "role": "原因从句",
+          "en": "because the playground may create greater benefits for children and their families",
+          "zh": "因为游乐场可能为儿童及其家庭创造更大收益"
+        }
+      ],
+      "vocab": [
+        {
+          "word": "prove",
+          "pos": "v.",
+          "zh": "证明",
+          "note": "存在成本不等于证明一个选择不值得。"
+        }
+      ],
+      "phrases": [
+        {
+          "en": "create benefits for",
+          "zh": "为……带来益处",
+          "note": "受益对象 for children and their families 必须保留。"
+        }
+      ],
+      "grammar": [
+        {
+          "label": "否定推论与 may",
+          "focus": "does not prove that parking is better",
+          "body": "does not 否定 prove，不是在断言停车一定更差。may create 保留可能性；要比较双方收益与放弃，而不能只看到一方有成本。",
+          "tag": "限定词避坑"
+        }
+      ]
+    },
+    "p6s1": {
+      "translation": "环境变化时，机会成本也会变化：考前的一小时用于复习的价值，可能高于清闲假期里的一小时。",
+      "readingSteps": [
+        {
+          "role": "主干与时间从句",
+          "en": "Opportunity cost also changes when circumstances change",
+          "zh": "环境变化时机会成本也会变化"
+        },
+        {
+          "role": "冒号后比较主干",
+          "en": "an hour before an exam may be more valuable for revision",
+          "zh": "考前一小时用于复习可能更有价值"
+        },
+        {
+          "role": "than 比较对象",
+          "en": "than an hour during a quiet holiday",
+          "zh": "比清闲假期中的一小时"
+        }
+      ],
+      "vocab": [
+        {
+          "word": "circumstances",
+          "pos": "n. pl.",
+          "zh": "具体环境；条件",
+          "note": "外部条件和个人状态变化都可改变排序。"
+        },
+        {
+          "word": "revision",
+          "pos": "n.",
+          "zh": "复习",
+          "note": "英式英语常用；这里不是修改文章。"
+        }
+      ],
+      "phrases": [
+        {
+          "en": "be valuable for",
+          "zh": "对……有价值",
+          "note": "for revision 说明时间的用途。"
+        }
+      ],
+      "grammar": [
+        {
+          "label": "比较对象必须一致",
+          "focus": "more valuable for revision than an hour during a quiet holiday",
+          "body": "比较的是两种情境下的一小时。may 表示可能，并未断言每个人考前时间都必然更值钱。",
+          "tag": "限定词避坑"
+        }
+      ]
+    },
+    "p6s2": {
+      "translation": "人们有时觉得，把自己正在放弃的东西明确说出来令人不适，尤其是每个选项都有好处时。",
+      "readingSteps": [
+        {
+          "role": "主干 · 形式宾语",
+          "en": "People sometimes find it uncomfortable",
+          "zh": "人们有时觉得这令人不适"
+        },
+        {
+          "role": "不定式 · 真正宾语",
+          "en": "to name what they are giving up",
+          "zh": "明确说出自己正在放弃什么"
+        },
+        {
+          "role": "时间兼条件状语从句",
+          "en": "especially when every option serves a good purpose",
+          "zh": "尤其当每个选项都有良好用途时"
+        }
+      ],
+      "vocab": [
+        {
+          "word": "name",
+          "pos": "v.",
+          "zh": "明确指出；说出",
+          "note": "这里不是给人起名字，而是指出被放弃的内容。"
+        }
+      ],
+      "phrases": [
+        {
+          "en": "serve a purpose",
+          "zh": "起作用；有某种用途",
+          "note": "good purpose 指有价值的目标。"
+        }
+      ],
+      "grammar": [
+        {
+          "label": "find it 形容词 to do",
+          "focus": "find it uncomfortable to name what they are giving up",
+          "body": "it 是形式宾语，真正宾语是 to name ...；what they are giving up 整体作 name 的宾语，what 同时在内层作 giving up 的宾语。",
+          "tag": "重点复现"
+        }
+      ]
+    },
+    "p6s3": {
+      "translation": "但承认有牺牲并不要求我们否定这个选择；它帮助我们判断预期收益是否值得这份牺牲。",
+      "readingSteps": [
+        {
+          "role": "第一分句 · 动名词主语",
+          "en": "Yet recognizing a sacrifice does not require rejecting the choice",
+          "zh": "但认识到牺牲并不意味着必须否定选择"
+        },
+        {
+          "role": "第二分句 · 主干",
+          "en": "it helps us judge",
+          "zh": "它帮助我们判断"
+        },
+        {
+          "role": "whether 宾语从句",
+          "en": "whether the expected gain is worth that sacrifice",
+          "zh": "预期收益是否值得那份牺牲"
+        }
+      ],
+      "vocab": [
+        {
+          "word": "expected",
+          "pos": "adj.",
+          "zh": "预期的",
+          "note": "决策时比较预期值，不能事后把未预见结果当成原先已知。"
+        }
+      ],
+      "phrases": [
+        {
+          "en": "be worth",
+          "zh": "值得",
+          "note": "worth 后直接接名词或动名词。"
+        }
+      ],
+      "grammar": [
+        {
+          "label": "whether 引导判断内容",
+          "focus": "whether the expected gain is worth that sacrifice",
+          "body": "whether 表示“是否”，不是 if 的条件“如果”。it 指 recognizing a sacrifice 这件事；helps us judge 中 judge 前省略 to。"
+        }
+      ]
+    },
+    "p6s4": {
+      "translation": "下次做重要决定前，列出可行替代方案，找出否则最想选择的那个，再问自己接受首选方案究竟放弃了什么。",
+      "readingSteps": [
+        {
+          "role": "时间状语",
+          "en": "Before your next important decision",
+          "zh": "在下次重要决定前"
+        },
+        {
+          "role": "祈使谓语一",
+          "en": "list the feasible alternatives",
+          "zh": "列出可行替代方案"
+        },
+        {
+          "role": "祈使谓语二及定语从句",
+          "en": "identify the best one you would otherwise choose",
+          "zh": "认出在其他情况下自己会选择的最佳方案"
+        },
+        {
+          "role": "祈使谓语三及宾语从句",
+          "en": "and ask what accepting your preferred option really gives up",
+          "zh": "再问接受首选方案究竟放弃什么"
+        }
+      ],
+      "vocab": [
+        {
+          "word": "feasible",
+          "pos": "adj.",
+          "zh": "可行的",
+          "note": "确实能够采取，不是空想。"
+        },
+        {
+          "word": "otherwise",
+          "pos": "adv.",
+          "zh": "否则；在另一种情况下",
+          "note": "此处指不接受首选方案时。"
+        }
+      ],
+      "phrases": [
+        {
+          "en": "preferred option",
+          "zh": "首选方案",
+          "note": "preferred 是偏好的，并不等于客观上人人都认同的最好。"
+        }
+      ],
+      "grammar": [
+        {
+          "label": "三个祈使谓语及嵌套主语",
+          "focus": "what accepting your preferred option really gives up",
+          "body": "ask 后是 what 宾语从句，其中 accepting your preferred option 为动名词主语，gives up 是谓语，what 是其宾语。不能误把 preferred option 当 ask 的直接宾语。"
+        }
+      ]
+    },
+    "p6s5": {
+      "translation": "这个问题让隐藏的替代方案显现出来，也让讨论更坦诚，但不假装任何人都能预测未来的每一种结果。",
+      "readingSteps": [
+        {
+          "role": "并列谓语一",
+          "en": "This question brings hidden alternatives into view",
+          "zh": "这个问题让隐藏的替代方案显现出来"
+        },
+        {
+          "role": "并列谓语二",
+          "en": "and makes discussion more honest",
+          "zh": "也让讨论更坦诚"
+        },
+        {
+          "role": "介词短语 · 伴随限制",
+          "en": "without pretending that anyone can predict every future outcome",
+          "zh": "而不假装任何人能预测所有未来结果"
+        }
+      ],
+      "vocab": [
+        {
+          "word": "outcome",
+          "pos": "n.",
+          "zh": "结果",
+          "note": "future outcome 指决策在未来产生的结果。"
+        }
+      ],
+      "phrases": [
+        {
+          "en": "bring ... into view",
+          "zh": "使……显现",
+          "note": "此处比喻把容易忽略的方案纳入思考。"
+        }
+      ],
+      "grammar": [
+        {
+          "label": "without 加动名词及宾语从句",
+          "focus": "without pretending that anyone can predict every future outcome",
+          "body": "without 后用 pretending；其 that 宾语从句说明假装的内容。every future outcome 受 without pretending 整体限定，作者没有声称能预知一切。"
+        }
+      ]
+    }
+  },
+  "queued": true,
+  "answers": {},
+  "notes": [],
+  "addedAt": "2026-12-09T23:47:50.986061+08:00"
+}
