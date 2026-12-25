@@ -27,7 +27,7 @@
   function isDarkTheme() {
     const theme = document.documentElement.dataset.theme;
     if (theme) {
-      return ['dark', 'forest', 'dusk', 'nord', 'espresso', 'crimson', 'plum', 'eink', 'obsidian'].includes(theme);
+      return ['dark', 'forest', 'dusk', 'nord', 'espresso', 'crimson', 'plum', 'eink', 'obsidian', 'abyss', 'indigo', 'olive', 'amber', 'terracotta', 'jade', 'violet', 'slate', 'charcoal', 'midnight', 'velvet', 'mahogany', 'sapphire', 'aubergine', 'bronze', 'onyx'].includes(theme);
     }
     return !!window.matchMedia?.('(prefers-color-scheme: dark)')?.matches;
   }

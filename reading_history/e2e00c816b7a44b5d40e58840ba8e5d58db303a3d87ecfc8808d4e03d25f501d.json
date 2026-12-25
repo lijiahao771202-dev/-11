@@ -1,0 +1,1542 @@
+{
+  "id": "knowledge-economics-022",
+  "title": "Financial Markets and Asset Bubbles: Compounding, Diversification, and the 'This Time Is Different' Trap",
+  "level": "经济学 · 第 22 课",
+  "subtitle": "金融经济学 · 过度波动、资产泡沫、分散风险与散户交易陷阱",
+  "knowledgeCourse": "economics",
+  "exam": {
+    "type": "other"
+  },
+  "authorship": {
+    "assistant": "Antigravity"
+  },
+  "source": {
+    "kind": "original",
+    "materialLabel": "金融经济学 · 资产泡沫、投资组合分散与行为金融实证",
+    "passageLabel": "第 22 课｜金融市场与资产泡沫：复利、分散风险与“这次不一样”的幻觉",
+    "publisher": "参考 Robert Shiller (1981 AER)、Carmen Reinhart & Kenneth Rogoff (2009)、Harry Markowitz (1952 JF) 及 Brad Barber & Terrance Odean (2000 JF)",
+    "library": [
+      {
+        "url": "https://doi.org/10.3386/w0456",
+        "label": "Shiller (1981) · American Economic Review 71(3): 421–436 (Do Stock Prices Move Too Much to be Justified by Subsequent Changes in Dividends?)"
+      },
+      {
+        "url": "https://doi.org/10.1111/j.1540-6261.1952.tb01525.x",
+        "label": "Markowitz (1952) · Journal of Finance 7(1): 77–91 (Portfolio Selection)"
+      },
+      {
+        "url": "https://doi.org/10.1111/0022-1082.00226",
+        "label": "Barber & Odean (2000) · Journal of Finance 55(2): 773–806 (Trading Is Hazardous to Your Wealth: The Common Stock Investment Performance of Individual Investors)"
+      }
+    ],
+    "setNumberNote": "本课以日本日经指数 1989 年见顶后耗时 34 年至 2024 年 2 月才重返前高与 2000 年互联网泡沫切入，结合 Shiller (1981) 过度波动检验与 Reinhart & Rogoff (2009)《这次不一样》拆解泡沫配方，阐明 Markowitz (1952) 分散配置与系统性危机边界，并以 Barber & Odean (2000) 66,465 个美国家庭账户数据揭示过度自信与频繁交易如何每年吞噬约 6.5 个百分点的复利回报。"
+  },
+  "paragraphs": [
+    {
+      "label": "P1",
+      "sentences": [
+        {
+          "sid": "p1s1",
+          "html": "On the final trading day of 1989, Japan's Nikkei stock index reached a euphoric peak while prime Tokyo real estate traded at valuations that seemed to defy gravity."
+        },
+        {
+          "sid": "p1s2",
+          "html": "Buyers who entered at that summit did not wait two or three lean years to break even; they waited 34 years, until February 2024, for the index to reclaim its old high."
+        },
+        {
+          "sid": "p1s3",
+          "html": "A decade after Tokyo's peak, the 2000 dot-com crash erased trillions in stock wealth even though the internet genuinely transformed global commerce."
+        },
+        {
+          "sid": "p1s4",
+          "html": "Both episodes expose an enduring truth about financial markets: asset prices can break free from cash-flow fundamentals far longer than cautious investors expect."
+        }
+      ]
+    },
+    {
+      "label": "P2",
+      "sentences": [
+        {
+          "sid": "p2s1",
+          "html": "In a landmark 1981 study, Robert Shiller compared a century of U.S. stock prices with the actual future dividends those corporations eventually paid out."
+        },
+        {
+          "sid": "p2s2",
+          "html": "He demonstrated that market prices swing far more wildly than changing dividends can justify, a puzzle economists call excess volatility."
+        },
+        {
+          "sid": "p2s3",
+          "html": "Tracing centuries of financial crises in This Time Is Different (2009), Carmen Reinhart and Kenneth Rogoff showed that major bubbles follow a remarkably familiar recipe."
+        },
+        {
+          "sid": "p2s4",
+          "html": "Blend cheap credit with a real technological or financial breakthrough, let rising prices pull in latecomers, and sober valuation quickly gives way to narrative euphoria."
+        }
+      ]
+    },
+    {
+      "label": "P3",
+      "sentences": [
+        {
+          "sid": "p3s1",
+          "html": "If markets swing so erratically, how can ordinary savers grow wealth without betting their future on a single lucky guess?"
+        },
+        {
+          "sid": "p3s2",
+          "html": "In 1952, Harry Markowitz laid the mathematical cornerstone of modern portfolio theory by proving how risk behaves when assets are combined."
+        },
+        {
+          "sid": "p3s3",
+          "html": "When you hold imperfectly correlated assets—such as broad equities, government bonds, and global stocks—rough stretches in one holding are partly cushioned by steadier returns in another."
+        },
+        {
+          "sid": "p3s4",
+          "html": "Diversification therefore lowers portfolio volatility without forcing you to give up expected return, earning its famous reputation as finance's only free lunch."
+        }
+      ]
+    },
+    {
+      "label": "P4",
+      "sentences": [
+        {
+          "sid": "p4s1",
+          "html": "Contrast that quiet mathematical shield with the hidden hazard of concentration."
+        },
+        {
+          "sid": "p4s2",
+          "html": "Parking most of your savings in one hot tech stock—or in one city's housing market—leaves you exposed to idiosyncratic risk, where a single firm's failure or local slump can devastate your net worth."
+        },
+        {
+          "sid": "p4s3",
+          "html": "Broad diversification strips away that single-bet vulnerability, yet investors still need to respect its real-world limit."
+        },
+        {
+          "sid": "p4s4",
+          "html": "During a severe systemic crisis, panic can drag nearly every risky asset down at once, meaning diversification softens volatility rather than guaranteeing short-term immunity."
+        }
+      ]
+    },
+    {
+      "label": "P5",
+      "sentences": [
+        {
+          "sid": "p5s1",
+          "html": "Even when low-cost diversification sits within easy reach, human psychology frequently pushes individual investors to sabotage their own compounding."
+        },
+        {
+          "sid": "p5s2",
+          "html": "Brad Barber and Terrance Odean (2000) analyzed trading records from 66,465 U.S. household brokerage accounts between 1991 and 1996."
+        },
+        {
+          "sid": "p5s3",
+          "html": "Households on average trailed the market, and the most active traders fared worst of all—underperforming the broad market by roughly 6.5 percentage points per year."
+        },
+        {
+          "sid": "p5s4",
+          "html": "The drag stemmed largely from overconfidence: frequent traders racked up commissions and bid-ask spreads while chasing yesterday's winners."
+        },
+        {
+          "sid": "p5s5",
+          "html": "Compounding builds extraordinary wealth only when transaction friction stays tiny and investors resist turning a long-term portfolio into an adrenaline hobby."
+        }
+      ]
+    },
+    {
+      "label": "P6",
+      "sentences": [
+        {
+          "sid": "p6s1",
+          "html": "Financial markets are neither rigged casinos nor flawless truth machines."
+        },
+        {
+          "sid": "p6s2",
+          "html": "Over short horizons, easy leverage, crowd narratives, and overconfident trading can inflate dangerous bubbles or steadily erode retail accounts."
+        },
+        {
+          "sid": "p6s3",
+          "html": "Over decades, however, owning a wide slice of productive businesses lets compounding reward patience far more reliably than clever market timing."
+        },
+        {
+          "sid": "p6s4",
+          "html": "The sturdiest defense against the next 'this time is different' frenzy is rarely a secret forecast; it is broad diversification, ruthless fee control, and humility about what nobody can predict."
+        }
+      ]
+    }
+  ],
+  "questions": [],
+  "sentenceAnalysis": {
+    "p1s1": {
+      "translation": "在 1989 年最后一个交易日，日本日经股指冲上狂热巅峰，而东京核心地段的房地产估值更是高得仿佛摆脱了地心引力。",
+      "plainExplain": "说白了：1989 年底的东京简直疯狂到极点，股市和楼市价格天天飙升，人们觉得房价和股指只会永远涨上去。这句一开篇就把读者拉进人类现代史上最著名的超级泡沫现场。",
+      "readingSteps": [
+        {
+          "role": "时间状语",
+          "en": "On the final trading day of 1989,",
+          "zh": "在 1989 年最后一个交易日，"
+        },
+        {
+          "role": "主句分句一",
+          "en": "Japan's Nikkei stock index reached a euphoric peak",
+          "zh": "日本日经股指触及狂热的顶峰"
+        },
+        {
+          "role": "while 伴随对比从句（含定语从句）",
+          "en": "while prime Tokyo real estate traded at valuations that seemed to defy gravity.",
+          "zh": "同时东京黄金地段房产以似乎无视地心引力的估值成交。"
+        }
+      ],
+      "vocab": [
+        {
+          "word": "euphoric",
+          "pos": "adj.",
+          "zh": "狂喜的；极度亢奋的",
+          "note": "金融泡沫高频词，对应名词 euphoria（市场亢奋狂热）"
+        },
+        {
+          "word": "valuation",
+          "pos": "n.",
+          "zh": "估值；计价水平",
+          "note": "金融术语，指资产价格相对于其盈利或租金的定价高低"
+        }
+      ],
+      "phrases": [
+        {
+          "en": "real estate",
+          "zh": "房地产",
+          "note": "不可数名词短语，prime real estate 特指核心黄金地段物业"
+        },
+        {
+          "en": "defy gravity",
+          "zh": "无视地心引力（违背常识持续暴涨）",
+          "note": "财经评论极爱用的生动隐喻，暗含“涨得越脱离引力，摔得越惨”"
+        }
+      ],
+      "grammar": [
+        {
+          "label": "while 同步背景从句 + that 限制性定语从句",
+          "tag": "从句拆解",
+          "focus": "while prime Tokyo real estate traded at valuations that seemed to defy gravity",
+          "body": "while 在此表示两个泡沫高潮同时上演；trade 作不及物动词配介词 at 表示“以某种价格/估值成交”；that 引导定语从句修饰复数名词 valuations，用 seemed to 精准传达泡沫顶部“当时看起来无懈可击”的幻觉。"
+        }
+      ]
+    },
+    "p1s2": {
+      "translation": "在那个山顶进场的买家，等来解套靠的不是两三个惨淡年头，而是整整 34 年——直到 2024 年 2 月，该指数才重返当年旧高。",
+      "plainExplain": "说白了：很多人以为套牢了硬扛两三年总能回本，但 1989 年买在日本股市山顶的人，整整等了 34 年（到 2024 年 2 月）才刚刚看到指数回到当年的点位！这句用惊人时间跨度砸实了泡沫的惨烈代价。",
+      "readingSteps": [
+        {
+          "role": "主语（含定语从句）",
+          "en": "Buyers who entered at that summit",
+          "zh": "在那个顶峰入场的买家"
+        },
+        {
+          "role": "分号前否定分句",
+          "en": "did not wait two or three lean years to break even;",
+          "zh": "并没有只等两三个惨淡年份就回本；"
+        },
+        {
+          "role": "分号后真实结局",
+          "en": "they waited 34 years, until February 2024, for the index to reclaim its old high.",
+          "zh": "他们整整等了 34 年，直到 2024 年 2 月，才等到该指数重夺旧高。"
+        }
+      ],
+      "vocab": [
+        {
+          "word": "lean",
+          "pos": "adj.",
+          "zh": "萧条的；收成惨淡的",
+          "note": "lean years 是地道表达，原指荒年，金融里指市场低迷、回报惨淡的年份"
+        },
+        {
+          "word": "reclaim",
+          "pos": "v.",
+          "zh": "重夺；重新收复（失地/高点）",
+          "note": "金融行情常用动词，reclaim its old high 即重新站回历史前高"
+        }
+      ],
+      "phrases": [
+        {
+          "en": "break even",
+          "zh": "盈亏平衡；解套回本",
+          "note": "投资必背短语，不赚不亏刚好拿回本金"
+        },
+        {
+          "en": "wait ... for sb./sth. to do",
+          "zh": "等待某事物发生某动作",
+          "note": "for the index 是不定式 to reclaim 的逻辑主语"
+        }
+      ],
+      "grammar": [
+        {
+          "label": "分号强对比 + for + 名词 + 不定式复合结构",
+          "tag": "非谓语动词",
+          "focus": "they waited 34 years, until February 2024, for the index to reclaim its old high",
+          "body": "分号前后通过 did not wait... 与 waited 34 years 制造强烈心理冲击；句尾 for the index to reclaim... 为带逻辑主语的不定式结构，双逗号插入的 until February 2024 给出精确历史坐标。"
+        }
+      ]
+    },
+    "p1s3": {
+      "translation": "在东京见顶十年之后，2000 年互联网泡沫破裂抹去了数万亿美元股票财富，即便互联网确实彻底重塑了全球商业。",
+      "plainExplain": "说白了：泡沫最迷惑人的地方在于，背后的技术往往是真的！2000 年互联网确实改变了全世界，但这并不妨碍买在过热高点的人亏掉数万亿美元。这句用第二个真实大案点明“真创新也会吹出真泡沫”。",
+      "readingSteps": [
+        {
+          "role": "时间状语",
+          "en": "A decade after Tokyo's peak,",
+          "zh": "在东京见顶十年之后，"
+        },
+        {
+          "role": "主句主干",
+          "en": "the 2000 dot-com crash erased trillions in stock wealth",
+          "zh": "2000 年互联网崩盘抹去了数万亿美元股票财富"
+        },
+        {
+          "role": "even though 让步状语从句",
+          "en": "even though the internet genuinely transformed global commerce.",
+          "zh": "尽管互联网确实彻底重塑了全球商业。"
+        }
+      ],
+      "vocab": [
+        {
+          "word": "erase",
+          "pos": "v.",
+          "zh": "抹去；蒸发（市值）",
+          "note": "股市暴跌高频词，erase trillions in wealth 凸显纸面财富瞬间化为乌有"
+        },
+        {
+          "word": "commerce",
+          "pos": "n.",
+          "zh": "商业；商贸活动",
+          "note": "不可数名词，global commerce 涵盖跨境贸易、零售与企业运转"
+        }
+      ],
+      "phrases": [
+        {
+          "en": "dot-com crash",
+          "zh": "互联网泡沫崩盘（2000 年）",
+          "note": "以当时互联网公司网址后缀 .com 得名"
+        },
+        {
+          "en": "even though",
+          "zh": "即便；尽管",
+          "note": "引导核心反差：技术长期为真 ≠ 当下买入价格合理"
+        }
+      ],
+      "grammar": [
+        {
+          "label": "even though 让步从句揭示“好技术不等于好价格”",
+          "tag": "从句拆解",
+          "focus": "the 2000 dot-com crash erased trillions in stock wealth even though the internet genuinely transformed global commerce",
+          "body": "主句陈述暴跌结果，even though 引导真实让步事实（用副词 genuinely 强化“真不是骗局”），两相对照直击投资核心区分：公司或技术革命是真的，但价格透支太多照样会崩盘。"
+        }
+      ]
+    },
+    "p1s4": {
+      "translation": "这两段历史共同暴露了金融市场一条恒久真相：资产价格脱离现金流基本面的时间，可能远远长于谨慎投资者的预期。",
+      "plainExplain": "说白了：别以为市场只要高估了，下周就会乖乖跌回来。无论是日本泡沫还是互联网狂热都证明，市场可以疯得比你想象中久得多！这句总结第一段两个真实案例，引出下一段的学术实证。",
+      "readingSteps": [
+        {
+          "role": "冒号前主句",
+          "en": "Both episodes expose an enduring truth about financial markets:",
+          "zh": "这两段历史暴露了关于金融市场的一条持久真相："
+        },
+        {
+          "role": "冒号后核心命题",
+          "en": "asset prices can break free from cash-flow fundamentals",
+          "zh": "资产价格可能会挣脱现金流基本面"
+        },
+        {
+          "role": "比较状语从句",
+          "en": "far longer than cautious investors expect.",
+          "zh": "且持续时间远远超出谨慎投资者的预期。"
+        }
+      ],
+      "vocab": [
+        {
+          "word": "enduring",
+          "pos": "adj.",
+          "zh": "持久的；经久不变的",
+          "note": "强调这不是某一代人的偶发失误，而是反复重演的市场规律"
+        },
+        {
+          "word": "fundamentals",
+          "pos": "n.",
+          "zh": "基本面（盈利、股息、现金流等硬数据）",
+          "note": "金融里常用复数 fundamentals，与情绪/故事面相对"
+        }
+      ],
+      "phrases": [
+        {
+          "en": "break free from",
+          "zh": "挣脱；脱离……的束缚",
+          "note": "生动描绘泡沫期价格像脱缰野马一样甩开企业真实盈利"
+        },
+        {
+          "en": "far longer than",
+          "zh": "远远长于……",
+          "note": "far 修饰比较级 longer，强调脱离基本面的时间跨度极其惊人"
+        }
+      ],
+      "grammar": [
+        {
+          "label": "冒号同位揭示 + 比较级时间跨度从句",
+          "tag": "结构拆解",
+          "focus": "asset prices can break free from cash-flow fundamentals far longer than cautious investors expect",
+          "body": "Both episodes 精准打包上文的日本 1989 泡沫与 2000 互联网崩盘；冒号后完整句解释 an enduring truth 的具体内容，末尾 than cautious investors expect 承前省略了 them to break free，简洁有力。"
+        }
+      ]
+    },
+    "p2s1": {
+      "translation": "在 1981 年一篇具有里程碑意义的研究中，罗伯特·席勒将长达一个世纪的美国股票价格，与这些公司事后实际派发的未来股息做了对比。",
+      "plainExplain": "说白了：股票理论上值多少钱，应该取决于公司未来能给你分多少红（股息）。诺奖得主席勒干了一件很硬核的事：拉出一百年的美股历史，拿当年股价和后来公司真正发出的分红一笔笔对账！",
+      "readingSteps": [
+        {
+          "role": "地点/文献状语",
+          "en": "In a landmark 1981 study,",
+          "zh": "在一篇里程碑式的 1981 年研究中，"
+        },
+        {
+          "role": "主句主干",
+          "en": "Robert Shiller compared a century of U.S. stock prices with the actual future dividends",
+          "zh": "罗伯特·席勒将一百年来的美国股价与实际未来股息进行了对比"
+        },
+        {
+          "role": "省略关系代词定语从句",
+          "en": "those corporations eventually paid out.",
+          "zh": "即那些公司最终派发出来的股息。"
+        }
+      ],
+      "vocab": [
+        {
+          "word": "dividend",
+          "pos": "n.",
+          "zh": "股息；分红",
+          "note": "公司从利润中定期分给股东的真金白银，是股票内在价值的根基之一"
+        },
+        {
+          "word": "landmark",
+          "pos": "adj.",
+          "zh": "里程碑式的；开创性的",
+          "note": "形容改写学科共识的经典论文"
+        }
+      ],
+      "phrases": [
+        {
+          "en": "compare A with B",
+          "zh": "把 A 与 B 进行对比",
+          "note": "注意长句中先找 with 就能立刻切清对比的两端"
+        },
+        {
+          "en": "pay out",
+          "zh": "派发；支付出去（股息/赔款）",
+          "note": "金融常用动词短语，强调现金真正从公司账上流进股东口袋"
+        }
+      ],
+      "grammar": [
+        {
+          "label": "省略关系代词 that/which 的限制性定语从句",
+          "tag": "省略陷阱",
+          "focus": "the actual future dividends those corporations eventually paid out",
+          "body": "the actual future dividends 后紧接主谓结构 those corporations eventually paid out，中间省略了作 paid out 宾语的关系代词 that/which；读时若不切清这个省略边界，容易把 those corporations 误看成新分句。"
+        }
+      ]
+    },
+    "p2s2": {
+      "translation": "他证明，市场价格的剧烈波动幅度远远超出了股息变动所能合理解释的范围——经济学家将这一谜题称为“过度波动”。",
+      "plainExplain": "说白了：席勒对账完发现一个怪现象——实体公司的分红其实变化挺平滑的，可股票价格却像坐过山车一样暴涨暴跌，情绪波动比基本面变化大得多！这就是改写金融史的“过度波动”实证。",
+      "readingSteps": [
+        {
+          "role": "主句与宾语从句",
+          "en": "He demonstrated that market prices swing far more wildly than changing dividends can justify,",
+          "zh": "他证明市场价格的摆动幅度远超股息变动所能合理支撑的程度，"
+        },
+        {
+          "role": "同位语（含省关系词定语从句）",
+          "en": "a puzzle economists call excess volatility.",
+          "zh": "这是经济学家称为“过度波动”的一个谜题。"
+        }
+      ],
+      "vocab": [
+        {
+          "word": "justify",
+          "pos": "v.",
+          "zh": "为……提供合理依据；支撑得住",
+          "note": "金融高频词，指基本面盈利能否撑起当前股价"
+        },
+        {
+          "word": "volatility",
+          "pos": "n.",
+          "zh": "波动率；剧烈起伏程度",
+          "note": "excess volatility（过度波动）是席勒 1981 年论文的核心发现"
+        }
+      ],
+      "phrases": [
+        {
+          "en": "excess volatility",
+          "zh": "过度波动",
+          "note": "行为金融学基石概念：股价振幅显著超过未来现金流现值的合理振幅"
+        },
+        {
+          "en": "swing far more wildly than",
+          "zh": "比……剧烈摆动得多",
+          "note": "比较状语凸显情绪波动与稳定分红之间的巨大落差"
+        }
+      ],
+      "grammar": [
+        {
+          "label": "比较状语从句 + 整句同位语内嵌省关系词定语从句",
+          "tag": "省略陷阱",
+          "focus": "a puzzle economists call excess volatility",
+          "body": "逗号后的 a puzzle 作前面整句发现的同位语，其后 economists call excess volatility 修饰 a puzzle，省略了作 call 宾语的 that/which（完整为 a puzzle that economists call excess volatility）。"
+        }
+      ]
+    },
+    "p2s3": {
+      "translation": "在《这次不一样》（2009）一书中追踪了数个世纪的金融危机后，卡门·莱因哈特与肯尼思·罗格夫指出，大型泡沫遵循着一套惊人相似的配方。",
+      "plainExplain": "说白了：每次泡沫快爆之前，满大街专家都在喊“这次不一样，新时代来了”。莱因哈特和罗格夫翻遍几百年历史账本，发现根本没什么不一样——换汤不换药，全是同一套老配方！",
+      "readingSteps": [
+        {
+          "role": "现在分词时间/方式状语",
+          "en": "Tracing centuries of financial crises in This Time Is Different (2009),",
+          "zh": "在《这次不一样》（2009）中追踪了数个世纪的金融危机后，"
+        },
+        {
+          "role": "主句主干",
+          "en": "Carmen Reinhart and Kenneth Rogoff showed",
+          "zh": "莱因哈特与罗格夫表明"
+        },
+        {
+          "role": "that 宾语从句",
+          "en": "that major bubbles follow a remarkably familiar recipe.",
+          "zh": "大型泡沫遵循着一套惊人相似的配方。"
+        }
+      ],
+      "vocab": [
+        {
+          "word": "trace",
+          "pos": "v.",
+          "zh": "追溯；梳理脉络",
+          "note": "历史实证研究高频动词，表达跨世纪整理数据线索"
+        },
+        {
+          "word": "recipe",
+          "pos": "n.",
+          "zh": "配方；固定生成套路",
+          "note": "比喻泡沫反复出现的几个共同原料，直接引出下一句清单"
+        }
+      ],
+      "phrases": [
+        {
+          "en": "This Time Is Different",
+          "zh": "《这次不一样》（经典金融史著作）",
+          "note": "2009 年出版的危机史名著，书名本身反讽泡沫期最危险的自我催眠口号"
+        },
+        {
+          "en": "follow a familiar recipe",
+          "zh": "遵循一套似曾相识的配方",
+          "note": "形象点出历史泡沫虽换了新题材，底层机制却高度雷同"
+        }
+      ],
+      "grammar": [
+        {
+          "label": "句首现在分词短语作背景/方式状语",
+          "tag": "非谓语动词",
+          "focus": "Tracing centuries of financial crises in This Time Is Different (2009), Carmen Reinhart and Kenneth Rogoff showed",
+          "body": "句首现在分词 Tracing 与主句主语 Carmen Reinhart and Kenneth Rogoff 构成主动关系，先交代跨世纪实证依据，再引出核心结论，结构紧凑且学术分量十足。"
+        }
+      ]
+    },
+    "p2s4": {
+      "translation": "把廉价信贷与一项真实的技术或金融突破混在一起，再让一路上涨的价格把后知后觉者吸引进场，冷静估值很快就会让位于叙事狂热。",
+      "plainExplain": "说白了：泡沫配方就三样料——借钱便宜（低利率）、真有好故事（比如铁路、互联网、AI）、股价越涨越让人眼红冲进来接盘。三样一凑齐，大家就不再算公司赚多少钱，全在比谁讲的故事更燃了。",
+      "readingSteps": [
+        {
+          "role": "祈使句表条件一",
+          "en": "Blend cheap credit with a real technological or financial breakthrough,",
+          "zh": "把廉价信贷与一项真实的技术或金融突破混合起来，"
+        },
+        {
+          "role": "祈使句表条件二",
+          "en": "let rising prices pull in latecomers,",
+          "zh": "让上涨的价格把后来者吸引进场，"
+        },
+        {
+          "role": "and 引出必然结果",
+          "en": "and sober valuation quickly gives way to narrative euphoria.",
+          "zh": "冷静估值就会迅速让位于叙事狂热。"
+        }
+      ],
+      "vocab": [
+        {
+          "word": "sober",
+          "pos": "adj.",
+          "zh": "清醒冷静的；克制的",
+          "note": "原指“没喝醉的”，与句尾 euphoria（醉酒般的狂喜）形成绝妙隐喻反差"
+        },
+        {
+          "word": "latecomer",
+          "pos": "n.",
+          "zh": "后入场者；追高接盘者",
+          "note": "泡沫中后期看到别人暴富才忍不住冲进场的投资者"
+        }
+      ],
+      "phrases": [
+        {
+          "en": "blend A with B",
+          "zh": "把 A 和 B 混合在一起",
+          "note": "呼应上句 recipe（配方）的烹饪隐喻"
+        },
+        {
+          "en": "pull in",
+          "zh": "把……拉进场；吸引进来",
+          "note": "动词短语，let rising prices pull in... 描绘价格上涨本身成了最强的拉新广告"
+        },
+        {
+          "en": "give way to",
+          "zh": "让位于；被……取代",
+          "note": "高级替换词，比 be replaced by 更能体现理性一步步败退的动态过程"
+        }
+      ],
+      "grammar": [
+        {
+          "label": "“祈使句 + and + 陈述句”表条件与结果",
+          "tag": "句式转换",
+          "focus": "Blend cheap credit with a real technological or financial breakthrough, let rising prices pull in latecomers, and sober valuation quickly gives way to narrative euphoria",
+          "body": "本句用两个并列祈使句（Blend..., let...）搭配 and 引出结果分句，语法上等价于 If you blend... and let..., sober valuation gives way to...，但语气像拆解魔术配方一样明快有力。"
+        }
+      ]
+    },
+    "p3s1": {
+      "translation": "既然市场波动如此捉摸不定，普通储蓄者怎样才能既实现财富增长，又不必把未来全押在一次侥幸的猜测上呢？",
+      "plainExplain": "说白了：看到这里你可能心里犯嘀咕——市场动不动就泡沫、暴跌，普通人又没有水晶球，难不成只能把钱压箱底？这句用设问顺理成章转入第三段：现代金融给普通人的核心武器——分散投资。",
+      "readingSteps": [
+        {
+          "role": "条件状语从句",
+          "en": "If markets swing so erratically,",
+          "zh": "如果市场摆动如此难以捉摸，"
+        },
+        {
+          "role": "主句疑问主干",
+          "en": "how can ordinary savers grow wealth",
+          "zh": "普通储蓄者怎样才能让财富增长"
+        },
+        {
+          "role": "without 伴随方式状语",
+          "en": "without betting their future on a single lucky guess?",
+          "zh": "而不必把未来押在一次碰运气的猜测上？"
+        }
+      ],
+      "vocab": [
+        {
+          "word": "erratically",
+          "pos": "adv.",
+          "zh": "毫无规律地；捉摸不定地",
+          "note": "精准呼应上段席勒的“过度波动”"
+        },
+        {
+          "word": "saver",
+          "pos": "n.",
+          "zh": "储蓄者；普通理财人",
+          "note": "与专业机构相对，指靠工资攒钱的普通家庭"
+        }
+      ],
+      "phrases": [
+        {
+          "en": "bet ... on ...",
+          "zh": "把……押注在……上",
+          "note": "without 后接动名词 betting，点破单押一支股票如同豪赌"
+        },
+        {
+          "en": "grow wealth",
+          "zh": "让财富增值",
+          "note": "grow 作及物动词在财经里很常见，如 grow savings / grow revenue"
+        }
+      ],
+      "grammar": [
+        {
+          "label": "设问承上启下 + without 动名词条件状语",
+          "tag": "篇章衔接",
+          "focus": "how can ordinary savers grow wealth without betting their future on a single lucky guess",
+          "body": "If 引导的并非假设而是“既然如此”的承接前提，随后用特殊疑问句提出核心问题；without betting... 精准限定目标：既要增长，又要避开孤注一掷，直接引出下句马科维茨的数学答案。"
+        }
+      ]
+    },
+    "p3s2": {
+      "translation": "1952 年，哈里·马科维茨通过证明不同资产组合在一起时风险如何变化，为现代投资组合理论奠定了数学基石。",
+      "plainExplain": "说白了：老祖宗早就说过“别把鸡蛋放在一个篮子里”，但 1952 年哈里·马科维茨第一次用严格的数学把这句谚语变成了诺贝尔奖级的科学理论——现代投资组合理论。",
+      "readingSteps": [
+        {
+          "role": "时间状语与主句主干",
+          "en": "In 1952, Harry Markowitz laid the mathematical cornerstone of modern portfolio theory",
+          "zh": "1952 年，哈里·马科维茨奠定了现代投资组合理论的数学基石"
+        },
+        {
+          "role": "by + 动名词方式状语（含宾语与时间从句）",
+          "en": "by proving how risk behaves when assets are combined.",
+          "zh": "方式是证明当多种资产组合在一起时风险如何演变。"
+        }
+      ],
+      "vocab": [
+        {
+          "word": "cornerstone",
+          "pos": "n.",
+          "zh": "基石；奠基之作",
+          "note": "lay the cornerstone of... 比 start 更庄重，彰显马科维茨论文的历史地位"
+        },
+        {
+          "word": "portfolio",
+          "pos": "n.",
+          "zh": "投资组合",
+          "note": "指一个人或机构同时持有的股票、债券、现金等一揽子资产"
+        }
+      ],
+      "phrases": [
+        {
+          "en": "modern portfolio theory",
+          "zh": "现代投资组合理论（MPT）",
+          "note": "马科维茨 1952 年在《金融学杂志》开创的现代金融学核心框架"
+        },
+        {
+          "en": "how risk behaves",
+          "zh": "风险呈现出怎样的运行规律",
+          "note": "behave 在理工与经管写作中常用来描述变量或系统的运动特性"
+        }
+      ],
+      "grammar": [
+        {
+          "label": "by proving 方式状语 + how 宾语从句套 when 从句",
+          "tag": "从句嵌套",
+          "focus": "by proving how risk behaves when assets are combined",
+          "body": "by proving 说明奠定理论的方法；proving 后接 how 引导的陈述语序宾语从句，从句内再嵌一层被动语态时间从句 when assets are combined，简洁交代“组合产生质变”的核心思路。"
+        }
+      ]
+    },
+    "p3s3": {
+      "translation": "当你持有并非完全同步涨跌的资产——例如宽基股票、政府债券和全球股市——其中一项持仓经历颠簸时，另一项较稳健的回报会部分抵消冲击。",
+      "plainExplain": "说白了：如果你同时买了股票和国债，平时经济好时股票猛涨，经济差时股票跌了但国债往往反而涨。它们涨跌步调不完全一致，装进同一个篮子就能互相托底，让账户曲线平滑很多！",
+      "readingSteps": [
+        {
+          "role": "条件时间状语从句（含破折号举例）",
+          "en": "When you hold imperfectly correlated assets—such as broad equities, government bonds, and global stocks—",
+          "zh": "当你持有并非完全正相关的资产——例如宽基股票、国债和全球股票——"
+        },
+        {
+          "role": "主句主干（被动语态）",
+          "en": "rough stretches in one holding are partly cushioned by steadier returns in another.",
+          "zh": "其中一项持仓的低迷期会被另一项更稳健的回报部分缓冲。"
+        }
+      ],
+      "vocab": [
+        {
+          "word": "correlated",
+          "pos": "adj.",
+          "zh": "相关的；联动的",
+          "note": "imperfectly correlated 即“相关系数小于 1、不会步步齐涨齐跌”"
+        },
+        {
+          "word": "equity",
+          "pos": "n.",
+          "zh": "股票；权益资产（常用复数 equities）",
+          "note": "金融术语：broad equities 指覆盖广泛市场的大盘股票"
+        }
+      ],
+      "phrases": [
+        {
+          "en": "rough stretches",
+          "zh": "艰难低迷的阶段",
+          "note": "stretch 指连续的一段时间，rough stretches 即某类资产表现糟糕的年份"
+        },
+        {
+          "en": "partly cushioned by",
+          "zh": "被……部分缓冲",
+          "note": "限定副词 partly 极其严谨：能缓冲减轻，但并非 100% 抹平"
+        }
+      ],
+      "grammar": [
+        {
+          "label": "双破折号举例插入 + one ... another ... 呼应与被动语态",
+          "tag": "指代",
+          "focus": "rough stretches in one holding are partly cushioned by steadier returns in another",
+          "body": "主句主语是复数 rough stretches（in one holding 是后置定语），故谓语用复数被动 are partly cushioned；句尾 another 承前省略了 holding，与前面的 one holding 构成精准的“此消彼长”呼应。"
+        }
+      ]
+    },
+    "p3s4": {
+      "translation": "因此，分散投资让你不必牺牲预期回报就能降低组合波动，这也为它赢得了“金融界唯一免费午餐”的著名称号。",
+      "plainExplain": "说白了：金融世界里通常“想要低风险就得接受低收益”，唯独分散投资打破了这层交换——把相关性低的优质资产搭在一起，预期收益没变少，净值颠簸却实打实变小了，等于白捡一份保护！",
+      "readingSteps": [
+        {
+          "role": "主句主干",
+          "en": "Diversification therefore lowers portfolio volatility",
+          "zh": "因此分散投资降低了投资组合的波动率"
+        },
+        {
+          "role": "without 伴随条件",
+          "en": "without forcing you to give up expected return,",
+          "zh": "而无需迫使你放弃预期回报，"
+        },
+        {
+          "role": "现在分词结果状语",
+          "en": "earning its famous reputation as finance's only free lunch.",
+          "zh": "从而为它赢得了“金融界唯一免费午餐”的著名声誉。"
+        }
+      ],
+      "vocab": [
+        {
+          "word": "diversification",
+          "pos": "n.",
+          "zh": "分散投资；多元化配置",
+          "note": "动词 diversify 的名词形式，马科维茨组合理论的核心手段"
+        },
+        {
+          "word": "reputation",
+          "pos": "n.",
+          "zh": "名声；公认的称号",
+          "note": "earn a reputation as... 表示“凭借实力赢得某项美誉”"
+        }
+      ],
+      "phrases": [
+        {
+          "en": "give up",
+          "zh": "放弃；牺牲",
+          "note": "force sb. to give up expected return 即迫使你交出预期收益"
+        },
+        {
+          "en": "finance's only free lunch",
+          "zh": "金融界唯一的免费午餐",
+          "note": "经济学家常归功于马科维茨的经典金句，呼应第 1 课“天下没有免费午餐”"
+        }
+      ],
+      "grammar": [
+        {
+          "label": "without 动名词条件 + earning 现在分词结果状语",
+          "tag": "非谓语动词",
+          "focus": "without forcing you to give up expected return, earning its famous reputation as finance's only free lunch",
+          "body": "句中两个 -ing 形式分工明确：without forcing... 是介词宾语说明“不附带收益牺牲代价”，逗号后的 earning... 是现在分词作结果状语，逻辑主语是主句主语 Diversification（与 its 一致）。"
+        }
+      ]
+    },
+    "p4s1": {
+      "translation": "把这份低调的数学护盾，拿来与重仓集中的隐蔽危险对照一下吧。",
+      "plainExplain": "说白了：如果还是觉得分散投资太“平淡无奇”，那就反过来看看把身家全压在一个篮子里的真实风险有多吓人。这句用短促祈使句把第三段和第四段干净利落地切开对比。",
+      "readingSteps": [
+        {
+          "role": "祈使动词与宾语一",
+          "en": "Contrast that quiet mathematical shield",
+          "zh": "把那面低调的数学护盾"
+        },
+        {
+          "role": "with 对比对象",
+          "en": "with the hidden hazard of concentration.",
+          "zh": "与高度集中的隐蔽危险做个对比。"
+        }
+      ],
+      "vocab": [
+        {
+          "word": "hazard",
+          "pos": "n.",
+          "zh": "危险；隐患",
+          "note": "比 danger 更常用于金融与工程风险语境"
+        },
+        {
+          "word": "concentration",
+          "pos": "n.",
+          "zh": "集中度；重仓押注",
+          "note": "资产配置里的核心反义对：diversification（分散）vs concentration（集中）"
+        }
+      ],
+      "phrases": [
+        {
+          "en": "contrast A with B",
+          "zh": "把 A 与 B 加以对比",
+          "note": "动词 contrast 固定配介词 with，比 compare 更强调突出两者反差"
+        },
+        {
+          "en": "that quiet mathematical shield",
+          "zh": "那面低调的数学护盾",
+          "note": "形象回指上段马科维茨的分散配置保护机制"
+        }
+      ],
+      "grammar": [
+        {
+          "label": "祈使句衔接过渡 + 指示代词回指",
+          "tag": "篇章衔接",
+          "focus": "Contrast that quiet mathematical shield with the hidden hazard of concentration",
+          "body": "全句以动词原形 Contrast 开头构成祈使句，直接邀请读者做视角切换；that quiet mathematical shield 通过指示代词 that 无缝回指第三段论证的分散效应，过渡极其轻盈利落。"
+        }
+      ]
+    },
+    "p4s2": {
+      "translation": "把大部分积蓄押在一只热门科技股里——或者押在某座单一城市的楼市里——会让你暴露在特有风险之下：一旦某家公司倒闭或当地经济滑坡，你的净资产就可能一夜重创。",
+      "plainExplain": "说白了：买大盘指数就算跌了，整个国家经济长期还在；可你要是把全部身家押在一家明星公司股票上，或者全贷款买在单一产业城市买房，万一这家公司造假倒闭或当地支柱产业垮了，你连翻盘的机会都没有！",
+      "readingSteps": [
+        {
+          "role": "动名词作主语（含破折号并列）",
+          "en": "Parking most of your savings in one hot tech stock—or in one city's housing market—",
+          "zh": "把你大部分积蓄停放在一只热门科技股里——或一座城市的楼市里——"
+        },
+        {
+          "role": "谓语与宾补",
+          "en": "leaves you exposed to idiosyncratic risk,",
+          "zh": "会让你暴露在特有风险之下，"
+        },
+        {
+          "role": "where 引导定语从句",
+          "en": "where a single firm's failure or local slump can devastate your net worth.",
+          "zh": "在这种风险下，单一企业的失败或当地衰退就可能重创你的净资产。"
+        }
+      ],
+      "vocab": [
+        {
+          "word": "idiosyncratic",
+          "pos": "adj.",
+          "zh": "特有的；个别的（非系统性的）",
+          "note": "金融学核心词！idiosyncratic risk 指仅属于某一家公司或某一地区的风险，可通过分散消除"
+        },
+        {
+          "word": "devastate",
+          "pos": "v.",
+          "zh": "重创；毁灭性打击",
+          "note": "语气远重于 hurt，强调个人资产负债表难以承受的毁灭打击"
+        }
+      ],
+      "phrases": [
+        {
+          "en": "leave sb. exposed to",
+          "zh": "使某人暴露在……风险之中",
+          "note": "leave + 宾语 + 形容词宾补，常表达某种操作留下的脆弱状态"
+        },
+        {
+          "en": "net worth",
+          "zh": "净资产（总资产减去总负债）",
+          "note": "衡量个人或家庭真实财务底子的核心指标"
+        }
+      ],
+      "grammar": [
+        {
+          "label": "动名词作单数主语 + 抽象地点 where 定语从句",
+          "tag": "从句拆解",
+          "focus": "leaves you exposed to idiosyncratic risk, where a single firm's failure or local slump can devastate your net worth",
+          "body": "主语是单个动名词短语 Parking...，所以谓语用单数 leaves；逗号后的 where 修饰抽象名词 idiosyncratic risk（等同于 in which），精准解释“特有风险具体会怎么毁掉净资产”。"
+        }
+      ]
+    },
+    "p4s3": {
+      "translation": "广泛的分散配置能够剥离这种“单押翻车”的脆弱性，但投资者依然需要尊重它在现实世界中的边界。",
+      "plainExplain": "说白了：分散投资能帮你彻底甩掉“踩雷单家公司归零”的噩梦，但咱也不能把它神化成万金油——它有一条很现实的边界，下一句马上告诉你是什么。",
+      "readingSteps": [
+        {
+          "role": "分句一（分散的真实效力）",
+          "en": "Broad diversification strips away that single-bet vulnerability,",
+          "zh": "广泛分散能够剥离那种单押脆弱性，"
+        },
+        {
+          "role": "yet 转折分句（引出边界）",
+          "en": "yet investors still need to respect its real-world limit.",
+          "zh": "但投资者依然需要尊重它在现实世界中的限度。"
+        }
+      ],
+      "vocab": [
+        {
+          "word": "vulnerability",
+          "pos": "n.",
+          "zh": "脆弱性；致命弱点",
+          "note": "that single-bet vulnerability 打包回指上句重仓单股或单城房产的毁灭隐患"
+        },
+        {
+          "word": "respect",
+          "pos": "v.",
+          "zh": "敬畏；正视（边界与规律）",
+          "note": "在风险管理语境中，respect a limit 意为清醒承认并按规律行事，不心存侥幸"
+        }
+      ],
+      "phrases": [
+        {
+          "en": "strip away",
+          "zh": "剥离；彻底去除",
+          "note": "生动表达分散投资像剥壳一样把非系统性风险从组合里剥干净"
+        },
+        {
+          "en": "real-world limit",
+          "zh": "现实世界的边界/局限",
+          "note": "承上启下，引出下一句的“系统性危机”例外"
+        }
+      ],
+      "grammar": [
+        {
+          "label": "yet 并列转折 + 物主代词 its 精准回指",
+          "tag": "指代",
+          "focus": "Broad diversification strips away that single-bet vulnerability, yet investors still need to respect its real-world limit",
+          "body": "后半句的 its 回指单数抽象主语 Broad diversification；整句以“肯定效力 + 转折设界”的典型学术笔法，防止读者把“免费午餐”误解成“稳赚不赔”。"
+        }
+      ]
+    },
+    "p4s4": {
+      "translation": "在严重的系统性危机期间，恐慌可能把几乎所有风险资产同时拖下水，这意味着分散投资只能缓和波动，而不能保证短期免疫。",
+      "plainExplain": "说白了：就像 2008 年全球金融海啸爆发时，不管美股、欧股、新兴市场还是企业债，恐慌一来大家争相变现，相关性瞬间飙向 1，几乎一起暴跌！所以分散投资是“系安全带减震”，不是“短期绝不跌的护身符”。",
+      "readingSteps": [
+        {
+          "role": "时间状语",
+          "en": "During a severe systemic crisis,",
+          "zh": "在严重的系统性危机期间，"
+        },
+        {
+          "role": "主句主干",
+          "en": "panic can drag nearly every risky asset down at once,",
+          "zh": "恐慌可能把几乎所有风险资产同时拖下水，"
+        },
+        {
+          "role": "meaning 结果状语（含 rather than 对比）",
+          "en": "meaning diversification softens volatility rather than guaranteeing short-term immunity.",
+          "zh": "这意味着分散投资是缓和波动，而非保证短期免疫。"
+        }
+      ],
+      "vocab": [
+        {
+          "word": "systemic",
+          "pos": "adj.",
+          "zh": "系统性的；波及全局的",
+          "note": "与前文 idiosyncratic（个别的）严格成对！systemic risk 是整个金融体系共担、无法靠分散抹去的底层风险"
+        },
+        {
+          "word": "immunity",
+          "pos": "n.",
+          "zh": "免疫力；豁免权",
+          "note": "short-term immunity 指短期内完全免于亏损的奢望"
+        }
+      ],
+      "phrases": [
+        {
+          "en": "drag ... down at once",
+          "zh": "把……一口气全拖垮/拉跌",
+          "note": "at once 在此处意为“同时一起”，刻画危机中各类资产齐跌的踩踏"
+        },
+        {
+          "en": "rather than",
+          "zh": "而不是",
+          "note": "对比 softens volatility 与 guaranteeing immunity，划清功能边界"
+        }
+      ],
+      "grammar": [
+        {
+          "label": "meaning 引出推论从句 + rather than 动名词对比",
+          "tag": "限定词避坑",
+          "focus": "meaning diversification softens volatility rather than guaranteeing short-term immunity",
+          "body": "meaning 后省略引导词 that，概括前句危机齐跌的启示；句中 nearly every、can 与 softens 体现严谨限定，rather than 后接动名词 guaranteeing 否定“短期免疫”的错误期待。"
+        }
+      ]
+    },
+    "p5s1": {
+      "translation": "即便低成本分散投资已经触手可及，人类心理依然常常驱使散户亲手毁掉自己的复利。",
+      "plainExplain": "说白了：如今买一只超低费率的宽基指数基金点几下手机就能做到，可为什么大多数散户依然赚不到大盘的钱？答案不在工具，在人手痒爱折腾的心理！这句引出第五段最扎心的实证。",
+      "readingSteps": [
+        {
+          "role": "让步状语从句",
+          "en": "Even when low-cost diversification sits within easy reach,",
+          "zh": "即便低成本分散投资已经触手可及，"
+        },
+        {
+          "role": "主句主干",
+          "en": "human psychology frequently pushes individual investors to sabotage their own compounding.",
+          "zh": "人类心理依然频繁促使散户破坏自己的复利增长。"
+        }
+      ],
+      "vocab": [
+        {
+          "word": "sabotage",
+          "pos": "v.",
+          "zh": "暗中破坏；亲手搞砸",
+          "note": "原指蓄意破坏敌方设施，用在这里极有冲击力——散户最大的敌人往往是自己"
+        },
+        {
+          "word": "compounding",
+          "pos": "n.",
+          "zh": "复利；利滚利",
+          "note": "收益再投资产生新收益的指数级雪球机制"
+        }
+      ],
+      "phrases": [
+        {
+          "en": "within easy reach",
+          "zh": "触手可及；近在咫尺",
+          "note": "点明现代指数基金和 ETF 早已把分散投资门槛降到极低"
+        },
+        {
+          "en": "individual investors",
+          "zh": "个人投资者；散户",
+          "note": "与 institutional investors（机构投资者）相对"
+        }
+      ],
+      "grammar": [
+        {
+          "label": "Even when 让步从句 + push sb. to do 动词结构",
+          "tag": "从句拆解",
+          "focus": "Even when low-cost diversification sits within easy reach, human psychology frequently pushes individual investors to sabotage their own compounding",
+          "body": "Even when 铺垫“客观条件已完全具备”，主句随即用 pushes sb. to do 揭示行为金融的核心痛点：并非不懂或买不到，而是心理冲动不断驱动自我破坏。"
+        }
+      ]
+    },
+    "p5s2": {
+      "translation": "布拉德·巴伯和特伦斯·奥丁（2000）分析了 1991 至 1996 年间来自 66,465 个美国家庭券商账户的真实交易记录。",
+      "plainExplain": "说白了：这可不是找几十个大学生填问卷做的模拟游戏，两位金融学教授直接拿到一家大型折扣券商 66,465 个真实家庭账户长达六年的真钱买卖流水！这句亮出行为金融学最著名的铁证来源。",
+      "readingSteps": [
+        {
+          "role": "主语与谓语",
+          "en": "Brad Barber and Terrance Odean (2000) analyzed trading records",
+          "zh": "巴伯与奥丁（2000）分析了交易记录"
+        },
+        {
+          "role": "来源与时间后置定语",
+          "en": "from 66,465 U.S. household brokerage accounts between 1991 and 1996.",
+          "zh": "来自 1991 至 1996 年间 66,465 个美国家庭券商账户。"
+        }
+      ],
+      "vocab": [
+        {
+          "word": "brokerage",
+          "pos": "n.",
+          "zh": "券商；证券经纪公司",
+          "note": "brokerage account 即普通人用来买卖股票的证券账户"
+        },
+        {
+          "word": "analyze",
+          "pos": "v.",
+          "zh": "系统分析",
+          "note": "实证论文交代数据集与样本区间的标准动词"
+        }
+      ],
+      "phrases": [
+        {
+          "en": "trading records",
+          "zh": "交易流水记录",
+          "note": "强调是真金白银的客观成交数据，而非受访者可能撒谎的口头自述"
+        },
+        {
+          "en": "household brokerage accounts",
+          "zh": "家庭证券账户",
+          "note": "样本高达 66,465 户，统计说服力极强"
+        }
+      ],
+      "grammar": [
+        {
+          "label": "双介词短语层层限定实证样本",
+          "tag": "结构拆解",
+          "focus": "trading records from 66,465 U.S. household brokerage accounts between 1991 and 1996",
+          "body": "宾语中心词是 trading records，后面连续接 from...（说明样本来源与惊人规模）与 between 1991 and 1996（说明六年观测时间窗），用单句干净利落交代完顶刊实证的数据基座。"
+        }
+      ]
+    },
+    "p5s3": {
+      "translation": "美国家庭平均收益跑输了大盘，而交易最频繁的那批人表现最惨——每年跑输宽基市场大约 6.5 个百分点。",
+      "plainExplain": "说白了：结果惨不忍睹——散户整体就没跑赢躺平买大盘，其中天天盯盘、换手最勤快的那一档最惨，平均每年比大盘少赚足足 6.5 个百分点！别小看一年少 6.5%，复利滚二三十年简直天壤之别。",
+      "readingSteps": [
+        {
+          "role": "分句一（总体均值）",
+          "en": "Households on average trailed the market,",
+          "zh": "家庭账户平均跑输了大盘，"
+        },
+        {
+          "role": "分句二（最活跃群体）",
+          "en": "and the most active traders fared worst of all—",
+          "zh": "而最活跃的交易者表现最差——"
+        },
+        {
+          "role": "破折号现在分词量化说明",
+          "en": "underperforming the broad market by roughly 6.5 percentage points per year.",
+          "zh": "每年跑输宽基市场约 6.5 个百分点。"
+        }
+      ],
+      "vocab": [
+        {
+          "word": "trail",
+          "pos": "v.",
+          "zh": "落后于；跑输（基准指数）",
+          "note": "财经高频动词，trail the market = underperform the market"
+        },
+        {
+          "word": "fare",
+          "pos": "v.",
+          "zh": "表现（好坏）；境况如何",
+          "note": "常与副词 well / badly / worst 搭配，fare worst of all 即成绩垫底"
+        }
+      ],
+      "phrases": [
+        {
+          "en": "on average",
+          "zh": "平均而言",
+          "note": "插在主谓之间，说明是全体样本的均值表现"
+        },
+        {
+          "en": "percentage points",
+          "zh": "百分点",
+          "note": "精准表达两个百分比之间的绝对差值（如 11% vs 17.5% 相差 6.5 个百分点，切勿与 percent 混淆）"
+        }
+      ],
+      "grammar": [
+        {
+          "label": "破折号现在分词补充量化 + by 表差额幅度",
+          "tag": "搭配边界",
+          "focus": "underperforming the broad market by roughly 6.5 percentage points per year",
+          "body": "破折号后的现在分词短语修饰 the most active traders，把抽象的 fared worst of all 精确量化；注意表示“跑输/领先多少幅度”时介词必须用 by（如 underperform by 6.5 percentage points）。"
+        }
+      ]
+    },
+    "p5s4": {
+      "translation": "这种业绩拖累主要源于过度自信：频繁交易者一边追逐昨天的热门赢家，一边不断累积佣金和买卖价差成本。",
+      "plainExplain": "说白了：他们并不是天生倒霉，而是高估了自己挑股和踩点的本事——每买进卖出一次，券商收一笔佣金、市场盘口再啃掉一口买卖价差，再加上总爱追高昨天大涨的热门股，两头挨刀！",
+      "readingSteps": [
+        {
+          "role": "冒号前归因主句",
+          "en": "The drag stemmed largely from overconfidence:",
+          "zh": "这种拖累主要源自过度自信："
+        },
+        {
+          "role": "冒号后具体行为主干",
+          "en": "frequent traders racked up commissions and bid-ask spreads",
+          "zh": "频繁交易者累积了大量佣金和买卖价差"
+        },
+        {
+          "role": "while 伴随动作",
+          "en": "while chasing yesterday's winners.",
+          "zh": "同时还在盲目追逐昨天的涨势赢家。"
+        }
+      ],
+      "vocab": [
+        {
+          "word": "overconfidence",
+          "pos": "n.",
+          "zh": "过度自信",
+          "note": "Barber & Odean 论文的核心行为心理学解释——高估自身判断准确度导致过度换手"
+        },
+        {
+          "word": "commission",
+          "pos": "n.",
+          "zh": "交易佣金；手续费",
+          "note": "每次买卖证券向券商支付的费用"
+        }
+      ],
+      "phrases": [
+        {
+          "en": "stem from",
+          "zh": "源自；由……引起",
+          "note": "学术归因高级短语，搭配副词 largely 守住谨慎措辞"
+        },
+        {
+          "en": "rack up",
+          "zh": "不断累积（高额账单/费用/亏损）",
+          "note": "生动表达一笔笔小手续费高频叠加成巨额黑洞"
+        },
+        {
+          "en": "bid-ask spreads",
+          "zh": "买卖价差",
+          "note": "市场隐性交易成本：买一价与卖一价之间的差额，频繁进出每次都要默默交一次“过路费”"
+        }
+      ],
+      "grammar": [
+        {
+          "label": "冒号因果展开 + while 省略主谓伴随分词",
+          "tag": "省略陷阱",
+          "focus": "frequent traders racked up commissions and bid-ask spreads while chasing yesterday's winners",
+          "body": "The drag 回指上句每年 6.5 个百分点的业绩落差；冒号后阐明过度自信落地的两条失血渠道，句尾 while chasing... 承前省略了 they were，强调交易摩擦与追涨杀跌同时消耗本金。"
+        }
+      ]
+    },
+    "p5s5": {
+      "translation": "只有当交易摩擦保持微乎其微、且投资者忍住不把长期投资组合变成寻求肾上腺素的消遣时，复利才能创造出惊人的财富。",
+      "plainExplain": "说白了：复利就像在长坡上滚厚雪球，你每手痒买卖一次，就等于亲手往雪球里抓一把沙子还掰掉一块雪。想靠复利变富，秘诀恰恰是让投资显得“无聊”——费率压到最低，管住手别拿它找刺激。",
+      "readingSteps": [
+        {
+          "role": "主句主干",
+          "en": "Compounding builds extraordinary wealth",
+          "zh": "复利能够积累惊人的财富"
+        },
+        {
+          "role": "only when 并列条件状语从句一",
+          "en": "only when transaction friction stays tiny",
+          "zh": "只有当交易摩擦保持极小时"
+        },
+        {
+          "role": "并列条件状语从句二",
+          "en": "and investors resist turning a long-term portfolio into an adrenaline hobby.",
+          "zh": "且投资者克制住不把长期组合变成寻求刺激的消遣时。"
+        }
+      ],
+      "vocab": [
+        {
+          "word": "friction",
+          "pos": "n.",
+          "zh": "摩擦损耗（手续费、税负与价差等）",
+          "note": "物理学借用词，transaction friction 泛指每次交易悄悄吃掉回报的所有阻力"
+        },
+        {
+          "word": "adrenaline",
+          "pos": "n.",
+          "zh": "肾上腺素（代指刺激与亢奋快感）",
+          "note": "adrenaline hobby 犀利讽刺把炒股当打游戏或赌博找爽感的心态"
+        }
+      ],
+      "phrases": [
+        {
+          "en": "only when",
+          "zh": "只有当……之时",
+          "note": "强必要条件限定词，强调复利奇迹绝非无条件自动兑现"
+        },
+        {
+          "en": "resist doing sth.",
+          "zh": "忍住不做某事；抵制……诱惑",
+          "note": "动词 resist 后必须接动名词（turning），不可接 to turn"
+        }
+      ],
+      "grammar": [
+        {
+          "label": "only when 双并列条件从句 + resist + 动名词搭配",
+          "tag": "搭配边界",
+          "focus": "only when transaction friction stays tiny and investors resist turning a long-term portfolio into an adrenaline hobby",
+          "body": "only when 同时管辖 and 连接的两个必要条件从句；注意系动词 stays 后直接接形容词 tiny 作表语，而第二分句中 resist 固定搭配动名词 turning A into B，构成整段最凝练的行为提醒。"
+        }
+      ]
+    },
+    "p6s1": {
+      "translation": "金融市场既不是被操纵的赌场，也不是完美无瑕的真理机器。",
+      "plainExplain": "说白了：网上对股市有两种极端偏见——跌惨了骂它是“纯粹赌场”，涨疯了又信奉“市场永远正确”。其实两种都太绝对了，真相在中间，关键看时间尺度！这句拉起收尾段的高屋建瓴视角。",
+      "readingSteps": [
+        {
+          "role": "主语与系动词",
+          "en": "Financial markets are",
+          "zh": "金融市场"
+        },
+        {
+          "role": "neither ... nor ... 并列表语",
+          "en": "neither rigged casinos nor flawless truth machines.",
+          "zh": "既不是被操纵的赌场，也不是完美无瑕的真理机器。"
+        }
+      ],
+      "vocab": [
+        {
+          "word": "rigged",
+          "pos": "adj.",
+          "zh": "被暗箱操纵的；做过手脚的",
+          "note": "a rigged casino / game 是英文里形容“被庄家动了手脚的骗局”的地道搭配"
+        },
+        {
+          "word": "flawless",
+          "pos": "adj.",
+          "zh": "完美无瑕的；毫无破绽的",
+          "note": "否定极端有效市场迷信：市场会犯错，甚至长时间犯错"
+        }
+      ],
+      "phrases": [
+        {
+          "en": "neither ... nor ...",
+          "zh": "既不……也不……",
+          "note": "对称否定两种极端误区，为下两句“短期 vs 长期”辩证区分定调"
+        },
+        {
+          "en": "truth machines",
+          "zh": "真理机器（隐喻绝对精准定价机）",
+          "note": "与 rigged casinos 形成对称隐喻"
+        }
+      ],
+      "grammar": [
+        {
+          "label": "neither ... nor ... 对称表语平衡句",
+          "tag": "篇章衔接",
+          "focus": "Financial markets are neither rigged casinos nor flawless truth machines",
+          "body": "简短而极具辨识度的主题句，用 neither... nor... 平行连接两个“形容词 + 复数名词”隐喻短语，一口气破除“纯粹赌博论”与“绝对有效论”两种扁平认知。"
+        }
+      ]
+    },
+    "p6s2": {
+      "translation": "在短期尺度上，廉价杠杆、群体叙事与过度自信的交易能够吹起危险泡沫，或者持续蚕食散户账户。",
+      "plainExplain": "说白了：如果你只盯着几个月、一两年的短期走势，情绪、借钱加杠杆和频繁瞎折腾占主导，市场看着确实容易像失控的泡沫或绞肉机。这句把全文的“短期危险面”精炼收束。",
+      "readingSteps": [
+        {
+          "role": "时间尺度状语",
+          "en": "Over short horizons,",
+          "zh": "在短期视野内，"
+        },
+        {
+          "role": "三项并列主语",
+          "en": "easy leverage, crowd narratives, and overconfident trading",
+          "zh": "廉价杠杆、群体叙事和过度自信的交易"
+        },
+        {
+          "role": "并列谓语动词短语",
+          "en": "can inflate dangerous bubbles or steadily erode retail accounts.",
+          "zh": "能够吹大危险泡沫或持续侵蚀散户账户。"
+        }
+      ],
+      "vocab": [
+        {
+          "word": "leverage",
+          "pos": "n.",
+          "zh": "杠杆（借债放大仓位）",
+          "note": "easy leverage 即前文“廉价信贷”在金融交易里的直接体现"
+        },
+        {
+          "word": "erode",
+          "pos": "v.",
+          "zh": "逐步侵蚀；悄悄蚕食",
+          "note": "搭配 steadily，精准描绘佣金和价差像水滴石穿一样磨光账户"
+        }
+      ],
+      "phrases": [
+        {
+          "en": "over short horizons",
+          "zh": "在短期时间跨度上",
+          "note": "horizon 在金融里专指“投资期限/时间视野”，与下句 over decades 构成鲜明对照"
+        },
+        {
+          "en": "retail accounts",
+          "zh": "散户账户（个人零售投资账户）",
+          "note": "金融术语 retail 常指个人散户投资者"
+        }
+      ],
+      "grammar": [
+        {
+          "label": "三项抽象主语并列 + 情态动词管辖双谓语",
+          "tag": "结构拆解",
+          "focus": "easy leverage, crowd narratives, and overconfident trading can inflate dangerous bubbles or steadily erode retail accounts",
+          "body": "三个并列主语分别浓缩了前文的信贷、泡沫故事和散户手痒三大风险源；情态动词 can 同时支配 inflate 和 erode 两个原形动词，一笔收拢“宏观泡沫”与“微观亏损”双线索。"
+        }
+      ]
+    },
+    "p6s3": {
+      "translation": "然而拉长到数十年来看，广泛持有具有生产力的企业股份，能让复利比自作聪明的择时交易可靠得多地回报耐心。",
+      "plainExplain": "说白了：一旦把视角拉长到十年、二十年甚至三十年，短期喧嚣会退潮，实体企业持续创造的利润和分红会撑起增长——老老实实长期拿住广泛优质的生意，比费尽心机猜顶逃底靠谱多了！",
+      "readingSteps": [
+        {
+          "role": "时间尺度与转折",
+          "en": "Over decades, however,",
+          "zh": "然而拉长到数十年来看，"
+        },
+        {
+          "role": "动名词短语作主语",
+          "en": "owning a wide slice of productive businesses",
+          "zh": "广泛持有一大批有生产力企业的股份"
+        },
+        {
+          "role": "谓语与比较状语",
+          "en": "lets compounding reward patience far more reliably than clever market timing.",
+          "zh": "能让复利比自以为聪明的择时交易可靠得多地奖赏耐心。"
+        }
+      ],
+      "vocab": [
+        {
+          "word": "productive",
+          "pos": "adj.",
+          "zh": "具有生产力的；创造真实价值的",
+          "note": "点明长期股票回报的本质不是接鼓传花，而是分享实体企业创造的产品与利润"
+        },
+        {
+          "word": "reliably",
+          "pos": "adv.",
+          "zh": "可靠地；稳健可预期地",
+          "note": "比较级 far more reliably 客观对比两种策略的长期胜率"
+        }
+      ],
+      "phrases": [
+        {
+          "en": "market timing",
+          "zh": "择时交易（试图精准抄底逃顶）",
+          "note": "金融核心术语，实证显示绝大多数投资者择时反受其害"
+        },
+        {
+          "en": "a wide slice of",
+          "zh": "覆盖广泛的一大片份额",
+          "note": "形象指代宽基指数化分散持股"
+        }
+      ],
+      "grammar": [
+        {
+          "label": "动名词主语 + let 不带 to 不定式宾补 + 比较省略",
+          "tag": "主谓一致",
+          "focus": "owning a wide slice of productive businesses lets compounding reward patience far more reliably than clever market timing",
+          "body": "主语是单数概念 owning...（不是复数 businesses），谓语必须用单数 lets；使役动词 let 后接不带 to 的动词原形 reward；than 后保留名词 clever market timing，承前省略了 does，干净利落。"
+        }
+      ]
+    },
+    "p6s4": {
+      "translation": "面对下一次“这次不一样”的狂热浪潮，最牢靠的防线很少是什么独家秘密预测，而是广泛分散、铁面控费，以及对“无人能准确预知未来”的清醒谦卑。",
+      "plainExplain": "说白了：以后每当市场又掀起全民狂热、所有人喊着“这次不一样”的时候，保住你辛苦攒下积蓄的，绝不是某个大神的内幕预言，而是三件朴素到极致的事：分散买、省费率、认清自己和别人都算不准明天。",
+      "readingSteps": [
+        {
+          "role": "分号前否定常见幻想",
+          "en": "The sturdiest defense against the next 'this time is different' frenzy is rarely a secret forecast;",
+          "zh": "抵御下一次“这次不一样”狂热的最坚固防线，很少是秘密预测；"
+        },
+        {
+          "role": "分号后三项并列正道",
+          "en": "it is broad diversification, ruthless fee control, and humility about what nobody can predict.",
+          "zh": "而是广泛分散、铁腕控费，以及对无人能预测之事的谦卑。"
+        }
+      ],
+      "vocab": [
+        {
+          "word": "sturdy",
+          "pos": "adj.",
+          "zh": "坚固牢靠的；经得起考验的",
+          "note": "最高级 sturdiest 突出这套朴素防线的扎实可靠"
+        },
+        {
+          "word": "frenzy",
+          "pos": "n.",
+          "zh": "狂热；歇斯底里的癫狂",
+          "note": "形容泡沫冲顶期全民蜂拥而上的失去理性状态"
+        },
+        {
+          "word": "humility",
+          "pos": "n.",
+          "zh": "谦卑；自知之明",
+          "note": "与前文 overconfidence（过度自信）形成首尾呼应的心理解药"
+        }
+      ],
+      "phrases": [
+        {
+          "en": "defense against",
+          "zh": "抵御……的防线",
+          "note": "固定介词搭配 defense against，不可写成 defense to"
+        },
+        {
+          "en": "ruthless fee control",
+          "zh": "毫不手软的费率控制",
+          "note": "ruthless 原指“无情的”，此处褒义化表达对一切隐性佣金与高管理费绝不妥协"
+        }
+      ],
+      "grammar": [
+        {
+          "label": "分号“破立对照” + what 引导介词宾语从句",
+          "tag": "从句拆解",
+          "focus": "it is broad diversification, ruthless fee control, and humility about what nobody can predict",
+          "body": "分号前破除“找神预测”的幻想，分号后用 it（回指 The sturdiest defense）立起三根支柱；句尾 what nobody can predict 是名词性从句作介词 about 的宾语（what 在从句中作 predict 的宾语），精准收束全篇。"
+        }
+      ]
+    }
+  },
+  "visuals": [
+    {
+      "id": "compounding-diversification-lab",
+      "title": "复利拖累与分散降波实验室：频繁交易 vs 低成本分散持有",
+      "kind": "interactive",
+      "badge": "双实验沙盒",
+      "anchorPara": "P5",
+      "summary": "切到实验 1 拖动年限与回报率，观察每年少赚 6.5%（Barber & Odean 2000 实证）如何在复利下造成数倍财富鸿沟；切到实验 2 拖动资产相关性 ρ，体验 Markowitz 分散降波与危机齐跌边界。",
+      "height": 430,
+      "css": ".fin-app{display:flex;flex-direction:column;gap:10px;padding:10px;color:var(--foreground);font-family:-apple-system,BlinkMacSystemFont,'PingFang SC',sans-serif;}\n.fin-tabs{display:flex;gap:6px;}\n.fin-tabs button{flex:1;min-height:34px;padding:6px 8px;border-radius:8px;border:1px solid var(--border);background:var(--card);color:var(--muted-foreground);font-size:11.5px;font-weight:650;cursor:pointer;transition:all .15s;}\n.fin-tabs button.on{background:var(--primary);border-color:var(--primary);color:var(--primary-foreground);}\n.fin-panel{display:flex;flex-direction:column;gap:9px;}\n.fin-panel.hide{display:none;}\n.fin-ctrls{display:grid;grid-template-columns:1fr 1fr;gap:8px;padding:9px 10px;border-radius:10px;border:1px solid var(--border);background:var(--card);}\n.fin-ctrl label{display:flex;justify-content:space-between;font-size:11.5px;color:var(--muted-foreground);margin-bottom:4px;}\n.fin-ctrl strong{color:var(--foreground);font-variant-numeric:tabular-nums;}\n.fin-ctrl input[type=range]{width:100%;accent-color:var(--primary);height:24px;cursor:pointer;}\n.fin-kpis{display:grid;grid-template-columns:repeat(3,1fr);gap:6px;}\n.fin-kpi{padding:8px 6px;border-radius:9px;border:1px solid var(--border);background:color-mix(in srgb,var(--secondary) 60%,var(--card));text-align:center;}\n.fin-kpi small{display:block;font-size:10px;color:var(--muted-foreground);margin-bottom:2px;}\n.fin-kpi strong{font-size:14px;font-variant-numeric:tabular-nums;}\n.fin-svgbox{padding:8px;border-radius:10px;border:1px solid var(--border);background:var(--card);}\n.fin-svgbox svg{width:100%;height:auto;display:block;}\n.fin-verdict{padding:9px 11px;border-radius:9px;border-left:3px solid var(--primary);background:color-mix(in srgb,var(--primary) 9%,transparent);font-size:11.5px;line-height:1.56;}\n.fin-verdict.good{border-left-color:var(--success);background:color-mix(in srgb,var(--success) 10%,transparent);}\n.fin-verdict.warn{border-left-color:var(--warning);background:color-mix(in srgb,var(--warning) 11%,transparent);}\n.fin-verdict.bad{border-left-color:var(--error);background:color-mix(in srgb,var(--error) 10%,transparent);}\n.fin-bars{display:flex;flex-direction:column;gap:8px;padding:10px;border-radius:10px;border:1px solid var(--border);background:var(--card);}\n.fin-bar-row{display:grid;grid-template-columns:112px 1fr 48px;align-items:center;gap:8px;font-size:11px;}\n.fin-track{height:14px;border-radius:999px;background:var(--secondary);overflow:hidden;}\n.fin-fill{height:100%;border-radius:999px;transition:width .25s ease;}\n.fin-note{margin:0;font-size:10.5px;color:var(--muted-foreground);line-height:1.45;}",
+      "html": "<div class=\"fin-app\">\n  <div class=\"fin-tabs\" id=\"tabBtns\" role=\"tablist\">\n    <button type=\"button\" data-tab=\"comp\" class=\"on\">实验 1：复利 vs 频繁交易拖累</button>\n    <button type=\"button\" data-tab=\"div\">实验 2：Markowitz 分散降波</button>\n  </div>\n\n  <div class=\"fin-panel\" id=\"panelComp\">\n    <div class=\"fin-ctrls\">\n      <div class=\"fin-ctrl\">\n        <label><span>投资年限</span><strong id=\"yrOut\">30 年</strong></label>\n        <input type=\"range\" id=\"yrSlider\" min=\"10\" max=\"35\" step=\"5\" value=\"30\" />\n      </div>\n      <div class=\"fin-ctrl\">\n        <label><span>基准年化名义回报（假设）</span><strong id=\"retOut\">8.0%</strong></label>\n        <input type=\"range\" id=\"retSlider\" min=\"6.5\" max=\"10\" step=\"0.5\" value=\"8\" />\n      </div>\n    </div>\n    <div class=\"fin-kpis\">\n      <div class=\"fin-kpi\"><small>低费分散持有（-0.1%）</small><strong id=\"valIdx\" style=\"color:var(--success)\">$97,940</strong></div>\n      <div class=\"fin-kpi\"><small>普通活跃账户（-1.5%）</small><strong id=\"valMid\" style=\"color:var(--warning)\">$66,144</strong></div>\n      <div class=\"fin-kpi\"><small>高频散户（-6.5% 实证）</small><strong id=\"valAct\" style=\"color:var(--error)\">$15,631</strong></div>\n    </div>\n    <div class=\"fin-svgbox\">\n      <svg id=\"curveSvg\" viewBox=\"0 0 460 150\" xmlns=\"http://www.w3.org/2000/svg\"></svg>\n    </div>\n    <div class=\"fin-verdict bad\" id=\"compVerdict\"></div>\n    <p class=\"fin-note\">说明：初始本金 $10,000 与基准年化回报率为教学模拟参数；“高频散户年均跑输市场约 6.5 个百分点”源自 Barber &amp; Odean (2000) 对 66,465 个美国家庭账户的实证发现。</p>\n  </div>\n\n  <div class=\"fin-panel hide\" id=\"panelDiv\">\n    <div class=\"fin-ctrls\">\n      <div class=\"fin-ctrl\" style=\"grid-column:1 / -1;\">\n        <label><span>两项资产收益相关系数 ρ（危机时往往飙向 +0.9）</span><strong id=\"rhoOut\">0.00（互不联动）</strong></label>\n        <input type=\"range\" id=\"rhoSlider\" min=\"-0.5\" max=\"1\" step=\"0.1\" value=\"0\" />\n      </div>\n    </div>\n    <div class=\"fin-bars\">\n      <div class=\"fin-bar-row\">\n        <span>单押一项资产波动</span>\n        <div class=\"fin-track\"><div class=\"fin-fill\" style=\"width:100%;background:var(--error);\"></div></div>\n        <strong style=\"text-align:right;color:var(--error);\">20.0%</strong>\n      </div>\n      <div class=\"fin-bar-row\">\n        <span>50/50 组合波动率</span>\n        <div class=\"fin-track\"><div class=\"fin-fill\" id=\"portVolBar\" style=\"width:70.7%;background:var(--success);\"></div></div>\n        <strong id=\"portVolVal\" style=\"text-align:right;color:var(--success);\">14.1%</strong>\n      </div>\n      <div class=\"fin-bar-row\">\n        <span>组合预期年化回报</span>\n        <div class=\"fin-track\"><div class=\"fin-fill\" style=\"width:80%;background:var(--primary);\"></div></div>\n        <strong style=\"text-align:right;color:var(--primary);\">8.0%</strong>\n      </div>\n    </div>\n    <div class=\"fin-verdict good\" id=\"divVerdict\"></div>\n    <p class=\"fin-note\">说明：假设资产 A 与 B 预期回报同为 8%、年化波动率同为 20%，按 Markowitz (1952) 双资产方差公式 σ_p = σ·√((1+ρ)/2) 实时演算，展示“不牺牲预期回报即可降低波动”与危机期相关性飙升边界。</p>\n  </div>\n</div>",
+      "js": "const tabBtns = document.querySelectorAll('#tabBtns button');\nconst panelComp = document.getElementById('panelComp');\nconst panelDiv = document.getElementById('panelDiv');\nconst yrSlider = document.getElementById('yrSlider');\nconst retSlider = document.getElementById('retSlider');\nconst yrOut = document.getElementById('yrOut');\nconst retOut = document.getElementById('retOut');\nconst valIdx = document.getElementById('valIdx');\nconst valMid = document.getElementById('valMid');\nconst valAct = document.getElementById('valAct');\nconst curveSvg = document.getElementById('curveSvg');\nconst compVerdict = document.getElementById('compVerdict');\nconst rhoSlider = document.getElementById('rhoSlider');\nconst rhoOut = document.getElementById('rhoOut');\nconst portVolBar = document.getElementById('portVolBar');\nconst portVolVal = document.getElementById('portVolVal');\nconst divVerdict = document.getElementById('divVerdict');\n\nfunction fmtMoney(v) {\n  return '$' + Math.round(v).toLocaleString('en-US');\n}\n\nfunction renderComp() {\n  const yrs = Number(yrSlider.value);\n  const baseR = Number(retSlider.value) / 100;\n  yrOut.textContent = yrs + ' 年';\n  retOut.textContent = (baseR * 100).toFixed(1) + '%';\n\n  const r1 = baseR - 0.001;\n  const r2 = baseR - 0.015;\n  const r3 = Math.max(0.001, baseR - 0.065);\n  const p0 = 10000;\n  const end1 = p0 * Math.pow(1 + r1, yrs);\n  const end2 = p0 * Math.pow(1 + r2, yrs);\n  const end3 = p0 * Math.pow(1 + r3, yrs);\n\n  valIdx.textContent = fmtMoney(end1);\n  valMid.textContent = fmtMoney(end2);\n  valAct.textContent = fmtMoney(end3);\n\n  const maxV = Math.max(end1 * 1.08, 25000);\n  const padL = 42, padR = 14, padT = 14, padB = 22;\n  const W = 460 - padL - padR;\n  const H = 150 - padT - padB;\n\n  function makePath(rate) {\n    let d = '';\n    for (let t = 0; t <= yrs; t++) {\n      const x = padL + (t / yrs) * W;\n      const y = padT + H - (p0 * Math.pow(1 + rate, t) / maxV) * H;\n      d += (t === 0 ? 'M' : 'L') + x.toFixed(1) + ' ' + y.toFixed(1) + ' ';\n    }\n    return d;\n  }\n\n  curveSvg.innerHTML = `\n    <line x1=\"${padL}\" y1=\"${padT + H}\" x2=\"${padL + W}\" y2=\"${padT + H}\" stroke=\"var(--border)\" stroke-width=\"1\"/>\n    <line x1=\"${padL}\" y1=\"${padT}\" x2=\"${padL}\" y2=\"${padT + H}\" stroke=\"var(--border)\" stroke-width=\"1\"/>\n    <text x=\"${padL - 5}\" y=\"${padT + 8}\" text-anchor=\"end\" font-size=\"9.5\" fill=\"var(--muted-foreground)\">${Math.round(maxV/1000)}k</text>\n    <text x=\"${padL - 5}\" y=\"${padT + H}\" text-anchor=\"end\" font-size=\"9.5\" fill=\"var(--muted-foreground)\">$0</text>\n    <text x=\"${padL}\" y=\"144\" font-size=\"9.5\" fill=\"var(--muted-foreground)\">第 0 年 ($10k)</text>\n    <text x=\"${padL + W}\" y=\"144\" text-anchor=\"end\" font-size=\"9.5\" fill=\"var(--muted-foreground)\">第 ${yrs} 年</text>\n    <path d=\"${makePath(r1)}\" fill=\"none\" stroke=\"var(--success)\" stroke-width=\"2.6\"/>\n    <path d=\"${makePath(r2)}\" fill=\"none\" stroke=\"var(--warning)\" stroke-width=\"2.1\" stroke-dasharray=\"5 3\"/>\n    <path d=\"${makePath(r3)}\" fill=\"none\" stroke=\"var(--error)\" stroke-width=\"2.4\"/>\n    <text x=\"${padL + 8}\" y=\"${padT + 11}\" font-size=\"10\" font-weight=\"600\" fill=\"var(--success)\">● 低费分散</text>\n    <text x=\"${padL + 78}\" y=\"${padT + 11}\" font-size=\"10\" font-weight=\"600\" fill=\"var(--warning)\">--- 普通活跃</text>\n    <text x=\"${padL + 154}\" y=\"${padT + 11}\" font-size=\"10\" font-weight=\"600\" fill=\"var(--error)\">● 高频散户 (-6.5%)</text>\n  `;\n\n  const lost = end1 - end3;\n  const ratio = (end1 / end3).toFixed(1);\n  compVerdict.innerHTML = `<strong>复利差距惊人：</strong>投入 $10,000 并持续 <strong>${yrs} 年</strong>，低成本分散持有滚出 <strong>${fmtMoney(end1)}</strong>，而每年因佣金、价差与过度自信少赚 6.5% 的高频散户只剩 <strong>${fmtMoney(end3)}</strong>——少赚了 <strong>${fmtMoney(lost)}</strong>（前者是后者的 <strong>${ratio} 倍</strong>）！`;\n}\n\nfunction renderDiv() {\n  const rho = Number(rhoSlider.value);\n  const label = rho >= 0.85 ? '（危机齐跌）' : rho > 0.2 ? '（同向联动）' : rho >= -0.1 ? '（几乎独立）' : '（负相关对冲）';\n  rhoOut.textContent = (rho >= 0 ? '+' : '') + rho.toFixed(1) + ' ' + label;\n\n  const vol = 20 * Math.sqrt((1 + rho) / 2);\n  const pct = (vol / 20) * 100;\n  const cut = (100 - pct).toFixed(0);\n  portVolBar.style.width = pct.toFixed(1) + '%';\n  portVolVal.textContent = vol.toFixed(1) + '%';\n\n  if (rho >= 0.85) {\n    portVolBar.style.background = 'var(--error)';\n    portVolVal.style.color = 'var(--error)';\n    divVerdict.className = 'fin-verdict bad';\n    divVerdict.innerHTML = `<strong>系统性危机边界（ρ = +${rho.toFixed(1)}）：</strong>当市场恐慌令各类风险资产齐跌、相关性飙升逼近 +1 时，组合波动率反弹至 <strong>${vol.toFixed(1)}%</strong>（几乎与单押无异）。这正是分散投资不能保证短期免疫的真实极限。`;\n  } else {\n    portVolBar.style.background = 'var(--success)';\n    portVolVal.style.color = 'var(--success)';\n    divVerdict.className = 'fin-verdict good';\n    divVerdict.innerHTML = `<strong>Markowitz 免费午餐生效：</strong>两项资产预期回报维持 <strong>8.0%</strong> 一分不减，但组合波动率从 20.0% 降至 <strong>${vol.toFixed(1)}%</strong>（直降 <strong>${cut}%</strong>）！相关性越低，互为缓冲垫的威力越强。`;\n  }\n}\n\ntabBtns.forEach(b => b.addEventListener('click', () => {\n  const isComp = b.dataset.tab === 'comp';\n  tabBtns.forEach(x => x.classList.toggle('on', x === b));\n  panelComp.classList.toggle('hide', !isComp);\n  panelDiv.classList.toggle('hide', isComp);\n}));\nyrSlider.addEventListener('input', renderComp);\nretSlider.addEventListener('input', renderComp);\nrhoSlider.addEventListener('input', renderDiv);\nrenderComp();\nrenderDiv();"
+    },
+    {
+      "id": "bubble-defense-svg",
+      "title": "资产泡沫四步剧本 vs 长期投资者三道护城河",
+      "kind": "svg",
+      "badge": "泡沫机制图",
+      "anchorPara": "P2",
+      "summary": "上半区还原从廉价信贷与技术突破到过度波动、漫长出清（如 1989 日经 34 年回本）的泡沫周期；下半区梳理分散配置、严控换手与长期耐心的实证防线。",
+      "svg": "<svg viewBox=\"0 0 560 330\" xmlns=\"http://www.w3.org/2000/svg\" font-family=\"-apple-system,BlinkMacSystemFont,'PingFang SC',sans-serif\">\n  <defs>\n    <marker id=\"arr-w\" viewBox=\"0 0 10 10\" refX=\"8\" refY=\"5\" markerWidth=\"6\" markerHeight=\"6\" orient=\"auto-start-reverse\">\n      <path d=\"M 0 1 L 10 5 L 0 9 z\" fill=\"var(--warning)\"/>\n    </marker>\n    <marker id=\"arr-e\" viewBox=\"0 0 10 10\" refX=\"8\" refY=\"5\" markerWidth=\"6\" markerHeight=\"6\" orient=\"auto-start-reverse\">\n      <path d=\"M 0 1 L 10 5 L 0 9 z\" fill=\"var(--error)\"/>\n    </marker>\n  </defs>\n\n  <rect x=\"12\" y=\"10\" width=\"536\" height=\"148\" rx=\"10\" fill=\"var(--card)\" stroke=\"var(--warning)\" stroke-opacity=\"0.5\"/>\n  <rect x=\"22\" y=\"20\" width=\"516\" height=\"24\" rx=\"6\" fill=\"var(--warning)\" fill-opacity=\"0.14\"/>\n  <text x=\"280\" y=\"36\" text-anchor=\"middle\" font-size=\"12\" font-weight=\"700\" fill=\"var(--warning)\">泡沫重演的四步经典剧本（Shiller 1981 &amp; Reinhart &amp; Rogoff 2009）</text>\n\n  <rect x=\"22\" y=\"56\" width=\"116\" height=\"64\" rx=\"8\" fill=\"var(--secondary)\" stroke=\"var(--border)\"/>\n  <text x=\"80\" y=\"74\" text-anchor=\"middle\" font-size=\"11\" font-weight=\"700\" fill=\"var(--foreground)\">1. 火种齐备</text>\n  <text x=\"80\" y=\"91\" text-anchor=\"middle\" font-size=\"10\" fill=\"var(--muted-foreground)\">廉价信贷</text>\n  <text x=\"80\" y=\"106\" text-anchor=\"middle\" font-size=\"10\" fill=\"var(--muted-foreground)\">+ 真实技术突破</text>\n\n  <line x1=\"140\" y1=\"88\" x2=\"154\" y2=\"88\" stroke=\"var(--warning)\" stroke-width=\"1.5\" marker-end=\"url(#arr-w)\"/>\n\n  <rect x=\"157\" y=\"56\" width=\"118\" height=\"64\" rx=\"8\" fill=\"var(--warning)\" fill-opacity=\"0.11\" stroke=\"var(--warning)\" stroke-opacity=\"0.45\"/>\n  <text x=\"216\" y=\"74\" text-anchor=\"middle\" font-size=\"11\" font-weight=\"700\" fill=\"var(--warning)\">2. 叙事狂热</text>\n  <text x=\"216\" y=\"91\" text-anchor=\"middle\" font-size=\"10\" fill=\"var(--foreground)\">“这次不一样”</text>\n  <text x=\"216\" y=\"106\" text-anchor=\"middle\" font-size=\"10\" fill=\"var(--muted-foreground)\">涨幅吸引追高者</text>\n\n  <line x1=\"277\" y1=\"88\" x2=\"291\" y2=\"88\" stroke=\"var(--warning)\" stroke-width=\"1.5\" marker-end=\"url(#arr-w)\"/>\n\n  <rect x=\"294\" y=\"56\" width=\"118\" height=\"64\" rx=\"8\" fill=\"var(--error)\" fill-opacity=\"0.09\" stroke=\"var(--error)\" stroke-opacity=\"0.42\"/>\n  <text x=\"353\" y=\"74\" text-anchor=\"middle\" font-size=\"11\" font-weight=\"700\" fill=\"var(--error)\">3. 过度波动</text>\n  <text x=\"353\" y=\"91\" text-anchor=\"middle\" font-size=\"10\" fill=\"var(--foreground)\">股价脱离未来股息</text>\n  <text x=\"353\" y=\"106\" text-anchor=\"middle\" font-size=\"10\" fill=\"var(--muted-foreground)\">（Shiller 1981 实证）</text>\n\n  <line x1=\"414\" y1=\"88\" x2=\"428\" y2=\"88\" stroke=\"var(--error)\" stroke-width=\"1.5\" marker-end=\"url(#arr-e)\"/>\n\n  <rect x=\"431\" y=\"56\" width=\"107\" height=\"64\" rx=\"8\" fill=\"var(--error)\" fill-opacity=\"0.14\" stroke=\"var(--error)\" stroke-opacity=\"0.55\"/>\n  <text x=\"484\" y=\"74\" text-anchor=\"middle\" font-size=\"11\" font-weight=\"700\" fill=\"var(--error)\">4. 漫长出清</text>\n  <text x=\"484\" y=\"91\" text-anchor=\"middle\" font-size=\"10\" font-weight=\"700\" fill=\"var(--error)\">日经等了 34 年</text>\n  <text x=\"484\" y=\"106\" text-anchor=\"middle\" font-size=\"10\" fill=\"var(--muted-foreground)\">1989 → 2024.02</text>\n\n  <text x=\"280\" y=\"143\" text-anchor=\"middle\" font-size=\"10.5\" fill=\"var(--muted-foreground)\">警示：2000 年互联网技术完全为真，但高位透支估值照样蒸发数万亿美元财富</text>\n\n  <rect x=\"12\" y=\"172\" width=\"536\" height=\"146\" rx=\"10\" fill=\"var(--card)\" stroke=\"var(--success)\" stroke-opacity=\"0.48\"/>\n  <rect x=\"22\" y=\"182\" width=\"516\" height=\"24\" rx=\"6\" fill=\"var(--success)\" fill-opacity=\"0.13\"/>\n  <text x=\"280\" y=\"198\" text-anchor=\"middle\" font-size=\"12\" font-weight=\"700\" fill=\"var(--success)\">普通投资者的三道实证护城河（Markowitz 1952 &amp; Barber &amp; Odean 2000）</text>\n\n  <rect x=\"24\" y=\"218\" width=\"164\" height=\"88\" rx=\"8\" fill=\"var(--secondary)\" stroke=\"var(--border)\"/>\n  <text x=\"106\" y=\"237\" text-anchor=\"middle\" font-size=\"11.5\" font-weight=\"700\" fill=\"var(--success)\">① 广泛分散配置</text>\n  <text x=\"106\" y=\"255\" text-anchor=\"middle\" font-size=\"10\" fill=\"var(--foreground)\">消除单股/单城特有风险</text>\n  <text x=\"106\" y=\"271\" text-anchor=\"middle\" font-size=\"10\" fill=\"var(--muted-foreground)\">不牺牲预期收益而降波</text>\n  <text x=\"106\" y=\"288\" text-anchor=\"middle\" font-size=\"9.5\" fill=\"var(--warning)\">边界：危机齐跌时不保短期免疫</text>\n\n  <rect x=\"198\" y=\"218\" width=\"164\" height=\"88\" rx=\"8\" fill=\"var(--secondary)\" stroke=\"var(--border)\"/>\n  <text x=\"280\" y=\"237\" text-anchor=\"middle\" font-size=\"11.5\" font-weight=\"700\" fill=\"var(--primary)\">② 严控换手与费率</text>\n  <text x=\"280\" y=\"255\" text-anchor=\"middle\" font-size=\"10\" fill=\"var(--foreground)\">66,465 账户实证教训</text>\n  <text x=\"280\" y=\"271\" text-anchor=\"middle\" font-size=\"10\" fill=\"var(--error)\">最高频者年输大盘约 6.5%</text>\n  <text x=\"280\" y=\"288\" text-anchor=\"middle\" font-size=\"9.5\" fill=\"var(--muted-foreground)\">别让佣金与价差磨光本金</text>\n\n  <rect x=\"372\" y=\"218\" width=\"164\" height=\"88\" rx=\"8\" fill=\"var(--secondary)\" stroke=\"var(--border)\"/>\n  <text x=\"454\" y=\"237\" text-anchor=\"middle\" font-size=\"11.5\" font-weight=\"700\" fill=\"var(--foreground)\">③ 保持谦卑与耐心</text>\n  <text x=\"454\" y=\"255\" text-anchor=\"middle\" font-size=\"10\" fill=\"var(--foreground)\">长期持有优质生产力资产</text>\n  <text x=\"454\" y=\"271\" text-anchor=\"middle\" font-size=\"10\" fill=\"var(--muted-foreground)\">用数十年时间释放复利</text>\n  <text x=\"454\" y=\"288\" text-anchor=\"middle\" font-size=\"9.5\" fill=\"var(--success)\">低摩擦耐心 &gt; 肾上腺素择时</text>\n</svg>"
+    }
+  ],
+  "queued": true,
+  "answers": {},
+  "notes": [],
+  "addedAt": "2026-12-21T00:33:36.571350+08:00"
+}

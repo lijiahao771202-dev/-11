@@ -1,0 +1,1672 @@
+{
+  "id": "knowledge-economics-014",
+  "title": "Inflation and Purchasing Power: Why Money Quietly Shrinks—and When It Explodes",
+  "level": "经济学 · 第 14 课",
+  "subtitle": "宏观经济 · 通货膨胀、预期螺旋与通缩陷阱",
+  "knowledgeCourse": "economics",
+  "exam": {
+    "type": "other"
+  },
+  "authorship": {
+    "assistant": "Antigravity"
+  },
+  "source": {
+    "kind": "original",
+    "materialLabel": "宏观经济学 · 通货膨胀、购买力侵蚀、通胀预期与通缩风险",
+    "passageLabel": "第 14 课 · 通货膨胀与购买力：钱为什么会变“毛”，温水煮青蛙有多可怕？",
+    "publisher": "参考 Steve Hanke & Alex Kwok (2009 Cato Journal)、Stefanie Stantcheva (2024 Brookings Papers on Economic Activity / NBER WP 32300)、Paul Volcker 时期美联储反通胀史料与 CORE Econ",
+    "library": [
+      {
+        "url": "https://www.cato.org/cato-journal",
+        "label": "Steve H. Hanke & Alex K. F. Kwok (2009) · On the Measurement of Zimbabwe's Hyperinflation, Cato Journal 29(2): 353–364"
+      },
+      {
+        "url": "https://www.nber.org/papers/w32300",
+        "label": "Stefanie Stantcheva (2024) · Why Do We Dislike Inflation? NBER Working Paper No. 32300"
+      },
+      {
+        "url": "https://www.brookings.edu/articles/why-do-we-dislike-inflation/",
+        "label": "Stefanie Stantcheva (2024) · Why Do We Dislike Inflation? Brookings Papers on Economic Activity"
+      },
+      {
+        "url": "https://www.core-econ.org/",
+        "label": "CORE Econ · The Economy 2.0: Macroeconomics (Inflation, Expectations, and Monetary Policy)"
+      }
+    ],
+    "setNumberNote": "本课以津巴布韦 2008 年恶性通胀（Hanke & Kwok 2009）切入，依次拆解复利购买力侵蚀与固定契约再分配、1980 年代保罗·沃尔克加息破除预期螺旋、Stefanie Stantcheva (2024) 关于温和通胀心理不对称的大规模调研，以及日本式通缩陷阱与 CPI 统计边界。"
+  },
+  "paragraphs": [
+    {
+      "label": "P1",
+      "sentences": [
+        {
+          "sid": "p1s1",
+          "html": "In November 2008, a loaf of bread in Harare could cost twice as much by afternoon as it had that morning."
+        },
+        {
+          "sid": "p1s2",
+          "html": "In the Cato Journal, Steve Hanke and Alex Kwok calculated that Zimbabwe's monthly inflation peaked at 79.6 billion percent, doubling prices roughly every 24.7 hours."
+        },
+        {
+          "sid": "p1s3",
+          "html": "That meltdown did not strike out of nowhere: as farm output collapsed and taxes dried up, the central bank printed cash to cover gaping fiscal deficits."
+        },
+        {
+          "sid": "p1s4",
+          "html": "Yet inflation does not need trillion-dollar bills to hurt you, because even a quiet 4 percent annual creep silently drains every dollar in your pocket."
+        }
+      ]
+    },
+    {
+      "label": "P2",
+      "sentences": [
+        {
+          "sid": "p2s1",
+          "html": "At its core, inflation is not a spike in one unlucky item like eggs, but a broad decline in money's purchasing power across the economy."
+        },
+        {
+          "sid": "p2s2",
+          "html": "Over one year, 4 percent inflation barely stings, yet compounded over eighteen years it slices the real value of idle cash almost in half."
+        },
+        {
+          "sid": "p2s3",
+          "html": "Worse still, unexpected inflation quietly reshuffles wealth between people bound by fixed nominal contracts."
+        },
+        {
+          "sid": "p2s4",
+          "html": "Borrowers repay fixed-rate mortgages in cheaper money, whereas savers, pensioners on fixed incomes, and workers with sticky wages absorb the hidden loss."
+        }
+      ]
+    },
+    {
+      "label": "P3",
+      "sentences": [
+        {
+          "sid": "p3s1",
+          "html": "What scares central bankers most, however, is not a one-off price shock, but the moment inflation expectations come unanchored."
+        },
+        {
+          "sid": "p3s2",
+          "html": "After 1970s oil shocks collided with loose policy, US inflation climbed past 14 percent by 1980 as families stopped believing prices would ever cool down."
+        },
+        {
+          "sid": "p3s3",
+          "html": "Once workers expect steeper bills next year, they demand bigger raises today, and firms hike prices first to defend margins—locking in a wage-price spiral."
+        },
+        {
+          "sid": "p3s4",
+          "html": "To snap that cycle, Federal Reserve Chair Paul Volcker pushed interest rates near 20 percent in 1981, accepting a harsh recession to restore credibility."
+        }
+      ]
+    },
+    {
+      "label": "P4",
+      "sentences": [
+        {
+          "sid": "p4s1",
+          "html": "Why do ordinary people still hate moderate inflation even when average wages roughly keep pace with prices?"
+        },
+        {
+          "sid": "p4s2",
+          "html": "In a 2024 Brookings and NBER study, Harvard economist Stefanie Stantcheva surveyed thousands of Americans and uncovered a sharp psychological asymmetry."
+        },
+        {
+          "sid": "p4s3",
+          "html": "People naturally credit pay raises to their own hard work, yet they blame rising grocery bills for stealing what they fairly earned."
+        },
+        {
+          "sid": "p4s4",
+          "html": "Beyond psychology, inflation imposes real friction: shoppers waste time hunting bargains, firms misread price signals, and cash-heavy low-income households feel the squeeze first."
+        },
+        {
+          "sid": "p4s5",
+          "html": "Even when national wage averages look reassuring on paper, lived inflation rarely spreads its burden evenly."
+        }
+      ]
+    },
+    {
+      "label": "P5",
+      "sentences": [
+        {
+          "sid": "p5s1",
+          "html": "If rising prices bring such pain, why do central banks aim for roughly 2 percent inflation instead of zero?"
+        },
+        {
+          "sid": "p5s2",
+          "html": "Because falling prices—known as deflation—can trap an economy in an uglier freeze, as Japan learned during its long stagnation after the 1990s bust."
+        },
+        {
+          "sid": "p5s3",
+          "html": "When shoppers expect cars or homes to cost less next year, they delay buying, starving firms of revenue and triggering layoffs."
+        },
+        {
+          "sid": "p5s4",
+          "html": "Meanwhile, deflation inflates the real weight of fixed debts: borrowers owe the same nominal sum even as incomes shrink, turning routine loans into defaults."
+        }
+      ]
+    },
+    {
+      "label": "P6",
+      "sentences": [
+        {
+          "sid": "p6s1",
+          "html": "Economists therefore treat steady 2 percent inflation as light grease for commerce—high enough to ward off deflation, yet gentle enough to keep contracts predictable."
+        },
+        {
+          "sid": "p6s2",
+          "html": "Still, measuring inflation cleanly stays hard, because official baskets struggle to capture faster smartphones or shrinkflation inside smaller snack bags."
+        },
+        {
+          "sid": "p6s3",
+          "html": "Nor can one national index fit every household, since renters, commuters, and retirees buy vastly different bundles of goods."
+        },
+        {
+          "sid": "p6s4",
+          "html": "Reading inflation wisely means looking past sticker shock to ask two sharper questions: who holds fixed claims, and whether people still trust money tomorrow."
+        }
+      ]
+    }
+  ],
+  "questions": [],
+  "sentenceAnalysis": {
+    "p1s1": {
+      "translation": "2008 年 11 月，哈拉雷一条面包到了下午的价格，可能已经是当天早上的两倍。",
+      "plainExplain": "说白了，钱贬值疯了的时候，上午还能买一条面包的钞票，下午去就只够买半条了。文章一开头用津巴布韦首都哈拉雷的真实极端画面，瞬间把“通货膨胀”从冷冰冰的百分比变成能摸得着的危机。",
+      "readingSteps": [
+        {
+          "role": "时间状语",
+          "en": "In November 2008,",
+          "zh": "在 2008 年 11 月，"
+        },
+        {
+          "role": "主句主干（含地点定语）",
+          "en": "a loaf of bread in Harare could cost twice as much",
+          "zh": "哈拉雷一条面包的价格可能高达两倍"
+        },
+        {
+          "role": "时间状语（截止点）",
+          "en": "by afternoon",
+          "zh": "到了下午时"
+        },
+        {
+          "role": "倍数比较从句",
+          "en": "as it had that morning.",
+          "zh": "与当天早上的价格相比。"
+        }
+      ],
+      "vocab": [
+        {
+          "word": "loaf",
+          "pos": "n.",
+          "zh": "一条（面包）",
+          "note": "英语里数一整条面包的固定量词，搭配 a loaf of bread"
+        },
+        {
+          "word": "Harare",
+          "pos": "n.",
+          "zh": "哈拉雷（津巴布韦首都）",
+          "note": "专有名词，点出恶性通胀最著名的当代现场"
+        }
+      ],
+      "phrases": [
+        {
+          "en": "twice as much ... as ...",
+          "zh": "是……的两倍",
+          "note": "倍数比较核心框架；此处 much 承接前面 cost 对应的价格/金额"
+        },
+        {
+          "en": "by afternoon",
+          "zh": "到下午的时候",
+          "note": "介词 by 表“最迟到某时间点”，强调短短半天内价格就已翻倍"
+        }
+      ],
+      "grammar": [
+        {
+          "label": "倍数比较结构 + 过去完成时省略",
+          "tag": "省略陷阱",
+          "focus": "could cost twice as much by afternoon as it had that morning",
+          "body": "比较从句 as it had that morning 其实是 as it had cost that morning 的省略形式，用助动词 had 承接前文实义动词 cost，并用过去完成时把“当天早上”锚定在“下午”之前的更早时间点。"
+        }
+      ]
+    },
+    "p1s2": {
+      "translation": "在《卡托期刊》中，史蒂夫·汉克与亚历克斯·郭测算出津巴布韦的月度通胀峰值高达 796 亿%，意味着物价大约每 24.7 小时就翻一番。",
+      "plainExplain": "说白了，这不是夸张修辞，而是学者算出来的实测数据：每个月物价暴涨近八百亿个百分点，平均刚过一天零四十多分钟物价就翻倍。这句用严谨论文出处给上一句的面包场景补上了硬核证据。",
+      "readingSteps": [
+        {
+          "role": "文献来源状语",
+          "en": "In the Cato Journal,",
+          "zh": "在《卡托期刊》上，"
+        },
+        {
+          "role": "主句主干",
+          "en": "Steve Hanke and Alex Kwok calculated",
+          "zh": "史蒂夫·汉克和亚历克斯·郭测算出"
+        },
+        {
+          "role": "that 宾语从句",
+          "en": "that Zimbabwe's monthly inflation peaked at 79.6 billion percent,",
+          "zh": "津巴布韦的月度通胀在 796 亿% 见顶，"
+        },
+        {
+          "role": "现在分词结果状语",
+          "en": "doubling prices roughly every 24.7 hours.",
+          "zh": "使物价大约每 24.7 小时就翻一倍。"
+        }
+      ],
+      "vocab": [
+        {
+          "word": "peak",
+          "pos": "v.",
+          "zh": "达到峰值；见顶",
+          "note": "熟词作动词，常接介词 at 表示“在某一最高数值达到顶峰”"
+        },
+        {
+          "word": "roughly",
+          "pos": "adv.",
+          "zh": "大约；粗略地",
+          "note": "精准限定词，说明 24.7 小时是月率折算出的平均翻倍周期"
+        }
+      ],
+      "phrases": [
+        {
+          "en": "peak at",
+          "zh": "在……达到最高点",
+          "note": "经济数据高频搭配，后面紧跟峰值数字"
+        },
+        {
+          "en": "every 24.7 hours",
+          "zh": "每 24.7 小时",
+          "note": "every + 复数时间单位表示周期频率，如 every three days"
+        }
+      ],
+      "grammar": [
+        {
+          "label": "现在分词作结果状语（数据换算解释）",
+          "tag": "重点复现",
+          "focus": "doubling prices roughly every 24.7 hours",
+          "body": "逗号后的现在分词短语 doubling prices... 的逻辑主语是前面整句“月通胀高达 796 亿%”这一事实，用来把抽象天文数字换算成读者一秒听懂的“每 24.7 小时翻倍”，切勿误以为是两人在把价格翻倍。"
+        }
+      ]
+    },
+    "p1s3": {
+      "translation": "这场崩盘并非凭空而来：随着农业产出暴跌、税收枯竭，央行不断印钞以填补巨大的财政赤字。",
+      "plainExplain": "说白了，物价疯涨不是老天爷降灾，而是政府没税可收了，只能靠印钞机猛印钱发工资、付账单，结果市面上钞票泛滥成废纸。这句顺着数据往下挖，点出了恶性通胀背后的财政根源。",
+      "readingSteps": [
+        {
+          "role": "主句（否定引入）",
+          "en": "That meltdown did not strike out of nowhere:",
+          "zh": "那场崩盘并非凭空降临："
+        },
+        {
+          "role": "as 伴随/原因从句",
+          "en": "as farm output collapsed and taxes dried up,",
+          "zh": "随着农业产出崩塌、税收枯竭，"
+        },
+        {
+          "role": "冒号后核心主干",
+          "en": "the central bank printed cash",
+          "zh": "中央银行开动印钞机印发现金"
+        },
+        {
+          "role": "不定式目的状语",
+          "en": "to cover gaping fiscal deficits.",
+          "zh": "去填补触目惊心的财政赤字。"
+        }
+      ],
+      "vocab": [
+        {
+          "word": "meltdown",
+          "pos": "n.",
+          "zh": "崩盘；彻底崩溃",
+          "note": "原指核反应堆堆芯熔毁，财经英语里常形容金融或货币体系全面失控"
+        },
+        {
+          "word": "gaping",
+          "pos": "adj.",
+          "zh": "巨大的；豁口般的",
+          "note": "形象比喻财政赤字像一张合不上的巨大黑洞"
+        },
+        {
+          "word": "deficit",
+          "pos": "n.",
+          "zh": "赤字；入不敷出额",
+          "note": "fiscal deficit 即政府支出大于税收收入的缺口"
+        }
+      ],
+      "phrases": [
+        {
+          "en": "out of nowhere",
+          "zh": "凭空；毫无征兆地",
+          "note": "地道口语与新闻表达，常与 strike/appear 搭配"
+        },
+        {
+          "en": "dry up",
+          "zh": "枯竭；断流",
+          "note": "动词短语，这里比喻国家税收来源像河道一样干涸"
+        },
+        {
+          "en": "fiscal deficits",
+          "zh": "财政赤字",
+          "note": "宏观核心术语，央行直接印钱填赤字即“财政赤字货币化”"
+        }
+      ],
+      "grammar": [
+        {
+          "label": "冒号因果展开 + as 引导并列背景从句",
+          "tag": "结构拆解",
+          "focus": "as farm output collapsed and taxes dried up, the central bank printed cash to cover gaping fiscal deficits",
+          "body": "冒号把前句“并非凭空而来”落到具体因果链条上：as 同时管辖两个由 and 连接的并列小句（output collapsed 与 taxes dried up），交代背景恶化，再引出央行印钞的主干及 to cover 目的状语。"
+        }
+      ]
+    },
+    "p1s4": {
+      "translation": "然而，通胀根本不需要万亿面额的大钞才会伤到你，因为哪怕每年静悄悄上涨 4%，也会在不知不觉中抽干你兜里每一块钱的价值。",
+      "plainExplain": "说白了，别以为津巴布韦离自己很远就没事——温和通胀就像温水煮青蛙，每年只少个 4%，平时毫无痛感，日积月累一样在悄悄掏空你的钱包。这句完成大转折，把话题从极端案例拉回普通人的日常。",
+      "readingSteps": [
+        {
+          "role": "转折主句主干",
+          "en": "Yet inflation does not need trillion-dollar bills to hurt you,",
+          "zh": "然而通胀并不需要万亿面额大钞才会伤害你，"
+        },
+        {
+          "role": "because 原因从句主语",
+          "en": "because even a quiet 4 percent annual creep",
+          "zh": "因为即便是静悄悄的每年 4% 爬升"
+        },
+        {
+          "role": "原因从句谓语与宾语",
+          "en": "silently drains every dollar in your pocket.",
+          "zh": "也会无声地抽干你口袋里每一美元的价值。"
+        }
+      ],
+      "vocab": [
+        {
+          "word": "creep",
+          "pos": "n.",
+          "zh": "缓慢爬升；不知不觉的蔓延",
+          "note": "这里作名词用，极准确地对应中文里“温水煮青蛙”的缓慢侵蚀感"
+        },
+        {
+          "word": "drain",
+          "pos": "v.",
+          "zh": "抽干；逐渐耗尽",
+          "note": "原指把池水放干，此处比喻货币购买力一点点流失"
+        }
+      ],
+      "phrases": [
+        {
+          "en": "trillion-dollar bills",
+          "zh": "万亿面额纸币",
+          "note": "复合形容词修饰名词时，dollar 必须用单数形式，不可写 trillions-dollars"
+        },
+        {
+          "en": "in your pocket",
+          "zh": "在你兜里（喻指个人持有的现金）",
+          "note": "介词短语作后置定语修饰 every dollar"
+        }
+      ],
+      "grammar": [
+        {
+          "label": "need sth. to do 结构与主语中心词识别",
+          "tag": "限定词避坑",
+          "focus": "because even a quiet 4 percent annual creep silently drains every dollar in your pocket",
+          "body": "原因从句中，主语的真正核心词是单数名词 creep（缓慢爬升），前面 a quiet 4 percent annual 都是前置定语，因此谓语动词 drains 必须用第三人称单数，且 even 强调“哪怕幅度这么小也不例外”。"
+        }
+      ]
+    },
+    "p2s1": {
+      "translation": "从本质上讲，通胀并不是鸡蛋这类某一样倒霉商品的突然涨价，而是整个经济体中货币购买力的普遍下降。",
+      "plainExplain": "说白了，禽流感让鸡蛋翻倍那叫单个商品缺货涨价，不叫通胀；真正叫通胀的，是衣食住行全面变贵、同一张钞票干啥都变不值钱了。这句给全篇的核心概念下了精准定义，防止把局部涨价和通胀混为一谈。",
+      "readingSteps": [
+        {
+          "role": "范围状语",
+          "en": "At its core,",
+          "zh": "从核心本质来看，"
+        },
+        {
+          "role": "否定定义部分",
+          "en": "inflation is not a spike in one unlucky item like eggs,",
+          "zh": "通胀不是像鸡蛋这样某一件倒霉商品的暴涨，"
+        },
+        {
+          "role": "肯定定义部分",
+          "en": "but a broad decline in money's purchasing power across the economy.",
+          "zh": "而是整个经济中货币购买力的普遍下滑。"
+        }
+      ],
+      "vocab": [
+        {
+          "word": "spike",
+          "pos": "n.",
+          "zh": "急剧飙升；尖峰",
+          "note": "形象指价格曲线突然往上扎出一个尖角"
+        },
+        {
+          "word": "broad",
+          "pos": "adj.",
+          "zh": "广泛的；全面的",
+          "note": "通胀定义的关键限定词，与前文的 one unlucky item 形成严格反义对比"
+        }
+      ],
+      "phrases": [
+        {
+          "en": "at its core",
+          "zh": "从本质上说；究其核心",
+          "note": "学术与评论高频引出定义的开头短语"
+        },
+        {
+          "en": "not ... but ...",
+          "zh": "不是……而是……",
+          "note": "并列对比框架，用来先破除常见误解再立准确定义"
+        },
+        {
+          "en": "purchasing power",
+          "zh": "购买力",
+          "note": "经济学核心术语，指单位货币实际能换回多少商品与服务"
+        }
+      ],
+      "grammar": [
+        {
+          "label": "not A but B 并列表语对称结构",
+          "tag": "结构拆解",
+          "focus": "not a spike in one unlucky item like eggs, but a broad decline in money's purchasing power across the economy",
+          "body": "系动词 is 后由 not... but... 连接两个严格对称的名词短语作表语（a spike in... 与 a broad decline in...），用介词短语 across the economy 锁定“全经济范围”这一边界，避免把局部供给波动误当通胀。"
+        }
+      ]
+    },
+    "p2s2": {
+      "translation": "单看一年，4% 的通胀几乎不痛不痒，但复利滚动十八年后，它就能把闲置现金的实际价值削掉将近一半。",
+      "plainExplain": "说白了，第一年 100 块变 96 块你根本没感觉，可按照复利 72 法则，每年 4% 滚上 18 年，你床底下放着不动的一万块钱就只剩大约五千块的购买力。这句用简单算术直观揭示了“温水煮青蛙”的复利威力。",
+      "readingSteps": [
+        {
+          "role": "时间状语",
+          "en": "Over one year,",
+          "zh": "在短短一年里，"
+        },
+        {
+          "role": "前半主句",
+          "en": "4 percent inflation barely stings,",
+          "zh": "4% 的通胀几乎没有痛感，"
+        },
+        {
+          "role": "过去分词条件/时间状语",
+          "en": "yet compounded over eighteen years",
+          "zh": "但复利累积超过十八年后，"
+        },
+        {
+          "role": "后半主句",
+          "en": "it slices the real value of idle cash almost in half.",
+          "zh": "它就会把闲置现金的实际价值削掉近一半。"
+        }
+      ],
+      "vocab": [
+        {
+          "word": "sting",
+          "pos": "v.",
+          "zh": "刺痛；让人感到肉疼",
+          "note": "原指蜜蜂蜇人，这里形象描写微弱通胀在短期内几乎没有体感"
+        },
+        {
+          "word": "compound",
+          "pos": "v.",
+          "zh": "按复利累积；利滚利叠加",
+          "note": "金融和经济高频动词，此处用被动分词表示通胀率年复一年地叠加"
+        },
+        {
+          "word": "idle",
+          "pos": "adj.",
+          "zh": "闲置的；没有生息的",
+          "note": "idle cash 特指躺在活期账户或现金盒里、不产生回报的钱"
+        }
+      ],
+      "phrases": [
+        {
+          "en": "real value",
+          "zh": "实际价值（扣除物价变动后）",
+          "note": "经济学里 real 不是“真实的”，而是特指“剔除通胀后的购买力”"
+        },
+        {
+          "en": "slice ... in half",
+          "zh": "把……腰斩；削去一半",
+          "note": "动作感极强的搭配，almost 作程度限定表示“将近一半”（1.04^18 ≈ 2.03）"
+        }
+      ],
+      "grammar": [
+        {
+          "label": "过去分词短语作状语（逻辑被动）",
+          "tag": "省略陷阱",
+          "focus": "yet compounded over eighteen years it slices the real value of idle cash almost in half",
+          "body": "compounded over eighteen years 相当于 when it is compounded over eighteen years 的省略，it 指代前文的 4 percent inflation；因为通胀是被“按年复利累积”的，所以必须用过去分词 compounded 而非 compounding。"
+        }
+      ]
+    },
+    "p2s3": {
+      "translation": "更糟糕的是，出乎意料的通胀还会悄悄在签了固定名义契约的人之间重新洗牌财富。",
+      "plainExplain": "说白了，通胀不只让钱变少，它还会偷偷搞“劫富济贫”或“劫贫济富”——只要合同上写死了固定金额，物价一超预期，买卖双方、借贷双方就会有人白占便宜、有人暗中吃亏。这句引出通胀的财富再分配效应。",
+      "readingSteps": [
+        {
+          "role": "递进过渡短语",
+          "en": "Worse still,",
+          "zh": "更糟糕的是，"
+        },
+        {
+          "role": "主句主干",
+          "en": "unexpected inflation quietly reshuffles wealth",
+          "zh": "意料之外的通胀会悄悄重新洗牌财富"
+        },
+        {
+          "role": "介词短语（含过去分词后置定语）",
+          "en": "between people bound by fixed nominal contracts.",
+          "zh": "在受固定名义契约约束的人群之间。"
+        }
+      ],
+      "vocab": [
+        {
+          "word": "reshuffle",
+          "pos": "v.",
+          "zh": "重新洗牌；重新分配",
+          "note": "原指扑克牌重新洗牌，精准刻画通胀不创造新财富、只把财富从一方搬到另一方"
+        },
+        {
+          "word": "nominal",
+          "pos": "adj.",
+          "zh": "名义上的；按账面数字计的",
+          "note": "与 real（实际）成对记忆：nominal contract 指只写明固定金额、不随物价自动调整的合同"
+        }
+      ],
+      "phrases": [
+        {
+          "en": "worse still",
+          "zh": "更糟糕的是",
+          "note": "层层递进的语篇信号词，提示接下来要讲更深一层的危害"
+        },
+        {
+          "en": "bound by",
+          "zh": "受……约束；被……绑定",
+          "note": "bind 的过去分词形式，常与 contracts/rules/agreements 连用"
+        }
+      ],
+      "grammar": [
+        {
+          "label": "过去分词短语作后置定语（限定人群）",
+          "tag": "限定词避坑",
+          "focus": "people bound by fixed nominal contracts",
+          "body": "bound by fixed nominal contracts 紧跟在 people 后作后置定语（相当于 who are bound by...），同时注意开头 unexpected 一词非常关键：如果通胀完全在预料之中，大家签合同时早把涨价算进利率或工资里了，不会意外转移财富。"
+        }
+      ]
+    },
+    "p2s4": {
+      "translation": "借款人可以用更不值钱的钱去还固定利率房贷，而储户、领固定养老金的退休人员以及工资调整迟缓的上班族，则会吞下这笔隐形损失。",
+      "plainExplain": "说白了，假设你签了固定利率房贷，每月雷打不动还五千，十年后钱变毛了，这五千块对你越来越轻松；但反过来，把钱存死期的人、养老金不涨的老人和涨薪慢的打工人，购买力就硬生生缩水了。这句把上句的“财富洗牌”具象化为谁赚谁亏。",
+      "readingSteps": [
+        {
+          "role": "对比前分句（赢家）",
+          "en": "Borrowers repay fixed-rate mortgages in cheaper money,",
+          "zh": "借款人用更不值钱的货币偿还固定利率房贷，"
+        },
+        {
+          "role": "对比连词 + 并列主语（输家）",
+          "en": "whereas savers, pensioners on fixed incomes, and workers with sticky wages",
+          "zh": "而储户、靠固定收入生活的退休者以及工资粘性高的打工人"
+        },
+        {
+          "role": "后分句谓语与宾语",
+          "en": "absorb the hidden loss.",
+          "zh": "则会默默吞下这笔隐形损失。"
+        }
+      ],
+      "vocab": [
+        {
+          "word": "mortgage",
+          "pos": "n.",
+          "zh": "房屋抵押贷款；房贷",
+          "note": "注意发音中 t 不发音 /ˈmɔːrɡɪdʒ/，是固定长期名义债务的典型代表"
+        },
+        {
+          "word": "sticky",
+          "pos": "adj.",
+          "zh": "有粘性的；调整缓慢的",
+          "note": "经济学高频熟词僻义：sticky wages 指工资合同通常一年一谈，无法立刻跟上物价涨幅"
+        },
+        {
+          "word": "absorb",
+          "pos": "v.",
+          "zh": "承受；消化（成本或损失）",
+          "note": "财经英语里常用 absorb a loss/cost 表示“自己扛下损失”"
+        }
+      ],
+      "phrases": [
+        {
+          "en": "fixed-rate mortgages",
+          "zh": "固定利率房贷",
+          "note": "连字符复合形容词作定语，指还款利率在贷期内锁定不变"
+        },
+        {
+          "en": "on fixed incomes",
+          "zh": "靠固定收入度日",
+          "note": "介词 on 表示“依靠某项经济来源生活”，如 live on a pension"
+        },
+        {
+          "en": "sticky wages",
+          "zh": "粘性工资",
+          "note": "宏观经济学关键术语，解释为何通胀短期会压低工人的实际收入"
+        }
+      ],
+      "grammar": [
+        {
+          "label": "whereas 强对比并列句 + 三重主语并行",
+          "tag": "结构拆解",
+          "focus": "whereas savers, pensioners on fixed incomes, and workers with sticky wages absorb the hidden loss",
+          "body": "连词 whereas 引导鲜明的反义对照，将借款人与三大受损群体直接对立；后半句主语由三类人并列组成（其中后两类各自带着介词后置定语 on fixed incomes 和 with sticky wages），直到 absorb 才出现真正的总谓语动词。"
+        }
+      ]
+    },
+    "p3s1": {
+      "translation": "不过，最令各国央行官员胆战心惊的并不是一次性的物价冲击，而是通胀预期脱离锚定的那一刻。",
+      "plainExplain": "说白了，台风刮倒大棚让菜价贵两个月，央行其实没那么慌；真正可怕的是全社会心理防线崩了，大家一口咬定“以后东西只会越来越贵”。这句把视角切向本课最核心的宏观机制——通胀预期。",
+      "readingSteps": [
+        {
+          "role": "what 主语从句",
+          "en": "What scares central bankers most, however,",
+          "zh": "不过，最令央行官员害怕的，"
+        },
+        {
+          "role": "否定表语",
+          "en": "is not a one-off price shock,",
+          "zh": "并不是一次性的价格冲击，"
+        },
+        {
+          "role": "肯定表语（含定语从句）",
+          "en": "but the moment inflation expectations come unanchored.",
+          "zh": "而是通胀预期脱离锚定的那一刻。"
+        }
+      ],
+      "vocab": [
+        {
+          "word": "one-off",
+          "pos": "adj.",
+          "zh": "一次性的；偶发的",
+          "note": "英美财经报道高频词，指只发生一次、不会连环发酵的外部冲击"
+        },
+        {
+          "word": "unanchored",
+          "pos": "adj.",
+          "zh": "脱锚的；失去稳定参照的",
+          "note": "原指船锚松脱任船漂流，央行用 anchored expectations 比喻公众对稳定物价的信任"
+        }
+      ],
+      "phrases": [
+        {
+          "en": "inflation expectations",
+          "zh": "通胀预期",
+          "note": "宏观经济决定未来物价走势的核心心理变量"
+        },
+        {
+          "en": "come unanchored",
+          "zh": "脱离锚定；失锚",
+          "note": "系动词 come + 形容词表示“进入某种（常为失控的）状态”，类似 come undone"
+        }
+      ],
+      "grammar": [
+        {
+          "label": "What 主语从句 + the moment 省略关系副词",
+          "tag": "省略陷阱",
+          "focus": "the moment inflation expectations come unanchored",
+          "body": "句首 What scares central bankers most 作整个主句的单数主语，因此系动词用 is；末尾 the moment 后省略了关系副词 when，引导定语从句修饰 the moment，表达“预期一旦松动脱轨的那个节点”。"
+        }
+      ]
+    },
+    "p3s2": {
+      "translation": "在 1970 年代石油冲击与宽松政策叠加之后，由于美国家庭不再相信物价还会回落，美国通胀到 1980 年已突破 14%。",
+      "plainExplain": "说白了，七十年代两次石油危机本来是外部涨价，偏偏当时货币政策又偏松，结果老百姓看物价连涨好几年彻底心凉，通胀一路冲破 14%。这句搬出战后最著名的真实宏观案例，印证上一句的“预期脱锚”。",
+      "readingSteps": [
+        {
+          "role": "时间状语从句",
+          "en": "After 1970s oil shocks collided with loose policy,",
+          "zh": "在 1970 年代石油冲击与宽松政策相撞之后，"
+        },
+        {
+          "role": "主句主干",
+          "en": "US inflation climbed past 14 percent by 1980",
+          "zh": "到 1980 年美国通胀攀升突破了 14%"
+        },
+        {
+          "role": "as 原因从句（含宾语从句）",
+          "en": "as families stopped believing prices would ever cool down.",
+          "zh": "因为家庭不再相信物价还会降下来。"
+        }
+      ],
+      "vocab": [
+        {
+          "word": "collide",
+          "pos": "v.",
+          "zh": "相撞；叠加碰撞",
+          "note": "比 combine 更有冲击力，凸显外部供给冲击与内部宽松政策撞在一起的破坏力"
+        },
+        {
+          "word": "loose",
+          "pos": "adj.",
+          "zh": "宽松的（货币政策）",
+          "note": "loose policy 与 tight policy（紧缩政策）相对，指利率偏低、信用扩张较松"
+        }
+      ],
+      "phrases": [
+        {
+          "en": "climb past",
+          "zh": "攀升并突破……",
+          "note": "past 这里是介词“超过、越过”，精准传达通胀突破 14% 的动态感"
+        },
+        {
+          "en": "cool down",
+          "zh": "降温；回落",
+          "note": "新闻里极常用的隐喻短语，把经济过热和物价飞涨比作发烧"
+        }
+      ],
+      "grammar": [
+        {
+          "label": "stop doing 与宾语从句省 that",
+          "tag": "限定词避坑",
+          "focus": "as families stopped believing prices would ever cool down",
+          "body": "stopped believing 表示“彻底不再相信”（区别于 stop to do“停下来去做另一件事”）；believing 后省略了引导词 that，副词 ever 在否定语境下加强语气，意思是“根本不会再有回落的一天”。"
+        }
+      ]
+    },
+    "p3s3": {
+      "translation": "一旦工人预期明年账单更贵，他们今天就会要求更大幅度涨薪，而企业为了保住利润也会抢先提价——从而锁死一个“工资—价格螺旋”。",
+      "plainExplain": "说白了，你怕明年买菜贵就逼老板今天多加工资，老板看人工成本涨了又赶紧把商品标价拉高，结果明年物价真的如你所料变得更贵！这句拆透了通胀自我实现的闭环机制。",
+      "readingSteps": [
+        {
+          "role": "Once 条件状语从句",
+          "en": "Once workers expect steeper bills next year,",
+          "zh": "一旦工人预期明年账单更陡峭（更贵），"
+        },
+        {
+          "role": "主句第一分句",
+          "en": "they demand bigger raises today,",
+          "zh": "他们今天就要求更大幅度的加薪，"
+        },
+        {
+          "role": "主句第二分句",
+          "en": "and firms hike prices first to defend margins",
+          "zh": "而企业则抢先涨价以捍卫利润率"
+        },
+        {
+          "role": "破折号现在分词结果",
+          "en": "—locking in a wage-price spiral.",
+          "zh": "——由此锁死一场工资—价格螺旋。"
+        }
+      ],
+      "vocab": [
+        {
+          "word": "steep",
+          "pos": "adj.",
+          "zh": "高昂的；陡峭的（价格/账单）",
+          "note": "熟词僻义：除了形容山坡陡，形容价格或账单时表示“高得吓人”"
+        },
+        {
+          "word": "margin",
+          "pos": "n.",
+          "zh": "利润率；盈余空间",
+          "note": "商业高频词，profit margin 的简称，指售价扣除成本后剩下的比例"
+        },
+        {
+          "word": "hike",
+          "pos": "v.",
+          "zh": "大幅上调（价格/利率）",
+          "note": "财经标题最爱用的短动词，比 raise 更强调“猛抬一档”"
+        }
+      ],
+      "phrases": [
+        {
+          "en": "lock in",
+          "zh": "锁定；把……锁死",
+          "note": "动词短语，此处带负面含义，说明恶性循环一旦扣上就很难自行解开"
+        },
+        {
+          "en": "wage-price spiral",
+          "zh": "工资—价格螺旋",
+          "note": "宏观经济学经典机制：涨薪推高物价、涨价又催生更高涨薪诉求"
+        }
+      ],
+      "grammar": [
+        {
+          "label": "Once 引导条件从句 + 破折号分词总结结果",
+          "tag": "重点复现",
+          "focus": "and firms hike prices first to defend margins—locking in a wage-price spiral",
+          "body": "Once 在句首作连词表“一旦……就……”，引出工人与企业两方互动的并列主句；破折号后的 locking in... 作结果状语，逻辑主语是前面“工人要求涨薪 + 企业抢先提价”整个双向博弈，精准收束螺旋机制。"
+        }
+      ]
+    },
+    "p3s4": {
+      "translation": "为了掰断这一循环，美联储主席保罗·沃尔克在 1981 年把利率推高至接近 20%，不惜承受一场严酷的衰退以重塑公信力。",
+      "plainExplain": "说白了，为了打消全社会“物价还会涨”的念头，沃尔克下了猛药：把借钱成本抬到快 20%，宁可让工厂停工、经济短期衰退，也要向所有人证明央行绝不手软。这句展示了预期脱锚后纠偏的惨重代价。",
+      "readingSteps": [
+        {
+          "role": "目的状语",
+          "en": "To snap that cycle,",
+          "zh": "为了硬生生掰断那个循环，"
+        },
+        {
+          "role": "主句主干",
+          "en": "Federal Reserve Chair Paul Volcker pushed interest rates near 20 percent in 1981,",
+          "zh": "美联储主席保罗·沃尔克在 1981 年把利率推至接近 20%，"
+        },
+        {
+          "role": "现在分词伴随状语",
+          "en": "accepting a harsh recession to restore credibility.",
+          "zh": "甘愿承受一场严酷衰退来重建公信力。"
+        }
+      ],
+      "vocab": [
+        {
+          "word": "snap",
+          "pos": "v.",
+          "zh": "猛然折断；强行打破",
+          "note": "比 stop 更有力度，传达用剧烈紧缩强行掰断通胀惯性的果断"
+        },
+        {
+          "word": "recession",
+          "pos": "n.",
+          "zh": "经济衰退",
+          "note": "指宏观产出与就业在较长时期内普遍下滑的阶段"
+        },
+        {
+          "word": "credibility",
+          "pos": "n.",
+          "zh": "公信力；可信度",
+          "note": "央行抗通胀的核心资产——只有市场相信央行说到做到，预期才能重新锚定"
+        }
+      ],
+      "phrases": [
+        {
+          "en": "interest rates",
+          "zh": "利率",
+          "note": "货币政策最核心的价格工具，提高利率能迅速抑制借贷与总需求"
+        },
+        {
+          "en": "restore credibility",
+          "zh": "重建公信力",
+          "note": "高频动宾搭配，点明沃尔克加息的深层目标是重夺市场信任"
+        }
+      ],
+      "grammar": [
+        {
+          "label": "句首不定式目的状语 + 句尾现在分词伴随代价",
+          "tag": "结构拆解",
+          "focus": "accepting a harsh recession to restore credibility",
+          "body": "句首 To snap that cycle 交代政策动机，逗号后的 accepting... 与主语 Paul Volcker 构成主动伴随关系，而分词内部又套了一层目的不定式 to restore credibility，两层目的遥相呼应，说明衰退并非失误而是刻意承受的代价。"
+        }
+      ]
+    },
+    "p4s1": {
+      "translation": "为什么哪怕平均工资大致跟上了物价涨幅，普通人依然痛恨温和的通货膨胀？",
+      "plainExplain": "说白了，按课本算账，如果物价涨 5%、工资也涨 5%，你的实际购买力压根没变，按理说不该这么生气——可现实里大家还是骂声一片，这到底是为什么？这句抛出一个极反直觉的设问，自然引出 2024 年最新研究。",
+      "readingSteps": [
+        {
+          "role": "疑问主句",
+          "en": "Why do ordinary people still hate moderate inflation",
+          "zh": "为什么普通人依然痛恨温和通胀"
+        },
+        {
+          "role": "even when 让步从句",
+          "en": "even when average wages roughly keep pace with prices?",
+          "zh": "即便平均工资大致跟上了物价涨幅？"
+        }
+      ],
+      "vocab": [
+        {
+          "word": "moderate",
+          "pos": "adj.",
+          "zh": "温和的；中等幅度的",
+          "note": "与前文 hyperinflation / 14% 区分，指并不极端的日常温和涨价"
+        },
+        {
+          "word": "roughly",
+          "pos": "adv.",
+          "zh": "大致上；差不多",
+          "note": "体现学术表述的严谨分寸，不把“平均同步”说成绝对百分百精确"
+        }
+      ],
+      "phrases": [
+        {
+          "en": "keep pace with",
+          "zh": "跟上……的步伐；与……同步增长",
+          "note": "高频固定短语，常用于描述工资涨幅与物价涨幅的赛跑"
+        },
+        {
+          "en": "even when",
+          "zh": "即便在……的时候",
+          "note": "引导让步性时间/条件从句，凸显“按理不该生气却依然痛恨”的反差"
+        }
+      ],
+      "grammar": [
+        {
+          "label": "设问句 + even when 引导让步反差从句",
+          "tag": "限定词避坑",
+          "focus": "even when average wages roughly keep pace with prices",
+          "body": "主句用 Why do... 抛出谜题，even when 引导的从句把反差拉满；注意主语是 average wages（平均工资），暗藏伏笔——“平均跟得上”不等于每个人都能同步涨薪，为后文揭秘埋下伏线。"
+        }
+      ]
+    },
+    "p4s2": {
+      "translation": "在 2024 年一项发表于布鲁金斯学会与美国国家经济研究局的研究中，哈佛经济学家斯特凡妮·斯坦切娃调查了数千名美国人，发现了一种鲜明的心理不对称。",
+      "plainExplain": "说白了，哈佛教授斯坦切娃没靠拍脑袋猜，而是真刀真枪问卷调查了几千名普通人，挖出了人们看待“涨薪”和“涨价”时一套截然不同的心理双标。这句给出最新实证文献，正式回答上一句的疑问。",
+      "readingSteps": [
+        {
+          "role": "研究出处状语",
+          "en": "In a 2024 Brookings and NBER study,",
+          "zh": "在 2024 年一项布鲁金斯与 NBER 的研究中，"
+        },
+        {
+          "role": "主语（含头衔）",
+          "en": "Harvard economist Stefanie Stantcheva",
+          "zh": "哈佛经济学家斯特凡妮·斯坦切娃"
+        },
+        {
+          "role": "并列谓语 1",
+          "en": "surveyed thousands of Americans",
+          "zh": "调查了数千名美国人"
+        },
+        {
+          "role": "并列谓语 2",
+          "en": "and uncovered a sharp psychological asymmetry.",
+          "zh": "并揭示了一种鲜明的心理不对称。"
+        }
+      ],
+      "vocab": [
+        {
+          "word": "survey",
+          "pos": "v.",
+          "zh": "做问卷调查；调研",
+          "note": "熟词作动词，在实证经济学里常指大规模抽样访谈与问卷"
+        },
+        {
+          "word": "uncover",
+          "pos": "v.",
+          "zh": "揭示；发掘出（隐藏规律）",
+          "note": "un-（揭开）+ cover（遮盖），比 find 更强调挖出表象之下的深层机制"
+        },
+        {
+          "word": "asymmetry",
+          "pos": "n.",
+          "zh": "不对称；失衡",
+          "note": "前缀 a-（无）+ symmetry（对称），经济学高频词，与之前学过的 asymmetric information 同源"
+        }
+      ],
+      "phrases": [
+        {
+          "en": "thousands of",
+          "zh": "数以千计的；成千上万的",
+          "note": "不接具体数字时用复数 thousands + of，强调样本规模扎实"
+        }
+      ],
+      "grammar": [
+        {
+          "label": "同一主语接双并列动词（动作到发现）",
+          "tag": "结构拆解",
+          "focus": "surveyed thousands of Americans and uncovered a sharp psychological asymmetry",
+          "body": "主语 Stefanie Stantcheva 紧接由 and 连接的两个一般过去时谓语动词 surveyed 与 uncovered，先交代研究方法（大样本调查）再落到核心结论（发现心理不对称），行文利落无冗余。"
+        }
+      ]
+    },
+    "p4s3": {
+      "translation": "人们会自然地把加薪归功于自己的辛勤付出，却把不断上涨的超市账单归咎为偷走自己应得报酬的外部力量。",
+      "plainExplain": "说白了，涨工资时大家心里想的是“这是我熬夜加班拼来的”，可转身去超市发现牛奶面包涨价了，就会觉得“凭什么有人硬抢走我辛苦挣的钱”——所以哪怕净收入没跌，心理上依然憋屈。这句点透了上一句说的“心理不对称”。",
+      "readingSteps": [
+        {
+          "role": "前半主句（归功自己）",
+          "en": "People naturally credit pay raises to their own hard work,",
+          "zh": "人们自然地把加薪归功于自己的努力，"
+        },
+        {
+          "role": "转折连词 + 后半主句（归咎通胀）",
+          "en": "yet they blame rising grocery bills for stealing",
+          "zh": "却指责上涨的日用品账单偷走了"
+        },
+        {
+          "role": "what 宾语从句",
+          "en": "what they fairly earned.",
+          "zh": "他们本应公平挣得的东西。"
+        }
+      ],
+      "vocab": [
+        {
+          "word": "credit",
+          "pos": "v.",
+          "zh": "把……归功于",
+          "note": "熟词僻义！常见名词是“信用/学分”，作动词搭配 credit A to B 意为“把 A 算作 B 的功劳”"
+        },
+        {
+          "word": "fairly",
+          "pos": "adv.",
+          "zh": "公平地；理所应当地",
+          "note": "此处不是“相当地”，而是“合情合理、靠劳动光明正大挣来的”"
+        }
+      ],
+      "phrases": [
+        {
+          "en": "credit A to B",
+          "zh": "把 A 归功于 B",
+          "note": "与后半句 blame A for B 构成极工整的反义动词框架"
+        },
+        {
+          "en": "blame A for doing B",
+          "zh": "指责 A 做了 B；把 B 归咎于 A",
+          "note": "介词 for 后接动名词 stealing，表示被指责的具体过错"
+        }
+      ],
+      "grammar": [
+        {
+          "label": "credit A to B 与 blame A for doing B 对仗 + what 从句",
+          "tag": "重点复现",
+          "focus": "yet they blame rising grocery bills for stealing what they fairly earned",
+          "body": "yet 前后用 credit... to...（归功）与 blame... for...（归咎）形成精准反差；stealing 后接由 what 引导的名词性从句作宾语，what 相当于 the money/income that，同时充当 earned 的宾语，切勿再多加 that。"
+        }
+      ]
+    },
+    "p4s4": {
+      "translation": "除了心理落差，通胀还会带来实打实的摩擦成本：消费者耗费精力到处比价，企业容易误读价格信号，而手握更多现金的低收入家庭最先感受到挤压。",
+      "plainExplain": "说白了，大家讨厌通胀可不光是心理作用，现实麻烦也一大堆：买菜得货比三家累得慌，老板分不清涨价是因为产品抢手还是钱毛了，而且低收入家庭没有房产股票抗通胀，最先挨打。这句给上句的心理分析补上真实的经济代价。",
+      "readingSteps": [
+        {
+          "role": "递进介词短语",
+          "en": "Beyond psychology,",
+          "zh": "在心理因素之外，"
+        },
+        {
+          "role": "主句总起",
+          "en": "inflation imposes real friction:",
+          "zh": "通胀还强加了实打实的摩擦成本："
+        },
+        {
+          "role": "冒号后并列分句 1",
+          "en": "shoppers waste time hunting bargains,",
+          "zh": "消费者浪费时间四处淘便宜货，"
+        },
+        {
+          "role": "并列分句 2",
+          "en": "firms misread price signals,",
+          "zh": "企业误读价格信号，"
+        },
+        {
+          "role": "并列分句 3",
+          "en": "and cash-heavy low-income households feel the squeeze first.",
+          "zh": "而现金占比高的低收入家庭最先感到拮据。"
+        }
+      ],
+      "vocab": [
+        {
+          "word": "impose",
+          "pos": "v.",
+          "zh": "强加；带来（负担/代价）",
+          "note": "正式动词，常搭配 impose costs / friction / taxes on sb."
+        },
+        {
+          "word": "friction",
+          "pos": "n.",
+          "zh": "摩擦；运转阻力",
+          "note": "经济学常借用物理词指交易、搜寻信息与重新定价中白白耗掉的时间和精力"
+        },
+        {
+          "word": "squeeze",
+          "pos": "n.",
+          "zh": "紧缩；资金挤压感",
+          "note": "feel the squeeze 是极其地道的新闻短语，指手头越来越紧、生活承压"
+        }
+      ],
+      "phrases": [
+        {
+          "en": "waste time doing sth.",
+          "zh": "浪费时间做某事",
+          "note": "固定句型，省去介词 in，直接接动名词 hunting"
+        },
+        {
+          "en": "price signals",
+          "zh": "价格信号",
+          "note": "微观经济学里价格用于传递稀缺信息，高通胀会把清晰信号变成噪点"
+        },
+        {
+          "en": "feel the squeeze",
+          "zh": "感受到经济挤压；手头吃紧",
+          "note": "名词 squeeze 形象描绘开支上涨把家庭预算越挤越窄"
+        }
+      ],
+      "grammar": [
+        {
+          "label": "冒号引出三组平行短句 + 复合形容词定语",
+          "tag": "结构拆解",
+          "focus": "and cash-heavy low-income households feel the squeeze first",
+          "body": "冒号后以三个简洁的主谓宾分句并列展开 real friction 的具体落点；第三个主语前叠加了 cash-heavy（现金占比高的）和 low-income（低收入的）两个连字符复合形容词，浓缩出“没资产对冲、只能硬扛现金缩水”的弱势群体画像。"
+        }
+      ]
+    },
+    "p4s5": {
+      "translation": "即便全国平均工资数据在纸面上看着令人安心，人们切身经历的通胀也极少把负担均匀摊到每个人头上。",
+      "plainExplain": "说白了，宏观报表说“全国平均工资跑赢物价”，可你没涨薪、房租却涨了一大截，平均数根本救不了你的真实体感。这句用一句话把第四段关于“体感 vs 统计”的反差收紧落地。",
+      "readingSteps": [
+        {
+          "role": "Even when 让步从句",
+          "en": "Even when national wage averages look reassuring on paper,",
+          "zh": "即便全国平均工资在纸面上看起来令人放心，"
+        },
+        {
+          "role": "主句主干",
+          "en": "lived inflation rarely spreads its burden evenly.",
+          "zh": "切身经历的通胀也很少把负担均匀分摊。"
+        }
+      ],
+      "vocab": [
+        {
+          "word": "reassuring",
+          "pos": "adj.",
+          "zh": "令人宽慰的；看着放心的",
+          "note": "re-（重新）+ assure（保证），作系动词 look 的表语"
+        },
+        {
+          "word": "lived",
+          "pos": "adj.",
+          "zh": "切身经历的；真实体验到的",
+          "note": "此处作前置定语，lived inflation 与前面 paper averages 形成鲜明对立"
+        }
+      ],
+      "phrases": [
+        {
+          "en": "on paper",
+          "zh": "在纸面上；理论上（但现实未必如此）",
+          "note": "自带转折预告的高频短语，暗示纸面数字掩盖了真实落差"
+        },
+        {
+          "en": "spread ... evenly",
+          "zh": "把……均匀分摊",
+          "note": "配否定副词 rarely 构成部分否定，意为“几乎不会均匀分摊”"
+        }
+      ],
+      "grammar": [
+        {
+          "label": "隐性否定副词 rarely 与主语修饰对比",
+          "tag": "限定词避坑",
+          "focus": "lived inflation rarely spreads its burden evenly",
+          "body": "rarely（极少）本身自带强烈否定意味，不代表“完全从不”，而是客观指出分配失衡是常态；过去分词 lived 作形容词修饰 inflation，表示“被普通人亲身感受到的通胀”，精准对照前半句的 on paper。"
+        }
+      ]
+    },
+    "p5s1": {
+      "translation": "既然物价上涨带来这么多痛苦，为什么各国央行要把目标定在大约 2% 的通胀，而不是干脆定在零？",
+      "plainExplain": "说白了，看到这儿你肯定会问：通胀这么讨厌，央行干嘛不直接把物价钉死在 0% 不涨不跌呢？这句顺着读者的自然疑问发问，引出全篇最反直觉的转折——通缩的危险。",
+      "readingSteps": [
+        {
+          "role": "If 条件/让步前提",
+          "en": "If rising prices bring such pain,",
+          "zh": "如果物价上涨带来如此痛苦，"
+        },
+        {
+          "role": "疑问主句",
+          "en": "why do central banks aim for roughly 2 percent inflation",
+          "zh": "为什么各国央行瞄准大约 2% 的通胀"
+        },
+        {
+          "role": "替代对比短语",
+          "en": "instead of zero?",
+          "zh": "而不是零呢？"
+        }
+      ],
+      "vocab": [
+        {
+          "word": "pain",
+          "pos": "n.",
+          "zh": "痛苦；代价",
+          "note": "用简短有力的日常词概括前文所有心理和经济摩擦"
+        }
+      ],
+      "phrases": [
+        {
+          "en": "aim for",
+          "zh": "以……为目标；瞄准",
+          "note": "央行设定通胀目标（inflation target）的常见地道动词短语"
+        },
+        {
+          "en": "instead of",
+          "zh": "而不是；取代",
+          "note": "介词短语，后接名词或动名词 zero，突出政策目标的反直觉选择"
+        }
+      ],
+      "grammar": [
+        {
+          "label": "If 前提从句引出反问 + instead of 对比",
+          "tag": "结构拆解",
+          "focus": "why do central banks aim for roughly 2 percent inflation instead of zero",
+          "body": "句首 If 从句承认前文成立的事实（并非假设虚构），用来引出“既然如此，为何反而……”的逻辑追问；句尾 zero 省略了重复名词 inflation，与 roughly 2 percent inflation 直接对立。"
+        }
+      ]
+    },
+    "p5s2": {
+      "translation": "因为物价持续下跌——也就是通货紧缩——会把整个经济困进一场更难看清出口的冻结之中，正如日本在 1990 年代泡沫破裂后的长期停滞中所体会到的那样。",
+      "plainExplain": "说白了，把通胀压到零离跌破零只差一步，而一旦物价反过来往下掉（通缩），经济就像结了冰一样动弹不得，日本九十年代后失落的几十年就是活生生的教训。这句直接点破央行不敢追求 0% 的底层原因。",
+      "readingSteps": [
+        {
+          "role": "Because 原因主干（含插入语）",
+          "en": "Because falling prices—known as deflation—can trap an economy in an uglier freeze,",
+          "zh": "因为价格下跌——即通货紧缩——会把经济困在更糟糕的冻结里，"
+        },
+        {
+          "role": "as 方式/例证从句",
+          "en": "as Japan learned during its long stagnation after the 1990s bust.",
+          "zh": "正如日本在 1990 年代泡沫破裂后的漫长停滞中所领教的那样。"
+        }
+      ],
+      "vocab": [
+        {
+          "word": "deflation",
+          "pos": "n.",
+          "zh": "通货紧缩（物价总水平持续下跌）",
+          "note": "前缀 de-（向下、相反）+ flation，与 inflation（膨胀）成对记忆"
+        },
+        {
+          "word": "stagnation",
+          "pos": "n.",
+          "zh": "停滞；死水一潭",
+          "note": "原指水流不流动而发臭，宏观里专指经济多年几乎零增长"
+        },
+        {
+          "word": "bust",
+          "pos": "n.",
+          "zh": "崩盘；泡沫破裂",
+          "note": "boom and bust（繁荣与崩盘）的下半截，指 1990 年代初日本楼市股市大崩盘"
+        }
+      ],
+      "phrases": [
+        {
+          "en": "known as",
+          "zh": "被称为；即",
+          "note": "双破折号夹住的过去分词短语，自然嵌入专业术语定义而不打断主句"
+        },
+        {
+          "en": "trap ... in ...",
+          "zh": "把……困在……之中",
+          "note": "动词搭配，凸显通缩一旦形成就极难靠自身摆脱的粘滞感"
+        }
+      ],
+      "grammar": [
+        {
+          "label": "双破折号插入定义 + as 引导例证定语/方式从句",
+          "tag": "结构拆解",
+          "focus": "as Japan learned during its long stagnation after the 1990s bust",
+          "body": "整句独立以 Because 开头直接呼应上句 Why 提问（在议论文中合法且节奏明快）；双破折号内 known as deflation 补充术语名；末尾 as 充当关系代词指代“通缩令经济陷入冻结”这一整个规律，作 learned 的逻辑宾语。"
+        }
+      ]
+    },
+    "p5s3": {
+      "translation": "当消费者觉得明年买车或买房会更便宜时，他们就会推迟大额消费，从而让企业断了营收并引发裁员。",
+      "plainExplain": "说白了，东西越来越便宜听着爽，可人人都想着“再等等还能更便宜”，于是谁都不买车不买房了；商家卖不动货就只能砍岗位，结果大家没了收入更不敢买！这句把通缩怎样把经济“冻住”的第一条链条讲得一清二楚。",
+      "readingSteps": [
+        {
+          "role": "When 条件时间从句",
+          "en": "When shoppers expect cars or homes to cost less next year,",
+          "zh": "当消费者预期明年车子或房子会更便宜时，"
+        },
+        {
+          "role": "主句主干",
+          "en": "they delay buying,",
+          "zh": "他们就会推迟购买，"
+        },
+        {
+          "role": "并列现在分词结果状语",
+          "en": "starving firms of revenue and triggering layoffs.",
+          "zh": "令企业断了营收并引发裁员。"
+        }
+      ],
+      "vocab": [
+        {
+          "word": "starve",
+          "pos": "v.",
+          "zh": "使极度匮乏；断供",
+          "note": "熟词僻义：starve A of B 意思是“让 A 严重缺 B”，比 deprive 更具画面感"
+        },
+        {
+          "word": "layoff",
+          "pos": "n.",
+          "zh": "裁员；解雇",
+          "note": "常用复数 layoffs，指企业因经营不善批量裁撤员工"
+        }
+      ],
+      "phrases": [
+        {
+          "en": "delay doing sth.",
+          "zh": "推迟做某事",
+          "note": "delay 后面只能接动名词 buying，不能接 to buy"
+        },
+        {
+          "en": "starve ... of ...",
+          "zh": "让……断绝……；使……严重缺乏",
+          "note": "生动动词短语，把企业缺少现金流比喻成断粮挨饿"
+        }
+      ],
+      "grammar": [
+        {
+          "label": "expect sb./sth. to do + 双现在分词连锁结果",
+          "tag": "重点复现",
+          "focus": "starving firms of revenue and triggering layoffs",
+          "body": "从句使用 expect + 宾语 + to do（预期某物会……）；逗号后由 and 连接的两个现在分词短语 starving... 和 triggering... 同作结果状语，层层承接“消费者推迟购买”引发的连锁恶果，展现“个体精明导致集体受损”的合成谬误。"
+        }
+      ]
+    },
+    "p5s4": {
+      "translation": "与此同时，通缩还会悄悄放大固定债务的实际分量：即便收入缩水了，借款人欠下的名义金额却一分没少，把原本还算稳妥的贷款逼成违约。",
+      "plainExplain": "说白了，这是通缩更致命的第二记重拳——你欠银行一百万，经济通缩后你的工资和房价全跌了，可银行账本上那一百万一个零都不会少，还债压力越来越大，最后大批家庭和企业只能断供爆雷。这句用债务机制彻底坐实通缩之危。",
+      "readingSteps": [
+        {
+          "role": "过渡副词 + 主句主干",
+          "en": "Meanwhile, deflation inflates the real weight of fixed debts:",
+          "zh": "与此同时，通缩反而膨胀了固定债务的实际重量："
+        },
+        {
+          "role": "冒号后解释主干",
+          "en": "borrowers owe the same nominal sum",
+          "zh": "借款人依旧欠着同样的名义总额"
+        },
+        {
+          "role": "even as 伴随对比从句",
+          "en": "even as incomes shrink,",
+          "zh": "即便收入在缩水，"
+        },
+        {
+          "role": "现在分词结果状语",
+          "en": "turning routine loans into defaults.",
+          "zh": "从而把原本正常的贷款变成违约。"
+        }
+      ],
+      "vocab": [
+        {
+          "word": "inflate",
+          "pos": "v.",
+          "zh": "使膨胀；放大",
+          "note": "作者刻意玩了巧妙对比：deflation（通缩）反而 inflates（吹大）了真实债负！"
+        },
+        {
+          "word": "sum",
+          "pos": "n.",
+          "zh": "金额；总数",
+          "note": "nominal sum 指合同上写死的账面本金总额"
+        },
+        {
+          "word": "default",
+          "pos": "n.",
+          "zh": "违约；断供",
+          "note": "金融必会词，区别于电脑里的“默认设置”，在借贷语境中指还不上债"
+        }
+      ],
+      "phrases": [
+        {
+          "en": "even as",
+          "zh": "即便正当……之时",
+          "note": "强调两个反方向变化同时发生：账单纹丝不动，收入却在往下掉"
+        },
+        {
+          "en": "turn A into B",
+          "zh": "把 A 变成 B",
+          "note": "现在分词 turning 承接前句，点出“正常贷款→违约崩盘”的质变"
+        }
+      ],
+      "grammar": [
+        {
+          "label": "冒号拆解机制 + even as 同时对比从句",
+          "tag": "结构拆解",
+          "focus": "borrowers owe the same nominal sum even as incomes shrink, turning routine loans into defaults",
+          "body": "前半句用 deflation inflates 的反讽修辞吸引注意，冒号后立即展开因果：even as 强调“债务不变”与“收入下滑”同步挤压，末尾现在分词短语 turning... into... 总结出违约潮的最终结果。"
+        }
+      ]
+    },
+    "p6s1": {
+      "translation": "因此，经济学家将稳定的 2% 通胀视为商业运转的轻量润滑剂——高到足以挡住通缩，又温和到足以让各类契约保持可预期。",
+      "plainExplain": "说白了，2% 不是因为经济学家喜欢涨价，而是两害相权取其轻：既给经济留出一层远离通缩的缓冲垫，又不至于让大家慌神失控。这句作为收尾段首句，把前五段一正一反的推理汇总成现代央行的通行共识。",
+      "readingSteps": [
+        {
+          "role": "因果主句主干",
+          "en": "Economists therefore treat steady 2 percent inflation as light grease for commerce",
+          "zh": "经济学家因此把稳定的 2% 通胀视为商业的轻度润滑剂"
+        },
+        {
+          "role": "破折号后并列形容词补语 1",
+          "en": "—high enough to ward off deflation,",
+          "zh": "——高到足以挡开通缩，"
+        },
+        {
+          "role": "并列形容词补语 2",
+          "en": "yet gentle enough to keep contracts predictable.",
+          "zh": "又温和到足以让契约保持可预期。"
+        }
+      ],
+      "vocab": [
+        {
+          "word": "grease",
+          "pos": "n.",
+          "zh": "润滑油；润滑剂",
+          "note": "经济学著名比喻（grease the wheels），指小幅通胀能减轻价格和工资调整的僵硬阻力"
+        },
+        {
+          "word": "predictable",
+          "pos": "adj.",
+          "zh": "可预期的；有谱的",
+          "note": "作 keep contracts 的宾语补足语，指企业与家庭能放心签长期合同"
+        }
+      ],
+      "phrases": [
+        {
+          "en": "treat A as B",
+          "zh": "把 A 视作 B",
+          "note": "高频观点表达结构，清晰交代学界的定位"
+        },
+        {
+          "en": "ward off",
+          "zh": "抵挡；避开（危险或威胁）",
+          "note": "动词短语，常接危险、疾病或经济危机，比 avoid 更有“主动筑堤防御”的意味"
+        },
+        {
+          "en": "adj. + enough to do",
+          "zh": "足够……以至于能够做……",
+          "note": "本句连续使用两次形成平衡对仗：既够高又够温和"
+        }
+      ],
+      "grammar": [
+        {
+          "label": "破折号后置并列形容词短语（双向边界限定）",
+          "tag": "重点复现",
+          "focus": "high enough to ward off deflation, yet gentle enough to keep contracts predictable",
+          "body": "破折号后省略了 which is，直接用两个对称的“形容词 + enough to do”短语补充说明 2 percent inflation 的黄金区间；yet 连接上下限之间的张力，精准概括宏观调控“走钢丝”的平衡艺术。"
+        }
+      ]
+    },
+    "p6s2": {
+      "translation": "即便如此，干净准确地衡量通胀依然很棘手，因为官方统计篮子很难捕捉到智能手机越来越快的性能升级，或是零食袋里悄悄减量的“缩水式通胀”。",
+      "plainExplain": "说白了，新闻里报的 CPI 通胀率也不是完美标尺：同一价格的手机比五年前强太多，算贵了其实不公平；反过来，薯片没涨价却少装了 20 克，官方篮子又容易漏算。这句诚实点出通胀测量的第一大现实边界。",
+      "readingSteps": [
+        {
+          "role": "转折主句主干",
+          "en": "Still, measuring inflation cleanly stays hard,",
+          "zh": "即便如此，干净准确地衡量通胀依然很难，"
+        },
+        {
+          "role": "because 原因从句主干",
+          "en": "because official baskets struggle to capture",
+          "zh": "因为官方统计篮子很难捕捉到"
+        },
+        {
+          "role": "并列宾语（双向偏差）",
+          "en": "faster smartphones or shrinkflation inside smaller snack bags.",
+          "zh": "更快的智能手机，或藏在变小零食袋里的缩水式通胀。"
+        }
+      ],
+      "vocab": [
+        {
+          "word": "basket",
+          "pos": "n.",
+          "zh": "（消费品）一篮子统计清单",
+          "note": "CPI 统计核心术语，指统计局用来追踪物价的一组代表性日常商品"
+        },
+        {
+          "word": "shrinkflation",
+          "pos": "n.",
+          "zh": "缩水式通胀（加量不加价的反面：不涨价但减分量）",
+          "note": "shrink（缩水）+ inflation（通胀）拼合的新词，超市包装悄悄变小就是典型例子"
+        }
+      ],
+      "phrases": [
+        {
+          "en": "struggle to do",
+          "zh": "费力地做；很难做到",
+          "note": "在客观学术表达中用来替代“完全做不到”，准确传达技术局限"
+        },
+        {
+          "en": "measure ... cleanly",
+          "zh": "精准无杂质地衡量",
+          "note": "cleanly 在这里指剔除干扰项、做到统计口径干净纯粹"
+        }
+      ],
+      "grammar": [
+        {
+          "label": "动名词作主语 + 系动词 stay",
+          "tag": "结构拆解",
+          "focus": "measuring inflation cleanly stays hard",
+          "body": "动名词短语 measuring inflation cleanly 整体作主语，视为单数概念，因此系动词用第三人称单数 stays（相当于 remains）；后面用 faster smartphones（高估通胀方向）与 shrinkflation（低估通胀方向）构成双向误差对照。"
+        }
+      ]
+    },
+    "p6s3": {
+      "translation": "单一的全国物价指数也不可能套用到每个家庭身上，因为租房族、通勤上班族和退休老人购买的商品组合截然不同。",
+      "plainExplain": "说白了，全国 CPI 就像全班平均身高——要是今年房租和药费大涨、机票和电视大跌，那么全国数字看着挺平稳，可租房的人和看病的老人压力却大得多。这句补充第二条统计边界：宏观均值掩盖个体消费结构差异。",
+      "readingSteps": [
+        {
+          "role": "Nor 倒装主句",
+          "en": "Nor can one national index fit every household,",
+          "zh": "单一的全国指数也不可能适配每一个家庭，"
+        },
+        {
+          "role": "since 原因从句",
+          "en": "since renters, commuters, and retirees buy vastly different bundles of goods.",
+          "zh": "因为租客、通勤者和退休老人购买的商品组合大相径庭。"
+        }
+      ],
+      "vocab": [
+        {
+          "word": "commuter",
+          "pos": "n.",
+          "zh": "日常通勤者",
+          "note": "对油价、车票价格波动最敏感的人群"
+        },
+        {
+          "word": "bundle",
+          "pos": "n.",
+          "zh": "商品组合；一揽子消费品",
+          "note": "经济学高频词，与前句 basket 近义，指每个家庭实际采购的不同货品搭配"
+        }
+      ],
+      "phrases": [
+        {
+          "en": "bundles of goods",
+          "zh": "一揽子商品组合",
+          "note": "消费者选择理论与物价统计中的常见短语"
+        },
+        {
+          "en": "vastly different",
+          "zh": "截然不同的；相差悬殊的",
+          "note": "副词 vastly 加强程度，凸显不同群体的“个人通胀率”差距极大"
+        }
+      ],
+      "grammar": [
+        {
+          "label": "否定词 Nor 置句首引发部分倒装",
+          "tag": "重点复现",
+          "focus": "Nor can one national index fit every household",
+          "body": "承接上一句的困难/局限，否定连词 Nor 放在句首时必须触发部分倒装，把情态动词 can 提前到主语 one national index 之前，正常语序为 one national index cannot fit every household either。"
+        }
+      ]
+    },
+    "p6s4": {
+      "translation": "理智看待通胀，意味着要越过眼前标价牌的震动，去追问两个更尖锐的问题：谁手里握着固定债权，以及人们明天是否还相信手中的货币能保值。",
+      "plainExplain": "说白了，下次再看到“鸡蛋又涨价”的新闻，别光盯着价签发愁，先问两句硬问题：这轮涨价正在把谁的钱转移给谁？大家对货币的长期信心有没有动摇？这句收束全文，把知识变成可带走的日常判断清单。",
+      "readingSteps": [
+        {
+          "role": "动名词主语 + 谓语",
+          "en": "Reading inflation wisely means looking past sticker shock",
+          "zh": "明智地读懂通胀，意味着要看穿标价牌冲击的表象"
+        },
+        {
+          "role": "目的不定式",
+          "en": "to ask two sharper questions:",
+          "zh": "去追问两个更尖锐的问题："
+        },
+        {
+          "role": "并列同位语问句 1",
+          "en": "who holds fixed claims,",
+          "zh": "谁持有固定名义债权，"
+        },
+        {
+          "role": "并列同位语问句 2",
+          "en": "and whether people still trust money tomorrow.",
+          "zh": "以及人们明天是否依然信任货币。"
+        }
+      ],
+      "vocab": [
+        {
+          "word": "claim",
+          "pos": "n.",
+          "zh": "债权；求偿权（对固定金额的权利）",
+          "note": "金融熟词僻义！这里不是“宣称”，fixed claims 指存款、债券、固定养老金等按固定名义金额兑付的权益"
+        }
+      ],
+      "phrases": [
+        {
+          "en": "look past",
+          "zh": "越过表象看本质；不被……遮住视线",
+          "note": "介词短语动词，引导读者从情绪化涨价吐槽转向深层结构分析"
+        },
+        {
+          "en": "sticker shock",
+          "zh": "标价牌震动（看到涨价标牌时的惊讶肉疼）",
+          "note": "非常地道的英文消费习语，指逛超市或买车看到标价大吃一惊的瞬间"
+        },
+        {
+          "en": "mean doing sth.",
+          "zh": "意味着做某事",
+          "note": "区别于 mean to do（打算做某事），此处接动名词 looking"
+        }
+      ],
+      "grammar": [
+        {
+          "label": "动名词作主语与宾语 + 冒号并列名词性问句",
+          "tag": "结构拆解",
+          "focus": "who holds fixed claims, and whether people still trust money tomorrow",
+          "body": "句首 Reading inflation wisely 作单数主语，means 后接动名词 looking 表示“意味着”；冒号后由 and 连接 who 引导的特殊疑问从句和 whether 引导的一般疑问从句，作 two sharper questions 的同位语，精准回扣全文“财富再分配”与“预期信任”两大主线。"
+        }
+      ]
+    }
+  },
+  "visuals": [
+    {
+      "id": "inflation-erosion-sim",
+      "title": "购买力复利侵蚀与“名义 vs 实际”计算器",
+      "kind": "interactive",
+      "badge": "复利与再分配模拟",
+      "anchorPara": "P2",
+      "summary": "拖动年通胀率（含负值通缩）与持续年限，切换名义工资涨幅，直观对比闲置现金购买力缩水、固定房贷真实债负变化与不同人群的体感差异。",
+      "height": 430,
+      "css": "\n.inf-sim{display:flex;flex-direction:column;gap:10px;padding:10px;color:var(--foreground);font-family:-apple-system,BlinkMacSystemFont,'PingFang SC',sans-serif;}\n.presets{display:flex;flex-wrap:wrap;gap:6px;}\n.presets button{padding:6px 10px;border-radius:8px;border:1px solid var(--border);background:var(--card);color:var(--muted-foreground);font-size:11.5px;font-weight:600;cursor:pointer;min-height:34px;transition:all .15s;}\n.presets button.on{background:var(--primary);border-color:var(--primary);color:var(--primary-foreground);}\n.controls{display:grid;grid-template-columns:1fr 1fr;gap:8px;padding:10px;border-radius:10px;background:var(--card);border:1px solid var(--border);}\n@media (max-width:440px){.controls{grid-template-columns:1fr;}}\n.ctrl{display:flex;flex-direction:column;gap:4px;}\n.ctrl-head{display:flex;justify-content:space-between;align-items:center;font-size:11.5px;color:var(--muted-foreground);}\n.ctrl-head strong{font-size:12.5px;color:var(--foreground);font-variant-numeric:tabular-nums;}\n.ctrl input[type=\"range\"]{width:100%;accent-color:var(--primary);cursor:pointer;min-height:26px;}\n.wage-row{grid-column:1 / -1;display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:6px;padding-top:6px;border-top:1px dashed var(--border);}\n.wage-row span{font-size:11.5px;color:var(--muted-foreground);}\n.wage-btns{display:flex;flex-wrap:wrap;gap:5px;}\n.wage-btns button{padding:4px 9px;border-radius:999px;border:1px solid var(--border);background:var(--secondary);color:var(--foreground);font-size:11px;font-weight:600;cursor:pointer;min-height:32px;}\n.wage-btns button.on{background:color-mix(in srgb,var(--primary) 16%,var(--card));border-color:var(--primary);color:var(--primary);}\n.cards{display:grid;grid-template-columns:repeat(3,1fr);gap:6px;}\n.metric{padding:8px 6px;border-radius:9px;background:var(--card);border:1px solid var(--border);text-align:center;}\n.metric small{display:block;font-size:10.5px;color:var(--muted-foreground);margin-bottom:3px;}\n.metric strong{font-size:14.5px;font-variant-numeric:tabular-nums;color:var(--foreground);}\n.metric em{display:block;font-style:normal;font-size:10px;margin-top:2px;color:var(--muted-foreground);}\n.bar-box{padding:10px;border-radius:10px;background:var(--card);border:1px solid var(--border);display:flex;flex-direction:column;gap:7px;}\n.bar-row{display:flex;flex-direction:column;gap:3px;}\n.bar-meta{display:flex;justify-content:space-between;font-size:11px;color:var(--muted-foreground);}\n.bar-meta b{color:var(--foreground);font-variant-numeric:tabular-nums;}\n.track{height:12px;border-radius:999px;background:var(--secondary);overflow:hidden;border:1px solid var(--border);}\n.fill{height:100%;border-radius:999px;transition:width .2s ease;}\n.fill.cash{background:var(--warning);}\n.fill.cash.bad{background:var(--error);}\n.fill.cash.good{background:var(--success);}\n.fill.wage{background:var(--primary);}\n.fill.debt{background:var(--error);}\n.fill.debt.ok{background:var(--success);}\n.insight{padding:9px 11px;border-radius:9px;border-left:3px solid var(--primary);background:color-mix(in srgb,var(--primary) 9%,transparent);font-size:12px;line-height:1.58;}\n.insight.warn{border-left-color:var(--warning);background:color-mix(in srgb,var(--warning) 10%,transparent);}\n.insight.err{border-left-color:var(--error);background:color-mix(in srgb,var(--error) 10%,transparent);}\n.insight.ok{border-left-color:var(--success);background:color-mix(in srgb,var(--success) 10%,transparent);}\n.footnote{margin:0;font-size:10.5px;color:var(--muted-foreground);line-height:1.5;}\n",
+      "html": "\n<div class=\"inf-sim\">\n  <div class=\"presets\" id=\"presetBtns\" role=\"group\" aria-label=\"选择通胀情景\">\n    <button type=\"button\" data-rate=\"-1\" data-years=\"15\">日本式通缩 -1%</button>\n    <button type=\"button\" data-rate=\"2\" data-years=\"18\">央行目标 2%</button>\n    <button type=\"button\" data-rate=\"4\" data-years=\"18\" class=\"on\">温水煮青蛙 4%</button>\n    <button type=\"button\" data-rate=\"14\" data-years=\"10\">1980 美国高通胀 14%</button>\n  </div>\n\n  <div class=\"controls\">\n    <div class=\"ctrl\">\n      <div class=\"ctrl-head\"><span>年通胀率（负值为通缩）</span><strong id=\"rateVal\">+4.0%</strong></div>\n      <input id=\"rateSlider\" type=\"range\" min=\"-2\" max=\"15\" step=\"0.5\" value=\"4\" />\n    </div>\n    <div class=\"ctrl\">\n      <div class=\"ctrl-head\"><span>复利持续年限</span><strong id=\"yearVal\">18 年</strong></div>\n      <input id=\"yearSlider\" type=\"range\" min=\"1\" max=\"30\" step=\"1\" value=\"18\" />\n    </div>\n    <div class=\"wage-row\">\n      <span>名义工资年涨幅假设：</span>\n      <div class=\"wage-btns\" id=\"wageBtns\">\n        <button type=\"button\" data-mode=\"0\" class=\"on\">固定不动（现金/定额养老金）</button>\n        <button type=\"button\" data-mode=\"0.5\">滞后通胀一半</button>\n        <button type=\"button\" data-mode=\"1\">完全同步通胀</button>\n      </div>\n    </div>\n  </div>\n\n  <div class=\"cards\">\n    <div class=\"metric\">\n      <small>$1,000 现金实际购买力</small>\n      <strong id=\"cashPower\">$494</strong>\n      <em id=\"cashDelta\">缩水 50.6%</em>\n    </div>\n    <div class=\"metric\">\n      <small>固定利率房贷真实负担</small>\n      <strong id=\"debtBurden\">49.4%</strong>\n      <em id=\"debtTag\">借款人变轻松</em>\n    </div>\n    <div class=\"metric\">\n      <small>实际工资购买力变化</small>\n      <strong id=\"realWage\">49.4%</strong>\n      <em id=\"wageTag\">固定收入受损</em>\n    </div>\n  </div>\n\n  <div class=\"bar-box\">\n    <div class=\"bar-row\">\n      <div class=\"bar-meta\"><span>闲置现金的真实购买力（初始 = 100%）</span><b id=\"barCashTxt\">49%</b></div>\n      <div class=\"track\"><div id=\"barCash\" class=\"fill cash\" style=\"width:49%\"></div></div>\n    </div>\n    <div class=\"bar-row\">\n      <div class=\"bar-meta\"><span>固定名义债务的真实压力（初始 = 100%）</span><b id=\"barDebtTxt\">49%</b></div>\n      <div class=\"track\"><div id=\"barDebt\" class=\"fill debt ok\" style=\"width:49%\"></div></div>\n    </div>\n    <div class=\"bar-row\">\n      <div class=\"bar-meta\"><span>你的工资真实购买力（初始 = 100%）</span><b id=\"barWageTxt\">49%</b></div>\n      <div class=\"track\"><div id=\"barWage\" class=\"fill wage\" style=\"width:49%\"></div></div>\n    </div>\n  </div>\n\n  <div class=\"insight warn\" id=\"insightBox\"></div>\n  <p class=\"footnote\">说明：上方滑块为复利教学计算模型（购买力 = 1 / (1 + r)^t），帮助你直观感受“名义契约 vs 真实价值”；历史参考：美国 1980 年通胀曾超 14%，津巴布韦 2008 年 11 月达月度 796 亿%（Hanke &amp; Kwok 2009）。</p>\n</div>\n",
+      "js": "\nconst rateSlider = document.getElementById('rateSlider');\nconst yearSlider = document.getElementById('yearSlider');\nconst rateVal = document.getElementById('rateVal');\nconst yearVal = document.getElementById('yearVal');\nconst presetBtns = document.querySelectorAll('#presetBtns button');\nconst wageBtns = document.querySelectorAll('#wageBtns button');\nconst cashPower = document.getElementById('cashPower');\nconst cashDelta = document.getElementById('cashDelta');\nconst debtBurden = document.getElementById('debtBurden');\nconst debtTag = document.getElementById('debtTag');\nconst realWage = document.getElementById('realWage');\nconst wageTag = document.getElementById('wageTag');\nconst barCash = document.getElementById('barCash');\nconst barCashTxt = document.getElementById('barCashTxt');\nconst barDebt = document.getElementById('barDebt');\nconst barDebtTxt = document.getElementById('barDebtTxt');\nconst barWage = document.getElementById('barWage');\nconst barWageTxt = document.getElementById('barWageTxt');\nconst insightBox = document.getElementById('insightBox');\n\nlet wageMode = 0;\n\nfunction clampPct(v) {\n  return Math.max(4, Math.min(100, v));\n}\n\nfunction update() {\n  const r = parseFloat(rateSlider.value) / 100;\n  const t = parseInt(yearSlider.value, 10);\n  const ratePct = parseFloat(rateSlider.value);\n\n  rateVal.textContent = (ratePct > 0 ? '+' : '') + ratePct.toFixed(1) + '%';\n  yearVal.textContent = t + ' 年';\n\n  const priceFactor = Math.pow(1 + r, t);\n  const realFactor = 1 / priceFactor;\n  const cashDollars = 1000 * realFactor;\n  const cashPct = realFactor * 100;\n\n  const nominalWageFactor = r >= 0 ? Math.pow(1 + r * wageMode, t) : Math.pow(1 + r * (wageMode === 0 ? 0 : 0.8), t);\n  const realWagePct = (nominalWageFactor / priceFactor) * 100;\n\n  cashPower.textContent = '$' + Math.round(cashDollars).toLocaleString();\n  if (cashPct < 99.5) {\n    cashDelta.textContent = '购买力缩水 ' + (100 - cashPct).toFixed(1) + '%';\n  } else if (cashPct > 100.5) {\n    cashDelta.textContent = '现金变值钱 +' + (cashPct - 100).toFixed(1) + '%';\n  } else {\n    cashDelta.textContent = '购买力基本持平';\n  }\n\n  debtBurden.textContent = cashPct.toFixed(1) + '%';\n  if (ratePct < 0) {\n    debtTag.textContent = '真实债负膨胀！';\n    debtBurden.style.color = 'var(--error)';\n  } else if (ratePct > 0) {\n    debtTag.textContent = '固定债务被稀释';\n    debtBurden.style.color = 'var(--success)';\n  } else {\n    debtTag.textContent = '债负保持不变';\n    debtBurden.style.color = 'var(--foreground)';\n  }\n\n  realWage.textContent = realWagePct.toFixed(1) + '%';\n  if (wageMode === 1 && ratePct >= 0) {\n    wageTag.textContent = '名义与通胀同步';\n  } else if (wageMode === 0.5 && ratePct > 0) {\n    wageTag.textContent = '涨幅跑输物价';\n  } else if (ratePct < 0) {\n    wageTag.textContent = '注意：通缩常伴裁员降薪';\n  } else {\n    wageTag.textContent = '固定名义收入受损';\n  }\n\n  barCash.style.width = clampPct(cashPct / (cashPct > 100 ? 1.5 : 1)) + '%';\n  barCash.className = 'fill cash ' + (cashPct < 60 ? 'bad' : cashPct >= 95 ? 'good' : '');\n  barCashTxt.textContent = cashPct.toFixed(0) + '%';\n\n  barDebt.style.width = clampPct(cashPct / (cashPct > 100 ? 1.5 : 1)) + '%';\n  barDebt.className = 'fill debt ' + (ratePct > 0 ? 'ok' : '');\n  barDebtTxt.textContent = cashPct.toFixed(0) + '%';\n\n  barWage.style.width = clampPct(realWagePct / (realWagePct > 100 ? 1.5 : 1)) + '%';\n  barWageTxt.textContent = realWagePct.toFixed(0) + '%';\n\n  if (ratePct < 0) {\n    insightBox.className = 'insight err';\n    insightBox.innerHTML = '<strong>通缩陷阱警示：</strong>表面看现金购买力升至 <strong>' + cashPct.toFixed(0) + '%</strong>，但固定房贷与企业债的真实负担也膨胀到 <strong>' + cashPct.toFixed(0) + '%</strong>！一旦家庭因等降价而推迟买房买车，企业营收下滑并裁员，就会陷入日本 1990 年代后的停滞风险。';\n  } else if (ratePct <= 2.5) {\n    insightBox.className = 'insight ok';\n    insightBox.innerHTML = '<strong>温和通胀舒适区（~2%）：</strong>' + t + ' 年后闲置现金缩水至 <strong>$' + Math.round(cashDollars) + '</strong>，但每年波动极小，契约可预期，同时给经济留出缓冲垫，避免滑向通缩深渊。';\n  } else if (ratePct <= 6) {\n    insightBox.className = 'insight warn';\n    insightBox.innerHTML = '<strong>温水煮青蛙效应：</strong>每年 ' + ratePct.toFixed(1) + '% 看似温和，复利 <strong>' + t + ' 年</strong> 后却把 $1,000 现金啃到只剩 <strong>$' + Math.round(cashDollars) + '</strong>！' + (wageMode === 1 ? '即便你的名义工资完全跑平物价，Stantcheva (2024) 调研也发现：人们会把涨薪归功于自己努力，却把涨价视作外部掠夺。' : '谁拿着固定储蓄或涨得慢的工资，谁就在悄悄替固定利率借款人买单。');\n  } else {\n    insightBox.className = 'insight err';\n    insightBox.innerHTML = '<strong>高通胀与预期脱锚风险：</strong>' + ratePct.toFixed(1) + '% 的年通胀在 <strong>' + t + ' 年</strong> 内会把现金购买力打残至 <strong>$' + Math.round(cashDollars) + '</strong>。一旦工人和企业都默认明年还会大涨，工资—价格螺旋就会锁死——1981 年 Volcker 被迫把利率拉到近 20% 才硬生生刹住车。';\n  }\n\n  presetBtns.forEach(b => {\n    const match = parseFloat(b.dataset.rate) === ratePct && parseInt(b.dataset.years, 10) === t;\n    b.classList.toggle('on', match);\n  });\n}\n\npresetBtns.forEach(btn => {\n  btn.addEventListener('click', () => {\n    rateSlider.value = btn.dataset.rate;\n    yearSlider.value = btn.dataset.years;\n    update();\n  });\n});\n\nwageBtns.forEach(btn => {\n  btn.addEventListener('click', () => {\n    wageMode = parseFloat(btn.dataset.mode);\n    wageBtns.forEach(b => b.classList.toggle('on', b === btn));\n    update();\n  });\n});\n\nrateSlider.addEventListener('input', update);\nyearSlider.addEventListener('input', update);\nupdate();\n"
+    },
+    {
+      "id": "inflation-spectrum-svg",
+      "title": "通胀光谱与工资—价格预期螺旋",
+      "kind": "svg",
+      "badge": "宏观机制图谱",
+      "anchorPara": "P5",
+      "summary": "横向对照通缩陷阱、2% 央行目标、高通胀预期脱锚与津巴布韦恶性通胀四个区间，并在底部拆解央行最忌惮的自我实现螺旋。",
+      "svg": "<svg viewBox=\"0 0 560 340\" xmlns=\"http://www.w3.org/2000/svg\" font-family=\"-apple-system,BlinkMacSystemFont,'PingFang SC',sans-serif\">\n  <defs>\n    <marker id=\"arr-m\" viewBox=\"0 0 10 10\" refX=\"8\" refY=\"5\" markerWidth=\"6\" markerHeight=\"6\" orient=\"auto-start-reverse\">\n      <path d=\"M 0 1 L 10 5 L 0 9 z\" fill=\"var(--muted-foreground)\"/>\n    </marker>\n    <marker id=\"arr-e\" viewBox=\"0 0 10 10\" refX=\"8\" refY=\"5\" markerWidth=\"6\" markerHeight=\"6\" orient=\"auto-start-reverse\">\n      <path d=\"M 0 1 L 10 5 L 0 9 z\" fill=\"var(--error)\"/>\n    </marker>\n  </defs>\n\n  <text x=\"280\" y=\"22\" text-anchor=\"middle\" font-size=\"14\" font-weight=\"700\" fill=\"var(--foreground)\">通胀光谱：为什么央行偏爱约 2%，既怕 0% 以下，也怕预期失控？</text>\n\n  <!-- Four spectrum cards -->\n  <!-- Zone 1: Deflation -->\n  <rect x=\"14\" y=\"38\" width=\"124\" height=\"162\" rx=\"10\" fill=\"var(--primary)\" fill-opacity=\"0.09\" stroke=\"var(--primary)\" stroke-opacity=\"0.48\"/>\n  <rect x=\"24\" y=\"48\" width=\"104\" height=\"22\" rx=\"6\" fill=\"var(--primary)\" fill-opacity=\"0.18\"/>\n  <text x=\"76\" y=\"63\" text-anchor=\"middle\" font-size=\"11.5\" font-weight=\"700\" fill=\"var(--primary)\">通缩 (&lt; 0%)</text>\n  <text x=\"76\" y=\"86\" text-anchor=\"middle\" font-size=\"11\" font-weight=\"700\" fill=\"var(--foreground)\">冻结陷阱</text>\n  <text x=\"24\" y=\"106\" font-size=\"9.6\" fill=\"var(--muted-foreground)\">• 盼更便宜→推迟消费</text>\n  <text x=\"24\" y=\"123\" font-size=\"9.6\" fill=\"var(--muted-foreground)\">• 营收下滑→裁员降薪</text>\n  <text x=\"24\" y=\"140\" font-size=\"9.6\" fill=\"var(--muted-foreground)\">• 固定债负真实膨胀</text>\n  <line x1=\"24\" y1=\"154\" x2=\"128\" y2=\"154\" stroke=\"var(--border)\" stroke-dasharray=\"2 2\"/>\n  <text x=\"76\" y=\"170\" text-anchor=\"middle\" font-size=\"10\" font-weight=\"600\" fill=\"var(--primary)\">案例：日本 1990s 后</text>\n  <text x=\"76\" y=\"185\" text-anchor=\"middle\" font-size=\"10\" fill=\"var(--muted-foreground)\">资产泡沫破裂与长期停滞</text>\n\n  <!-- Zone 2: Target ~2% -->\n  <rect x=\"148\" y=\"38\" width=\"126\" height=\"162\" rx=\"10\" fill=\"var(--success)\" fill-opacity=\"0.11\" stroke=\"var(--success)\" stroke-opacity=\"0.55\" stroke-width=\"1.6\"/>\n  <rect x=\"158\" y=\"48\" width=\"106\" height=\"22\" rx=\"6\" fill=\"var(--success)\" fill-opacity=\"0.2\"/>\n  <text x=\"211\" y=\"63\" text-anchor=\"middle\" font-size=\"11.5\" font-weight=\"700\" fill=\"var(--success)\">温和通胀 (~2%)</text>\n  <text x=\"211\" y=\"86\" text-anchor=\"middle\" font-size=\"11\" font-weight=\"700\" fill=\"var(--foreground)\">央行目标锚点</text>\n  <text x=\"158\" y=\"106\" font-size=\"9.6\" fill=\"var(--muted-foreground)\">• 留安全垫，远离通缩</text>\n  <text x=\"158\" y=\"123\" font-size=\"9.6\" fill=\"var(--muted-foreground)\">• 契约定价仍可预期</text>\n  <text x=\"158\" y=\"140\" font-size=\"9.6\" fill=\"var(--muted-foreground)\">• 润滑名义工资调整</text>\n  <line x1=\"158\" y1=\"154\" x2=\"264\" y2=\"154\" stroke=\"var(--border)\" stroke-dasharray=\"2 2\"/>\n  <text x=\"211\" y=\"170\" text-anchor=\"middle\" font-size=\"10\" font-weight=\"600\" fill=\"var(--success)\">心理悖论（2024）</text>\n  <text x=\"211\" y=\"185\" text-anchor=\"middle\" font-size=\"10\" fill=\"var(--muted-foreground)\">Stantcheva：温和涨价仍招恨</text>\n\n  <!-- Zone 3: High Inflation & Spiral -->\n  <rect x=\"284\" y=\"38\" width=\"128\" height=\"162\" rx=\"10\" fill=\"var(--warning)\" fill-opacity=\"0.12\" stroke=\"var(--warning)\" stroke-opacity=\"0.55\"/>\n  <rect x=\"294\" y=\"48\" width=\"108\" height=\"22\" rx=\"6\" fill=\"var(--warning)\" fill-opacity=\"0.22\"/>\n  <text x=\"348\" y=\"63\" text-anchor=\"middle\" font-size=\"11.5\" font-weight=\"700\" fill=\"var(--warning)\">高通胀 (&gt;10%)</text>\n  <text x=\"348\" y=\"86\" text-anchor=\"middle\" font-size=\"11\" font-weight=\"700\" fill=\"var(--foreground)\">预期脱锚螺旋</text>\n  <text x=\"294\" y=\"106\" font-size=\"9.6\" fill=\"var(--muted-foreground)\">• 工人怕贵→要求大涨薪</text>\n  <text x=\"294\" y=\"123\" font-size=\"9.6\" fill=\"var(--muted-foreground)\">• 企业保利→提前提价</text>\n  <text x=\"294\" y=\"140\" font-size=\"9.6\" fill=\"var(--muted-foreground)\">• 储户吃亏，借款人占利</text>\n  <line x1=\"294\" y1=\"154\" x2=\"402\" y2=\"154\" stroke=\"var(--border)\" stroke-dasharray=\"2 2\"/>\n  <text x=\"348\" y=\"170\" text-anchor=\"middle\" font-size=\"10\" font-weight=\"600\" fill=\"var(--warning)\">案例：1980 美国 &gt;14%</text>\n  <text x=\"348\" y=\"185\" text-anchor=\"middle\" font-size=\"10\" fill=\"var(--muted-foreground)\">Volcker 加息近 20% 才刹停</text>\n\n  <!-- Zone 4: Hyperinflation -->\n  <rect x=\"422\" y=\"38\" width=\"124\" height=\"162\" rx=\"10\" fill=\"var(--error)\" fill-opacity=\"0.11\" stroke=\"var(--error)\" stroke-opacity=\"0.55\"/>\n  <rect x=\"432\" y=\"48\" width=\"104\" height=\"22\" rx=\"6\" fill=\"var(--error)\" fill-opacity=\"0.2\"/>\n  <text x=\"484\" y=\"63\" text-anchor=\"middle\" font-size=\"11.5\" font-weight=\"700\" fill=\"var(--error)\">恶性通胀</text>\n  <text x=\"484\" y=\"86\" text-anchor=\"middle\" font-size=\"11\" font-weight=\"700\" fill=\"var(--foreground)\">货币信用崩盘</text>\n  <text x=\"432\" y=\"106\" font-size=\"9.6\" fill=\"var(--muted-foreground)\">• 印钱填财政赤字黑洞</text>\n  <text x=\"432\" y=\"123\" font-size=\"9.6\" fill=\"var(--muted-foreground)\">• 拿到纸币立刻换实物</text>\n  <text x=\"432\" y=\"140\" font-size=\"9.6\" fill=\"var(--muted-foreground)\">• 本币储蓄与计价瘫痪</text>\n  <line x1=\"432\" y1=\"154\" x2=\"536\" y2=\"154\" stroke=\"var(--border)\" stroke-dasharray=\"2 2\"/>\n  <text x=\"484\" y=\"170\" text-anchor=\"middle\" font-size=\"10\" font-weight=\"600\" fill=\"var(--error)\">津巴布韦 2008.11</text>\n  <text x=\"484\" y=\"185\" text-anchor=\"middle\" font-size=\"10\" fill=\"var(--muted-foreground)\">月 796 亿%｜24.7h 翻倍</text>\n\n  <!-- Bottom Mechanism Strip: Self-fulfilling Expectations Loop -->\n  <rect x=\"14\" y=\"216\" width=\"532\" height=\"110\" rx=\"10\" fill=\"var(--card)\" stroke=\"var(--border)\"/>\n  <text x=\"280\" y=\"236\" text-anchor=\"middle\" font-size=\"12\" font-weight=\"700\" fill=\"var(--foreground)\">央行最忌惮的引爆器：工资—价格预期螺旋（Unanchored Expectations）</text>\n\n  <rect x=\"28\" y=\"248\" width=\"144\" height=\"36\" rx=\"8\" fill=\"var(--secondary)\" stroke=\"var(--border)\"/>\n  <text x=\"100\" y=\"264\" text-anchor=\"middle\" font-size=\"11\" font-weight=\"700\" fill=\"var(--foreground)\">1. 民众相信明年大涨</text>\n  <text x=\"100\" y=\"278\" text-anchor=\"middle\" font-size=\"9.8\" fill=\"var(--muted-foreground)\">不再信任物价会回落</text>\n\n  <line x1=\"172\" y1=\"266\" x2=\"202\" y2=\"266\" stroke=\"var(--error)\" stroke-width=\"1.6\" marker-end=\"url(#arr-e)\"/>\n\n  <rect x=\"206\" y=\"248\" width=\"148\" height=\"36\" rx=\"8\" fill=\"var(--warning)\" fill-opacity=\"0.14\" stroke=\"var(--warning)\" stroke-opacity=\"0.5\"/>\n  <text x=\"280\" y=\"264\" text-anchor=\"middle\" font-size=\"11\" font-weight=\"700\" fill=\"var(--foreground)\">2. 工人提前要求涨薪</text>\n  <text x=\"280\" y=\"278\" text-anchor=\"middle\" font-size=\"9.8\" fill=\"var(--muted-foreground)\">用更大涨幅对冲预期缩水</text>\n\n  <line x1=\"354\" y1=\"266\" x2=\"384\" y2=\"266\" stroke=\"var(--error)\" stroke-width=\"1.6\" marker-end=\"url(#arr-e)\"/>\n\n  <rect x=\"388\" y=\"248\" width=\"144\" height=\"36\" rx=\"8\" fill=\"var(--error)\" fill-opacity=\"0.14\" stroke=\"var(--error)\" stroke-opacity=\"0.5\"/>\n  <text x=\"460\" y=\"264\" text-anchor=\"middle\" font-size=\"11\" font-weight=\"700\" fill=\"var(--error)\">3. 企业抢先上调标价</text>\n  <text x=\"460\" y=\"278\" text-anchor=\"middle\" font-size=\"9.8\" fill=\"var(--muted-foreground)\">保利润→坐实下一轮高通胀</text>\n\n  <path d=\"M 460 284 L 460 302 L 100 302 L 100 286\" fill=\"none\" stroke=\"var(--error)\" stroke-width=\"1.4\" stroke-dasharray=\"4 3\" marker-end=\"url(#arr-e)\"/>\n  <text x=\"280\" y=\"317\" text-anchor=\"middle\" font-size=\"10.2\" fill=\"var(--muted-foreground)\">数据来源：Hanke &amp; Kwok (2009 Cato Journal)；Stantcheva (2024 Brookings / NBER WP 32300)；1980–81 美联储史料</text>\n</svg>"
+    }
+  ],
+  "queued": true,
+  "answers": {},
+  "notes": [],
+  "addedAt": "2026-12-21T00:33:35.949503+08:00"
+}

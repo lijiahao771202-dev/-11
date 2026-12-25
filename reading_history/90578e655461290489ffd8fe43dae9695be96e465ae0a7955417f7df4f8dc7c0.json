@@ -1,0 +1,1817 @@
+{
+  "id": "knowledge-cbt-mbct-002",
+  "title": "Automatic Thoughts: How Split-Second Mental Flashes Hijack Emotion",
+  "level": "CBT 与 MBCT · 第 02 课",
+  "subtitle": "第 2 课 · 自动思维的发现、特征、“热想法”与真实评估边界",
+  "knowledgeCourse": "cbt-mbct",
+  "exam": {
+    "type": "other"
+  },
+  "authorship": {
+    "assistant": "Antigravity"
+  },
+  "source": {
+    "kind": "original",
+    "materialLabel": "自动思维核心机制 · Aaron Beck (1963/1964) 临床发现、Judith Beck (2020) 与 Greenberger & Padesky (2016) 热想法框架",
+    "passageLabel": "第 2 课 · 自动思维（Automatic Thoughts）：脑海里一闪而过的念头怎样劫持情绪？",
+    "publisher": "参考 Aaron T. Beck (1963, 1964), Judith S. Beck (2020), Dennis Greenberger & Christine A. Padesky (2016)",
+    "library": [
+      {
+        "url": "https://doi.org/10.1001/archpsyc.1963.01720160014002",
+        "label": "Beck (1963) · Archives of General Psychiatry 9: 324–333 (Thinking and Depression: I. Idiosyncratic Content and Cognitive Distortions)"
+      },
+      {
+        "url": "https://doi.org/10.1001/archpsyc.1964.01720240015003",
+        "label": "Beck (1964) · Archives of General Psychiatry 10(6): 561–571 (Thinking and Depression: II. Theory and Therapy)"
+      },
+      {
+        "url": "https://www.guilford.com/books/Cognitive-Behavior-Therapy/Judith-Beck/9781462544196",
+        "label": "Judith S. Beck (2020) · Cognitive Behavior Therapy: Basics and Beyond (3rd ed., Guilford Press)"
+      },
+      {
+        "url": "https://www.guilford.com/books/Mind-Over-Mood/Dennis-Greenberger-Christine-A-Padesky/9781462520428",
+        "label": "Greenberger & Padesky (2016) · Mind Over Mood (2nd ed., Guilford Press)"
+      }
+    ],
+    "setNumberNote": "本课依据 Aaron T. Beck (1963) 对 50 名抑郁精神科患者与 31 名非抑郁精神科患者临床记录的经典对照分析、Beck (1964) 理论建构，以及 Judith S. Beck (2020) 与 Greenberger & Padesky (2016) 的临床教材编写，系统讲解自动思维的四大特征、热想法捕捉方法，并明确区分失真念头、部分属实的过度推论与真实预警信号，重申科普阅读不能替代专业临床照护。"
+  },
+  "paragraphs": [
+    {
+      "label": "P1",
+      "sentences": [
+        {
+          "sid": "p1s1",
+          "html": "In Lesson 1, we saw that our interpretation of an event—rather than the event itself—drives emotional distress, yet these interpretations rarely feel like slow, deliberate reasoning."
+        },
+        {
+          "sid": "p1s2",
+          "html": "In the late 1950s and early 1960s, Aaron T. Beck, trained as a psychoanalyst, noticed a subtle phenomenon during sessions that reshaped modern psychotherapy."
+        },
+        {
+          "sid": "p1s3",
+          "html": "While asking patients to free-associate aloud, he discovered a second, parallel stream of rapid, unspoken thoughts running right beneath their words."
+        },
+        {
+          "sid": "p1s4",
+          "html": "One patient, for instance, paused awkwardly and confessed that he had silently been thinking Beck looked bored and impatient."
+        }
+      ]
+    },
+    {
+      "label": "P2",
+      "sentences": [
+        {
+          "sid": "p2s1",
+          "html": "To test whether this hidden commentary followed a consistent pattern, Beck systematically analyzed clinical records from 50 depressed psychiatric patients alongside 31 nondepressed psychiatric patients in his landmark 1963 study."
+        },
+        {
+          "sid": "p2s2",
+          "html": "Published in the Archives of General Psychiatry, his findings revealed a sharp contrast between the two groups."
+        },
+        {
+          "sid": "p2s3",
+          "html": "Across the depressed group, rapid, involuntary, self-critical cognitions seemed to pop up out of nowhere, forming a distinct pattern rarely matched in the nondepressed comparison group."
+        },
+        {
+          "sid": "p2s4",
+          "html": "Beck named these split-second flashes automatic thoughts, and in a 1964 follow-up paper he built them into a broader cognitive theory and therapy."
+        }
+      ]
+    },
+    {
+      "label": "P3",
+      "sentences": [
+        {
+          "sid": "p3s1",
+          "html": "Later clinical synthesis by Judith S. Beck (2020) highlights four defining features that explain why automatic thoughts carry such emotional force."
+        },
+        {
+          "sid": "p3s2",
+          "html": "First, they arise spontaneously without deliberate effort, and second, they are brief and telegraphic—compressing harsh verdicts into shorthand flashes like \"Idiot\" or \"They hate this.\""
+        },
+        {
+          "sid": "p3s3",
+          "html": "Third, automatic thoughts often arrive as vivid mental images rather than neat spoken sentences, such as suddenly picturing yourself blanking out in front of a quiet room."
+        },
+        {
+          "sid": "p3s4",
+          "html": "Fourth, because they sit just below full awareness, people usually notice the emotional jolt first and accept the thought uncritically as plain fact."
+        }
+      ]
+    },
+    {
+      "label": "P4",
+      "sentences": [
+        {
+          "sid": "p4s1",
+          "html": "In upsetting moments, however, automatic thoughts rarely show up one at a time."
+        },
+        {
+          "sid": "p4s2",
+          "html": "Imagine stumbling over a single slide during a quarterly team presentation while senior colleagues watch from across the table."
+        },
+        {
+          "sid": "p4s3",
+          "html": "Within seconds, several surface thoughts may flash past at once: \"My voice shook,\" \"I skipped a bullet point,\" and \"Everyone realizes I don't belong here.\""
+        },
+        {
+          "sid": "p4s4",
+          "html": "Dennis Greenberger and Christine Padesky (2016) call the flash carrying the heaviest emotional charge—here, \"Everyone realizes I don't belong here\"—the hot thought."
+        },
+        {
+          "sid": "p4s5",
+          "html": "Rather than chasing minor factual details like a skipped bullet point, CBT hunts for that single hot thought because shifting the core meaning eases distress far more effectively."
+        }
+      ]
+    },
+    {
+      "label": "P5",
+      "sentences": [
+        {
+          "sid": "p5s1",
+          "html": "Because automatic thoughts slip past so fast, catching them in real time requires a deliberate method rather than sheer willpower."
+        },
+        {
+          "sid": "p5s2",
+          "html": "CBT therefore teaches people to use a sudden mood drop or physical tightness—such as a knotted stomach or tense shoulders—as a built-in cue to pause."
+        },
+        {
+          "sid": "p5s3",
+          "html": "Right at that moment, you ask the classic CBT anchor question: \"What was just going through my mind right before I felt that shift?\""
+        },
+        {
+          "sid": "p5s4",
+          "html": "Writing those exact words or images down turns an invisible background reflex into an observable object on paper that you can evaluate with a clearer head."
+        }
+      ]
+    },
+    {
+      "label": "P6",
+      "sentences": [
+        {
+          "sid": "p6s1",
+          "html": "Crucially, as Judith S. Beck (2020) stresses, calling a thought automatic does not mean assuming it is false."
+        },
+        {
+          "sid": "p6s2",
+          "html": "When tested against evidence, an automatic thought typically falls into one of three outcomes: clearly distorted, partly true yet jumping to an exaggerated verdict, or genuinely accurate."
+        },
+        {
+          "sid": "p6s3",
+          "html": "A painful flash can be a valid alert to real danger, deep exhaustion, or unfair mistreatment—signals that call for protection or action instead of self-correction."
+        },
+        {
+          "sid": "p6s4",
+          "html": "Healthy judgment respects real warning signs rather than automatically labeling every painful thought an \"error,\" and educational reading never replaces professional clinical care."
+        }
+      ]
+    }
+  ],
+  "questions": [],
+  "sentenceAnalysis": {
+    "p1s1": {
+      "translation": "在第 1 课中，我们看到往往是我们对事件的解读——而非事件本身——在驱动情绪痛苦，但这些解读很少感觉像是缓慢而刻意的推理。",
+      "plainExplain": "说白了：上节课刚讲完“让人难受的往往是你怎么解读事情”，但现实里你根本不觉得自己在做推理分析，情绪就已经炸了。这句承上启下，专门引出本课主角——一闪而过的“自动思维”。",
+      "readingSteps": [
+        {
+          "role": "范围状语与主句引出",
+          "en": "In Lesson 1, we saw",
+          "zh": "在第 1 课中，我们看到"
+        },
+        {
+          "role": "宾语从句主语",
+          "en": "that our interpretation of an event",
+          "zh": "我们对一件事的解读"
+        },
+        {
+          "role": "破折号插入对比",
+          "en": "—rather than the event itself—",
+          "zh": "——而不是事件本身——"
+        },
+        {
+          "role": "宾语从句谓宾",
+          "en": "drives emotional distress,",
+          "zh": "驱动着情绪痛苦，"
+        },
+        {
+          "role": "转折并列分句",
+          "en": "yet these interpretations rarely feel like slow, deliberate reasoning.",
+          "zh": "然而这些解读很少给人缓慢、刻意推理的感觉。"
+        }
+      ],
+      "vocab": [
+        {
+          "word": "interpretation",
+          "pos": "n.",
+          "zh": "解读；解释",
+          "note": "在 CBT 里指个体赋予事件的意义，区别于客观发生的原始事实"
+        },
+        {
+          "word": "deliberate",
+          "pos": "adj.",
+          "zh": "刻意的；深思熟虑的",
+          "note": "此处与后文“自动、无意识冒出”形成核心对照，不是贬义的“蓄意”"
+        },
+        {
+          "word": "distress",
+          "pos": "n.",
+          "zh": "痛苦；苦恼",
+          "note": "临床心理学高频词，涵盖焦虑、悲伤、羞耻等各类负性情绪困扰"
+        }
+      ],
+      "phrases": [
+        {
+          "en": "rather than",
+          "zh": "而不是；而非",
+          "note": "连接两个平行成分（our interpretation vs the event itself），破折号将其提亮为对比重点"
+        },
+        {
+          "en": "feel like",
+          "zh": "感觉像是；摸起来像",
+          "note": "系动词 feel + 介词 like + 名词短语，描述主观体验而非客观事实"
+        }
+      ],
+      "grammar": [
+        {
+          "label": "破折号插入对比 + 单复数主谓一致",
+          "tag": "长主语防看串",
+          "focus": "our interpretation of an event—rather than the event itself—drives emotional distress",
+          "body": "宾语从句的真正主语是单数名词 our interpretation，后面破折号内的 rather than the event itself 只是插入对比成分，不影响动词数，因此谓语用第三人称单数 drives。转折词 yet 后面的否定副词 rarely 构成半否定，点出“并非刻意推理”这一关键反差。"
+        }
+      ]
+    },
+    "p1s2": {
+      "translation": "20 世纪 50 年代末至 60 年代初，接受过精神分析训练的阿伦·T·贝克在咨询会谈中注意到一个微妙的现象，这一发现重塑了现代心理治疗。",
+      "plainExplain": "说白了：CBT 创始人贝克最初其实是学精神分析出身的，并不是一开始就想推翻旧理论；正是在日常看诊时撞见一个不起眼的小现象，才意外掀起了现代心理治疗的大变革。这句开始讲这段真实的临床发现史。",
+      "readingSteps": [
+        {
+          "role": "时间状语",
+          "en": "In the late 1950s and early 1960s,",
+          "zh": "20 世纪 50 年代末和 60 年代初，"
+        },
+        {
+          "role": "主语与过去分词定语",
+          "en": "Aaron T. Beck, trained as a psychoanalyst,",
+          "zh": "受过精神分析训练的阿伦·T·贝克，"
+        },
+        {
+          "role": "谓语、宾语与时间状语",
+          "en": "noticed a subtle phenomenon during sessions",
+          "zh": "在咨询会谈中注意到一个微妙现象，"
+        },
+        {
+          "role": "限制性定语从句",
+          "en": "that reshaped modern psychotherapy.",
+          "zh": "这一现象重塑了现代心理治疗。"
+        }
+      ],
+      "vocab": [
+        {
+          "word": "psychoanalyst",
+          "pos": "n.",
+          "zh": "精神分析学家",
+          "note": "指遵循弗洛伊德传统的临床治疗师；贝克早年受此训练，后来才转向实证认知疗法"
+        },
+        {
+          "word": "subtle",
+          "pos": "adj.",
+          "zh": "微妙的；不易察觉的",
+          "note": "注意字母 b 不发音 /ˈsʌt(ə)l/，强调这种心理现象平时极易被忽略"
+        },
+        {
+          "word": "psychotherapy",
+          "pos": "n.",
+          "zh": "心理治疗",
+          "note": "由 psycho-（心理）+ therapy（治疗）构成，指系统性的心理干预"
+        }
+      ],
+      "phrases": [
+        {
+          "en": "in the late 1950s and early 1960s",
+          "zh": "20 世纪 50 年代末至 60 年代初",
+          "note": "年代加复数 s 并配定冠词 the，用 late/early 精确限定区间"
+        },
+        {
+          "en": "trained as",
+          "zh": "受训成为……；接受……训练",
+          "note": "过去分词短语作非限制性定语，相当于 who had been trained as"
+        }
+      ],
+      "grammar": [
+        {
+          "label": "过去分词插入定语 + 隔位定语从句",
+          "tag": "修饰定位",
+          "focus": "noticed a subtle phenomenon during sessions that reshaped modern psychotherapy",
+          "body": "主语后双逗号夹住的 trained as a psychoanalyst 修饰 Aaron T. Beck，交代其背景；句末 that reshaped modern psychotherapy 的先行词是前面的 a subtle phenomenon，而非紧邻的 sessions，属于被介词短语 during sessions 隔开的定语从句，阅读时需按逻辑回找真正修饰对象。"
+        }
+      ]
+    },
+    "p1s3": {
+      "translation": "在请患者大声进行自由联想时，他发现在患者说出口的话语正下方，还运行着第二条平行的、快速且未说出口的思维流。",
+      "plainExplain": "说白了：患者嘴上正按要求滔滔不绝地吐露心事，脑子里却同时开着一条“隐形弹幕”，飞快闪过各种没说出口的念头。这句具体揭晓了上句提到的“微妙现象”究竟是什么。",
+      "readingSteps": [
+        {
+          "role": "时间状语从句省略结构",
+          "en": "While asking patients to free-associate aloud,",
+          "zh": "在请患者大声自由联想时，"
+        },
+        {
+          "role": "主句主干",
+          "en": "he discovered a second, parallel stream",
+          "zh": "他发现了第二条平行的思维流，"
+        },
+        {
+          "role": "介词短语作后置定语",
+          "en": "of rapid, unspoken thoughts",
+          "zh": "由快速、未说出口的念头构成，"
+        },
+        {
+          "role": "现在分词作后置定语",
+          "en": "running right beneath their words.",
+          "zh": "正好在他们的话语下方运行。"
+        }
+      ],
+      "vocab": [
+        {
+          "word": "free-associate",
+          "pos": "v.",
+          "zh": "做自由联想",
+          "note": "精神分析经典技术，让来访者不加审查地把脑海浮现的一切大声说出来"
+        },
+        {
+          "word": "parallel",
+          "pos": "adj.",
+          "zh": "平行的；并行的",
+          "note": "形象点出“口头表达”与“内心闪念”同一时间双轨并进"
+        },
+        {
+          "word": "unspoken",
+          "pos": "adj.",
+          "zh": "未说出口的；心照不宣的",
+          "note": "由 un- + spoken 构成，指患者不会主动汇报、却真实影响情绪的内部念头"
+        }
+      ],
+      "phrases": [
+        {
+          "en": "parallel stream",
+          "zh": "平行思维流",
+          "note": "贝克描述双轨意识的核心比喻，与患者口中说出的表层话语相对"
+        },
+        {
+          "en": "right beneath",
+          "zh": "就在……正下方",
+          "note": "副词 right 在此加强位置精确度，相当于“紧贴着下面”"
+        }
+      ],
+      "grammar": [
+        {
+          "label": "While + 现在分词省略 + 现在分词后置定语",
+          "tag": "省略与修饰",
+          "focus": "While asking patients to free-associate aloud",
+          "body": "句首 While asking... 省略了与主句相同的主语和 be 动词（完整为 While he was asking...），逻辑主语必须是主句主语 he。句尾 running right beneath their words 是现在分词短语作后置定语，主动修饰 a second, parallel stream of rapid, unspoken thoughts，描绘这条隐藏思维流持续运转的动态画面。"
+        }
+      ]
+    },
+    "p1s4": {
+      "translation": "例如，有一位患者尴尬地停顿下来，坦白说他刚才一直在心里暗想，贝克看起来既无聊又不耐烦。",
+      "plainExplain": "说白了：这就是个特别真实的咨询室现场——患者聊着聊着突然卡壳，被一问才承认，自己脑子里一直在嘀咕“医生是不是听烦了”。这句用具体事例把上句抽象的“第二条思维流”一下子演活了。",
+      "readingSteps": [
+        {
+          "role": "主语与举例插入语",
+          "en": "One patient, for instance,",
+          "zh": "例如，有一位患者"
+        },
+        {
+          "role": "并列谓语主干",
+          "en": "paused awkwardly and confessed",
+          "zh": "尴尬地停顿下来并坦白"
+        },
+        {
+          "role": "宾语从句（含过去完成进行时）",
+          "en": "that he had silently been thinking",
+          "zh": "他刚才一直默默在想"
+        },
+        {
+          "role": "嵌套宾语从句",
+          "en": "Beck looked bored and impatient.",
+          "zh": "贝克看起来很无聊、很不耐烦。"
+        }
+      ],
+      "vocab": [
+        {
+          "word": "awkwardly",
+          "pos": "adv.",
+          "zh": "尴尬地；局促不安地",
+          "note": "修饰 paused，刻画患者被内心念头打断时的不自然状态"
+        },
+        {
+          "word": "confess",
+          "pos": "v.",
+          "zh": "坦白；承认",
+          "note": "此处不是认罪，而是指患者说出原本藏着没好意思讲的真实想法"
+        },
+        {
+          "word": "impatient",
+          "pos": "adj.",
+          "zh": "不耐烦的；急躁的",
+          "note": "im-（否定）+ patient（耐心的），注意不要和名词 patient（患者）看混"
+        }
+      ],
+      "phrases": [
+        {
+          "en": "for instance",
+          "zh": "例如；举个例子",
+          "note": "与 for example 同义，置于主语与谓语之间作插入语，节奏更像学术叙述"
+        },
+        {
+          "en": "had silently been thinking",
+          "zh": "一直在默默想着",
+          "note": "过去完成进行时，强调“停顿坦白之前那段时间一直持续在脑海里盘旋”"
+        }
+      ],
+      "grammar": [
+        {
+          "label": "过去完成进行时 + 嵌套宾语从句省 that",
+          "tag": "时态与省略",
+          "focus": "confessed that he had silently been thinking Beck looked bored and impatient",
+          "body": "主句动词 confessed 引导第一层宾语从句 that he had silently been thinking，使用过去完成进行时精确标出“默默胡思乱想”发生在“停顿坦白”之前并持续了一阵；thinking 后省略了第二层宾语从句的引导词 that，完整为 thinking (that) Beck looked bored and impatient。"
+        }
+      ]
+    },
+    "p2s1": {
+      "translation": "为了检验这种隐藏的内心旁白是否遵循稳定规律，贝克在他具有里程碑意义的 1963 年研究中，系统分析了 50 名抑郁精神科患者以及 31 名非抑郁精神科患者的临床记录。",
+      "plainExplain": "说白了：光靠一两个患者的个案不算数，科学家得看大样本对比。于是贝克专门调出 50 位抑郁患者和 31 位非抑郁患者的病历做对照，检验这种“内心暗流”是不是真有规律可循。这句把文章从临床轶事推进到了实证研究。",
+      "readingSteps": [
+        {
+          "role": "目的状语不定式（含 whether 从句）",
+          "en": "To test whether this hidden commentary followed a consistent pattern,",
+          "zh": "为了检验这种隐藏旁白是否遵循一致规律，"
+        },
+        {
+          "role": "主句主干",
+          "en": "Beck systematically analyzed clinical records",
+          "zh": "贝克系统分析了临床记录，"
+        },
+        {
+          "role": "介词短语标明对照样本",
+          "en": "from 50 depressed psychiatric patients alongside 31 nondepressed psychiatric patients",
+          "zh": "样本来自 50 名抑郁精神科患者及并列对照的 31 名非抑郁精神科患者，"
+        },
+        {
+          "role": "地点/出处状语",
+          "en": "in his landmark 1963 study.",
+          "zh": "见于他 1963 年的里程碑研究。"
+        }
+      ],
+      "vocab": [
+        {
+          "word": "commentary",
+          "pos": "n.",
+          "zh": "旁白；评论流",
+          "note": "比喻大脑在后台不停输出的对自己和他人的即时点评"
+        },
+        {
+          "word": "psychiatric",
+          "pos": "adj.",
+          "zh": "精神科的；精神病学的",
+          "note": "说明两组对照组均来自精神科临床样本，而非拿患者和普通路人对比"
+        },
+        {
+          "word": "landmark",
+          "pos": "adj.",
+          "zh": "里程碑式的；划时代的",
+          "note": "名词作定语用法，常修饰 study / trial / paper 等开创性研究"
+        }
+      ],
+      "phrases": [
+        {
+          "en": "clinical records",
+          "zh": "临床病历记录",
+          "note": "指真实诊疗过程中留存的会谈笔记与病例资料"
+        },
+        {
+          "en": "follow a consistent pattern",
+          "zh": "遵循一致的规律",
+          "note": "科研表达高频搭配，指现象并非偶发，而是可重复观察的规律"
+        },
+        {
+          "en": "alongside ... patients",
+          "zh": "连同……患者一道（作对照）",
+          "note": "介词 alongside 在研究语境中常引出并行比较的对照组"
+        }
+      ],
+      "grammar": [
+        {
+          "label": "不定式目的状语 + whether 宾语从句",
+          "tag": "句首目的结构",
+          "focus": "To test whether this hidden commentary followed a consistent pattern",
+          "body": "句首 To test... 是动词不定式作目的状语，引出研究动机；test 后接 whether 引导的宾语从句表示“是否……”，此处不能随便换用 that，因为研究前结果尚待检验。主句中 from A alongside B 一次交代了实验组与对照组两批临床样本，边界十分清晰。"
+        }
+      ]
+    },
+    "p2s2": {
+      "translation": "这项发表于《普通精神病学档案》的研究结果，揭示了两组患者之间的鲜明反差。",
+      "plainExplain": "说白了：这篇发表在顶级精神医学期刊上的分析，一对比就发现两组人脑子里的念头差得非常明显。这句先报出处和总结果，为下一句展开具体差异做铺垫。",
+      "readingSteps": [
+        {
+          "role": "过去分词短语作状语/定语",
+          "en": "Published in the Archives of General Psychiatry,",
+          "zh": "发表在《普通精神病学档案》上，"
+        },
+        {
+          "role": "主句主干",
+          "en": "his findings revealed a sharp contrast",
+          "zh": "他的研究发现揭示出鲜明反差"
+        },
+        {
+          "role": "介词短语作后置定语",
+          "en": "between the two groups.",
+          "zh": "在两组患者之间。"
+        }
+      ],
+      "vocab": [
+        {
+          "word": "archive",
+          "pos": "n.",
+          "zh": "档案；期刊名《档案》",
+          "note": "Archives of General Psychiatry 是精神病学权威期刊，现已更名为 JAMA Psychiatry"
+        },
+        {
+          "word": "reveal",
+          "pos": "v.",
+          "zh": "揭示；显示出",
+          "note": "学术写作中用来汇报数据分析后浮现出的核心结果"
+        },
+        {
+          "word": "contrast",
+          "pos": "n.",
+          "zh": "反差；鲜明对比",
+          "note": "注意名词重音在第一音节 /ˈkɒntrɑːst/，常与 sharp / stark 搭配"
+        }
+      ],
+      "phrases": [
+        {
+          "en": "published in",
+          "zh": "发表于（某期刊）",
+          "note": "学术文献常用过去分词开头，逻辑主语为后面的研究或发现"
+        },
+        {
+          "en": "a sharp contrast between",
+          "zh": "……之间的鲜明反差",
+          "note": "强调两组差异不是微小波动，而是清晰可辨的分化"
+        }
+      ],
+      "grammar": [
+        {
+          "label": "过去分词短语置句首作前置定语/伴随状语",
+          "tag": "分词被动关系",
+          "focus": "Published in the Archives of General Psychiatry, his findings",
+          "body": "Published 与主句主语 his findings 之间构成被动关系（研究发现被发表在期刊上），因此必须使用过去分词 Published 而非 Publishing。这种“过去分词短语 + 逗号 + 主句”的结构在学术科普中极其常见，用来顺手交代文献出处而不打断主干。"
+        }
+      ]
+    },
+    "p2s3": {
+      "translation": "在抑郁患者组中，快速、非自主、自我批评的认知似乎凭空冒了出来，形成了一种在非抑郁对照组中很少出现的独特模式。",
+      "plainExplain": "说白了：抑郁患者脑子里总是不由自主、凭空蹦出各种猛批自己的念头，就像关不掉的自我挑刺程序；而在非抑郁组里几乎看不到这么集中的套路。这句具体拆解了上句说的“鲜明反差”。",
+      "readingSteps": [
+        {
+          "role": "范围状语",
+          "en": "Across the depressed group,",
+          "zh": "在整个抑郁组中，"
+        },
+        {
+          "role": "主语与多重定语",
+          "en": "rapid, involuntary, self-critical cognitions",
+          "zh": "快速、非自主、自我批评的认知"
+        },
+        {
+          "role": "谓语主干",
+          "en": "seemed to pop up out of nowhere,",
+          "zh": "似乎凭空冒了出来，"
+        },
+        {
+          "role": "现在分词作结果状语",
+          "en": "forming a distinct pattern",
+          "zh": "形成一种独特模式，"
+        },
+        {
+          "role": "过去分词短语作后置定语",
+          "en": "rarely matched in the nondepressed comparison group.",
+          "zh": "在非抑郁对照组中很少见到同等情况。"
+        }
+      ],
+      "vocab": [
+        {
+          "word": "involuntary",
+          "pos": "adj.",
+          "zh": "非自主的；不由自主的",
+          "note": "in-（否定）+ voluntary（自愿的），强调不是人主动想出来的"
+        },
+        {
+          "word": "cognition",
+          "pos": "n.",
+          "zh": "认知；念头（复数）",
+          "note": "心理学专业词，复数 cognitions 常统称脑海中的想法与视觉意象"
+        },
+        {
+          "word": "distinct",
+          "pos": "adj.",
+          "zh": "独特的；清晰可辨的",
+          "note": "指这种思维模式边界清楚，能明显与其他组区分开"
+        }
+      ],
+      "phrases": [
+        {
+          "en": "pop up",
+          "zh": "突然冒出来；弹出",
+          "note": "极形象的动词短语，像电脑弹窗一样不打招呼就跳进意识"
+        },
+        {
+          "en": "out of nowhere",
+          "zh": "凭空；毫无征兆地",
+          "note": "固定介词短语，说明患者主观上感觉念头无缘无故冒出来"
+        },
+        {
+          "en": "comparison group",
+          "zh": "对照组",
+          "note": "临床研究常用词，这里特指 31 名非抑郁精神科患者"
+        }
+      ],
+      "grammar": [
+        {
+          "label": "现在分词结果状语 + 过去分词后置定语",
+          "tag": "分词连环修饰",
+          "focus": "forming a distinct pattern rarely matched in the nondepressed comparison group",
+          "body": "逗号后的 forming a distinct pattern 是现在分词作结果状语，表示前文“抑郁组不断冒出自责念头”自然构成的结果；其后的 rarely matched... 则是过去分词短语作后置定语修饰 pattern（等价于 which was rarely matched...），注意 match 在此用被动意为“被匹敌、达到同等程度”，且副词 rarely 保留了科学论述的严谨边界，不把话说死成“零出现”。"
+        }
+      ]
+    },
+    "p2s4": {
+      "translation": "贝克将这些电光石火般的念头命名为“自动思维”，并在 1964 年的后续论文中将其纳入更宏大的认知理论与治疗体系。",
+      "plainExplain": "说白了：发现规律后总得起个正式学名——贝克给这类一闪而过的念头定了名，叫“自动思维”，紧接着在第二年顺藤摸瓜，搭起了整套认知治疗的理论地基。这句收束历史发现，顺势过渡到下一段对概念特征的拆解。",
+      "readingSteps": [
+        {
+          "role": "第一分句主干（含宾补）",
+          "en": "Beck named these split-second flashes automatic thoughts,",
+          "zh": "贝克把这些电光石火般的闪念命名为“自动思维”，"
+        },
+        {
+          "role": "并列连词与时间/出处状语",
+          "en": "and in a 1964 follow-up paper",
+          "zh": "并且在 1964 年的一篇后续论文中，"
+        },
+        {
+          "role": "第二分句主干",
+          "en": "he built them into a broader cognitive theory and therapy.",
+          "zh": "他将它们建构进更宽广的认知理论与疗法之中。"
+        }
+      ],
+      "vocab": [
+        {
+          "word": "split-second",
+          "pos": "adj.",
+          "zh": "一瞬间；电光石火般的",
+          "note": "复合形容词，突出自动思维出现速度极快，不到一秒即可完成"
+        },
+        {
+          "word": "flash",
+          "pos": "n.",
+          "zh": "闪念；一闪而过的念头",
+          "note": "本句用作名词，比喻想法像闪电或快门一样瞬间划过脑海"
+        },
+        {
+          "word": "follow-up",
+          "pos": "adj.",
+          "zh": "后续的；跟进的",
+          "note": "指贝克 1964 年紧接 1963 年首篇发表的第二部曲论文"
+        }
+      ],
+      "phrases": [
+        {
+          "en": "automatic thoughts",
+          "zh": "自动思维",
+          "note": "CBT 最核心的基础术语之一，指情境触发后自发冒出的即时认知"
+        },
+        {
+          "en": "build ... into",
+          "zh": "把……建构进；把……融入成",
+          "note": "动词搭配 build A into B，表示把局部临床发现升级整合进完整理论框架"
+        }
+      ],
+      "grammar": [
+        {
+          "label": "name + 宾语 + 宾补 + 代词回指 them",
+          "tag": "双宾/宾补与指代",
+          "focus": "named these split-second flashes automatic thoughts",
+          "body": "动词 name 后接双名词结构构成“宾语 + 宾语补足语”（把 these split-second flashes 命名为 automatic thoughts），中间不加介词 as 或 to。后半句的代词 them 回指前文的 automatic thoughts，通过 build ... into 交代了概念从“命名”到“成体系”的演进。"
+        }
+      ]
+    },
+    "p3s1": {
+      "translation": "朱迪思·S·贝克（2020）后来的临床总结提炼出了四个核心特征，解释了为什么自动思维会带有如此强大的情绪威力。",
+      "plainExplain": "说白了：既然知道了什么是自动思维，接下来最关键的问题就是——几个一闪而过的念头凭什么能瞬间左右心情？这句引出朱迪思·贝克的经典总结，给整段“四大特征”立起总纲。",
+      "readingSteps": [
+        {
+          "role": "主语与介词定语",
+          "en": "Later clinical synthesis by Judith S. Beck (2020)",
+          "zh": "朱迪思·S·贝克（2020）后来的临床综合总结"
+        },
+        {
+          "role": "谓语与宾语",
+          "en": "highlights four defining features",
+          "zh": "凸显出四个定义性特征，"
+        },
+        {
+          "role": "定语从句（嵌套 why 宾语从句）",
+          "en": "that explain why automatic thoughts carry such emotional force.",
+          "zh": "这些特征解释了为什么自动思维会带有如此强烈的情绪冲击力。"
+        }
+      ],
+      "vocab": [
+        {
+          "word": "synthesis",
+          "pos": "n.",
+          "zh": "综合；系统总结",
+          "note": "学术高频词，指把几十年零散的临床研究与实践整合成清晰框架"
+        },
+        {
+          "word": "defining",
+          "pos": "adj.",
+          "zh": "决定性的；界定本质的",
+          "note": "defining features 指最能把某个概念和其他心理现象区分开来的核心特征"
+        },
+        {
+          "word": "highlight",
+          "pos": "v.",
+          "zh": "凸显；重点指出",
+          "note": "学术语境中常表示“提炼并强调某项关键规律”"
+        }
+      ],
+      "phrases": [
+        {
+          "en": "defining features",
+          "zh": "核心定义特征",
+          "note": "常见于科普与教材的段落总起句，提示下文将逐条列举要点"
+        },
+        {
+          "en": "carry emotional force",
+          "zh": "带有情绪冲击力／情绪力量",
+          "note": "动词 carry 搭配抽象名词 force/weight/charge，意为“携带着、具备某种分量”"
+        }
+      ],
+      "grammar": [
+        {
+          "label": "定语从句嵌套 why 引导的宾语从句",
+          "tag": "从句嵌套",
+          "focus": "four defining features that explain why automatic thoughts carry such emotional force",
+          "body": "that 引导限制性定语从句修饰复数先行词 four defining features，因此从句谓语用复数原形 explain；explain 后紧跟 why 引导的陈述语序宾语从句（主语 automatic thoughts + 谓语 carry），注意不可写成疑问语序 why do automatic thoughts carry。"
+        }
+      ]
+    },
+    "p3s2": {
+      "translation": "首先，它们无需刻意费力就会自发产生；其次，它们简短而像电报一样精炼——常把严厉的评判压缩成“笨蛋”或“他们讨厌这个”这类速记式闪念。",
+      "plainExplain": "说白了：自动思维前两个特点就是“自己蹦出来”和“字少话狠”——它不会像写作文那样给你讲满篇大道理，往往就甩出一两个带刺的词，两秒钟就能把人扎疼。这句展开第 1、2 条特征。",
+      "readingSteps": [
+        {
+          "role": "第一特征分句",
+          "en": "First, they arise spontaneously without deliberate effort,",
+          "zh": "首先，它们不费刻意力气就会自发冒出，"
+        },
+        {
+          "role": "第二特征分句",
+          "en": "and second, they are brief and telegraphic",
+          "zh": "其次，它们简短且呈电报式——"
+        },
+        {
+          "role": "破折号现在分词补充说明",
+          "en": "—compressing harsh verdicts into shorthand flashes like \"Idiot\" or \"They hate this.\"",
+          "zh": "把严厉评判压缩成“笨蛋”或“他们讨厌这个”这样的速记闪念。"
+        }
+      ],
+      "vocab": [
+        {
+          "word": "spontaneously",
+          "pos": "adv.",
+          "zh": "自发地；自然而然地",
+          "note": "强调未经主动思考启动，像反射一样自动冒出"
+        },
+        {
+          "word": "telegraphic",
+          "pos": "adj.",
+          "zh": "电报式的；极度精简的",
+          "note": "来自 telegraph（电报），过去发电报按字收费，只留关键词；此处比喻闪念极短却信息密度高"
+        },
+        {
+          "word": "verdict",
+          "pos": "n.",
+          "zh": "判决；定论",
+          "note": "原指法庭裁决，此处形象表达自动思维常直接给人下死板评判"
+        },
+        {
+          "word": "shorthand",
+          "pos": "n./adj.",
+          "zh": "速记（式的）；简略表达",
+          "note": "此处作定语修饰 flashes，指高度浓缩的心理速记符号"
+        }
+      ],
+      "phrases": [
+        {
+          "en": "without deliberate effort",
+          "zh": "无需刻意费力",
+          "note": "介词短语作方式状语，进一步解释副词 spontaneously 的具体含义"
+        },
+        {
+          "en": "compress ... into",
+          "zh": "把……压缩成",
+          "note": "动词搭配 compress A into B，形容完整负性信念被浓缩成短短几个字"
+        }
+      ],
+      "grammar": [
+        {
+          "label": "破折号引出分词补充说明",
+          "tag": "破折号与分词",
+          "focus": "—compressing harsh verdicts into shorthand flashes like \"Idiot\" or \"They hate this.\"",
+          "body": "破折号后的现在分词短语 compressing... 具体解释前面的形容词 telegraphic（电报式究竟长什么样），逻辑主语是前句主语 they（自动思维），构成主动关系。连词 and 连接 First 和 second 两个并列特征，使长句脉络清晰不散乱。"
+        }
+      ]
+    },
+    "p3s3": {
+      "translation": "第三，自动思维常常以生动的脑海画面而非工整的口头句子出现，比如突然想象自己在安静的房间里众人面前大脑一片空白。",
+      "plainExplain": "说白了：很多人以为“想法”一定是脑子里响起的一句话，其实不然——有时候根本没字，而是一秒钟闪过自己出丑、愣住的电影镜头，这种画面照样是自动思维。这句补全了极容易被忽略的第 3 条特征。",
+      "readingSteps": [
+        {
+          "role": "主句主干",
+          "en": "Third, automatic thoughts often arrive as vivid mental images",
+          "zh": "第三，自动思维常常以生动的脑海画面到来，"
+        },
+        {
+          "role": "对比排除结构",
+          "en": "rather than neat spoken sentences,",
+          "zh": "而不是工整说出来的句子，"
+        },
+        {
+          "role": "such as 动名词复合结构举例",
+          "en": "such as suddenly picturing yourself blanking out in front of a quiet room.",
+          "zh": "比如突然想象自己在安静房间众人面前大脑一片空白。"
+        }
+      ],
+      "vocab": [
+        {
+          "word": "vivid",
+          "pos": "adj.",
+          "zh": "生动的；逼真的",
+          "note": "强调心理意象像高清电影片段一样有细节、有身临其境感"
+        },
+        {
+          "word": "picture",
+          "pos": "v.",
+          "zh": "在脑海里想象；浮现画面",
+          "note": "熟词僻义：此处作动词而非名词“图片”，指在脑中勾勒场景"
+        },
+        {
+          "word": "neat",
+          "pos": "adj.",
+          "zh": "工整的；条理清晰的",
+          "note": "反衬真实闪念往往零碎、画面化，不像书面语那样完整规整"
+        }
+      ],
+      "phrases": [
+        {
+          "en": "mental images",
+          "zh": "脑海画面；心理意象",
+          "note": "CBT 临床重要概念，许多社交焦虑与创伤相关闪念都是画面而非文字"
+        },
+        {
+          "en": "blank out",
+          "zh": "大脑一片空白；突然忘词卡壳",
+          "note": "地道动词短语，常用于演讲、考试或紧张场合脑子突然“断片”"
+        },
+        {
+          "en": "in front of",
+          "zh": "在……面前",
+          "note": "此处 a quiet room 借代“满屋安静注视着你的人”"
+        }
+      ],
+      "grammar": [
+        {
+          "label": "such as + 动名词 + 宾语补足语（picture sb. doing）",
+          "tag": "动名词复合结构",
+          "focus": "such as suddenly picturing yourself blanking out in front of a quiet room",
+          "body": "介词短语 such as 后不能直接跟完整句子，因此用动名词 picturing 作宾语；其内部又套用 picture + 宾语（yourself）+ 现在分词（blanking out）的结构，表示“想象自己正处于大脑一片空白的瞬间”，画面感极强。前文 arrive as 意为“以……形式到来”，与 rather than 形成“画面 vs 句子”的鲜明对照。"
+        }
+      ]
+    },
+    "p3s4": {
+      "translation": "第四，由于它们恰好处于充分意识的下方，人们通常会先察觉到情绪的剧烈震动，然后不加审视地把这个念头当成明摆着的事实来接受。",
+      "plainExplain": "说白了：自动思维最“狡猾”的地方在于它藏在意识边角里——你先感受到一阵心慌或难受，却根本没起疑心，直接把那个念头当成铁打的真相全盘吞了下去。这句用第 4 条特征道破了“念头为何能劫持情绪”。",
+      "readingSteps": [
+        {
+          "role": "原因状语从句",
+          "en": "Fourth, because they sit just below full awareness,",
+          "zh": "第四，因为它们恰好位于充分意识的下方，"
+        },
+        {
+          "role": "主句第一谓语动作",
+          "en": "people usually notice the emotional jolt first",
+          "zh": "人们通常会先注意到情绪冲击，"
+        },
+        {
+          "role": "主句第二并列谓语",
+          "en": "and accept the thought uncritically as plain fact.",
+          "zh": "并不加批判地把该念头当作明摆着的事实接受下来。"
+        }
+      ],
+      "vocab": [
+        {
+          "word": "jolt",
+          "pos": "n.",
+          "zh": "震动；突如其来的冲击",
+          "note": "原指颠簸或电击感，用来形容情绪突然猛地一沉或一惊非常贴切"
+        },
+        {
+          "word": "uncritically",
+          "pos": "adv.",
+          "zh": "不加批判地；不假思索地",
+          "note": "un- + critical + -ly，指未做任何事实核查就直接相信"
+        },
+        {
+          "word": "plain",
+          "pos": "adj.",
+          "zh": "明白无误的；显而易见的",
+          "note": "plain fact 是地道搭配，意为“摆在眼前的既定事实”，不要译成“朴素的事实”"
+        }
+      ],
+      "phrases": [
+        {
+          "en": "below full awareness",
+          "zh": "在充分意识下方；处于意识边缘",
+          "note": "指并非深不可测的潜意识，只要稍加引导和留心就能察觉到"
+        },
+        {
+          "en": "accept ... as plain fact",
+          "zh": "把……当作板上钉钉的事实接受",
+          "note": "动词搭配 accept A as B，道出“把想法等同于现实”这一核心盲区"
+        }
+      ],
+      "grammar": [
+        {
+          "label": "because 原因从句 + 并列谓语动作先后顺序",
+          "tag": "因果与时序",
+          "focus": "people usually notice the emotional jolt first and accept the thought uncritically as plain fact",
+          "body": "主语 people 统领两个由 and 连接的并列谓语 notice ... first 和 accept ... as plain fact，清楚刻画出体验顺序：先感到情绪猛地一震，同时顺手把念头当作事实照单全收。副词 usually 保留了合理限定，表示这是常见倾向而非人人每次必如此；just below 中的 just 意为“恰好、仅仅略低于”，强调离清醒意识只有一步之遥。"
+        }
+      ]
+    },
+    "p4s1": {
+      "translation": "然而，在令人心烦意乱的时刻，自动思维很少会一个接一个地单独出现。",
+      "plainExplain": "说白了：前面讲的特征像是在实验室里把单条念头拎出来看，但真遇上糟心事时，脑海里的念头往往是成群结队一起涌上来的。这句用 however 轻轻一转，引出“热想法”这一实战工具。",
+      "readingSteps": [
+        {
+          "role": "时间/情境状语与转折副词",
+          "en": "In upsetting moments, however,",
+          "zh": "然而，在令人烦躁不安的时刻，"
+        },
+        {
+          "role": "主句主干",
+          "en": "automatic thoughts rarely show up",
+          "zh": "自动思维很少出现"
+        },
+        {
+          "role": "方式状语短语",
+          "en": "one at a time.",
+          "zh": "一次只来一个。"
+        }
+      ],
+      "vocab": [
+        {
+          "word": "upsetting",
+          "pos": "adj.",
+          "zh": "令人心烦的；让人难受的",
+          "note": "由 upset 加 -ing 构成，修饰时刻或事件；修饰人感到难受则用 upset"
+        },
+        {
+          "word": "rarely",
+          "pos": "adv.",
+          "zh": "很少；难得",
+          "note": "表半否定频率副词，说明现实中多条闪念并发才是常态"
+        }
+      ],
+      "phrases": [
+        {
+          "en": "show up",
+          "zh": "出现；冒头",
+          "note": "日常高频动词短语，此处拟人化形容念头扎堆登台"
+        },
+        {
+          "en": "one at a time",
+          "zh": "每次一个；逐一",
+          "note": "固定数量方式短语，和后文 at once（同时、一下子）形成鲜明对比"
+        }
+      ],
+      "grammar": [
+        {
+          "label": "句中转折副词 however + 半否定范围限定",
+          "tag": "语篇转折",
+          "focus": "automatic thoughts rarely show up one at a time",
+          "body": "however 置于介词短语后并用双逗号隔开，构成平滑的段落转折，从上一节的“静态特征”转向“真实多念并发场景”。句末 one at a time 作方式状语，受前面否定倾向副词 rarely 的作用域控制，合起来意为“极少一次只冒出一条”，自然引出下文的职场汇报事例。"
+        }
+      ]
+    },
+    "p4s2": {
+      "translation": "想象一下，在一场季度团队汇报中，当资深同事隔着会议桌注视着你时，你在某一页幻灯片上突然卡了壳。",
+      "plainExplain": "说白了：来代入一个上班族和学生都很熟悉的社死瞬间——汇报讲到一半，高管都在对面盯着，结果自己偏偏在一页 PPT 上嘴瓢卡住了。这句搭建具体生活场景，让你亲身感受接下来一连串闪念怎么爆发。",
+      "readingSteps": [
+        {
+          "role": "祈使句主干（imagine doing）",
+          "en": "Imagine stumbling over a single slide",
+          "zh": "想象一下，在单单一张幻灯片上卡壳"
+        },
+        {
+          "role": "时间状语介词短语",
+          "en": "during a quarterly team presentation",
+          "zh": "在一场季度团队汇报期间，"
+        },
+        {
+          "role": "伴随时间状语从句",
+          "en": "while senior colleagues watch from across the table.",
+          "zh": "与此同时资深同事正隔着桌子注视着你。"
+        }
+      ],
+      "vocab": [
+        {
+          "word": "stumble",
+          "pos": "v.",
+          "zh": "结巴；卡壳；绊一下",
+          "note": "原义“走路绊倒”，与 over 搭配常喻指说话、朗读或演讲时突然打结出错"
+        },
+        {
+          "word": "quarterly",
+          "pos": "adj.",
+          "zh": "季度的；每季度一次的",
+          "note": "quarter（四分之一/季度）+ -ly，职场常见汇报周期词"
+        },
+        {
+          "word": "senior",
+          "pos": "adj.",
+          "zh": "资深的；职级更高的",
+          "note": "此处强调听众里有领导或前辈，增加了现场心理压力"
+        }
+      ],
+      "phrases": [
+        {
+          "en": "stumble over",
+          "zh": "在……上卡壳／念错／磕绊",
+          "note": "动词短语，此处形象指讲这一页幻灯片时突然结巴或衔接失误"
+        },
+        {
+          "en": "from across the table",
+          "zh": "从桌子对面",
+          "note": "双重介词结构 from + across，精准勾勒出对面目光聚焦的空间压迫感"
+        }
+      ],
+      "grammar": [
+        {
+          "label": "Imagine + 动名词 + 双重介词 from across",
+          "tag": "动名词与双重介词",
+          "focus": "Imagine stumbling over a single slide",
+          "body": "动词 imagine 后需接动名词（stumbling）作宾语，不可接不定式 to stumble；这里省略了隐含逻辑主语 yourself（想象你自己卡壳）。while 引导的时间状语从句用一般现在时 watch 营造身临其境的现场感，from across the table 是典型“from + 方位介词”双重介词结构，意为“从桌子的另一头投来目光”。"
+        }
+      ]
+    },
+    "p4s3": {
+      "translation": "几秒钟之内，好几个表层念头可能同时闪过脑海：“我声音发抖了”、“我漏掉了一个要点”，以及“所有人都看穿我根本不配待在这儿”。",
+      "plainExplain": "说白了：就卡壳那短短几秒，脑子里已经噼里啪啦闪过三条念头——前两条只是盯着小瑕疵，第三条却一下子滑到了“我不配待在这儿”的自我否定。这句用三条并发念头做靶子，好让下一句把最关键的“热想法”揪出来。",
+      "readingSteps": [
+        {
+          "role": "时间状语",
+          "en": "Within seconds,",
+          "zh": "几秒之内，"
+        },
+        {
+          "role": "主句主干",
+          "en": "several surface thoughts may flash past at once:",
+          "zh": "好几条表层念头可能会同时一闪而过："
+        },
+        {
+          "role": "冒号引出并列直接引语",
+          "en": "\"My voice shook,\" \"I skipped a bullet point,\" and \"Everyone realizes I don't belong here.\"",
+          "zh": "“我声音抖了”、“我漏了个要点”，以及“所有人都看穿我不属于这里”。"
+        }
+      ],
+      "vocab": [
+        {
+          "word": "surface",
+          "pos": "adj./n.",
+          "zh": "表层的；浮于表面的",
+          "note": "此处作定语修饰 thoughts，呼应 CBT 中自动思维位于意识表层的定位"
+        },
+        {
+          "word": "skip",
+          "pos": "v.",
+          "zh": "跳过；漏掉",
+          "note": "指汇报时一紧张不小心漏讲了幻灯片上的一条内容"
+        },
+        {
+          "word": "belong",
+          "pos": "v.",
+          "zh": "属于；配得上身处某地",
+          "note": "I don't belong here 是职场“冒充者感”或自卑念头的典型地道表达"
+        }
+      ],
+      "phrases": [
+        {
+          "en": "flash past",
+          "zh": "一闪而过；飞掠而过",
+          "note": "动词 + 副词短语，突出念头停顿极短、转瞬即逝的速度"
+        },
+        {
+          "en": "at once",
+          "zh": "同时；一股脑儿地",
+          "note": "注意此处不是“立刻马上”，而是呼应前文 one at a time，意为“同时并发”"
+        },
+        {
+          "en": "bullet point",
+          "zh": "要点；项目符号条目",
+          "note": "PPT 与文档高频词，指带圆点符号的一条条提纲"
+        }
+      ],
+      "grammar": [
+        {
+          "label": "情态词 may 表可能性 + 冒号并列引语（含省 that 宾语从句）",
+          "tag": "限定与省略",
+          "focus": "several surface thoughts may flash past at once",
+          "body": "情态动词 may 表明这是典型可能发生的心理过程，不强行断言人人必出同样原话。冒号后并列列出三句内心独白作 thoughts 的具体内容说明；第三句引号内 Everyone realizes (that) I don't belong here 省略了引导宾语从句的 that，且 belong 为不及物动词，搭配副词 here 时不加介词 to。"
+        }
+      ]
+    },
+    "p4s4": {
+      "translation": "丹尼斯·格林伯格与克里斯汀·帕德斯基（2016）把其中承载最沉重情绪负荷的那条闪念——在这里即“所有人都看穿我不配待在这儿”——称为“热想法”。",
+      "plainExplain": "说白了：同样是闪过脑海的三句话，情绪杀伤力完全不是一个量级；两位临床专家把那条一碰就烫手、真正点燃羞耻感的念头叫做“热想法”。这句正式给出核心概念“热想法”的定义并精准对号入座。",
+      "readingSteps": [
+        {
+          "role": "主语与谓语动词",
+          "en": "Dennis Greenberger and Christine Padesky (2016) call",
+          "zh": "丹尼斯·格林伯格与克里斯汀·帕德斯基（2016）把……称为"
+        },
+        {
+          "role": "宾语及现在分词定语",
+          "en": "the flash carrying the heaviest emotional charge",
+          "zh": "承载着最沉重情绪负荷的那条闪念"
+        },
+        {
+          "role": "破折号插入同位举例",
+          "en": "—here, \"Everyone realizes I don't belong here\"—",
+          "zh": "——在这里就是“所有人都看穿我不配待在这儿”——"
+        },
+        {
+          "role": "宾语补足语",
+          "en": "the hot thought.",
+          "zh": "热想法。"
+        }
+      ],
+      "vocab": [
+        {
+          "word": "charge",
+          "pos": "n.",
+          "zh": "电荷；情绪能量／负荷",
+          "note": "熟词僻义：不是“收费”或“指控”，而是借物理学“带电量”比喻情绪冲击强度"
+        },
+        {
+          "word": "heaviest",
+          "pos": "adj.",
+          "zh": "最沉重的；分量最重的",
+          "note": "最高级修饰 emotional charge，强调从多条念头中筛出情绪最强烈的那一条"
+        }
+      ],
+      "phrases": [
+        {
+          "en": "emotional charge",
+          "zh": "情绪负荷；情绪能量",
+          "note": "心理学常用搭配，衡量某条想法引发情绪波动的剧烈程度"
+        },
+        {
+          "en": "hot thought",
+          "zh": "热想法",
+          "note": "《理智胜过情感》(Mind Over Mood) 的标志性临床术语，指与核心情绪联系最紧的那条自动思维"
+        }
+      ],
+      "grammar": [
+        {
+          "label": "call + 长宾语 + 破折号插入 + 宾语补足语",
+          "tag": "远距离主干切分",
+          "focus": "call the flash carrying the heaviest emotional charge—here, \"Everyone realizes I don't belong here\"—the hot thought",
+          "body": "本句骨架其实是极简的 call A B（把 A 称为 B），但宾语 A（the flash）后面先接现在分词短语 carrying the heaviest emotional charge 作后置定语，又插入一对破折号点明本例对应哪一句，导致宾补 B（the hot thought）被推到句尾。读长句时先跳过破折号就能一眼抓牢 call ... the hot thought。"
+        }
+      ]
+    },
+    "p4s5": {
+      "translation": "CBT 不会去追着“漏掉一个要点”这类细枝末节的事实打转，而是直奔那条单一的热想法，因为松动核心意义能远比纠缠细节更有效地缓解痛苦。",
+      "plainExplain": "说白了：如果你一直跟自己辩论“刚才声音到底抖了半秒还是两秒”，心情根本好不了；CBT 的聪明之处在于擒贼先擒王，直接处理“我是不是真的不合格”这个核心痛点。这句点明了找热想法的实战价值。",
+      "readingSteps": [
+        {
+          "role": "对比排除状语",
+          "en": "Rather than chasing minor factual details like a skipped bullet point,",
+          "zh": "与其追着“漏掉要点”这类次要事实细节不放，"
+        },
+        {
+          "role": "主句主干",
+          "en": "CBT hunts for that single hot thought",
+          "zh": "CBT 会直寻那唯一一条热想法，"
+        },
+        {
+          "role": "原因状语从句（动名词作主语）",
+          "en": "because shifting the core meaning eases distress far more effectively.",
+          "zh": "因为改变核心意义能远远更有效地缓解痛苦。"
+        }
+      ],
+      "vocab": [
+        {
+          "word": "minor",
+          "pos": "adj.",
+          "zh": "次要的；轻微的",
+          "note": "与后文 core（核心的）形成对照，区分细枝末节与情绪核心"
+        },
+        {
+          "word": "shift",
+          "pos": "v.",
+          "zh": "转变；松动；调整",
+          "note": "此处动名词 shifting 指调整审视角度，而非生硬压制想法"
+        },
+        {
+          "word": "ease",
+          "pos": "v.",
+          "zh": "缓解；减轻",
+          "note": "常见作动词搭配 pain / distress / tension，比 remove 更贴合真实情绪变化"
+        }
+      ],
+      "phrases": [
+        {
+          "en": "rather than chasing",
+          "zh": "与其追着……不放；而不是纠缠于",
+          "note": "Rather than 置句首引出被排除的笨办法，后面接动名词 chasing"
+        },
+        {
+          "en": "hunt for",
+          "zh": "搜寻；精准锁定",
+          "note": "形象传达治疗师和来访者一起在杂乱念头里“定位关键靶点”的过程"
+        },
+        {
+          "en": "far more effectively",
+          "zh": "远远更有效地",
+          "note": "程度副词 far 修饰比较级 more effectively，加强效果差距"
+        }
+      ],
+      "grammar": [
+        {
+          "label": "Rather than 句首对比 + 动名词短语作从句主语",
+          "tag": "动名词主语与比较级",
+          "focus": "because shifting the core meaning eases distress far more effectively",
+          "body": "句首 Rather than chasing... 先排除低效做法，再亮出主句 CBT hunts for...。原因状语从句中，动名词短语 shifting the core meaning 整体充当单数主语，因此谓语动词用第三人称单数 eases；注意 far 在此不是“距离远”，而是修饰比较级 more effectively 的程度副词，意为“……得多”。"
+        }
+      ]
+    },
+    "p5s1": {
+      "translation": "由于自动思维溜走得实在太快，想要实时捕捉它们需要一套刻意的方法，而不能单靠硬撑的意志力。",
+      "plainExplain": "说白了：道理懂了不代表现场就能抓住它——闪念比眨眼还快，光靠暗下决心“下次我要冷静”基本不管用，得有具体的抓手。这句自然承接上一段，开启本段对“实时捕捉方法”的拆解。",
+      "readingSteps": [
+        {
+          "role": "原因状语从句",
+          "en": "Because automatic thoughts slip past so fast,",
+          "zh": "因为自动思维溜过得如此之快，"
+        },
+        {
+          "role": "主句主语（动名词短语）",
+          "en": "catching them in real time",
+          "zh": "实时捕捉它们"
+        },
+        {
+          "role": "主句谓宾与对比",
+          "en": "requires a deliberate method rather than sheer willpower.",
+          "zh": "需要的是一套刻意的方法，而非单纯的意志力。"
+        }
+      ],
+      "vocab": [
+        {
+          "word": "sheer",
+          "pos": "adj.",
+          "zh": "纯粹的；单凭……的",
+          "note": "常与 willpower / luck / force 搭配，强调“只靠蛮力而不讲方法”"
+        },
+        {
+          "word": "willpower",
+          "pos": "n.",
+          "zh": "意志力；毅力",
+          "note": "CBT 一贯强调靠可操作的技能和线索，而不是靠抽象的自控硬扛"
+        }
+      ],
+      "phrases": [
+        {
+          "en": "slip past",
+          "zh": "悄悄溜过；一滑而过",
+          "note": "动词短语，突出自动思维在你不留神时就悄无声息滑走的隐蔽性"
+        },
+        {
+          "en": "in real time",
+          "zh": "实时地；在当下发生时",
+          "note": "原常用于计算机与直播，此处指情绪刚冒头的现场而非事后复盘"
+        }
+      ],
+      "grammar": [
+        {
+          "label": "动名词短语作主语 + 单数谓语一致",
+          "tag": "主谓一致",
+          "focus": "catching them in real time requires a deliberate method",
+          "body": "主句主语是动名词短语 catching them in real time（注意虽然里面含复数代词 them，但真正核心是动名词行为“捕捉”），因此谓语动词必须用第三人称单数 requires。句首 Because 从句交代了难点根源，为下一句“借助身体与情绪信号”埋下因果伏笔。"
+        }
+      ]
+    },
+    "p5s2": {
+      "translation": "因此，CBT 教人们把情绪的突然低落或身体的紧绷感——比如胃部打结或肩膀僵硬——当作一个内置的暂停提示信号。",
+      "plainExplain": "说白了：既然念头太快抓不住，那就反过来顺藤摸瓜——情绪猛地一沉、胃发紧、肩膀僵硬，这些反应最诚实也最明显，正好当成身体自带的“红灯”，一亮就提醒自己先按暂停键。这句给出具体操作的第一步。",
+      "readingSteps": [
+        {
+          "role": "主句主干与不定式宾补",
+          "en": "CBT therefore teaches people to use",
+          "zh": "因此，CBT 教导人们利用"
+        },
+        {
+          "role": "use 的并列宾语",
+          "en": "a sudden mood drop or physical tightness",
+          "zh": "突然的情绪跌落或身体紧绷"
+        },
+        {
+          "role": "破折号举例说明",
+          "en": "—such as a knotted stomach or tense shoulders—",
+          "zh": "——比如胃部打结或肩膀紧绷——"
+        },
+        {
+          "role": "as 引导的角色补足",
+          "en": "as a built-in cue to pause.",
+          "zh": "当作一个内置的暂停提示。"
+        }
+      ],
+      "vocab": [
+        {
+          "word": "knotted",
+          "pos": "adj.",
+          "zh": "打结般的；揪成一团的",
+          "note": "由 knot（结）派生，a knotted stomach 极其地道地形容紧张焦虑时的胃部抽紧感"
+        },
+        {
+          "word": "tense",
+          "pos": "adj.",
+          "zh": "紧绷的；僵硬紧张的",
+          "note": "既可形容肌肉绷紧（tense shoulders），也可形容氛围或心情紧张"
+        },
+        {
+          "word": "cue",
+          "pos": "n.",
+          "zh": "提示信号；触发线索",
+          "note": "心理学和习惯科学高频词，指提醒你启动下一步动作的开关信号"
+        }
+      ],
+      "phrases": [
+        {
+          "en": "mood drop",
+          "zh": "情绪骤降；心情突然低落",
+          "note": "名词修饰名词的紧凑表达，指情绪在几秒内明显下坠的变化"
+        },
+        {
+          "en": "use ... as",
+          "zh": "把……用作；将……当作",
+          "note": "注意中间插入了较长的破折号举例，需跨过破折号把 use 与 as 连起来读"
+        },
+        {
+          "en": "a built-in cue to pause",
+          "zh": "内置的暂停提示信号",
+          "note": "built-in 原指设备出厂自带，这里比喻情绪和身体反应是人体自带的免费警报"
+        }
+      ],
+      "grammar": [
+        {
+          "label": "use A as B 远距离跨破折号搭配 + 不定式作定语",
+          "tag": "远距离搭配",
+          "focus": "use a sudden mood drop or physical tightness—such as a knotted stomach or tense shoulders—as a built-in cue to pause",
+          "body": "动词 teach 后接复合宾语 people to use ... as ...，核心结构是 use A as B（把 A 当作 B 用），其中破折号内的 such as 举例把 A 和 as 隔开了，阅读时要一眼抓到后方的 as 才不会断层。结尾的 to pause 是不定式作后置定语修饰 cue，说明这个信号提示你去做的动作就是“停一下”。"
+        }
+      ]
+    },
+    "p5s3": {
+      "translation": "就在那一刻，你问自己那个经典的 CBT 锚定问题：“就在我感觉到情绪变化之前，脑海里刚刚闪过了什么？”",
+      "plainExplain": "说白了：按下暂停键之后干什么呢？就问自己一句最管用的定海神针式提问——“心情刚掉下来前一秒，我脑子里到底闪过了啥？”这句把 CBT 临床最核心的捕捉问句原汁原味交给了你。",
+      "readingSteps": [
+        {
+          "role": "精准时间状语",
+          "en": "Right at that moment,",
+          "zh": "正好就在那一刻，"
+        },
+        {
+          "role": "主句主干",
+          "en": "you ask the classic CBT anchor question:",
+          "zh": "你提出那个经典的 CBT 锚定问题："
+        },
+        {
+          "role": "直接引语主句",
+          "en": "\"What was just going through my mind",
+          "zh": "“刚才脑海里正闪过什么"
+        },
+        {
+          "role": "引语内时间状语从句",
+          "en": "right before I felt that shift?\"",
+          "zh": "就在我感到那种情绪变化之前？”"
+        }
+      ],
+      "vocab": [
+        {
+          "word": "anchor",
+          "pos": "n./adj.",
+          "zh": "锚；锚定核心的",
+          "note": "名词作定语修饰 question，比喻这个问题像船锚一样能迅速把飘散的注意力定在当下"
+        },
+        {
+          "word": "shift",
+          "pos": "n.",
+          "zh": "变化；骤转",
+          "note": "与 P4 的动词用法不同，此处作名词指刚刚发生的情绪或体感突然转向"
+        }
+      ],
+      "phrases": [
+        {
+          "en": "right at that moment",
+          "zh": "恰好就在那一刻",
+          "note": "right 修饰介词短语强调时机精准，趁热打铁效果最好"
+        },
+        {
+          "en": "go through one's mind",
+          "zh": "从脑海里闪过；在脑中盘旋",
+          "note": "CBT 经典问句中的标志性短语，比单纯问 think 更贴近闪念划过意识的体感"
+        },
+        {
+          "en": "right before",
+          "zh": "就在……前一瞬间",
+          "note": "时间定位极关键，引导你往回倒带半秒，揪出情绪触发前的原始闪念"
+        }
+      ],
+      "grammar": [
+        {
+          "label": "过去进行时回溯瞬间 + before 时间从句精准定位",
+          "tag": "时态与语用",
+          "focus": "What was just going through my mind right before I felt that shift?",
+          "body": "引语中主句使用过去进行时 was just going through，专门捕捉“在情绪变化那一刻正在脑中划过”的瞬间画面，而非事后冷静编造的理由；副词 right 两次出现（right at that moment / right before），都起精准卡点作用，把注意力锁死在情绪拐点之前的一秒。"
+        }
+      ]
+    },
+    "p5s4": {
+      "translation": "把那些确切的字句或画面写下来，就能把一个看不见的后台反射，变成纸上一个可观察的对象，让你用更清醒的头脑去评估它。",
+      "plainExplain": "说白了：光在脑子里想很容易越搅越浑，但只要拿笔把原话或画面写上纸，你就从“陷在情绪里”退成了“站在旁边看这张纸”。这句点出了书写这一步为何能打破自动反应循环。",
+      "readingSteps": [
+        {
+          "role": "动名词短语作主语",
+          "en": "Writing those exact words or images down",
+          "zh": "把那些确切的词句或画面写下来"
+        },
+        {
+          "role": "主句谓语与变化宾语",
+          "en": "turns an invisible background reflex into an observable object on paper",
+          "zh": "会把看不见的后台反射变成纸上可观察的对象，"
+        },
+        {
+          "role": "限制性定语从句",
+          "en": "that you can evaluate with a clearer head.",
+          "zh": "一个你能以更清醒头脑去评估的对象。"
+        }
+      ],
+      "vocab": [
+        {
+          "word": "reflex",
+          "pos": "n.",
+          "zh": "反射；条件反射式反应",
+          "note": "比喻自动思维像膝跳反射一样未经思考就自动触发"
+        },
+        {
+          "word": "observable",
+          "pos": "adj.",
+          "zh": "可观察的；看得见的",
+          "note": "与前面的 invisible（看不见的）形成精准反义对照"
+        },
+        {
+          "word": "evaluate",
+          "pos": "v.",
+          "zh": "评估；审视判断",
+          "note": "CBT 强调客观评估而非盲目批判，为下一段“三类结果辨别”做好铺垫"
+        }
+      ],
+      "phrases": [
+        {
+          "en": "write ... down",
+          "zh": "把……写下来；记录在纸上",
+          "note": "可分离动词短语，此处较长宾语 those exact words or images 放在 write 与 down 之间"
+        },
+        {
+          "en": "turn ... into",
+          "zh": "把……变成；将……转化为",
+          "note": "高频变化搭配 turn A into B，清晰点明书写带来的认知视角切换"
+        },
+        {
+          "en": "with a clearer head",
+          "zh": "用更清醒的头脑",
+          "note": "地道方式状语，a clear head 指不受情绪浪潮裹挟的冷静状态"
+        }
+      ],
+      "grammar": [
+        {
+          "label": "动名词短语作主语 + turn A into B + 定语从句",
+          "tag": "主语与修饰链",
+          "focus": "Writing those exact words or images down turns an invisible background reflex into an observable object on paper",
+          "body": "动名词短语 Writing those exact words or images down 作整句单数主语，因此谓语动词用第三人称单数 turns；注意短语动词 write ... down 的副词小品词 down 放在了长宾语末尾，阅读时不要漏掉它与 Writing 的配对。句末 that you can evaluate... 是定语从句修饰 an observable object（that 在从句中作 evaluate 的宾语），点出“写到纸上”的最终目的是冷静评估。"
+        }
+      ]
+    },
+    "p6s1": {
+      "translation": "关键在于，正如朱迪思·S·贝克（2020）所强调的，把一个念头称作“自动思维”，并不意味着默认它是错误的。",
+      "plainExplain": "说白了：千万别一听说“自动思维”就条件反射地以为它在骗你、全是脑补——“自动”只说明它蹦出来得很快，不代表它一定说错了。这句立下整课最重要的一条科学边界，防止把 CBT 学成盲目自我否定。",
+      "readingSteps": [
+        {
+          "role": "评注副词与非限制性定语从句",
+          "en": "Crucially, as Judith S. Beck (2020) stresses,",
+          "zh": "关键的是，正如朱迪思·S·贝克（2020）所强调的，"
+        },
+        {
+          "role": "主句主语（动名词短语）",
+          "en": "calling a thought automatic",
+          "zh": "把一个念头称作“自动的”"
+        },
+        {
+          "role": "主句谓语与动名词宾语",
+          "en": "does not mean assuming it is false.",
+          "zh": "并不意味着就认定它是假的。"
+        }
+      ],
+      "vocab": [
+        {
+          "word": "crucially",
+          "pos": "adv.",
+          "zh": "关键地；至关重要的是",
+          "note": "句首评注副词，提示读者接下来是一条绝不能遗漏的核心边界"
+        },
+        {
+          "word": "stress",
+          "pos": "v.",
+          "zh": "强调；着重指出",
+          "note": "熟词僻义：此处作动词意为“反复强调”，不是名词“压力”"
+        },
+        {
+          "word": "assume",
+          "pos": "v.",
+          "zh": "默认；未经验证就假定",
+          "note": "强调跳过检验直接下判断，与 CBT 的实证精神相对"
+        }
+      ],
+      "phrases": [
+        {
+          "en": "does not mean doing",
+          "zh": "并不意味着……",
+          "note": "mean + 动名词（assuming）表示“意味着、等同于”，区别于 mean to do（打算做）"
+        },
+        {
+          "en": "call a thought automatic",
+          "zh": "把一个念头归为自动思维",
+          "note": "call + 宾语 + 形容词宾补，精炼表达概念定性"
+        }
+      ],
+      "grammar": [
+        {
+          "label": "as 引导非限制性定语从句 + mean doing 用法",
+          "tag": "as 从句与词义边界",
+          "focus": "as Judith S. Beck (2020) stresses, calling a thought automatic does not mean assuming it is false",
+          "body": "as 引导非限制性定语从句（“正如……所强调的”），指代后面整个主句观点；主句由动名词短语 calling a thought automatic 作主语，谓语用单数否定 does not mean。特别留意 mean 后接动名词 assuming 表示“意味着默认……”，如果误换成 mean to assume 意思就会错变成“打算假定”；assuming 后再省去 that 引出宾语从句 it is false。"
+        }
+      ]
+    },
+    "p6s2": {
+      "translation": "当对照证据加以检验时，一条自动思维通常会落入三种结果之一：明显失真、部分属实却跳到了夸张的定论，或者确实准确。",
+      "plainExplain": "说白了：拿现实证据一照，自动思维一般无非三种结局——纯属跑偏、有几分真但被你无限放大了，或者干脆就是大实话。这句把“不是非黑即白”拆成了可直接拿来用的三格分类法。",
+      "readingSteps": [
+        {
+          "role": "时间状语从句省略结构",
+          "en": "When tested against evidence,",
+          "zh": "当对照证据检验时，"
+        },
+        {
+          "role": "主句主干",
+          "en": "an automatic thought typically falls into one of three outcomes:",
+          "zh": "一条自动思维通常会落入三种结果之一："
+        },
+        {
+          "role": "冒号后三项并列说明",
+          "en": "clearly distorted, partly true yet jumping to an exaggerated verdict, or genuinely accurate.",
+          "zh": "明显失真、部分属实却跳到夸张定论，或确实准确。"
+        }
+      ],
+      "vocab": [
+        {
+          "word": "distorted",
+          "pos": "adj.",
+          "zh": "失真的；扭曲变形的",
+          "note": "过去分词作形容词，CBT 中指与客观事实存在明显偏差的认知"
+        },
+        {
+          "word": "exaggerated",
+          "pos": "adj.",
+          "zh": "夸大的；言过其实的",
+          "note": "由 exaggerate 派生，强调把局部真实小事放大成极端全局判决"
+        },
+        {
+          "word": "genuinely",
+          "pos": "adv.",
+          "zh": "真正地；货真价实地",
+          "note": "修饰 accurate，强调这类念头确实准确反映现实，而非勉强附会"
+        }
+      ],
+      "phrases": [
+        {
+          "en": "test ... against evidence",
+          "zh": "对照证据来检验……",
+          "note": "介词 against 在此表示“以……为标尺做比对核验”，不是“反对”"
+        },
+        {
+          "en": "fall into one of three outcomes",
+          "zh": "落入三种结果之一",
+          "note": "fall into 在分类语境中意为“归入某类”，非常地道"
+        },
+        {
+          "en": "jump to an exaggerated verdict",
+          "zh": "草率跳到夸张的定论",
+          "note": "jump to + conclusion / verdict 指跳过中间证据直接下极端判断"
+        }
+      ],
+      "grammar": [
+        {
+          "label": "When + 过去分词省略 + 冒号三项并列结构",
+          "tag": "状语从句省略",
+          "focus": "When tested against evidence, an automatic thought typically falls into one of three outcomes",
+          "body": "句首 When tested against evidence 省略了主语和 be 动词（完整为 When it is tested against evidence），逻辑主语即主句主语 an automatic thought，与 test 构成被动关系。冒号后三项并列项用 A, B, or C 对应前面的 three outcomes；第二项内用 yet 连接形容词短语 partly true 与现在分词短语 jumping to...，精准传达“前提有真、推论过头”的转折。"
+        }
+      ]
+    },
+    "p6s3": {
+      "translation": "一条令人痛苦的闪念完全可能是针对真实危险、深度疲惫或不公对待的有效警报——这些信号需要的是自我保护或采取行动，而不是纠正自己。",
+      "plainExplain": "说白了：如果一个人连续加班快垮了，或者正在遭受不公平欺压，脑子里闪过“这不对劲、我撑不住了”，这可不是什么认知扭曲，而是保命的警报器——这时候该做的是保护自己、解决现实问题，而不是劝自己“别多想”。这句重点夯实第三类“准确预警”。",
+      "readingSteps": [
+        {
+          "role": "主句主干",
+          "en": "A painful flash can be a valid alert",
+          "zh": "一条令人痛苦的闪念可以成为有效警报，"
+        },
+        {
+          "role": "介词短语标明预警对象",
+          "en": "to real danger, deep exhaustion, or unfair mistreatment",
+          "zh": "指向真实危险、深度疲惫或不公对待——"
+        },
+        {
+          "role": "破折号同位语与定语从句",
+          "en": "—signals that call for protection or action instead of self-correction.",
+          "zh": "这些信号呼唤的是保护或行动，而不是自我纠偏。"
+        }
+      ],
+      "vocab": [
+        {
+          "word": "valid",
+          "pos": "adj.",
+          "zh": "有效的；站得住脚的",
+          "note": "在临床心理学里，valid 表示“符合现实依据、应当被认真对待”"
+        },
+        {
+          "word": "exhaustion",
+          "pos": "n.",
+          "zh": "极度疲惫；精疲力竭",
+          "note": "比普通的 tired 程度更重，指长期透支后的身心枯竭"
+        },
+        {
+          "word": "mistreatment",
+          "pos": "n.",
+          "zh": "虐待；不公正对待",
+          "note": "mis-（不当）+ treatment（对待），提醒不能把遭遇不当对待归咎于自己“想太多”"
+        }
+      ],
+      "phrases": [
+        {
+          "en": "a valid alert to",
+          "zh": "对……的有效警报",
+          "note": "名词 alert 后接介词 to 引出所警示的具体风险"
+        },
+        {
+          "en": "call for",
+          "zh": "需要；呼唤（某种应对）",
+          "note": "高频动词短语，此处意为“在情理上要求采取……行动”，并非“打电话找”"
+        },
+        {
+          "en": "instead of",
+          "zh": "而不是；而非",
+          "note": "明确区分“改变外部处境/自我保护”与“硬改内心想法”两条路径"
+        }
+      ],
+      "grammar": [
+        {
+          "label": "破折号概括同位语 + 定语从句边界对比",
+          "tag": "同位语与情态限定",
+          "focus": "—signals that call for protection or action instead of self-correction",
+          "body": "主句用情态动词 can 表达“完全有可能”，避免把所有痛苦念头一刀切。破折号后的复数名词 signals 作前面三类情形（真实危险、深度疲惫、不公对待）的总括同位语，再由 that 引导定语从句修饰 signals，因先行词是复数，从句谓语用原形 call for，清楚划出“该行动护己、不该自我洗脑”的边界。"
+        }
+      ]
+    },
+    "p6s4": {
+      "translation": "健康的判断力会尊重真实的警示信号，而不是机械地把每一个痛苦的念头都贴上“错误”的标签；同时，科普阅读永远不能替代专业的临床照护。",
+      "plainExplain": "说白了：学 CBT 不是要把自己改造成永远笑嘻嘻的机器，而是分得清哪些是假警报、哪些是真求救；最后也亮明底线——看科普能帮你多一分自我觉察，但真遇到持续痛苦，还是得找专业心理师或精神科医生帮忙。这句收束全篇并明确伦理与临床边界。",
+      "readingSteps": [
+        {
+          "role": "第一分句主干",
+          "en": "Healthy judgment respects real warning signs",
+          "zh": "健康的判断力会尊重真实的警示信号，"
+        },
+        {
+          "role": "对比排除结构",
+          "en": "rather than automatically labeling every painful thought an \"error,\"",
+          "zh": "而不是自动把每个痛苦念头都贴上“错误”的标签，"
+        },
+        {
+          "role": "并列分句（安全边界）",
+          "en": "and educational reading never replaces professional clinical care.",
+          "zh": "并且教育科普阅读永远不能替代专业临床照护。"
+        }
+      ],
+      "vocab": [
+        {
+          "word": "judgment",
+          "pos": "n.",
+          "zh": "判断力；明辨能力",
+          "note": "此处指基于证据与现实的理性权衡，与前文“不加审视地全盘接受”形成全篇首尾呼应"
+        },
+        {
+          "word": "label",
+          "pos": "v.",
+          "zh": "给……贴标签；武断归类",
+          "note": "label A B 结构（把 A 贴标签为 B），与前文 call A B、name A B 属于同类双名词宾补结构"
+        },
+        {
+          "word": "clinical",
+          "pos": "adj.",
+          "zh": "临床的；专业诊疗的",
+          "note": "professional clinical care 指由受训精神科医生或临床心理师提供的规范诊疗"
+        }
+      ],
+      "phrases": [
+        {
+          "en": "warning signs",
+          "zh": "警示信号；预警迹象",
+          "note": "常用搭配，泛指身心发出的需要关注和应对的现实警报"
+        },
+        {
+          "en": "rather than automatically labeling",
+          "zh": "而不是自动地贴标签",
+          "note": "副词 automatically 巧妙呼应本课主题：警惕用另一种“自动化思维”去一刀切否定痛苦"
+        },
+        {
+          "en": "clinical care",
+          "zh": "临床照护；专业诊疗服务",
+          "note": "课程安全边界核心表述，明确科普阅读与专业治疗的界限"
+        }
+      ],
+      "grammar": [
+        {
+          "label": "rather than + 动名词 + label A B 宾补 + 并列总结句",
+          "tag": "结构呼应与绝对限定",
+          "focus": "rather than automatically labeling every painful thought an \"error,\"",
+          "body": "rather than 后接动名词短语 labeling every painful thought an \"error\"，与主句谓语 respects 形成态度对照；注意 label 后直接跟“宾语（every painful thought）+ 名词宾补（an \"error\"）”，引号内的 \"error\" 带出审慎讽刺意味。末尾并列分句使用绝对否定副词 never，斩钉截铁地划清科普学习与专业临床干预之间的安全红线。"
+        }
+      ]
+    }
+  },
+  "visuals": [
+    {
+      "id": "cbt-002-hot-thought-radar",
+      "title": "热想法捕捉仪：从一串闪念里找出真正引爆情绪的那一句",
+      "kind": "interactive",
+      "badge": "热想法捕捉",
+      "anchorPara": "P4",
+      "summary": "切换两个日常场景，检视同一秒闪过的 4 条自动思维（含语言片段与脑海画面），试着找出情绪温度最高的那条“热想法”，体会为何 CBT 直击核心归因而非纠缠细枝末节。",
+      "height": 430,
+      "css": ".ht-wrap{display:flex;flex-direction:column;gap:10px;padding:10px;color:var(--foreground);font-family:-apple-system,BlinkMacSystemFont,'PingFang SC','Microsoft YaHei',sans-serif;}\n.ht-top{display:flex;justify-content:space-between;align-items:center;gap:8px;flex-wrap:wrap;}\n.ht-label{font-size:11px;font-weight:700;color:var(--muted-foreground);letter-spacing:.2px;}\n.ht-scene-tabs{display:grid;grid-template-columns:1fr 1fr;gap:6px;}\n.ht-tab{min-height:36px;padding:6px 10px;border-radius:9px;border:1px solid var(--border);background:var(--card);color:var(--foreground);font-size:11.5px;font-weight:650;text-align:left;cursor:pointer;line-height:1.35;transition:all .15s;}\n.ht-tab.on{background:color-mix(in srgb,var(--primary) 14%,var(--card));border-color:var(--primary);color:var(--primary);}\n.ht-ctx{padding:8px 11px;border-radius:9px;border:1px solid var(--border);background:var(--secondary);font-size:11.5px;line-height:1.5;color:var(--foreground);}\n.ht-ctx-tag{display:inline-block;padding:1px 6px;border-radius:999px;font-size:10px;font-weight:700;background:color-mix(in srgb,var(--primary) 16%,transparent);color:var(--primary);margin-right:6px;}\n.ht-bar-head{display:flex;justify-content:space-between;align-items:center;gap:6px;flex-wrap:wrap;}\n.ht-act-btn{min-height:34px;padding:4px 10px;border-radius:8px;border:1px solid var(--border);background:var(--card);color:var(--foreground);font-size:11px;font-weight:600;cursor:pointer;transition:all .15s;}\n.ht-act-btn.primary{border-color:var(--primary);background:color-mix(in srgb,var(--primary) 12%,var(--card));color:var(--primary);}\n.ht-grid{display:grid;grid-template-columns:1fr 1fr;gap:8px;}\n.ht-card{display:flex;flex-direction:column;gap:6px;min-height:84px;padding:9px 10px;border-radius:10px;border:1.5px solid var(--border);background:var(--card);color:var(--foreground);text-align:left;cursor:pointer;transition:all .15s;}\n.ht-card:hover{border-color:var(--primary);}\n.ht-card.selected{border-color:var(--primary);background:color-mix(in srgb,var(--primary) 7%,var(--card));}\n.ht-card.is-hot.revealed{border-color:var(--error);background:color-mix(in srgb,var(--error) 8%,var(--card));}\n.ht-card-meta{display:flex;justify-content:space-between;align-items:center;gap:4px;flex-wrap:wrap;}\n.ht-pill{display:inline-block;padding:1px 6px;border-radius:999px;font-size:10px;font-weight:700;}\n.ht-pill.verbal{background:color-mix(in srgb,var(--primary) 14%,transparent);color:var(--primary);}\n.ht-pill.image{background:color-mix(in srgb,var(--warning) 18%,transparent);color:var(--warning);}\n.ht-pill.cat-hot{background:color-mix(in srgb,var(--error) 16%,transparent);color:var(--error);}\n.ht-pill.cat-warn{background:color-mix(in srgb,var(--warning) 16%,transparent);color:var(--warning);}\n.ht-pill.cat-neutral{background:var(--secondary);color:var(--muted-foreground);}\n.ht-text{font-size:11.5px;line-height:1.45;font-weight:600;color:var(--foreground);}\n.ht-meter-wrap{display:flex;align-items:center;gap:6px;margin-top:auto;}\n.ht-track{flex:1;height:7px;border-radius:999px;background:var(--secondary);overflow:hidden;border:1px solid var(--border);}\n.ht-fill{height:100%;border-radius:999px;transition:width .25s ease;}\n.ht-fill.hot{background:var(--error);}\n.ht-fill.warn{background:var(--warning);}\n.ht-fill.cool{background:var(--muted-foreground);}\n.ht-temp-num{font-size:10.5px;font-weight:700;min-width:44px;text-align:right;color:var(--muted-foreground);}\n.ht-temp-num.hot{color:var(--error);}\n.ht-feedback{padding:10px 11px;border-radius:10px;border:1px solid var(--border);background:color-mix(in srgb,var(--secondary) 65%,var(--card));font-size:11.5px;line-height:1.58;}\n.ht-feedback.hit{border-color:var(--success);background:color-mix(in srgb,var(--success) 9%,var(--card));}\n.ht-feedback.miss{border-color:var(--warning);background:color-mix(in srgb,var(--warning) 9%,var(--card));}\n.ht-fb-title{font-weight:700;margin-bottom:4px;font-size:12px;}\n.ht-feedback.hit .ht-fb-title{color:var(--success);}\n.ht-feedback.miss .ht-fb-title{color:var(--warning);}\n.ht-note{margin:0;font-size:10.5px;line-height:1.45;color:var(--muted-foreground);}\n@media (max-width:430px){.ht-scene-tabs,.ht-grid{grid-template-columns:1fr;}}",
+      "html": "<div class=\"ht-wrap\">\n  <div class=\"ht-label\">第 1 步：选择一个日常情绪触发场景</div>\n  <div class=\"ht-scene-tabs\" id=\"sceneTabs\" role=\"tablist\" aria-label=\"选择场景\">\n    <button type=\"button\" class=\"ht-tab on\" data-scene=\"slide\" role=\"tab\" aria-selected=\"true\">① 季度团队汇报卡壳一页 PPT</button>\n    <button type=\"button\" class=\"ht-tab\" data-scene=\"msg\" role=\"tab\" aria-selected=\"false\">② 发给朋友的长消息半天没回</button>\n  </div>\n\n  <div class=\"ht-ctx\" id=\"sceneCtx\"></div>\n\n  <div class=\"ht-bar-head\">\n    <div class=\"ht-label\" id=\"stepHint\">第 2 步：点击你认为情绪最烫的那条“热想法”</div>\n    <button type=\"button\" class=\"ht-act-btn primary\" id=\"toggleRevealBtn\">透视全部情绪温度</button>\n  </div>\n\n  <div class=\"ht-grid\" id=\"flashGrid\" role=\"group\" aria-label=\"同时闪过的四条自动思维\"></div>\n\n  <div class=\"ht-feedback\" id=\"feedbackBox\"></div>\n\n  <p class=\"ht-note\">教学示意说明：以上 2 组情境与 0–100 情绪温度条均依据 Greenberger &amp; Padesky (2016) 热想法框架与 Judith Beck (2020) 自动思维特征编写，用于直观对比，非临床量表实测分。</p>\n</div>",
+      "js": "const SCENES = {\n  slide: {\n    ctxTag: '正文场景 · P4',\n    ctxText: '季度团队汇报时，资深同事隔着会议桌注视着你，你在某一页幻灯片上突然嘴瓢卡壳。胸口瞬间发紧，羞耻感涌上来。',\n    flashes: [\n      {\n        id: 's1',\n        form: '语言片段',\n        formKey: 'verbal',\n        temp: 25,\n        cat: '事实观察',\n        catKey: 'neutral',\n        isHot: false,\n        text: '“My voice shook.”（我刚才声音发抖了。）',\n        explain: '这是对生理细节的客观记录（情绪温度 25/100）。声音抖一下本身并不会让你羞耻到想逃离会议室；如果只纠缠“声音到底抖没抖”，很难真正让情绪降温。'\n      },\n      {\n        id: 's2',\n        form: '语言片段',\n        formKey: 'verbal',\n        temp: 30,\n        cat: '事实观察',\n        catKey: 'neutral',\n        isHot: false,\n        text: '“I skipped a bullet point.”（我漏讲了一个要点。）',\n        explain: '这只是局部操作失误的陈述（情绪温度 30/100）。漏掉一个要点本来补一句就能过去，它只是导火索，并不是引爆强烈羞耻的核心炸药。'\n      },\n      {\n        id: 's3',\n        form: '语言片段',\n        formKey: 'verbal',\n        temp: 88,\n        cat: '热想法 · 核心归因',\n        catKey: 'hot',\n        isHot: true,\n        text: '“Everyone realizes I don\\u2019t belong here.”（所有人都看穿我不配坐在这儿。）',\n        explain: '命中本场景的“热想法”（情绪温度 88/100）！它把一次局部卡壳瞬间升级成对个人资格的全局判决。CBT 优先锁定这一句检验证据，因为松动核心意义才能真正缓解羞耻感。'\n      },\n      {\n        id: 's4',\n        form: '脑海画面',\n        formKey: 'image',\n        temp: 45,\n        cat: '夸张推论 · 视觉预演',\n        catKey: 'warn',\n        isHot: false,\n        text: '【脑海画面】瞬间浮现自己僵在幕布前一片空白、安静会议室里所有目光紧盯自己的特写镜头。',\n        explain: '典型视觉型自动思维（Judith Beck, 2020；情绪温度 45/100）。这种逼真画面会明显拉高紧张度，但驱动它反复重播的底层核心归因，依然是“大家看穿我不属于这里”。'\n      }\n    ]\n  },\n  msg: {\n    ctxTag: '生活迁移场景',\n    ctxText: '你鼓起勇气给很在意的朋友发了一段走心长消息，6 小时过去依然没有任何回复。胃部微微发紧，焦虑和委屈同时涌上心头。',\n    flashes: [\n      {\n        id: 'm1',\n        form: '语言片段',\n        formKey: 'verbal',\n        temp: 22,\n        cat: '事实观察',\n        catKey: 'neutral',\n        isHot: false,\n        text: '“It has been six hours with no reply.”（已经六小时没回了。）',\n        explain: '这是可核对的客观时间事实（情绪温度 22/100）。六小时未回可能只是对方在开会、开车或想晚点认真回，单靠这条事实并不自带强烈委屈。'\n      },\n      {\n        id: 'm2',\n        form: '语言片段',\n        formKey: 'verbal',\n        temp: 40,\n        cat: '夸张推论 · 自我挑错',\n        catKey: 'warn',\n        isHot: false,\n        text: '“Maybe I wrote way too much.”（我是不是写得太长太啰嗦了。）',\n        explain: '开始转向自责猜测（情绪温度 40/100），但仍停留在对消息篇幅的局部不安，还没触及真正让人难受的核心害怕。'\n      },\n      {\n        id: 'm3',\n        form: '脑海画面',\n        formKey: 'image',\n        temp: 55,\n        cat: '夸张推论 · 视觉预演',\n        catKey: 'warn',\n        isHot: false,\n        text: '【脑海画面】脑中闪过对方皱着眉划掉对话框、满脸不耐烦把手机反扣在桌上的画面。',\n        explain: '极具迷惑性的脑海画面（情绪温度 55/100）！大脑脑补出的厌烦特写让人感觉“仿佛亲眼看见”，把焦虑推高一大截，但它仍是核心关系担忧的视觉投影。'\n      },\n      {\n        id: 'm4',\n        form: '语言片段',\n        formKey: 'verbal',\n        temp: 86,\n        cat: '热想法 · 核心归因',\n        catKey: 'hot',\n        isHot: true,\n        text: '“They\\u2019re finally tired of me and pulling away.”（对方终于厌烦我、想疏远我了。）',\n        explain: '命中本场景的“热想法”（情绪温度 86/100）！它直接把“暂未回复”读心成“关系破裂与被嫌弃”。先抓住这一句核对过往真实互动证据，比反复刷手机数时间有效得多。'\n      }\n    ]\n  }\n};\n\nlet currentScene = 'slide';\nlet selectedId = '';\nlet revealAll = false;\nconst inspected = { slide: new Set(), msg: new Set() };\n\nconst sceneTabs = document.getElementById('sceneTabs');\nconst sceneCtx = document.getElementById('sceneCtx');\nconst flashGrid = document.getElementById('flashGrid');\nconst feedbackBox = document.getElementById('feedbackBox');\nconst toggleRevealBtn = document.getElementById('toggleRevealBtn');\nconst stepHint = document.getElementById('stepHint');\n\nfunction tempClass(item) {\n  if (item.isHot) return 'hot';\n  if (item.temp >= 40) return 'warn';\n  return 'cool';\n}\n\nfunction render() {\n  const sc = SCENES[currentScene];\n  sceneTabs.querySelectorAll('.ht-tab').forEach(btn => {\n    const active = btn.dataset.scene === currentScene;\n    btn.classList.toggle('on', active);\n    btn.setAttribute('aria-selected', String(active));\n  });\n\n  sceneCtx.innerHTML = '<span class=\"ht-ctx-tag\">' + sc.ctxTag + '</span>' + sc.ctxText;\n  toggleRevealBtn.textContent = revealAll ? '恢复盲测隐藏温度' : '透视全部情绪温度';\n  stepHint.textContent = revealAll\n    ? '已展开全部情绪温度 · 点击任意卡片可细看 CBT 拆解'\n    : '第 2 步：点击你认为情绪最烫的那条“热想法”（含 3 条语言片段 + 1 个脑海画面）';\n\n  const seenSet = inspected[currentScene];\n  flashGrid.innerHTML = sc.flashes.map(item => {\n    const showData = revealAll || seenSet.has(item.id);\n    const isSel = selectedId === item.id;\n    const tCls = tempClass(item);\n    const catPill = showData\n      ? '<span class=\"ht-pill cat-' + item.catKey + '\">' + item.cat + '</span>'\n      : '<span class=\"ht-pill cat-neutral\">点击检验温度</span>';\n    const meterHtml = showData\n      ? '<div class=\"ht-meter-wrap\"><div class=\"ht-track\"><div class=\"ht-fill ' + tCls + '\" style=\"width:' + item.temp + '%\"></div></div><span class=\"ht-temp-num ' + (item.isHot ? 'hot' : '') + '\">' + item.temp + ' / 100</span></div>'\n      : '<div class=\"ht-meter-wrap\"><div class=\"ht-track\"><div class=\"ht-fill cool\" style=\"width:0%\"></div></div><span class=\"ht-temp-num\">待检测</span></div>';\n    return (\n      '<button type=\"button\" class=\"ht-card' +\n      (isSel ? ' selected' : '') +\n      (item.isHot ? ' is-hot' : '') +\n      (showData ? ' revealed' : '') +\n      '\" data-fid=\"' + item.id + '\">' +\n        '<div class=\"ht-card-meta\">' +\n          '<span class=\"ht-pill ' + item.formKey + '\">' + item.form + '</span>' +\n          catPill +\n        '</div>' +\n        '<div class=\"ht-text\">' + item.text + '</div>' +\n        meterHtml +\n      '</button>'\n    );\n  }).join('');\n\n  const selItem = sc.flashes.find(f => f.id === selectedId);\n  if (!selItem) {\n    feedbackBox.className = 'ht-feedback';\n    feedbackBox.innerHTML =\n      '<div class=\"ht-fb-title\">开始辨别：同一秒冒出的 4 条闪念，哪一条才是情绪主引擎？</div>' +\n      '<div>先凭直觉点击上方 4 张卡片中的任意一张试试看；也可以直接点「透视全部情绪温度」，一次看清<strong>事实观察</strong>、<strong>脑海画面</strong>与<strong>热想法核心归因</strong>的温差。</div>';\n  } else if (selItem.isHot) {\n    feedbackBox.className = 'ht-feedback hit';\n    feedbackBox.innerHTML =\n      '<div class=\"ht-fb-title\">✓ 精准捕获热想法（' + selItem.temp + ' / 100 · ' + selItem.cat + '）</div>' +\n      '<div>' + selItem.explain + ' 已自动展开本场景其余闪念温度，方便你横向比较。</div>';\n  } else {\n    feedbackBox.className = 'ht-feedback miss';\n    feedbackBox.innerHTML =\n      '<div class=\"ht-fb-title\">这条还不是最烫的“热想法”（' + selItem.temp + ' / 100 · ' + selItem.form + ' · ' + selItem.cat + '）</div>' +\n      '<div>' + selItem.explain + ' 再找找看，哪一句把这件事直接升级成了对自我或关系的沉重判决？</div>';\n  }\n}\n\nsceneTabs.addEventListener('click', e => {\n  const btn = e.target.closest('[data-scene]');\n  if (!btn) return;\n  currentScene = btn.dataset.scene;\n  selectedId = '';\n  revealAll = false;\n  render();\n});\n\nflashGrid.addEventListener('click', e => {\n  const card = e.target.closest('[data-fid]');\n  if (!card) return;\n  const fid = card.dataset.fid;\n  selectedId = fid;\n  inspected[currentScene].add(fid);\n  const item = SCENES[currentScene].flashes.find(f => f.id === fid);\n  if (item && item.isHot) {\n    revealAll = true;\n  }\n  render();\n});\n\ntoggleRevealBtn.addEventListener('click', () => {\n  revealAll = !revealAll;\n  if (!revealAll) {\n    inspected[currentScene].clear();\n    selectedId = '';\n  }\n  render();\n});\n\nrender();"
+    },
+    {
+      "id": "cbt-002-dual-stream-anatomy",
+      "title": "贝克的‘双轨思维’发现与自动思维三类性质辨别",
+      "kind": "svg",
+      "badge": "双轨解剖",
+      "anchorPara": "P2",
+      "summary": "上方展示贝克在 50 vs 31 临床对照中发现的双轨思维流及实时捕捉链条；下方对照 Judith Beck (2020) 提出的三类评估结局，牢记“自动 ≠ 必然错误”。",
+      "svg": "<svg viewBox=\"0 0 560 350\" xmlns=\"http://www.w3.org/2000/svg\" font-family=\"-apple-system,BlinkMacSystemFont,'PingFang SC','Microsoft YaHei',sans-serif\">\n  <defs>\n    <marker id=\"arr-p\" viewBox=\"0 0 10 10\" refX=\"8\" refY=\"5\" markerWidth=\"6\" markerHeight=\"6\" orient=\"auto-start-reverse\">\n      <path d=\"M 0 1 L 10 5 L 0 9 z\" fill=\"var(--primary)\"/>\n    </marker>\n    <marker id=\"arr-w\" viewBox=\"0 0 10 10\" refX=\"8\" refY=\"5\" markerWidth=\"6\" markerHeight=\"6\" orient=\"auto-start-reverse\">\n      <path d=\"M 0 1 L 10 5 L 0 9 z\" fill=\"var(--warning)\"/>\n    </marker>\n  </defs>\n\n  <!-- Section 1 Header -->\n  <text x=\"12\" y=\"19\" font-size=\"11.5\" font-weight=\"700\" fill=\"var(--muted-foreground)\">一、贝克的“双轨思维”发现与实时捕捉链条（Beck 1963 / 1964）</text>\n\n  <!-- Track 1: Surface spoken stream -->\n  <rect x=\"12\" y=\"28\" width=\"234\" height=\"44\" rx=\"9\" fill=\"var(--secondary)\" stroke=\"var(--border)\"/>\n  <text x=\"22\" y=\"45\" font-size=\"10.5\" font-weight=\"700\" fill=\"var(--muted-foreground)\">表层轨道 · 口头表达流</text>\n  <text x=\"22\" y=\"62\" font-size=\"10\" fill=\"var(--foreground)\">大声自由联想 / 团队汇报 / 日常交谈</text>\n\n  <!-- Empirical Anchor Box (Top Right) -->\n  <rect x=\"260\" y=\"28\" width=\"288\" height=\"44\" rx=\"9\" fill=\"var(--card)\" stroke=\"var(--primary)\" stroke-opacity=\"0.4\"/>\n  <text x=\"270\" y=\"45\" font-size=\"10.5\" font-weight=\"700\" fill=\"var(--primary)\">Beck (1963) 临床对照证据</text>\n  <text x=\"270\" y=\"62\" font-size=\"10\" fill=\"var(--muted-foreground)\">50 名抑郁 vs 31 名非抑郁患者：抑郁组高频涌现自责闪念</text>\n\n  <!-- Parallel indicator -->\n  <line x1=\"20\" y1=\"81\" x2=\"238\" y2=\"81\" stroke=\"var(--border)\" stroke-dasharray=\"4 3\"/>\n  <rect x=\"74\" y=\"73\" width=\"110\" height=\"16\" rx=\"8\" fill=\"var(--card)\" stroke=\"var(--border)\"/>\n  <text x=\"129\" y=\"84.5\" text-anchor=\"middle\" font-size=\"9.5\" font-weight=\"600\" fill=\"var(--muted-foreground)\">同一时刻 · 平行运行</text>\n\n  <!-- Track 2: Rapid unspoken automatic thought stream -->\n  <rect x=\"12\" y=\"94\" width=\"234\" height=\"96\" rx=\"10\" fill=\"var(--card)\" stroke=\"var(--error)\" stroke-opacity=\"0.6\" stroke-width=\"1.2\"/>\n  <rect x=\"12\" y=\"94\" width=\"234\" height=\"23\" rx=\"10\" fill=\"var(--error)\" fill-opacity=\"0.14\"/>\n  <text x=\"22\" y=\"109.5\" font-size=\"10.5\" font-weight=\"700\" fill=\"var(--error)\">隐秘平行轨道 · 自动思维流</text>\n\n  <rect x=\"20\" y=\"124\" width=\"104\" height=\"42\" rx=\"7\" fill=\"var(--secondary)\" stroke=\"var(--border)\"/>\n  <text x=\"72\" y=\"140\" text-anchor=\"middle\" font-size=\"10\" font-weight=\"700\" fill=\"var(--foreground)\">电报式词句</text>\n  <text x=\"72\" y=\"156\" text-anchor=\"middle\" font-size=\"9.5\" fill=\"var(--muted-foreground)\">“笨蛋”“他很不耐烦”</text>\n\n  <rect x=\"132\" y=\"124\" width=\"106\" height=\"42\" rx=\"7\" fill=\"var(--secondary)\" stroke=\"var(--border)\"/>\n  <text x=\"185\" y=\"140\" text-anchor=\"middle\" font-size=\"10\" font-weight=\"700\" fill=\"var(--foreground)\">生动脑海画面</text>\n  <text x=\"185\" y=\"156\" text-anchor=\"middle\" font-size=\"9.5\" fill=\"var(--muted-foreground)\">僵在众人前大脑空白</text>\n\n  <text x=\"129\" y=\"182\" text-anchor=\"middle\" font-size=\"9.5\" fill=\"var(--muted-foreground)\">自发冒出 · 意识边缘 · 常被当作既定事实</text>\n\n  <!-- Arrow: Track 2 -> Mood Drop Cue -->\n  <line x1=\"246\" y1=\"142\" x2=\"258\" y2=\"142\" stroke=\"var(--warning)\" stroke-width=\"1.6\" marker-end=\"url(#arr-w)\"/>\n\n  <!-- Step A: Sudden mood drop / physical cue -->\n  <rect x=\"260\" y=\"94\" width=\"130\" height=\"96\" rx=\"10\" fill=\"var(--card)\" stroke=\"var(--warning)\" stroke-opacity=\"0.65\" stroke-width=\"1.2\"/>\n  <rect x=\"260\" y=\"94\" width=\"130\" height=\"23\" rx=\"10\" fill=\"var(--warning)\" fill-opacity=\"0.16\"/>\n  <text x=\"325\" y=\"109.5\" text-anchor=\"middle\" font-size=\"10.5\" font-weight=\"700\" fill=\"var(--warning)\">情绪骤降 · 内部线索</text>\n  <text x=\"270\" y=\"135\" font-size=\"10\" fill=\"var(--foreground)\">先感到情绪猛地一沉</text>\n  <text x=\"270\" y=\"152\" font-size=\"10\" fill=\"var(--foreground)\">胃部打结 · 肩膀发僵</text>\n  <rect x=\"268\" y=\"163\" width=\"114\" height=\"19\" rx=\"6\" fill=\"var(--warning)\" fill-opacity=\"0.12\"/>\n  <text x=\"325\" y=\"176\" text-anchor=\"middle\" font-size=\"9.5\" font-weight=\"600\" fill=\"var(--warning)\">将其视为暂停警报</text>\n\n  <!-- Arrow: Cue -> Pause & Ask -->\n  <line x1=\"390\" y1=\"142\" x2=\"402\" y2=\"142\" stroke=\"var(--primary)\" stroke-width=\"1.6\" marker-end=\"url(#arr-p)\"/>\n\n  <!-- Step B: Pause & Ask Anchor Question -->\n  <rect x=\"404\" y=\"94\" width=\"144\" height=\"96\" rx=\"10\" fill=\"var(--card)\" stroke=\"var(--primary)\" stroke-opacity=\"0.65\" stroke-width=\"1.2\"/>\n  <rect x=\"404\" y=\"94\" width=\"144\" height=\"23\" rx=\"10\" fill=\"var(--primary)\" fill-opacity=\"0.14\"/>\n  <text x=\"476\" y=\"109.5\" text-anchor=\"middle\" font-size=\"10.5\" font-weight=\"700\" fill=\"var(--primary)\">暂停并提出锚定问题</text>\n  <text x=\"414\" y=\"135\" font-size=\"10\" font-weight=\"600\" fill=\"var(--foreground)\">“刚才情绪变化前一秒，</text>\n  <text x=\"414\" y=\"151\" font-size=\"10\" font-weight=\"600\" fill=\"var(--foreground)\">脑海里闪过了什么？”</text>\n  <rect x=\"412\" y=\"163\" width=\"128\" height=\"19\" rx=\"6\" fill=\"var(--primary)\" fill-opacity=\"0.12\"/>\n  <text x=\"476\" y=\"176\" text-anchor=\"middle\" font-size=\"9.5\" font-weight=\"600\" fill=\"var(--primary)\">写上纸 → 变可检验对象</text>\n\n  <!-- Section Divider -->\n  <line x1=\"12\" y1=\"202\" x2=\"548\" y2=\"202\" stroke=\"var(--border)\" stroke-opacity=\"0.7\"/>\n\n  <!-- Section 2 Header -->\n  <text x=\"12\" y=\"219\" font-size=\"11.5\" font-weight=\"700\" fill=\"var(--muted-foreground)\">二、科学评估边界：自动思维 ≠ 必然错误（Judith S. Beck, 2020 三类分流）</text>\n\n  <!-- Box 1: Clearly Distorted -->\n  <rect x=\"12\" y=\"229\" width=\"172\" height=\"111\" rx=\"10\" fill=\"var(--card)\" stroke=\"var(--error)\" stroke-opacity=\"0.55\"/>\n  <rect x=\"12\" y=\"229\" width=\"172\" height=\"24\" rx=\"10\" fill=\"var(--error)\" fill-opacity=\"0.14\"/>\n  <text x=\"98\" y=\"245\" text-anchor=\"middle\" font-size=\"11\" font-weight=\"700\" fill=\"var(--error)\">① 明显失真</text>\n  <text x=\"22\" y=\"272\" font-size=\"10\" fill=\"var(--foreground)\">当下极具真实感，但与证据</text>\n  <text x=\"22\" y=\"287\" font-size=\"10\" fill=\"var(--foreground)\">明显相悖（如草率读心）</text>\n  <rect x=\"20\" y=\"303\" width=\"156\" height=\"27\" rx=\"7\" fill=\"var(--error)\" fill-opacity=\"0.12\"/>\n  <text x=\"98\" y=\"320\" text-anchor=\"middle\" font-size=\"10\" font-weight=\"700\" fill=\"var(--error)\">检验事实 · 修正偏差</text>\n\n  <!-- Box 2: Partly True, Exaggerated Verdict -->\n  <rect x=\"194\" y=\"229\" width=\"172\" height=\"111\" rx=\"10\" fill=\"var(--card)\" stroke=\"var(--warning)\" stroke-opacity=\"0.6\"/>\n  <rect x=\"194\" y=\"229\" width=\"172\" height=\"24\" rx=\"10\" fill=\"var(--warning)\" fill-opacity=\"0.16\"/>\n  <text x=\"280\" y=\"245\" text-anchor=\"middle\" font-size=\"11\" font-weight=\"700\" fill=\"var(--warning)\">② 部分属实 · 过度推论</text>\n  <text x=\"204\" y=\"272\" font-size=\"10\" fill=\"var(--foreground)\">抓住了一点真实小失误，却</text>\n  <text x=\"204\" y=\"287\" font-size=\"10\" fill=\"var(--foreground)\">一下跳到“我不配”极端结论</text>\n  <rect x=\"202\" y=\"303\" width=\"156\" height=\"27\" rx=\"7\" fill=\"var(--warning)\" fill-opacity=\"0.14\"/>\n  <text x=\"280\" y=\"320\" text-anchor=\"middle\" font-size=\"10\" font-weight=\"700\" fill=\"var(--warning)\">拆分客观事实与夸张结论</text>\n\n  <!-- Box 3: Accurate Alert -->\n  <rect x=\"376\" y=\"229\" width=\"172\" height=\"111\" rx=\"10\" fill=\"var(--card)\" stroke=\"var(--success)\" stroke-opacity=\"0.6\"/>\n  <rect x=\"376\" y=\"229\" width=\"172\" height=\"24\" rx=\"10\" fill=\"var(--success)\" fill-opacity=\"0.15\"/>\n  <text x=\"462\" y=\"245\" text-anchor=\"middle\" font-size=\"11\" font-weight=\"700\" fill=\"var(--success)\">③ 真实准确预警</text>\n  <text x=\"386\" y=\"272\" font-size=\"10\" fill=\"var(--foreground)\">准确提示真实危险、深度过</text>\n  <text x=\"386\" y=\"287\" font-size=\"10\" fill=\"var(--foreground)\">劳或不公对待，不是思想错</text>\n  <rect x=\"384\" y=\"303\" width=\"156\" height=\"27\" rx=\"7\" fill=\"var(--success)\" fill-opacity=\"0.14\"/>\n  <text x=\"462\" y=\"320\" text-anchor=\"middle\" font-size=\"10\" font-weight=\"700\" fill=\"var(--success)\">尊重信号 · 护己解决问题</text>\n</svg>"
+    }
+  ],
+  "queued": true,
+  "answers": {},
+  "notes": [],
+  "addedAt": "2026-12-23T20:46:45.832678+08:00"
+}

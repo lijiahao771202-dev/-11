@@ -501,6 +501,71 @@
         "createdAt": "2026-12-16T18:33:24+08:00",
         "updatedAt": "2026-12-16T18:33:24+08:00"
       }
+    ],
+    "knowledge-game-psychology-009": [
+      {
+        "id": "53d729f9-5c6b-4574-8b0a-c041d3e1de50",
+        "label": "P1",
+        "start": 181,
+        "end": 194,
+        "color": "question",
+        "createdAt": "2026-12-19T13:25:09+08:00",
+        "updatedAt": "2026-12-19T13:25:09+08:00"
+      },
+      {
+        "id": "da8a2ffc-b757-4691-bbfa-58c306bae6be",
+        "label": "P1",
+        "start": 8,
+        "end": 45,
+        "color": "question",
+        "createdAt": "2026-12-19T13:25:16+08:00",
+        "updatedAt": "2026-12-19T13:25:16+08:00"
+      },
+      {
+        "id": "be6f8280-db6c-4ddb-a7e1-c58187942aab",
+        "label": "P1",
+        "start": 407,
+        "end": 417,
+        "color": "question",
+        "createdAt": "2026-12-19T13:26:30+08:00",
+        "updatedAt": "2026-12-19T13:26:30+08:00"
+      },
+      {
+        "id": "416d6ccf-3139-4aac-b34c-8fa9c50aa1d6",
+        "label": "P1",
+        "start": 419,
+        "end": 531,
+        "color": "difficult",
+        "createdAt": "2026-12-19T13:30:19+08:00",
+        "updatedAt": "2026-12-19T13:30:19+08:00"
+      },
+      {
+        "id": "6256f33f-2241-49a4-b8bc-ca30e22506b4",
+        "label": "P2",
+        "start": 321,
+        "end": 327,
+        "color": "question",
+        "createdAt": "2026-12-19T13:33:14+08:00",
+        "updatedAt": "2026-12-19T13:33:14+08:00"
+      },
+      {
+        "id": "16beda46-c697-4352-b109-912d253d0a7e",
+        "label": "P3",
+        "start": 101,
+        "end": 125,
+        "color": "difficult",
+        "createdAt": "2026-12-19T13:44:06+08:00",
+        "updatedAt": "2026-12-19T13:44:06+08:00"
+      },
+      {
+        "id": "effbfcc2-a78c-4eeb-bf3b-9017f8a20c6a",
+        "label": "P6",
+        "start": 81,
+        "end": 89,
+        "color": "question",
+        "createdAt": "2026-12-19T14:01:35+08:00",
+        "updatedAt": "2026-12-19T14:01:35+08:00"
+      }
     ]
   }
 }

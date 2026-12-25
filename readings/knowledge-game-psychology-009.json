@@ -1,0 +1,1481 @@
+{
+  "id": "knowledge-game-psychology-009",
+  "title": "The Trust Game: When Do People Risk Going First?",
+  "level": "知识课程 · 博弈心理学",
+  "subtitle": "第 9 课｜信任博弈与互惠心理：人们什么时候愿意先交出信任？",
+  "knowledgeCourse": "game-psychology",
+  "exam": {
+    "type": "other"
+  },
+  "authorship": {
+    "assistant": "Antigravity"
+  },
+  "source": {
+    "kind": "original",
+    "materialLabel": "博弈心理学 · 信任博弈与互惠心理",
+    "passageLabel": "第 09 课 · 行为博弈论与社会偏好",
+    "publisher": "参考 Berg, Dickhaut & McCabe (1995)、Johnson & Mislin (2011) 及 Bohnet & Zeckhauser (2004)",
+    "library": [
+      {
+        "url": "https://doi.org/10.1006/game.1995.1027",
+        "label": "Berg, Dickhaut & McCabe (1995) · Games and Economic Behavior (Trust, Reciprocity, and Social History)"
+      },
+      {
+        "url": "https://doi.org/10.1016/j.joep.2011.05.007",
+        "label": "Johnson & Mislin (2011) · Journal of Economic Psychology (Trust Games: A Meta-Analysis)"
+      },
+      {
+        "url": "https://doi.org/10.1016/j.jebo.2003.11.004",
+        "label": "Bohnet & Zeckhauser (2004) · Journal of Economic Behavior & Organization (Trust, Risk and Betrayal)"
+      }
+    ],
+    "setNumberNote": "本课以投资博弈（信任博弈）为主线，结合 Berg 等 1995 年经典实验、Johnson & Mislin 2011 年 162 项重复实验荟萃分析及 Bohnet & Zeckhauser 2004 年背叛厌恶对照实验，分析人们为何愿意先承担风险以及何时会收回信任。"
+  },
+  "paragraphs": [
+    {
+      "label": "P1",
+      "sentences": [
+        {
+          "sid": "p1s1",
+          "html": "Imagine handing a stranger part of your money with no contract, no guarantee, and no chance to meet again."
+        },
+        {
+          "sid": "p1s2",
+          "html": "In 1995, Joyce Berg, John Dickhaut, and Kevin McCabe turned that everyday leap of faith into a clean lab experiment called the trust game."
+        },
+        {
+          "sid": "p1s3",
+          "html": "Each pair of players was placed in separate rooms: Player A received ten dollars and could send any amount to Player B, knowing the experimenter would triple it on the way."
+        },
+        {
+          "sid": "p1s4",
+          "html": "Player B could then return as much or as little of that tripled sum as she pleased, keeping the rest for herself."
+        }
+      ]
+    },
+    {
+      "label": "P2",
+      "sentences": [
+        {
+          "sid": "p2s1",
+          "html": "If you look backward from the end of the game, pure self-interest predicts a bleak standstill."
+        },
+        {
+          "sid": "p2s2",
+          "html": "Because the interaction is anonymous and happens only once, a selfish Player B has zero incentive to send even a single dollar back."
+        },
+        {
+          "sid": "p2s3",
+          "html": "Anticipating that betrayal, a rational Player A should keep all ten dollars and send nothing at all."
+        },
+        {
+          "sid": "p2s4",
+          "html": "In real life, this logic would freeze countless useful deals, from lending tools to a new neighbor to paying a freelancer before work begins."
+        }
+      ]
+    },
+    {
+      "label": "P3",
+      "sentences": [
+        {
+          "sid": "p3s1",
+          "html": "Yet real people refused to play by the textbook script."
+        },
+        {
+          "sid": "p3s2",
+          "html": "In the baseline treatment of the 1995 study, thirty out of thirty-two senders transferred a positive amount, sending an average of $5.16."
+        },
+        {
+          "sid": "p3s3",
+          "html": "Receivers responded with genuine reciprocity, returning an average of $4.66 even though no rule forced them to share a cent."
+        },
+        {
+          "sid": "p3s4",
+          "html": "Sixteen years later, a meta-analysis by Noel Johnson and Alexandra Mislin reviewed 162 replications covering more than 23,000 participants worldwide."
+        },
+        {
+          "sid": "p3s5",
+          "html": "Across those studies, senders trusted strangers with roughly fifty percent of their stake on average, while receivers returned about thirty-seven percent of the tripled pot."
+        }
+      ]
+    },
+    {
+      "label": "P4",
+      "sentences": [
+        {
+          "sid": "p4s1",
+          "html": "Still, sending money in a lab looks generous until you ask whether trust is really just a financial gamble."
+        },
+        {
+          "sid": "p4s2",
+          "html": "In 2004, Iris Bohnet and Richard Zeckhauser tested that exact question by comparing a human trustee against a random device with identical odds."
+        },
+        {
+          "sid": "p4s3",
+          "html": "Their result was striking: people demanded a much higher chance of a good outcome when the risk came from a human partner than when it came from a coin flip or lottery."
+        },
+        {
+          "sid": "p4s4",
+          "html": "Psychologists call this extra hesitation betrayal aversion—being cheated by someone you trusted hurts more than suffering the same loss from pure bad luck."
+        }
+      ]
+    },
+    {
+      "label": "P5",
+      "sentences": [
+        {
+          "sid": "p5s1",
+          "html": "If people dislike betrayal so strongly, why do they still go first so often?"
+        },
+        {
+          "sid": "p5s2",
+          "html": "Part of the answer lies in social history and conditional reciprocity."
+        },
+        {
+          "sid": "p5s3",
+          "html": "When Berg and her colleagues showed later participants how earlier players had actually behaved, the pattern of sends and returns became more coordinated around fairness norms."
+        },
+        {
+          "sid": "p5s4",
+          "html": "People do not trust blindly; they watch cues about whether the other side tends to reward good faith or exploit it."
+        },
+        {
+          "sid": "p5s5",
+          "html": "Moreover, sending a moderate amount in a tripled game creates new value, giving many receivers a psychological nudge to repay a fair partner."
+        }
+      ]
+    },
+    {
+      "label": "P6",
+      "sentences": [
+        {
+          "sid": "p6s1",
+          "html": "Notice the clear boundary here: warm lab averages do not mean blind trust always pays off."
+        },
+        {
+          "sid": "p6s2",
+          "html": "In the original 1995 baseline, senders handed over $5.16 and got back only $4.66 on average, meaning trusters actually took a modest net loss as a group."
+        },
+        {
+          "sid": "p6s3",
+          "html": "Cross-study evidence also shows that trust varies with stakes, anonymity, local norms, and whether players can punish broken promises."
+        },
+        {
+          "sid": "p6s4",
+          "html": "That is why healthy societies do not rely on goodwill alone: contracts, escrow accounts, and public reviews lower the fear of betrayal so people can afford to go first."
+        }
+      ]
+    }
+  ],
+  "questions": [],
+  "sentenceAnalysis": {
+    "p1s1": {
+      "translation": "想象一下，把你的一部分钱交给一个陌生人——没有合同，没有担保，也没有再见面的机会。",
+      "plainExplain": "说白了就是：先脑补一个现实里挺吓人的场景——没有保障、一锤子买卖，你还要不要先把钱掏出去？这是全文开篇，用来让读者瞬间抓住“信任”到底冒了什么险。",
+      "readingSteps": [
+        {
+          "role": "祈使句主干（动名词作宾语）",
+          "en": "Imagine handing a stranger part of your money",
+          "zh": "想象把你的一部分钱交给一个陌生人"
+        },
+        {
+          "role": "伴随条件介词短语（三重否定）",
+          "en": "with no contract, no guarantee, and no chance to meet again.",
+          "zh": "在没有合同、没有担保、也没有再见面机会的情况下。"
+        }
+      ],
+      "vocab": [
+        {
+          "word": "guarantee",
+          "pos": "n.",
+          "zh": "担保；保证",
+          "note": "这里指事后能兜底或赔付的制度保障，与 contract 并列"
+        }
+      ],
+      "phrases": [
+        {
+          "en": "hand sb. sth.",
+          "zh": "把某物递交到某人手里",
+          "note": "双宾语结构，a stranger 是间接宾语，part of your money 是直接宾语"
+        },
+        {
+          "en": "no chance to do sth.",
+          "zh": "没有机会做某事",
+          "note": "不定式 to meet again 作后置定语修饰 chance"
+        }
+      ],
+      "grammar": [
+        {
+          "label": "imagine + doing 与并列排比",
+          "tag": "高频结构",
+          "focus": "Imagine handing a stranger part of your money",
+          "body": "动词 imagine 后必须接动名词 handing（不能用 to hand）；后面的 with 引导三个并列的 no + 名词短语，反复强调“零约束、零回头”的极端一次性条件。"
+        }
+      ]
+    },
+    "p1s2": {
+      "translation": "1995 年，乔伊斯·伯格、约翰·迪克奥特和凯文·麦凯布把这种日常的信任飞跃，变成了一个简洁的实验室博弈，称为“信任博弈”。",
+      "plainExplain": "上句抛出日常直觉，这句马上交代研究出处：三位学者把“先掏钱赌一把”抽象成了干净可控的实验游戏，这样就能真正量出人到底有多愿意信别人。",
+      "readingSteps": [
+        {
+          "role": "时间状语",
+          "en": "In 1995,",
+          "zh": "在 1995 年，"
+        },
+        {
+          "role": "主语与谓语动词",
+          "en": "Joyce Berg, John Dickhaut, and Kevin McCabe turned",
+          "zh": "三位学者把……变成了"
+        },
+        {
+          "role": "宾语",
+          "en": "that everyday leap of faith",
+          "zh": "那种日常的信任冒险"
+        },
+        {
+          "role": "宾语补足语（含过去分词定语）",
+          "en": "into a clean lab experiment called the trust game.",
+          "zh": "一个名叫“信任博弈”的简洁实验室实验。"
+        }
+      ],
+      "vocab": [
+        {
+          "word": "clean",
+          "pos": "adj.",
+          "zh": "简洁明了的；干扰少的",
+          "note": "熟词僻义：科研语境里 clean 不指“干净卫生”，而指实验设计纯粹、没有多余干扰变量"
+        }
+      ],
+      "phrases": [
+        {
+          "en": "leap of faith",
+          "zh": "信任之跃；凭信心冒的一步险",
+          "note": "高频习语，指缺乏十足把握仍选择相信并迈出第一步"
+        },
+        {
+          "en": "turn A into B",
+          "zh": "把 A 转化为 B",
+          "note": "注意 turn 与 into 的远距离搭配，中间隔着名词短语 A"
+        }
+      ],
+      "grammar": [
+        {
+          "label": "过去分词短语作后置定语",
+          "tag": "结构切分",
+          "focus": "a clean lab experiment called the trust game",
+          "body": "called the trust game 是省略了 which was 的被动定语，修饰前面的 experiment；阅读时先抓主干 turned A into B，再补出 B 的名称。"
+        }
+      ]
+    },
+    "p1s3": {
+      "translation": "每一对参与者被分在不同房间：A 拿到十美元，可以把任意金额转给 B，而且知道实验者会在途中把这笔钱变成三倍。",
+      "plainExplain": "规则其实特别好懂：A 手里 10 块钱，寄出去 4 块到 B 手里就会自动膨胀成 12 块——也就是说，只要两人配合，“蛋糕”就能做大三倍。",
+      "readingSteps": [
+        {
+          "role": "主句一（实验分组）",
+          "en": "Each pair of players was placed in separate rooms:",
+          "zh": "每对玩家被安排在各自房间："
+        },
+        {
+          "role": "主句二（A 的选择）",
+          "en": "Player A received ten dollars and could send any amount to Player B,",
+          "zh": "A 拿到十美元，并可转任意金额给 B，"
+        },
+        {
+          "role": "现在分词伴随状语（含省略 that 的宾语从句）",
+          "en": "knowing the experimenter would triple it on the way.",
+          "zh": "同时知道实验者会在途中将其翻三倍。"
+        }
+      ],
+      "vocab": [
+        {
+          "word": "triple",
+          "pos": "v.",
+          "zh": "使变成三倍",
+          "note": "此处作及物动词，宾语 it 回指 A 转出的金额 any amount"
+        }
+      ],
+      "phrases": [
+        {
+          "en": "each pair of",
+          "zh": "每一对",
+          "note": "each pair 作主语时谓语动词用单数 was placed，不要被复数 players 带偏"
+        },
+        {
+          "en": "on the way",
+          "zh": "在途中；在传递过程中",
+          "note": "形象说明钱从 A 传给 B 的那一刻被乘以 3"
+        }
+      ],
+      "grammar": [
+        {
+          "label": "主谓一致与现在分词伴随状语",
+          "tag": "易错点",
+          "focus": "Each pair of players was placed",
+          "body": "主语核心词是单数 pair 而非复数 players，所以谓语用 was；句尾 knowing 表达 A 决策时已知晓的前提，后面省略了引导宾语从句的 that，且 it 指转出的那笔钱。"
+        }
+      ]
+    },
+    "p1s4": {
+      "translation": "随后，B 可以从这笔变成三倍的钱里随意退回或多或少的金额，剩下的归自己所有。",
+      "plainExplain": "这下球完全踢到 B 脚下了：钱变三倍进了 B 的口袋，但规则没强制他必须还钱——他想分一半也行，一分不退直接揣走也完全合法。",
+      "readingSteps": [
+        {
+          "role": "主句主语与谓语",
+          "en": "Player B could then return",
+          "zh": "B 随后可以退回"
+        },
+        {
+          "role": "宾语与比较结构",
+          "en": "as much or as little of that tripled sum as she pleased,",
+          "zh": "那笔三倍总额中她想退的任意多或少，"
+        },
+        {
+          "role": "现在分词结果伴随状语",
+          "en": "keeping the rest for herself.",
+          "zh": "把剩余部分留给自己。"
+        }
+      ],
+      "vocab": [
+        {
+          "word": "sum",
+          "pos": "n.",
+          "zh": "金额；总数",
+          "note": "常指一笔钱的总额，that tripled sum 指翻了三倍后的总金额"
+        }
+      ],
+      "phrases": [
+        {
+          "en": "as much or as little ... as sb. pleased",
+          "zh": "随心所欲地给多或给少",
+          "note": "两组 as ... as 共用末尾的 as she pleased，表示选择权完全在 B 手里"
+        },
+        {
+          "en": "keep the rest for oneself",
+          "zh": "把剩下的留给自己",
+          "note": "the rest 指退回之后留在 B 手上的余额"
+        }
+      ],
+      "grammar": [
+        {
+          "label": "共用比较连词与现在分词伴随",
+          "tag": "结构切分",
+          "focus": "as much or as little of that tripled sum as she pleased",
+          "body": "much 和 little 共用介词短语 of that tripled sum 以及末尾状语从句 as she pleased（她乐意给多少）；keeping the rest 是顺带说明退回动作后的归属结果。"
+        }
+      ]
+    },
+    "p2s1": {
+      "translation": "如果你从博弈的终点往回推演，纯粹的自利假设会预测出一个令人沮丧的僵局。",
+      "plainExplain": "这里直接调用了第 2 课学过的“逆向归纳”——先看最后一步 B 会怎么做，再倒推 A 该怎么做。结果推出来的结论冷冰冰的：谁都别动。",
+      "readingSteps": [
+        {
+          "role": "条件状语从句",
+          "en": "If you look backward from the end of the game,",
+          "zh": "如果你从博弈终点往回看，"
+        },
+        {
+          "role": "主句主干",
+          "en": "pure self-interest predicts a bleak standstill.",
+          "zh": "纯粹的自利会预测出一个暗淡的僵局。"
+        }
+      ],
+      "vocab": [
+        {
+          "word": "bleak",
+          "pos": "adj.",
+          "zh": "暗淡的；没有希望的",
+          "note": "形容前景糟糕，强调合作彻底冻住"
+        },
+        {
+          "word": "standstill",
+          "pos": "n.",
+          "zh": "停滞；僵局",
+          "note": "由 stand + still 合成，指双方卡在原地、合作无法发生"
+        }
+      ],
+      "phrases": [
+        {
+          "en": "look backward from",
+          "zh": "从……往回看／倒推",
+          "note": "对应博弈论核心方法 backward induction（逆向归纳）"
+        },
+        {
+          "en": "pure self-interest",
+          "zh": "纯粹的自利",
+          "note": "指完全只顾自己钱包、不考虑公平或愧疚的经典理性人假设"
+        }
+      ],
+      "grammar": [
+        {
+          "label": "真实条件句与抽象主语",
+          "tag": "句法分析",
+          "focus": "pure self-interest predicts a bleak standstill",
+          "body": "主语不是具体的人，而是抽象理论假设 pure self-interest（纯粹自利），搭配动词 predicts 表示“该模型得出的理论预言是……”；不要误读成情绪心理描写。"
+        }
+      ]
+    },
+    "p2s2": {
+      "translation": "由于这次互动是匿名的，而且只发生一次，一个自私的 B 没有任何动力退回哪怕一美元。",
+      "plainExplain": "原因很直白：反正谁也不认识谁，以后也不会再碰面，退钱只会让自己少赚，那纯自私的 B 肯定一毛不拔。这是给上句的“僵局”补上第一步推理。",
+      "readingSteps": [
+        {
+          "role": "原因状语从句",
+          "en": "Because the interaction is anonymous and happens only once,",
+          "zh": "因为互动是匿名的且只发生一次，"
+        },
+        {
+          "role": "主句主干",
+          "en": "a selfish Player B has zero incentive",
+          "zh": "自私的 B 毫无动机"
+        },
+        {
+          "role": "不定式定语（强调极小数量）",
+          "en": "to send even a single dollar back.",
+          "zh": "去退回哪怕一美元。"
+        }
+      ],
+      "vocab": [
+        {
+          "word": "anonymous",
+          "pos": "adj.",
+          "zh": "匿名的",
+          "note": "排除了声誉和面子影响，是实验控制变量的关键"
+        },
+        {
+          "word": "incentive",
+          "pos": "n.",
+          "zh": "激励；动力",
+          "note": "博弈论高频词，后常接 to do sth."
+        }
+      ],
+      "phrases": [
+        {
+          "en": "have zero incentive to do",
+          "zh": "完全没有动力做某事",
+          "note": "zero 比 no 语气更强，突出纯金钱收益上的零回报"
+        },
+        {
+          "en": "send ... back",
+          "zh": "退回；寄回",
+          "note": "短语动词被宾语 even a single dollar 隔开，注意末尾小品词 back"
+        }
+      ],
+      "grammar": [
+        {
+          "label": "even 加强否定与短语动词分隔",
+          "tag": "动词短语边界",
+          "focus": "to send even a single dollar back",
+          "body": "to send ... back 是修饰 incentive 的后置定语，其中副词小品词 back 被较长宾语 even a single dollar 推到了句末；even 配合 zero 表示“连一丁点儿（一美元）都不会退”。"
+        }
+      ]
+    },
+    "p2s3": {
+      "translation": "预见到这种背叛，理性的 A 就应该留住全部十美元，一分也不转出去。",
+      "plainExplain": "上句推完 B 不会还钱，这句自然轮到 A 做出反应：既然知道寄出去就是肉包子打狗，那干脆死守自己那 10 块钱。",
+      "readingSteps": [
+        {
+          "role": "现在分词原因状语",
+          "en": "Anticipating that betrayal,",
+          "zh": "预见到那种背叛，"
+        },
+        {
+          "role": "主句主语与第一谓语",
+          "en": "a rational Player A should keep all ten dollars",
+          "zh": "理性的 A 应该留着全部十美元"
+        },
+        {
+          "role": "并列谓语",
+          "en": "and send nothing at all.",
+          "zh": "并且完全不转出任何钱。"
+        }
+      ],
+      "vocab": [
+        {
+          "word": "anticipate",
+          "pos": "v.",
+          "zh": "预料；预见",
+          "note": "强调提前算到对方的下一步行为并据此做决定"
+        },
+        {
+          "word": "betrayal",
+          "pos": "n.",
+          "zh": "背叛；失信",
+          "note": "动词为 betray，此处指 B 独吞三倍金额、不予回报"
+        }
+      ],
+      "phrases": [
+        {
+          "en": "nothing at all",
+          "zh": "一分都没有；根本什么都不",
+          "note": "at all 放在否定代词 nothing 后面加强完全否定语气"
+        }
+      ],
+      "grammar": [
+        {
+          "label": "现在分词作原因状语及情态词共享",
+          "tag": "省略陷阱",
+          "focus": "Anticipating that betrayal, a rational Player A should keep",
+          "body": "句首 Anticipating 的逻辑主语与主句主语 a rational Player A 一致，表示“因为预料到”；and 后的 send 与 keep 共享情态动词 should，表示理论上的最优推断。"
+        }
+      ]
+    },
+    "p2s4": {
+      "translation": "在现实生活中，这种逻辑会冻结无数本该双赢的交易——小到借工具给新邻居，大到项目开工前先付定金给自由职业者。",
+      "plainExplain": "作者把实验室拉回生活：如果人人都按纯自私剧本演，很多本来能互相帮衬、一起赚钱的合作根本就不会开始。",
+      "readingSteps": [
+        {
+          "role": "地点／语境状语",
+          "en": "In real life,",
+          "zh": "在现实生活中，"
+        },
+        {
+          "role": "主句主干",
+          "en": "this logic would freeze countless useful deals,",
+          "zh": "这种逻辑会冻结无数有益的交易，"
+        },
+        {
+          "role": "from A doing ... to B doing ... 举例跨度",
+          "en": "from lending tools to a new neighbor to paying a freelancer before work begins.",
+          "zh": "从借工具给新邻居，到工作开始前先付钱给自由职业者。"
+        }
+      ],
+      "vocab": [
+        {
+          "word": "freeze",
+          "pos": "v.",
+          "zh": "冻结；使停摆",
+          "note": "比喻义，呼应前文的 standstill（僵局）"
+        }
+      ],
+      "phrases": [
+        {
+          "en": "from A doing ... to B doing ...",
+          "zh": "从……到……",
+          "note": "注意第二个 to 是介词，不是不定式符号，所以后面跟动名词 paying"
+        },
+        {
+          "en": "countless useful deals",
+          "zh": "无数双赢的交易／合作",
+          "note": "deal 不只指大生意，也可指日常的互利约定"
+        }
+      ],
+      "grammar": [
+        {
+          "label": "虚拟情态与长距离 from ... doing ... to ... doing",
+          "tag": "重点复现",
+          "focus": "from lending tools to a new neighbor to paying a freelancer",
+          "body": "注意句中连续出现了两个 to：第一个 to（to a new neighbor）属于 lend sth. to sb.；第二个 to（to paying）才与句前的 from 配对构成“从……到……”，切勿看串。would 表示“按这种逻辑推演的话将会……”。"
+        }
+      ]
+    },
+    "p3s1": {
+      "translation": "然而，真实的人拒绝照着教科书上的剧本出牌。",
+      "plainExplain": "全文第一个大转折来了！理论预测大家一毛不拔，但实验一跑起来，真实人类根本没这么冷血。",
+      "readingSteps": [
+        {
+          "role": "转折副词",
+          "en": "Yet",
+          "zh": "然而，"
+        },
+        {
+          "role": "主句主干",
+          "en": "real people refused to play by the textbook script.",
+          "zh": "真实的人拒绝按照教科书剧本行动。"
+        }
+      ],
+      "vocab": [
+        {
+          "word": "script",
+          "pos": "n.",
+          "zh": "剧本；预设套路",
+          "note": "此处比喻经济学教科书里的纯自利预测"
+        }
+      ],
+      "phrases": [
+        {
+          "en": "play by the script",
+          "zh": "按剧本出牌；循规蹈矩",
+          "note": "类似 play by the rules（按规则行事），生动的隐喻表达"
+        }
+      ],
+      "grammar": [
+        {
+          "label": "转折连接词 Yet 与一般过去时",
+          "tag": "语篇衔接",
+          "focus": "Yet real people refused to play",
+          "body": "Yet 放在句首直接推翻前一段的理论推导；用一般过去时 refused 是为了引出下面即将汇报的历史实验真实结果。"
+        }
+      ]
+    },
+    "p3s2": {
+      "translation": "在 1995 年研究的基准对照组中，32 位发送者里有 30 位都转出了正数金额，平均转出 5.16 美元。",
+      "plainExplain": "用真实数字说话：理论说 0 元，结果 94% 的人（32 人里 30 人）都愿意先掏钱，而且平均掏了一半多——5.16 美元。这就是最经典的反直觉证据。",
+      "readingSteps": [
+        {
+          "role": "范围状语",
+          "en": "In the baseline treatment of the 1995 study,",
+          "zh": "在 1995 年研究的基准实验组中，"
+        },
+        {
+          "role": "主句主干",
+          "en": "thirty out of thirty-two senders transferred a positive amount,",
+          "zh": "32 名发送者中有 30 名转出了正数金额，"
+        },
+        {
+          "role": "现在分词补充结果",
+          "en": "sending an average of $5.16.",
+          "zh": "平均转出 5.16 美元。"
+        }
+      ],
+      "vocab": [
+        {
+          "word": "baseline",
+          "pos": "n./adj.",
+          "zh": "基准（的）；对照（的）",
+          "note": "experimental baseline treatment 指未加额外信息干预的基础实验条件"
+        },
+        {
+          "word": "transfer",
+          "pos": "v.",
+          "zh": "转移；转账",
+          "note": "比 send 更具金融/实验感，避免与后文 sending 重复"
+        }
+      ],
+      "phrases": [
+        {
+          "en": "out of",
+          "zh": "在……之中",
+          "note": "thirty out of thirty-two 表达比例，相当于 30/32"
+        },
+        {
+          "en": "an average of",
+          "zh": "平均为……",
+          "note": "后接具体数字金额，指所有发送者的均值"
+        }
+      ],
+      "grammar": [
+        {
+          "label": "数量比例主语与现在分词补充说明",
+          "tag": "数据解读",
+          "focus": "sending an average of $5.16",
+          "body": "逗号后的 sending an average of $5.16 是现在分词短语，补充说明前面那 32 位发送者整体转出的平均金额，不是单独另发生了一个动作。"
+        }
+      ]
+    },
+    "p3s3": {
+      "translation": "接收者也用真诚的互惠做出了回应：哪怕没有任何规则强迫他们分出一分钱，他们平均还是退回了 4.66 美元。",
+      "plainExplain": "不仅 A 敢先给，B 也没有全贪掉，平均退回了 4.66 块。这里顺便埋下一个细节伏笔：5.16 换回 4.66，后面第 6 段会告诉你这个微妙差距意味着什么。",
+      "readingSteps": [
+        {
+          "role": "主句主干",
+          "en": "Receivers responded with genuine reciprocity,",
+          "zh": "接收者用真诚的互惠作出回应，"
+        },
+        {
+          "role": "现在分词补充数据",
+          "en": "returning an average of $4.66",
+          "zh": "平均退回 4.66 美元，"
+        },
+        {
+          "role": "让步状语从句",
+          "en": "even though no rule forced them to share a cent.",
+          "zh": "尽管没有规则强迫他们分出一分钱。"
+        }
+      ],
+      "vocab": [
+        {
+          "word": "reciprocity",
+          "pos": "n.",
+          "zh": "互惠；投桃报李",
+          "note": "行为博弈论核心概念，形容“你对我好，我也回报你”的心理倾向"
+        }
+      ],
+      "phrases": [
+        {
+          "en": "respond with",
+          "zh": "以……作出回应",
+          "note": "后接抽象名词表示回应的态度或方式"
+        },
+        {
+          "en": "share a cent",
+          "zh": "分出一分钱",
+          "note": "配合 no rule 强调“连最低限度的回报义务都没有”"
+        }
+      ],
+      "grammar": [
+        {
+          "label": "even though 让步状语从句",
+          "tag": "逻辑衔接",
+          "focus": "even though no rule forced them to share a cent",
+          "body": "even though 引导完整句子（主语 no rule + 谓语 forced），说明“退回 4.66 美元”是在毫无外部强制力的情况下自愿发生的，反衬互惠心理的力量。"
+        }
+      ]
+    },
+    "p3s4": {
+      "translation": "十六年后，诺埃尔·约翰逊和亚历山德拉·米斯林做了一项荟萃分析，汇总了全球覆盖超过 23,000 名参与者的 162 项重复实验。",
+      "plainExplain": "光靠一个 32 对人的小实验还不够硬，所以这里搬出“重量级证据”——162 次重复实验、两万多号人，证明信任博弈里的互惠不是偶然巧合。",
+      "readingSteps": [
+        {
+          "role": "时间状语",
+          "en": "Sixteen years later,",
+          "zh": "十六年后，"
+        },
+        {
+          "role": "主句主干",
+          "en": "a meta-analysis by Noel Johnson and Alexandra Mislin reviewed 162 replications",
+          "zh": "两位学者的荟萃分析汇总了 162 项重复实验"
+        },
+        {
+          "role": "现在分词后置定语",
+          "en": "covering more than 23,000 participants worldwide.",
+          "zh": "覆盖全球超过 23,000 名参与者。"
+        }
+      ],
+      "vocab": [
+        {
+          "word": "meta-analysis",
+          "pos": "n.",
+          "zh": "荟萃分析；元分析",
+          "note": "把多项独立研究的数据合起来做统计汇总的方法，证据等级很高"
+        },
+        {
+          "word": "replication",
+          "pos": "n.",
+          "zh": "重复实验；复现研究",
+          "note": "在心理学与经济学里，用相同方法再做一遍来验证旧结论是否可靠"
+        }
+      ],
+      "phrases": [
+        {
+          "en": "more than",
+          "zh": "超过",
+          "note": "准确传达样本规模下限，不要漏掉限定"
+        }
+      ],
+      "grammar": [
+        {
+          "label": "现在分词作后置定语",
+          "tag": "结构切分",
+          "focus": "162 replications covering more than 23,000 participants",
+          "body": "covering 修饰紧邻的 162 replications，相当于 which covered；它说明这 162 项实验加在一起总共覆盖了多少人，而非仅指某个单篇研究。"
+        }
+      ]
+    },
+    "p3s5": {
+      "translation": "在这些研究中，发送者平均会把大约百分之五十的本金托付给陌生人，而接收者平均会退回三倍总金额的大约百分之三十七。",
+      "plainExplain": "这句把大样本结论压成两个好记的数：给一半（~50%），退回翻三倍后那一大锅钱的约 37%（算下来 0.5×3×0.37 ≈ 0.555，刚好多一点点回本）。",
+      "readingSteps": [
+        {
+          "role": "范围状语",
+          "en": "Across those studies,",
+          "zh": "在这些研究中，"
+        },
+        {
+          "role": "第一分句（发送者比例）",
+          "en": "senders trusted strangers with roughly fifty percent of their stake on average,",
+          "zh": "发送者平均把大约 50% 的本金托付给陌生人，"
+        },
+        {
+          "role": "while 对比分句（接收者比例）",
+          "en": "while receivers returned about thirty-seven percent of the tripled pot.",
+          "zh": "而接收者退回三倍总金额的大约 37%。"
+        }
+      ],
+      "vocab": [
+        {
+          "word": "stake",
+          "pos": "n.",
+          "zh": "本金；赌注；筹码",
+          "note": "此处指实验发给发送者的初始资金"
+        },
+        {
+          "word": "pot",
+          "pos": "n.",
+          "zh": "奖金池；总金额",
+          "note": "熟词僻义：博弈和扑克里 pot 指桌面上的总筹码池，这里指翻三倍后的那笔钱"
+        }
+      ],
+      "phrases": [
+        {
+          "en": "trust sb. with sth.",
+          "zh": "把某物托付给某人；在某事上信赖某人",
+          "note": "固定介词搭配，记住 trust 人 with 物"
+        },
+        {
+          "en": "on average",
+          "zh": "平均来说",
+          "note": "注意与 roughly / about 一起限定统计均值，不代表每个人都精确给出 50%"
+        }
+      ],
+      "grammar": [
+        {
+          "label": "while 对比并列与分母陷阱",
+          "tag": "限定词避坑",
+          "focus": "about thirty-seven percent of the tripled pot",
+          "body": "while 在此表示前后两种角色的对照（并非“当……时”）；特别注意 37% 的分母是 of the tripled pot（翻三倍后的总金额），而不是发送者最初给出的本金，读懂分母才能算对回报。"
+        }
+      ]
+    },
+    "p4s1": {
+      "translation": "不过，实验室里寄钱看起来很慷慨，直到你追问一个问题：这种信任本质上是不是只是一场金融赌博？",
+      "plainExplain": "作者开始拆得更深了——这是“第 2 层追问”。A 把钱寄出去，到底是因为“相信人品”，还是单纯觉得“反正翻三倍，赌一把划得来”？",
+      "readingSteps": [
+        {
+          "role": "主句",
+          "en": "Still, sending money in a lab looks generous",
+          "zh": "不过，在实验室寄钱看起来挺慷慨"
+        },
+        {
+          "role": "时间转折状语从句（含宾语从句）",
+          "en": "until you ask whether trust is really just a financial gamble.",
+          "zh": "直到你问：信任是不是真的只是一场财务赌博。"
+        }
+      ],
+      "vocab": [
+        {
+          "word": "gamble",
+          "pos": "n.",
+          "zh": "赌博；冒险行为",
+          "note": "这里指纯粹计算赔率和概率的风险下注"
+        }
+      ],
+      "phrases": [
+        {
+          "en": "looks generous",
+          "zh": "看起来慷慨",
+          "note": "系动词 look 暗示表面印象，为后面揭开更深心理机制做铺垫"
+        }
+      ],
+      "grammar": [
+        {
+          "label": "句首 Still 的转折作用与 whether 宾语从句",
+          "tag": "逻辑衔接",
+          "focus": "Still, sending money in a lab looks generous",
+          "body": "Still 位于句首且后接逗号时表示“尽管如此／不过”，不是“仍然”；whether 引导 ask 的宾语从句，提出一个待实验检验的“是不是……”二选一问题。"
+        }
+      ]
+    },
+    "p4s2": {
+      "translation": "2004 年，伊丽丝·博内特和理查德·泽克豪泽检验了正是这个问题：他们把人类受托人与赔率完全相同的随机装置放在一起比较。",
+      "plainExplain": "这个实验设计太巧了：一组决定钱归谁的是“活生生的人”，另一组决定钱归谁的是“摇奖机”，但赢钱的概率一模一样。这样就能剥出“人”本身带来的心理重量。",
+      "readingSteps": [
+        {
+          "role": "时间状语",
+          "en": "In 2004,",
+          "zh": "在 2004 年，"
+        },
+        {
+          "role": "主句主干",
+          "en": "Iris Bohnet and Richard Zeckhauser tested that exact question",
+          "zh": "两位学者检验了正是那个问题"
+        },
+        {
+          "role": "by 方式状语（compare A against B）",
+          "en": "by comparing a human trustee against a random device with identical odds.",
+          "zh": "通过把人类受托人与赔率相同的随机装置做比较。"
+        }
+      ],
+      "vocab": [
+        {
+          "word": "trustee",
+          "pos": "n.",
+          "zh": "受托人；被信任的一方",
+          "note": "由 trust + -ee（动作承受者）构成，指信任博弈里拿到钱的 Player B"
+        },
+        {
+          "word": "odds",
+          "pos": "n.",
+          "zh": "概率；胜算；赔率",
+          "note": "常以复数形式出现，identical odds 指完全相同的成功概率"
+        }
+      ],
+      "phrases": [
+        {
+          "en": "compare A against B",
+          "zh": "将 A 与 B 对照比较",
+          "note": "against 强调两组条件的直接对比"
+        }
+      ],
+      "grammar": [
+        {
+          "label": "介词短语作后置定语与方式状语",
+          "tag": "结构切分",
+          "focus": "with identical odds",
+          "body": "by comparing ... 说明检验问题的方式；末尾 with identical odds 同时限定对比双方在概率条件上完全一致，确保实验变量只剩下“对手是不是人”。"
+        }
+      ]
+    },
+    "p4s3": {
+      "translation": "他们的结果非常鲜明：当风险来自人类伙伴时，人们要求好结果出现的概率要高得多——远远高于风险来自抛硬币或抽奖的时候。",
+      "plainExplain": "反直觉点来了！同样的亏钱概率，如果是老天爷掷硬币让你输，你或许还能接受；如果是你信任的人故意坑你，你需要高得多的胜算才肯点头。",
+      "readingSteps": [
+        {
+          "role": "总括句",
+          "en": "Their result was striking:",
+          "zh": "他们的结果十分显著："
+        },
+        {
+          "role": "主句（比较级）",
+          "en": "people demanded a much higher chance of a good outcome",
+          "zh": "人们要求高得多的好结果概率"
+        },
+        {
+          "role": "when 状语一",
+          "en": "when the risk came from a human partner",
+          "zh": "当风险来自人类伙伴时"
+        },
+        {
+          "role": "than 比较状语二",
+          "en": "than when it came from a coin flip or lottery.",
+          "zh": "相比于它来自抛硬币或抽奖时。"
+        }
+      ],
+      "vocab": [
+        {
+          "word": "striking",
+          "pos": "adj.",
+          "zh": "显著的；引人注目的",
+          "note": "科研写作中常用来引出令人意外的实验发现"
+        }
+      ],
+      "phrases": [
+        {
+          "en": "coin flip",
+          "zh": "抛硬币",
+          "note": "代表完全客观、没有恶意的纯粹随机事件"
+        },
+        {
+          "en": "a good outcome",
+          "zh": "好结果",
+          "note": "outcome 指博弈最终落定的收益结局"
+        }
+      ],
+      "grammar": [
+        {
+          "label": "higher ... than 嵌套时间从句与代词指代",
+          "tag": "指代",
+          "focus": "than when it came from a coin flip or lottery",
+          "body": "than 后面接了一个与前面平行的 when 状语从句，完整逻辑是“……比当风险来自抛硬币时要求的概率高得多”；其中的 it 精确回指前面的 the risk。"
+        }
+      ]
+    },
+    "p4s4": {
+      "translation": "心理学家把这种额外的犹豫称为“背叛厌恶”——被你信任的人欺骗，比单纯因倒霉承受同样的损失要痛苦得多。",
+      "plainExplain": "这句给刚才的现象正式命名：“背叛厌恶”。亏 10 块钱疼一次，但如果是被自己信任的队友卖了，除了亏钱，自尊和关系还要再被扎一刀。",
+      "readingSteps": [
+        {
+          "role": "主句（call A B 命名结构）",
+          "en": "Psychologists call this extra hesitation betrayal aversion—",
+          "zh": "心理学家把这种额外的犹豫称为“背叛厌恶”——"
+        },
+        {
+          "role": "破折号解释（动名词作主语）",
+          "en": "being cheated by someone you trusted hurts more",
+          "zh": "被你信任的人欺骗会痛得多"
+        },
+        {
+          "role": "比较状语（动名词）",
+          "en": "than suffering the same loss from pure bad luck.",
+          "zh": "比单纯因运气不好而承受同样损失。"
+        }
+      ],
+      "vocab": [
+        {
+          "word": "aversion",
+          "pos": "n.",
+          "zh": "厌恶；排斥",
+          "note": "行为经济高频后缀词：risk aversion（风险厌恶）、loss aversion（损失厌恶）、betrayal aversion（背叛厌恶）"
+        }
+      ],
+      "phrases": [
+        {
+          "en": "betrayal aversion",
+          "zh": "背叛厌恶",
+          "note": "核心术语，指人不仅厌恶金钱损失，更排斥来自他人的恶意辜负"
+        },
+        {
+          "en": "pure bad luck",
+          "zh": "纯粹的坏运气",
+          "note": "与前面的人为背叛形成鲜明对照"
+        }
+      ],
+      "grammar": [
+        {
+          "label": "被动动名词作主语与省略关系代词",
+          "tag": "省略陷阱",
+          "focus": "being cheated by someone you trusted hurts more",
+          "body": "整个主语是被动动名词短语 being cheated by someone (whom/that) you trusted，所以谓语动词用第三人称单数 hurts；you trusted 前省去了关系代词，构成定语从句。"
+        }
+      ]
+    },
+    "p5s1": {
+      "translation": "既然人们这么讨厌被背叛，那为什么他们在现实和实验里还是经常愿意先迈出第一步？",
+      "plainExplain": "作者故意制造了一个好玩的矛盾：刚说完人超级怕被背叛，紧接着问“那怎么还是那么多人敢先掏钱？”——用提问顺滑地把读者带进解释层。",
+      "readingSteps": [
+        {
+          "role": "条件状语从句",
+          "en": "If people dislike betrayal so strongly,",
+          "zh": "如果人们这么强烈地讨厌背叛，"
+        },
+        {
+          "role": "主句疑问",
+          "en": "why do they still go first so often?",
+          "zh": "为什么他们还是这么经常先上？"
+        }
+      ],
+      "vocab": [
+        {
+          "word": "strongly",
+          "pos": "adv.",
+          "zh": "强烈地",
+          "note": "与 dislike 搭配表达厌恶程度很深"
+        }
+      ],
+      "phrases": [
+        {
+          "en": "go first",
+          "zh": "先迈出第一步；率先信任",
+          "note": "呼应文章副标题里的 risk going first，简洁有力"
+        }
+      ],
+      "grammar": [
+        {
+          "label": "If 引出逻辑张力的设问句",
+          "tag": "篇章结构",
+          "focus": "If people dislike betrayal so strongly, why do they still go first",
+          "body": "这里的 If 不再是纯粹假设，而是承接上一段已证实的事实（相当于“既然”），配合 still 形成反差，为下一句引出新机制铺路。"
+        }
+      ]
+    },
+    "p5s2": {
+      "translation": "部分答案在于“社会历史”与“条件互惠”。",
+      "plainExplain": "注意 author 很谨慎，用了 Part of the answer（部分答案），没有把复杂的人类信任强行归结成一个单一原因。下面马上拆开解释这两个词。",
+      "readingSteps": [
+        {
+          "role": "主语",
+          "en": "Part of the answer",
+          "zh": "部分答案"
+        },
+        {
+          "role": "谓语与宾语",
+          "en": "lies in social history and conditional reciprocity.",
+          "zh": "在于社会历史与条件互惠。"
+        }
+      ],
+      "vocab": [
+        {
+          "word": "conditional",
+          "pos": "adj.",
+          "zh": "有条件的",
+          "note": "conditional reciprocity 指“你先表现好，我才回报你好”，不是无底线的老好人"
+        }
+      ],
+      "phrases": [
+        {
+          "en": "lie in",
+          "zh": "在于……",
+          "note": "固定动词短语，lie 表示“位于／在于”，单数主语 Part 搭配 lies"
+        }
+      ],
+      "grammar": [
+        {
+          "label": "限定主语与专业概念并列",
+          "tag": "限定词避坑",
+          "focus": "Part of the answer lies in",
+          "body": "Part of the answer 表示“只是答案的一部分”，保留了学术严谨性；谓语用单数 lies 而非 lie，因为核心主语是单数 Part。"
+        }
+      ]
+    },
+    "p5s3": {
+      "translation": "当伯格和同事把先前玩家真实怎么做的记录展示给后来的参与者看时，转出与退回的模式就更整齐地向公平规范靠拢了。",
+      "plainExplain": "说白了就是“口碑和先例”太管用了！大家一旦看到“哦，前一批人都挺讲义气的”，就更容易按公平规矩办事，而不是各自猜忌。",
+      "readingSteps": [
+        {
+          "role": "时间状语从句（含 how 宾语从句）",
+          "en": "When Berg and her colleagues showed later participants how earlier players had actually behaved,",
+          "zh": "当伯格和同事向后来者展示先前玩家实际怎么表现时，"
+        },
+        {
+          "role": "主句主语",
+          "en": "the pattern of sends and returns",
+          "zh": "转出和退回的模式"
+        },
+        {
+          "role": "系表结构（含介词短语）",
+          "en": "became more coordinated around fairness norms.",
+          "zh": "围绕着公平规范变得更加协调。"
+        }
+      ],
+      "vocab": [
+        {
+          "word": "coordinated",
+          "pos": "adj.",
+          "zh": "协调一致的",
+          "note": "指双方行为互相配合、更容易对上号"
+        },
+        {
+          "word": "norm",
+          "pos": "n.",
+          "zh": "规范；约定俗成的标准",
+          "note": "fairness norms 指群体默认“这样分才算公道”的尺子"
+        }
+      ],
+      "phrases": [
+        {
+          "en": "social history",
+          "zh": "社会历史（可对照上句）",
+          "note": "实验里指把过往轮次的匿名结果公开给新玩家看"
+        }
+      ],
+      "grammar": [
+        {
+          "label": "过去完成时区分动作先后",
+          "tag": "时态",
+          "focus": "how earlier players had actually behaved",
+          "body": "showed 是一般过去时，而先前玩家的行为发生在“展示”之前，所以用过去完成时 had actually behaved，清晰拉开时间层。"
+        }
+      ]
+    },
+    "p5s4": {
+      "translation": "人们并不是盲目信任；他们会观察各种线索，判断对方到底是倾向于回报善意，还是利用善意。",
+      "plainExplain": "这句帮“信任”洗掉“傻白甜”的刻板印象：真实人类其实像雷达一样一直在扫描信号——对方靠谱我就先递橄榄枝，不对劲我就捂紧钱包。",
+      "readingSteps": [
+        {
+          "role": "否定分句",
+          "en": "People do not trust blindly;",
+          "zh": "人们不会盲目信任；"
+        },
+        {
+          "role": "分号后说明主干",
+          "en": "they watch cues",
+          "zh": "他们会观察线索"
+        },
+        {
+          "role": "介词 about + whether 宾语从句",
+          "en": "about whether the other side tends to reward good faith or exploit it.",
+          "zh": "判断对方倾向于回报善意还是利用它。"
+        }
+      ],
+      "vocab": [
+        {
+          "word": "cue",
+          "pos": "n.",
+          "zh": "线索；提示信号",
+          "note": "指眼神、过往记录、声誉等用来判断可靠度的蛛丝马迹"
+        },
+        {
+          "word": "exploit",
+          "pos": "v.",
+          "zh": "利用；剥削",
+          "note": "此处含贬义，指占信任者的便宜"
+        }
+      ],
+      "phrases": [
+        {
+          "en": "tend to do",
+          "zh": "倾向于做某事",
+          "note": "表达概率趋势，而非绝对必然"
+        },
+        {
+          "en": "good faith",
+          "zh": "善意；诚意",
+          "note": "固定表达，如 act in good faith（本着诚意行事）"
+        }
+      ],
+      "grammar": [
+        {
+          "label": "分号对照与 whether ... or ... 选择宾语从句",
+          "tag": "指代",
+          "focus": "whether the other side tends to reward good faith or exploit it",
+          "body": "分号把“不是盲目”与“实际做法”紧贴对照；whether ... or ... 构成介词 about 的宾语，末尾代词 it 回指 good faith，形成“回报善意”与“利用善意”的对立。"
+        }
+      ]
+    },
+    "p5s5": {
+      "translation": "此外，在会翻三倍的博弈里转出适度金额会创造出新价值，这给了许多接收者一种心理推力，促使他们回报公平的伙伴。",
+      "plainExplain": "别忘了“翻三倍”这个魔法机制！正因为你的先手帮对方把 10 块钱变成了更大的蛋糕，对方心里会产生一种“不回礼说不过去”的心理动力。",
+      "readingSteps": [
+        {
+          "role": "递进副词与动名词主语",
+          "en": "Moreover, sending a moderate amount in a tripled game",
+          "zh": "此外，在翻倍博弈中转出适度金额"
+        },
+        {
+          "role": "谓语与宾语",
+          "en": "creates new value,",
+          "zh": "会创造新价值，"
+        },
+        {
+          "role": "现在分词结果状语",
+          "en": "giving many receivers a psychological nudge to repay a fair partner.",
+          "zh": "给了许多接收者回报公平伙伴的心理推力。"
+        }
+      ],
+      "vocab": [
+        {
+          "word": "moderate",
+          "pos": "adj.",
+          "zh": "适度的；中等的",
+          "note": "提醒不是非得孤注一掷全掏出来才算信任"
+        },
+        {
+          "word": "nudge",
+          "pos": "n.",
+          "zh": "轻推；心理助推",
+          "note": "行为经济学明星词，指不强制但能轻轻改变选择倾向的推力"
+        }
+      ],
+      "phrases": [
+        {
+          "en": "create new value",
+          "zh": "创造新价值",
+          "note": "强调合作把零和抢钱变成了正和做大蛋糕"
+        }
+      ],
+      "grammar": [
+        {
+          "label": "动名词作主语与现在分词结果状语",
+          "tag": "结构切分",
+          "focus": "sending a moderate amount in a tripled game creates new value",
+          "body": "主语是动名词短语 sending a moderate amount，所以谓语用单数 creates；逗号后的 giving many receivers ... 表示“创造新价值”顺带产生的心理效果，to repay 作 nudge 的定语。"
+        }
+      ]
+    },
+    "p6s1": {
+      "translation": "请注意这里清楚的边界：实验室里温暖的平均数字，并不意味着盲目信任总是划算的。",
+      "plainExplain": "每篇好文章都要给结论“踩一脚刹车”。前面讲了人比理论暖心得多，这句马上提醒：千万别因此喝鸡汤以为“信就完事了”。",
+      "readingSteps": [
+        {
+          "role": "祈使句提示边界",
+          "en": "Notice the clear boundary here:",
+          "zh": "请注意这里清晰的边界："
+        },
+        {
+          "role": "冒号后主句",
+          "en": "warm lab averages do not mean blind trust always pays off.",
+          "zh": "温暖的实验室平均值并不意味着盲目信任总是划算。"
+        }
+      ],
+      "vocab": [
+        {
+          "word": "boundary",
+          "pos": "n.",
+          "zh": "边界；适用范围",
+          "note": "科研讨论里指某条规律在什么条件下不再成立"
+        }
+      ],
+      "phrases": [
+        {
+          "en": "pay off",
+          "zh": "有回报；划算；见效",
+          "note": "高频动词短语，不要望文生义翻成“付清”"
+        },
+        {
+          "en": "blind trust",
+          "zh": "盲目信任",
+          "note": "呼应 p5s4 的 trust blindly，区分理性信任与盲信"
+        }
+      ],
+      "grammar": [
+        {
+          "label": "部分否定与省略 that 的宾语从句",
+          "tag": "限定词避坑",
+          "focus": "do not mean blind trust always pays off",
+          "body": "do not mean 后面省略了引导词 that；not ... always 构成部分否定，意思是“并不总是划算”（有时划算、有时吃亏），绝不是“永远不划算”。"
+        }
+      ]
+    },
+    "p6s2": {
+      "translation": "在 1995 年最初的基准组里，发送者平均交出 5.16 美元，却只拿回 4.66 美元，这意味着信任者作为一个群体实际上承受了一点净亏损。",
+      "plainExplain": "把前面埋的伏笔彻底亮出来！虽然 B 挺讲良心还了钱，但平均算总账，先掏钱的 A 还是亏了 5 毛钱——所以光靠好心确实不保证发财。",
+      "readingSteps": [
+        {
+          "role": "范围状语",
+          "en": "In the original 1995 baseline,",
+          "zh": "在 1995 年最初基准组中，"
+        },
+        {
+          "role": "主句（并列动作）",
+          "en": "senders handed over $5.16 and got back only $4.66 on average,",
+          "zh": "发送者平均交出 5.16 美元却只拿回 4.66 美元，"
+        },
+        {
+          "role": "现在分词结果说明",
+          "en": "meaning trusters actually took a modest net loss as a group.",
+          "zh": "意味着信任者整体上实际上承受了小幅净亏损。"
+        }
+      ],
+      "vocab": [
+        {
+          "word": "modest",
+          "pos": "adj.",
+          "zh": "适度的；不大的",
+          "note": "熟词僻义：修饰损失或幅度时指“不大、轻微的”，不是“谦虚的”"
+        }
+      ],
+      "phrases": [
+        {
+          "en": "hand over",
+          "zh": "交出；转让",
+          "note": "比 give 更能传达把控制权让渡给别人的感觉"
+        },
+        {
+          "en": "get back",
+          "zh": "收回；拿回",
+          "note": "与 hand over 形成来回对照"
+        },
+        {
+          "en": "net loss",
+          "zh": "净亏损",
+          "note": "4.66 减去 5.16 等于 -0.50，即小幅净亏损"
+        }
+      ],
+      "grammar": [
+        {
+          "label": "and 语义转折与 meaning 引出推论",
+          "tag": "结构切分",
+          "focus": "meaning trusters actually took a modest net loss as a group",
+          "body": "and got back only $4.66 中 only 赋予了轻度转折感；句尾 meaning 相当于 which means，引出从两个数字相减得到的整体推论，as a group 提醒这是群体均值而非人人亏损。"
+        }
+      ]
+    },
+    "p6s3": {
+      "translation": "跨研究证据还表明，信任程度会随着赌注大小、匿名程度、当地规范以及玩家能否惩罚违约行为而变化。",
+      "plainExplain": "这句交代“适用边界”：不同实验、不同文化、不同金额，数字都会晃动。记住“信任不是人的固定属性，而是环境函数”。",
+      "readingSteps": [
+        {
+          "role": "主句主干",
+          "en": "Cross-study evidence also shows",
+          "zh": "跨研究证据还表明"
+        },
+        {
+          "role": "that 宾语从句",
+          "en": "that trust varies with stakes, anonymity, local norms,",
+          "zh": "信任会随赌注、匿名度、当地规范而变化，"
+        },
+        {
+          "role": "并列介词宾语（whether 从句）",
+          "en": "and whether players can punish broken promises.",
+          "zh": "以及玩家能否惩罚违背承诺的行为。"
+        }
+      ],
+      "vocab": [
+        {
+          "word": "anonymity",
+          "pos": "n.",
+          "zh": "匿名性",
+          "note": "形容词 anonymous 的名词形式"
+        },
+        {
+          "word": "punish",
+          "pos": "v.",
+          "zh": "惩罚",
+          "note": "与第 8 课的公平惩罚机制呼应"
+        }
+      ],
+      "phrases": [
+        {
+          "en": "vary with",
+          "zh": "随……而变化",
+          "note": "学术高频搭配，表示两个变量之间的联动"
+        },
+        {
+          "en": "broken promises",
+          "zh": "失信；违背的承诺",
+          "note": "过去分词 broken 修饰 promises，指已经违约的行为"
+        }
+      ],
+      "grammar": [
+        {
+          "label": "介词 with 后并列三个名词 + 一个 whether 从句",
+          "tag": "并列结构",
+          "focus": "varies with stakes, anonymity, local norms, and whether players can punish",
+          "body": "介词 with 的宾语共有四项：前三个是名词短语，第四项是 whether 引导的名词性从句，它们在语法位置上完全平等，共同影响 trust。"
+        }
+      ]
+    },
+    "p6s4": {
+      "translation": "这就是为什么健康的社会不会只靠善意运转：合同、担保托管账户和公开评价机制降低了人们对背叛的恐惧，让人们负担得起“先走一步”的代价。",
+      "plainExplain": "全文收官金句！好制度不是把人变圣人，而是用合同、平台担保、好评差评把“被坑的恐惧”压下去，好让大家敢把合作启动起来。",
+      "readingSteps": [
+        {
+          "role": "表语从句",
+          "en": "That is why healthy societies do not rely on goodwill alone:",
+          "zh": "这就是为什么健康社会不只依赖善意："
+        },
+        {
+          "role": "冒号后解释主句",
+          "en": "contracts, escrow accounts, and public reviews lower the fear of betrayal",
+          "zh": "合同、担保账户和公开评价降低了对背叛的恐惧"
+        },
+        {
+          "role": "so 结果状语从句",
+          "en": "so people can afford to go first.",
+          "zh": "使人们能够承担先迈第一步的代价。"
+        }
+      ],
+      "vocab": [
+        {
+          "word": "goodwill",
+          "pos": "n.",
+          "zh": "善意；好心",
+          "note": "泛指无制度约束下人与人之间的好心肠"
+        },
+        {
+          "word": "escrow",
+          "pos": "n./adj.",
+          "zh": "第三方担保托管",
+          "note": "就像网购时钱先放平台手里，确认收货再打给卖家"
+        }
+      ],
+      "phrases": [
+        {
+          "en": "rely on ... alone",
+          "zh": "只依赖……",
+          "note": "alone 放名词后面强调“仅仅、单单”"
+        },
+        {
+          "en": "afford to do",
+          "zh": "承担得起做某事（的成本或风险）",
+          "note": "这里不仅指金钱，也指心理和风险上的承受能力"
+        }
+      ],
+      "grammar": [
+        {
+          "label": "That is why 引出结论与 so 结果从句",
+          "tag": "篇章收束",
+          "focus": "lower the fear of betrayal so people can afford to go first",
+          "body": "That is why 回指前文的净亏损与环境条件；冒号后的三种制度作并列复数主语配动词 lower，so 引导结果状语从句，点明制度的真正作用是让合作变得可承担。"
+        }
+      ]
+    }
+  },
+  "visuals": [
+    {
+      "id": "v1",
+      "title": "信任博弈资金放大与回报模拟器（互动实验）",
+      "kind": "interactive",
+      "badge": "交互实验",
+      "anchorPara": "P3",
+      "summary": "拖动“转出金额”和“对方退回比例”，实时看双方最终收益，并一键对比 1995 基准均值与 2011 荟萃分析均值。",
+      "height": 340,
+      "html": "<div class=\"tg-wrap\"><div class=\"tg-row\"><div class=\"tg-ctrl\"><label>Player A 转出金额：<strong id=\"tg-send-val\">$5.16</strong></label><input id=\"tg-send\" type=\"range\" min=\"0\" max=\"10\" step=\"0.5\" value=\"5\"></div><div class=\"tg-ctrl\"><label>Player B 退回比例（占三倍总额）：<strong id=\"tg-ret-val\">30%</strong></label><input id=\"tg-ret\" type=\"range\" min=\"0\" max=\"100\" step=\"1\" value=\"30\"></div></div><div class=\"tg-presets\"><button type=\"button\" data-s=\"0\" data-r=\"0\">理性预测 (0 / 0%)</button><button type=\"button\" data-s=\"5.16\" data-r=\"30.1\">1995 基准 ($5.16→$4.66)</button><button type=\"button\" data-s=\"5\" data-r=\"37\">2011 均值 (50% / 37%)</button><button type=\"button\" data-s=\"5\" data-r=\"50\">均分三倍 ($5 / 50%)</button></div><div class=\"tg-bars\"><div class=\"tg-bar-card\"><div class=\"tg-lbl\">Player A 最终手里</div><div class=\"tg-track\"><div class=\"tg-fill tg-a\" id=\"tg-bar-a\"></div></div><div class=\"tg-num\" id=\"tg-num-a\"></div></div><div class=\"tg-bar-card\"><div class=\"tg-lbl\">Player B 最终手里</div><div class=\"tg-track\"><div class=\"tg-fill tg-b\" id=\"tg-bar-b\"></div></div><div class=\"tg-num\" id=\"tg-num-b\"></div></div></div><div class=\"tg-summary\" id=\"tg-summary\"></div><div class=\"tg-note\">注：预设按钮采用 Berg et al. (1995) 与 Johnson & Mislin (2011) 论文均值；滑块其余数值为教学模拟。</div></div>",
+      "css": ".tg-wrap{font-family:inherit;color:var(--foreground);background:var(--card);border:1px solid var(--border);border-radius:12px;padding:14px;display:flex;flex-direction:column;gap:12px}.tg-row{display:grid;grid-template-columns:1fr 1fr;gap:12px}.tg-ctrl{display:flex;flex-direction:column;gap:6px;font-size:13px}.tg-ctrl input[type=range]{width:100%;accent-color:var(--primary);min-height:28px}.tg-presets{display:flex;flex-wrap:wrap;gap:6px}.tg-presets button{background:var(--secondary);color:var(--foreground);border:1px solid var(--border);border-radius:8px;padding:6px 10px;font-size:12px;min-height:32px;cursor:pointer}.tg-presets button:hover{border-color:var(--primary);color:var(--primary)}.tg-bars{display:grid;grid-template-columns:1fr 1fr;gap:10px}.tg-bar-card{background:var(--secondary);border-radius:10px;padding:10px}.tg-lbl{font-size:12px;color:var(--muted-foreground);margin-bottom:6px}.tg-track{height:14px;background:color-mix(in srgb,var(--border) 65%,transparent);border-radius:999px;overflow:hidden}.tg-fill{height:100%;border-radius:999px;transition:width .2s ease}.tg-a{background:var(--primary)}.tg-b{background:var(--success)}.tg-num{margin-top:6px;font-size:15px;font-weight:700}.tg-summary{font-size:13px;padding:8px 10px;border-radius:8px;background:color-mix(in srgb,var(--primary) 10%,transparent);line-height:1.5}.tg-note{font-size:11px;color:var(--muted-foreground)}@media(max-width:480px){.tg-row,.tg-bars{grid-template-columns:1fr}}",
+      "js": "const sEl=document.getElementById('tg-send'),rEl=document.getElementById('tg-ret'),sVal=document.getElementById('tg-send-val'),rVal=document.getElementById('tg-ret-val'),ba=document.getElementById('tg-bar-a'),bb=document.getElementById('tg-bar-b'),na=document.getElementById('tg-num-a'),nb=document.getElementById('tg-num-b'),sum=document.getElementById('tg-summary');let customSend=null,customRet=null;function update(){const s=customSend!==null?customSend:parseFloat(sEl.value);const rp=customRet!==null?customRet:parseFloat(rEl.value);const pot=s*3;const ret=pot*(rp/100);const pa=10-s+ret;const pb=pot-ret;const total=pa+pb;sVal.textContent='$'+s.toFixed(2);rVal.textContent=rp.toFixed(rp%1?1:0)+'%';ba.style.width=Math.min(100,(pa/30)*100)+'%';bb.style.width=Math.min(100,(pb/30)*100)+'%';const diff=pa-10;na.textContent='$'+pa.toFixed(2)+'（'+(diff>=0?'净赚 +':'净亏 ')+'$'+Math.abs(diff).toFixed(2)+'）';nb.textContent='$'+pb.toFixed(2)+'（收到三倍 $'+pot.toFixed(2)+'）';sum.textContent='总蛋糕：$'+(total).toFixed(2)+'（相比不合作多出 $'+(total-10).toFixed(2)+'）。B 至少需退回 '+(s>0?((s/pot)*100).toFixed(1):'0.0')+'%，A 才不亏本。';}sEl.addEventListener('input',()=>{customSend=null;update()});rEl.addEventListener('input',()=>{customRet=null;update()});document.querySelectorAll('.tg-presets button').forEach(b=>b.addEventListener('click',()=>{customSend=parseFloat(b.dataset.s);customRet=parseFloat(b.dataset.r);sEl.value=customSend;rEl.value=customRet;update()}));customSend=5.16;customRet=30.1;sEl.value=5.16;rEl.value=30.1;update();"
+    },
+    {
+      "id": "v2",
+      "title": "信任博弈 vs 随机抽奖：背叛厌恶对照",
+      "kind": "svg",
+      "badge": "概念图谱",
+      "anchorPara": "P4",
+      "summary": "对比 Bohnet & Zeckhauser (2004) 的核心发现：同样概率的损失风险，人类“背叛”比随机“倒霉”多出一层心理成本。",
+      "svg": "<svg viewBox=\"0 0 560 285\" xmlns=\"http://www.w3.org/2000/svg\" style=\"width:100%;height:auto;font-family:system-ui,-apple-system,sans-serif\"><rect x=\"8\" y=\"8\" width=\"544\" height=\"269\" rx=\"14\" fill=\"var(--card)\" stroke=\"var(--border)\" stroke-width=\"1.2\"/><text x=\"280\" y=\"36\" text-anchor=\"middle\" font-size=\"15\" font-weight=\"700\" fill=\"var(--foreground)\">同样概率的损失风险，为什么人们更怕信任人？</text><rect x=\"28\" y=\"58\" width=\"232\" height=\"150\" rx=\"12\" fill=\"var(--secondary)\" stroke=\"var(--border)\" stroke-width=\"1\"/><text x=\"144\" y=\"84\" text-anchor=\"middle\" font-size=\"13.5\" font-weight=\"700\" fill=\"var(--primary)\">随机装置（风险博弈）</text><circle cx=\"144\" cy=\"122\" r=\"20\" fill=\"var(--primary)\" fill-opacity=\"0.14\" stroke=\"var(--primary)\" stroke-width=\"1.5\"/><text x=\"144\" y=\"127\" text-anchor=\"middle\" font-size=\"12\" font-weight=\"700\" fill=\"var(--primary)\">运气</text><text x=\"144\" y=\"164\" text-anchor=\"middle\" font-size=\"12\" fill=\"var(--foreground)\">结果由抛硬币 / 抽奖决定</text><text x=\"144\" y=\"186\" text-anchor=\"middle\" font-size=\"11.5\" fill=\"var(--muted-foreground)\">心理成本 ≈ 单纯财务损失</text><rect x=\"300\" y=\"58\" width=\"232\" height=\"150\" rx=\"12\" fill=\"var(--secondary)\" stroke=\"var(--warning)\" stroke-width=\"1.3\"/><text x=\"416\" y=\"84\" text-anchor=\"middle\" font-size=\"13.5\" font-weight=\"700\" fill=\"var(--warning)\">人类受托人（信任博弈）</text><circle cx=\"416\" cy=\"122\" r=\"20\" fill=\"var(--warning)\" fill-opacity=\"0.16\" stroke=\"var(--warning)\" stroke-width=\"1.5\"/><text x=\"416\" y=\"127\" text-anchor=\"middle\" font-size=\"12\" font-weight=\"700\" fill=\"var(--warning)\">人心</text><text x=\"416\" y=\"164\" text-anchor=\"middle\" font-size=\"12\" fill=\"var(--foreground)\">结果由对方有意选择决定</text><text x=\"416\" y=\"186\" text-anchor=\"middle\" font-size=\"11.5\" fill=\"var(--warning)\">财务损失 + 背叛厌恶（额外痛感）</text><text x=\"280\" y=\"138\" text-anchor=\"middle\" font-size=\"18\" font-weight=\"700\" fill=\"var(--muted-foreground)\">VS</text><rect x=\"28\" y=\"222\" width=\"504\" height=\"40\" rx=\"10\" fill=\"var(--primary)\" fill-opacity=\"0.1\" stroke=\"var(--primary)\" stroke-opacity=\"0.3\" stroke-width=\"1\"/><text x=\"280\" y=\"246\" text-anchor=\"middle\" font-size=\"12\" fill=\"var(--foreground)\">结论：面对人际信任，玩家要求更高的成功概率才肯“先走一步”——合同与评价正是用来降低这层恐惧。</text></svg>"
+    }
+  ],
+  "queued": true,
+  "answers": {},
+  "notes": [],
+  "addedAt": "2026-12-19T13:15:23.857090+08:00"
+}

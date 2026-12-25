@@ -1,0 +1,1427 @@
+{
+  "id": "knowledge-game-psychology-010",
+  "title": "The Dollar Auction: How Sunk Costs Trap Rational Bidders in Escalation",
+  "level": "知识课程 · 博弈心理学",
+  "subtitle": "第 10 课｜美元拍卖陷阱：沉没成本怎样把人拖进越亏越加注的升级？",
+  "knowledgeCourse": "game-psychology",
+  "exam": {
+    "type": "other"
+  },
+  "authorship": {
+    "assistant": "Antigravity"
+  },
+  "source": {
+    "kind": "original",
+    "materialLabel": "博弈心理学 · 美元拍卖与沉没成本升级",
+    "passageLabel": "第 10 课 · 行为博弈论与承诺升级",
+    "publisher": "参考 Shubik (1971)、Teger (1980) 及 Arkes & Blumer (1985)",
+    "library": [
+      {
+        "url": "https://doi.org/10.1177/002200277101500111",
+        "label": "Shubik (1971) · Journal of Conflict Resolution (The Dollar Auction Game)"
+      },
+      {
+        "url": "https://doi.org/10.1016/0749-5978(85)90049-4",
+        "label": "Arkes & Blumer (1985) · Organizational Behavior and Human Decision Processes (The Psychology of Sunk Cost)"
+      }
+    ],
+    "setNumberNote": "本课以马丁·舒比克 1971 年美元拍卖规则为切口，结合 Teger (1980) 的升级实验记录与 Arkes & Blumer (1985) 俄亥俄大学季票田野实验，拆解看似理性的每一步加注如何把参与者拖进两败俱伤的沉没成本陷阱。"
+  },
+  "paragraphs": [
+    {
+      "label": "P1",
+      "sentences": [
+        {
+          "sid": "p1s1",
+          "html": "Suppose an auctioneer holds up a crisp one-dollar bill and invites the room to bid in five-cent steps."
+        },
+        {
+          "sid": "p1s2",
+          "html": "There is only one twist: both the highest bidder and the second-highest bidder must pay their final bids, yet only the winner takes the dollar."
+        },
+        {
+          "sid": "p1s3",
+          "html": "In 1971, economist Martin Shubik invented this deceptively simple game to show how smart people stumble into destructive escalation."
+        },
+        {
+          "sid": "p1s4",
+          "html": "Instead of stopping early, players often pay far more than a dollar just to escape the humiliation of coming in second."
+        }
+      ]
+    },
+    {
+      "label": "P2",
+      "sentences": [
+        {
+          "sid": "p2s1",
+          "html": "At first, the auction feels like easy money."
+        },
+        {
+          "sid": "p2s2",
+          "html": "Hands shoot up quickly at five cents, twenty cents, and fifty cents, because everyone sees a bargain."
+        },
+        {
+          "sid": "p2s3",
+          "html": "The psychological trap snaps shut the moment bidding approaches ninety-five cents and one dollar."
+        },
+        {
+          "sid": "p2s4",
+          "html": "If you have bid ninety-five cents and your rival bids a dollar, quitting locks in a loss of ninety-five cents with nothing to show for it."
+        },
+        {
+          "sid": "p2s5",
+          "html": "By contrast, bidding $1.05 looks tempting: you win the dollar and lose only five cents instead of ninety-five."
+        }
+      ]
+    },
+    {
+      "label": "P3",
+      "sentences": [
+        {
+          "sid": "p3s1",
+          "html": "Notice the cruel twist: every single step feels locally reasonable, even though the whole staircase leads straight off a cliff."
+        },
+        {
+          "sid": "p3s2",
+          "html": "Once you cross the one-dollar mark, you are no longer bidding to earn a profit; you are bidding to shrink a painful loss."
+        },
+        {
+          "sid": "p3s3",
+          "html": "In real classroom and lab runs, Shubik reported that winning bids frequently landed around $3.50 for a single dollar bill."
+        },
+        {
+          "sid": "p3s4",
+          "html": "Psychologist Allan Teger, who studied the game extensively in his 1980 book Too Much Invested to Quit, documented extreme rounds where players pushed past twenty dollars."
+        }
+      ]
+    },
+    {
+      "label": "P4",
+      "sentences": [
+        {
+          "sid": "p4s1",
+          "html": "The engine powering this spiral is closely tied to the sunk cost fallacy: letting money or effort already spent distort your next decision."
+        },
+        {
+          "sid": "p4s2",
+          "html": "In a famous 1985 field experiment, Hal Arkes and Catherine Blumer randomly sold Ohio University theater season tickets at full price ($15) or at discounts ($13 and $8)."
+        },
+        {
+          "sid": "p4s3",
+          "html": "Because the shows and seats were identical, past ticket prices should not have changed whether buyers enjoyed going."
+        },
+        {
+          "sid": "p4s4",
+          "html": "Yet during the first half of the season, full-price buyers attended significantly more plays than discounted buyers—roughly 4.11 shows compared with 3.32 and 3.29."
+        },
+        {
+          "sid": "p4s5",
+          "html": "Once you have paid heavily, walking away feels like admitting waste, even when staying costs you even more."
+        }
+      ]
+    },
+    {
+      "label": "P5",
+      "sentences": [
+        {
+          "sid": "p5s1",
+          "html": "Interestingly, the dollar auction is not just about bad math; it also adds competitive ego to sunk costs."
+        },
+        {
+          "sid": "p5s2",
+          "html": "In the theater study, buyers later stopped showing a big attendance gap in the second half of the season as the sting of the price faded."
+        },
+        {
+          "sid": "p5s3",
+          "html": "In a live auction, however, another person keeps raising the stakes right in front of you, turning a cold financial choice into a public test of pride."
+        },
+        {
+          "sid": "p5s4",
+          "html": "That same blend drives bitter price wars, endless lawsuits, and arms races where neither side wants to look weak by blinking first."
+        }
+      ]
+    },
+    {
+      "label": "P6",
+      "sentences": [
+        {
+          "sid": "p6s1",
+          "html": "Strictly speaking, backward induction offers a cold escape: if every bidder has a known budget limit, a cool strategist realizes the trap and refuses to place the very first bid."
+        },
+        {
+          "sid": "p6s2",
+          "html": "Of course, that clean mathematical exit rarely protects real teams caught mid-project or mid-argument."
+        },
+        {
+          "sid": "p6s3",
+          "html": "The practical antidote is to ask a single forward-looking question: if I had not spent a cent yet, would I still invest this next dollar today?"
+        },
+        {
+          "sid": "p6s4",
+          "html": "Setting a firm walk-away limit before entering—and letting someone who did not make the original bet review it—breaks the spiral before sunk costs take the wheel."
+        }
+      ]
+    }
+  ],
+  "questions": [],
+  "sentenceAnalysis": {
+    "p1s1": {
+      "translation": "假设一位拍卖师举起一张挺括的一美元钞票，邀请全场以每次加价五美分的方式竞拍。",
+      "plainExplain": "先别想大道理，画面感直接拉满：拍卖师举着 1 美元，起拍每次只加 5 分钱。听起来像白捡便宜对吧？下一句立刻给你埋雷。",
+      "readingSteps": [
+        {
+          "role": "祈使句引导假设",
+          "en": "Suppose an auctioneer holds up a crisp one-dollar bill",
+          "zh": "假设拍卖师举起一张崭新的一美元钞票"
+        },
+        {
+          "role": "并列谓语与方式状语",
+          "en": "and invites the room to bid in five-cent steps.",
+          "zh": "并邀请全场以每次五美分的步幅出价。"
+        }
+      ],
+      "vocab": [
+        {
+          "word": "auctioneer",
+          "pos": "n.",
+          "zh": "拍卖师",
+          "note": "auction（拍卖）+ -eer（从事……的人）"
+        },
+        {
+          "word": "crisp",
+          "pos": "adj.",
+          "zh": "挺括崭新的",
+          "note": "形容钞票像刚印出来一样平整诱人，增强画面感"
+        }
+      ],
+      "phrases": [
+        {
+          "en": "hold up",
+          "zh": "举起；展示",
+          "note": "这里不是“耽搁／抢劫”，而是高高举起钞票给全场看"
+        },
+        {
+          "en": "in five-cent steps",
+          "zh": "以每次五美分的幅度",
+          "note": "step 指竞拍每次加价的梯度"
+        }
+      ],
+      "grammar": [
+        {
+          "label": "metonymy 借代词 the room 与不定式补语",
+          "tag": "熟词僻义",
+          "focus": "invites the room to bid",
+          "body": "the room 借代“房间里的所有竞拍者”；invite sb. to do sth. 中 to bid 补充说明邀请大家去做的动作。holds 和 invites 共用单数主语 an auctioneer。"
+        }
+      ]
+    },
+    "p1s2": {
+      "translation": "这里只有一个微妙的转折：最高出价者和第二高出价者都必须支付各自最后的报价，但只有赢家才能拿走那一美元。",
+      "plainExplain": "这就是美元拍卖最毒辣的一条规则！第二名啥也捞不着，却还得掏钱。正是这句规则，把本来轻松的小拍卖变成了连环噩梦。",
+      "readingSteps": [
+        {
+          "role": "存在句引出规则转折",
+          "en": "There is only one twist:",
+          "zh": "只有一个转折："
+        },
+        {
+          "role": "冒号后第一分句",
+          "en": "both the highest bidder and the second-highest bidder must pay their final bids,",
+          "zh": "最高和第二高出价者都必须支付最终报价，"
+        },
+        {
+          "role": "yet 转折分句",
+          "en": "yet only the winner takes the dollar.",
+          "zh": "但只有赢家能拿走那一美元。"
+        }
+      ],
+      "vocab": [
+        {
+          "word": "twist",
+          "pos": "n.",
+          "zh": "出人意料的转折；机关",
+          "note": "常指故事或规则里改变全局的关键小设计"
+        }
+      ],
+      "phrases": [
+        {
+          "en": "both ... and ...",
+          "zh": "既……又……；双方都……",
+          "note": "强调第一名和第二名都要买单，无一幸免"
+        }
+      ],
+      "grammar": [
+        {
+          "label": "both ... and 复数主语与 yet 强转折",
+          "tag": "逻辑衔接",
+          "focus": "yet only the winner takes the dollar",
+          "body": "yet 在句子中部作并列连词（相当于 but），把“两人都付钱”与“只有一人拿奖”硬碰硬地对比起来，瞬间点出规则的不对称陷阱。"
+        }
+      ]
+    },
+    "p1s3": {
+      "translation": "1971 年，经济学家马丁·舒比克发明了这个看似简单得离谱的游戏，用来展示聪明人如何一步步滑进破坏性的升级之中。",
+      "plainExplain": "交代游戏发明者和意图：这可不是随便编的酒桌游戏，是耶鲁经济学家专门造出来拆解“军备竞赛、商业死磕”为什么刹不住车的实验模型。",
+      "readingSteps": [
+        {
+          "role": "时间状语与主句主干",
+          "en": "In 1971, economist Martin Shubik invented this deceptively simple game",
+          "zh": "1971 年，舒比克发明了这个看似简单的游戏"
+        },
+        {
+          "role": "不定式目的状语（含 how 宾语从句）",
+          "en": "to show how smart people stumble into destructive escalation.",
+          "zh": "用来展示聪明人如何跌入破坏性的升级之中。"
+        }
+      ],
+      "vocab": [
+        {
+          "word": "deceptively",
+          "pos": "adv.",
+          "zh": "看似……实则不然地",
+          "note": "deceptively simple = 表面看着很简单，其实暗藏玄机，绝不是“简单得欺骗人”"
+        },
+        {
+          "word": "escalation",
+          "pos": "n.",
+          "zh": "（冲突、投入或竞价的）不断升级",
+          "note": "动词为 escalate，常形容局势或赌注失控加码"
+        }
+      ],
+      "phrases": [
+        {
+          "en": "stumble into",
+          "zh": "无意中跌入；稀里糊涂掉进",
+          "note": "形象写出聪明人并非想亏钱，却一步步滑进坑里"
+        }
+      ],
+      "grammar": [
+        {
+          "label": "副词修饰形容词的反讽义与不定式目的",
+          "tag": "易误译",
+          "focus": "this deceptively simple game",
+          "body": "deceptively simple 是英文极易翻错的搭配，它的真实意思是“表面简单（容易让人上当以为简单），实际非常棘手”。to show 表示发明游戏的科研目的。"
+        }
+      ]
+    },
+    "p1s4": {
+      "translation": "参与者并没有及早收手，反而常常付出远超一美元的代价，只为逃避排在第二名的屈辱。",
+      "plainExplain": "开头就把最戏剧化的结局端出来：明明标的只有 1 美元，人却越喊越高，最后抢着花好几倍的钱买一张 1 块钱的纸，就因为输了实在太憋屈。",
+      "readingSteps": [
+        {
+          "role": "对比状语",
+          "en": "Instead of stopping early,",
+          "zh": "没有及早停手，"
+        },
+        {
+          "role": "主句主干",
+          "en": "players often pay far more than a dollar",
+          "zh": "玩家常常付出远超一美元的钱"
+        },
+        {
+          "role": "不定式目的状语",
+          "en": "just to escape the humiliation of coming in second.",
+          "zh": "只为逃避拿第二名的屈辱。"
+        }
+      ],
+      "vocab": [
+        {
+          "word": "humiliation",
+          "pos": "n.",
+          "zh": "羞辱；难堪",
+          "note": "不仅心疼钱，还丢面子——提前点出后面 ego 的作用"
+        }
+      ],
+      "phrases": [
+        {
+          "en": "instead of",
+          "zh": "而不是；没有……",
+          "note": "后接动名词 stopping，表达与理性预期相反的做法"
+        },
+        {
+          "en": "come in second",
+          "zh": "获得第二名；落败居次",
+          "note": "比赛/竞拍常用短语，这里指当冤大头第二名"
+        }
+      ],
+      "grammar": [
+        {
+          "label": "far 修饰比较级与 of + 动名词同位说明",
+          "tag": "结构切分",
+          "focus": "the humiliation of coming in second",
+          "body": "far more than 中 far 强调“远超”；of coming in second 是介词短语说明 humiliation 的具体内容，即“白掏钱还输给对方当第二名”。"
+        }
+      ]
+    },
+    "p2s1": {
+      "translation": "一开始，这场拍卖感觉就像白捡便宜。",
+      "plainExplain": "接下来两段按时间轴复盘心理滑坡：开头大家都很开心，觉得 5 分钱买 1 块钱简直稳赚不赔。",
+      "readingSteps": [
+        {
+          "role": "时间状语",
+          "en": "At first,",
+          "zh": "起初，"
+        },
+        {
+          "role": "主句主干（系表）",
+          "en": "the auction feels like easy money.",
+          "zh": "这场拍卖感觉像轻松赚来的钱。"
+        }
+      ],
+      "vocab": [
+        {
+          "word": "auction",
+          "pos": "n.",
+          "zh": "拍卖",
+          "note": "与第 1 段 auctioneer 同源"
+        }
+      ],
+      "phrases": [
+        {
+          "en": "easy money",
+          "zh": "不费力的钱；白捡的便宜",
+          "note": "口语高频搭配，精准描写出入局时放松警惕的贪小便宜心态"
+        }
+      ],
+      "grammar": [
+        {
+          "label": "一般现在时叙述模拟情景",
+          "tag": "语篇风格",
+          "focus": "the auction feels like easy money",
+          "body": "第 2 段切回一般现在时（feels / shoots / snaps shut），让读者像坐在拍卖现场一样身临其境体验心理变化，增强阅读代入感。"
+        }
+      ]
+    },
+    "p2s2": {
+      "translation": "价格在五美分、二十美分、五十美分时，大家飞快举手，因为每个人都觉得自己捡到了大便宜。",
+      "plainExplain": "在 1 块钱以前，不管谁举手看起来都只赚不亏，所以所有人抢着往陷阱里跳。句子很短、节奏很快，正好演出那种躁动感。",
+      "readingSteps": [
+        {
+          "role": "主句主干",
+          "en": "Hands shoot up quickly",
+          "zh": "一只只手飞快举起"
+        },
+        {
+          "role": "价格节点状语",
+          "en": "at five cents, twenty cents, and fifty cents,",
+          "zh": "在五美分、二十美分和五十美分时，"
+        },
+        {
+          "role": "原因状语从句",
+          "en": "because everyone sees a bargain.",
+          "zh": "因为每个人都看到了划算的便宜。"
+        }
+      ],
+      "vocab": [
+        {
+          "word": "bargain",
+          "pos": "n.",
+          "zh": "便宜货；划算的买卖",
+          "note": "花 50 分买 1 美元，在每个人眼里都是 bargain"
+        }
+      ],
+      "phrases": [
+        {
+          "en": "shoot up",
+          "zh": "猛地举起；迅速蹿升",
+          "note": "动词短语极有画面感，写出竞拍者争先恐后"
+        }
+      ],
+      "grammar": [
+        {
+          "label": "具体动作拟态与原因从句",
+          "tag": "结构切分",
+          "focus": "Hands shoot up quickly",
+          "body": "用 Hands（举起的手）作主语替代“人们”，是英文新闻和叙事里制造画面冲击感的常见写法；because 引出群体竞相入局的共同动机。"
+        }
+      ]
+    },
+    "p2s3": {
+      "translation": "当报价逼近 95 美分和 1 美元的那一刻，心理陷阱“咔哒”一声合上了。",
+      "plainExplain": "绝妙的临界点！一旦喊到 95 分和 1 块钱，游戏画风彻底突变——从“能赚多少”瞬间变成“谁先认输谁大亏”。",
+      "readingSteps": [
+        {
+          "role": "主句主干",
+          "en": "The psychological trap snaps shut",
+          "zh": "心理陷阱猛然合上"
+        },
+        {
+          "role": "the moment 引导的时间状语从句",
+          "en": "the moment bidding approaches ninety-five cents and one dollar.",
+          "zh": "就在报价逼近 95 美分和 1 美元的那一刻。"
+        }
+      ],
+      "vocab": [
+        {
+          "word": "approach",
+          "pos": "v.",
+          "zh": "接近；逼近",
+          "note": "及物动词，直接接数值，不加介词 to"
+        }
+      ],
+      "phrases": [
+        {
+          "en": "snap shut",
+          "zh": "“咔哒”一声猛地合上",
+          "note": "比喻捕兽夹弹起锁住猎物，形象形容陷阱触发"
+        },
+        {
+          "en": "the moment ...",
+          "zh": "一……就……；就在……那一刻",
+          "note": "名词短语直接充当连词，引导时间状语从句"
+        }
+      ],
+      "grammar": [
+        {
+          "label": "the moment 作连词引导时间从句",
+          "tag": "高频句型",
+          "focus": "the moment bidding approaches ninety-five cents",
+          "body": "the moment 相当于 as soon as，后面直接跟主谓结构 bidding approaches ...，中间不要加 when；它把陷阱触发的瞬间卡得非常紧。"
+        }
+      ]
+    },
+    "p2s4": {
+      "translation": "如果你出到 95 美分而对手喊了 1 美元，这时退出就意味着白白锁死 95 美分的亏损，什么也捞不着。",
+      "plainExplain": "作者把最窒息的账直接摆在你面前：退一步，直接实亏 9毛5，手里空空如也。谁不肉疼？",
+      "readingSteps": [
+        {
+          "role": "条件状语从句",
+          "en": "If you have bid ninety-five cents and your rival bids a dollar,",
+          "zh": "如果你已出价 95 分而对手出 1 美元，"
+        },
+        {
+          "role": "主句（动名词作主语）",
+          "en": "quitting locks in a loss of ninety-five cents",
+          "zh": "退出会锁死 95 美分的亏损"
+        },
+        {
+          "role": "伴随结果状语",
+          "en": "with nothing to show for it.",
+          "zh": "而且什么成果也拿不到。"
+        }
+      ],
+      "vocab": [
+        {
+          "word": "rival",
+          "pos": "n.",
+          "zh": "竞争对手",
+          "note": "比 opponent 更有针锋相对的竞逐感"
+        }
+      ],
+      "phrases": [
+        {
+          "en": "lock in",
+          "zh": "锁死；把（亏损／收益）变成既成事实",
+          "note": "金融和博弈常用动词短语，指退出后账面亏损彻底没法挽回"
+        },
+        {
+          "en": "with nothing to show for it",
+          "zh": "落得一场空；毫无回报",
+          "note": "地道习惯表达，show for it 指拿得出手的成果"
+        }
+      ],
+      "grammar": [
+        {
+          "label": "动名词作主语与现在完成时对照",
+          "tag": "动词短语边界",
+          "focus": "quitting locks in a loss of ninety-five cents",
+          "body": "条件句中 you have bid（已完成动作）与 your rival bids（当前反击）形成前后承接；主句主语是动名词 quitting，配合短语动词 locks in（动词单数）及 it 回指前面那 95 美分的付出。"
+        }
+      ]
+    },
+    "p2s5": {
+      "translation": "相比之下，喊出 1.05 美元看起来就诱人多了：你能赢下那一美元，只亏 5 美分，而不是亏 95 美分。",
+      "plainExplain": "算完账你就彻底理解疯子是怎么诞生的了！加价到 1.05 居然像是在“止损”——亏 5 分总比亏 95 分强太多吧？可惜，对手也会这么算。",
+      "readingSteps": [
+        {
+          "role": "对比过渡",
+          "en": "By contrast,",
+          "zh": "相比之下，"
+        },
+        {
+          "role": "动名词主语与系表",
+          "en": "bidding $1.05 looks tempting:",
+          "zh": "出价 1.05 美元显得很诱人："
+        },
+        {
+          "role": "冒号后解释账目",
+          "en": "you win the dollar and lose only five cents instead of ninety-five.",
+          "zh": "你赢走那一美元，只亏 5 美分而非 95 美分。"
+        }
+      ],
+      "vocab": [
+        {
+          "word": "tempting",
+          "pos": "adj.",
+          "zh": "诱人的；让人蠢蠢欲动的",
+          "note": "带有“明知有风险却还是想咬钩”的意味"
+        }
+      ],
+      "phrases": [
+        {
+          "en": "by contrast",
+          "zh": "相比之下",
+          "note": "与上句的“退出亏 95 分”直接做损益对照"
+        },
+        {
+          "en": "instead of",
+          "zh": "而不是",
+          "note": "对比两种决策下的实际净亏损"
+        }
+      ],
+      "grammar": [
+        {
+          "label": "动名词作主语与并列省略",
+          "tag": "省略陷阱",
+          "focus": "lose only five cents instead of ninety-five",
+          "body": "句末 ninety-five 后省略了复数单位 cents；主语 bidding $1.05 是动名词短语，所以系动词用单数 looks。"
+        }
+      ]
+    },
+    "p3s1": {
+      "translation": "注意这个残酷的悖论：每一个单独的步骤看起来都合情合理，但整段楼梯却笔直通向悬崖边。",
+      "plainExplain": "全文最扎心的一句金句！单独看每一步加价 5 分钱，都是为了“少亏点”；可把这些“聪明步骤”连起来一看，整个人早就一步步走下悬崖了。",
+      "readingSteps": [
+        {
+          "role": "祈使提示",
+          "en": "Notice the cruel twist:",
+          "zh": "注意这个残酷的转折："
+        },
+        {
+          "role": "冒号后主句",
+          "en": "every single step feels locally reasonable,",
+          "zh": "每一步单独看都合情合理，"
+        },
+        {
+          "role": "even though 让步从句",
+          "en": "even though the whole staircase leads straight off a cliff.",
+          "zh": "尽管整段楼梯直直通向悬崖。"
+        }
+      ],
+      "vocab": [
+        {
+          "word": "locally",
+          "pos": "adv.",
+          "zh": "局部地；单就这一步来看",
+          "note": "与全局 global 相对，点出“局部理性”导致“全局惨败”"
+        },
+        {
+          "word": "staircase",
+          "pos": "n.",
+          "zh": "楼梯",
+          "note": "承接 step 的精彩隐喻，把连续加价画成一段台阶"
+        }
+      ],
+      "phrases": [
+        {
+          "en": "lead straight off a cliff",
+          "zh": "笔直通向悬崖／绝境",
+          "note": "off 表示脱离支撑面跌落，比喻彻底失控崩溃"
+        }
+      ],
+      "grammar": [
+        {
+          "label": "every single 强调单数与让步反差",
+          "tag": "逻辑衔接",
+          "focus": "every single step feels locally reasonable",
+          "body": "every single 强调“无一例外每一步”，动词用单数 feels；even though 后接完整分句，把局部的“合理”和整体的“毁灭”狠狠拧在一起。"
+        }
+      ]
+    },
+    "p3s2": {
+      "translation": "一旦越过一美元大关，你出价就不再是为了赚利润，而是为了缩小一笔肉疼的亏损。",
+      "plainExplain": "这句直接点破心态切换的开关：1 美元是分水岭。以前是“贪赚钱”，以后是“怕认亏”，大脑从此进入完全不同的模式。",
+      "readingSteps": [
+        {
+          "role": "条件／时间状语从句",
+          "en": "Once you cross the one-dollar mark,",
+          "zh": "一旦你跨过一美元关口，"
+        },
+        {
+          "role": "否定分句",
+          "en": "you are no longer bidding to earn a profit;",
+          "zh": "你不再是为了盈利而竞拍；"
+        },
+        {
+          "role": "分号后对比分句",
+          "en": "you are bidding to shrink a painful loss.",
+          "zh": "你是在为缩小一笔痛苦的亏损而竞拍。"
+        }
+      ],
+      "vocab": [
+        {
+          "word": "shrink",
+          "pos": "v.",
+          "zh": "缩小；缩减",
+          "note": "形象对比前面 earn a profit（赚钱）"
+        }
+      ],
+      "phrases": [
+        {
+          "en": "no longer",
+          "zh": "不再",
+          "note": "标明行为动机在跨过临界点后发生根本转变"
+        },
+        {
+          "en": "the one-dollar mark",
+          "zh": "一美元大关／门槛",
+          "note": "mark 这里指关键数字刻度线"
+        }
+      ],
+      "grammar": [
+        {
+          "label": "Once 引导时间条件与进行时表当下动机",
+          "tag": "篇章对比",
+          "focus": "you are no longer bidding to earn a profit; you are bidding to shrink",
+          "body": "分号前后用完全平行的进行时结构（bidding to earn vs. bidding to shrink）直接凸显同一动作背后的目标彻底倒置。"
+        }
+      ]
+    },
+    "p3s3": {
+      "translation": "在真实的课堂与实验室运行中，舒比克报告称，为了一张一美元钞票，最终成交价常常落在 3.50 美元左右。",
+      "plainExplain": "拿实测数据兜底：别以为只是纸上推演，真实课堂一玩起来，花 3 块半买 1 块钱几乎是家常便饭。",
+      "readingSteps": [
+        {
+          "role": "语境状语",
+          "en": "In real classroom and lab runs,",
+          "zh": "在真实的课堂和实验室运行中，"
+        },
+        {
+          "role": "主句主谓",
+          "en": "Shubik reported",
+          "zh": "舒比克报告说"
+        },
+        {
+          "role": "that 宾语从句",
+          "en": "that winning bids frequently landed around $3.50 for a single dollar bill.",
+          "zh": "获胜报价往往落在约 3.50 美元，只为换一张一美元钞票。"
+        }
+      ],
+      "vocab": [
+        {
+          "word": "run",
+          "pos": "n.",
+          "zh": "（实验的）运行场次",
+          "note": "熟词僻义：科研语境里 a lab run 指一次完整的实验执行"
+        }
+      ],
+      "phrases": [
+        {
+          "en": "land around",
+          "zh": "最终落在……附近",
+          "note": "常用于描述拍卖价格或实验结果收尾在某个数值附近"
+        }
+      ],
+      "grammar": [
+        {
+          "label": "frequently 与 around 的双重严谨限定",
+          "tag": "限定词避坑",
+          "focus": "winning bids frequently landed around $3.50",
+          "body": "frequently（经常，而非总是）和 around（左右，而非精确等于）准确保留了实验统计的真实边界，避免把常见均值写成铁律。"
+        }
+      ]
+    },
+    "p3s4": {
+      "translation": "心理学家艾伦·特格在他 1980 年的著作《投入太多难退出》中深入研究了这个游戏，并记录下了玩家把价格推过 20 美元的极端场次。",
+      "plainExplain": "3.5 美元还只是常规操作，极端上头的玩家甚至能为了一张 1 块钱喊出 20 块以上——足见“输不起”的心理能烧掉多少理智。",
+      "readingSteps": [
+        {
+          "role": "主语与非限定定语从句",
+          "en": "Psychologist Allan Teger, who studied the game extensively in his 1980 book Too Much Invested to Quit,",
+          "zh": "心理学家艾伦·特格（他在 1980 年著作中深入研究了此游戏）"
+        },
+        {
+          "role": "主句谓语与宾语",
+          "en": "documented extreme rounds",
+          "zh": "记录了极端场次"
+        },
+        {
+          "role": "where 定语从句",
+          "en": "where players pushed past twenty dollars.",
+          "zh": "在这些场次里玩家把报价推过了 20 美元。"
+        }
+      ],
+      "vocab": [
+        {
+          "word": "extensively",
+          "pos": "adv.",
+          "zh": "广泛而深入地",
+          "note": "说明研究并非只做了一两次试验"
+        },
+        {
+          "word": "document",
+          "pos": "v.",
+          "zh": "记录；记载",
+          "note": "熟词僻义：动词指有据可查地记录案例或数据"
+        }
+      ],
+      "phrases": [
+        {
+          "en": "push past",
+          "zh": "突破；冲过（某个界限）",
+          "note": "带有一股刹不住车往外冲的画面感"
+        }
+      ],
+      "grammar": [
+        {
+          "label": "非限定性定语从句 + where 修饰抽象名词 rounds",
+          "tag": "结构切分",
+          "focus": "documented extreme rounds where players pushed past twenty dollars",
+          "body": "两个逗号之间是插入补充人物背景的 who 从句；主干其实是 Teger documented extreme rounds。末尾 where 修饰抽象名词 rounds（表示“在这些局里”），相当于 in which。"
+        }
+      ]
+    },
+    "p4s1": {
+      "translation": "推动这一螺旋升级的引擎，与“沉没成本谬误”紧密相关：让已经花出去的钱或精力扭曲你接下来的决定。",
+      "plainExplain": "上一段看完了美元拍卖的惨案现场，这句正式揭开幕后发动机——沉没成本谬误。说白了就是“因为舍不得已经扔掉的钱，结果又继续往坑里填新钱”。",
+      "readingSteps": [
+        {
+          "role": "主句主语（含分词定语）",
+          "en": "The engine powering this spiral",
+          "zh": "驱动这场螺旋的引擎"
+        },
+        {
+          "role": "系表结构",
+          "en": "is closely tied to the sunk cost fallacy:",
+          "zh": "与沉没成本谬误紧密相连："
+        },
+        {
+          "role": "冒号后定义解释",
+          "en": "letting money or effort already spent distort your next decision.",
+          "zh": "让已经花出去的钱或精力扭曲你的下一个决定。"
+        }
+      ],
+      "vocab": [
+        {
+          "word": "spiral",
+          "pos": "n.",
+          "zh": "螺旋式升级／恶化",
+          "note": "常指一环扣一环失控攀升的过程"
+        },
+        {
+          "word": "distort",
+          "pos": "v.",
+          "zh": "扭曲；歪曲",
+          "note": "比 affect 更有“把原本清晰的判断拉歪”的力度"
+        }
+      ],
+      "phrases": [
+        {
+          "en": "be tied to",
+          "zh": "与……紧密相关",
+          "note": "固定被动搭配，表示内在机制相连"
+        },
+        {
+          "en": "sunk cost fallacy",
+          "zh": "沉没成本谬误",
+          "note": "行为经济学最著名术语之一，sunk 是 sink（沉入）的过去分词"
+        }
+      ],
+      "grammar": [
+        {
+          "label": "后置分词定语与 let sb./sth. do 结构",
+          "tag": "结构切分",
+          "focus": "letting money or effort already spent distort your next decision",
+          "body": "powering this spiral 作 The engine 的后置定语；冒号后用 letting + 宾语（money or effort already spent，其中 already spent 修饰前面两个名词）+ 省 to 不定式 distort，精准定义该谬误。"
+        }
+      ]
+    },
+    "p4s2": {
+      "translation": "在 1985 年一项著名的田野实验中，哈尔·阿克斯和凯瑟琳·布卢默随机以全价（15 美元）或折扣价（13 美元和 8 美元）出售俄亥俄大学剧院的季票。",
+      "plainExplain": "为了证明沉没成本不是只有拍卖场里才有，这句请出教科书级实验：在真实剧院窗口随机发折扣！因为是随机的，买全价的和买打折的人本来完全没区别。",
+      "readingSteps": [
+        {
+          "role": "时间与背景状语",
+          "en": "In a famous 1985 field experiment,",
+          "zh": "在 1985 年一项著名田野实验中，"
+        },
+        {
+          "role": "主句主干",
+          "en": "Hal Arkes and Catherine Blumer randomly sold Ohio University theater season tickets",
+          "zh": "两位学者随机出售俄亥俄大学剧院季票"
+        },
+        {
+          "role": "价格条件短语",
+          "en": "at full price ($15) or at discounts ($13 and $8).",
+          "zh": "按全价（15 美元）或折扣价（13 与 8 美元）。"
+        }
+      ],
+      "vocab": [
+        {
+          "word": "randomly",
+          "pos": "adv.",
+          "zh": "随机地",
+          "note": "田野实验的灵魂：排除“本身更爱看剧的人才愿付全价”的混淆"
+        }
+      ],
+      "phrases": [
+        {
+          "en": "field experiment",
+          "zh": "田野实验；实地实验",
+          "note": "在真实世界而非纯实验室里做的随机对照实验"
+        },
+        {
+          "en": "at full price",
+          "zh": "以全价",
+          "note": "与后面的 at discounts 构成介词短语平行"
+        }
+      ],
+      "grammar": [
+        {
+          "label": "介词 at 表价格与随机分组逻辑",
+          "tag": "实验理解",
+          "focus": "at full price ($15) or at discounts ($13 and $8)",
+          "body": "英文表达“以……价格”用介词 at；括号里的具体金额紧跟在对应标签后面，清晰交代了三组实验条件。"
+        }
+      ]
+    },
+    "p4s3": {
+      "translation": "因为演出的剧目和座位完全相同，过去付的票价理论上不应该影响买家去看剧时有多享受。",
+      "plainExplain": "先立好“理性标尺”：钱已经交给售票处退不回来了，那今天晚上的剧好不好看，跟你是 15 块买的还是 8 块买的有什么关系呢？逻辑上毫无关系！",
+      "readingSteps": [
+        {
+          "role": "原因状语从句",
+          "en": "Because the shows and seats were identical,",
+          "zh": "因为演出和座位完全一样，"
+        },
+        {
+          "role": "主句主干",
+          "en": "past ticket prices should not have changed",
+          "zh": "过去的票价本来不应该改变"
+        },
+        {
+          "role": "whether 宾语从句",
+          "en": "whether buyers enjoyed going.",
+          "zh": "买家是否享受去看戏。"
+        }
+      ],
+      "vocab": [
+        {
+          "word": "identical",
+          "pos": "adj.",
+          "zh": "完全相同的",
+          "note": "强调唯一不同的变量就是过去付掉的票价"
+        }
+      ],
+      "phrases": [
+        {
+          "en": "should not have done",
+          "zh": "本不应该做某事",
+          "note": "表示理性预测与实际即将发生的结果之间的反差"
+        }
+      ],
+      "grammar": [
+        {
+          "label": "情态动词 + have done 表与事实相反的预期",
+          "tag": "时态与语气",
+          "focus": "should not have changed whether buyers enjoyed going",
+          "body": "should not have changed 暗示“按理不该有影响（但下文马上告诉你它确实有影响）”，是英文学术论证里很常见的反衬铺垫。"
+        }
+      ]
+    },
+    "p4s4": {
+      "translation": "然而在演出季的前半段，买全价票的人看剧的场次明显多于买折扣票的人——大约 4.11 场，而另外两组分别是 3.32 场和 3.29 场。",
+      "plainExplain": "数据啪啪打脸纯理性：同样是一模一样的戏，只因为多掏了几块钱，买全价票的人硬是更勤快地往剧院跑！",
+      "readingSteps": [
+        {
+          "role": "转折与时间状语",
+          "en": "Yet during the first half of the season,",
+          "zh": "然而在演出季前半段，"
+        },
+        {
+          "role": "主句比较",
+          "en": "full-price buyers attended significantly more plays than discounted buyers—",
+          "zh": "全价买家明显比折扣买家看了更多戏——"
+        },
+        {
+          "role": "破折号补充均值对比",
+          "en": "roughly 4.11 shows compared with 3.32 and 3.29.",
+          "zh": "大约 4.11 场，相比之下为 3.32 与 3.29 场。"
+        }
+      ],
+      "vocab": [
+        {
+          "word": "significantly",
+          "pos": "adv.",
+          "zh": "显著地（统计意义上）",
+          "note": "论文里指差异大概率不是随机碰巧出现的"
+        }
+      ],
+      "phrases": [
+        {
+          "en": "compared with",
+          "zh": "与……相比",
+          "note": "引出另外两组折扣票买家的对照组均值"
+        }
+      ],
+      "grammar": [
+        {
+          "label": "过去分词短语 compared with 与数字省略",
+          "tag": "数据解读",
+          "focus": "roughly 4.11 shows compared with 3.32 and 3.29",
+          "body": "3.32 和 3.29 后省略了单位 shows，分别对应前文提到的 $13 组和 $8 组；破折号把核心定性结论与精准定量证据自然分开。"
+        }
+      ]
+    },
+    "p4s5": {
+      "translation": "一旦你付出了高昂代价，转身离开感觉就像是在承认自己浪费了，哪怕留下来其实会让你付出更多。",
+      "plainExplain": "这句用大白话一刀见血捅破心理：很多人不走，不是因为前面还有肉吃，而是受不了“承认自己刚才白花钱了”那种难堪。",
+      "readingSteps": [
+        {
+          "role": "条件状语从句",
+          "en": "Once you have paid heavily,",
+          "zh": "一旦你付出了很大代价，"
+        },
+        {
+          "role": "主句（动名词主语）",
+          "en": "walking away feels like admitting waste,",
+          "zh": "走开感觉就像承认浪费，"
+        },
+        {
+          "role": "even when 让步从句",
+          "en": "even when staying costs you even more.",
+          "zh": "即使留下来会让你付出更多代价。"
+        }
+      ],
+      "vocab": [
+        {
+          "word": "waste",
+          "pos": "n.",
+          "zh": "浪费",
+          "note": "指觉得前期的钱和精力彻底打了水漂"
+        }
+      ],
+      "phrases": [
+        {
+          "en": "walk away",
+          "zh": "抽身离开；果断止损",
+          "note": "博弈和谈判高频短语，对应下文的 walk-away limit（止损底线）"
+        },
+        {
+          "en": "feel like doing",
+          "zh": "感觉像是（在做……）",
+          "note": "后面接动名词 admitting"
+        }
+      ],
+      "grammar": [
+        {
+          "label": "双动名词主语与 even more 比较强调",
+          "tag": "结构切分",
+          "focus": "walking away feels like admitting waste, even when staying costs you even more",
+          "body": "主句和让步从句都用动名词作主语（walking away 对称 staying），配第三人称单数动词（feels / costs），让对比紧凑又对称。"
+        }
+      ]
+    },
+    "p5s1": {
+      "translation": "有意思的是，美元拍卖不只是算数算错了；它还把竞争性的好胜心叠加到了沉没成本之上。",
+      "plainExplain": "这里做了一层很高级的辨析：美元拍卖不只是剧院实验的放大版，它还多了一味火药——“旁边有个活人在跟你飙”。",
+      "readingSteps": [
+        {
+          "role": "评注副词与主句一",
+          "en": "Interestingly, the dollar auction is not just about bad math;",
+          "zh": "有趣的是，美元拍卖不只关乎算错账；"
+        },
+        {
+          "role": "分号后递进",
+          "en": "it also adds competitive ego to sunk costs.",
+          "zh": "它还把竞争性的好胜心加进了沉没成本。"
+        }
+      ],
+      "vocab": [
+        {
+          "word": "ego",
+          "pos": "n.",
+          "zh": "自尊心；好胜心",
+          "note": "这里偏指“不愿丢脸、非要赢对手一口气”的心理"
+        }
+      ],
+      "phrases": [
+        {
+          "en": "not just about ...; also ...",
+          "zh": "不只关乎……；还……",
+          "note": "典型的“在已有解释上再加一层机制”句式"
+        },
+        {
+          "en": "add A to B",
+          "zh": "把 A 叠加到 B 上",
+          "note": "点明美元拍卖是“双引擎陷阱”（沉没成本 + 面子竞争）"
+        }
+      ],
+      "grammar": [
+        {
+          "label": "分号递进与代词回指",
+          "tag": "指代",
+          "focus": "it also adds competitive ego to sunk costs",
+          "body": "分号后的 it 精确回指前面的 the dollar auction；句首副词 Interestingly 提示作者即将揭示一个比单纯“算术失误”更深层的心理因素。"
+        }
+      ]
+    },
+    "p5s2": {
+      "translation": "在剧院研究里，随着票价的刺痛感渐渐消退，买家在演出季后半段不再表现出巨大的出勤差距。",
+      "plainExplain": "好严谨的边界补充！买完季票半年后，那 7 块钱差价早忘得差不多了，所以大家出勤率也拉平了——这正好反衬出下面“实时对抗”为什么更凶险。",
+      "readingSteps": [
+        {
+          "role": "范围状语",
+          "en": "In the theater study,",
+          "zh": "在剧院研究中，"
+        },
+        {
+          "role": "主句主干",
+          "en": "buyers later stopped showing a big attendance gap in the second half of the season",
+          "zh": "买家后来在演出季后半段不再显现出大差距"
+        },
+        {
+          "role": "as 时间原因状语从句",
+          "en": "as the sting of the price faded.",
+          "zh": "随着票价的刺痛感消退。"
+        }
+      ],
+      "vocab": [
+        {
+          "word": "sting",
+          "pos": "n.",
+          "zh": "刺痛感；肉疼感",
+          "note": "生动形容刚付完钱那阵“心头一蛰”的痛"
+        },
+        {
+          "word": "fade",
+          "pos": "v.",
+          "zh": "逐渐褪去；消散",
+          "note": "指心理痛感随时间自然减弱"
+        }
+      ],
+      "phrases": [
+        {
+          "en": "stop doing",
+          "zh": "停止做某事",
+          "note": "stopped showing 表示原先存在的显著差距后来消失了"
+        }
+      ],
+      "grammar": [
+        {
+          "label": "as 引导渐变原因从句",
+          "tag": "逻辑衔接",
+          "focus": "as the sting of the price faded",
+          "body": "as 在这里翻译成“随着”，精准描写出时间推移带来的渐进变化，而不是突然切断。"
+        }
+      ]
+    },
+    "p5s3": {
+      "translation": "然而在一场现场拍卖中，另一个人就在你眼皮底下不断抬高赌注，把一道冷静的财务题变成了公开的面子考验。",
+      "plainExplain": "一下就打通了！剧院季票没有观众在旁边喊价，痛感慢慢就忘了；但现实竞争里对手每加一次价都在戳你痛处，想冷静都难。",
+      "readingSteps": [
+        {
+          "role": "对比主句",
+          "en": "In a live auction, however, another person keeps raising the stakes right in front of you,",
+          "zh": "然而在现场拍卖里，另一个人就在你眼前不断加注，"
+        },
+        {
+          "role": "现在分词结果状语",
+          "en": "turning a cold financial choice into a public test of pride.",
+          "zh": "把冷静的财务选择变成公开的面子考验。"
+        }
+      ],
+      "vocab": [
+        {
+          "word": "pride",
+          "pos": "n.",
+          "zh": "面子；自尊",
+          "note": "此处呼应前文的 ego 与 humiliation"
+        }
+      ],
+      "phrases": [
+        {
+          "en": "keep doing",
+          "zh": "不断做某事",
+          "note": "体现压力持续累加"
+        },
+        {
+          "en": "raise the stakes",
+          "zh": "提高赌注；加大代价",
+          "note": "高频习语，既指拍卖抬价，也指冲突中不断加码"
+        },
+        {
+          "en": "right in front of you",
+          "zh": "就在你眼皮底下",
+          "note": "right 加强方位紧迫感"
+        }
+      ],
+      "grammar": [
+        {
+          "label": "插入 however 强对比与现在分词结果状语",
+          "tag": "结构切分",
+          "focus": "turning a cold financial choice into a public test of pride",
+          "body": "however 插在主句开头附近，与上句的剧院单人情景形成尖锐对比；turning ... into ... 概括了对手持续加价造成的性质质变。"
+        }
+      ]
+    },
+    "p5s4": {
+      "translation": "正是这种混合机制推动了惨烈的价格战、没完没了的官司和军备竞赛——在这些局面里，谁也不想先眨眼示弱。",
+      "plainExplain": "把课堂里的 1 美元钞票放大到真实世界：商场打价格战烧钱、公司死磕打官司、大国比着造武器，背后全都是这一套“沉没成本 + 怕丢脸”的混合配方。",
+      "readingSteps": [
+        {
+          "role": "主句主语与谓语",
+          "en": "That same blend drives",
+          "zh": "正是这种相同的混合物驱动着"
+        },
+        {
+          "role": "三个并列宾语",
+          "en": "bitter price wars, endless lawsuits, and arms races",
+          "zh": "惨烈的价格战、没完没了的官司和军备竞赛"
+        },
+        {
+          "role": "where 定语从句",
+          "en": "where neither side wants to look weak by blinking first.",
+          "zh": "在其中哪一方都不愿因先眨眼而显得软弱。"
+        }
+      ],
+      "vocab": [
+        {
+          "word": "lawsuit",
+          "pos": "n.",
+          "zh": "诉讼；官司",
+          "note": "很多诉讼打到最后律师费远超争议金额，就是典型美元拍卖"
+        },
+        {
+          "word": "blink",
+          "pos": "v.",
+          "zh": "先眨眼（比喻先退缩示弱）",
+          "note": "英文常用 blink first 形容瞪眼僵持中率先撑不住让步"
+        }
+      ],
+      "phrases": [
+        {
+          "en": "arms race",
+          "zh": "军备竞赛",
+          "note": "舒比克当年发明美元拍卖时最关心的重要现实原型"
+        }
+      ],
+      "grammar": [
+        {
+          "label": "where 引导定语从句与 neither 单数一致",
+          "tag": "易错点",
+          "focus": "where neither side wants to look weak by blinking first",
+          "body": "where 修饰前面三种僵持局面（相当于 in which）；neither side 表示“双方中没有哪一方”，谓语必须用单数 wants，不要受复数语境干扰。"
+        }
+      ]
+    },
+    "p6s1": {
+      "translation": "严格来说，逆向归纳给出了一条冰冷的逃生通道：如果每个竞拍者都有已知的预算上限，冷静的策略家就会看穿这个陷阱，压根拒下第一注。",
+      "plainExplain": "先补上纯理论的严谨注脚：如果大家的口袋上限都明明白白摆在桌上，真正的高手往回一推就会说“这局我连开局都不碰”。",
+      "readingSteps": [
+        {
+          "role": "评注副词与主句一",
+          "en": "Strictly speaking, backward induction offers a cold escape:",
+          "zh": "严格来说，逆向归纳提供了一条冷静的出路："
+        },
+        {
+          "role": "条件从句",
+          "en": "if every bidder has a known budget limit,",
+          "zh": "如果每位竞拍者都有已知的预算上限，"
+        },
+        {
+          "role": "主句二（双并列谓语）",
+          "en": "a cool strategist realizes the trap and refuses to place the very first bid.",
+          "zh": "冷静的策略家会识破陷阱，并拒绝下出第一注。"
+        }
+      ],
+      "vocab": [
+        {
+          "word": "strategist",
+          "pos": "n.",
+          "zh": "策略家",
+          "note": "指能全程向前看、往后推的理性决策者"
+        }
+      ],
+      "phrases": [
+        {
+          "en": "strictly speaking",
+          "zh": "严格来说",
+          "note": "限定语，用来标明接下来是纯理论边界而非现实常态"
+        },
+        {
+          "en": "budget limit",
+          "zh": "预算上限",
+          "note": "逆向归纳得以成立的必备前提条件——没有上限就推不到终点"
+        }
+      ],
+      "grammar": [
+        {
+          "label": "限定语 + 理论条件句（含 the very 强调）",
+          "tag": "限定词避坑",
+          "focus": "refuses to place the very first bid",
+          "body": "the very 在这里不是副词“非常”，而是形容词“恰恰、甚至连（第一注）”，加强从源头拒绝入局的果断语气；前面 if 从句明确标出该结论依赖于“预算上限已知”。"
+        }
+      ]
+    },
+    "p6s2": {
+      "translation": "当然，那条整洁的数学出口很少能保护已经被困在项目中途或争吵半路上的真实团队。",
+      "plainExplain": "马上泼一盆现实冷水：谁也不是一出生就站在开局外面，大部分时候你发现不对劲，人早就已经陷在半山腰了。",
+      "readingSteps": [
+        {
+          "role": "过渡语与主语",
+          "en": "Of course, that clean mathematical exit",
+          "zh": "当然，那条整洁的数学出口"
+        },
+        {
+          "role": "否定频度谓语与宾语",
+          "en": "rarely protects real teams",
+          "zh": "很少能保护真实团队"
+        },
+        {
+          "role": "过去分词后置定语",
+          "en": "caught mid-project or mid-argument.",
+          "zh": "被困在项目中途或争吵半路上的。"
+        }
+      ],
+      "vocab": [
+        {
+          "word": "exit",
+          "pos": "n.",
+          "zh": "出口；脱身之道",
+          "note": "呼应上句的 escape（逃生通道）"
+        }
+      ],
+      "phrases": [
+        {
+          "en": "of course",
+          "zh": "当然",
+          "note": "引出人人都有体会的现实反差"
+        },
+        {
+          "en": "caught mid-project",
+          "zh": "陷在项目中途",
+          "note": "mid- 前缀简洁表达“进行到一半时”"
+        }
+      ],
+      "grammar": [
+        {
+          "label": "否定频度词 rarely 与过去分词后置定语",
+          "tag": "结构切分",
+          "focus": "real teams caught mid-project or mid-argument",
+          "body": "rarely（极少）提示理论解法在现实里往往失效；caught mid-project or mid-argument 是省略了 who are 的过去分词短语，紧贴修饰 real teams。"
+        }
+      ]
+    },
+    "p6s3": {
+      "translation": "实用的解药是问自己一个纯粹面向未来的问题：如果我到现在一分钱还没花，今天我还会投这下一块钱吗？",
+      "plainExplain": "最接地气的实战工具，立刻能用！下次纠结“要不要继续熬下去、继续砸钱”，就把以前的投入当成归零，只问今天值不值得买。",
+      "readingSteps": [
+        {
+          "role": "主句主干",
+          "en": "The practical antidote is to ask a single forward-looking question:",
+          "zh": "实用的解药是问一个面向未来的问题："
+        },
+        {
+          "role": "虚拟条件从句",
+          "en": "if I had not spent a cent yet,",
+          "zh": "如果我至今还没花一分钱，"
+        },
+        {
+          "role": "虚拟主句疑问",
+          "en": "would I still invest this next dollar today?",
+          "zh": "我今天还会投入这下一美元吗？"
+        }
+      ],
+      "vocab": [
+        {
+          "word": "antidote",
+          "pos": "n.",
+          "zh": "解药；化解良方",
+          "note": "与前文的 trap（陷阱）形成医疗比喻呼应"
+        }
+      ],
+      "phrases": [
+        {
+          "en": "forward-looking",
+          "zh": "面向未来的；前瞻性的",
+          "note": "复合形容词，专门对抗只盯过去的沉没成本思维"
+        }
+      ],
+      "grammar": [
+        {
+          "label": "混合虚拟语气（过去条件 → 现在结果）",
+          "tag": "重点语法",
+          "focus": "if I had not spent a cent yet, would I still invest this next dollar today",
+          "body": "这是极经典的混合虚拟：if 从句假设“过去没花过钱”，所以用 had not spent；主句问“今天还会不会投”，所以用 would + 动词原形 invest，清晰切断过去与现在。"
+        }
+      ]
+    },
+    "p6s4": {
+      "translation": "在入场前设好铁一般的止损线——并且让当初没拍板做这笔下注的人来复核——就能在沉没成本接管方向盘之前打断这个螺旋。",
+      "plainExplain": "收尾给两条可立刻落地的规则：① 进场前先写死底线（比如最多亏多少就撤）；② 请局外人帮忙按刹车，因为当局者往往已经被面子和沉没成本绑架了。",
+      "readingSteps": [
+        {
+          "role": "动名词主语一",
+          "en": "Setting a firm walk-away limit before entering—",
+          "zh": "在进入前设定坚定的止损退出线——"
+        },
+        {
+          "role": "破折号动名词主语二（含定语从句）",
+          "en": "and letting someone who did not make the original bet review it—",
+          "zh": "并让没下最初赌注的人来复核它——"
+        },
+        {
+          "role": "主句谓语与时间状语",
+          "en": "breaks the spiral before sunk costs take the wheel.",
+          "zh": "就能在沉没成本接管方向盘前打断这个螺旋。"
+        }
+      ],
+      "vocab": [
+        {
+          "word": "firm",
+          "pos": "adj.",
+          "zh": "坚定不可动摇的",
+          "note": "强调底线不能一边打一边往后改"
+        }
+      ],
+      "phrases": [
+        {
+          "en": "walk-away limit",
+          "zh": "离场底线；止损上限",
+          "note": "呼应 p4s5 的 walk away，谈判和投资里极其有用"
+        },
+        {
+          "en": "take the wheel",
+          "zh": "接管方向盘；掌控局面",
+          "note": "生动比喻非理性心理抢走了决策控制权"
+        }
+      ],
+      "grammar": [
+        {
+          "label": "两个并列动名词作联合主语（单数谓语）",
+          "tag": "结构切分",
+          "focus": "Setting a firm walk-away limit before entering",
+          "body": "虽然有两个动作 Setting 和 letting，但作者把它们视为一套组合动作，配单数谓语 breaks；注意 who did not make the original bet 修饰 someone，it 回指 the firm walk-away limit 或整个继续投入的决定。"
+        }
+      ]
+    }
+  },
+  "visuals": [
+    {
+      "id": "v1",
+      "title": "美元拍卖逐轮加注模拟：体验“局部理性”如何变全局惨败",
+      "kind": "interactive",
+      "badge": "交互实验",
+      "anchorPara": "P2",
+      "summary": "每次点“加注 $0.05”或“直接退出”，亲自感受跨过 $1.00 后双方亏多少；观察每一步看似“少亏一点”却越陷越深。",
+      "height": 340,
+      "html": "<div class=\"da-wrap\"><div class=\"da-grid\"><div class=\"da-box\"><div class=\"da-k\">你的当前出价</div><div class=\"da-v\" id=\"da-you\">$0.05</div><div class=\"da-s\" id=\"da-you-s\">领先（若停可赚 $0.95）</div></div><div class=\"da-box\"><div class=\"da-k\">对手当前出价</div><div class=\"da-v\" id=\"da-opp\">$0.00</div><div class=\"da-s\" id=\"da-opp-s\">第二名（目前退出亏 $0.00）</div></div></div><div class=\"da-mid\" id=\"da-msg\">规则：拍卖 $1.00 钞票，第一名和第二名都要付自己最后的出价，只有第一名拿走 $1.00。</div><div class=\"da-btns\"><button type=\"button\" class=\"da-primary\" id=\"da-bid\">我再加 $0.05（跟进止损？）</button><button type=\"button\" id=\"da-quit\">我认亏退出</button><button type=\"button\" id=\"da-reset\">重新开始</button></div><div class=\"da-note\">注：教学模拟演示 Shubik (1971) 规则；真实课堂常在 $3.50 左右收尾，极端局可超过 $20。</div></div>",
+      "css": ".da-wrap{font-family:inherit;color:var(--foreground);background:var(--card);border:1px solid var(--border);border-radius:12px;padding:14px;display:flex;flex-direction:column;gap:12px}.da-grid{display:grid;grid-template-columns:1fr 1fr;gap:10px}.da-box{background:var(--secondary);border-radius:10px;padding:10px;text-align:center}.da-k{font-size:12px;color:var(--muted-foreground)}.da-v{font-size:22px;font-weight:700;margin:4px 0;color:var(--primary)}.da-s{font-size:11.5px;color:var(--muted-foreground);line-height:1.4}.da-mid{font-size:13px;padding:10px;border-radius:8px;background:color-mix(in srgb,var(--warning) 12%,transparent);line-height:1.5}.da-btns{display:flex;flex-wrap:wrap;gap:8px}.da-btns button{min-height:36px;padding:6px 12px;border-radius:8px;border:1px solid var(--border);background:var(--secondary);color:var(--foreground);font-size:12.5px;cursor:pointer}.da-btns .da-primary{background:var(--primary);color:var(--primary-foreground);border-color:var(--primary);font-weight:600}.da-btns button:disabled{opacity:.45;cursor:not-allowed}.da-note{font-size:11px;color:var(--muted-foreground)}@media(max-width:460px){.da-grid{grid-template-columns:1fr}}",
+      "js": "let you=0.95,opp=1.00,done=false;const yEl=document.getElementById('da-you'),oEl=document.getElementById('da-opp'),ysEl=document.getElementById('da-you-s'),osEl=document.getElementById('da-opp-s'),msg=document.getElementById('da-msg'),bBid=document.getElementById('da-bid'),bQuit=document.getElementById('da-quit');function render(custom){yEl.textContent='$'+you.toFixed(2);oEl.textContent='$'+opp.toFixed(2);const yLead=you>opp;if(yLead){ysEl.textContent='领先：停在这里净'+(1-you>=0?'赚 +':'亏 ')+'$'+Math.abs(1-you).toFixed(2);osEl.textContent='落后：若退出白亏 $'+opp.toFixed(2);}else{ysEl.textContent='落后：若退出白亏 $'+you.toFixed(2);osEl.textContent='领先：停在这里净'+(1-opp>=0?'赚 +':'亏 ')+'$'+Math.abs(1-opp).toFixed(2);}if(custom){msg.textContent=custom;}else if(opp>=1.00){const next=Math.round((opp+0.05)*100)/100;msg.textContent='临界陷阱已触发！此时退出你直接实亏 $'+you.toFixed(2)+'；若加注到 $'+next.toFixed(2)+'，看起来只亏 $'+(next-1).toFixed(2)+'——但对手也会继续反击！';}bBid.disabled=done;bQuit.disabled=done;}bBid.addEventListener('click',()=>{if(done)return;you=Math.round((opp+0.05)*100)/100;const nextOpp=Math.round((you+0.05)*100)/100;const prevYou=you;opp=nextOpp;render('你加到 $'+prevYou.toFixed(2)+' 想少亏点，对手立刻跟到 $'+opp.toFixed(2)+'！双方合计已承诺支付 $'+(prevYou+opp).toFixed(2)+'，只为争一张 $1.00 钞票。');});bQuit.addEventListener('click',()=>{done=true;render('你选择及时止损退出：亏损锁定为 $'+you.toFixed(2)+'，但彻底切断了继续升级！对手花 $'+opp.toFixed(2)+' 买走 $1.00。');});document.getElementById('da-reset').addEventListener('click',()=>{you=0.95;opp=1.00;done=false;render();});render();"
+    },
+    {
+      "id": "v2",
+      "title": "俄亥俄大学剧院季票实验：沉没成本如何影响真实行为",
+      "kind": "svg",
+      "badge": "数据分布",
+      "anchorPara": "P4",
+      "summary": "展示 Arkes & Blumer (1985) 演出季前半段的平均看剧场次：随机分到全价票的人多跑了约 0.8 场。",
+      "svg": "<svg viewBox=\"0 0 560 280\" xmlns=\"http://www.w3.org/2000/svg\" style=\"width:100%;height:auto;font-family:system-ui,-apple-system,sans-serif\"><rect x=\"8\" y=\"8\" width=\"544\" height=\"264\" rx=\"14\" fill=\"var(--card)\" stroke=\"var(--border)\" stroke-width=\"1.2\"/><text x=\"280\" y=\"36\" text-anchor=\"middle\" font-size=\"14.5\" font-weight=\"700\" fill=\"var(--foreground)\">Arkes &amp; Blumer (1985)：演出季前半段平均观剧场次</text><line x1=\"70\" y1=\"210\" x2=\"495\" y2=\"210\" stroke=\"var(--border)\" stroke-width=\"1.4\"/><line x1=\"70\" y1=\"70\" x2=\"70\" y2=\"210\" stroke=\"var(--border)\" stroke-width=\"1.4\"/><text x=\"58\" y=\"214\" text-anchor=\"end\" font-size=\"11\" fill=\"var(--muted-foreground)\">0</text><text x=\"58\" y=\"158\" text-anchor=\"end\" font-size=\"11\" fill=\"var(--muted-foreground)\">2</text><text x=\"58\" y=\"102\" text-anchor=\"end\" font-size=\"11\" fill=\"var(--muted-foreground)\">4</text><line x1=\"70\" y1=\"154\" x2=\"495\" y2=\"154\" stroke=\"var(--border)\" stroke-dasharray=\"4 4\" stroke-opacity=\"0.6\"/><line x1=\"70\" y1=\"98\" x2=\"495\" y2=\"98\" stroke=\"var(--border)\" stroke-dasharray=\"4 4\" stroke-opacity=\"0.6\"/><rect x=\"122\" y=\"95\" width=\"76\" height=\"115\" rx=\"6\" fill=\"var(--primary)\"/><text x=\"160\" y=\"87\" text-anchor=\"middle\" font-size=\"13\" font-weight=\"700\" fill=\"var(--primary)\">4.11 场</text><text x=\"160\" y=\"230\" text-anchor=\"middle\" font-size=\"12\" fill=\"var(--foreground)\">全价组 ($15)</text><rect x=\"252\" y=\"117\" width=\"76\" height=\"93\" rx=\"6\" fill=\"var(--muted-foreground)\" fill-opacity=\"0.48\"/><text x=\"290\" y=\"109\" text-anchor=\"middle\" font-size=\"13\" font-weight=\"700\" fill=\"var(--foreground)\">3.32 场</text><text x=\"290\" y=\"230\" text-anchor=\"middle\" font-size=\"12\" fill=\"var(--foreground)\">小折扣组 ($13)</text><rect x=\"382\" y=\"118\" width=\"76\" height=\"92\" rx=\"6\" fill=\"var(--muted-foreground)\" fill-opacity=\"0.38\"/><text x=\"420\" y=\"110\" text-anchor=\"middle\" font-size=\"13\" font-weight=\"700\" fill=\"var(--foreground)\">3.29 场</text><text x=\"420\" y=\"230\" text-anchor=\"middle\" font-size=\"12\" fill=\"var(--foreground)\">大折扣组 ($8)</text><text x=\"280\" y=\"256\" text-anchor=\"middle\" font-size=\"11\" fill=\"var(--muted-foreground)\">随机定价排除了偏好差异；演出季后半段，随着票价刺痛感消退，三组差距缩小。</text></svg>"
+    }
+  ],
+  "queued": true,
+  "answers": {},
+  "notes": [],
+  "addedAt": "2026-12-19T13:15:23.930995+08:00"
+}

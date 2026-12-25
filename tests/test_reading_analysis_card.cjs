@@ -165,9 +165,9 @@ const server = http.createServer((request, response) => {
     assert.equal(await page.locator('#questions-section').isVisible(), true);
     assert.equal(await page.locator('[data-toggle="questions"]').innerText(), '隐藏题目');
 
-    // Theme menu offers 28 calibrated themes (19 light + 9 dark) and persists choice across reload.
+    // Theme menu offers 50 calibrated themes (25 light + 25 dark) and persists choice across reload.
     await page.locator('#theme-switcher > summary').click();
-    assert.equal(await page.locator('#theme-switcher [data-theme-choice]').count(), 28);
+    assert.equal(await page.locator('#theme-switcher [data-theme-choice]').count(), 50);
     await page.locator('#theme-switcher [data-theme-choice="dusk"]').click();
     assert.equal(await page.evaluate(() => document.documentElement.dataset.theme), 'dusk');
     assert.equal(await page.locator('#theme-active-name').innerText(), '暮蓝');

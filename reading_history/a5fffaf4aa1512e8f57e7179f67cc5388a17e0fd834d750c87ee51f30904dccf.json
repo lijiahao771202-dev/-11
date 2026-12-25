@@ -1,0 +1,1612 @@
+{
+  "id": "knowledge-cbt-mbct-004",
+  "title": "Beck's Cognitive Triad: How Depression Distorts the Self, the World, and the Future",
+  "level": "CBT 与 MBCT · 第 04 课",
+  "subtitle": "第 4 课 · 贝克认知三联征：抑郁如何同时改写“自我、世界与未来”",
+  "knowledgeCourse": "cbt-mbct",
+  "exam": {
+    "type": "other"
+  },
+  "authorship": {
+    "assistant": "Antigravity"
+  },
+  "source": {
+    "kind": "original",
+    "materialLabel": "贝克认知三联征 · Beck et al. (1979) 理论模型、Haaga et al. (1991) 实证综述、Beck et al. (1985) 十年追踪与 NICE NG222 边界",
+    "passageLabel": "第 4 课 · 贝克的认知三联征（Cognitive Triad）：抑郁为何同时扭曲“自我、世界与未来”？",
+    "publisher": "参考 Aaron T. Beck et al. (1979), David A. F. Haaga et al. (1991), Aaron T. Beck et al. (1985), NICE NG222",
+    "library": [
+      {
+        "url": "https://www.guilford.com/books/Cognitive-Therapy-of-Depression/Beck-Rush-Shaw-Emery-DeRubeis-Hollon/9781572305823",
+        "label": "Beck, Rush, Shaw & Emery (1979) · Cognitive Therapy of Depression (Guilford Press)"
+      },
+      {
+        "url": "https://doi.org/10.1037/0033-2909.110.2.215",
+        "label": "Haaga, Dyck & Ernst (1991) · Psychological Bulletin 110(2): 215–236 (Empirical Status of Cognitive Theory of Depression)"
+      },
+      {
+        "url": "https://doi.org/10.1176/ajp.142.5.559",
+        "label": "Beck, Steer, Kovacs & Garrison (1985) · American Journal of Psychiatry 142(5): 559–563 (Hopelessness and Eventual Suicide)"
+      },
+      {
+        "url": "https://www.nice.org.uk/guidance/ng222",
+        "label": "NICE Guideline NG222 · Depression in Adults: Treatment and Management"
+      }
+    ],
+    "setNumberNote": "本课围绕阿伦·贝克（Aaron T. Beck）提出的抑郁认知三联征展开，拆解负性自我观、世界观与未来观如何三向互锁并抽干行动动力；结合 Beck 等（1985）对 207 例自杀意念住院患者长达 5–10 年的前瞻追踪，说明临床绝望感对长期风险的预警意义；依据 Haaga 等（1991）综述如实区分“发作期伴随负性认知”的强描述证据与“单纯负性信念凭空致病”的较窄因果证据，将其置于易感—应激与生物—心理—社会框架下理解，并参照 NICE NG222 明确专业求助与临床安全边界。"
+  },
+  "questions": [],
+  "paragraphs": [
+    {
+      "label": "P1",
+      "sentences": [
+        {
+          "sid": "p1s1",
+          "html": "After failing a licensing exam or losing a cherished job, ordinary sadness hurts deeply, yet it usually stays anchored to that specific setback."
+        },
+        {
+          "sid": "p1s2",
+          "html": "Even on the bleakest evening, your basic self-respect and the quiet hope that next month might look different remain largely intact."
+        },
+        {
+          "sid": "p1s3",
+          "html": "During a depressive episode, however, emotional pain refuses to stay inside one compartment of life and begins to color everything at once."
+        },
+        {
+          "sid": "p1s4",
+          "html": "What starts as a single disappointment quickly expands into a sweeping verdict on who you are, how the world works, and what lies ahead."
+        }
+      ]
+    },
+    {
+      "label": "P2",
+      "sentences": [
+        {
+          "sid": "p2s1",
+          "html": "Psychiatrist Aaron T. Beck captured this global shift as the Negative Cognitive Triad in his 1967 treatise and his 1979 manual \"Cognitive Therapy of Depression,\" written with Rush, Shaw, and Emery."
+        },
+        {
+          "sid": "p2s2",
+          "html": "The triad consists of three interlocking negative patterns aimed at the self, the surrounding world, and the future."
+        },
+        {
+          "sid": "p2s3",
+          "html": "Turning inward, a depressed person often views the self as fundamentally defective, inadequate, or an unwelcome burden on others."
+        },
+        {
+          "sid": "p2s4",
+          "html": "Looking outward and ahead, that same mind interprets ongoing demands as relentlessly defeating or unfair and assumes current pain and failure will continue indefinitely."
+        }
+      ]
+    },
+    {
+      "label": "P3",
+      "sentences": [
+        {
+          "sid": "p3s1",
+          "html": "Crucially, these three corners do not operate as isolated complaints; instead, they lock into one another and form a self-reinforcing trap."
+        },
+        {
+          "sid": "p3s2",
+          "html": "Once everyday tasks seem impossibly demanding and you conclude that you are fundamentally broken, putting effort into tomorrow starts to feel completely pointless."
+        },
+        {
+          "sid": "p3s3",
+          "html": "This mutual reinforcement helps explain why clinical depression drains motivation so rapidly, turning even simple errands into steep uphill climbs."
+        },
+        {
+          "sid": "p3s4",
+          "html": "What outsiders hastily dismiss as laziness is often a bleak calculation: from inside a locked cognitive triad, withdrawing from action looks like the only logical forecast."
+        }
+      ]
+    },
+    {
+      "label": "P4",
+      "sentences": [
+        {
+          "sid": "p4s1",
+          "html": "Among the three corners, the distorted view of the future—known clinically as hopelessness—carries the sharpest warning for long-term safety."
+        },
+        {
+          "sid": "p4s2",
+          "html": "In a landmark 1985 study in the American Journal of Psychiatry, Aaron Beck, Robert Steer, Maria Kovacs, and Betsy Garrison tracked 207 patients hospitalized with suicidal ideation for 5 to 10 years."
+        },
+        {
+          "sid": "p4s3",
+          "html": "Over that follow-up period, 14 patients eventually died by suicide, allowing the researchers to compare which baseline measure best flagged lasting risk."
+        },
+        {
+          "sid": "p4s4",
+          "html": "Scores on the Beck Hopelessness Scale—where a threshold of 10 or above identified 91% of those eventual suicides among evaluated patients—predicted long-term risk far better than overall depression severity alone."
+        }
+      ]
+    },
+    {
+      "label": "P5",
+      "sentences": [
+        {
+          "sid": "p5s1",
+          "html": "Even with such striking clinical evidence, researchers have long debated whether negative thinking causes depression by itself or mainly reflects an episode already underway."
+        },
+        {
+          "sid": "p5s2",
+          "html": "In an influential 1991 Psychological Bulletin review, David Haaga, Murray Dyck, and Donald Ernst drew a sharp line between descriptive and causal claims."
+        },
+        {
+          "sid": "p5s3",
+          "html": "Empirical studies strongly support the descriptive claim that negative views of the self, world, and future reliably accompany depressive episodes."
+        },
+        {
+          "sid": "p5s4",
+          "html": "By contrast, evidence that negative beliefs alone create depression from scratch has proved far narrower and harder to confirm."
+        },
+        {
+          "sid": "p5s5",
+          "html": "Modern clinical psychology therefore embeds the triad inside a vulnerability-stress (diathesis-stress) and biopsychosocial framework, where genetics, neurobiology, chronic stress, and social hardship interact with cognitive vulnerability to trigger and maintain episodes."
+        }
+      ]
+    },
+    {
+      "label": "P6",
+      "sentences": [
+        {
+          "sid": "p6s1",
+          "html": "In clinical practice, mapping the cognitive triad offers clinicians and patients a shared compass rather than a rigid label."
+        },
+        {
+          "sid": "p6s2",
+          "html": "As evidence-based guidelines such as NICE NG222 recognize, separating harsh self-blame from perceived insurmountable demands or deep hopelessness helps guide targeted support."
+        },
+        {
+          "sid": "p6s3",
+          "html": "At the same time, recognizing these patterns draws an essential boundary between educational reading and clinical care."
+        },
+        {
+          "sid": "p6s4",
+          "html": "Persistent hopelessness or thoughts of self-harm are clinical warning signs that require timely professional medical or psychological care, never something to wrestle alone through self-help reading."
+        }
+      ]
+    }
+  ],
+  "sentenceAnalysis": {
+    "p1s1": {
+      "translation": "在执业资格考试失利或失去一份珍视的工作后，普通的悲伤同样令人痛彻心扉，但它通常仍锚定在那一桩具体的挫折之上。",
+      "plainExplain": "说白了：正常难过也会哭得稀里哗啦，但你心里清楚“我是因为这次挂科或失业才难受”，伤痛范围是有限的、有边界的。全篇开场先立起“普通悲伤”这个参照系，好让后面对比抑郁发作时的“全盘蔓延”。",
+      "readingSteps": [
+        {
+          "role": "After 引导动名词时间状语",
+          "en": "After failing a licensing exam or losing a cherished job,",
+          "zh": "在资格考试失利或失去一份珍视的工作之后，"
+        },
+        {
+          "role": "前半主句（肯定痛感）",
+          "en": "ordinary sadness hurts deeply,",
+          "zh": "普通的悲伤也会深深刺痛人心，"
+        },
+        {
+          "role": "yet 转折并列分句",
+          "en": "yet it usually stays anchored to that specific setback.",
+          "zh": "但它通常会稳稳锚定在那个具体的挫折上。"
+        }
+      ],
+      "vocab": [
+        {
+          "word": "cherished",
+          "pos": "adj.",
+          "zh": "珍视的；心爱的",
+          "note": "过去分词作前置定语修饰 job，凸显这份工作对当事人的情感分量，避免把普通难过说得太轻飘"
+        },
+        {
+          "word": "setback",
+          "pos": "n.",
+          "zh": "挫折；受挫事件",
+          "note": "由 set back 转化而来的名词，强调前进路上被往回拉了一步的具体打击"
+        }
+      ],
+      "phrases": [
+        {
+          "en": "licensing exam",
+          "zh": "执业资格考试",
+          "note": "如医师、律师、注册会计师等职业准入考试，贴近成人现实压力场景"
+        },
+        {
+          "en": "stay anchored to",
+          "zh": "锚定在……上；局限于……",
+          "note": "系动词 stay + 过去分词 anchored + 介词 to，形象比喻情绪被拴在单一事件周围而不乱扩散"
+        }
+      ],
+      "grammar": [
+        {
+          "label": "介词短语并列动名词 + yet 转折限定结构",
+          "tag": "限定词避坑",
+          "focus": "yet it usually stays anchored to that specific setback",
+          "body": "句首 After 后接 failing... or losing... 两个并列动名词短语共享主句隐含经历者；后半句用连词 yet 形成转折，代词 it 精确回指 ordinary sadness，并借频率副词 usually 与系表结构 stays anchored to 留出科学分寸，避免把普通悲伤说得过于绝对。"
+        }
+      ]
+    },
+    "p1s2": {
+      "translation": "哪怕在最黯淡的夜晚，你基本的自尊以及“下个月情况或许会有所不同”的隐约希望，也大多保持完好。",
+      "plainExplain": "说白了：哪怕当晚躲在被窝里很难过，你骨子里并没有觉得“我这辈子彻底废了”，心里还留着一点小火苗，相信熬过这一阵子下个月说不定能好转。这句接着上一句，具体点明普通悲伤里哪两块底盘没塌。",
+      "readingSteps": [
+        {
+          "role": "让步时间状语",
+          "en": "Even on the bleakest evening,",
+          "zh": "哪怕在最黯淡无光的夜晚，"
+        },
+        {
+          "role": "并列复合主语（含同位语从句）",
+          "en": "your basic self-respect and the quiet hope that next month might look different",
+          "zh": "你基本的自尊，以及“下个月或许会不一样”的那份隐约希望，"
+        },
+        {
+          "role": "主句系表谓语",
+          "en": "remain largely intact.",
+          "zh": "都大体保持完好。"
+        }
+      ],
+      "vocab": [
+        {
+          "word": "bleakest",
+          "pos": "adj.",
+          "zh": "最黯淡的；最阴郁无望的",
+          "note": "bleak 的最高级，常用来形容寒风萧瑟或心情低落到极点的时刻"
+        },
+        {
+          "word": "intact",
+          "pos": "adj.",
+          "zh": "完好无损的；未被破坏的",
+          "note": "词根 in-（不）+ tact（触碰，同 contact），字面义“未受触损的”，常与 remain 搭配"
+        }
+      ],
+      "phrases": [
+        {
+          "en": "basic self-respect",
+          "zh": "基本的自尊（底线自我价值感）",
+          "note": "埋下伏笔，对应下文三联征中的第一角“自我（Self）”"
+        },
+        {
+          "en": "remain largely intact",
+          "zh": "大体保持完好",
+          "note": "remain 作连系动词接形容词 intact，副词 largely 精准限定程度而非一概而论"
+        }
+      ],
+      "grammar": [
+        {
+          "label": "长并列主语嵌套 that 同位语从句",
+          "tag": "长主语切分",
+          "focus": "your basic self-respect and the quiet hope that next month might look different remain largely intact",
+          "body": "主语由 your basic self-respect 与 the quiet hope 两部分并列构成，因此谓语动词用复数 remain；that 引导同位语从句具体说明 hope 的内容，切忌把从句里的 look 误当成整句主谓语，也要注意情态动词 might 表达对未来温和开放的可能。"
+        }
+      ]
+    },
+    "p1s3": {
+      "translation": "然而，在抑郁发作期间，情绪痛苦不再停留在生活的某一个隔间里，而是开始同时给一切事物蒙上暗色。",
+      "plainExplain": "说白了：抑郁发作最吓人的地方，不是比普通难过再多哭一会儿，而是把生活各房间之间的防火门全拆了——工作受挫一下就把感情、能力、明天全染黑了。这句通过 however 正式拉开普通低落与临床抑郁的分野。",
+      "readingSteps": [
+        {
+          "role": "时间状语与转折副词",
+          "en": "During a depressive episode, however,",
+          "zh": "然而，在一次抑郁发作期间，"
+        },
+        {
+          "role": "主语与第一谓语（拒绝局限）",
+          "en": "emotional pain refuses to stay inside one compartment of life",
+          "zh": "情绪痛苦不再乖乖待在生活的某一个隔间里，"
+        },
+        {
+          "role": "and 引出第二并列谓语",
+          "en": "and begins to color everything at once.",
+          "zh": "而是开始一下子给所有事情都染上底色。"
+        }
+      ],
+      "vocab": [
+        {
+          "word": "compartment",
+          "pos": "n.",
+          "zh": "隔间；独立分区",
+          "note": "原指火车车厢隔间或收纳格，这里比喻生活中彼此隔离的领域（工作、亲密关系、自我评价等）"
+        },
+        {
+          "word": "color",
+          "pos": "v.",
+          "zh": "给……染色；使带上有色滤镜",
+          "note": "熟词僻义作动词，在心理学语境里指某种情绪或偏见悄悄影响人对所有事物的知觉与判断"
+        }
+      ],
+      "phrases": [
+        {
+          "en": "depressive episode",
+          "zh": "抑郁发作（临床发作期）",
+          "note": "精神医学标准术语，区别于日常短暂的心情不好，指持续达到一定时程与严重度的发作阶段"
+        },
+        {
+          "en": "at once",
+          "zh": "同时；一下子",
+          "note": "此处并非“立刻”，而是强调“在同一时间铺开到所有维度”，呼应标题中的“同时改写”"
+        }
+      ],
+      "grammar": [
+        {
+          "label": "双谓语并列 + 拟人化动词表达失控蔓延",
+          "tag": "语义转折",
+          "focus": "emotional pain refuses to stay inside one compartment of life and begins to color everything at once",
+          "body": "插在逗号间的 however 将整段重心从普通悲伤猛然转到抑郁发作；主语 emotional pain 统领 refuses to stay 与 begins to color 两个并列谓语，借拟人化的 refuses to 传达痛苦难以靠意志隔离的主观体验，and 后的动词用单数第三人称与主语严格呼应。"
+        }
+      ]
+    },
+    "p1s4": {
+      "translation": "原本只是单次失落的事情，会迅速膨胀成一份席卷一切的宣判——宣判你是什么样的人、这个世界如何运转，以及前方等待着什么。",
+      "plainExplain": "说白了：脑子就像把一粒火星瞬间放大成整栋楼的判决书，从“这件事没做好”一路滑坡到“我人不行、世界太糟、以后没指望”。这句在第一段末尾自然埋出“自我、世界、未来”三个靶点，无缝引出下一段的贝克模型。",
+      "readingSteps": [
+        {
+          "role": "What 主语从句",
+          "en": "What starts as a single disappointment",
+          "zh": "最初只是单次失落的事情"
+        },
+        {
+          "role": "主句谓语与核心宾语",
+          "en": "quickly expands into a sweeping verdict",
+          "zh": "会迅速膨胀成一份全面宣判，"
+        },
+        {
+          "role": "on 后三项并列疑问宾语从句",
+          "en": "on who you are, how the world works, and what lies ahead.",
+          "zh": "分别宣判你是谁、世界如何运转，以及前方有什么。"
+        }
+      ],
+      "vocab": [
+        {
+          "word": "sweeping",
+          "pos": "adj.",
+          "zh": "一概而论的；席卷一切的",
+          "note": "常搭配 generalization / claim / verdict，形容不留余地、把所有情况一网打尽的武断判断"
+        },
+        {
+          "word": "verdict",
+          "pos": "n.",
+          "zh": "裁决；最终定论",
+          "note": "原为法庭陪审团裁决，这里准确凸显抑郁认知那种“像盖了章一样不容商量”的绝对感"
+        }
+      ],
+      "phrases": [
+        {
+          "en": "expand into",
+          "zh": "扩展/膨胀成……",
+          "note": "动态展现局部事件如何被大脑无限放大成全局结论"
+        },
+        {
+          "en": "lie ahead",
+          "zh": "在前方等待；未来将要发生",
+          "note": "固定表达，这里用 what lies ahead 优雅地指代三联征第三角“未来”"
+        }
+      ],
+      "grammar": [
+        {
+          "label": "What 主语从句 + 介词 on 后三项平行疑问从句",
+          "tag": "平行结构",
+          "focus": "on who you are, how the world works, and what lies ahead",
+          "body": "句首 What starts as a single disappointment 作单数主语从句，故主句谓语用第三人称单数 expands；介词 on 后面并列三个陈述语序的疑问从句 who you are / how the world works / what lies ahead，结构工整，正好一对一预告下段的 Self / World / Future 三联征。"
+        }
+      ]
+    },
+    "p2s1": {
+      "translation": "精神病学家阿伦·T·贝克在其 1967 年的专著以及 1979 年与拉什、肖和埃默里合著的手册《抑郁症的认知治疗》中，将这种全局性偏移概括为“负性认知三联征”。",
+      "plainExplain": "说白了：上面那种“一件事砸了、全盘都黑了”的心理现象，不是作家随口编的比喻，而是 CBT 创始人贝克从 1967 年提出、1979 年写进临床经典手册的核心概念，名叫“负性认知三联征”。这句正式给出理论源头与文献坐标。",
+      "readingSteps": [
+        {
+          "role": "主句主谓宾（核心命名）",
+          "en": "Psychiatrist Aaron T. Beck captured this global shift as the Negative Cognitive Triad",
+          "zh": "精神病学家阿伦·贝克将这种全局偏移概括为“负性认知三联征”，"
+        },
+        {
+          "role": "并列文献出处状语",
+          "en": "in his 1967 treatise and his 1979 manual \"Cognitive Therapy of Depression,\"",
+          "zh": "见于其 1967 年专著及 1979 年手册《抑郁症的认知治疗》，"
+        },
+        {
+          "role": "过去分词短语作后置定语",
+          "en": "written with Rush, Shaw, and Emery.",
+          "zh": "该手册由其与拉什、肖和埃默里合著。"
+        }
+      ],
+      "vocab": [
+        {
+          "word": "treatise",
+          "pos": "n.",
+          "zh": "学术专著；系统论文",
+          "note": "指系统阐述某一学科理论的长篇严肃著作，此处指贝克 1967 年关于抑郁症的奠基专著"
+        },
+        {
+          "word": "manual",
+          "pos": "n.",
+          "zh": "临床手册；操作指南",
+          "note": "在心理治疗史里，treatment manual 指把疗法步骤标准化、可供临床训练与随机对照试验检验的手册"
+        }
+      ],
+      "phrases": [
+        {
+          "en": "capture ... as ...",
+          "zh": "将……精准概括/刻画为……",
+          "note": "学术写作高频动词搭配，比 call 更强调“准确抓住现象本质并提炼成概念”"
+        },
+        {
+          "en": "Negative Cognitive Triad",
+          "zh": "负性认知三联征",
+          "note": "贝克抑郁认知理论的核心专有名词，triad 指紧密相连的“三元组/三联结构”"
+        }
+      ],
+      "grammar": [
+        {
+          "label": "逗号后过去分词短语作非限定后置定语",
+          "tag": "后置修饰",
+          "focus": "written with Rush, Shaw, and Emery",
+          "body": "句末逗号后的 written with... 是过去分词短语，相当于省略了 which was 的非限定性定语从句，紧跟并专门修饰 1979 年的手册《抑郁症的认知治疗》（而非 1967 年贝克独著的专著），读文献出处时要注意就近修饰边界，不要把合著者安到两本书头上。"
+        }
+      ]
+    },
+    "p2s2": {
+      "translation": "这一三联征由三套相互咬合的负性认知模式组成，分别指向自我、周围世界与未来。",
+      "plainExplain": "说白了：“三联征”听起来很学术，拆开就是大脑同时架起的三块滤镜——一块照自己、一块照外部世界、一块照往后的日子，而且三块像齿轮一样紧紧扣在一起。这句总领定义，下面两句就逐块拆给你看。",
+      "readingSteps": [
+        {
+          "role": "主句主干",
+          "en": "The triad consists of three interlocking negative patterns",
+          "zh": "该三联征由三种相互咬合的负性模式组成，"
+        },
+        {
+          "role": "过去分词短语作后置定语",
+          "en": "aimed at the self, the surrounding world, and the future.",
+          "zh": "分别指向自我、周围世界以及未来。"
+        }
+      ],
+      "vocab": [
+        {
+          "word": "interlocking",
+          "pos": "adj.",
+          "zh": "相互咬合的；环环相扣的",
+          "note": "inter-（相互）+ lock（锁住），比 related 更有机械咬合的画面感，暗示三个维度彼此牵动"
+        },
+        {
+          "word": "triad",
+          "pos": "n.",
+          "zh": "三联征；三元组",
+          "note": "词根 tri- 表示“三”（同 triangle、triple），医学与心理学中常译“三联征”"
+        }
+      ],
+      "phrases": [
+        {
+          "en": "consist of",
+          "zh": "由……组成",
+          "note": "固定不及物动词短语，主动形式表被动意义，切勿写成 is consisted of"
+        },
+        {
+          "en": "aimed at",
+          "zh": "指向……；针对……",
+          "note": "过去分词短语作后置定语修饰 patterns，交代这三类负性思维分别瞄准什么对象"
+        }
+      ],
+      "grammar": [
+        {
+          "label": "过去分词短语 aimed at 后置修饰名词短语",
+          "tag": "后置修饰",
+          "focus": "three interlocking negative patterns aimed at the self, the surrounding world, and the future",
+          "body": "核心宾语是 three interlocking negative patterns，其后 aimed at... 作后置定语（等价于 that are aimed at...），避免把 aimed 误看成第二个谓语动词；同时注意定冠词 the 搭配 self / surrounding world / future，构成心理学中三个并列的概念对象。"
+        }
+      ]
+    },
+    "p2s3": {
+      "translation": "向内审视时，处于抑郁中的人往往会将自己视为本质上有缺陷、不够格，或是给他人带来麻烦的多余负担。",
+      "plainExplain": "说白了：第一块滤镜对准自己时，念头不再是“我这次没考好”，而是“我这个人本来就有毛病、根本配不上、活着都在拖累身边人”。这句专门落到三联征的第一角“自我”。",
+      "readingSteps": [
+        {
+          "role": "现在分词时间/方式状语",
+          "en": "Turning inward,",
+          "zh": "当目光转向内心时，"
+        },
+        {
+          "role": "主句主谓宾（核心认知动词）",
+          "en": "a depressed person often views the self",
+          "zh": "抑郁中的人常常把自我看作"
+        },
+        {
+          "role": "as 引出三项并列补语",
+          "en": "as fundamentally defective, inadequate, or an unwelcome burden on others.",
+          "zh": "本质上有缺陷、不够格，或是别人不欢迎的负担。"
+        }
+      ],
+      "vocab": [
+        {
+          "word": "defective",
+          "pos": "adj.",
+          "zh": "有缺陷的；残缺不合格的",
+          "note": "常指残次品或零件损坏，用在人身上说明抑郁者把自我价值贬低到了“出厂就坏了”的程度"
+        },
+        {
+          "word": "inadequate",
+          "pos": "adj.",
+          "zh": "不够格的；力不从心的",
+          "note": "前缀 in-（不）+ adequate（足够的），心理学里高频描述“总觉得自己永远差一截”的自我评价"
+        },
+        {
+          "word": "burden",
+          "pos": "n.",
+          "zh": "负担；累赘",
+          "note": "短语 a burden on others（对他人的负担）在抑郁临床访谈中极常见，也是需要警惕的痛苦信号"
+        }
+      ],
+      "phrases": [
+        {
+          "en": "turn inward",
+          "zh": "转向内心；向内审视",
+          "note": "与下句的 looking outward 形成工整的空间方向对照，帮读者快速切分三个维度"
+        },
+        {
+          "en": "view ... as ...",
+          "zh": "将……视为……",
+          "note": "CBT 语境高频表达，强调这是主观认知评定（view），并非客观事实本身"
+        }
+      ],
+      "grammar": [
+        {
+          "label": "现在分词短语作状语 + view A as B 混合词性并列补语",
+          "tag": "结构拆解",
+          "focus": "views the self as fundamentally defective, inadequate, or an unwelcome burden on others",
+          "body": "句首 Turning inward 逻辑主语与主句主语 a depressed person 保持一致；主句用 view A as B 结构，其中 as 后先并列两个形容词（defective, inadequate），再由 or 衔接一个名词短语（an unwelcome burden on others），都共同充当介词 as 的补语，副词 fundamentally 在语意上同时笼罩这种“根子上坏掉”的自我定性。"
+        }
+      ]
+    },
+    "p2s4": {
+      "translation": "而当目光投向外部与前方时，同一颗头脑会把持续出现的日常要求解读为无休止的挫败或不公，并认定眼前的痛苦与失败将无限延续下去。",
+      "plainExplain": "说白了：另外两块滤镜紧跟着开工——往外看，觉得世界处处是过不去的坎、规则全冲着自己使绊子；往前看，觉得今天有多痛，明年后年就会原样痛下去。这句一口气补齐三联征的“世界”与“未来”两角。",
+      "readingSteps": [
+        {
+          "role": "现在分词方向状语",
+          "en": "Looking outward and ahead,",
+          "zh": "当向外看和向前看时，"
+        },
+        {
+          "role": "主语与第一谓语（对世界）",
+          "en": "that same mind interprets ongoing demands as relentlessly defeating or unfair",
+          "zh": "同一颗头脑会把持续的要求解读为无休止地击垮人或不公，"
+        },
+        {
+          "role": "and 引出第二谓语（对未来）",
+          "en": "and assumes current pain and failure will continue indefinitely.",
+          "zh": "并假定眼下的痛苦与失败会无限期地持续下去。"
+        }
+      ],
+      "vocab": [
+        {
+          "word": "relentlessly",
+          "pos": "adv.",
+          "zh": "毫不留情地；无休止地",
+          "note": "来自 relent（松口、缓和）加否定后缀 -less，形容压力像连环浪一样完全不给人喘息"
+        },
+        {
+          "word": "indefinitely",
+          "pos": "adv.",
+          "zh": "无限期地；看不到尽头地",
+          "note": "并非“模糊地”，在时间语境里指“没有明确终点、一直拖下去”，正是绝望感的核心体感"
+        }
+      ],
+      "phrases": [
+        {
+          "en": "interpret ... as ...",
+          "zh": "将……解读为……",
+          "note": "CBT 核心动词搭配，刻意强调“解读”动作本身，提示同一件现实要求可以有不同解释路径"
+        },
+        {
+          "en": "ongoing demands",
+          "zh": "持续不断的现实要求",
+          "note": "涵盖工作任务、家庭责任、人际期待等源源不断的日常消耗"
+        }
+      ],
+      "grammar": [
+        {
+          "label": "双谓语平行结构 + assumes 后省略 that 宾语从句",
+          "tag": "省略陷阱",
+          "focus": "assumes current pain and failure will continue indefinitely",
+          "body": "主语 that same mind 同步带起 interprets 和 assumes 两个并列谓语，分别对应“世界”和“未来”；在 assumes 后省略了引导宾语从句的连词 that，完整为 assumes (that) current pain and failure will continue indefinitely，阅读时应一眼识别从句主语是并列名词 current pain and failure，而非只指 pain。"
+        }
+      ]
+    },
+    "p3s1": {
+      "translation": "关键在于，这三个维度并非彼此孤立的抱怨；相反，它们相互锁死，构成了一个自我强化的陷阱。",
+      "plainExplain": "说白了：最要命的不是这三种消极念头各自冒头，而是它们像三根互相顶住的木头卡成了死结——一个坏念头会立刻给另外两个递证据。这句把文章从“三联征是什么”推进到“它们为什么会把人拖垮”的机制层。",
+      "readingSteps": [
+        {
+          "role": "评价副词与否定分句",
+          "en": "Crucially, these three corners do not operate as isolated complaints;",
+          "zh": "关键的是，这三个角落并非作为孤立的抱怨各自运转；"
+        },
+        {
+          "role": "instead 转折并列分句",
+          "en": "instead, they lock into one another and form a self-reinforcing trap.",
+          "zh": "相反，它们彼此锁死，形成了一个自我强化的陷阱。"
+        }
+      ],
+      "vocab": [
+        {
+          "word": "isolated",
+          "pos": "adj.",
+          "zh": "孤立的；互不牵连的",
+          "note": "与下文的 lock into 和 mutual reinforcement 形成鲜明反义对照"
+        },
+        {
+          "word": "self-reinforcing",
+          "pos": "adj.",
+          "zh": "自我强化的；越转越紧的",
+          "note": "合成形容词，指一个系统输出结果会反过来加固原因本身，形成难以凭空打破的闭环"
+        }
+      ],
+      "phrases": [
+        {
+          "en": "lock into one another",
+          "zh": "相互锁死；彼此咬合",
+          "note": "动词短语 lock into + 相互代词 one another，精准呈现三联征“一动全动、互相加固”的联动特征"
+        },
+        {
+          "en": "operate as",
+          "zh": "作为……发挥作用/运转",
+          "note": "此处否定形式 do not operate as 说明三者不是彼此独立的发牢骚清单"
+        }
+      ],
+      "grammar": [
+        {
+          "label": "分号 + instead 连接“否定前项、确立后项”对照句",
+          "tag": "逻辑衔接",
+          "focus": "do not operate as isolated complaints; instead, they lock into one another and form a self-reinforcing trap",
+          "body": "分号前用 not... 否定常见误解（把三联征当成三条散落的想法），分号后借副词 instead 顺势亮出真正机制；代词 they 回指 these three corners，驱动 lock into 与 form 两个并列谓语，清晰勾勒出“先互锁、再成陷阱”的因果顺序。"
+        }
+      ]
+    },
+    "p3s2": {
+      "translation": "一旦日常任务显得难如登天，同时你又断定自己从根子上坏掉了，为明天付出努力就会开始显得毫无意义。",
+      "plainExplain": "说白了：你可以试着代入算一笔账——如果外面每件小事都像十米高墙（世界），而你深信自己两条腿天生是废的（自我），那明天还去助跑起跳（未来）在脑子里当然显得白费力气。这句手把手演练了三联征互锁的一条经典推理链。",
+      "readingSteps": [
+        {
+          "role": "Once 引导并列条件/时间从句",
+          "en": "Once everyday tasks seem impossibly demanding and you conclude that you are fundamentally broken,",
+          "zh": "一旦日常任务显得难到不可能应付，且你断定自己本质上已坏掉，"
+        },
+        {
+          "role": "动名词主语短语",
+          "en": "putting effort into tomorrow",
+          "zh": "为明天投入努力这件事"
+        },
+        {
+          "role": "主句谓语与表语",
+          "en": "starts to feel completely pointless.",
+          "zh": "就开始显得彻底毫无意义。"
+        }
+      ],
+      "vocab": [
+        {
+          "word": "demanding",
+          "pos": "adj.",
+          "zh": "要求极高的；耗费心力的",
+          "note": "并非“爱提要求的（人）”，修饰 tasks 时意为“吃力、让人喘不过气的”"
+        },
+        {
+          "word": "pointless",
+          "pos": "adj.",
+          "zh": "毫无意义的；白费劲的",
+          "note": "point（意义/目的）+ -less，精准表达动机归零前的心理判定"
+        }
+      ],
+      "phrases": [
+        {
+          "en": "put effort into",
+          "zh": "在……上投入努力",
+          "note": "高频动词搭配，此处作动名词 putting effort into tomorrow 充当主句主语"
+        },
+        {
+          "en": "fundamentally broken",
+          "zh": "本质上坏掉的；从根子上出毛病的",
+          "note": "抑郁核心信念的典型措辞，与“暂时状态差”形成本质区别"
+        }
+      ],
+      "grammar": [
+        {
+          "label": "Once 引导双条件从句 + 动名词短语作主语",
+          "tag": "主语识别",
+          "focus": "putting effort into tomorrow starts to feel completely pointless",
+          "body": "连词 Once 统领由 and 连接的两个前提分句（分别对应“世界难应付”与“自我已坏掉”），其中 conclude 后接 that 宾语从句；逗号后的主句以动名词短语 putting effort into tomorrow 作单数主语，因此谓语动词用第三人称单数 starts，切勿把 tomorrow 误认为主语。"
+        }
+      ]
+    },
+    "p3s3": {
+      "translation": "这种相互强化有助于解释为什么临床抑郁会如此迅速地抽干人的动力，甚至把最简单的日常琐事都变成陡峭的上坡路。",
+      "plainExplain": "说白了：很多人不理解为什么抑郁的人连回条消息、下楼取个快递都像在爬山，其实不是他们不想动，而是三联征互锁把体内的“发动机油箱”抽空了。这句把前一句的心理推演直接连接到抑郁最突出的行为表现——动力枯竭。",
+      "readingSteps": [
+        {
+          "role": "主句主干",
+          "en": "This mutual reinforcement helps explain",
+          "zh": "这种相互强化有助于解释"
+        },
+        {
+          "role": "why 引导宾语从句",
+          "en": "why clinical depression drains motivation so rapidly,",
+          "zh": "为什么临床抑郁会如此迅速地抽干动力，"
+        },
+        {
+          "role": "现在分词结果状语",
+          "en": "turning even simple errands into steep uphill climbs.",
+          "zh": "从而把连简单琐事都变成了陡峭的上坡路。"
+        }
+      ],
+      "vocab": [
+        {
+          "word": "drain",
+          "pos": "v.",
+          "zh": "抽干；耗尽",
+          "note": "原义“排干积水”，搭配 motivation / energy 极具画面感，强调精力像漏水一样迅速见底"
+        },
+        {
+          "word": "errands",
+          "pos": "n.",
+          "zh": "日常琐事；跑腿杂务",
+          "note": "指买菜、取包裹、缴账单等平常不费劲的小事，用来反衬抑郁时的沉重阻力"
+        }
+      ],
+      "phrases": [
+        {
+          "en": "mutual reinforcement",
+          "zh": "相互强化；彼此加剧",
+          "note": "抽象名词短语直接打包回指前两句的“三向互锁机制”，承上启下非常利落"
+        },
+        {
+          "en": "turn ... into ...",
+          "zh": "把……变成……",
+          "note": "此处以现在分词 turning ... into ... 呈现动力被抽干后自然产生的结果"
+        },
+        {
+          "en": "uphill climbs",
+          "zh": "艰难的上坡路；费劲的苦差事",
+          "note": "常用隐喻（同 uphill battle），形容每推进一步都要对抗巨大阻力的日常体验"
+        }
+      ],
+      "grammar": [
+        {
+          "label": "why 宾语从句 + 现在分词短语作自然结果状语",
+          "tag": "非谓语结果",
+          "focus": "turning even simple errands into steep uphill climbs",
+          "body": "主句 helps (to) explain 后接陈述语序的 why 宾语从句；逗号后的 turning... 为现在分词短语作结果状语，表示“抑郁迅速抽干动力”这一过程直接导致的日常后果，同时注意动词 helps 传达温和解释姿态——暗示动力下降还涉及睡眠、精力等生理层面，不止单一认知因素。"
+        }
+      ]
+    },
+    "p3s4": {
+      "translation": "局外人仓促归咎为懒惰的表现，往往是一场冷峻的心理推算：身处锁死的认知三联征之内，从行动中退缩看起来就像是唯一合乎逻辑的预测。",
+      "plainExplain": "说白了：旁人随口一句“你就是太懒了、不想振作”，其实完全看反了——在当事人那套锁死的底层前提里，“去努力反正也会惨败、不如停手省点痛”竟然是算完账后最“合理”的结论。这句直击常见污名，完成了第三段的高潮收束。",
+      "readingSteps": [
+        {
+          "role": "What 主语从句",
+          "en": "What outsiders hastily dismiss as laziness",
+          "zh": "被局外人仓促轻率地斥为“懒惰”的行为"
+        },
+        {
+          "role": "主句系表结构",
+          "en": "is often a bleak calculation:",
+          "zh": "往往是一场黯淡的推算："
+        },
+        {
+          "role": "冒号后解释句（介词视角状语）",
+          "en": "from inside a locked cognitive triad,",
+          "zh": "站在锁死的认知三联征内部来看，"
+        },
+        {
+          "role": "动名词主语与主句系表",
+          "en": "withdrawing from action looks like the only logical forecast.",
+          "zh": "退出行动看起来就像唯一合乎逻辑的预测。"
+        }
+      ],
+      "vocab": [
+        {
+          "word": "hastily",
+          "pos": "adv.",
+          "zh": "仓促地；草率地",
+          "note": "带批评意味，指出旁观者在未理解内在机制前就急着贴道德标签"
+        },
+        {
+          "word": "forecast",
+          "pos": "n.",
+          "zh": "预测；预期判断",
+          "note": "借天气或经济预测的理性词汇，反衬抑郁退缩并非“道德懈怠”，而是基于扭曲前提的悲观推演"
+        }
+      ],
+      "phrases": [
+        {
+          "en": "dismiss ... as ...",
+          "zh": "把……轻描淡写地斥为/归咎为……",
+          "note": "高频学术表达，表达不屑一顾或过于草率地打发某种现象"
+        },
+        {
+          "en": "withdraw from",
+          "zh": "从……中退缩；退出",
+          "note": "抑郁行为学核心词，既指退出社交，也指停止日常主动尝试"
+        },
+        {
+          "en": "cognitive triad",
+          "zh": "认知三联征",
+          "note": "此处搭配 locked（锁死的），直观总结前文三向互锁后的封闭状态"
+        }
+      ],
+      "grammar": [
+        {
+          "label": "What 主语从句 + 冒号展开解释 + 动名词作主语",
+          "tag": "核心句法",
+          "focus": "What outsiders hastily dismiss as laziness is often a bleak calculation",
+          "body": "前半句用 What outsiders hastily dismiss as laziness 整体作单数主语（what 在从句中充当 dismiss 的宾语），谓语用单数 is；冒号后具体拆解这场 bleak calculation 的内部逻辑，其中 from inside... 交代视角限定，动名词短语 withdrawing from action 作主语配单数谓语 looks like。"
+        }
+      ]
+    },
+    "p4s1": {
+      "translation": "在这三个维度中，对未来的扭曲看法——临床上称为“绝望感”——对长期安全发出了最尖锐的警报。",
+      "plainExplain": "说白了：三个角都很折磨人，但如果把镜头单独拉近，最危险、最不能掉以轻心的是“对未来彻底失去盼头”这一角，也就是临床上说的绝望感。这句顺势把视角聚焦到第三角，引出下面那项硬核追踪研究。",
+      "readingSteps": [
+        {
+          "role": "范围状语",
+          "en": "Among the three corners,",
+          "zh": "在这三个角落当中，"
+        },
+        {
+          "role": "主语与破折号插入同位语",
+          "en": "the distorted view of the future—known clinically as hopelessness—",
+          "zh": "对未来的扭曲看法——临床上称为绝望感——"
+        },
+        {
+          "role": "主句谓语与宾语",
+          "en": "carries the sharpest warning for long-term safety.",
+          "zh": "携带着关乎长期安全的最尖锐警报。"
+        }
+      ],
+      "vocab": [
+        {
+          "word": "distorted",
+          "pos": "adj.",
+          "zh": "扭曲的；变形的",
+          "note": "来自 distort，CBT 术语 cognitive distortion（认知扭曲）的同源词"
+        },
+        {
+          "word": "hopelessness",
+          "pos": "n.",
+          "zh": "绝望感；无望感",
+          "note": "不仅是情绪词，在贝克体系里特指“对未来持续消极预期”这一可测量的认知维度"
+        }
+      ],
+      "phrases": [
+        {
+          "en": "known clinically as",
+          "zh": "在临床上被称为……",
+          "note": "过去分词短语夹在破折号中间，用来把通俗描述无缝对接到专业临床术语"
+        },
+        {
+          "en": "carry a warning for",
+          "zh": "对……构成/带有警示信号",
+          "note": "比 is dangerous 更克制严谨，符合医学循证写作的风险表述习惯"
+        }
+      ],
+      "grammar": [
+        {
+          "label": "双破折号插入过去分词短语隔开主谓",
+          "tag": "长句主干",
+          "focus": "the distorted view of the future—known clinically as hopelessness—carries the sharpest warning",
+          "body": "两个破折号之间插入的 known clinically as hopelessness 是主语的补充界定，读长句时可先跳过插入语直接抓主干 the distorted view ... carries the sharpest warning，这样能立刻看清谓语动词 carries 呼应的是单数主语 view，而不被中间成分带偏节奏。"
+        }
+      ]
+    },
+    "p4s2": {
+      "translation": "在 1985 年发表于《美国精神病学杂志》的一项里程碑式研究中，阿伦·贝克、罗伯特·斯蒂尔、玛丽亚·科瓦奇和贝齐·加里森对 207 名因自杀意念住院的患者进行了长达 5 至 10 年的追踪。",
+      "plainExplain": "说白了：贝克团队没有只停留在诊室聊天猜想，而是实打实做了一项漫长的临床追踪——从医院里挑出 207 位带着自杀念头入院的患者，一追就是五到十年，看最后真正出事的人早年有哪些信号。这句把经典研究的时间、期刊、样本与周期交待得明明白白。",
+      "readingSteps": [
+        {
+          "role": "地点/文献来源状语",
+          "en": "In a landmark 1985 study in the American Journal of Psychiatry,",
+          "zh": "在 1985 年《美国精神病学杂志》的一项里程碑式研究中，"
+        },
+        {
+          "role": "并列研究作者主语",
+          "en": "Aaron Beck, Robert Steer, Maria Kovacs, and Betsy Garrison",
+          "zh": "阿伦·贝克、罗伯特·斯蒂尔、玛丽亚·科瓦奇与贝齐·加里森"
+        },
+        {
+          "role": "谓语与带后置定语的宾语",
+          "en": "tracked 207 patients hospitalized with suicidal ideation",
+          "zh": "追踪了 207 名因自杀意念住院的患者，"
+        },
+        {
+          "role": "持续时间状语",
+          "en": "for 5 to 10 years.",
+          "zh": "时间跨度长达 5 至 10 年。"
+        }
+      ],
+      "vocab": [
+        {
+          "word": "landmark",
+          "pos": "adj.",
+          "zh": "里程碑式的；具有分水岭意义的",
+          "note": "学术语境高频词，修饰 study / trial / review 表示该研究深刻改写了后续临床认知"
+        },
+        {
+          "word": "hospitalized",
+          "pos": "adj.",
+          "zh": "住院接受治疗的",
+          "note": "此处是过去分词作后置定语修饰 patients，说明研究样本属于临床高风险住院人群而非普通社区人群"
+        }
+      ],
+      "phrases": [
+        {
+          "en": "suicidal ideation",
+          "zh": "自杀意念",
+          "note": "精神病学规范术语，指关于结束生命的想法或盘算，区分于实际自杀行为"
+        },
+        {
+          "en": "track ... for ... years",
+          "zh": "持续追踪……达……年",
+          "note": "前瞻性队列研究（prospective study）的典型动词用法，强调按时间先后随访而非事后回忆"
+        }
+      ],
+      "grammar": [
+        {
+          "label": "过去分词短语后置修饰样本 + 句末时距状语归属辨析",
+          "tag": "修饰归属",
+          "focus": "tracked 207 patients hospitalized with suicidal ideation for 5 to 10 years",
+          "body": "宾语 207 patients 后紧跟过去分词短语 hospitalized with suicidal ideation 作后置定语，说明入选时的住院背景；切记句末 for 5 to 10 years 修饰的是主句谓语 tracked（追踪了 5 到 10 年），而不是“住了 5 到 10 年院”，这是读医学研究长句最容易看串的修饰陷阱。"
+        }
+      ]
+    },
+    "p4s3": {
+      "translation": "在那段随访期间，有 14 名患者最终死于自杀，这使得研究者能够比较哪一项基线测量指标最能识别出持久的风险。",
+      "plainExplain": "说白了：五到十年跟踪下来，207 人里有 14 位最终离世；虽然结果很沉重，但也让研究团队能拿当年入院时填过的各项问卷挨个比对，看看究竟哪项指标最能提前抓出高危预警。这句把追踪结果自然衔接到下句的核心预测发现。",
+      "readingSteps": [
+        {
+          "role": "时间范围状语",
+          "en": "Over that follow-up period,",
+          "zh": "在那段随访期内，"
+        },
+        {
+          "role": "主句主干（追踪结局）",
+          "en": "14 patients eventually died by suicide,",
+          "zh": "14 名患者最终死于自杀，"
+        },
+        {
+          "role": "现在分词结果状语（含 which 宾语从句）",
+          "en": "allowing the researchers to compare which baseline measure best flagged lasting risk.",
+          "zh": "从而让研究者能够比较哪一项基线指标最能标示持久风险。"
+        }
+      ],
+      "vocab": [
+        {
+          "word": "baseline",
+          "pos": "n./adj.",
+          "zh": "基线的；起点初测时的",
+          "note": "科研高频词，指追踪刚开始（入组/入院）时测得的数据，用来检验它能否预测多年后发生的事"
+        },
+        {
+          "word": "flag",
+          "pos": "v.",
+          "zh": "标出；亮起预警信号",
+          "note": "熟词僻义作动词，比 show 更突出临床筛查里“把高危个体标红提醒”的实操含义"
+        }
+      ],
+      "phrases": [
+        {
+          "en": "follow-up period",
+          "zh": "随访期；追踪周期",
+          "note": "流行病学与临床试验常见短语，指初次评估后持续观察结局的那段时间"
+        },
+        {
+          "en": "die by suicide",
+          "zh": "死于自杀",
+          "note": "当代临床心理学与公共卫生首选的无污名化规范表述，避免旧式 commit suicide 暗含的“犯罪”色彩"
+        }
+      ],
+      "grammar": [
+        {
+          "label": "现在分词 allowing 作结果状语 + which 引导宾语从句",
+          "tag": "非谓语结果",
+          "focus": "allowing the researchers to compare which baseline measure best flagged lasting risk",
+          "body": "逗号后的 allowing... 是现在分词短语作结果状语，其逻辑主语是前面整件事（长期随访拿到真实结局数据）；compare 后接由 which 引导的宾语从句，从句保持陈述语序，其中副词 best 修饰动词 flagged，直接引出下句将“绝望感量表”与“整体抑郁严重度”进行正面比较。"
+        }
+      ]
+    },
+    "p4s4": {
+      "translation": "贝克绝望感量表上的得分——在参与该量表评估的患者中，10 分及以上的阈值识别出了 91% 的最终自杀案例——对长期风险的预测力远胜于单纯看整体抑郁严重程度。",
+      "plainExplain": "说白了：比对结果非常震撼——与其只看一个人整体“有多抑郁”，不如看他“对未来有多绝望”；在这批接受量表评估的患者里，贝克绝望感量表打到 10 分及以上的红线，居然提前圈中了 91% 的最终自杀案例。这句给出全段最硬核的实证结论。",
+      "readingSteps": [
+        {
+          "role": "主句主语",
+          "en": "Scores on the Beck Hopelessness Scale",
+          "zh": "贝克绝望感量表上的得分"
+        },
+        {
+          "role": "双破折号插入 where 解释从句",
+          "en": "—where a threshold of 10 or above identified 91% of those eventual suicides among evaluated patients—",
+          "zh": "——在受评患者中，10 分及以上的阈值识别出了 91% 的最终自杀案例——"
+        },
+        {
+          "role": "主句谓语与比较结构",
+          "en": "predicted long-term risk far better than overall depression severity alone.",
+          "zh": "对长期风险的预测效果远胜过单看整体抑郁严重程度。"
+        }
+      ],
+      "vocab": [
+        {
+          "word": "threshold",
+          "pos": "n.",
+          "zh": "阈值；临界划界分",
+          "note": "原义“门槛”，在心理测量与医学检验里指用来区分高风险与低风险的划界分数（cutoff）"
+        },
+        {
+          "word": "severity",
+          "pos": "n.",
+          "zh": "严重程度",
+          "note": "形容词 severe 的名词形式，常搭配 symptom / depression severity，指症状总体有多重"
+        }
+      ],
+      "phrases": [
+        {
+          "en": "Beck Hopelessness Scale",
+          "zh": "贝克绝望感量表（BHS）",
+          "note": "贝克团队编制的 20 题标准化自评量表，专门量化个体对未来的悲观与无望预期"
+        },
+        {
+          "en": "10 or above",
+          "zh": "10 分及以上",
+          "note": "注意包含临界值 10 本身（≥ 10），英文中 or above 与 above（> 10）含义有别"
+        },
+        {
+          "en": "far better than ... alone",
+          "zh": "远胜过单靠……",
+          "note": "副词 far 强化比较级 better，句尾 alone 精准提醒“并非说整体抑郁不重要，而是单看它预测力弱得多”"
+        }
+      ],
+      "grammar": [
+        {
+          "label": "长破折号嵌套 where 非限定从句 + 比较级程度修饰",
+          "tag": "长句主干",
+          "focus": "Scores on the Beck Hopelessness Scale—where a threshold of 10 or above identified 91% of those eventual suicides among evaluated patients—predicted long-term risk",
+          "body": "本句主干极为清晰：Scores ... predicted long-term risk far better than overall depression severity alone；主语和谓语之间被长达 17 词的双破折号插入语拉开，其中 where 回指量表评估情境，among evaluated patients 严谨交代了 91% 的分母范围（该研究完成 BHS 评估并最终自杀的亚组），体现循证写作的精确边界。"
+        }
+      ]
+    },
+    "p5s1": {
+      "translation": "即便有了如此引人注目的临床证据，研究者们仍长期争论：负性思维究竟是独自引发抑郁的元凶，还是主要反映了一场已经发生的抑郁发作。",
+      "plainExplain": "说白了：看到这里你可能会想“哦，原来就是想歪了才得抑郁症！”——但严谨的科学家偏要追问一个鸡生蛋的问题：到底是悲观想法把人推进了抑郁，还是人先掉进抑郁后才满脑子悲观？这句转入全课最关键的科学辨析。",
+      "readingSteps": [
+        {
+          "role": "Even with 让步状语",
+          "en": "Even with such striking clinical evidence,",
+          "zh": "即便手握如此醒目的临床证据，"
+        },
+        {
+          "role": "主句主谓",
+          "en": "researchers have long debated",
+          "zh": "研究者们长期以来仍在争论"
+        },
+        {
+          "role": "whether ... or ... 二选一宾语从句",
+          "en": "whether negative thinking causes depression by itself or mainly reflects an episode already underway.",
+          "zh": "负性思维究竟是独自导致了抑郁，还是主要反映了一次已经在进行中的发作。"
+        }
+      ],
+      "vocab": [
+        {
+          "word": "striking",
+          "pos": "adj.",
+          "zh": "引人注目的；令人印象深刻的",
+          "note": "比 interesting 更有冲击力，常修饰 evidence / contrast / finding"
+        },
+        {
+          "word": "underway",
+          "pos": "adj.",
+          "zh": "已经在进行中的；已然展开的",
+          "note": "作后置定语修饰 an episode，简洁表达“发作早就开始了”的时间先后关系"
+        }
+      ],
+      "phrases": [
+        {
+          "en": "by itself",
+          "zh": "独自地；仅凭自身",
+          "note": "关键限定短语：争论的焦点不是认知有没有参与，而是它能不能“单枪匹马”制造抑郁"
+        },
+        {
+          "en": "even with",
+          "zh": "即便有……；尽管存在……",
+          "note": "用介词短语优雅引出让步转折，承接上段强数据并平稳切入学术争议"
+        }
+      ],
+      "grammar": [
+        {
+          "label": "whether ... or ... 宾语从句 + 形容词后置定语",
+          "tag": "限定词避坑",
+          "focus": "whether negative thinking causes depression by itself or mainly reflects an episode already underway",
+          "body": "现在完成时 have long debated 表明这场方法论争论从过去一直延续至今；whether ... or ... 引导的宾语从句围绕同一主语 negative thinking 对比两种相反方向（causes ... by itself 与 mainly reflects），句末 already underway 作为表语性形容词短语后置修饰 an episode，相当于 that is already underway。"
+        }
+      ]
+    },
+    "p5s2": {
+      "translation": "在 1991 年发表于《心理学公报》的一篇极具影响力的综述中，大卫·哈加、默里·戴克和唐纳德·恩斯特在“描述性主张”与“因果性主张”之间划出了一条清晰的界线。",
+      "plainExplain": "说白了：为了把这场争论理清，三位心理学家在顶级综述期刊上给贝克理论做了次“拆账体检”：把“抑郁时脑子是不是这么想的”（描述）和“是不是这些想法引起了抑郁”（因果）彻底拆开，一笔一笔核对实证账本。这句引出关键文献方法。",
+      "readingSteps": [
+        {
+          "role": "文献背景状语",
+          "en": "In an influential 1991 Psychological Bulletin review,",
+          "zh": "在 1991 年《心理学公报》一篇极具影响力的综述里，"
+        },
+        {
+          "role": "并列作者主语",
+          "en": "David Haaga, Murray Dyck, and Donald Ernst",
+          "zh": "大卫·哈加、默里·戴克与唐纳德·恩斯特"
+        },
+        {
+          "role": "主句谓语与核心比喻短语",
+          "en": "drew a sharp line between descriptive and causal claims.",
+          "zh": "在描述性主张与因果性主张之间划清了界线。"
+        }
+      ],
+      "vocab": [
+        {
+          "word": "descriptive",
+          "pos": "adj.",
+          "zh": "描述性的（刻画“发作时有什么特征”）",
+          "note": "科研方法核心词，回答“现象长什么样、两者是否同时出现”，不直接下因果定论"
+        },
+        {
+          "word": "causal",
+          "pos": "adj.",
+          "zh": "因果性的（检验“谁导致了谁”）",
+          "note": "注意拼写是 causal（因果的），极易与 casual（随意的）看混，读学术论文务必辨清字母顺序"
+        }
+      ],
+      "phrases": [
+        {
+          "en": "draw a sharp line between A and B",
+          "zh": "在 A 与 B 之间划清界线",
+          "note": "地道学术隐喻，表示把容易混为一谈的两个命题干脆利落地拆分开检验"
+        },
+        {
+          "en": "Psychological Bulletin",
+          "zh": "《心理学公报》",
+          "note": "美国心理学会（APA）旗下极具权威的综述期刊，专门发表系统评估整个领域实证现状的长文"
+        }
+      ],
+      "grammar": [
+        {
+          "label": "名词作前置定语 + 并列形容词共享中心词 claims",
+          "tag": "学术简写",
+          "focus": "drew a sharp line between descriptive and causal claims",
+          "body": "句首名词短语 Psychological Bulletin 直接作前置定语修饰 review（期刊综述）；主句中 between descriptive and causal claims 将两个对立形容词并列共享复数中心词 claims，简洁交代下文两句分别汇报“描述”与“因果”两半实证成绩单的逻辑框架。"
+        }
+      ]
+    },
+    "p5s3": {
+      "translation": "实证研究有力地支持了这一描述性主张：关于自我、世界与未来的负性看法确实会稳定地伴随抑郁发作而出现。",
+      "plainExplain": "说白了：先看第一本账——贝克说“人一抑郁，脑子里对自我、世界、未来的看法就会变黑”，这件事被大量实验和临床调查反复验证过，实锤成立。这句先肯定贝克理论最稳固的实证地基。",
+      "readingSteps": [
+        {
+          "role": "主句主谓宾",
+          "en": "Empirical studies strongly support the descriptive claim",
+          "zh": "实证研究有力支持了这一描述性主张，"
+        },
+        {
+          "role": "that 引导同位语从句",
+          "en": "that negative views of the self, world, and future reliably accompany depressive episodes.",
+          "zh": "即关于自我、世界与未来的负性看法会稳定伴随抑郁发作。"
+        }
+      ],
+      "vocab": [
+        {
+          "word": "empirical",
+          "pos": "adj.",
+          "zh": "实证的；基于观察与实验数据的",
+          "note": "区别于纯思辨推导（theoretical），强调拿真实患者数据检验出来的证据"
+        },
+        {
+          "word": "accompany",
+          "pos": "v.",
+          "zh": "伴随；同时出现",
+          "note": "措辞极其审慎——只说“伴随出现（相关/共现）”，故意不用 cause，严格守住描述性命题的边界"
+        }
+      ],
+      "phrases": [
+        {
+          "en": "empirical studies",
+          "zh": "实证研究",
+          "note": "临床心理学与循证医学高频短语，指有样本、测量与统计检验支撑的研究"
+        },
+        {
+          "en": "reliably accompany",
+          "zh": "稳定地伴随出现",
+          "note": "副词 reliably 表示在不同样本与重复研究里结果都能稳定复现，不是偶发现象"
+        }
+      ],
+      "grammar": [
+        {
+          "label": "that 引导同位语从句解释抽象名词 claim",
+          "tag": "从句识别",
+          "focus": "the descriptive claim that negative views of the self, world, and future reliably accompany depressive episodes",
+          "body": "that 引导的是同位语从句而非定语从句，因为它完整展开了 claim 的具体内容，且 that 在从句内不充当主语或宾语；从句内部主语是复数 negative views（介词短语 of the self, world, and future 作后置定语），故谓语动词用复数形式 accompany。"
+        }
+      ]
+    },
+    "p5s4": {
+      "translation": "相比之下，证明“单凭负性信念就能凭空制造出抑郁症”的证据则要窄得多，也更难证实。",
+      "plainExplain": "说白了：再翻第二本账就没那么简单了——要说一个人原本好好的、单靠平时想得悲观就能凭空“想出”抑郁症，这方面的过硬证据其实很少。这句紧扣上句来个硬转折，帮读者避开“得抑郁都是你想太多”的伪科普误区。",
+      "readingSteps": [
+        {
+          "role": "对比衔接短语",
+          "en": "By contrast,",
+          "zh": "相比之下，"
+        },
+        {
+          "role": "主语与 that 同位语从句",
+          "en": "evidence that negative beliefs alone create depression from scratch",
+          "zh": "“单凭负性信念就能凭空制造抑郁”的证据"
+        },
+        {
+          "role": "系动词与并列比较级表语",
+          "en": "has proved far narrower and harder to confirm.",
+          "zh": "被证实要窄得多，也更难加以确证。"
+        }
+      ],
+      "vocab": [
+        {
+          "word": "narrower",
+          "pos": "adj.",
+          "zh": "更窄的；适用范围更有限的",
+          "note": "形容科学证据时，narrow 不是“心胸狭窄”，而是“只在特定条件或小范围里成立、不能一概推广”"
+        },
+        {
+          "word": "confirm",
+          "pos": "v.",
+          "zh": "证实；确证",
+          "note": "搭配 harder to confirm（更难确证），如实交代追踪因果链路在研究设计上的高难度"
+        }
+      ],
+      "phrases": [
+        {
+          "en": "by contrast",
+          "zh": "相比之下；形成对照的是",
+          "note": "学术段落最利落的对比过渡语，把“描述强”与“单因因果弱”直接摆上天平"
+        },
+        {
+          "en": "from scratch",
+          "zh": "从零开始；凭空",
+          "note": "地道习惯用语，生动刻画“在没有其他生物或生活压力因素时单靠想法凭空致病”这一过强假设"
+        }
+      ],
+      "grammar": [
+        {
+          "label": "不可数主语 evidence 嵌套同位语从句 + prove 作连系动词",
+          "tag": "主谓一致",
+          "focus": "evidence that negative beliefs alone create depression from scratch has proved far narrower and harder to confirm",
+          "body": "本句真正主语是不可数名词 evidence，其后的 that 从句解释证据内容，因此主句谓语用单数现在完成时 has proved（而非受 beliefs 干扰用 have）；这里 prove 为连系动词“结果证明是……”，后接并列比较级形容词 narrower 与 harder to confirm，且副词 alone 精准卡住被否定的前提——否定的是“单独致病”，而非否定认知因素的参与。"
+        }
+      ]
+    },
+    "p5s5": {
+      "translation": "因此，现代临床心理学将认知三联征嵌入“易感—应激（素质—压力）”与“生物—心理—社会”框架之中：遗传、神经生物学、长期压力与社会困境会与认知易感性相互作用，共同触发并维持抑郁发作。",
+      "plainExplain": "说白了：现代心理学早就告别了“单怪脑子想不开”或“单怪大脑缺化学物质”的二选一——更像是基因体质、神经状态、长期高压、生活困境，再加上负性认知习惯一起叠加互动，才把发作点着并拖久。这句给整段科学争论给出当代共识定位。",
+      "readingSteps": [
+        {
+          "role": "主句主干（当代理论定位）",
+          "en": "Modern clinical psychology therefore embeds the triad inside a vulnerability-stress (diathesis-stress) and biopsychosocial framework,",
+          "zh": "因此，现代临床心理学将三联征嵌入易感—应激与生物—心理—社会框架之中，"
+        },
+        {
+          "role": "where 引导非限定定语从句（多因主语）",
+          "en": "where genetics, neurobiology, chronic stress, and social hardship",
+          "zh": "在这个框架里，遗传、神经生物学、长期压力与社会困境"
+        },
+        {
+          "role": "从句谓语与不定式结果/目的",
+          "en": "interact with cognitive vulnerability to trigger and maintain episodes.",
+          "zh": "会与认知易感性相互作用，进而触发并维持抑郁发作。"
+        }
+      ],
+      "vocab": [
+        {
+          "word": "embed",
+          "pos": "v.",
+          "zh": "嵌入；纳入（更大体系）",
+          "note": "比 put 更精准，说明现代心理学并未抛弃贝克三联征，而是把它放进更宏大的多因素模型里"
+        },
+        {
+          "word": "biopsychosocial",
+          "pos": "adj.",
+          "zh": "生物—心理—社会的",
+          "note": "由 bio（生物）+ psycho（心理）+ social（社会）三块拼成，现代精神医学与临床心理学的核心综合视角"
+        },
+        {
+          "word": "hardship",
+          "pos": "n.",
+          "zh": "困境；生活艰难",
+          "note": "指贫困、失业、照护重压、孤立等真实外部苦难，提醒人们别把社会结构压力全归因于个人心态"
+        }
+      ],
+      "phrases": [
+        {
+          "en": "vulnerability-stress (diathesis-stress)",
+          "zh": "易感—应激（素质—压力）模型",
+          "note": "临床心理学核心病因框架：内在脆弱性（vulnerability/diathesis）遇到现实重压（stress）时更易诱发症状"
+        },
+        {
+          "en": "interact with",
+          "zh": "与……相互作用",
+          "note": "强调各因素并非简单相加，而是彼此放大、双向影响的动态关系"
+        },
+        {
+          "en": "trigger and maintain",
+          "zh": "触发并维持",
+          "note": "精准区分抑郁的两个阶段——最初“点着火”（trigger）与后续“烧着不灭”（maintain）"
+        }
+      ],
+      "grammar": [
+        {
+          "label": "where 引导抽象场景非限定定语从句 + 双不定式并列",
+          "tag": "抽象定语从句",
+          "focus": "where genetics, neurobiology, chronic stress, and social hardship interact with cognitive vulnerability to trigger and maintain episodes",
+          "body": "逗号后的 where 修饰抽象名词 framework（相当于 in which），引出该框架内部的运作机理；从句由四个并列领域作复数主语配动词 interact with，句末 to trigger and maintain episodes 共享不定式符号 to，分别照应发作的诱发与持续，精准化解前文的“单因争论”。"
+        }
+      ]
+    },
+    "p6s1": {
+      "translation": "在临床实践中，描绘认知三联征能为治疗师与来访者提供一枚共享的罗盘，而非一张僵化的标签。",
+      "plainExplain": "说白了：回到真实咨询室里，画清三联征不是为了往人脑门上贴一张“你思想扭曲”的评语，而是让医生和当事人一起拿张地图对齐坐标——看清到底哪一处最痛、先从哪儿下手帮得上忙。这句把理论稳稳落回临床应用价值。",
+      "readingSteps": [
+        {
+          "role": "场景状语",
+          "en": "In clinical practice,",
+          "zh": "在临床实践里，"
+        },
+        {
+          "role": "动名词短语作主语",
+          "en": "mapping the cognitive triad",
+          "zh": "梳理并绘出认知三联征"
+        },
+        {
+          "role": "主句谓语与双宾语对比",
+          "en": "offers clinicians and patients a shared compass rather than a rigid label.",
+          "zh": "能给临床工作者与患者提供一枚共享的罗盘，而非僵化的标签。"
+        }
+      ],
+      "vocab": [
+        {
+          "word": "compass",
+          "pos": "n.",
+          "zh": "罗盘；方向指南",
+          "note": "隐喻工具的导航作用：用来一起找路，而不是用来审判或定性一个人"
+        },
+        {
+          "word": "rigid",
+          "pos": "adj.",
+          "zh": "僵化的；死板不变通的",
+          "note": "搭配 rigid label，回应很多人担心心理模型会把活生生的人套进死板框框的顾虑"
+        }
+      ],
+      "phrases": [
+        {
+          "en": "map the cognitive triad",
+          "zh": "梳理/绘制认知三联征图谱",
+          "note": "动词 map 在 CBT 概念化中极常用，指把混乱痛苦拆解成清晰可见的结构地图"
+        },
+        {
+          "en": "rather than",
+          "zh": "而不是……",
+          "note": "鲜明对照 a shared compass 与 a rigid label，立住合作式治疗的伦理基调"
+        }
+      ],
+      "grammar": [
+        {
+          "label": "动名词主语 + offer sb. sth. 双宾语叠加 rather than 对照",
+          "tag": "双宾语结构",
+          "focus": "mapping the cognitive triad offers clinicians and patients a shared compass rather than a rigid label",
+          "body": "动名词短语 mapping the cognitive triad 作单数主语，因此谓语动词用单数 offers；其后接间接宾语 clinicians and patients 与直接宾语 a shared compass，并用 rather than 引出反面概念 a rigid label 形成强烈对比，突出 CBT“医患协作找方向”的定位。"
+        }
+      ]
+    },
+    "p6s2": {
+      "translation": "正如 NICE NG222 等循证临床指南所认可的那样，将苛刻的自责与“感到要求难以逾越”或“深层绝望感”区分开来，有助于引导更有针对性的支持。",
+      "plainExplain": "说白了：像英国权威指南 NICE NG222 也认同，不同人卡住的角落不一样——有的人主要陷在狠批自己，有的人被现实任务压垮，有的人卡在深层绝望，把这三块拆清，支持方案才能对症下药。这句说明三联征地图在循证指南中的真实价值。",
+      "readingSteps": [
+        {
+          "role": "As 引导非限定定语/方式从句",
+          "en": "As evidence-based guidelines such as NICE NG222 recognize,",
+          "zh": "正如 NICE NG222 等循证指南所认可的那样，"
+        },
+        {
+          "role": "动名词长主语（区分三类痛点）",
+          "en": "separating harsh self-blame from perceived insurmountable demands or deep hopelessness",
+          "zh": "将苛刻自责与“看似无法逾越的要求”或深层绝望感区分开来，"
+        },
+        {
+          "role": "主句谓语与宾语",
+          "en": "helps guide targeted support.",
+          "zh": "有助于引导更具针对性的支持。"
+        }
+      ],
+      "vocab": [
+        {
+          "word": "insurmountable",
+          "pos": "adj.",
+          "zh": "难以逾越的；无法克服的",
+          "note": "in-（不）+ surmount（翻越、克服）+ -able，前加 perceived 精准表明这是当事人“感受到的”绝境，未必客观无解"
+        },
+        {
+          "word": "targeted",
+          "pos": "adj.",
+          "zh": "有针对性的；定向精准的",
+          "note": "强调按具体痛点选配干预措施，而非一套泛泛安慰话术打天下"
+        }
+      ],
+      "phrases": [
+        {
+          "en": "evidence-based guidelines",
+          "zh": "循证临床指南",
+          "note": "基于系统综述与临床试验证据制定的医疗规范，如英国国家卫生与临床优化研究所的 NICE NG222"
+        },
+        {
+          "en": "separate A from B",
+          "zh": "把 A 与 B 区分开来",
+          "note": "此处 A 为 harsh self-blame（自我），B 包含 demands（世界）与 deep hopelessness（未来），再次呼应三联征"
+        }
+      ],
+      "grammar": [
+        {
+          "label": "As 非限定关系从句 + 动名词长主语配单数谓语",
+          "tag": "主谓一致",
+          "focus": "separating harsh self-blame from perceived insurmountable demands or deep hopelessness helps guide targeted support",
+          "body": "句首 As 引导非限定性定语从句指代后面整句事实（意为“正如……所认可的”）；主句以动名词短语 separating ... from ... 作单数主语，尽管中间夹着复数名词 demands，谓语仍必须用第三人称单数 helps，且 helps 后省略了不定式符号 to 直接接 guide。"
+        }
+      ]
+    },
+    "p6s3": {
+      "translation": "与此同时，辨识出这些认知模式也在科普阅读与专业临床照护之间划出了一条不可或缺的边界。",
+      "plainExplain": "说白了：学懂这些心理学概念确实能帮你更清醒地看懂头脑在发生什么，但它也有明确的止步线——看科普文章长见识，和真的需要看医生、做治疗，是两码事。这句收拢语气，为末句的安全提醒铺路。",
+      "readingSteps": [
+        {
+          "role": "并列转承状语",
+          "en": "At the same time,",
+          "zh": "与此同时，"
+        },
+        {
+          "role": "动名词主语短语",
+          "en": "recognizing these patterns",
+          "zh": "辨识出这些认知模式"
+        },
+        {
+          "role": "主句谓语与边界宾语",
+          "en": "draws an essential boundary between educational reading and clinical care.",
+          "zh": "也在知识性阅读与专业临床照护之间划下了一条关键边界。"
+        }
+      ],
+      "vocab": [
+        {
+          "word": "essential",
+          "pos": "adj.",
+          "zh": "至关重要的；不可或缺的",
+          "note": "修饰 boundary，强调把“自我学习”与“专业诊疗”分开不是客套免责，而是关乎安全的核心原则"
+        },
+        {
+          "word": "boundary",
+          "pos": "n.",
+          "zh": "边界；分界线",
+          "note": "固定搭配 draw a boundary between A and B，呼应前文第五段的 draw a sharp line"
+        }
+      ],
+      "phrases": [
+        {
+          "en": "at the same time",
+          "zh": "与此同时（提示另一面边界）",
+          "note": "稳妥转入平衡视角：先肯定工具价值，再立刻标明适用限度"
+        },
+        {
+          "en": "draw a boundary between A and B",
+          "zh": "在 A 与 B 之间划清界线",
+          "note": "清晰区分 educational reading（科普学习）与 clinical care（临床医疗/心理照护）"
+        }
+      ],
+      "grammar": [
+        {
+          "label": "动名词短语作主语 + 拟人化动词 draws",
+          "tag": "主语识别",
+          "focus": "recognizing these patterns draws an essential boundary between educational reading and clinical care",
+          "body": "本句主语是动名词短语 recognizing these patterns，即便 patterns 为复数，核心主语仍是“辨识模式这件事”，故谓语用单数 draws；介词短语 between ... and ... 后置修饰 boundary，将全篇知识科普定位于辅助理解而非医疗替代。"
+        }
+      ]
+    },
+    "p6s4": {
+      "translation": "持续的绝望感或自伤念头是亟需及时寻求专业医疗或心理照护的临床警示信号，绝不是应该独自靠阅读自助读物去硬扛的难题。",
+      "plainExplain": "说白了：如果一个人长时间看不到任何希望，或者冒出了伤害自己的念头，这不是“多读两篇心理学文章、自己调整心态”就能扛过去的事，而是必须马上找精神科医生或临床心理师介入的红灯信号。全篇以清醒而温暖的临床安全底线作结。",
+      "readingSteps": [
+        {
+          "role": "并列警示主语",
+          "en": "Persistent hopelessness or thoughts of self-harm",
+          "zh": "持续的绝望感或自伤念头"
+        },
+        {
+          "role": "主句系表（定性）",
+          "en": "are clinical warning signs",
+          "zh": "都是临床警示信号，"
+        },
+        {
+          "role": "that 引导定语从句",
+          "en": "that require timely professional medical or psychological care,",
+          "zh": "需要及时获得专业医疗或心理照护，"
+        },
+        {
+          "role": "never 引导否定同位语补充",
+          "en": "never something to wrestle alone through self-help reading.",
+          "zh": "绝不是该独自靠自助阅读硬扛的事情。"
+        }
+      ],
+      "vocab": [
+        {
+          "word": "persistent",
+          "pos": "adj.",
+          "zh": "持续不断的；挥之不去的",
+          "note": "临床评估关键词，区分“偶尔闪过一小时的低落”与“持续多日不散的绝望”"
+        },
+        {
+          "word": "wrestle",
+          "pos": "v.",
+          "zh": "苦苦搏斗；独自硬扛",
+          "note": "原义“摔跤”，常接困难或内心折磨，形象写出孤身一人和沉重念头死磕的无助与风险"
+        }
+      ],
+      "phrases": [
+        {
+          "en": "clinical warning signs",
+          "zh": "临床警示信号",
+          "note": "把绝望感与自伤念头明确界定为需要医疗级响应的“红灯症状”，而非个人意志薄弱"
+        },
+        {
+          "en": "self-help reading",
+          "zh": "自助读物/科普阅读",
+          "note": "明确科普阅读与专业临床干预之间的边界，首尾贯通全课的科学审慎态度"
+        },
+        {
+          "en": "thoughts of self-harm",
+          "zh": "自伤念头",
+          "note": "临床安全筛查常用术语，与第四段 Beck (1985) 的风险证据遥相呼应"
+        }
+      ],
+      "grammar": [
+        {
+          "label": "that 限制性定语从句 + 逗号后否定同位语配不定式后置定语",
+          "tag": "结构拆解",
+          "focus": "never something to wrestle alone through self-help reading",
+          "body": "主语由 or 连接两项（因后项 thoughts 为复数，遵循就近及综合概念复数原则，谓语用 are）；that 定语从句紧扣 clinical warning signs 说明应对行动，末尾逗号后以 never something... 作强对照否定同位语，其中不定式 to wrestle alone 后置修饰 something，语气沉稳有力地立住安全底线。"
+        }
+      ]
+    }
+  },
+  "visuals": [
+    {
+      "id": "cbt-004-triad-lens",
+      "title": "抑郁三联征滤镜：对照“普通低落”与“三向互锁”下的行动意愿",
+      "kind": "interactive",
+      "badge": "三联征对照",
+      "anchorPara": "P2",
+      "summary": "先选一个现实挫折，再切换“普通难过”与“抑郁认知三联征”，并分别点击自我、世界、未来三张卡片，观察当未来角锁死为绝望感时，行动意愿为何会骤降。",
+      "height": 430,
+      "css": "\n.triad-lab{display:flex;flex-direction:column;gap:10px;padding:10px;color:var(--foreground);font-family:-apple-system,BlinkMacSystemFont,'PingFang SC',sans-serif;}\n.sec-lbl{font-size:11px;font-weight:700;color:var(--muted-foreground);letter-spacing:.2px;}\n.ctrl-row{display:grid;grid-template-columns:1fr 1fr;gap:6px;}\n.pill-btn{min-height:36px;padding:6px 10px;border-radius:9px;border:1px solid var(--border);background:var(--card);color:var(--foreground);font-size:11.5px;font-weight:650;cursor:pointer;text-align:center;line-height:1.3;transition:all .16s;}\n.pill-btn.on{background:color-mix(in srgb,var(--primary) 14%,var(--card));border-color:var(--primary);color:var(--primary);}\n.pill-btn.mode-ord.on{background:color-mix(in srgb,var(--success) 14%,var(--card));border-color:var(--success);color:var(--success);}\n.pill-btn.mode-tri.on{background:color-mix(in srgb,var(--error) 14%,var(--card));border-color:var(--error);color:var(--error);}\n.scene-strip{padding:8px 10px;border-radius:9px;border:1px solid var(--border);background:var(--secondary);font-size:11.5px;line-height:1.5;}\n.scene-badge{display:inline-block;padding:1px 7px;border-radius:999px;font-size:10px;font-weight:700;margin-right:6px;background:color-mix(in srgb,var(--primary) 16%,transparent);color:var(--primary);}\n.corner-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:7px;}\n.corner-card{min-height:92px;padding:8px 9px;border-radius:10px;border:1.5px solid var(--border);background:var(--card);color:var(--foreground);text-align:left;cursor:pointer;display:flex;flex-direction:column;gap:4px;transition:all .16s;}\n.corner-card.active{border-color:var(--primary);box-shadow:0 0 0 2px color-mix(in srgb,var(--primary) 22%,transparent);}\n.corner-card.tri-locked.active{border-color:var(--error);box-shadow:0 0 0 2px color-mix(in srgb,var(--error) 22%,transparent);}\n.corner-top{display:flex;justify-content:space-between;align-items:center;gap:4px;}\n.corner-name{font-size:11.5px;font-weight:750;}\n.corner-tag{font-size:9.5px;font-weight:700;padding:1px 5px;border-radius:999px;}\n.tag-ok{background:color-mix(in srgb,var(--success) 15%,transparent);color:var(--success);}\n.tag-warn{background:color-mix(in srgb,var(--warning) 18%,transparent);color:var(--warning);}\n.tag-err{background:color-mix(in srgb,var(--error) 16%,transparent);color:var(--error);}\n.corner-quote{font-size:11px;line-height:1.45;color:var(--muted-foreground);}\n.meter-box{padding:9px 11px;border-radius:10px;border:1px solid var(--border);background:var(--card);display:flex;flex-direction:column;gap:6px;}\n.meter-head{display:flex;justify-content:space-between;align-items:baseline;gap:8px;}\n.meter-title{font-size:11.5px;font-weight:700;}\n.meter-val{font-size:12px;font-weight:800;}\n.meter-track{position:relative;height:12px;border-radius:999px;background:var(--secondary);overflow:hidden;border:1px solid var(--border);}\n.meter-fill{height:100%;border-radius:999px;transition:width .28s ease,background-color .28s ease;}\n.meter-ref{position:absolute;top:0;bottom:0;width:2px;background:var(--muted-foreground);opacity:.55;}\n.detail-box{padding:8px 10px;border-radius:9px;background:color-mix(in srgb,var(--primary) 7%,var(--card));border:1px solid color-mix(in srgb,var(--primary) 24%,var(--border));font-size:11.5px;line-height:1.55;}\n.detail-box.danger{background:color-mix(in srgb,var(--error) 8%,var(--card));border-color:color-mix(in srgb,var(--error) 34%,var(--border));}\n.safety-note{margin:0;padding:7px 9px;border-radius:8px;background:var(--secondary);border:1px solid var(--border);font-size:10.5px;line-height:1.5;color:var(--muted-foreground);}\n.safety-note strong{color:var(--foreground);}\n@media (max-width:460px){.corner-grid,.ctrl-row{grid-template-columns:1fr;}}\n",
+      "html": "\n<div class=\"triad-lab\">\n  <div class=\"sec-lbl\">第一步：选择现实挫折事件</div>\n  <div class=\"ctrl-row\" id=\"sceneRow\" role=\"group\" aria-label=\"选择挫折事件\">\n    <button type=\"button\" class=\"pill-btn on\" data-scene=\"exam\">① 资格考试失利</button>\n    <button type=\"button\" class=\"pill-btn\" data-scene=\"layoff\">② 项目被搁置裁员</button>\n  </div>\n\n  <div class=\"sec-lbl\">第二步：切换心智滤镜（对比局部痛感 vs 三向互锁）</div>\n  <div class=\"ctrl-row\" id=\"modeRow\" role=\"group\" aria-label=\"切换心智滤镜\">\n    <button type=\"button\" class=\"pill-btn mode-ord\" data-mode=\"ordinary\">普通难过（局部痛感）</button>\n    <button type=\"button\" class=\"pill-btn mode-tri on\" data-mode=\"triad\">抑郁认知三联征（三向扩散）</button>\n  </div>\n\n  <div class=\"scene-strip\" id=\"sceneStrip\"></div>\n\n  <div class=\"sec-lbl\">第三步：点击检查三个角落（观察未来绝望感如何锁死动力）</div>\n  <div class=\"corner-grid\" id=\"cornerGrid\" role=\"group\" aria-label=\"检查认知三联征三个角\"></div>\n\n  <div class=\"meter-box\">\n    <div class=\"meter-head\">\n      <span class=\"meter-title\" id=\"meterLabel\">预计行动与尝试意愿（教学示意）</span>\n      <span class=\"meter-val\" id=\"meterVal\"></span>\n    </div>\n    <div class=\"meter-track\">\n      <div class=\"meter-fill\" id=\"meterFill\"></div>\n      <div class=\"meter-ref\" id=\"meterRef\" title=\"普通难过缓和后的参考基线\"></div>\n    </div>\n    <div class=\"detail-box\" id=\"detailBox\"></div>\n  </div>\n\n  <p class=\"safety-note\"><strong>教学示意与安全提醒：</strong>以上情境台词与行动意愿条为依据贝克三联征理论设计的教学示意，不构成临床量表分数或医学诊断。若持续陷入绝望感或出现自伤念头，请及时寻求精神科医生或临床心理师等专业帮助，勿独自硬扛。</p>\n</div>\n",
+      "js": "\nconst SCENES = {\n  exam: {\n    label: '事件：执业资格考试差 4 分未通过',\n    summary: '备考半年后成绩公布，距离合格线只差 4 分，接下来还要决定是否重考。',\n    refPct: 74,\n    ordinary: {\n      self: {\n        tag: '自尊完好', tagCls: 'tag-ok',\n        quote: '“这次确实没发挥好，很难受，但不代表我这个人不行。”',\n        pct: 76,\n        color: 'var(--success)',\n        detail: '【自我角未塌陷】痛苦被锚定在“这一次考试结果”，基本自我价值感仍保持完好，休息几天后还能复盘失分点。'\n      },\n      world: {\n        tag: '锚定单事件', tagCls: 'tag-ok',\n        quote: '“今年题偏难、备考时间也紧，但生活里还有支持我的朋友和日常。”',\n        pct: 72,\n        color: 'var(--success)',\n        detail: '【世界角留有余地】困难被框在这次考试本身，不会蔓延成“所有生活要求都在针对我”。'\n      },\n      future: {\n        tag: '留有变数', tagCls: 'tag-ok',\n        quote: '“这周先缓一缓，下个月调整复习计划，下次还是有机会过的。”',\n        pct: 74,\n        color: 'var(--success)',\n        detail: '【未来角保持开放】因为相信下个月可能不一样，投入努力仍显得有回报，行动意愿大体保持稳定。'\n      }\n    },\n    triad: {\n      self: {\n        tag: '自我贬损', tagCls: 'tag-warn',\n        quote: '“我天生就是个有缺陷的失败者，根本不够格拿这个证。”',\n        pct: 46,\n        color: 'var(--warning)',\n        detail: '【自我角扭曲】单次落榜被泛化为“我从根子上坏掉了”。自我怀疑开始拉低尝试意愿，但若还没锁死未来，偶尔仍会挣扎着想翻书。'\n      },\n      world: {\n        tag: '重压与不公', tagCls: 'tag-warn',\n        quote: '“这套考核和所有日常任务都在不断击垮我，世界根本没给过我活路。”',\n        pct: 32,\n        color: 'var(--warning)',\n        detail: '【自我 + 世界互锁】当“我能力残缺”叠加上“世界要求难如登天”，连翻开一页教材都变成陡峭的上坡路，动力继续被快速抽干。'\n      },\n      future: {\n        tag: '绝望感锁死', tagCls: 'tag-err',\n        quote: '“不管重考多少次结果都一样，这种痛苦和失败会一直持续下去。”',\n        pct: 12,\n        color: 'var(--error)',\n        detail: '【三向完全锁死 → 动力骤降】一旦未来角跌入临床绝望感，三联征闭环合拢：“既然明天注定失败，现在任何努力都毫无意义”。此时退缩并非“懒惰”，而是扭曲前提下的悲观推算。'\n      }\n    }\n  },\n  layoff: {\n    label: '事件：核心项目被公司搁置，所在岗位面临裁撤',\n    summary: '投入一年的项目因战略调整突然停摆，你收到转岗或离职协商通知。',\n    refPct: 70,\n    ordinary: {\n      self: {\n        tag: '自尊完好', tagCls: 'tag-ok',\n        quote: '“很失落、也很焦虑，但我这一年积累的专业能力并没有凭空消失。”',\n        pct: 72,\n        color: 'var(--success)',\n        detail: '【自我角未塌陷】能区分“公司业务调整”与“我毫无价值”，尽管当晚难过，内在底盘仍稳。'\n      },\n      world: {\n        tag: '局部压力', tagCls: 'tag-ok',\n        quote: '“今年行业确实不好做，找工作会辛苦一阵，但市场上仍有需要经验的团队。”',\n        pct: 68,\n        color: 'var(--success)',\n        detail: '【世界角区分现实】如实承认市场压力，而不把单次裁员扩大为“整个世界彻底无路可走”。'\n      },\n      future: {\n        tag: '仍有盼头', tagCls: 'tag-ok',\n        quote: '“先整理作品集和简历，熬过这几个月，新机会还是会慢慢出现的。”',\n        pct: 70,\n        color: 'var(--success)',\n        detail: '【未来角未被封死】哪怕眼下压力不小，未来仍保留改写空间，因而仍愿意投简历、联系同行。'\n      }\n    },\n    triad: {\n      self: {\n        tag: '负担与无能', tagCls: 'tag-warn',\n        quote: '“被裁就是因为我一无是处，回家也只会成为家人的沉重负担。”',\n        pct: 42,\n        color: 'var(--warning)',\n        detail: '【自我角扭曲】把外部业务收缩全盘归咎为个人缺陷与“拖累他人”，心理内耗骤增。'\n      },\n      world: {\n        tag: '全面挫败', tagCls: 'tag-warn',\n        quote: '“求职、房租、人情全是过不去的坎，这个世界只会一再把我推向绝境。”',\n        pct: 28,\n        color: 'var(--warning)',\n        detail: '【自我 + 世界互锁】日常改简历、回消息等普通琐事瞬间像难以翻越的高墙，行动阻力成倍放大。'\n      },\n      future: {\n        tag: '绝望感锁死', tagCls: 'tag-err',\n        quote: '“我永远找不到像样的工作了，这种丢脸又窒息的日子看不到尽头。”',\n        pct: 10,\n        color: 'var(--error)',\n        detail: '【三向完全锁死 → 动力骤降】未来角锁死为“无限延续的失败”后，求职和求助看起来都像白费力气。外人看似“躺平不动”，内部却是在绝望预测下失去了起跳理由。'\n      }\n    }\n  }\n};\n\nconst CORNERS = [\n  { key: 'self', title: '对自我 Self' },\n  { key: 'world', title: '对世界 World' },\n  { key: 'future', title: '对未来 Future' }\n];\n\nlet curScene = 'exam';\nlet curMode = 'triad';\nlet curCorner = 'future';\n\nconst sceneBtns = document.querySelectorAll('#sceneRow button');\nconst modeBtns = document.querySelectorAll('#modeRow button');\nconst sceneStrip = document.getElementById('sceneStrip');\nconst cornerGrid = document.getElementById('cornerGrid');\nconst meterVal = document.getElementById('meterVal');\nconst meterFill = document.getElementById('meterFill');\nconst meterRef = document.getElementById('meterRef');\nconst detailBox = document.getElementById('detailBox');\n\nfunction render() {\n  sceneBtns.forEach(b => b.classList.toggle('on', b.dataset.scene === curScene));\n  modeBtns.forEach(b => b.classList.toggle('on', b.dataset.mode === curMode));\n  const sc = SCENES[curScene];\n  const pack = sc[curMode];\n  sceneStrip.innerHTML = '<span class=\"scene-badge\">' + sc.label + '</span>' + sc.summary;\n\n  cornerGrid.innerHTML = CORNERS.map(c => {\n    const item = pack[c.key];\n    const isAct = c.key === curCorner;\n    const cls = 'corner-card' + (isAct ? ' active' : '') + (curMode === 'triad' && c.key === 'future' ? ' tri-locked' : '');\n    return '<button type=\"button\" class=\"' + cls + '\" data-corner=\"' + c.key + '\">' +\n      '<div class=\"corner-top\"><span class=\"corner-name\">' + c.title + '</span>' +\n      '<span class=\"corner-tag ' + item.tagCls + '\">' + item.tag + '</span></div>' +\n      '<div class=\"corner-quote\">' + item.quote + '</div></button>';\n  }).join('');\n\n  cornerGrid.querySelectorAll('button').forEach(btn => {\n    btn.addEventListener('click', () => { curCorner = btn.dataset.corner; render(); });\n  });\n\n  const active = pack[curCorner];\n  meterFill.style.width = active.pct + '%';\n  meterFill.style.backgroundColor = active.color;\n  meterRef.style.left = sc.refPct + '%';\n  meterVal.textContent = active.pct + '%（普通难过参考线 ' + sc.refPct + '%）';\n  meterVal.style.color = active.color;\n  detailBox.textContent = active.detail;\n  detailBox.classList.toggle('danger', curMode === 'triad' && curCorner === 'future');\n}\n\nsceneBtns.forEach(b => b.addEventListener('click', () => { curScene = b.dataset.scene; render(); }));\nmodeBtns.forEach(b => b.addEventListener('click', () => { curMode = b.dataset.mode; render(); }));\n\nrender();\n"
+    },
+    {
+      "id": "cbt-004-triad-evidence",
+      "title": "贝克认知三联征互锁结构与实证证据边界",
+      "kind": "svg",
+      "badge": "理论与证据",
+      "anchorPara": "P5",
+      "summary": "左侧展示自我、世界与未来三向互锁并抽干动力的闭环结构；右侧对照强实证支持（Haaga 1991、Beck 1985 追踪数据）与科学边界及临床安全底线。",
+      "svg": "<svg viewBox=\"0 0 560 355\" xmlns=\"http://www.w3.org/2000/svg\" font-family=\"-apple-system,BlinkMacSystemFont,'PingFang SC',sans-serif\">\n  <defs>\n    <marker id=\"tri-arr\" viewBox=\"0 0 10 10\" refX=\"8\" refY=\"5\" markerWidth=\"6\" markerHeight=\"6\" orient=\"auto-start-reverse\">\n      <path d=\"M 0 1 L 10 5 L 0 9 z\" fill=\"var(--error)\"/>\n    </marker>\n  </defs>\n\n  <!-- Column Titles -->\n  <text x=\"12\" y=\"20\" font-size=\"11.5\" font-weight=\"700\" fill=\"var(--muted-foreground)\">一、贝克负性认知三联征（三向互锁）</text>\n  <text x=\"282\" y=\"20\" font-size=\"11.5\" font-weight=\"700\" fill=\"var(--muted-foreground)\">二、临床实证证据与科学边界</text>\n\n  <!-- Left Panel: Interlocking Triad -->\n  <rect x=\"10\" y=\"28\" width=\"258\" height=\"316\" rx=\"12\" fill=\"var(--card)\" stroke=\"var(--border)\"/>\n\n  <!-- Top Node: Self -->\n  <rect x=\"64\" y=\"42\" width=\"150\" height=\"56\" rx=\"9\" fill=\"var(--warning)\" fill-opacity=\"0.12\" stroke=\"var(--warning)\" stroke-opacity=\"0.65\"/>\n  <text x=\"139\" y=\"60\" text-anchor=\"middle\" font-size=\"11.5\" font-weight=\"700\" fill=\"var(--warning)\">自我（Self）</text>\n  <text x=\"139\" y=\"76\" text-anchor=\"middle\" font-size=\"10\" fill=\"var(--foreground)\">有缺陷、不够格、成负担</text>\n  <text x=\"139\" y=\"90\" text-anchor=\"middle\" font-size=\"9.5\" fill=\"var(--muted-foreground)\">把局部挫折扩大为自我否定</text>\n\n  <!-- Bottom-Left Node: World -->\n  <rect x=\"20\" y=\"192\" width=\"104\" height=\"76\" rx=\"9\" fill=\"var(--primary)\" fill-opacity=\"0.11\" stroke=\"var(--primary)\" stroke-opacity=\"0.6\"/>\n  <text x=\"72\" y=\"211\" text-anchor=\"middle\" font-size=\"11.2\" font-weight=\"700\" fill=\"var(--primary)\">世界（World）</text>\n  <text x=\"72\" y=\"228\" text-anchor=\"middle\" font-size=\"9.8\" fill=\"var(--foreground)\">日常要求难应付</text>\n  <text x=\"72\" y=\"243\" text-anchor=\"middle\" font-size=\"9.8\" fill=\"var(--foreground)\">反复挫败且不公</text>\n  <text x=\"72\" y=\"258\" text-anchor=\"middle\" font-size=\"9.3\" fill=\"var(--muted-foreground)\">琐事如陡峭上坡</text>\n\n  <!-- Bottom-Right Node: Future -->\n  <rect x=\"154\" y=\"192\" width=\"104\" height=\"76\" rx=\"9\" fill=\"var(--error)\" fill-opacity=\"0.12\" stroke=\"var(--error)\" stroke-opacity=\"0.7\"/>\n  <text x=\"206\" y=\"211\" text-anchor=\"middle\" font-size=\"11.2\" font-weight=\"700\" fill=\"var(--error)\">未来（Future）</text>\n  <text x=\"206\" y=\"228\" text-anchor=\"middle\" font-size=\"9.8\" fill=\"var(--foreground)\">痛苦将无限延续</text>\n  <text x=\"206\" y=\"243\" text-anchor=\"middle\" font-size=\"9.8\" fill=\"var(--foreground)\">明天努力亦徒劳</text>\n  <text x=\"206\" y=\"258\" text-anchor=\"middle\" font-size=\"9.5\" font-weight=\"700\" fill=\"var(--error)\">→ 临床绝望感</text>\n\n  <!-- Bidirectional Interlocking Arrows -->\n  <line x1=\"84\" y1=\"103\" x2=\"64\" y2=\"187\" stroke=\"var(--error)\" stroke-width=\"1.5\" stroke-opacity=\"0.8\" marker-start=\"url(#tri-arr)\" marker-end=\"url(#tri-arr)\"/>\n  <line x1=\"194\" y1=\"103\" x2=\"214\" y2=\"187\" stroke=\"var(--error)\" stroke-width=\"1.5\" stroke-opacity=\"0.8\" marker-start=\"url(#tri-arr)\" marker-end=\"url(#tri-arr)\"/>\n  <line x1=\"129\" y1=\"230\" x2=\"149\" y2=\"230\" stroke=\"var(--error)\" stroke-width=\"1.5\" stroke-opacity=\"0.8\" marker-start=\"url(#tri-arr)\" marker-end=\"url(#tri-arr)\"/>\n\n  <!-- Center Hub Pill -->\n  <rect x=\"92\" y=\"130\" width=\"94\" height=\"36\" rx=\"18\" fill=\"var(--secondary)\" stroke=\"var(--border)\"/>\n  <text x=\"139\" y=\"146\" text-anchor=\"middle\" font-size=\"10.5\" font-weight=\"700\" fill=\"var(--foreground)\">三向互锁闭环</text>\n  <text x=\"139\" y=\"160\" text-anchor=\"middle\" font-size=\"9.5\" font-weight=\"600\" fill=\"var(--error)\">行动动力迅速枯竭</text>\n\n  <!-- Bottom Note in Left Panel -->\n  <rect x=\"20\" y=\"280\" width=\"238\" height=\"54\" rx=\"8\" fill=\"var(--secondary)\" stroke=\"var(--border)\"/>\n  <text x=\"139\" y=\"297\" text-anchor=\"middle\" font-size=\"10.4\" font-weight=\"700\" fill=\"var(--foreground)\">为什么抑郁退缩不等于“懒惰”？</text>\n  <text x=\"139\" y=\"313\" text-anchor=\"middle\" font-size=\"9.6\" fill=\"var(--muted-foreground)\">三联征锁死时，大脑把“放弃行动”</text>\n  <text x=\"139\" y=\"326\" text-anchor=\"middle\" font-size=\"9.6\" fill=\"var(--muted-foreground)\">推算成唯一合乎逻辑的未来预测</text>\n\n  <!-- Right Card 1: Strong Empirical Support -->\n  <rect x=\"280\" y=\"28\" width=\"270\" height=\"152\" rx=\"12\" fill=\"var(--card)\" stroke=\"var(--success)\" stroke-opacity=\"0.55\"/>\n  <rect x=\"281\" y=\"29\" width=\"268\" height=\"26\" rx=\"11\" fill=\"var(--success)\" fill-opacity=\"0.14\"/>\n  <text x=\"293\" y=\"46\" font-size=\"11.2\" font-weight=\"700\" fill=\"var(--success)\">① 强实证支持：描述与风险预警</text>\n\n  <text x=\"293\" y=\"72\" font-size=\"10.6\" font-weight=\"700\" fill=\"var(--foreground)\">• 发作期负性认知显著伴随（Haaga 1991）</text>\n  <text x=\"303\" y=\"88\" font-size=\"9.8\" fill=\"var(--muted-foreground)\">综述强有力确证：抑郁发作期间，针对</text>\n  <text x=\"303\" y=\"102\" font-size=\"9.8\" fill=\"var(--muted-foreground)\">自我、世界与未来的负性想法稳定共现</text>\n\n  <line x1=\"293\" y1=\"113\" x2=\"538\" y2=\"113\" stroke=\"var(--border)\" stroke-opacity=\"0.75\"/>\n\n  <text x=\"293\" y=\"130\" font-size=\"10.6\" font-weight=\"700\" fill=\"var(--foreground)\">• 绝望感预警长期风险（Beck 1985）</text>\n  <text x=\"303\" y=\"146\" font-size=\"9.8\" fill=\"var(--muted-foreground)\">207 例自杀意念住院患者追踪 5–10 年：</text>\n  <text x=\"303\" y=\"160\" font-size=\"9.8\" font-weight=\"700\" fill=\"var(--error)\">绝望感量表 ≥10 分识别 91% 最终自杀案例</text>\n  <text x=\"303\" y=\"173\" font-size=\"9.4\" fill=\"var(--muted-foreground)\">长期预测力显著优于单看整体抑郁严重程度</text>\n\n  <!-- Right Card 2: Scientific Boundaries & Safety -->\n  <rect x=\"280\" y=\"190\" width=\"270\" height=\"154\" rx=\"12\" fill=\"var(--card)\" stroke=\"var(--warning)\" stroke-opacity=\"0.55\"/>\n  <rect x=\"281\" y=\"191\" width=\"268\" height=\"26\" rx=\"11\" fill=\"var(--warning)\" fill-opacity=\"0.15\"/>\n  <text x=\"293\" y=\"208\" font-size=\"11.2\" font-weight=\"700\" fill=\"var(--warning)\">② 科学边界：非单一病因与安全底线</text>\n\n  <text x=\"293\" y=\"233\" font-size=\"10.6\" font-weight=\"700\" fill=\"var(--foreground)\">• 易感—应激与生物-心理-社会框架</text>\n  <text x=\"303\" y=\"249\" font-size=\"9.8\" fill=\"var(--muted-foreground)\">“单靠负性信念凭空致病”的证据较窄；</text>\n  <text x=\"303\" y=\"263\" font-size=\"9.8\" fill=\"var(--muted-foreground)\">现代临床视其为遗传、神经、长期压力、</text>\n  <text x=\"303\" y=\"277\" font-size=\"9.8\" fill=\"var(--muted-foreground)\">社会困境与认知易感性共同交互的结果</text>\n\n  <rect x=\"291\" y=\"289\" width=\"248\" height=\"44\" rx=\"8\" fill=\"var(--error)\" fill-opacity=\"0.10\" stroke=\"var(--error)\" stroke-opacity=\"0.42\"/>\n  <text x=\"301\" y=\"306\" font-size=\"10.2\" font-weight=\"700\" fill=\"var(--error)\">临床安全底线（参考 NICE NG222）：</text>\n  <text x=\"301\" y=\"323\" font-size=\"9.7\" fill=\"var(--foreground)\">持续绝望或自伤念头须及时专业就医，勿独自硬扛</text>\n</svg>"
+    }
+  ],
+  "queued": true,
+  "answers": {},
+  "notes": [],
+  "addedAt": "2026-12-23T20:46:45.833852+08:00"
+}

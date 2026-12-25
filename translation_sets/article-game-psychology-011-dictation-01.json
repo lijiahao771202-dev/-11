@@ -1,0 +1,420 @@
+{
+  "id": "article-game-psychology-011-dictation-01",
+  "title": "第 11 课听写｜损失厌恶与框架效应",
+  "level": "其他",
+  "articleId": "knowledge-game-psychology-011",
+  "modes": [
+    "dictation"
+  ],
+  "requestedAt": "2026-12-19T13:08:18+08:00",
+  "authorship": {
+    "assistant": "Antigravity"
+  },
+  "learnerRationale": "依用户 2026-12-19 明确要求为第 11 课准备 6 道仅听写题。覆盖框架等价反差、from A to B 双重翻转、relative to 参照点、twice as much as 倍数比较、whereas 对比与 it pays not to 形式主语，词数 13–17 词。",
+  "source": {
+    "kind": "article-adaptation",
+    "materialLabel": "Loss Aversion and Framing: Why Identical Odds Trigger Opposite Choices",
+    "path": "readings/knowledge-game-psychology-011.json",
+    "page": "P1–P6"
+  },
+  "questions": [
+    {
+      "id": "q1",
+      "english": "Both sentences convey the exact same fact, so a purely rational listener should react identically.",
+      "chinese": "两句话传达的事实完全相同，所以纯理性的听众应该做出完全一样的反应。",
+      "dictationChunks": [
+        {
+          "start": 0,
+          "end": 2,
+          "chinese": "两句话"
+        },
+        {
+          "start": 2,
+          "end": 7,
+          "chinese": "传达完全相同的事实"
+        },
+        {
+          "start": 7,
+          "end": 12,
+          "chinese": "所以纯理性的听众"
+        },
+        {
+          "start": 12,
+          "end": 15,
+          "chinese": "应当反应一致"
+        }
+      ],
+      "dictationPhonetics": [
+        {
+          "index": 14,
+          "word": "identically",
+          "ipa": "aɪˈdɛntɪkli",
+          "source": "美式英语标准词形音标核对（依据常规词典与屈折变化发音规则；仅作单词参考音标）"
+        }
+      ],
+      "learningFocus": "convey / rational / listener / identically 拼写；exact same；so 因果衔接。",
+      "adaptationReason": "保留原句完整逻辑与关键副词 identically，适合训练学术常用副词听辨与拼写。",
+      "hints": [
+        "前半句注意动词 convey 和 exact same fact。",
+        "结尾副词是 identically，留意双 l。"
+      ],
+      "vocabulary": [
+        {
+          "term": "convey",
+          "meaning": "传达；表达"
+        },
+        {
+          "term": "identically",
+          "meaning": "完全相同地"
+        }
+      ],
+      "explanation": "so 引出纯理性推论，should react 提示理论预期。",
+      "source": {
+        "kind": "article-adaptation",
+        "materialLabel": "Loss Aversion and Framing: Why Identical Odds Trigger Opposite Choices",
+        "path": "readings/knowledge-game-psychology-011.json",
+        "page": "P1",
+        "sid": "p1s2",
+        "originalEnglish": "Mathematically, both sentences convey the exact same fact, so a purely rational listener should react identically."
+      }
+    },
+    {
+      "id": "q2",
+      "english": "Simply switching the label from saved to die flipped the majority from cautious to risk-seeking.",
+      "chinese": "仅仅把标签从“获救”换成“死亡”，就把大多数人从谨慎翻转成了偏好风险。",
+      "dictationChunks": [
+        {
+          "start": 0,
+          "end": 4,
+          "chinese": "仅仅切换标签"
+        },
+        {
+          "start": 4,
+          "end": 8,
+          "chinese": "从获救到死亡"
+        },
+        {
+          "start": 8,
+          "end": 11,
+          "chinese": "翻转了大多数"
+        },
+        {
+          "start": 11,
+          "end": 16,
+          "chinese": "从谨慎到偏好风险"
+        }
+      ],
+      "dictationPhonetics": [
+        {
+          "index": 5,
+          "word": "saved",
+          "ipa": "seɪvd",
+          "source": "美式英语标准词形音标核对（依据常规词典与屈折变化发音规则；仅作单词参考音标）"
+        },
+        {
+          "index": 15,
+          "word": "seeking",
+          "ipa": "ˈsiːkɪŋ",
+          "source": "美式英语标准词形音标核对（依据常规词典与屈折变化发音规则；仅作单词参考音标）"
+        }
+      ],
+      "learningFocus": "动名词主语 switching；双 from ... to ...；majority / cautious / risk-seeking 拼写。",
+      "adaptationReason": "保留原句核心机制与对比两端，去掉引号标点干扰以保持词格清晰。",
+      "hints": [
+        "句中出现两次 from ... to ... 结构。",
+        "注意结尾 risk-seeking 与中间 cautious 的拼写。"
+      ],
+      "vocabulary": [
+        {
+          "term": "flipped",
+          "meaning": "翻转；彻底扭转"
+        },
+        {
+          "term": "cautious",
+          "meaning": "谨慎的"
+        }
+      ],
+      "explanation": "Simply switching the label 整体作主语，flipped 为谓语，risk-seeking 计作两个词格。",
+      "source": {
+        "kind": "article-adaptation",
+        "materialLabel": "Loss Aversion and Framing: Why Identical Odds Trigger Opposite Choices",
+        "path": "readings/knowledge-game-psychology-011.json",
+        "page": "P2",
+        "sid": "p2s4",
+        "originalEnglish": "Simply switching the label from “saved” to “die” flipped the majority from cautious to risk-seeking."
+      }
+    },
+    {
+      "id": "q3",
+      "english": "Humans judge outcomes as gains or losses relative to a mental reference point, rather than total wealth.",
+      "chinese": "人类是相对于一个心理参照点，把结果判断为收益或损失，而不是看总财富。",
+      "dictationChunks": [
+        {
+          "start": 0,
+          "end": 2,
+          "chinese": "人类判断"
+        },
+        {
+          "start": 2,
+          "end": 7,
+          "chinese": "结果为收益或损失"
+        },
+        {
+          "start": 7,
+          "end": 13,
+          "chinese": "相对于心理参照点"
+        },
+        {
+          "start": 13,
+          "end": 17,
+          "chinese": "而非总财富"
+        }
+      ],
+      "dictationPhonetics": [
+        {
+          "index": 0,
+          "word": "Humans",
+          "ipa": "ˈhjuːmənz",
+          "source": "美式英语标准词形音标核对（依据常规词典与屈折变化发音规则；仅作单词参考音标）"
+        },
+        {
+          "index": 6,
+          "word": "losses",
+          "ipa": "ˈlɔːsɪz",
+          "source": "美式英语标准词形音标核对（依据常规词典与屈折变化发音规则；仅作单词参考音标）"
+        }
+      ],
+      "learningFocus": "judge A as B；losses 复数；relative to 与 reference point 搭配；rather than。",
+      "adaptationReason": "把句首 Unlike standard economics 移到句末改成 rather than total wealth，语序更直顺、保留全部概念边界。",
+      "hints": [
+        "注意 gains or losses 的复数拼写。",
+        "核心搭配是 relative to a mental reference point。"
+      ],
+      "vocabulary": [
+        {
+          "term": "relative to",
+          "meaning": "相对于"
+        },
+        {
+          "term": "reference point",
+          "meaning": "参照点"
+        }
+      ],
+      "explanation": "Humans judge outcomes as gains or losses 构成主干，后接参照点与 rather than 对比。",
+      "source": {
+        "kind": "article-adaptation",
+        "materialLabel": "Loss Aversion and Framing: Why Identical Odds Trigger Opposite Choices",
+        "path": "readings/knowledge-game-psychology-011.json",
+        "page": "P3",
+        "sid": "p3s2",
+        "originalEnglish": "Unlike standard economics, which evaluates total wealth, humans judge outcomes as gains or losses relative to a mental reference point."
+      }
+    },
+    {
+      "id": "q4",
+      "english": "Losing hurts roughly twice as much as gaining the same amount feels good.",
+      "chinese": "失去的痛感，大约是获得同样金额带来快乐的两倍。",
+      "dictationChunks": [
+        {
+          "start": 0,
+          "end": 2,
+          "chinese": "失去让人痛"
+        },
+        {
+          "start": 2,
+          "end": 7,
+          "chinese": "大约是……的两倍"
+        },
+        {
+          "start": 7,
+          "end": 11,
+          "chinese": "获得同样金额"
+        },
+        {
+          "start": 11,
+          "end": 13,
+          "chinese": "带来的好感"
+        }
+      ],
+      "dictationPhonetics": [
+        {
+          "index": 1,
+          "word": "hurts",
+          "ipa": "hɜːrts",
+          "source": "美式英语标准词形音标核对（依据常规词典与屈折变化发音规则；仅作单词参考音标）"
+        },
+        {
+          "index": 11,
+          "word": "feels",
+          "ipa": "fiːlz",
+          "source": "美式英语标准词形音标核对（依据常规词典与屈折变化发音规则；仅作单词参考音标）"
+        }
+      ],
+      "learningFocus": "动名词对称主语 Losing / gaining；hurts / feels 三单；twice as much as 倍数句型。",
+      "adaptationReason": "去掉开头倒装导语，直接聚焦损失厌恶最核心的定量直觉句，保留 roughly 限定。",
+      "hints": [
+        "核心框架是 twice as much as。",
+        "注意两个单数动词 hurts 与 feels。"
+      ],
+      "vocabulary": [
+        {
+          "term": "roughly",
+          "meaning": "大约；粗略地"
+        },
+        {
+          "term": "twice as much as",
+          "meaning": "是……的两倍"
+        }
+      ],
+      "explanation": "losing hurts 与 gaining ... feels good 构成工整对称的倍数比较。",
+      "source": {
+        "kind": "article-adaptation",
+        "materialLabel": "Loss Aversion and Framing: Why Identical Odds Trigger Opposite Choices",
+        "path": "readings/knowledge-game-psychology-011.json",
+        "page": "P4",
+        "sid": "p4s1",
+        "originalEnglish": "Even more striking is the asymmetry between the two sides: losing hurts roughly twice as much as gaining the same amount feels good."
+      }
+    },
+    {
+      "id": "q5",
+      "english": "Offering a discount sounds like a pleasant gain, whereas adding a surcharge triggers immediate resistance.",
+      "chinese": "提供折扣听起来像令人愉快的收益，而加收附加费会立刻引发抵触。",
+      "dictationChunks": [
+        {
+          "start": 0,
+          "end": 3,
+          "chinese": "提供折扣"
+        },
+        {
+          "start": 3,
+          "end": 8,
+          "chinese": "听起来像愉快收益"
+        },
+        {
+          "start": 8,
+          "end": 12,
+          "chinese": "而加收附加费"
+        },
+        {
+          "start": 12,
+          "end": 15,
+          "chinese": "触发立刻的抵触"
+        }
+      ],
+      "dictationPhonetics": [
+        {
+          "index": 3,
+          "word": "sounds",
+          "ipa": "saʊndz",
+          "source": "美式英语标准词形音标核对（依据常规词典与屈折变化发音规则；仅作单词参考音标）"
+        },
+        {
+          "index": 12,
+          "word": "triggers",
+          "ipa": "ˈtrɪɡərz",
+          "source": "美式英语标准词形音标核对（依据常规词典与屈折变化发音规则；仅作单词参考音标）"
+        }
+      ],
+      "learningFocus": "whereas 对比连词；sounds / triggers 三单；discount / surcharge / resistance 拼写。",
+      "adaptationReason": "保留折扣与附加费的对称框架对比，略去破折号后解释以保持 15 词的清晰听写节奏。",
+      "hints": [
+        "连接前后对称句的连词是 whereas。",
+        "注意 surcharge（附加费）和 resistance（抵触）拼写。"
+      ],
+      "vocabulary": [
+        {
+          "term": "surcharge",
+          "meaning": "附加费"
+        },
+        {
+          "term": "resistance",
+          "meaning": "抵触；反对"
+        }
+      ],
+      "explanation": "Offering a discount 与 adding a surcharge 均为动名词主语，分别配 sounds 与 triggers。",
+      "source": {
+        "kind": "article-adaptation",
+        "materialLabel": "Loss Aversion and Framing: Why Identical Odds Trigger Opposite Choices",
+        "path": "readings/knowledge-game-psychology-011.json",
+        "page": "P5",
+        "sid": "p5s2",
+        "originalEnglish": "Offering a discount sounds like a pleasant gain, whereas adding a surcharge triggers immediate resistance as a painful loss—even when both produce the exact same final price."
+      }
+    },
+    {
+      "id": "q6",
+      "english": "Still, it pays not to exaggerate these effects as unbreakable laws of human nature.",
+      "chinese": "不过，不要把这些效应夸大成人性中不可打破的铁律，才是明智的。",
+      "dictationChunks": [
+        {
+          "start": 0,
+          "end": 1,
+          "chinese": "不过"
+        },
+        {
+          "start": 1,
+          "end": 3,
+          "chinese": "值得"
+        },
+        {
+          "start": 3,
+          "end": 8,
+          "chinese": "不夸大这些效应"
+        },
+        {
+          "start": 8,
+          "end": 14,
+          "chinese": "作为人性不可破的铁律"
+        }
+      ],
+      "dictationPhonetics": [
+        {
+          "index": 2,
+          "word": "pays",
+          "ipa": "peɪz",
+          "source": "美式英语标准词形音标核对（依据常规词典与屈折变化发音规则；仅作单词参考音标）"
+        },
+        {
+          "index": 7,
+          "word": "effects",
+          "ipa": "ɪˈfɛkts",
+          "source": "美式英语标准词形音标核对（依据常规词典与屈折变化发音规则；仅作单词参考音标）"
+        },
+        {
+          "index": 10,
+          "word": "laws",
+          "ipa": "lɔːz",
+          "source": "美式英语标准词形音标核对（依据常规词典与屈折变化发音规则；仅作单词参考音标）"
+        }
+      ],
+      "learningFocus": "it pays not to do 形式主语；exaggerate / unbreakable 拼写；effects / laws 复数。",
+      "adaptationReason": "完整保留第 6 段边界提醒句，注意 not to 的否定位置与复数词尾。",
+      "hints": [
+        "句型是 it pays not to do。",
+        "注意 exaggerate（双 g）和 effects 的复数 s。"
+      ],
+      "vocabulary": [
+        {
+          "term": "exaggerate",
+          "meaning": "夸大"
+        },
+        {
+          "term": "unbreakable",
+          "meaning": "不可打破的"
+        }
+      ],
+      "explanation": "句首 Still 表转折“不过”，it 作形式主语，not 放在不定式 to 前面。",
+      "source": {
+        "kind": "article-adaptation",
+        "materialLabel": "Loss Aversion and Framing: Why Identical Odds Trigger Opposite Choices",
+        "path": "readings/knowledge-game-psychology-011.json",
+        "page": "P6",
+        "sid": "p6s1",
+        "originalEnglish": "Still, it pays not to exaggerate these effects as unbreakable laws of human nature."
+      }
+    }
+  ],
+  "createdAt": "2026-12-19T13:16:25.895326+08:00",
+  "importedAt": "2026-12-19T13:16:25.895326+08:00"
+}

@@ -1,0 +1,1615 @@
+{
+  "id": "knowledge-economics-020",
+  "title": "Fiscal Policy and the Multiplier: When a Government Dollar Snowballs—and When It Fizzles",
+  "level": "经济学 · 第 20 课",
+  "subtitle": "宏观调控 · 财政乘数、挤出效应与衰退期的真实边界",
+  "knowledgeCourse": "economics",
+  "exam": {
+    "type": "other"
+  },
+  "authorship": {
+    "assistant": "Antigravity"
+  },
+  "source": {
+    "kind": "original",
+    "materialLabel": "宏观经济学 · 财政政策、乘数效应与实证边界",
+    "passageLabel": "第 20 课｜财政政策与乘数效应：政府花 1 块钱，市场能滚出多少需求？",
+    "publisher": "参考 Parker, Souleles, Johnson & McClelland (2013 AER)、Auerbach & Gorodnichenko (2012 AEJ: Policy) 与 Ramey & Zubairy (2018 JPE)",
+    "library": [
+      {
+        "url": "https://doi.org/10.1257/aer.103.6.2530",
+        "label": "Parker, Souleles, Johnson & McClelland (2013) · American Economic Review 103(6): 2530–2553 (Consumer Spending and the Economic Stimulus Payments of 2008)"
+      },
+      {
+        "url": "https://doi.org/10.1257/pol.4.2.1",
+        "label": "Auerbach & Gorodnichenko (2012) · American Economic Journal: Economic Policy 4(2): 1–27 (Measuring the Output Responses to Fiscal Policy)"
+      },
+      {
+        "url": "https://doi.org/10.1086/696277",
+        "label": "Ramey & Zubairy (2018) · Journal of Political Economy 126(2): 850–901 (Government Spending Multipliers in Good Times and in Bad)"
+      }
+    ],
+    "setNumberNote": "本课以 2008 年美国退税支票随机发放自然实验（Parker et al., 2013）开篇，推导边际消费倾向与几何乘数 1/(1-MPC)，系统剖析储蓄、税收与进口漏出及满负荷经济下的挤出效应，并对照 Auerbach & Gorodnichenko (2012) 与 Ramey & Zubairy (2018) 跨越 120 余年美国军费数据的实证争论与政策时滞边界。"
+  },
+  "paragraphs": [
+    {
+      "label": "P1",
+      "sentences": [
+        {
+          "sid": "p1s1",
+          "html": "In the spring of 2008, the U.S. Treasury mailed tax rebate checks to more than 100 million households, staggering delivery dates by the last two digits of each recipient's Social Security number."
+        },
+        {
+          "sid": "p1s2",
+          "html": "That quirky administrative schedule handed economists a rare randomized natural experiment in real time."
+        },
+        {
+          "sid": "p1s3",
+          "html": "Jonathan Parker, Nicholas Souleles, David Johnson, and Robert McClelland (2013) tracked how families actually adjusted their shopping as those envelopes landed in mailboxes."
+        },
+        {
+          "sid": "p1s4",
+          "html": "Within three months, households spent roughly 12% to 30% of the rebate on nondurable goods—and roughly 50% to 90% once big-ticket durables like cars were included."
+        }
+      ]
+    },
+    {
+      "label": "P2",
+      "sentences": [
+        {
+          "sid": "p2s1",
+          "html": "That swift burst of spending surprised textbook permanent-income models, which predicted that rational households would save most of a one-time windfall."
+        },
+        {
+          "sid": "p2s2",
+          "html": "In practice, cash-constrained families living paycheck to paycheck spend new money rapidly, turning one public dollar into a grocer's or mechanic's income."
+        },
+        {
+          "sid": "p2s3",
+          "html": "When that worker spends part of the extra paycheck again, demand ripples across the economy in a geometric spending chain."
+        },
+        {
+          "sid": "p2s4",
+          "html": "If every recipient spends 75 cents of each extra dollar—a marginal propensity to consume (MPC) of 0.75—then $100 of initial spending generates $75 in the second round, $56.25 in the third, and $400 overall."
+        },
+        {
+          "sid": "p2s5",
+          "html": "In textbook algebra, this chain sums to a fiscal multiplier of 1 / (1 - MPC), making public spending look like an effortless demand amplifier."
+        }
+      ]
+    },
+    {
+      "label": "P3",
+      "sentences": [
+        {
+          "sid": "p3s1",
+          "html": "Real economies, however, leak purchasing power at every link in the chain."
+        },
+        {
+          "sid": "p3s2",
+          "html": "First, anxious households often park a large share of each extra dollar in savings accounts or use it to pay down credit-card balances."
+        },
+        {
+          "sid": "p3s3",
+          "html": "Second, income and sales taxes claw back a slice of every transaction before the money can circulate to the next seller."
+        },
+        {
+          "sid": "p3s4",
+          "html": "Third, when consumers spend stimulus money on imported smartphones or foreign trips, the demand leaks abroad to overseas factories instead of lifting domestic output."
+        }
+      ]
+    },
+    {
+      "label": "P4",
+      "sentences": [
+        {
+          "sid": "p4s1",
+          "html": "Beyond those leakages, the state of the business cycle can flip fiscal stimulus from a lifeline into a roadblock."
+        },
+        {
+          "sid": "p4s2",
+          "html": "When an economy is already running near full capacity, factories are humming and skilled workers are hard to find."
+        },
+        {
+          "sid": "p4s3",
+          "html": "To finance extra public outlays, the government borrows heavily in bond markets, competing with companies for scarce savings and pushing interest rates higher."
+        },
+        {
+          "sid": "p4s4",
+          "html": "Costlier credit then squeezes out private investment—a drag economists call crowding out—so new public projects largely displace private spending rather than enlarging total output."
+        }
+      ]
+    },
+    {
+      "label": "P5",
+      "sentences": [
+        {
+          "sid": "p5s1",
+          "html": "These competing forces explain why serious economists still test—and sharply debate—the actual size of fiscal multipliers."
+        },
+        {
+          "sid": "p5s2",
+          "html": "Analyzing postwar U.S. data, Alan Auerbach and Yuriy Gorodnichenko (2012) found that multipliers are strongly state-dependent, often exceeding 1.5 during deep recessions yet falling near zero or below 1 during expansions."
+        },
+        {
+          "sid": "p5s3",
+          "html": "Yet Valerie Ramey and Sarah Zubairy (2018) challenged that optimistic view by examining more than 120 years of U.S. military-spending shocks, which help separate exogenous policy shifts from routine business-cycle swings."
+        },
+        {
+          "sid": "p5s4",
+          "html": "Across ordinary economic times, they found multipliers mostly below 1—roughly 0.6 to 0.8—rising substantially mainly when central-bank interest rates were already pinned near zero."
+        },
+        {
+          "sid": "p5s5",
+          "html": "At that zero lower bound, monetary policymakers are reluctant to hike rates to cool stimulus, leaving fiscal expansion far more room to boost real output."
+        }
+      ]
+    },
+    {
+      "label": "P6",
+      "sentences": [
+        {
+          "sid": "p6s1",
+          "html": "Even when economic slack makes stimulus attractive on paper, political reality imposes stubborn timing lags."
+        },
+        {
+          "sid": "p6s2",
+          "html": "Lawmakers can spend months negotiating bills, and major infrastructure projects often break ground only after a downturn is already fading."
+        },
+        {
+          "sid": "p6s3",
+          "html": "Well-timed transfers aimed at cash-strapped households during a severe slump can stabilize demand fast, whereas untargeted spending in a tight economy mostly fuels inflation and public debt."
+        },
+        {
+          "sid": "p6s4",
+          "html": "The fiscal multiplier is therefore never a fixed magic number; its real punch depends on who gets the cash, how idle the economy is, and how the central bank reacts."
+        }
+      ]
+    }
+  ],
+  "questions": [],
+  "sentenceAnalysis": {
+    "p1s1": {
+      "translation": "2008 年春，美国财政部向超过 1 亿户家庭寄出退税支票，并按照每位收款人社会安全号的最后两位数字错开了发放日期。",
+      "plainExplain": "说白了：美国政府当年为了发钱不把邮局挤爆，按身份证号尾数分批寄支票，纯属无心插柳。这句直接用 2008 年的真实发钱事件开篇，给下一句的“随机自然实验”埋下伏笔。",
+      "readingSteps": [
+        {
+          "role": "时间状语",
+          "en": "In the spring of 2008,",
+          "zh": "2008 年春天，"
+        },
+        {
+          "role": "主句主干",
+          "en": "the U.S. Treasury mailed tax rebate checks to more than 100 million households,",
+          "zh": "美国财政部向超过 1 亿户家庭寄出了退税支票，"
+        },
+        {
+          "role": "现在分词伴随状语",
+          "en": "staggering delivery dates by the last two digits of each recipient's Social Security number.",
+          "zh": "按每位收款人社保号最后两位数字错开了送达日期。"
+        }
+      ],
+      "vocab": [
+        {
+          "word": "stagger",
+          "pos": "v.",
+          "zh": "错开安排（时间）",
+          "note": "日常常指“蹒跚”，在日程与政策语境里特指“分批错峰安排”，如 stagger working hours"
+        },
+        {
+          "word": "rebate",
+          "pos": "n.",
+          "zh": "退税；回扣；退款",
+          "note": "tax rebate check 即“退税支票”，是美国政府常用的财政现金转移工具"
+        }
+      ],
+      "phrases": [
+        {
+          "en": "tax rebate checks",
+          "zh": "退税支票",
+          "note": "名词复合短语，指政府以退税名义直接发给居民的现金支票"
+        },
+        {
+          "en": "by the last two digits of",
+          "zh": "按照……的最后两位数字",
+          "note": "介词 by 表依据的标准或方式，后接具体编号规则"
+        }
+      ],
+      "grammar": [
+        {
+          "label": "现在分词作方式/伴随状语",
+          "tag": "非谓语动词",
+          "focus": "staggering delivery dates by the last two digits of each recipient's Social Security number",
+          "body": "逗号后的 staggering 与主句主语 the U.S. Treasury 构成主动关系，用来补充说明“寄出支票”时的具体操作方式，逻辑上等价于 and staggered delivery dates...，让长句无需重复主语。"
+        }
+      ]
+    },
+    "p1s2": {
+      "translation": "这个颇为巧妙的行政排期，为经济学家实时送上了一场罕见的随机自然实验。",
+      "plainExplain": "说白了：平时想研究发钱管不管用很难，因为你没法故意只给一半人发钱；而社保号尾数是随机的，刚好把全国人自动分成了“先拿到钱”和“后拿到钱”两组。这句把行政细节和经济学研究方法串了起来。",
+      "readingSteps": [
+        {
+          "role": "主语（回指前文）",
+          "en": "That quirky administrative schedule",
+          "zh": "那个奇特的行政排期"
+        },
+        {
+          "role": "谓语与双宾语",
+          "en": "handed economists a rare randomized natural experiment",
+          "zh": "把一场罕见的随机自然实验送给了经济学家"
+        },
+        {
+          "role": "方式/时间状语",
+          "en": "in real time.",
+          "zh": "而且是实时发生的。"
+        }
+      ],
+      "vocab": [
+        {
+          "word": "quirky",
+          "pos": "adj.",
+          "zh": "奇特的；别出心裁的",
+          "note": "略带轻松色彩，形容社保号尾数排期这个本非为了做实验的小设计"
+        },
+        {
+          "word": "randomized",
+          "pos": "adj.",
+          "zh": "随机分组的",
+          "note": "实证研究核心词，随机分配能排除收入、性格等混杂因素干扰"
+        }
+      ],
+      "phrases": [
+        {
+          "en": "natural experiment",
+          "zh": "自然实验",
+          "note": "经济学实证核心术语，指由现实政策或外部规则无意制造的近似随机对照实验"
+        },
+        {
+          "en": "in real time",
+          "zh": "实时地；同步地",
+          "note": "固定介词短语，强调追踪的是事件发生当下的数据而非事后多年回忆"
+        }
+      ],
+      "grammar": [
+        {
+          "label": "双宾语结构与指示代词回指",
+          "tag": "指代",
+          "focus": "That quirky administrative schedule handed economists a rare randomized natural experiment",
+          "body": "主语中的 That schedule 精准回指上句按社保号尾数错峰寄支票的做法；动词 hand 后接双宾语 hand sb. sth.，用拟人化动作生动表达“白白送给经济学家一个绝佳研究机会”。"
+        }
+      ]
+    },
+    "p1s3": {
+      "translation": "乔纳森·帕克、尼古拉斯·苏莱莱斯、大卫·约翰逊和罗伯特·麦克莱兰（2013）追踪了信封一落进信箱，美国家庭究竟如何调整日常消费。",
+      "plainExplain": "说白了：四位学者盯着真实消费调查数据，专门对比“这周刚收到支票的家庭”和“下周才收到的家庭”花钱有没有立马变多。这句正式亮出第一篇顶刊论文的作者与观测办法。",
+      "readingSteps": [
+        {
+          "role": "主语（论文作者）",
+          "en": "Jonathan Parker, Nicholas Souleles, David Johnson, and Robert McClelland (2013)",
+          "zh": "帕克等四位经济学家（2013）"
+        },
+        {
+          "role": "谓语与宾语从句",
+          "en": "tracked how families actually adjusted their shopping",
+          "zh": "追踪了家庭实际上如何调整购物消费"
+        },
+        {
+          "role": "时间状语从句",
+          "en": "as those envelopes landed in mailboxes.",
+          "zh": "当那些装有支票的信封陆续落入信箱时。"
+        }
+      ],
+      "vocab": [
+        {
+          "word": "track",
+          "pos": "v.",
+          "zh": "追踪；持续观测",
+          "note": "实证论文高频动词，指利用高频调查或账单记录持续跟踪行为变化"
+        },
+        {
+          "word": "adjust",
+          "pos": "v.",
+          "zh": "调整；改变",
+          "note": "此处搭配 shopping，指增减实际消费支出"
+        }
+      ],
+      "phrases": [
+        {
+          "en": "land in mailboxes",
+          "zh": "落入信箱；寄送到家",
+          "note": "比 arrive 更具画面感，those envelopes 指代前文的退税支票信封"
+        }
+      ],
+      "grammar": [
+        {
+          "label": "how 引导宾语从句 + as 时间状语从句",
+          "tag": "从句嵌套",
+          "focus": "tracked how families actually adjusted their shopping as those envelopes landed in mailboxes",
+          "body": "how 引导的宾语从句作 tracked 的宾语，注意从句内部保持陈述语序；句末 as 引导时间状语从句，表示“随着信封陆续寄到”，突出支票送达与消费变动之间的即时同步关系。"
+        }
+      ]
+    },
+    "p1s4": {
+      "translation": "在三个月内，家庭大约把退税款的 12% 到 30% 花在了非耐用品上；如果把汽车这类大件耐用品也算进去，花费比例更是达到大约 50% 到 90%。",
+      "plainExplain": "说白了：拿到退税支票的头三个月里，老百姓一点没客气——光是买菜、日用品就花掉了一两成，要是算上拿去凑首付买车买大家电，足足花掉了五成到九成！这句直接给出 2013 年 AER 论文的核心实测数字。",
+      "readingSteps": [
+        {
+          "role": "时间状语",
+          "en": "Within three months,",
+          "zh": "在三个月内，"
+        },
+        {
+          "role": "主句主干",
+          "en": "households spent roughly 12% to 30% of the rebate on nondurable goods—",
+          "zh": "家庭大约将退税的 12% 至 30% 花在非耐用品上——"
+        },
+        {
+          "role": "破折号递进补充",
+          "en": "and roughly 50% to 90% once big-ticket durables like cars were included.",
+          "zh": "而一旦计入汽车这类大额耐用品，比例则达约 50% 至 90%。"
+        }
+      ],
+      "vocab": [
+        {
+          "word": "nondurable",
+          "pos": "adj.",
+          "zh": "非耐用的（短期消耗的）",
+          "note": "经济学消费分类：食品、汽油、日用品等叫 nondurable goods；汽车、家电叫 durables"
+        },
+        {
+          "word": "big-ticket",
+          "pos": "adj.",
+          "zh": "高价的；大件的",
+          "note": "财经高频合成词，ticket 原指商品价签，big-ticket 即“价签数字很大的”"
+        }
+      ],
+      "phrases": [
+        {
+          "en": "spend ... on ...",
+          "zh": "把（钱）花在……上",
+          "note": "注意介词必须用 on，不要误写成 in 或 for"
+        },
+        {
+          "en": "nondurable goods",
+          "zh": "非耐用品",
+          "note": "宏观消费统计标准分类，与 durable goods（耐用品）成对出现"
+        }
+      ],
+      "grammar": [
+        {
+          "label": "破折号并列省略 + once 条件时间从句",
+          "tag": "省略陷阱",
+          "focus": "and roughly 50% to 90% once big-ticket durables like cars were included",
+          "body": "破折号后的 and roughly 50% to 90% 承前省略了 households spent ... of the rebate；连词 once 意为“一旦”，引导含被动语态 were included 的从句，准确交代两条实证数据口径的差异。"
+        }
+      ]
+    },
+    "p2s1": {
+      "translation": "这股迅猛的消费浪潮让教科书里的持久收入模型大吃一惊，因为后者预测理性家庭会把一次性意外之财的大头存起来。",
+      "plainExplain": "说白了：传统经济学理论觉得人会算一辈子的总账，天上掉一笔一次性小钱应该存起来慢慢花；但现实数据狠狠打了理论的脸。这句承接第一段数据，引出理论与现实的反差。",
+      "readingSteps": [
+        {
+          "role": "主句主干",
+          "en": "That swift burst of spending surprised textbook permanent-income models,",
+          "zh": "那股迅猛的消费爆发让教科书的持久收入模型感到意外，"
+        },
+        {
+          "role": "非限制性定语从句",
+          "en": "which predicted that rational households would save most of a one-time windfall.",
+          "zh": "这些模型原本预测理性家庭会把一次性意外之财的大部分存下来。"
+        }
+      ],
+      "vocab": [
+        {
+          "word": "windfall",
+          "pos": "n.",
+          "zh": "意外之财；横财",
+          "note": "原指被风吹落的果子，经济学中特指非持续性的临时收入（如退税、奖金）"
+        },
+        {
+          "word": "burst",
+          "pos": "n.",
+          "zh": "爆发；一阵突增",
+          "note": "a burst of spending 形象描绘短时间内的集中花钱"
+        }
+      ],
+      "phrases": [
+        {
+          "en": "permanent-income models",
+          "zh": "持久收入模型",
+          "note": "弗里德曼提出的经典消费理论：认为消费取决于长期稳定收入而非临时横财"
+        },
+        {
+          "en": "a one-time windfall",
+          "zh": "一次性意外收入",
+          "note": "one-time 强调“仅此一回、下月没了”，是测试持久收入假说的关键场景"
+        }
+      ],
+      "grammar": [
+        {
+          "label": "which 非限制性定语从句嵌套 that 宾语从句",
+          "tag": "从句嵌套",
+          "focus": "which predicted that rational households would save most of a one-time windfall",
+          "body": "逗号后的 which 指代先行词 textbook permanent-income models，谓语 predicted 用过去时交代模型原本的预测，其后 that 引导宾语从句并配合过去将来时 would save，呈现“理论本来以为会怎样”的反差。"
+        }
+      ]
+    },
+    "p2s2": {
+      "translation": "在现实中，靠工资勉强周转、手头紧巴的家庭拿到新钱就会立刻花掉，从而把政府花出的一块钱变成杂货店主或修车工的收入。",
+      "plainExplain": "说白了：月光族不是不懂理财，而是实在缺现金——房租车修等不起，一发钱马上就拿去买菜修车了，你的支出瞬间成了老板的收入。这句解释了“为什么现实里钱花得这么快”，顺势启动乘数链条。",
+      "readingSteps": [
+        {
+          "role": "状语与主语（含后置分词）",
+          "en": "In practice, cash-constrained families living paycheck to paycheck",
+          "zh": "在现实中，过着月光生活、现金紧张的家庭"
+        },
+        {
+          "role": "谓语与宾语",
+          "en": "spend new money rapidly,",
+          "zh": "会迅速花掉新到手的钱，"
+        },
+        {
+          "role": "现在分词结果状语",
+          "en": "turning one public dollar into a grocer's or mechanic's income.",
+          "zh": "把政府发出的 1 美元变成杂货店主或修车工的收入。"
+        }
+      ],
+      "vocab": [
+        {
+          "word": "cash-constrained",
+          "pos": "adj.",
+          "zh": "现金紧张的；受流动性约束的",
+          "note": "经济学里也称 liquidity-constrained，指手头缺活钱、又借不到低息贷款的状态"
+        },
+        {
+          "word": "grocer",
+          "pos": "n.",
+          "zh": "杂货店主；食品商",
+          "note": "与 mechanic（修车工）并列，具体化“拿到消费款的人”"
+        }
+      ],
+      "phrases": [
+        {
+          "en": "live paycheck to paycheck",
+          "zh": "月光；靠每一期工资勉强维持开销",
+          "note": "地道美式财经表达，形容发薪前几乎没有结余"
+        },
+        {
+          "en": "turn A into B",
+          "zh": "把 A 转化为 B",
+          "note": "此处精准呈现宏观经济学“甲的支出 = 乙的收入”的核心恒等逻辑"
+        }
+      ],
+      "grammar": [
+        {
+          "label": "现在分词后置定语 + 现在分词结果状语",
+          "tag": "非谓语动词",
+          "focus": "cash-constrained families living paycheck to paycheck spend new money rapidly, turning one public dollar into a grocer's or mechanic's income",
+          "body": "句中出现两处现在分词但功能完全不同：紧贴主语的 living paycheck to paycheck 作后置定语修饰 families，而逗号后的 turning... 作结果状语，表示“迅速花钱”所带来的自然宏观后果。"
+        }
+      ]
+    },
+    "p2s3": {
+      "translation": "当这位劳动者再次花掉额外收入的一部分时，需求就像滚雪球一样，沿着几何级数支出链在经济中层层扩散。",
+      "plainExplain": "说白了：修车工赚了你的钱，回头又去理发店或餐馆花掉一部分，老板赚了再花，像水波一样一圈圈荡出去。这句把“单次交易”升级成“多轮连锁反应”。",
+      "readingSteps": [
+        {
+          "role": "时间状语从句",
+          "en": "When that worker spends part of the extra paycheck again,",
+          "zh": "当那位劳动者再次花掉这笔额外收入的一部分时，"
+        },
+        {
+          "role": "主句主干",
+          "en": "demand ripples across the economy",
+          "zh": "需求就在整个经济中荡开涟漪"
+        },
+        {
+          "role": "方式介词短语",
+          "en": "in a geometric spending chain.",
+          "zh": "形成一条几何级数的支出链条。"
+        }
+      ],
+      "vocab": [
+        {
+          "word": "ripple",
+          "pos": "v.",
+          "zh": "像涟漪般扩散；层层波及",
+          "note": "动词用法极为凝练，比 spread 更能传达一轮接一轮衰减传播的画面"
+        },
+        {
+          "word": "geometric",
+          "pos": "adj.",
+          "zh": "几何级数的；等比的",
+          "note": "数学术语：后一项等于前一项乘以固定比例（如每次乘以 0.75）"
+        }
+      ],
+      "phrases": [
+        {
+          "en": "ripple across the economy",
+          "zh": "在整个经济体中层层扩散",
+          "note": "财经报道高频搭配，常用来形容冲击、降息或刺激政策的传导"
+        },
+        {
+          "en": "geometric spending chain",
+          "zh": "几何支出链（等比消费链）",
+          "note": "直接呼应下一句 100 → 75 → 56.25 的等比数列计算"
+        }
+      ],
+      "grammar": [
+        {
+          "label": "指示代词回指 + When 条件性时间从句",
+          "tag": "指代",
+          "focus": "When that worker spends part of the extra paycheck again",
+          "body": "that worker 紧承上句回指刚刚收到钱的 grocer 或 mechanic，the extra paycheck 指那笔新增收入；When 引导的从句用一般现在时表达普遍经济规律而非某次历史事件。"
+        }
+      ]
+    },
+    "p2s4": {
+      "translation": "如果每个收款人每多赚 1 美元就花掉 75 美分——即边际消费倾向（MPC）为 0.75——那么最初 100 美元的支出会在第二轮带来 75 美元、第三轮带来 56.25 美元，最终累计滚出 400 美元。",
+      "plainExplain": "说白了：假设大家拿到新钱都花掉四分之三、存起四分之一，政府先花 100 块，下家花 75，再下家花 56.25……无穷轮加总下来刚好等于 400 块！这句用一笔小学生也能算明白的账，把抽象公式落地了。",
+      "readingSteps": [
+        {
+          "role": "条件状语从句",
+          "en": "If every recipient spends 75 cents of each extra dollar—",
+          "zh": "如果每位收款人每多得 1 美元就花掉 75 美分——"
+        },
+        {
+          "role": "破折号术语定义插入语",
+          "en": "a marginal propensity to consume (MPC) of 0.75—",
+          "zh": "也就是边际消费倾向（MPC）为 0.75——"
+        },
+        {
+          "role": "主句主干与递进列举",
+          "en": "then $100 of initial spending generates $75 in the second round, $56.25 in the third, and $400 overall.",
+          "zh": "那么 100 美元的初始支出会在第二轮产生 75 美元、第三轮产生 56.25 美元，总计达 400 美元。"
+        }
+      ],
+      "vocab": [
+        {
+          "word": "propensity",
+          "pos": "n.",
+          "zh": "倾向；习性",
+          "note": "几乎固定搭配介词 to + 动词原形，即 propensity to consume / save"
+        },
+        {
+          "word": "overall",
+          "pos": "adv.",
+          "zh": "总共；总体上",
+          "note": "放句末作状语，收束前面无穷多轮加总后的最终结果"
+        }
+      ],
+      "phrases": [
+        {
+          "en": "marginal propensity to consume",
+          "zh": "边际消费倾向（MPC）",
+          "note": "宏观核心定义：每多赚 1 元钱中，会被拿去花掉而不是存起来的比例"
+        },
+        {
+          "en": "initial spending",
+          "zh": "初始支出",
+          "note": "指第一轮政府直接投入市场的原始资金"
+        }
+      ],
+      "grammar": [
+        {
+          "label": "双破折号插入语定义 + 并列宾语省略",
+          "tag": "省略陷阱",
+          "focus": "generates $75 in the second round, $56.25 in the third, and $400 overall",
+          "body": "双破折号之间的名词短语对“花掉 75 美分”给出专业术语同位语命名；主句谓语 generates 同时支配三个并列数字宾语，其中 in the third 后省去了重复名词 round。"
+        }
+      ]
+    },
+    "p2s5": {
+      "translation": "在教科书的代数推导里，这条链条加总为 1 / (1 - MPC) 的财政乘数，让公共支出看起来就像一台毫不费力的需求放大器。",
+      "plainExplain": "说白了：1 除以 (1 - 0.75) 刚好等于 4，光看公式好像政府花 1 块就能凭空变出 4 块需求，美得像印钞魔术。注意作者特意用了 look like（看起来像），暗示下一段马上要泼冷水了。",
+      "readingSteps": [
+        {
+          "role": "范围状语",
+          "en": "In textbook algebra,",
+          "zh": "在教科书的代数里，"
+        },
+        {
+          "role": "主句主干",
+          "en": "this chain sums to a fiscal multiplier of 1 / (1 - MPC),",
+          "zh": "这条链条加总为一个 1 / (1 - MPC) 的财政乘数，"
+        },
+        {
+          "role": "现在分词结果状语",
+          "en": "making public spending look like an effortless demand amplifier.",
+          "zh": "让公共支出看起来像一台毫不费力的需求放大器。"
+        }
+      ],
+      "vocab": [
+        {
+          "word": "amplifier",
+          "pos": "n.",
+          "zh": "放大器；扩音器",
+          "note": "动词 amplify（放大）的名词形式，这里用来形象比喻乘数效应"
+        },
+        {
+          "word": "effortless",
+          "pos": "adj.",
+          "zh": "毫不费力的；轻而易举的",
+          "note": "带轻微反讽色彩，暗示现实世界远没有公式里那么轻松"
+        }
+      ],
+      "phrases": [
+        {
+          "en": "sum to",
+          "zh": "总计达到；加总为",
+          "note": "数学与经济学高频动词短语，表达无穷级数收敛到的总和"
+        },
+        {
+          "en": "fiscal multiplier",
+          "zh": "财政乘数",
+          "note": "衡量政府每增支 1 元最终带来多少元 GDP 变动的比率"
+        }
+      ],
+      "grammar": [
+        {
+          "label": "making + 宾语 + 省略 to 的不定式宾补",
+          "tag": "非谓语动词",
+          "focus": "making public spending look like an effortless demand amplifier",
+          "body": "现在分词 making 引导结果状语，修饰整个前句事实；使役动词 make 后接不带 to 的动词原形 look 作宾补，且 look like 隐含“表面看似如此，实则另有隐情”的语气边界。"
+        }
+      ]
+    },
+    "p3s1": {
+      "translation": "然而，现实经济体在链条的每一个环节都会漏掉购买力。",
+      "plainExplain": "说白了：教科书公式假设水流在水管里一滴不漏，但现实里的水管到处是洞，每转一手就会漏掉一大截。这句用一个短促有力的转折句，引出第三段要拆解的三大“漏出项”。",
+      "readingSteps": [
+        {
+          "role": "主语与转折副词",
+          "en": "Real economies, however,",
+          "zh": "然而，现实经济体"
+        },
+        {
+          "role": "谓语与宾语",
+          "en": "leak purchasing power",
+          "zh": "会漏掉购买力"
+        },
+        {
+          "role": "地点/环节状语",
+          "en": "at every link in the chain.",
+          "zh": "在链条的每一个环节上。"
+        }
+      ],
+      "vocab": [
+        {
+          "word": "leak",
+          "pos": "v.",
+          "zh": "漏出；流失",
+          "note": "宏观经济学把储蓄、税收、进口统称为 leakages（漏出项），这里直接作及物动词用"
+        },
+        {
+          "word": "link",
+          "pos": "n.",
+          "zh": "环节；链节",
+          "note": "与前文 spending chain 形成精准隐喻呼应"
+        }
+      ],
+      "phrases": [
+        {
+          "en": "purchasing power",
+          "zh": "购买力",
+          "note": "指货币实际能买到的商品和服务能力"
+        },
+        {
+          "en": "at every link in the chain",
+          "zh": "在链条的每一个环节",
+          "note": "介词 at 定位具体节点，in the chain 作后置定语"
+        }
+      ],
+      "grammar": [
+        {
+          "label": "however 句中插入转折 + 隐喻性及物动词",
+          "tag": "篇章衔接",
+          "focus": "Real economies, however, leak purchasing power at every link in the chain",
+          "body": "副词 however 用双逗号插在主语和谓语之间，构成紧凑的段落语义急转；动词 leak 通常是不及物动词（water leaks），这里作及物动词直接带宾语 purchasing power，表达极其简练有力。"
+        }
+      ]
+    },
+    "p3s2": {
+      "translation": "第一，心怀焦虑的家庭往往会把每一块新增收入中的一大截存进储蓄账户，或者拿去偿还信用卡欠款。",
+      "plainExplain": "说白了：第一道漏水口是“存钱和还债”——经济不好时大家心里慌，拿到补贴先存银行保命或还卡债，这笔钱就原地退出消费循环了。这是三大漏出项里的第一个。",
+      "readingSteps": [
+        {
+          "role": "顺序副词与主语",
+          "en": "First, anxious households",
+          "zh": "第一，心怀焦虑的家庭"
+        },
+        {
+          "role": "谓语并列一",
+          "en": "often park a large share of each extra dollar in savings accounts",
+          "zh": "往往把每多得 1 美元中的很大一部分存进储蓄账户"
+        },
+        {
+          "role": "谓语并列二",
+          "en": "or use it to pay down credit-card balances.",
+          "zh": "或用它去偿还信用卡余额欠款。"
+        }
+      ],
+      "vocab": [
+        {
+          "word": "park",
+          "pos": "v.",
+          "zh": "暂存；停放（资金）",
+          "note": "熟词僻义！金融英语里 park money in... 指把钱暂时放进存款、国债或货基里不动"
+        },
+        {
+          "word": "balance",
+          "pos": "n.",
+          "zh": "余额；未还清的欠款额",
+          "note": "credit-card balance 不是“卡里剩下的钱”，而是“账单上还没还的欠款”"
+        }
+      ],
+      "phrases": [
+        {
+          "en": "pay down",
+          "zh": "逐步还清；压低（债务）",
+          "note": "金融高频短语，强调减少本金欠款规模"
+        },
+        {
+          "en": "a large share of",
+          "zh": "……中的很大一部分",
+          "note": "比 a lot of 更正式精准，常用于资金或份额分配"
+        }
+      ],
+      "grammar": [
+        {
+          "label": "并列谓语与单数代词回指",
+          "tag": "指代",
+          "focus": "park a large share of each extra dollar in savings accounts or use it to pay down credit-card balances",
+          "body": "主语 anxious households 通过连词 or 连接两个并列谓语动词 park 和 use；注意后半句的 it 回指前半句的单数名词短语 a large share of each extra dollar，结构紧密不拖沓。"
+        }
+      ]
+    },
+    "p3s3": {
+      "translation": "第二，所得税和销售税会在资金流向下一位卖家之前，先从每一笔交易里抽走一块。",
+      "plainExplain": "说白了：第二道漏水口是“税收”——钱每转一次手，个人所得税和消费税就要雁过拔毛抽走一笔回流国库，流到下一轮手里的活钱自然变少。这句紧接上一句列出第二条漏出途径。",
+      "readingSteps": [
+        {
+          "role": "顺序副词与主语",
+          "en": "Second, income and sales taxes",
+          "zh": "第二，所得税和销售税"
+        },
+        {
+          "role": "谓语与宾语",
+          "en": "claw back a slice of every transaction",
+          "zh": "会从每笔交易中收回一块"
+        },
+        {
+          "role": "时间状语从句",
+          "en": "before the money can circulate to the next seller.",
+          "zh": "在资金能够流转到下一位卖家之前。"
+        }
+      ],
+      "vocab": [
+        {
+          "word": "circulate",
+          "pos": "v.",
+          "zh": "流通；循环流转",
+          "note": "经济学术语，指货币在居民与企业之间持续易手"
+        },
+        {
+          "word": "slice",
+          "pos": "n.",
+          "zh": "一份；一块份额",
+          "note": "比喻说法，a slice of every transaction 即每笔交易被切走的一小块"
+        }
+      ],
+      "phrases": [
+        {
+          "en": "claw back",
+          "zh": "抽回；追回；扣回",
+          "note": "极富画面感的财经动词短语，常形容税收或合同条款把发出去的钱收回来一部分"
+        },
+        {
+          "en": "income and sales taxes",
+          "zh": "所得税与销售税",
+          "note": "共用复数名词 taxes，分别代表赚钱环节和花钱环节的扣税"
+        }
+      ],
+      "grammar": [
+        {
+          "label": "共享中心名词的并列主语 + before 时间从句",
+          "tag": "结构拆解",
+          "focus": "income and sales taxes claw back a slice of every transaction before the money can circulate to the next seller",
+          "body": "主语 income and sales taxes 省略了前一个 taxes（完整为 income taxes and sales taxes），谓语用复数 claw back；before 引导的时间从句说明扣税发生在“进入下一轮循环之前”，直接截流乘数。"
+        }
+      ]
+    },
+    "p3s4": {
+      "translation": "第三，当消费者把刺激资金花在进口智能手机或出境旅游上时，需求便漏到了海外工厂，而没有拉动本国产出。",
+      "plainExplain": "说白了：第三道漏水口是“买进口货”——美国政府给你发了钱，你要是直接买了外国组装的手机或跑去国外度假，这笔订单就帮别国稳了就业，没算进本国 GDP。这句补全了宏观开放经济的第三大漏出。",
+      "readingSteps": [
+        {
+          "role": "时间条件状语从句",
+          "en": "Third, when consumers spend stimulus money on imported smartphones or foreign trips,",
+          "zh": "第三，当消费者把刺激款花在进口手机或出国旅游上时，"
+        },
+        {
+          "role": "主句主干",
+          "en": "the demand leaks abroad to overseas factories",
+          "zh": "这股需求就外漏到了海外工厂"
+        },
+        {
+          "role": "对比介词短语",
+          "en": "instead of lifting domestic output.",
+          "zh": "而不是拉升本国产出。"
+        }
+      ],
+      "vocab": [
+        {
+          "word": "stimulus",
+          "pos": "n.",
+          "zh": "刺激（政策/资金）",
+          "note": "复数形式为 stimuli，stimulus money/package 指政府出台的经济刺激款项"
+        },
+        {
+          "word": "lift",
+          "pos": "v.",
+          "zh": "拉升；提振",
+          "note": "财经报道里高频替代 increase，如 lift output / lift employment"
+        }
+      ],
+      "phrases": [
+        {
+          "en": "instead of",
+          "zh": "而不是；代替",
+          "note": "介词短语，后接动词时必须用动名词形式（lifting）"
+        },
+        {
+          "en": "domestic output",
+          "zh": "本国产出（国内生产总值）",
+          "note": "与前文 overseas factories 构成清晰的内外对照"
+        }
+      ],
+      "grammar": [
+        {
+          "label": "when 从句 + instead of 动名词对照结构",
+          "tag": "搭配边界",
+          "focus": "the demand leaks abroad to overseas factories instead of lifting domestic output",
+          "body": "主句主语 the demand 的谓语 leaks 是不及物动词，搭配方向副词 abroad 和介词短语 to overseas factories；句末 instead of 后接动名词短语 lifting domestic output，与前半句形成“肥水外流而非留在本国”的鲜明对比。"
+        }
+      ]
+    },
+    "p4s1": {
+      "translation": "除了这些漏出项之外，经济周期的冷暖状态甚至能把财政刺激从救命稻草翻转成绊脚石。",
+      "plainExplain": "说白了：上面说的漏水只是让效果打折，下面要说的事更致命——挑错时机发力，财政刺激不仅帮不上忙，还可能帮倒忙！这句从第三段“漏出”自然过渡到第四段“挤出效应”。",
+      "readingSteps": [
+        {
+          "role": "递进介词短语",
+          "en": "Beyond those leakages,",
+          "zh": "除了那些漏出项之外，"
+        },
+        {
+          "role": "主语",
+          "en": "the state of the business cycle",
+          "zh": "经济周期所处的状态"
+        },
+        {
+          "role": "谓语与转变结构",
+          "en": "can flip fiscal stimulus from a lifeline into a roadblock.",
+          "zh": "能把财政刺激从救命索翻转成路障。"
+        }
+      ],
+      "vocab": [
+        {
+          "word": "lifeline",
+          "pos": "n.",
+          "zh": "生命线；救命稻草",
+          "note": "形象比喻经济衰退时挽救企业和家庭的财政救助"
+        },
+        {
+          "word": "roadblock",
+          "pos": "n.",
+          "zh": "路障；障碍",
+          "note": "与 lifeline 形成强烈正反隐喻对比"
+        }
+      ],
+      "phrases": [
+        {
+          "en": "business cycle",
+          "zh": "经济周期（商业周期）",
+          "note": "指经济在繁荣扩张与衰退收缩之间的反复波动"
+        },
+        {
+          "en": "flip A from B into C",
+          "zh": "把 A 从 B 彻底翻转成 C",
+          "note": "动词 flip 强调方向上的 180 度反转，极具张力"
+        }
+      ],
+      "grammar": [
+        {
+          "label": "Beyond 承上启下状语 + 情态动词表可能性",
+          "tag": "限定词避坑",
+          "focus": "Beyond those leakages, the state of the business cycle can flip fiscal stimulus from a lifeline into a roadblock",
+          "body": "Beyond those leakages 用指示代词 those 打包总结第三段的储蓄、税收与进口漏出；主句用情态动词 can 而非 always，准确表达“视周期而定可能发生反转”，避免把条件结论说死。"
+        }
+      ]
+    },
+    "p4s2": {
+      "translation": "当经济已经接近满负荷运转时，工厂机器轰鸣，熟练工人也难觅踪影。",
+      "plainExplain": "说白了：如果经济本来就热火朝天，工厂订单排满、到处都在高薪抢人，市场上根本没有闲着的机器和工人等你去激活。这句先画好“经济满负荷”的前提场景。",
+      "readingSteps": [
+        {
+          "role": "时间条件状语从句",
+          "en": "When an economy is already running near full capacity,",
+          "zh": "当一个经济体已经接近满负荷运转时，"
+        },
+        {
+          "role": "主句分句一",
+          "en": "factories are humming",
+          "zh": "工厂正满负荷轰鸣运转"
+        },
+        {
+          "role": "主句分句二",
+          "en": "and skilled workers are hard to find.",
+          "zh": "而且熟练工人很难找到。"
+        }
+      ],
+      "vocab": [
+        {
+          "word": "hum",
+          "pos": "v.",
+          "zh": "嗡嗡运转；一片繁忙",
+          "note": "生动动词，factories are humming 形容生产线开足马力、忙个不停"
+        },
+        {
+          "word": "capacity",
+          "pos": "n.",
+          "zh": "产能；生产负荷上限",
+          "note": "full capacity 是宏观高频术语，指劳动力和厂房已几乎全部投入使用"
+        }
+      ],
+      "phrases": [
+        {
+          "en": "run near full capacity",
+          "zh": "接近满负荷运转",
+          "note": "注意用 near（接近）而非绝对的 at，符合宏观现实"
+        },
+        {
+          "en": "hard to find",
+          "zh": "难以找到",
+          "note": "“形容词 + 主动不定式表被动”结构，不可写成 hard to be found"
+        }
+      ],
+      "grammar": [
+        {
+          "label": "“形容词 + 不定式主动表被动”结构",
+          "tag": "易错结构",
+          "focus": "skilled workers are hard to find",
+          "body": "在 easy / hard / difficult + to do 结构中，主语 skilled workers 逻辑上是动词 find 的宾语，因此不定式必须用主动形式 to find 表示被动含义，切勿多加 be found。"
+        }
+      ]
+    },
+    "p4s3": {
+      "translation": "为了给额外的公共开支筹钱，政府在债券市场大举借债，与企业争夺有限的储蓄资金，并把利率一路推高。",
+      "plainExplain": "说白了：社会上愿意借出去的钱就那么多，政府要是此时大发国债疯狂借钱，就等于跟私企在资金池里抢钱，借钱的利息自然水涨船高。这句讲清“利率为什么会被政府借债顶上去”。",
+      "readingSteps": [
+        {
+          "role": "目的状语",
+          "en": "To finance extra public outlays,",
+          "zh": "为了给额外的公共开支融资，"
+        },
+        {
+          "role": "主句主干",
+          "en": "the government borrows heavily in bond markets,",
+          "zh": "政府在债券市场上大举借债，"
+        },
+        {
+          "role": "并列现在分词结果状语",
+          "en": "competing with companies for scarce savings and pushing interest rates higher.",
+          "zh": "与企业争夺稀缺储蓄，并推高利率。"
+        }
+      ],
+      "vocab": [
+        {
+          "word": "finance",
+          "pos": "v.",
+          "zh": "为……筹措资金；给……融资",
+          "note": "不仅是名词“金融”，作动词在政策文本里极常见"
+        },
+        {
+          "word": "outlay",
+          "pos": "n.",
+          "zh": "开支；经费支出",
+          "note": "public outlays 是 fiscal spending 的地道正式同义表达"
+        }
+      ],
+      "phrases": [
+        {
+          "en": "compete with ... for ...",
+          "zh": "与……争夺……",
+          "note": "注意两个介词分工：with 后接竞争对手，for 后接争夺目标"
+        },
+        {
+          "en": "push interest rates higher",
+          "zh": "推高利率",
+          "note": "动词 push + 宾语 + 形容词比较级宾补，表达因果驱动"
+        }
+      ],
+      "grammar": [
+        {
+          "label": "句首不定式目的状语 + 双现在分词伴随结果",
+          "tag": "非谓语动词",
+          "focus": "To finance extra public outlays, the government borrows heavily in bond markets, competing with companies for scarce savings and pushing interest rates higher",
+          "body": "句首 To finance... 明确交代借债目的；主句后的 competing... 和 pushing... 两个现在分词短语由 and 连接，逻辑主语均是 the government，层层递进描绘“发债 → 抢钱 → 推高利率”的传导链。"
+        }
+      ]
+    },
+    "p4s4": {
+      "translation": "更昂贵的信贷随后把私人投资挤出局——经济学家将这种拖累称为“挤出效应”——于是新的公共项目在很大程度上只是顶替了私人支出，而不是做大总产出。",
+      "plainExplain": "说白了：利率一涨，本来打算贷款扩建厂房、研发新产品的私企一看利息太贵就放弃了。政府多花了 100 块，私企少花了 80 块，合起来蛋糕根本没大多少，这就是著名的“挤出效应”。",
+      "readingSteps": [
+        {
+          "role": "主句主干",
+          "en": "Costlier credit then squeezes out private investment—",
+          "zh": "更昂贵的信贷随即挤出私人投资——"
+        },
+        {
+          "role": "双破折号术语插入语",
+          "en": "a drag economists call crowding out—",
+          "zh": "一种经济学家称之为“挤出效应”的拖累——"
+        },
+        {
+          "role": "so 结果分句",
+          "en": "so new public projects largely displace private spending rather than enlarging total output.",
+          "zh": "因此新的公共项目在很大程度上只是替代了私人支出，而非扩大总产出。"
+        }
+      ],
+      "vocab": [
+        {
+          "word": "drag",
+          "pos": "n.",
+          "zh": "拖累；阻力",
+          "note": "经济学高频词，a drag on growth 指对经济增长的拖后腿因素"
+        },
+        {
+          "word": "displace",
+          "pos": "v.",
+          "zh": "替代；挤占；排挤掉",
+          "note": "比 replace 更强调“把原本在那里的东西硬挤走”"
+        }
+      ],
+      "phrases": [
+        {
+          "en": "squeeze out",
+          "zh": "挤出；排挤出局",
+          "note": "生动对应经济学术语 crowding out 的字面动作"
+        },
+        {
+          "en": "crowding out",
+          "zh": "挤出效应",
+          "note": "宏观核心概念：政府举债推高利率或争夺资源，导致私人投资或消费缩减"
+        },
+        {
+          "en": "rather than",
+          "zh": "而不是",
+          "note": "连接对比动作，明确界定“替代”与“做大增量”的本质区别"
+        }
+      ],
+      "grammar": [
+        {
+          "label": "插入语中省关系代词的定语从句 + so 结果分句",
+          "tag": "省略陷阱",
+          "focus": "a drag economists call crowding out",
+          "body": "双破折号内的插入语作整句事实的同位语，其中 economists call crowding out 是修饰 a drag 的定语从句，省略了作 call 宾语的关系代词 that/which（完整为 a drag that economists call crowding out），初学者极易把 economists call 看成独立主谓。"
+        }
+      ]
+    },
+    "p5s1": {
+      "translation": "这些彼此拉扯的力量，正好解释了为什么严肃的经济学家至今仍在检验——并激烈争论——财政乘数的真实大小。",
+      "plainExplain": "说白了：一边是缺钱家庭拿到钱就花的“雪球效应”，另一边是漏水和挤出的“刹车效应”，两股力量谁占上风没法拍脑袋猜，所以顶尖学者至今还在拿数据死磕。这句顺滑过渡到第五段的两大实证研究交锋。",
+      "readingSteps": [
+        {
+          "role": "主语与谓语",
+          "en": "These competing forces explain",
+          "zh": "这些相互竞争的力量解释了"
+        },
+        {
+          "role": "why 引导宾语从句",
+          "en": "why serious economists still test—and sharply debate—the actual size of fiscal multipliers.",
+          "zh": "为什么严肃的经济学家至今仍在检验并激烈争论财政乘数的实际大小。"
+        }
+      ],
+      "vocab": [
+        {
+          "word": "competing",
+          "pos": "adj.",
+          "zh": "相互竞争的；彼此拉扯的",
+          "note": "这里指前文拉大乘数的力量与拉小乘数的力量互相对冲"
+        },
+        {
+          "word": "sharply",
+          "pos": "adv.",
+          "zh": "激烈地；尖锐地",
+          "note": "修饰 debate，突出学术分歧并非小打小闹，而是核心政策分水岭"
+        }
+      ],
+      "phrases": [
+        {
+          "en": "competing forces",
+          "zh": "相互抗衡的力量",
+          "note": "精准回指上文的乘数放大机制 vs 漏出与挤出机制"
+        },
+        {
+          "en": "the actual size of",
+          "zh": "……的实际大小/规模",
+          "note": "强调实证测算值与理论公式值的区别"
+        }
+      ],
+      "grammar": [
+        {
+          "label": "why 宾语从句 + 双破折号插叙并列谓语",
+          "tag": "从句拆解",
+          "focus": "why serious economists still test—and sharply debate—the actual size of fiscal multipliers",
+          "body": "why 引导宾语从句作 explain 的宾语；从句内用双破折号把第二个动词短语 and sharply debate 突出强调，它与前面的 test 共享同一个宾语 the actual size of fiscal multipliers。"
+        }
+      ]
+    },
+    "p5s2": {
+      "translation": "在分析战后美国数据时，艾伦·奥尔巴赫和尤里·戈罗德尼琴科（2012）发现，财政乘数高度依赖经济状态：在深度衰退期往往高于 1.5，但在扩张期却跌至接近零或低于 1。",
+      "plainExplain": "说白了：2012 年这篇很有影响力的论文得出一个很直觉的结论——大萧条、大家都在失业时，政府花 1 块真能撬动 1.5 块以上；但经济火热时再花钱，效果几乎归零。这句亮出学界交锋的正方重磅证据。",
+      "readingSteps": [
+        {
+          "role": "现在分词时间/方式状语",
+          "en": "Analyzing postwar U.S. data,",
+          "zh": "通过分析战后美国数据，"
+        },
+        {
+          "role": "主句主干",
+          "en": "Alan Auerbach and Yuriy Gorodnichenko (2012) found that multipliers are strongly state-dependent,",
+          "zh": "奥尔巴赫与戈罗德尼琴科（2012）发现乘数高度依赖经济状态，"
+        },
+        {
+          "role": "并列现在分词补充说明",
+          "en": "often exceeding 1.5 during deep recessions yet falling near zero or below 1 during expansions.",
+          "zh": "在深度衰退中往往超过 1.5，却在扩张期跌至近零或低于 1。"
+        }
+      ],
+      "vocab": [
+        {
+          "word": "state-dependent",
+          "pos": "adj.",
+          "zh": "依赖经济状态的；随形势而变的",
+          "note": "宏观核心词，这里的 state 不是“国家/州”，而是“经济处于衰退还是繁荣的状态”"
+        },
+        {
+          "word": "exceed",
+          "pos": "v.",
+          "zh": "超过；高于",
+          "note": "直接接数字宾语 exceeding 1.5，不加 than 或 over"
+        }
+      ],
+      "phrases": [
+        {
+          "en": "deep recessions",
+          "zh": "深度衰退",
+          "note": "与句末 expansions（经济扩张期）形成鲜明对比"
+        },
+        {
+          "en": "fall near zero or below 1",
+          "zh": "跌至接近零或低于 1",
+          "note": "意指政府花 1 美元，总产出增量不到 1 美元甚至毫无净增"
+        }
+      ],
+      "grammar": [
+        {
+          "label": "句首分词状语 + 句末 yet 连接对比分词结构",
+          "tag": "非谓语动词",
+          "focus": "often exceeding 1.5 during deep recessions yet falling near zero or below 1 during expansions",
+          "body": "句末由转折词 yet 连接 exceeding... 和 falling... 两个现在分词短语，逻辑主语均是 that 从句主语 multipliers，用来具体量化 state-dependent 的含义，层次清楚且对比凌厉。"
+        }
+      ]
+    },
+    "p5s3": {
+      "translation": "然而，瓦莱丽·拉米和莎拉·祖拜里（2018）对这一乐观结论发起了挑战：她们考察了 120 多年来的美国军费开支冲击，因为这类冲击有助于将外生政策变动与常规经济周期波动分离开来。",
+      "plainExplain": "说白了：另一派顶级学者不服气——平时衰退时政府正好也在花钱，你很难分清到底是花钱拉动了经济，还是经济自己反弹了。于是她们拉出 120 多年的战争军费数据（打仗不是为了救经济，属于外部突发冲击）来重新严查！",
+      "readingSteps": [
+        {
+          "role": "主句主干",
+          "en": "Yet Valerie Ramey and Sarah Zubairy (2018) challenged that optimistic view",
+          "zh": "然而拉米与祖拜里（2018）挑战了那种乐观观点"
+        },
+        {
+          "role": "方式介词短语",
+          "en": "by examining more than 120 years of U.S. military-spending shocks,",
+          "zh": "方法是通过检验 120 多年来的美国军费支出冲击，"
+        },
+        {
+          "role": "非限制性定语从句",
+          "en": "which help separate exogenous policy shifts from routine business-cycle swings.",
+          "zh": "这些冲击有助于把外生政策变动与常规经济周期波动区分开来。"
+        }
+      ],
+      "vocab": [
+        {
+          "word": "exogenous",
+          "pos": "adj.",
+          "zh": "外生的；由系统外部触发的",
+          "note": "计量经济学灵魂词！指不是由经济好坏本身反过来引起的独立变动，避免因果倒置"
+        },
+        {
+          "word": "routine",
+          "pos": "adj.",
+          "zh": "常规的；例行的",
+          "note": "这里修饰 business-cycle swings，与突发的战争军费冲击相对"
+        }
+      ],
+      "phrases": [
+        {
+          "en": "separate A from B",
+          "zh": "把 A 与 B 分离开来",
+          "note": "因果识别的核心动作：把政策效应从日常经济起伏的噪音里剥离出来"
+        },
+        {
+          "en": "military-spending shocks",
+          "zh": "军费支出冲击",
+          "note": "宏观计量史上的经典工具变量，用来识别政府支出的真实乘数"
+        }
+      ],
+      "grammar": [
+        {
+          "label": "by + 动名词方式状语 + which 非限制性定语从句",
+          "tag": "指代",
+          "focus": "by examining more than 120 years of U.S. military-spending shocks, which help separate exogenous policy shifts from routine business-cycle swings",
+          "body": "注意 which 后面谓语用复数 help，由此可精准锁定先行词是复数名词 military-spending shocks（而非整句或单数 view）；by examining 阐明挑战所凭的实证方法，证据意识极强。"
+        }
+      ]
+    },
+    "p5s4": {
+      "translation": "在寻常经济时期，她们测得的乘数大多低于 1——大约在 0.6 到 0.8 之间——只有在央行利率已经被钉在接近零的水平时，乘数才会显著升高。",
+      "plainExplain": "说白了：拉米和祖拜里一算，泼了一盆大冷水——平时哪怕在衰退里，政府多花 1 块，GDP 往往也只涨 6 毛到 8 毛！真正能让乘数明显窜高的关键条件，其实是央行利率已经降到几乎为零、没法再降息了。",
+      "readingSteps": [
+        {
+          "role": "范围状语",
+          "en": "Across ordinary economic times,",
+          "zh": "在寻常经济时期，"
+        },
+        {
+          "role": "主句主干",
+          "en": "they found multipliers mostly below 1—roughly 0.6 to 0.8—",
+          "zh": "她们发现乘数大多低于 1——大约在 0.6 到 0.8——"
+        },
+        {
+          "role": "现在分词补充 + when 条件时间从句",
+          "en": "rising substantially mainly when central-bank interest rates were already pinned near zero.",
+          "zh": "主要在央行利率已被钉在接近零位时才大幅上升。"
+        }
+      ],
+      "vocab": [
+        {
+          "word": "substantially",
+          "pos": "adv.",
+          "zh": "大幅地；显著地",
+          "note": "与限定副词 mainly（主要在……时候）联用，精准刻画学术结论边界"
+        },
+        {
+          "word": "pin",
+          "pos": "v.",
+          "zh": "钉住；死死压在（某水平）",
+          "note": "be pinned near zero 形象指利率被压在零附近动弹不得"
+        }
+      ],
+      "phrases": [
+        {
+          "en": "mostly below 1",
+          "zh": "大多数低于 1",
+          "note": "限定词 mostly 避免绝对化，真实反映实证区间特征"
+        },
+        {
+          "en": "pinned near zero",
+          "zh": "被钉在接近零的水平",
+          "note": "直接引出下一句的术语 zero lower bound（零利率下界）"
+        }
+      ],
+      "grammar": [
+        {
+          "label": "双破折号数值插叙 + 精准限定词链",
+          "tag": "限定词避坑",
+          "focus": "found multipliers mostly below 1—roughly 0.6 to 0.8—rising substantially mainly when central-bank interest rates were already pinned near zero",
+          "body": "句中连续使用 mostly、roughly、mainly 三个限定副词，严格守住学术实证的边界；现在分词 rising 修饰 multipliers，其后 mainly when... 限定了乘数跃升的核心触发条件。"
+        }
+      ]
+    },
+    "p5s5": {
+      "translation": "处于这一零利率下界时，货币政策制定者不太愿意靠加息来给财政刺激降温，从而给财政扩张留出了大得多的空间去拉动真实产出。",
+      "plainExplain": "说白了：平时政府猛花钱，央行怕通胀会马上加息“踩刹车”把效果抵消掉；但在利率卡在零的萧条期，央行正愁没招刺激呢，根本不会跟你对着干加息，所以政府花钱的威力才能完全放出来。",
+      "readingSteps": [
+        {
+          "role": "条件介词短语",
+          "en": "At that zero lower bound,",
+          "zh": "在那个零利率下界处，"
+        },
+        {
+          "role": "主句主干",
+          "en": "monetary policymakers are reluctant to hike rates to cool stimulus,",
+          "zh": "货币政策制定者不愿加息来给刺激降温，"
+        },
+        {
+          "role": "现在分词结果状语",
+          "en": "leaving fiscal expansion far more room to boost real output.",
+          "zh": "从而给财政扩张留出了大得多的空间去提振实际产出。"
+        }
+      ],
+      "vocab": [
+        {
+          "word": "reluctant",
+          "pos": "adj.",
+          "zh": "不情愿的；勉强的",
+          "note": "be reluctant to do 是表达“不到万不得已不想做”的精准财经词"
+        },
+        {
+          "word": "hike",
+          "pos": "v.",
+          "zh": "大幅上调（利率/价格）",
+          "note": "央行新闻标配词：hike rates（加息）vs cut rates（降息）"
+        }
+      ],
+      "phrases": [
+        {
+          "en": "zero lower bound",
+          "zh": "零利率下界（ZLB）",
+          "note": "宏观核心概念：名义利率很难大幅低于 0%（否则人们宁愿直接持有现金）"
+        },
+        {
+          "en": "leave ... room to",
+          "zh": "给……留出空间去……",
+          "note": "room 在此处为不可数名词“余地、空间”，前可用 far more 修饰"
+        }
+      ],
+      "grammar": [
+        {
+          "label": "leave + 间接宾语 + 直接宾语 + 不定式定语",
+          "tag": "非谓语动词",
+          "focus": "leaving fiscal expansion far more room to boost real output",
+          "body": "现在分词 leaving 引导结果状语，带双宾语结构 leave A (fiscal expansion) B (far more room)，后面的不定式 to boost real output 作后置定语修饰 room，讲透“央行不踩刹车”如何释放财政空间。"
+        }
+      ]
+    },
+    "p6s1": {
+      "translation": "即便经济闲置让财政刺激在纸面上颇具吸引力，政治现实依然会带来顽固的时滞问题。",
+      "plainExplain": "说白了：就算经济学家算出来“现在花钱乘数很高”，现实里也不是按下开关钱就立刻到账的——国会吵架、项目审批全都要耗时间。这句从纯经济模型切入最后一段的现实政治约束。",
+      "readingSteps": [
+        {
+          "role": "让步状语从句",
+          "en": "Even when economic slack makes stimulus attractive on paper,",
+          "zh": "即便经济闲置让刺激政策在纸面上看起来很诱人，"
+        },
+        {
+          "role": "主句主干",
+          "en": "political reality imposes stubborn timing lags.",
+          "zh": "政治现实仍会强加顽固的时滞。"
+        }
+      ],
+      "vocab": [
+        {
+          "word": "slack",
+          "pos": "n.",
+          "zh": "闲置产能；松弛余量",
+          "note": "宏观关键名词！economic slack 指闲置工人和未开工产能的多少"
+        },
+        {
+          "word": "impose",
+          "pos": "v.",
+          "zh": "施加；带来（限制/负担）",
+          "note": "常搭配成本、税负或延迟等偏约束性的宾语"
+        }
+      ],
+      "phrases": [
+        {
+          "en": "on paper",
+          "zh": "在纸面上；理论上",
+          "note": "常与现实情况形成反差，暗示“纸上算得美，落地很难办”"
+        },
+        {
+          "en": "timing lags",
+          "zh": "时滞；时间滞后",
+          "note": "宏观政策三大经典时滞：识别时滞、立法时滞与执行时滞"
+        }
+      ],
+      "grammar": [
+        {
+          "label": "Even when 让步从句 + make 复合宾语",
+          "tag": "从句拆解",
+          "focus": "Even when economic slack makes stimulus attractive on paper",
+          "body": "Even when 引导让步状语从句，从句内 makes 后接宾语 stimulus 与形容词宾补 attractive，on paper 修饰 attractive，先让一步承认理论成立，再用主句 political reality 狠狠拉回现实。"
+        }
+      ]
+    },
+    "p6s2": {
+      "translation": "议员们可能花上数月就法案讨价还价，而大型基建项目往往要等到衰退已经开始消退时才真正破土动工。",
+      "plainExplain": "说白了：修桥修电网听着很美，但扯皮半年、招标半年，等挖掘机终于开进工地时，经济可能早就自己走出低谷了，结果变成了“雨停了才送伞”。这句用具体场景坐实上句的“时滞”。",
+      "readingSteps": [
+        {
+          "role": "并列分句一",
+          "en": "Lawmakers can spend months negotiating bills,",
+          "zh": "立法者可能花数月时间磋商法案，"
+        },
+        {
+          "role": "并列分句二主干",
+          "en": "and major infrastructure projects often break ground",
+          "zh": "而大型基建项目往往才动工"
+        },
+        {
+          "role": "限定时间状语从句",
+          "en": "only after a downturn is already fading.",
+          "zh": "直到衰退已经开始消退之后。"
+        }
+      ],
+      "vocab": [
+        {
+          "word": "lawmaker",
+          "pos": "n.",
+          "zh": "立法者；国会议员",
+          "note": "英文政经新闻高频词，指有权审批财政预算的议员"
+        },
+        {
+          "word": "downturn",
+          "pos": "n.",
+          "zh": "经济下行；衰退期",
+          "note": "recession 的常用替换词，与 fade（消退）搭配表达衰退接近尾声"
+        }
+      ],
+      "phrases": [
+        {
+          "en": "spend months doing",
+          "zh": "花费数月做某事",
+          "note": "spend + 时间 + 动名词（negotiating），注意不接 to negotiate"
+        },
+        {
+          "en": "break ground",
+          "zh": "破土动工",
+          "note": "工程与基建固定习惯表达，字面即挖开第一铲土"
+        }
+      ],
+      "grammar": [
+        {
+          "label": "only after 强调时间错位 + 进行时表渐变",
+          "tag": "限定词避坑",
+          "focus": "only after a downturn is already fading",
+          "body": "only after 放在句尾强化“太晚了”的无奈感；从句用现在进行时 is already fading 精准刻画衰退正在逐步退去的动态过程，凸显基建刺激错过了最需要救急的窗口。"
+        }
+      ]
+    },
+    "p6s3": {
+      "translation": "在严重低迷期及时投向手头拮据家庭的现金转移支付能迅速稳住需求，而在资源吃紧的经济里搞漫灌式开支，大多只会推高通胀和公共债务。",
+      "plainExplain": "说白了：政策好不好不能一概而论——衰退最惨时精准给缺钱家庭发补助，见效快；经济本来就紧张还乱撒钱，只会把物价炒高、欠一屁股国债。这句把全文对比浓缩成两条清晰政策红线。",
+      "readingSteps": [
+        {
+          "role": "分句一主语（含后置修饰）",
+          "en": "Well-timed transfers aimed at cash-strapped households during a severe slump",
+          "zh": "在严重低迷期及时投向手头拮据家庭的转移支付"
+        },
+        {
+          "role": "分句一谓语",
+          "en": "can stabilize demand fast,",
+          "zh": "能够迅速稳住需求，"
+        },
+        {
+          "role": "whereas 对比分句",
+          "en": "whereas untargeted spending in a tight economy mostly fuels inflation and public debt.",
+          "zh": "而在资源吃紧的经济中无针对性的开支大多只会助推通胀和公共债务。"
+        }
+      ],
+      "vocab": [
+        {
+          "word": "cash-strapped",
+          "pos": "adj.",
+          "zh": "资金拮据的；手头极紧的",
+          "note": "strapped 原指被捆住，cash-strapped 与前文 cash-constrained 互为地道同义替换"
+        },
+        {
+          "word": "slump",
+          "pos": "n.",
+          "zh": "暴跌；严重衰退",
+          "note": "语气比 downturn 更重，强调深度低迷"
+        }
+      ],
+      "phrases": [
+        {
+          "en": "aimed at",
+          "zh": "瞄准……；针对……的",
+          "note": "过去分词短语作后置定语，修饰 transfers（财政转移支付）"
+        },
+        {
+          "en": "a tight economy",
+          "zh": "资源吃紧/近满负荷的经济",
+          "note": "tight 在宏观语境里指招工难、产能紧绷、通胀压力大的状态"
+        }
+      ],
+      "grammar": [
+        {
+          "label": "过去分词短语作后置定语 + whereas 强对比复合句",
+          "tag": "结构拆解",
+          "focus": "Well-timed transfers aimed at cash-strapped households during a severe slump can stabilize demand fast, whereas untargeted spending in a tight economy mostly fuels inflation and public debt",
+          "body": "主句核心主干极简（transfers can stabilize demand），中间 aimed at... slump 整块都是后置修饰语；连词 whereas 精确对齐正反两类政策场景（及时精准 vs 紧绷期乱撒钱），形成工整对仗。"
+        }
+      ]
+    },
+    "p6s4": {
+      "translation": "因此，财政乘数绝不是一个固定不变的神奇数字；它真正的爆发力，取决于谁拿到了钱、经济有多闲置，以及央行如何反应。",
+      "plainExplain": "说白了：以后再听人吹嘘“政府花 1 块稳赚 3 块”或者一棍子打死说“政府花钱全没用”，都别轻信——先查这三个条件：钱给了缺钱的人吗？经济闲着吗？央行会不会加息对冲？这句作为全篇总收束，给读者一把实用判断尺。",
+      "readingSteps": [
+        {
+          "role": "分号前核心断言",
+          "en": "The fiscal multiplier is therefore never a fixed magic number;",
+          "zh": "因此财政乘数绝不是一个固定的魔法数字；"
+        },
+        {
+          "role": "分号后主干",
+          "en": "its real punch depends on",
+          "zh": "它真正的威力取决于"
+        },
+        {
+          "role": "三项并列疑问词宾语从句",
+          "en": "who gets the cash, how idle the economy is, and how the central bank reacts.",
+          "zh": "谁拿到现金、经济有多闲置，以及央行如何反应。"
+        }
+      ],
+      "vocab": [
+        {
+          "word": "punch",
+          "pos": "n.",
+          "zh": "冲击力；实效威力",
+          "note": "熟词僻义！pack a punch / real punch 在英文评论里常指政策的真实力道"
+        },
+        {
+          "word": "idle",
+          "pos": "adj.",
+          "zh": "闲置的；未开工的",
+          "note": "与前文 slack 呼应，指闲置的工厂与失业劳动力"
+        }
+      ],
+      "phrases": [
+        {
+          "en": "depend on",
+          "zh": "取决于……",
+          "note": "此处一口气连接三个由疑问词引导的并列名词性从句作介词宾语"
+        },
+        {
+          "en": "a fixed magic number",
+          "zh": "固定不变的神奇数字",
+          "note": "概括破除“教科书乘数一成不变”的迷思"
+        }
+      ],
+      "grammar": [
+        {
+          "label": "分号因果收束 + 三个并列疑问词宾语从句",
+          "tag": "从句并列",
+          "focus": "who gets the cash, how idle the economy is, and how the central bank reacts",
+          "body": "介词 on 后并列三个陈述语序的名词性从句（who... / how idle... / how...），注意第二个从句中形容词 idle 紧跟 how 提前，但主谓 the economy is 仍保持陈述语序，不倒装成 is the economy。"
+        }
+      ]
+    }
+  },
+  "visuals": [
+    {
+      "id": "fiscal-multiplier-lab",
+      "title": "财政乘数动态沙盒：一美元政府支出如何滚雪球，又在哪儿漏水？",
+      "kind": "interactive",
+      "badge": "乘数模拟",
+      "anchorPara": "P3",
+      "summary": "切换「深度衰退+零利率 / 常态 / 满负荷繁荣」三种经济状态，并拖动边际消费倾向（MPC）与漏出率滑块，直观对比教科书理论乘数与扣除漏出、挤出后的现实净乘数。",
+      "height": 430,
+      "css": ".fm-app{display:flex;flex-direction:column;gap:10px;padding:10px;color:var(--foreground);font-family:-apple-system,BlinkMacSystemFont,'PingFang SC',sans-serif;}\n.fm-presets{display:flex;flex-wrap:wrap;gap:6px;}\n.fm-presets button{flex:1;min-width:110px;min-height:34px;padding:6px 8px;border-radius:8px;border:1px solid var(--border);background:var(--card);color:var(--muted-foreground);font-size:11.5px;font-weight:650;cursor:pointer;transition:all .15s;}\n.fm-presets button.on{background:var(--primary);border-color:var(--primary);color:var(--primary-foreground);}\n.fm-controls{display:grid;grid-template-columns:1fr 1fr;gap:8px;padding:10px;border-radius:10px;border:1px solid var(--border);background:var(--card);}\n.fm-ctrl label{display:flex;justify-content:space-between;font-size:11.5px;color:var(--muted-foreground);margin-bottom:5px;}\n.fm-ctrl strong{color:var(--foreground);font-variant-numeric:tabular-nums;}\n.fm-ctrl input[type=range]{width:100%;accent-color:var(--primary);cursor:pointer;height:24px;}\n.fm-kpis{display:grid;grid-template-columns:repeat(3,1fr);gap:6px;}\n.fm-kpi{padding:8px 6px;border-radius:9px;border:1px solid var(--border);background:color-mix(in srgb,var(--secondary) 60%,var(--card));text-align:center;}\n.fm-kpi small{display:block;font-size:10.5px;color:var(--muted-foreground);margin-bottom:2px;}\n.fm-kpi strong{font-size:15px;font-variant-numeric:tabular-nums;}\n.fm-chart{padding:10px;border-radius:10px;border:1px solid var(--border);background:var(--card);display:flex;flex-direction:column;gap:7px;}\n.fm-chart-head{display:flex;justify-content:space-between;font-size:11px;color:var(--muted-foreground);}\n.fm-row{display:grid;grid-template-columns:62px 1fr 56px;align-items:center;gap:8px;font-size:11px;}\n.fm-track{height:14px;border-radius:999px;background:var(--secondary);overflow:hidden;position:relative;}\n.fm-bar{height:100%;border-radius:999px;transition:width .25s ease;}\n.fm-bar.init{background:var(--primary);}\n.fm-bar.chain{background:var(--success);}\n.fm-bar.crowd{background:var(--error);}\n.fm-val{text-align:right;font-variant-numeric:tabular-nums;font-weight:650;}\n.fm-verdict{padding:9px 11px;border-radius:9px;border-left:3px solid var(--primary);background:color-mix(in srgb,var(--primary) 9%,transparent);font-size:11.5px;line-height:1.58;}\n.fm-verdict.high{border-left-color:var(--success);background:color-mix(in srgb,var(--success) 10%,transparent);}\n.fm-verdict.low{border-left-color:var(--warning);background:color-mix(in srgb,var(--warning) 11%,transparent);}\n.fm-verdict.crowd{border-left-color:var(--error);background:color-mix(in srgb,var(--error) 10%,transparent);}\n.fm-note{margin:0;font-size:10.5px;color:var(--muted-foreground);line-height:1.45;}",
+      "html": "<div class=\"fm-app\">\n  <div class=\"fm-presets\" id=\"regimeBtns\" role=\"group\" aria-label=\"选择经济周期状态\">\n    <button type=\"button\" data-mode=\"slump\" class=\"on\">深度衰退 + 零利率</button>\n    <button type=\"button\" data-mode=\"normal\">常态经济（温和加息）</button>\n    <button type=\"button\" data-mode=\"boom\">满负荷繁荣（强挤出）</button>\n  </div>\n  <div class=\"fm-controls\">\n    <div class=\"fm-ctrl\">\n      <label><span>边际消费倾向 MPC</span><strong id=\"mpcOut\">0.75</strong></label>\n      <input type=\"range\" id=\"mpcSlider\" min=\"0.25\" max=\"0.85\" step=\"0.05\" value=\"0.75\" />\n    </div>\n    <div class=\"fm-ctrl\">\n      <label><span>税收 + 进口漏出率</span><strong id=\"leakOut\">25%</strong></label>\n      <input type=\"range\" id=\"leakSlider\" min=\"0\" max=\"55\" step=\"5\" value=\"25\" />\n    </div>\n  </div>\n  <div class=\"fm-kpis\">\n    <div class=\"fm-kpi\"><small>教科书理论乘数</small><strong id=\"theoMult\">4.00×</strong></div>\n    <div class=\"fm-kpi\"><small>现实模拟净乘数</small><strong id=\"realMult\">1.65×</strong></div>\n    <div class=\"fm-kpi\"><small>$100 最终净产出</small><strong id=\"netOut\">$165</strong></div>\n  </div>\n  <div class=\"fm-chart\">\n    <div class=\"fm-chart-head\">\n      <span>初始 $100 政府支出的逐轮传导（含漏出与挤出）</span>\n      <span id=\"crowdTag\">挤出抵消：-$18</span>\n    </div>\n    <div id=\"bars\"></div>\n  </div>\n  <div class=\"fm-verdict\" id=\"verdict\"></div>\n  <p class=\"fm-note\">说明：上方滑块为教学模拟参数（有效传递率 = MPC × (1 − 漏出率)，再扣除周期挤出项），用于直觉理解；真实实证范围见 Auerbach &amp; Gorodnichenko (2012)（衰退常 &gt;1.5）与 Ramey &amp; Zubairy (2018)（常态约 0.6–0.8，零利率下界升高）。</p>\n</div>",
+      "js": "let mode = 'slump';\nconst crowdMap = { slump: 0.10, normal: 0.45, boom: 0.85 };\nconst regimeBtns = document.querySelectorAll('#regimeBtns button');\nconst mpcSlider = document.getElementById('mpcSlider');\nconst leakSlider = document.getElementById('leakSlider');\nconst mpcOut = document.getElementById('mpcOut');\nconst leakOut = document.getElementById('leakOut');\nconst theoMult = document.getElementById('theoMult');\nconst realMult = document.getElementById('realMult');\nconst netOut = document.getElementById('netOut');\nconst crowdTag = document.getElementById('crowdTag');\nconst bars = document.getElementById('bars');\nconst verdict = document.getElementById('verdict');\n\nfunction render() {\n  const mpc = Number(mpcSlider.value);\n  const leak = Number(leakSlider.value) / 100;\n  mpcOut.textContent = mpc.toFixed(2);\n  leakOut.textContent = Math.round(leak * 100) + '%';\n\n  regimeBtns.forEach(b => b.classList.toggle('on', b.dataset.mode === mode));\n\n  const theo = 1 / (1 - mpc);\n  const effPass = mpc * (1 - leak);\n  const grossChain = 100 / (1 - effPass);\n  const crowdFrac = crowdMap[mode];\n  const crowdLoss = Math.min(grossChain - 30, 100 * crowdFrac);\n  const netTotal = Math.max(20, grossChain - crowdLoss);\n  const mult = netTotal / 100;\n\n  theoMult.textContent = theo.toFixed(2) + '×';\n  realMult.textContent = mult.toFixed(2) + '×';\n  netOut.textContent = '$' + Math.round(netTotal);\n  crowdTag.textContent = '私人挤出抵消：-$' + Math.round(crowdLoss);\n\n  realMult.style.color = mult >= 1.2 ? 'var(--success)' : mult >= 0.85 ? 'var(--warning)' : 'var(--error)';\n  netOut.style.color = realMult.style.color;\n\n  const r1 = 100;\n  const r2 = r1 * effPass;\n  const r3 = r2 * effPass;\n  const r4 = r3 * effPass;\n  const rest = Math.max(0, grossChain - (r1 + r2 + r3 + r4));\n\n  const rows = [\n    { label: '第 1 轮', val: r1, cls: 'init', sign: '+' },\n    { label: '第 2 轮', val: r2, cls: 'chain', sign: '+' },\n    { label: '第 3 轮', val: r3, cls: 'chain', sign: '+' },\n    { label: '第 4+ 轮', val: r4 + rest, cls: 'chain', sign: '+' },\n    { label: '挤出抵消', val: crowdLoss, cls: 'crowd', sign: '-' },\n  ];\n\n  bars.innerHTML = rows.map(r => {\n    const pct = Math.min(100, Math.max(2, (r.val / 120) * 100));\n    return `<div class=\"fm-row\"><span>${r.label}</span><div class=\"fm-track\"><div class=\"fm-bar ${r.cls}\" style=\"width:${pct.toFixed(1)}%\"></div></div><span class=\"fm-val\">${r.sign}$${r.val.toFixed(1)}</span></div>`;\n  }).join('');\n\n  if (mode === 'slump' && mult >= 1.2) {\n    verdict.className = 'fm-verdict high';\n    verdict.innerHTML = '<strong>衰退 + 零利率窗口：</strong>经济闲置高、央行不急着加息对冲，叠加较高 MPC 时，每 1 美元公共支出可以撬动超过 1 美元的净需求（对应 Auerbach &amp; Gorodnichenko 2012 与零利率下界机制）。';\n  } else if (mode === 'boom' || mult < 0.85) {\n    verdict.className = 'fm-verdict crowd';\n    verdict.innerHTML = '<strong>强挤出 / 高漏出警报：</strong>满负荷状态下政府发债推高利率、挤出私人投资，再叠加上税收与进口漏出，1 美元公共支出最终净产出跌破 1 美元，容易变成“替代私企 + 推高通胀”。';\n  } else {\n    verdict.className = 'fm-verdict low';\n    verdict.innerHTML = '<strong>常态经济温和区间：</strong>漏出项与部分利率上行共同拉低了理论乘数，最终净乘数回落至 1 附近或略低于 1——这正是 Ramey &amp; Zubairy (2018) 在百余年常态数据中看到的“0.6–0.8”现实重力。';\n  }\n}\n\nregimeBtns.forEach(b => b.addEventListener('click', () => {\n  mode = b.dataset.mode;\n  if (mode === 'slump') { mpcSlider.value = '0.75'; leakSlider.value = '20'; }\n  if (mode === 'normal') { mpcSlider.value = '0.60'; leakSlider.value = '30'; }\n  if (mode === 'boom') { mpcSlider.value = '0.50'; leakSlider.value = '35'; }\n  render();\n}));\nmpcSlider.addEventListener('input', render);\nleakSlider.addEventListener('input', render);\nrender();"
+    },
+    {
+      "id": "multiplier-evidence-svg",
+      "title": "实证证据全景：衰退期 vs 常态期，经济学家为何对乘数大小激烈交锋？",
+      "kind": "svg",
+      "badge": "实证对照",
+      "anchorPara": "P5",
+      "summary": "汇总 Parker et al. (2013) 2008 退税自然实验、Auerbach & Gorodnichenko (2012) 状态依赖发现与 Ramey & Zubairy (2018) 百余年军费冲击检验，标清现实乘数的三大阀门。",
+      "svg": "<svg viewBox=\"0 0 560 330\" xmlns=\"http://www.w3.org/2000/svg\" font-family=\"-apple-system,BlinkMacSystemFont,'PingFang SC',sans-serif\">\n  <defs>\n    <marker id=\"arr-p\" viewBox=\"0 0 10 10\" refX=\"8\" refY=\"5\" markerWidth=\"6\" markerHeight=\"6\" orient=\"auto-start-reverse\">\n      <path d=\"M 0 1 L 10 5 L 0 9 z\" fill=\"var(--primary)\"/>\n    </marker>\n  </defs>\n\n  <rect x=\"12\" y=\"10\" width=\"536\" height=\"72\" rx=\"10\" fill=\"var(--primary)\" fill-opacity=\"0.09\" stroke=\"var(--primary)\" stroke-opacity=\"0.4\"/>\n  <text x=\"26\" y=\"30\" font-size=\"12.5\" font-weight=\"700\" fill=\"var(--primary)\">实证锚点 1 · 2008 美国退税自然实验（Parker et al., 2013 AER）</text>\n  <text x=\"26\" y=\"49\" font-size=\"11\" fill=\"var(--foreground)\">按社保号后两位随机错峰寄支票 → 3 个月内：非耐用品花掉 12%–30%，含汽车等耐用品达 50%–90%</text>\n  <text x=\"26\" y=\"67\" font-size=\"10.5\" fill=\"var(--muted-foreground)\">直接推翻“一次性横财大多会被存起来”的纯持久收入模型预测：现金紧张家庭会迅速消费</text>\n\n  <rect x=\"12\" y=\"96\" width=\"262\" height=\"140\" rx=\"10\" fill=\"var(--card)\" stroke=\"var(--success)\" stroke-opacity=\"0.55\"/>\n  <rect x=\"22\" y=\"106\" width=\"242\" height=\"24\" rx=\"6\" fill=\"var(--success)\" fill-opacity=\"0.14\"/>\n  <text x=\"143\" y=\"122\" text-anchor=\"middle\" font-size=\"11.5\" font-weight=\"700\" fill=\"var(--success)\">Auerbach &amp; Gorodnichenko (2012)</text>\n  <text x=\"24\" y=\"146\" font-size=\"11\" font-weight=\"600\" fill=\"var(--foreground)\">样本：战后美国宏观周期数据</text>\n  <text x=\"24\" y=\"166\" font-size=\"11\" fill=\"var(--success)\">• 深度衰退期：乘数常高于 1.5</text>\n  <text x=\"24\" y=\"185\" font-size=\"11\" fill=\"var(--warning)\">• 经济扩张期：跌至近 0 或低于 1</text>\n  <text x=\"24\" y=\"206\" font-size=\"10.5\" fill=\"var(--muted-foreground)\">核心逻辑：衰退期产能闲置、挤出极弱，</text>\n  <text x=\"24\" y=\"222\" font-size=\"10.5\" fill=\"var(--muted-foreground)\">刺激政策呈现强烈的“状态依赖性”</text>\n\n  <rect x=\"286\" y=\"96\" width=\"262\" height=\"140\" rx=\"10\" fill=\"var(--card)\" stroke=\"var(--warning)\" stroke-opacity=\"0.6\"/>\n  <rect x=\"296\" y=\"106\" width=\"242\" height=\"24\" rx=\"6\" fill=\"var(--warning)\" fill-opacity=\"0.15\"/>\n  <text x=\"417\" y=\"122\" text-anchor=\"middle\" font-size=\"11.5\" font-weight=\"700\" fill=\"var(--warning)\">Ramey &amp; Zubairy (2018 JPE)</text>\n  <text x=\"298\" y=\"146\" font-size=\"11\" font-weight=\"600\" fill=\"var(--foreground)\">样本：120+ 年美国军费外生冲击</text>\n  <text x=\"298\" y=\"166\" font-size=\"11\" fill=\"var(--error)\">• 寻常时期：乘数多低于 1（约 0.6–0.8）</text>\n  <text x=\"298\" y=\"185\" font-size=\"11\" fill=\"var(--success)\">• 零利率下界：乘数显著跃升至 1 以上</text>\n  <text x=\"298\" y=\"206\" font-size=\"10.5\" fill=\"var(--muted-foreground)\">核心逻辑：剥离周期噪音后，央行是否因</text>\n  <text x=\"298\" y=\"222\" font-size=\"10.5\" fill=\"var(--muted-foreground)\">利率钉零而“不加息对冲”才是关键阀门</text>\n\n  <rect x=\"12\" y=\"250\" width=\"536\" height=\"68\" rx=\"10\" fill=\"var(--secondary)\" stroke=\"var(--border)\"/>\n  <text x=\"280\" y=\"270\" text-anchor=\"middle\" font-size=\"12\" font-weight=\"700\" fill=\"var(--foreground)\">决定现实乘数大小的三大约束边界</text>\n  <text x=\"102\" y=\"292\" text-anchor=\"middle\" font-size=\"10.5\" font-weight=\"600\" fill=\"var(--primary)\">1. 谁拿到钱</text>\n  <text x=\"102\" y=\"308\" text-anchor=\"middle\" font-size=\"10\" fill=\"var(--muted-foreground)\">月光家庭 vs 储蓄/还债/买进口</text>\n  <text x=\"280\" y=\"292\" text-anchor=\"middle\" font-size=\"10.5\" font-weight=\"600\" fill=\"var(--warning)\">2. 闲置与挤出</text>\n  <text x=\"280\" y=\"308\" text-anchor=\"middle\" font-size=\"10\" fill=\"var(--muted-foreground)\">产能富余 vs 满负荷发债推高利率</text>\n  <text x=\"458\" y=\"292\" text-anchor=\"middle\" font-size=\"10.5\" font-weight=\"600\" fill=\"var(--error)\">3. 央行与时滞</text>\n  <text x=\"458\" y=\"308\" text-anchor=\"middle\" font-size=\"10\" fill=\"var(--muted-foreground)\">零利率窗口 vs 立法基建错峰延误</text>\n</svg>"
+    }
+  ],
+  "queued": true,
+  "answers": {},
+  "notes": [],
+  "addedAt": "2026-12-21T00:33:36.415198+08:00"
+}

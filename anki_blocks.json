@@ -2200,6 +2200,985 @@
           "primary": true
         }
       ]
+    },
+    {
+      "id": "public-goods",
+      "topic": "公共品与搭便车",
+      "title": "公共品与搭便车",
+      "anchor": "想象一条没有路灯的街道：每户都想要安全照明，却可能希望别人付钱。",
+      "updated": "2026-12-18",
+      "nodes": [
+        {
+          "noteId": 1797509281874,
+          "term": "flood",
+          "branch": "商品属性与拥堵",
+          "gloss": "洪水（此句与 flood walls 构成防洪语境）",
+          "relation": "与本组的其他词共同解释“想象一条没有路灯的街道：每户都想要安全照明，却可能希望别人付钱。”；本词在原文 Public Goods and Free Riders: Why Markets Struggle to Sell Streetlights · P1 中承担“洪水（此句与 flood walls 构成防洪语境）”这一语义角色。",
+          "primary": true
+        },
+        {
+          "noteId": 1797509952952,
+          "term": "congestion",
+          "branch": "商品属性与拥堵",
+          "gloss": "拥堵；容量被占满后出现的拥挤",
+          "relation": "与本组的其他词共同解释“想象一条没有路灯的街道：每户都想要安全照明，却可能希望别人付钱。”；本词在原文 Public Goods and Free Riders: Why Markets Struggle to Sell Streetlights · P2 中承担“拥堵；容量被占满后出现的拥挤”这一语义角色。",
+          "primary": true
+        },
+        {
+          "noteId": 1797509944701,
+          "term": "toll",
+          "branch": "商品属性与拥堵",
+          "gloss": "收费的；toll road 是收费公路",
+          "relation": "与本组的其他词共同解释“想象一条没有路灯的街道：每户都想要安全照明，却可能希望别人付钱。”；本词在原文 Public Goods and Free Riders: Why Markets Struggle to Sell Streetlights · P2 中承担“收费的；toll road 是收费公路”这一语义角色。",
+          "primary": true
+        },
+        {
+          "noteId": 1797510149077,
+          "term": "unlit",
+          "branch": "商品属性与拥堵",
+          "gloss": "没有路灯照亮的",
+          "relation": "与本组的其他词共同解释“想象一条没有路灯的街道：每户都想要安全照明，却可能希望别人付钱。”；本词在原文 Public Goods and Free Riders: Why Markets Struggle to Sell Streetlights · P3 中承担“没有路灯照亮的”这一语义角色。",
+          "primary": true
+        }
+      ]
+    },
+    {
+      "id": "externalities-1",
+      "topic": "外部性与社会成本",
+      "title": "外部性与社会成本 · 语境组 1",
+      "anchor": "想象上游工厂排污让下游社区和渔民承担成本；外部性把价格之外的影响带回来。",
+      "updated": "2026-12-18",
+      "nodes": [
+        {
+          "noteId": 1797408157034,
+          "term": "haul up",
+          "branch": "污染链与成本",
+          "gloss": "捞上来；把鱼获拉上船",
+          "relation": "与本组的其他词共同解释“想象上游工厂排污让下游社区和渔民承担成本；外部性把价格之外的影响带回来。”；本词在原文 Externalities: When Market Prices Miss the Hidden Costs and Benefits · P1 中承担“捞上来；把鱼获拉上船”这一语义角色。",
+          "primary": true
+        },
+        {
+          "noteId": 1797407940455,
+          "term": "filtration",
+          "branch": "污染链与成本",
+          "gloss": "过滤；过滤设备/过程",
+          "relation": "与本组的其他词共同解释“想象上游工厂排污让下游社区和渔民承担成本；外部性把价格之外的影响带回来。”；本词在原文 Externalities: When Market Prices Miss the Hidden Costs and Benefits · P1 中承担“过滤；过滤设备/过程”这一语义角色。",
+          "primary": true
+        },
+        {
+          "noteId": 1797407848679,
+          "term": "imagine",
+          "branch": "污染链与成本",
+          "gloss": "设想；在脑中构造一个例子",
+          "relation": "与本组的其他词共同解释“想象上游工厂排污让下游社区和渔民承担成本；外部性把价格之外的影响带回来。”；本词在原文 Externalities: When Market Prices Miss the Hidden Costs and Benefits · P1 中承担“设想；在脑中构造一个例子”这一语义角色。",
+          "primary": true
+        },
+        {
+          "noteId": 1797409983652,
+          "term": "deadweight",
+          "branch": "污染链与成本",
+          "gloss": "无谓损失；没有给社会带来相应价值的损失",
+          "relation": "与本组的其他词共同解释“想象上游工厂排污让下游社区和渔民承担成本；外部性把价格之外的影响带回来。”；本词在原文 Externalities: When Market Prices Miss the Hidden Costs and Benefits · P2 中承担“无谓损失；没有给社会带来相应价值的损失”这一语义角色。",
+          "primary": true
+        },
+        {
+          "noteId": 1797409400319,
+          "term": "churning out",
+          "branch": "污染链与成本",
+          "gloss": "不停地大量生产",
+          "relation": "与本组的其他词共同解释“想象上游工厂排污让下游社区和渔民承担成本；外部性把价格之外的影响带回来。”；本词在原文 Externalities: When Market Prices Miss the Hidden Costs and Benefits · P2 中承担“不停地大量生产”这一语义角色。",
+          "primary": true
+        },
+        {
+          "noteId": 1797409337896,
+          "term": "inflicted",
+          "branch": "污染链与成本",
+          "gloss": "施加给；使下游社区承受",
+          "relation": "与本组的其他词共同解释“想象上游工厂排污让下游社区和渔民承担成本；外部性把价格之外的影响带回来。”；本词在原文 Externalities: When Market Prices Miss the Hidden Costs and Benefits · P2 中承担“施加给；使下游社区承受”这一语义角色。",
+          "primary": true
+        },
+        {
+          "noteId": 1797408899889,
+          "term": "pulp",
+          "branch": "污染链与成本",
+          "gloss": "木浆；造纸用的纸浆",
+          "relation": "与本组的其他词共同解释“想象上游工厂排污让下游社区和渔民承担成本；外部性把价格之外的影响带回来。”；本词在原文 Externalities: When Market Prices Miss the Hidden Costs and Benefits · P2 中承担“木浆；造纸用的纸浆”这一语义角色。",
+          "primary": true
+        },
+        {
+          "noteId": 1797408854987,
+          "term": "private",
+          "branch": "污染链与成本",
+          "gloss": "私人的；只由工厂自己承担的",
+          "relation": "与本组的其他词共同解释“想象上游工厂排污让下游社区和渔民承担成本；外部性把价格之外的影响带回来。”；本词在原文 Externalities: When Market Prices Miss the Hidden Costs and Benefits · P2 中承担“私人的；只由工厂自己承担的”这一语义角色。",
+          "primary": true
+        },
+        {
+          "noteId": 1797414895996,
+          "term": "orchards",
+          "branch": "正外部性与政策",
+          "gloss": "果园（复数）",
+          "relation": "与本组的其他词共同解释“想象上游工厂排污让下游社区和渔民承担成本；外部性把价格之外的影响带回来。”；本词在原文 Externalities: When Market Prices Miss the Hidden Costs and Benefits · P3 中承担“果园（复数）”这一语义角色。",
+          "primary": true
+        },
+        {
+          "noteId": 1797414886823,
+          "term": "pollinate",
+          "branch": "正外部性与政策",
+          "gloss": "给……授粉",
+          "relation": "与本组的其他词共同解释“想象上游工厂排污让下游社区和渔民承担成本；外部性把价格之外的影响带回来。”；本词在原文 Externalities: When Market Prices Miss the Hidden Costs and Benefits · P3 中承担“给……授粉”这一语义角色。",
+          "primary": true
+        }
+      ]
+    },
+    {
+      "id": "externalities-2",
+      "topic": "外部性与社会成本",
+      "title": "外部性与社会成本 · 语境组 2",
+      "anchor": "想象上游工厂排污让下游社区和渔民承担成本；外部性把价格之外的影响带回来。",
+      "updated": "2026-12-18",
+      "nodes": [
+        {
+          "noteId": 1797414875596,
+          "term": "hives",
+          "branch": "正外部性与政策",
+          "gloss": "蜂箱（复数；此处不是荨麻疹）",
+          "relation": "与本组的其他词共同解释“想象上游工厂排污让下游社区和渔民承担成本；外部性把价格之外的影响带回来。”；本词在原文 Externalities: When Market Prices Miss the Hidden Costs and Benefits · P3 中承担“蜂箱（复数；此处不是荨麻疹）”这一语义角色。",
+          "primary": true
+        },
+        {
+          "noteId": 1797414572629,
+          "term": "miserable",
+          "branch": "正外部性与政策",
+          "gloss": "痛苦难熬的；处境很惨的",
+          "relation": "与本组的其他词共同解释“想象上游工厂排污让下游社区和渔民承担成本；外部性把价格之外的影响带回来。”；本词在原文 Externalities: When Market Prices Miss the Hidden Costs and Benefits · P3 中承担“痛苦难熬的；处境很惨的”这一语义角色。",
+          "primary": true
+        },
+        {
+          "noteId": 1797416040116,
+          "term": "vaccine",
+          "branch": "正外部性与政策",
+          "gloss": "疫苗；此处指接种带来的保护",
+          "relation": "与本组的其他词共同解释“想象上游工厂排污让下游社区和渔民承担成本；外部性把价格之外的影响带回来。”；本词在原文 Externalities: When Market Prices Miss the Hidden Costs and Benefits · P4 中承担“疫苗；此处指接种带来的保护”这一语义角色。",
+          "primary": true
+        },
+        {
+          "noteId": 1797415302577,
+          "term": "spillovers",
+          "branch": "正外部性与政策",
+          "gloss": "外溢影响；行动后果落到交易双方之外",
+          "relation": "与本组的其他词共同解释“想象上游工厂排污让下游社区和渔民承担成本；外部性把价格之外的影响带回来。”；本词在原文 Externalities: When Market Prices Miss the Hidden Costs and Benefits · P4 中承担“外溢影响；行动后果落到交易双方之外”这一语义角色。",
+          "primary": true
+        },
+        {
+          "noteId": 1797417110144,
+          "term": "theorem",
+          "branch": "定理与政策边界",
+          "gloss": "定理；在现实条件下可能难以适用的理论结论",
+          "relation": "与本组的其他词共同解释“想象上游工厂排污让下游社区和渔民承担成本；外部性把价格之外的影响带回来。”；本词在原文 Externalities: When Market Prices Miss the Hidden Costs and Benefits · P5 中承担“定理；在现实条件下可能难以适用的理论结论”这一语义角色。",
+          "primary": true
+        },
+        {
+          "noteId": 1797417410827,
+          "term": "remedy",
+          "branch": "定理与政策边界",
+          "gloss": "补救措施；解决外部性问题的政策工具",
+          "relation": "与本组的其他词共同解释“想象上游工厂排污让下游社区和渔民承担成本；外部性把价格之外的影响带回来。”；本词在原文 Externalities: When Market Prices Miss the Hidden Costs and Benefits · P6 中承担“补救措施；解决外部性问题的政策工具”这一语义角色。",
+          "primary": true
+        },
+        {
+          "noteId": 1797417170971,
+          "term": "infallible",
+          "branch": "定理与政策边界",
+          "gloss": "绝不会出错的；并非万无一失",
+          "relation": "与本组的其他词共同解释“想象上游工厂排污让下游社区和渔民承担成本；外部性把价格之外的影响带回来。”；本词在原文 Externalities: When Market Prices Miss the Hidden Costs and Benefits · P6 中承担“绝不会出错的；并非万无一失”这一语义角色。",
+          "primary": true
+        }
+      ]
+    },
+    {
+      "id": "ultimatum-1",
+      "topic": "最后通牒与公平",
+      "title": "最后通牒与公平 · 语境组 1",
+      "anchor": "想象两个人分一笔钱：报价者提出比例，回应者可接受或拒绝；不公平会触发惩罚。",
+      "updated": "2026-12-18",
+      "nodes": [
+        {
+          "noteId": 1797401722211,
+          "term": "ultimatum",
+          "branch": "报价与惩罚",
+          "gloss": "最后通牒；接受或拒绝的最终提议",
+          "relation": "与本组的其他词共同解释“想象两个人分一笔钱：报价者提出比例，回应者可接受或拒绝；不公平会触发惩罚。”；本词在原文 The Ultimatum Game: Why People Reject Free Money to Punish Unfairness · P1 中承担“最后通牒；接受或拒绝的最终提议”这一语义角色。",
+          "primary": true
+        },
+        {
+          "noteId": 1797401537164,
+          "term": "windfall",
+          "branch": "报价与惩罚",
+          "gloss": "意外之财；突然得到的一大笔钱",
+          "relation": "与本组的其他词共同解释“想象两个人分一笔钱：报价者提出比例，回应者可接受或拒绝；不公平会触发惩罚。”；本词在原文 The Ultimatum Game: Why People Reject Free Money to Punish Unfairness · P1 中承担“意外之财；突然得到的一大笔钱”这一语义角色。",
+          "primary": true
+        },
+        {
+          "noteId": 1797402611344,
+          "term": "internalized",
+          "branch": "报价与惩罚",
+          "gloss": "内化的；已变成内在规范的",
+          "relation": "与本组的其他词共同解释“想象两个人分一笔钱：报价者提出比例，回应者可接受或拒绝；不公平会触发惩罚。”；本词在原文 The Ultimatum Game: Why People Reject Free Money to Punish Unfairness · P2 中承担“内化的；已变成内在规范的”这一语义角色。",
+          "primary": true
+        },
+        {
+          "noteId": 1797402534046,
+          "term": "retaliate",
+          "branch": "报价与惩罚",
+          "gloss": "报复；对对方行为作出惩罚性回应",
+          "relation": "与本组的其他词共同解释“想象两个人分一笔钱：报价者提出比例，回应者可接受或拒绝；不公平会触发惩罚。”；本词在原文 The Ultimatum Game: Why People Reject Free Money to Punish Unfairness · P2 中承担“报复；对对方行为作出惩罚性回应”这一语义角色。",
+          "primary": true
+        },
+        {
+          "noteId": 1797402451521,
+          "term": "veto",
+          "branch": "报价与惩罚",
+          "gloss": "否决权；单方面阻止方案",
+          "relation": "与本组的其他词共同解释“想象两个人分一笔钱：报价者提出比例，回应者可接受或拒绝；不公平会触发惩罚。”；本词在原文 The Ultimatum Game: Why People Reject Free Money to Punish Unfairness · P2 中承担“否决权；单方面阻止方案”这一语义角色。",
+          "primary": true
+        },
+        {
+          "noteId": 1797403178574,
+          "term": "unequal",
+          "branch": "报价与惩罚",
+          "gloss": "不相等的、不公平的",
+          "relation": "与本组的其他词共同解释“想象两个人分一笔钱：报价者提出比例，回应者可接受或拒绝；不公平会触发惩罚。”；本词在原文 The Ultimatum Game: Why People Reject Free Money to Punish Unfairness · P3 中承担“不相等的、不公平的”这一语义角色。",
+          "primary": true
+        },
+        {
+          "noteId": 1797403170127,
+          "term": "stings",
+          "branch": "报价与惩罚",
+          "gloss": "刺痛；使人因意图而难受",
+          "relation": "与本组的其他词共同解释“想象两个人分一笔钱：报价者提出比例，回应者可接受或拒绝；不公平会触发惩罚。”；本词在原文 The Ultimatum Game: Why People Reject Free Money to Punish Unfairness · P3 中承担“刺痛；使人因意图而难受”这一语义角色。",
+          "primary": true
+        },
+        {
+          "noteId": 1797403096550,
+          "term": "flare-up",
+          "branch": "报价与惩罚",
+          "gloss": "突然发作；神经活动或情绪的骤增",
+          "relation": "与本组的其他词共同解释“想象两个人分一笔钱：报价者提出比例，回应者可接受或拒绝；不公平会触发惩罚。”；本词在原文 The Ultimatum Game: Why People Reject Free Money to Punish Unfairness · P3 中承担“突然发作；神经活动或情绪的骤增”这一语义角色。",
+          "primary": true
+        },
+        {
+          "noteId": 1797403064726,
+          "term": "disgust",
+          "branch": "报价与惩罚",
+          "gloss": "厌恶感",
+          "relation": "与本组的其他词共同解释“想象两个人分一笔钱：报价者提出比例，回应者可接受或拒绝；不公平会触发惩罚。”；本词在原文 The Ultimatum Game: Why People Reject Free Money to Punish Unfairness · P3 中承担“厌恶感”这一语义角色。",
+          "primary": true
+        },
+        {
+          "noteId": 1797403062173,
+          "term": "visceral",
+          "branch": "报价与惩罚",
+          "gloss": "发自身体直觉的；生理性的",
+          "relation": "与本组的其他词共同解释“想象两个人分一笔钱：报价者提出比例，回应者可接受或拒绝；不公平会触发惩罚。”；本词在原文 The Ultimatum Game: Why People Reject Free Money to Punish Unfairness · P3 中承担“发自身体直觉的；生理性的”这一语义角色。",
+          "primary": true
+        }
+      ]
+    },
+    {
+      "id": "ultimatum-2",
+      "topic": "最后通牒与公平",
+      "title": "最后通牒与公平 · 语境组 2",
+      "anchor": "想象两个人分一笔钱：报价者提出比例，回应者可接受或拒绝；不公平会触发惩罚。",
+      "updated": "2026-12-18",
+      "nodes": [
+        {
+          "noteId": 1797403047352,
+          "term": "anterior",
+          "branch": "报价与惩罚",
+          "gloss": "前部的；anterior insula 是前脑岛",
+          "relation": "与本组的其他词共同解释“想象两个人分一笔钱：报价者提出比例，回应者可接受或拒绝；不公平会触发惩罚。”；本词在原文 The Ultimatum Game: Why People Reject Free Money to Punish Unfairness · P3 中承担“前部的；anterior insula 是前脑岛”这一语义角色。",
+          "primary": true
+        },
+        {
+          "noteId": 1797402980324,
+          "term": "stingy",
+          "branch": "报价与惩罚",
+          "gloss": "吝啬的；给得过少的",
+          "relation": "与本组的其他词共同解释“想象两个人分一笔钱：报价者提出比例，回应者可接受或拒绝；不公平会触发惩罚。”；本词在原文 The Ultimatum Game: Why People Reject Free Money to Punish Unfairness · P3 中承担“吝啬的；给得过少的”这一语义角色。",
+          "primary": true
+        },
+        {
+          "noteId": 1797402884174,
+          "term": "lopsided",
+          "branch": "报价与惩罚",
+          "gloss": "失衡的；明显偏向一边",
+          "relation": "与本组的其他词共同解释“想象两个人分一笔钱：报价者提出比例，回应者可接受或拒绝；不公平会触发惩罚。”；本词在原文 The Ultimatum Game: Why People Reject Free Money to Punish Unfairness · P3 中承担“失衡的；明显偏向一边”这一语义角色。",
+          "primary": true
+        },
+        {
+          "noteId": 1797402787799,
+          "term": "spite",
+          "branch": "报价与惩罚",
+          "gloss": "赌气；为了让对方难受而行动",
+          "relation": "与本组的其他词共同解释“想象两个人分一笔钱：报价者提出比例，回应者可接受或拒绝；不公平会触发惩罚。”；本词在原文 The Ultimatum Game: Why People Reject Free Money to Punish Unfairness · P3 中承担“赌气；为了让对方难受而行动”这一语义角色。",
+          "primary": true
+        },
+        {
+          "noteId": 1797403287625,
+          "term": "interdisciplinary",
+          "branch": "跨文化证据",
+          "gloss": "跨学科的",
+          "relation": "与本组的其他词共同解释“想象两个人分一笔钱：报价者提出比例，回应者可接受或拒绝；不公平会触发惩罚。”；本词在原文 The Ultimatum Game: Why People Reject Free Money to Punish Unfairness · P4 中承担“跨学科的”这一语义角色。",
+          "primary": true
+        },
+        {
+          "noteId": 1797403653206,
+          "term": "retaliation",
+          "branch": "金额与协议",
+          "gloss": "报复；对不公平提议的反击",
+          "relation": "与本组的其他词共同解释“想象两个人分一笔钱：报价者提出比例，回应者可接受或拒绝；不公平会触发惩罚。”；本词在原文 The Ultimatum Game: Why People Reject Free Money to Punish Unfairness · P5 中承担“报复；对不公平提议的反击”这一语义角色。",
+          "primary": true
+        },
+        {
+          "noteId": 1797403634433,
+          "term": "towering",
+          "branch": "金额与协议",
+          "gloss": "高得惊人；此处形容赌注很大",
+          "relation": "与本组的其他词共同解释“想象两个人分一笔钱：报价者提出比例，回应者可接受或拒绝；不公平会触发惩罚。”；本词在原文 The Ultimatum Game: Why People Reject Free Money to Punish Unfairness · P5 中承担“高得惊人；此处形容赌注很大”这一语义角色。",
+          "primary": true
+        },
+        {
+          "noteId": 1797403567306,
+          "term": "swelled",
+          "branch": "金额与协议",
+          "gloss": "膨胀到；数量或金额变大",
+          "relation": "与本组的其他词共同解释“想象两个人分一笔钱：报价者提出比例，回应者可接受或拒绝；不公平会触发惩罚。”；本词在原文 The Ultimatum Game: Why People Reject Free Money to Punish Unfairness · P5 中承担“膨胀到；数量或金额变大”这一语义角色。",
+          "primary": true
+        },
+        {
+          "noteId": 1797403853531,
+          "term": "hurdle",
+          "branch": "金额与协议",
+          "gloss": "门槛；必须跨过的障碍",
+          "relation": "与本组的其他词共同解释“想象两个人分一笔钱：报价者提出比例，回应者可接受或拒绝；不公平会触发惩罚。”；本词在原文 The Ultimatum Game: Why People Reject Free Money to Punish Unfairness · P6 中承担“门槛；必须跨过的障碍”这一语义角色。",
+          "primary": true
+        },
+        {
+          "noteId": 1797403821482,
+          "term": "endorse",
+          "branch": "金额与协议",
+          "gloss": "为……背书；公开支持",
+          "relation": "与本组的其他词共同解释“想象两个人分一笔钱：报价者提出比例，回应者可接受或拒绝；不公平会触发惩罚。”；本词在原文 The Ultimatum Game: Why People Reject Free Money to Punish Unfairness · P6 中承担“为……背书；公开支持”这一语义角色。",
+          "primary": true
+        },
+        {
+          "noteId": 1797403746181,
+          "term": "spreadsheet",
+          "branch": "金额与协议",
+          "gloss": "电子表格",
+          "relation": "与本组的其他词共同解释“想象两个人分一笔钱：报价者提出比例，回应者可接受或拒绝；不公平会触发惩罚。”；本词在原文 The Ultimatum Game: Why People Reject Free Money to Punish Unfairness · P6 中承担“电子表格”这一语义角色。",
+          "primary": true
+        }
+      ]
+    },
+    {
+      "id": "beauty-contest",
+      "topic": "多层预测与博弈",
+      "title": "多层预测与博弈",
+      "anchor": "想象大家猜平均猜测值；你必须预测别人如何预测别人，而不是只看自己的偏好。",
+      "updated": "2026-12-18",
+      "nodes": [
+        {
+          "noteId": 1797347666612,
+          "term": "iterated",
+          "branch": "P2 关键概念",
+          "gloss": "反复迭代的；一轮轮重复",
+          "relation": "与本组的其他词共同解释“想象大家猜平均猜测值；你必须预测别人如何预测别人，而不是只看自己的偏好。”；本词在原文 The Keynesian Beauty Contest: How Many Steps Ahead Should You Think? · P2 中承担“反复迭代的；一轮轮重复”这一语义角色。",
+          "primary": true
+        },
+        {
+          "noteId": 1797398729083,
+          "term": "spikes",
+          "branch": "P3 关键概念",
+          "gloss": "突然大幅上升；数量出现尖峰",
+          "relation": "与本组的其他词共同解释“想象大家猜平均猜测值；你必须预测别人如何预测别人，而不是只看自己的偏好。”；本词在原文 The Keynesian Beauty Contest: How Many Steps Ahead Should You Think? · P3 中承担“突然大幅上升；数量出现尖峰”这一语义角色。",
+          "primary": true
+        },
+        {
+          "noteId": 1797398993231,
+          "term": "outguess",
+          "branch": "P4 关键概念",
+          "gloss": "猜中并胜过对方的判断",
+          "relation": "与本组的其他词共同解释“想象大家猜平均猜测值；你必须预测别人如何预测别人，而不是只看自己的偏好。”；本词在原文 The Keynesian Beauty Contest: How Many Steps Ahead Should You Think? · P4 中承担“猜中并胜过对方的判断”这一语义角色。",
+          "primary": true
+        },
+        {
+          "noteId": 1797399334712,
+          "term": "calibrating",
+          "branch": "P6 关键概念",
+          "gloss": "校准；调整到合适的判断尺度",
+          "relation": "与本组的其他词共同解释“想象大家猜平均猜测值；你必须预测别人如何预测别人，而不是只看自己的偏好。”；本词在原文 The Keynesian Beauty Contest: How Many Steps Ahead Should You Think? · P6 中承担“校准；调整到合适的判断尺度”这一语义角色。",
+          "primary": true
+        },
+        {
+          "noteId": 1797399296561,
+          "term": "backfire",
+          "branch": "P6 关键概念",
+          "gloss": "产生反效果；原本想帮忙却适得其反",
+          "relation": "与本组的其他词共同解释“想象大家猜平均猜测值；你必须预测别人如何预测别人，而不是只看自己的偏好。”；本词在原文 The Keynesian Beauty Contest: How Many Steps Ahead Should You Think? · P6 中承担“产生反效果；原本想帮忙却适得其反”这一语义角色。",
+          "primary": true
+        },
+        {
+          "noteId": 1797399286512,
+          "term": "arenas",
+          "branch": "P6 关键概念",
+          "gloss": "领域、场景（复数）",
+          "relation": "与本组的其他词共同解释“想象大家猜平均猜测值；你必须预测别人如何预测别人，而不是只看自己的偏好。”；本词在原文 The Keynesian Beauty Contest: How Many Steps Ahead Should You Think? · P6 中承担“领域、场景（复数）”这一语义角色。",
+          "primary": true
+        },
+        {
+          "noteId": 1797399220510,
+          "term": "cutthroat",
+          "branch": "P6 关键概念",
+          "gloss": "激烈残酷的；竞争不留情面",
+          "relation": "与本组的其他词共同解释“想象大家猜平均猜测值；你必须预测别人如何预测别人，而不是只看自己的偏好。”；本词在原文 The Keynesian Beauty Contest: How Many Steps Ahead Should You Think? · P6 中承担“激烈残酷的；竞争不留情面”这一语义角色。",
+          "primary": true
+        }
+      ]
+    },
+    {
+      "id": "ml-work-1",
+      "topic": "模型训练与评估",
+      "title": "模型训练与评估 · 语境组 1",
+      "anchor": "想象一个模型从数据、特征和层级中学习，基准测试帮助比较它的表现。",
+      "updated": "2026-12-18",
+      "nodes": [
+        {
+          "noteId": 1797346019585,
+          "term": "age",
+          "branch": "数据与模型",
+          "gloss": "存在年限；出现的早晚",
+          "relation": "与本组的其他词共同解释“想象一个模型从数据、特征和层级中学习，基准测试帮助比较它的表现。”；本词在原文 AI, Machine Learning, and Deep Learning: Who Does the Work? · P1 中承担“存在年限；出现的早晚”这一语义角色。",
+          "primary": true
+        },
+        {
+          "noteId": 1797346015096,
+          "term": "hype",
+          "branch": "数据与模型",
+          "gloss": "炒作出来的热度",
+          "relation": "与本组的其他词共同解释“想象一个模型从数据、特征和层级中学习，基准测试帮助比较它的表现。”；本词在原文 AI, Machine Learning, and Deep Learning: Who Does the Work? · P1 中承担“炒作出来的热度”这一语义角色。",
+          "primary": true
+        },
+        {
+          "noteId": 1797345854981,
+          "term": "nested",
+          "branch": "数据与模型",
+          "gloss": "嵌套在另一层里的",
+          "relation": "与本组的其他词共同解释“想象一个模型从数据、特征和层级中学习，基准测试帮助比较它的表现。”；本词在原文 AI, Machine Learning, and Deep Learning: Who Does the Work? · P1 中承担“嵌套在另一层里的”这一语义角色。",
+          "primary": true
+        },
+        {
+          "noteId": 1797346230912,
+          "term": "smudged",
+          "branch": "数据与模型",
+          "gloss": "被蹭花、变模糊的",
+          "relation": "与本组的其他词共同解释“想象一个模型从数据、特征和层级中学习，基准测试帮助比较它的表现。”；本词在原文 AI, Machine Learning, and Deep Learning: Who Does the Work? · P2 中承担“被蹭花、变模糊的”这一语义角色。",
+          "primary": true
+        },
+        {
+          "noteId": 1797346222611,
+          "term": "eligibility",
+          "branch": "数据与模型",
+          "gloss": "符合条件的资格",
+          "relation": "与本组的其他词共同解释“想象一个模型从数据、特征和层级中学习，基准测试帮助比较它的表现。”；本词在原文 AI, Machine Learning, and Deep Learning: Who Does the Work? · P2 中承担“符合条件的资格”这一语义角色。",
+          "primary": true
+        },
+        {
+          "noteId": 1797346361739,
+          "term": "regression",
+          "branch": "数据与模型",
+          "gloss": "回归模型；此处 logistic regression 是逻辑回归",
+          "relation": "与本组的其他词共同解释“想象一个模型从数据、特征和层级中学习，基准测试帮助比较它的表现。”；本词在原文 AI, Machine Learning, and Deep Learning: Who Does the Work? · P3 中承担“回归模型；此处 logistic regression 是逻辑回归”这一语义角色。",
+          "primary": true
+        },
+        {
+          "noteId": 1797346554064,
+          "term": "benchmark",
+          "branch": "评估与层级",
+          "gloss": "基准测试；比较模型时使用的标准",
+          "relation": "与本组的其他词共同解释“想象一个模型从数据、特征和层级中学习，基准测试帮助比较它的表现。”；本词在原文 AI, Machine Learning, and Deep Learning: Who Does the Work? · P4 中承担“基准测试；比较模型时使用的标准”这一语义角色。",
+          "primary": true
+        },
+        {
+          "noteId": 1797346546390,
+          "term": "slashed",
+          "branch": "评估与层级",
+          "gloss": "大幅削减了",
+          "relation": "与本组的其他词共同解释“想象一个模型从数据、特征和层级中学习，基准测试帮助比较它的表现。”；本词在原文 AI, Machine Learning, and Deep Learning: Who Does the Work? · P4 中承担“大幅削减了”这一语义角色。",
+          "primary": true
+        },
+        {
+          "noteId": 1797346494714,
+          "term": "hierarchy",
+          "branch": "评估与层级",
+          "gloss": "层级结构",
+          "relation": "与本组的其他词共同解释“想象一个模型从数据、特征和层级中学习，基准测试帮助比较它的表现。”；本词在原文 AI, Machine Learning, and Deep Learning: Who Does the Work? · P4 中承担“层级结构”这一语义角色。",
+          "primary": true
+        },
+        {
+          "noteId": 1797346432663,
+          "term": "bottleneck",
+          "branch": "评估与层级",
+          "gloss": "瓶颈；限制整个流程速度的环节",
+          "relation": "与本组的其他词共同解释“想象一个模型从数据、特征和层级中学习，基准测试帮助比较它的表现。”；本词在原文 AI, Machine Learning, and Deep Learning: Who Does the Work? · P4 中承担“瓶颈；限制整个流程速度的环节”这一语义角色。",
+          "primary": true
+        },
+        {
+          "noteId": 1797346680290,
+          "term": "tabular",
+          "branch": "评估与层级",
+          "gloss": "表格形式的",
+          "relation": "与本组的其他词共同解释“想象一个模型从数据、特征和层级中学习，基准测试帮助比较它的表现。”；本词在原文 AI, Machine Learning, and Deep Learning: Who Does the Work? · P5 中承担“表格形式的”这一语义角色。",
+          "primary": true
+        }
+      ]
+    },
+    {
+      "id": "search-generation-1",
+      "topic": "检索与生成的分工",
+      "title": "检索与生成的分工 · 语境组 1",
+      "anchor": "把光标后的三个工具分开：自动补全、搜索检索、聊天生成各自做不同的工作。",
+      "updated": "2026-12-18",
+      "nodes": [
+        {
+          "noteId": 1797343600357,
+          "term": "lump",
+          "branch": "工具分工与检索",
+          "gloss": "把不同东西笼统归为一类",
+          "relation": "与本组的其他词共同解释“把光标后的三个工具分开：自动补全、搜索检索、聊天生成各自做不同的工作。”；本词在原文 Autocomplete, Search Engines, and Chatbots: Three Different Jobs Behind One Text Box · P1 中承担“把不同东西笼统归为一类”这一语义角色。",
+          "primary": true
+        },
+        {
+          "noteId": 1797344058060,
+          "term": "built-in",
+          "branch": "工具分工与检索",
+          "gloss": "内置的；系统自带的",
+          "relation": "与本组的其他词共同解释“把光标后的三个工具分开：自动补全、搜索检索、聊天生成各自做不同的工作。”；本词在原文 Autocomplete, Search Engines, and Chatbots: Three Different Jobs Behind One Text Box · P2 中承担“内置的；系统自带的”这一语义角色。",
+          "primary": true
+        },
+        {
+          "noteId": 1797344036374,
+          "term": "keystrokes",
+          "branch": "工具分工与检索",
+          "gloss": "击键次数",
+          "relation": "与本组的其他词共同解释“把光标后的三个工具分开：自动补全、搜索检索、聊天生成各自做不同的工作。”；本词在原文 Autocomplete, Search Engines, and Chatbots: Three Different Jobs Behind One Text Box · P2 中承担“击键次数”这一语义角色。",
+          "primary": true
+        },
+        {
+          "noteId": 1797344266060,
+          "term": "lookup",
+          "branch": "工具分工与检索",
+          "gloss": "查询；按键查结果的表",
+          "relation": "与本组的其他词共同解释“把光标后的三个工具分开：自动补全、搜索检索、聊天生成各自做不同的工作。”；本词在原文 Autocomplete, Search Engines, and Chatbots: Three Different Jobs Behind One Text Box · P3 中承担“查询；按键查结果的表”这一语义角色。",
+          "primary": true
+        },
+        {
+          "noteId": 1797344262810,
+          "term": "giant",
+          "branch": "工具分工与检索",
+          "gloss": "巨大的、庞大的",
+          "relation": "与本组的其他词共同解释“把光标后的三个工具分开：自动补全、搜索检索、聊天生成各自做不同的工作。”；本词在原文 Autocomplete, Search Engines, and Chatbots: Three Different Jobs Behind One Text Box · P3 中承担“巨大的、庞大的”这一语义角色。",
+          "primary": true
+        },
+        {
+          "noteId": 1797344243536,
+          "term": "crawlers",
+          "branch": "工具分工与检索",
+          "gloss": "网络爬虫；自动访问网页的程序",
+          "relation": "与本组的其他词共同解释“把光标后的三个工具分开：自动补全、搜索检索、聊天生成各自做不同的工作。”；本词在原文 Autocomplete, Search Engines, and Chatbots: Three Different Jobs Behind One Text Box · P3 中承担“网络爬虫；自动访问网页的程序”这一语义角色。",
+          "primary": true
+        },
+        {
+          "noteId": 1797344552013,
+          "term": "spotless",
+          "branch": "工具分工与检索",
+          "gloss": "无瑕疵的；此处指英文表面很漂亮",
+          "relation": "与本组的其他词共同解释“把光标后的三个工具分开：自动补全、搜索检索、聊天生成各自做不同的工作。”；本词在原文 Autocomplete, Search Engines, and Chatbots: Three Different Jobs Behind One Text Box · P4 中承担“无瑕疵的；此处指英文表面很漂亮”这一语义角色。",
+          "primary": true
+        },
+        {
+          "noteId": 1797344490188,
+          "term": "standalone",
+          "branch": "工具分工与检索",
+          "gloss": "独立运行的；不依靠检索系统",
+          "relation": "与本组的其他词共同解释“把光标后的三个工具分开：自动补全、搜索检索、聊天生成各自做不同的工作。”；本词在原文 Autocomplete, Search Engines, and Chatbots: Three Different Jobs Behind One Text Box · P4 中承担“独立运行的；不依靠检索系统”这一语义角色。",
+          "primary": true
+        },
+        {
+          "noteId": 1797344656214,
+          "term": "snippets",
+          "branch": "工具分工与检索",
+          "gloss": "网页片段、摘录",
+          "relation": "与本组的其他词共同解释“把光标后的三个工具分开：自动补全、搜索检索、聊天生成各自做不同的工作。”；本词在原文 Autocomplete, Search Engines, and Chatbots: Three Different Jobs Behind One Text Box · P5 中承担“网页片段、摘录”这一语义角色。",
+          "primary": true
+        },
+        {
+          "noteId": 1797344620088,
+          "term": "wiring",
+          "branch": "工具分工与检索",
+          "gloss": "把一个系统接入另一个系统",
+          "relation": "与本组的其他词共同解释“把光标后的三个工具分开：自动补全、搜索检索、聊天生成各自做不同的工作。”；本词在原文 Autocomplete, Search Engines, and Chatbots: Three Different Jobs Behind One Text Box · P5 中承担“把一个系统接入另一个系统”这一语义角色。",
+          "primary": true
+        },
+        {
+          "noteId": 1797344598014,
+          "term": "divide",
+          "branch": "工具分工与检索",
+          "gloss": "界线、分野",
+          "relation": "与本组的其他词共同解释“把光标后的三个工具分开：自动补全、搜索检索、聊天生成各自做不同的工作。”；本词在原文 Autocomplete, Search Engines, and Chatbots: Three Different Jobs Behind One Text Box · P5 中承担“界线、分野”这一语义角色。",
+          "primary": true
+        }
+      ]
+    },
+    {
+      "id": "rag-grounding",
+      "topic": "检索增强与失真",
+      "title": "检索增强与失真",
+      "anchor": "想象学生依据校园通知查日期；系统若抓错版本，回答再流畅也可能错。",
+      "updated": "2026-12-18",
+      "nodes": [
+        {
+          "noteId": 1797340566877,
+          "term": "latch",
+          "branch": "P4 关键概念",
+          "gloss": "紧抓住、死盯着某条信息",
+          "relation": "与本组的其他词共同解释“想象学生依据校园通知查日期；系统若抓错版本，回答再流畅也可能错。”；本词在原文 Can AI Answer Accurately from a Campus Notice? Grounding, RAG, and Where It Fails · P4 中承担“紧抓住、死盯着某条信息”这一语义角色。",
+          "primary": true
+        },
+        {
+          "noteId": 1797340300372,
+          "term": "striking",
+          "branch": "P4 关键概念",
+          "gloss": "引人注目的、显著的",
+          "relation": "与本组的其他词共同解释“想象学生依据校园通知查日期；系统若抓错版本，回答再流畅也可能错。”；本词在原文 Can AI Answer Accurately from a Campus Notice? Grounding, RAG, and Where It Fails · P4 中承担“引人注目的、显著的”这一语义角色。",
+          "primary": true
+        },
+        {
+          "noteId": 1797342070837,
+          "term": "hood",
+          "branch": "P5 关键概念",
+          "gloss": "内部机制；under the hood 的比喻用法",
+          "relation": "与本组的其他词共同解释“想象学生依据校园通知查日期；系统若抓错版本，回答再流畅也可能错。”；本词在原文 Can AI Answer Accurately from a Campus Notice? Grounding, RAG, and Where It Fails · P5 中承担“内部机制；under the hood 的比喻用法”这一语义角色。",
+          "primary": true
+        }
+      ]
+    },
+    {
+      "id": "randomization",
+      "topic": "随机化与混合策略",
+      "title": "随机化与混合策略",
+      "anchor": "想象点球手和守门员互相猜；随机化让对手不能稳定利用你的习惯。",
+      "updated": "2026-12-18",
+      "nodes": [
+        {
+          "noteId": 1797262654601,
+          "term": "goalkeeper",
+          "branch": "P1 关键概念",
+          "gloss": "守门员",
+          "relation": "与本组的其他词共同解释“想象点球手和守门员互相猜；随机化让对手不能稳定利用你的习惯。”；本词在原文 When Being Unpredictable Wins: Mixed Strategies and Randomization · P1 中承担“守门员”这一语义角色。",
+          "primary": true
+        },
+        {
+          "noteId": 1797262606803,
+          "term": "payoffs",
+          "branch": "P1 关键概念",
+          "gloss": "博弈结果对应的收益",
+          "relation": "与本组的其他词共同解释“想象点球手和守门员互相猜；随机化让对手不能稳定利用你的习惯。”；本词在原文 When Being Unpredictable Wins: Mixed Strategies and Randomization · P1 中承担“博弈结果对应的收益”这一语义角色。",
+          "primary": true
+        },
+        {
+          "noteId": 1797262749628,
+          "term": "fixed",
+          "branch": "P2 关键概念",
+          "gloss": "固定不变的",
+          "relation": "与本组的其他词共同解释“想象点球手和守门员互相猜；随机化让对手不能稳定利用你的习惯。”；本词在原文 When Being Unpredictable Wins: Mixed Strategies and Randomization · P2 中承担“固定不变的”这一语义角色。",
+          "primary": true
+        },
+        {
+          "noteId": 1797262981155,
+          "term": "edge",
+          "branch": "P3 关键概念",
+          "gloss": "优势；占上风",
+          "relation": "与本组的其他词共同解释“想象点球手和守门员互相猜；随机化让对手不能稳定利用你的习惯。”；本词在原文 When Being Unpredictable Wins: Mixed Strategies and Randomization · P3 中承担“优势；占上风”这一语义角色。",
+          "primary": true
+        },
+        {
+          "noteId": 1797263067280,
+          "term": "neat",
+          "branch": "P4 关键概念",
+          "gloss": "整齐有序的",
+          "relation": "与本组的其他词共同解释“想象点球手和守门员互相猜；随机化让对手不能稳定利用你的习惯。”；本词在原文 When Being Unpredictable Wins: Mixed Strategies and Randomization · P4 中承担“整齐有序的”这一语义角色。",
+          "primary": true
+        },
+        {
+          "noteId": 1797263024631,
+          "term": "audit",
+          "branch": "P4 关键概念",
+          "gloss": "审计、核查",
+          "relation": "与本组的其他词共同解释“想象点球手和守门员互相猜；随机化让对手不能稳定利用你的习惯。”；本词在原文 When Being Unpredictable Wins: Mixed Strategies and Randomization · P4 中承担“审计、核查”这一语义角色。",
+          "primary": true
+        },
+        {
+          "noteId": 1797263404785,
+          "term": "streaks",
+          "branch": "P5 关键概念",
+          "gloss": "连续出现的同类结果",
+          "relation": "与本组的其他词共同解释“想象点球手和守门员互相猜；随机化让对手不能稳定利用你的习惯。”；本词在原文 When Being Unpredictable Wins: Mixed Strategies and Randomization · P5 中承担“连续出现的同类结果”这一语义角色。",
+          "primary": true
+        },
+        {
+          "noteId": 1797263188983,
+          "term": "catch",
+          "branch": "P5 关键概念",
+          "gloss": "隐含的问题、限制条件",
+          "relation": "与本组的其他词共同解释“想象点球手和守门员互相猜；随机化让对手不能稳定利用你的习惯。”；本词在原文 When Being Unpredictable Wins: Mixed Strategies and Randomization · P5 中承担“隐含的问题、限制条件”这一语义角色。",
+          "primary": true
+        }
+      ]
+    },
+    {
+      "id": "credible-commitments",
+      "topic": "可信承诺",
+      "title": "可信承诺",
+      "anchor": "想象承诺只有在违约有代价时才可信；押金、合同和毁船都是锁定行动的办法。",
+      "updated": "2026-12-20",
+      "nodes": [
+        {
+          "noteId": 1797262070252,
+          "term": "troops",
+          "branch": "P3 关键概念",
+          "gloss": "部队、士兵们",
+          "relation": "与本组的其他词共同解释“想象承诺只有在违约有代价时才可信；押金、合同和毁船都是锁定行动的办法。”；本词在原文 Why Empty Words Fail: Credible Commitments and Burning Your Bridges · P3 中承担“部队、士兵们”这一语义角色。",
+          "primary": true
+        },
+        {
+          "noteId": 1797262149646,
+          "term": "deposits",
+          "branch": "P4 关键概念",
+          "gloss": "押金、保证金",
+          "relation": "与本组的其他词共同解释“想象承诺只有在违约有代价时才可信；押金、合同和毁船都是锁定行动的办法。”；本词在原文 Why Empty Words Fail: Credible Commitments and Burning Your Bridges · P4 中承担“押金、保证金”这一语义角色。",
+          "primary": true
+        },
+        {
+          "noteId": 1797262374077,
+          "term": "maneuver",
+          "branch": "P6 关键概念",
+          "gloss": "回旋、调整的余地",
+          "relation": "与本组的其他词共同解释“想象承诺只有在违约有代价时才可信；押金、合同和毁船都是锁定行动的办法。”；本词在原文 Why Empty Words Fail: Credible Commitments and Burning Your Bridges · P6 中承担“回旋、调整的余地”这一语义角色。",
+          "primary": true
+        },
+        {
+          "noteId": 1797660192422,
+          "term": "escrow",
+          "branch": "把承诺变得可信",
+          "gloss": "第三方托管账户",
+          "relation": "escrow account 由中立第三方按约定暂存资金，条件满足后再放款；它和 deposits、contracts 一样能降低违约担忧，但不是普通押金的同义词。"
+        }
+      ]
+    },
+    {
+      "id": "focal-coordination",
+      "topic": "焦点与协调",
+      "title": "焦点与协调",
+      "anchor": "想象两个人不能通信，却要在同一地点相遇；显眼的共同线索能帮助协调。",
+      "updated": "2026-12-18",
+      "nodes": [
+        {
+          "noteId": 1797259641503,
+          "term": "booth",
+          "branch": "显眼线索与协调",
+          "gloss": "问讯亭、服务台",
+          "relation": "与本组的其他词共同解释“想象两个人不能通信，却要在同一地点相遇；显眼的共同线索能帮助协调。”；本词在原文 Meeting Without a Word: Focal Points and Coordination Games · P1 中承担“问讯亭、服务台”这一语义角色。",
+          "primary": true
+        },
+        {
+          "noteId": 1797260365659,
+          "term": "symmetry",
+          "branch": "显眼线索与协调",
+          "gloss": "对称；此处类比双方份额对等",
+          "relation": "与本组的其他词共同解释“想象两个人不能通信，却要在同一地点相遇；显眼的共同线索能帮助协调。”；本词在原文 Meeting Without a Word: Focal Points and Coordination Games · P2 中承担“对称；此处类比双方份额对等”这一语义角色。",
+          "primary": true
+        },
+        {
+          "noteId": 1797260337536,
+          "term": "stands out",
+          "branch": "显眼线索与协调",
+          "gloss": "显眼、跳出来",
+          "relation": "与本组的其他词共同解释“想象两个人不能通信，却要在同一地点相遇；显眼的共同线索能帮助协调。”；本词在原文 Meeting Without a Word: Focal Points and Coordination Games · P2 中承担“显眼、跳出来”这一语义角色。",
+          "primary": true
+        },
+        {
+          "noteId": 1797260485984,
+          "term": "salient",
+          "branch": "显眼线索与协调",
+          "gloss": "突出且容易注意到的",
+          "relation": "与本组的其他词共同解释“想象两个人不能通信，却要在同一地点相遇；显眼的共同线索能帮助协调。”；本词在原文 Meeting Without a Word: Focal Points and Coordination Games · P3 中承担“突出且容易注意到的”这一语义角色。",
+          "primary": true
+        },
+        {
+          "noteId": 1797260480658,
+          "term": "unmistakably",
+          "branch": "显眼线索与协调",
+          "gloss": "明显得不会弄错地",
+          "relation": "与本组的其他词共同解释“想象两个人不能通信，却要在同一地点相遇；显眼的共同线索能帮助协调。”；本词在原文 Meeting Without a Word: Focal Points and Coordination Games · P3 中承担“明显得不会弄错地”这一语义角色。",
+          "primary": true
+        },
+        {
+          "noteId": 1797260633486,
+          "term": "prominent",
+          "branch": "显眼线索与协调",
+          "gloss": "显眼的、突出的",
+          "relation": "与本组的其他词共同解释“想象两个人不能通信，却要在同一地点相遇；显眼的共同线索能帮助协调。”；本词在原文 Meeting Without a Word: Focal Points and Coordination Games · P4 中承担“显眼的、突出的”这一语义角色。",
+          "primary": true
+        },
+        {
+          "noteId": 1797260832937,
+          "term": "deadlock",
+          "branch": "显眼线索与协调",
+          "gloss": "僵局",
+          "relation": "与本组的其他词共同解释“想象两个人不能通信，却要在同一地点相遇；显眼的共同线索能帮助协调。”；本词在原文 Meeting Without a Word: Focal Points and Coordination Games · P5 中承担“僵局”这一语义角色。",
+          "primary": true
+        },
+        {
+          "noteId": 1797260821160,
+          "term": "haggling",
+          "branch": "显眼线索与协调",
+          "gloss": "反复讨价还价",
+          "relation": "与本组的其他词共同解释“想象两个人不能通信，却要在同一地点相遇；显眼的共同线索能帮助协调。”；本词在原文 Meeting Without a Word: Focal Points and Coordination Games · P5 中承担“反复讨价还价”这一语义角色。",
+          "primary": true
+        },
+        {
+          "noteId": 1797260810587,
+          "term": "optimal",
+          "branch": "显眼线索与协调",
+          "gloss": "在给定条件下最优的",
+          "relation": "与本组的其他词共同解释“想象两个人不能通信，却要在同一地点相遇；显眼的共同线索能帮助协调。”；本词在原文 Meeting Without a Word: Focal Points and Coordination Games · P5 中承担“在给定条件下最优的”这一语义角色。",
+          "primary": true
+        }
+      ]
+    },
+    {
+      "id": "trade",
+      "topic": "贸易与组合",
+      "title": "贸易与组合",
+      "anchor": "想象两个人各自生产面包和果酱，交换后得到比单独生产更多的组合。",
+      "updated": "2026-12-18",
+      "nodes": [
+        {
+          "noteId": 1797257779867,
+          "term": "jars",
+          "branch": "P2 关键概念",
+          "gloss": "罐、广口瓶（复数）",
+          "relation": "与本组的其他词共同解释“想象两个人各自生产面包和果酱，交换后得到比单独生产更多的组合。”；本词在原文 Why Trade Can Make the Pie Bigger · P2 中承担“罐、广口瓶（复数）”这一语义角色。",
+          "primary": true
+        },
+        {
+          "noteId": 1797258455369,
+          "term": "bundles",
+          "branch": "P5 关键概念",
+          "gloss": "商品组合",
+          "relation": "与本组的其他词共同解释“想象两个人各自生产面包和果酱，交换后得到比单独生产更多的组合。”；本词在原文 Why Trade Can Make the Pie Bigger · P5 中承担“商品组合”这一语义角色。",
+          "primary": true
+        }
+      ]
+    },
+    {
+      "id": "price-elasticity",
+      "topic": "价格弹性",
+      "title": "价格弹性",
+      "anchor": "想象店主涨价后观察销量变化；弹性衡量需求对价格变化的反应。",
+      "updated": "2026-12-18",
+      "nodes": [
+        {
+          "noteId": 1797249500853,
+          "term": "catches",
+          "branch": "P7 关键概念",
+          "gloss": "限制、潜在问题（复数）",
+          "relation": "与本组的其他词共同解释“想象店主涨价后观察销量变化；弹性衡量需求对价格变化的反应。”；本词在原文 第 5 课｜价格弹性：为什么有些商品一涨价就滞销，有些却照样畅销？ · P7 中承担“限制、潜在问题（复数）”这一语义角色。",
+          "primary": true
+        },
+        {
+          "noteId": 1796898719439,
+          "term": "elasticity",
+          "branch": "反应程度",
+          "gloss": "需求对价格变化的反应程度",
+          "relation": "与 catches 同属价格弹性语境；弹性描述反应大小。"
+        },
+        {
+          "noteId": 1796898069377,
+          "term": "offset",
+          "branch": "反应程度",
+          "gloss": "抵消",
+          "relation": "与价格变化的方向比较，说明一个变化可能抵消另一个。"
+        },
+        {
+          "noteId": 1796897440940,
+          "term": "surplus",
+          "branch": "反应程度",
+          "gloss": "过剩",
+          "relation": "价格调整后仍可能留下卖不掉的库存。"
+        }
+      ]
+    },
+    {
+      "id": "trust-game",
+      "topic": "博弈心理学",
+      "title": "信任博弈：先付出与回报",
+      "anchor": "想象你先把钱借给朋友，对方可以决定还多少；在没有保证的情况下，你什么时候敢先交钱？",
+      "updated": "2026-12-20",
+      "nodes": [
+        {
+          "noteId": 1797657980674,
+          "term": "tripled",
+          "branch": "投资与返还",
+          "gloss": "增至三倍的",
+          "relation": "实验者把 A 送出的金额变成三倍，B 才决定返还多少；tripled 描述金额变化，不是 A 自己投了三次。",
+          "primary": true
+        },
+        {
+          "noteId": 1797658313365,
+          "term": "standstill",
+          "branch": "倒推的预测",
+          "gloss": "僵持、停滞",
+          "relation": "如果 B 只追求自己的钱，A 预期拿不回钱便会一开始什么也不送，模型因此预测 standstill；这是理论预测，不是实验实际结果。",
+          "primary": true
+        },
+        {
+          "noteId": 1797659629395,
+          "term": "trustee",
+          "branch": "人和随机装置",
+          "gloss": "受托人；受托处理事务的人",
+          "relation": "Bohnet 和 Zeckhauser 用 human trustee 对比赔率相同的随机装置，检查人们是否更怕来自真人伙伴的背叛。",
+          "primary": true
+        },
+        {
+          "noteId": 1797660056529,
+          "term": "nudge",
+          "branch": "互惠的心理推力",
+          "gloss": "心理推动；轻轻促使",
+          "relation": "适度转出并由实验者翻三倍，会给接收者一种回报公平伙伴的心理推力；nudge 提高某种倾向，不等于强迫。",
+          "primary": true
+        },
+        {
+          "noteId": 1797660192422,
+          "term": "escrow",
+          "branch": "降低违约担忧",
+          "gloss": "第三方托管账户",
+          "relation": "在文章结尾，合同、escrow accounts 和公开评价都能降低害怕被背叛的程度；escrow 是制度保障，不代表对方更慷慨。",
+          "primary": true
+        }
+      ]
     }
   ]
 }

@@ -1,0 +1,1483 @@
+{
+  "id": "knowledge-economics-019",
+  "title": "Booms, Busts, and Contagion: Why Expansions Overheat and Recessions Spread",
+  "level": "经济学 · 第 19 课",
+  "subtitle": "经济周期 · 家庭债务、明斯基时刻、节俭悖论与衰退认定",
+  "knowledgeCourse": "economics",
+  "exam": {
+    "type": "other"
+  },
+  "authorship": {
+    "assistant": "Antigravity"
+  },
+  "source": {
+    "kind": "original",
+    "materialLabel": "宏观经济学 · 金融脆弱性假说、家庭去杠杆、节俭悖论与衰退认定标准",
+    "passageLabel": "第 19 课 · 经济周期与衰退：繁荣为什么会过热，萧条又怎样传染？",
+    "publisher": "参考 Atif Mian & Amir Sufi (2011 American Economic Review)、Hyman P. Minsky (1992 Levy Economics Institute Working Paper No. 74)、John Maynard Keynes (1936 The General Theory) 及美国全国经济研究所（NBER）经济周期测定委员会官方方法说明",
+    "library": [
+      {
+        "url": "https://doi.org/10.1257/aer.101.5.2132",
+        "label": "Atif Mian & Amir Sufi (2011) · American Economic Review 101(5): 2132–2156: House Prices, Home Equity-Based Borrowing, and the US Household Leverage Crisis"
+      },
+      {
+        "url": "https://www.nber.org/research/business-cycle-dating",
+        "label": "National Bureau of Economic Research (NBER) · Business Cycle Dating Committee (Depth, Diffusion, and Duration)"
+      }
+    ],
+    "setNumberNote": "本课以 Mian 与 Sufi (2011 AER) 对 2002–2008 年美国家庭房屋净值借贷与县级消费断崖的实证研究切入，结合 Hyman Minsky 的金融不稳定假说（对冲型、投机型与庞氏型融资）解释为什么长期稳定本身反而孕育脆弱杠杆与“明斯基时刻”；随后借 Keynes 的“节俭悖论”讲清资产负债表收缩如何向本地餐饮零售传染，并对照美国 NBER 官方三维度标准（深度、广度、持续时间）澄清“两季 GDP 负增长即衰退”的流行误解（如 2022 上半年）。"
+  },
+  "paragraphs": [
+    {
+      "label": "P1",
+      "sentences": [
+        {
+          "sid": "p1s1",
+          "html": "Between 2002 and 2006, surging American home prices tempted millions of homeowners to borrow heavily against their rising home equity to remodel kitchens, buy cars, and boost everyday spending."
+        },
+        {
+          "sid": "p1s2",
+          "html": "When housing prices crashed after 2006, that paper wealth vanished overnight, while every dollar of mortgage debt remained locked in nominal terms."
+        },
+        {
+          "sid": "p1s3",
+          "html": "In a landmark 2011 American Economic Review study, economists Atif Mian and Amir Sufi compared county-level data across the United States and uncovered a stark link."
+        },
+        {
+          "sid": "p1s4",
+          "html": "Heavily indebted counties slashed consumer spending far more steeply, triggering wave after wave of layoffs at local restaurants and retail shops that had never touched a risky mortgage."
+        }
+      ]
+    },
+    {
+      "label": "P2",
+      "sentences": [
+        {
+          "sid": "p2s1",
+          "html": "Why do long economic expansions repeatedly accumulate such dangerous debt before anyone hears an alarm?"
+        },
+        {
+          "sid": "p2s2",
+          "html": "Economist Hyman Minsky offered an unsettling answer in his Financial Instability Hypothesis: stability itself quietly sows the seeds of the next crash."
+        },
+        {
+          "sid": "p2s3",
+          "html": "After years of calm growth, borrowers and lenders drift from safe hedge finance—where income covers principal and interest—into speculative finance that must constantly roll over maturing debt."
+        },
+        {
+          "sid": "p2s4",
+          "html": "At the peak of optimism, markets fill up with fragile Ponzi finance, where borrowers cannot even pay interest out of income and survive only if asset prices keep rising."
+        }
+      ]
+    },
+    {
+      "label": "P3",
+      "sentences": [
+        {
+          "sid": "p3s1",
+          "html": "Once balance sheets stretch that thin, it takes no historic disaster to knock down the dominoes."
+        },
+        {
+          "sid": "p3s2",
+          "html": "A routine rate hike, softer corporate profits, or a pause in house-price gains can trigger a sudden Minsky moment."
+        },
+        {
+          "sid": "p3s3",
+          "html": "Cash-strapped borrowers rush to sell assets at the same time to meet fixed debt payments, pushing prices down even further."
+        },
+        {
+          "sid": "p3s4",
+          "html": "Falling collateral values then force banks to tighten lending across the board, starving even sound firms of credit and turning a localized drop into a nationwide slump."
+        }
+      ]
+    },
+    {
+      "label": "P4",
+      "sentences": [
+        {
+          "sid": "p4s1",
+          "html": "That balance-sheet squeeze explains how trouble jumps from Wall Street onto neighborhood main streets."
+        },
+        {
+          "sid": "p4s2",
+          "html": "At the center of contagion sits a clash between individual prudence and collective survival that John Maynard Keynes called the paradox of thrift."
+        },
+        {
+          "sid": "p4s3",
+          "html": "When storm clouds gather, trimming expenses and hoarding cash looks entirely sensible for any single family or firm."
+        },
+        {
+          "sid": "p4s4",
+          "html": "Yet because one person's spending is another person's paycheck, when everyone tightens their belt at once, total sales collapse, layoffs multiply, and society ends up poorer rather than safer."
+        }
+      ]
+    },
+    {
+      "label": "P5",
+      "sentences": [
+        {
+          "sid": "p5s1",
+          "html": "Because downturns hit industries unevenly, deciding when an economy has officially entered a recession is subtler than TV headlines imply."
+        },
+        {
+          "sid": "p5s2",
+          "html": "Popular commentary often relies on a tidy shortcut: two consecutive quarters of negative GDP growth."
+        },
+        {
+          "sid": "p5s3",
+          "html": "In the United States, however, the National Bureau of Economic Research Business Cycle Dating Committee explicitly rejects that mechanical rule."
+        },
+        {
+          "sid": "p5s4",
+          "html": "Instead, it weighs depth, diffusion, and duration across jobs, income, sales, and production—explaining why early 2022, despite two mild GDP dips alongside brisk hiring, was not declared a recession."
+        }
+      ]
+    },
+    {
+      "label": "P6",
+      "sentences": [
+        {
+          "sid": "p6s1",
+          "html": "These frameworks map the anatomy of booms and busts far more sharply, yet macroeconomists still debate where the hardest boundaries lie."
+        },
+        {
+          "sid": "p6s2",
+          "html": "Real recessions rarely share one neat cause: some erupt from household debt bubbles like 2008, while others stem from energy shocks, aggressive rate hikes, or sudden pandemics like 2020."
+        },
+        {
+          "sid": "p6s3",
+          "html": "Worse still, distinguishing healthy innovation from Ponzi-style excess in real time remains notoriously hard, and aggressive rescues risk encouraging the next wave of leverage."
+        },
+        {
+          "sid": "p6s4",
+          "html": "Business cycles endure precisely because shifting expectations, fixed debt contracts, and interconnected spending keep turning calm expansions into fragile bets."
+        }
+      ]
+    }
+  ],
+  "questions": [],
+  "sentenceAnalysis": {
+    "p1s1": {
+      "translation": "2002 年至 2006 年间，飙升的美国房价诱使数百万房主以不断看涨的房屋净值为抵押大举借债，用来翻修厨房、购置汽车并推高日常消费。",
+      "plainExplain": "说白了：2008 年次贷危机前几年，美国房价蹭蹭涨，很多人觉得自家房子值钱了，就把涨出来的那部分市值拿去银行抵押再借一笔钱，拿来装厨房、换新车、满世界花。这句用极其具体的家庭消费画面开场，还原危机前夜的真实加杠杆狂潮。",
+      "readingSteps": [
+        {
+          "role": "时间状语",
+          "en": "Between 2002 and 2006,",
+          "zh": "2002 年至 2006 年间，"
+        },
+        {
+          "role": "主句主干",
+          "en": "surging American home prices tempted millions of homeowners to borrow heavily against their rising home equity",
+          "zh": "飙升的美国房价诱使数百万房主拿看涨的房屋净值大举抵押借贷，"
+        },
+        {
+          "role": "不定式目的状语（三项并列）",
+          "en": "to remodel kitchens, buy cars, and boost everyday spending.",
+          "zh": "用来翻修厨房、买车并增加日常开支。"
+        }
+      ],
+      "vocab": [
+        {
+          "word": "tempt",
+          "pos": "v.",
+          "zh": "诱使；吸引（去做有风险的事）",
+          "note": "搭配 tempt sb. to do，精准传递出“房价暴涨让人按捺不住提前透支”的心理诱惑"
+        },
+        {
+          "word": "remodel",
+          "pos": "v.",
+          "zh": "翻修；改造（房屋结构）",
+          "note": "re-（重新）+ model（造型），美式英语高频词，指给厨房或住宅重新装修升级"
+        }
+      ],
+      "phrases": [
+        {
+          "en": "borrow against",
+          "zh": "以……作抵押来借钱",
+          "note": "金融核心介词搭配：against 表示“拿某项资产作担保/抵押品”"
+        },
+        {
+          "en": "home equity",
+          "zh": "房屋净值（房子当前市价减去未还房贷的余额）",
+          "note": "房价上涨会让房屋净值迅速变厚，银行据此批出房屋净值贷款"
+        }
+      ],
+      "grammar": [
+        {
+          "label": "tempt sb. to do + 目的不定式并列省 to 结构",
+          "tag": "省略陷阱",
+          "focus": "tempted millions of homeowners to borrow heavily against their rising home equity to remodel kitchens, buy cars, and boost everyday spending",
+          "body": "句中有两层不定式：第一层 to borrow ... 作 tempted 的宾语补足语；第二层 to remodel ..., buy ..., and boost ... 表借钱的目的，后两个动词 buy 和 boost 承前省略了不定式符号 to，不可误判为主句谓语。"
+        }
+      ]
+    },
+    "p1s2": {
+      "translation": "当 2006 年后房价崩盘时，那笔账面财富一夜之间人间蒸发，而每一美元的按揭债务却仍按名义金额死死锁在账上。",
+      "plainExplain": "说白了：这就是债务最残忍的“不对称性”——房子涨价时你以为赚了 20 万，房价暴跌时这 20 万瞬间没影了，但欠银行的那 20 万合同白纸黑字一分钱都不会跟着打折！这句把危机最痛的财务杠杆瞬间点穿。",
+      "readingSteps": [
+        {
+          "role": "When 时间状语从句",
+          "en": "When housing prices crashed after 2006,",
+          "zh": "当 2006 年之后房价崩盘时，"
+        },
+        {
+          "role": "主句第一分句",
+          "en": "that paper wealth vanished overnight,",
+          "zh": "那笔账面财富一夜之间蒸发，"
+        },
+        {
+          "role": "while 强对比分句",
+          "en": "while every dollar of mortgage debt remained locked in nominal terms.",
+          "zh": "而每一美元的房贷债务却仍按名义金额死死锁定。"
+        }
+      ],
+      "vocab": [
+        {
+          "word": "vanish",
+          "pos": "v.",
+          "zh": "突然消失；蒸发",
+          "note": "与 overnight（一夜之间）搭配，突出资产泡沫破裂时账面净值归零之快"
+        },
+        {
+          "word": "nominal",
+          "pos": "adj.",
+          "zh": "名义上的；按合同票面金额的",
+          "note": "这里指无论房子贬值多少，债务合同上写明的美元本金数额纹丝不动"
+        }
+      ],
+      "phrases": [
+        {
+          "en": "paper wealth",
+          "zh": "账面财富；纸面富贵",
+          "note": "未变现的房产或股票涨价收益，一旦市场暴跌极易化为乌有"
+        },
+        {
+          "en": "in nominal terms",
+          "zh": "按名义金额计算",
+          "note": "经济学高频短语，对应前文 in terms of 结构，点明债务契约的刚性"
+        }
+      ],
+      "grammar": [
+        {
+          "label": "while 引导尖锐对比分句 + remain + 过去分词表状态",
+          "tag": "重点复现",
+          "focus": "that paper wealth vanished overnight, while every dollar of mortgage debt remained locked in nominal terms",
+          "body": "连词 while 在此表鲜明对照（“然而”）而非单纯“同时”；系动词 remained 后接过去分词 locked 作表语，突出债务合同“被死死锁住、不会随房价自动减免”的刚性状态。"
+        }
+      ]
+    },
+    "p1s3": {
+      "translation": "在 2011 年发表于《美国经济评论》的一项里程碑式研究中，经济学家阿蒂夫·米安和阿米尔·苏菲对比了全美各县的数据，揭示了一个触目惊心的关联。",
+      "plainExplain": "说白了：这不是泛泛而谈的大道理，两位顶刊经济学家真刀真枪把美国几千个县的家庭借债和消费数据拉出来逐一比对，挖出了 2008 年大衰退最铁的实证线索。这句抛出硬核权威研究，引出下一句的震撼发现。",
+      "readingSteps": [
+        {
+          "role": "文献出处状语",
+          "en": "In a landmark 2011 American Economic Review study,",
+          "zh": "在 2011 年《美国经济评论》一项里程碑式研究中，"
+        },
+        {
+          "role": "主句第一谓语",
+          "en": "economists Atif Mian and Amir Sufi compared county-level data across the United States",
+          "zh": "经济学家米安和苏菲对比了美国各地的县级数据，"
+        },
+        {
+          "role": "并列第二谓语",
+          "en": "and uncovered a stark link.",
+          "zh": "并揭示了一个鲜明惊人的关联。"
+        }
+      ],
+      "vocab": [
+        {
+          "word": "uncover",
+          "pos": "v.",
+          "zh": "发掘；揭示（隐藏规律）",
+          "note": "un- + cover（掀开盖子），学术写作中常指通过细颗粒度数据揭露被总量掩盖的真相"
+        },
+        {
+          "word": "stark",
+          "pos": "adj.",
+          "zh": "鲜明的；触目惊心的",
+          "note": "修饰 link 或 contrast，强调高负债县与低负债县之间的结果差异极其悬殊"
+        }
+      ],
+      "phrases": [
+        {
+          "en": "county-level data",
+          "zh": "县级细颗粒度数据",
+          "note": "用各县横向对比代替只看全国平均数，是现代微观实证宏观研究的核心突破"
+        },
+        {
+          "en": "across the United States",
+          "zh": "遍及美国各地；全美范围内",
+          "note": "介词 across 强调样本覆盖面极广，并非挑选个别地区"
+        }
+      ],
+      "grammar": [
+        {
+          "label": "双谓语叙事句 + 复合形容词 county-level 前置修饰",
+          "tag": "重点复现",
+          "focus": "economists Atif Mian and Amir Sufi compared county-level data across the United States and uncovered a stark link",
+          "body": "主语两位学者共享 compared 和 uncovered 两个并列过去时谓语，精准还原“对比数据 → 发现机制”的实证过程；连字符复合词 county-level 作前置定语修饰不可数名词 data。"
+        }
+      ]
+    },
+    "p1s4": {
+      "translation": "负债沉重的县大幅削减了居民消费支出，在当地那些从未碰过一笔高风险房贷的餐馆和零售店引发了一波又一波裁员。",
+      "plainExplain": "说白了：最扎心的实证结论来了——房价一跌，背了一身债的家庭只能死命省钱不逛街、不下馆子，结果倒霉的不仅是华尔街银行，更是县城里老老实实开餐馆、卖衣服、从没沾过次贷的普通店主和员工！这句完美回答了“萧条怎么传染”。",
+      "readingSteps": [
+        {
+          "role": "主句主干",
+          "en": "Heavily indebted counties slashed consumer spending far more steeply,",
+          "zh": "负债沉重的县削减消费支出的幅度要陡峭得多，"
+        },
+        {
+          "role": "现在分词结果状语",
+          "en": "triggering wave after wave of layoffs at local restaurants and retail shops",
+          "zh": "在当地餐馆与零售店引发了一波又一波裁员，"
+        },
+        {
+          "role": "that 定语从句（限定无辜波及范围）",
+          "en": "that had never touched a risky mortgage.",
+          "zh": "而这些商铺从未沾染过一笔高风险房贷。"
+        }
+      ],
+      "vocab": [
+        {
+          "word": "indebted",
+          "pos": "adj.",
+          "zh": "负债累累的",
+          "note": "in- + debt + -ed（注意 b 不发音），heavily indebted 指家庭债务杠杆极高"
+        },
+        {
+          "word": "layoff",
+          "pos": "n.",
+          "zh": "裁员；解雇",
+          "note": "由动词短语 lay off 合成的名词，特指企业因经营萎缩而非员工过错进行的裁员"
+        }
+      ],
+      "phrases": [
+        {
+          "en": "wave after wave of",
+          "zh": "一波又一波的；接连不断的",
+          "note": "名词 + after + 同名词结构，形象刻画衰退从消费端向就业端层层传导的连环冲击"
+        },
+        {
+          "en": "far more steeply",
+          "zh": "陡峭得多；幅度剧烈得多",
+          "note": "比较级暗含与“低负债县”的横向对照，far 大幅强化落差感"
+        }
+      ],
+      "grammar": [
+        {
+          "label": "现在分词结果状语 + 过去完成时定语从句凸显无辜传染",
+          "tag": "重点复现",
+          "focus": "triggering wave after wave of layoffs at local restaurants and retail shops that had never touched a risky mortgage",
+          "body": "triggering ... 作整个前句砍消费的结果状语；末尾 that 定语从句修饰 local restaurants and retail shops，刻意使用过去完成时 had never touched（截至裁员发生前从未碰过），极大强化衰退跨行业传染的反差。"
+        }
+      ]
+    },
+    "p2s1": {
+      "translation": "为什么漫长的经济扩张总会在任何人听见警报之前，一再积攒出如此危险的债务？",
+      "plainExplain": "说白了：看到 2008 年那么惨，你肯定会纳闷——既然高负债这么危险，大家为什么好日子过久了就一次次忘了疼、拼命借钱加杠杆？这句顺理成章地提出全课第二大核心问题，引出天才经济学家明斯基的理论。",
+      "readingSteps": [
+        {
+          "role": "主句疑问主干",
+          "en": "Why do long economic expansions repeatedly accumulate such dangerous debt",
+          "zh": "为什么漫长的经济扩张会反复积聚起如此危险的债务，"
+        },
+        {
+          "role": "before 时间状语从句",
+          "en": "before anyone hears an alarm?",
+          "zh": "在任何人听到警报声之前？"
+        }
+      ],
+      "vocab": [
+        {
+          "word": "expansion",
+          "pos": "n.",
+          "zh": "经济扩张期；繁荣阶段",
+          "note": "经济周期标准术语，与 contraction（收缩期）/ recession（衰退期）成对出现"
+        },
+        {
+          "word": "accumulate",
+          "pos": "v.",
+          "zh": "逐步累积；越积越多",
+          "note": "精准点出风险不是一夜冒出来的，而是在漫长繁荣中悄悄叠高"
+        }
+      ],
+      "phrases": [
+        {
+          "en": "hear an alarm",
+          "zh": "听到警报；察觉危险信号",
+          "note": "比喻在泡沫破裂前，市场参与者普遍沉浸在太平盛世的错觉里毫无防备"
+        },
+        {
+          "en": "such dangerous debt",
+          "zh": "如此危险的债务（回指 P1 的房屋净值高杠杆）",
+          "note": "such 直接修饰不可数名词 debt，承接上段具体案例"
+        }
+      ],
+      "grammar": [
+        {
+          "label": "一般现在时表达历史规律 + before 时间从句设问",
+          "tag": "重点复现",
+          "focus": "Why do long economic expansions repeatedly accumulate such dangerous debt before anyone hears an alarm",
+          "body": "副词 repeatedly 配合一般现在时 do ... accumulate 说明这不是 2008 年单次偶发事故，而是资本主义金融周期反复重演的内在规律；before 从句把“危险悄悄积攒”与“迟到的危机警报”的时间差摆在台前。"
+        }
+      ]
+    },
+    "p2s2": {
+      "translation": "经济学家海曼·明斯基在他的《金融不稳定假说》中给出了一个令人不安的答案：正是“稳定本身”悄悄埋下了下一场崩盘的种子。",
+      "plainExplain": "说白了：明斯基的洞见太颠覆了——大家总以为危机都是突发黑天鹅砸下来的，明斯基却说不对，恰恰是“太安稳、太赚钱的好日子”把大家麻痹了，让人越赌越大，所以繁荣自己孕育了崩盘！这句亮出整段灵魂金句。",
+      "readingSteps": [
+        {
+          "role": "主句主干",
+          "en": "Economist Hyman Minsky offered an unsettling answer in his Financial Instability Hypothesis:",
+          "zh": "经济学家海曼·明斯基在《金融不稳定假说》中给出了一个令人不安的答案："
+        },
+        {
+          "role": "冒号后核心论断",
+          "en": "stability itself quietly sows the seeds of the next crash.",
+          "zh": "稳定本身正悄悄播下下一场崩盘的种子。"
+        }
+      ],
+      "vocab": [
+        {
+          "word": "unsettling",
+          "pos": "adj.",
+          "zh": "令人不安的；打破舒适幻觉的",
+          "note": "因为这意味着越看似太平无事的繁荣，往往越需要提高警惕"
+        },
+        {
+          "word": "hypothesis",
+          "pos": "n.",
+          "zh": "假说；系统理论框架",
+          "note": "Financial Instability Hypothesis（简称 FIH）是明斯基最著名的代表作"
+        }
+      ],
+      "phrases": [
+        {
+          "en": "sow the seeds of",
+          "zh": "埋下……的隐患；播下……的种子",
+          "note": "经典隐喻表达，常用于说明今天的繁荣或政策暗藏未来的危机根源"
+        },
+        {
+          "en": "stability itself",
+          "zh": "正是稳定本身",
+          "note": "反身代词 itself 紧跟名词作同位语强调，凸显“不是外部破坏，而是稳定自己反噬自己”"
+        }
+      ],
+      "grammar": [
+        {
+          "label": "反身代词 itself 作同位语强化主语 + 冒号揭示核心命题",
+          "tag": "重点复现",
+          "focus": "stability itself quietly sows the seeds of the next crash",
+          "body": "冒号后一句直接摊开 unsettling answer 的精髓；反身代词 itself 修饰抽象名词 stability 表示“恰恰是稳定本身”，强调金融脆弱性是内生（endogenous）而非外来的。"
+        }
+      ]
+    },
+    "p2s3": {
+      "translation": "经过多年平稳增长后，借款人与放贷机构会从稳健的“对冲型融资”——即日常收入足以覆盖本金和利息——慢慢滑向必须不断借新还旧的“投机型融资”。",
+      "plainExplain": "说白了：好日子过久了，没人违约，大家胆子就肥了——起初做生意借钱，赚的钱够还本金也够还利息（对冲型）；后来觉得赚钱太容易，开始只顾着赚的钱够付利息就行，本金到期了再找银行续贷滚下去（投机型）。这句讲清明斯基杠杆升级的前两级台阶。",
+      "readingSteps": [
+        {
+          "role": "时间状语",
+          "en": "After years of calm growth,",
+          "zh": "经历多年平稳增长后，"
+        },
+        {
+          "role": "主句主干（起点）",
+          "en": "borrowers and lenders drift from safe hedge finance—",
+          "zh": "借款人与放贷方会从稳健的“对冲型融资”悄然漂移——"
+        },
+        {
+          "role": "破折号插入定语从句",
+          "en": "where income covers principal and interest—",
+          "zh": "在这种融资中日常收入足以覆盖本金与利息——"
+        },
+        {
+          "role": "漂移终点 + 定语从句",
+          "en": "into speculative finance that must constantly roll over maturing debt.",
+          "zh": "滑向必须不断借新还旧、续期到期债务的“投机型融资”。"
+        }
+      ],
+      "vocab": [
+        {
+          "word": "drift",
+          "pos": "v.",
+          "zh": "不知不觉滑向；逐渐漂移",
+          "note": "极其传神的动词：没人故意找死，而是在乐观气氛里温水煮青蛙般一步步滑向高杠杆"
+        },
+        {
+          "word": "maturing",
+          "pos": "adj.",
+          "zh": "即将到期的",
+          "note": "源自金融词 maturity（到期日），maturing debt 即即将到期需要偿还本金的旧债"
+        }
+      ],
+      "phrases": [
+        {
+          "en": "drift from A into B",
+          "zh": "不知不觉从 A 滑向 B",
+          "note": "跨度较长的介词框架，阅读时跨越破折号插入语直接把 from 与 into 连起来看"
+        },
+        {
+          "en": "hedge finance",
+          "zh": "对冲型融资（明斯基最安全的第一阶段）",
+          "note": "日常经营现金流既还得了利息也还得了本金，抗风险能力最强"
+        },
+        {
+          "en": "roll over",
+          "zh": "（债务）展期；借新还旧",
+          "note": "金融必知动词短语：到期还不清本金，只能再借一笔新贷款把旧债顶上"
+        }
+      ],
+      "grammar": [
+        {
+          "label": "长跨度 from A — 插入定语从句 — into B 路径结构",
+          "tag": "重点复现",
+          "focus": "drift from safe hedge finance—where income covers principal and interest—into speculative finance that must constantly roll over maturing debt",
+          "body": "本句骨架其实是简洁的 drift from A into B；中间双破折号里的 where 从句用来解释 A（safe hedge finance），末尾 that 从句用来界定 B（speculative finance），先跨过破折号把 from ... into ... 扣牢就不会读散。"
+        }
+      ]
+    },
+    "p2s4": {
+      "translation": "到了乐观情绪的顶点，市场便充斥着脆弱的“庞氏型融资”——借款人连利息都无法靠收入偿还，唯有指望资产价格持续上涨才能苟延残喘。",
+      "plainExplain": "说白了：走到最疯狂的第三级台阶（庞氏型），借款人赚的钱连利息都付不起，全靠“房子/股票明年肯定还会涨，我拿涨出来的价钱再去借更多钱补窟窿”撑着！只要涨势停一天，游戏立刻穿帮。这句补全了明斯基三阶段最危险的终点。",
+      "readingSteps": [
+        {
+          "role": "时间/程度状语",
+          "en": "At the peak of optimism,",
+          "zh": "在乐观情绪的巅峰，"
+        },
+        {
+          "role": "主句主干",
+          "en": "markets fill up with fragile Ponzi finance,",
+          "zh": "市场上充斥着脆弱的“庞氏型融资”，"
+        },
+        {
+          "role": "where 非限制性定语从句（并列两项特征）",
+          "en": "where borrowers cannot even pay interest out of income and survive only if asset prices keep rising.",
+          "zh": "在这种状态下借款人连靠收入付息都做不到，唯有资产价格不断上涨才能勉强存活。"
+        }
+      ],
+      "vocab": [
+        {
+          "word": "optimism",
+          "pos": "n.",
+          "zh": "乐观情绪；盲目看涨心态",
+          "note": "at the peak of optimism 指繁荣最高点、人人都以为资产只涨不跌的时刻"
+        },
+        {
+          "word": "fragile",
+          "pos": "adj.",
+          "zh": "脆弱不堪的；一碰就碎的",
+          "note": "修饰 Ponzi finance，点明这种高杠杆结构毫无抗波动能力"
+        }
+      ],
+      "phrases": [
+        {
+          "en": "fill up with",
+          "zh": "被……塞满；充斥着",
+          "note": "带副词小品词 up 的动词短语，比 contain 更具“泡沫已经堆满整个系统”的画面感"
+        },
+        {
+          "en": "out of income",
+          "zh": "从日常收入中（支取付款）",
+          "note": "介词 out of 表示资金来源，cannot even pay interest out of income 是庞氏融资的精准定义"
+        },
+        {
+          "en": "only if",
+          "zh": "唯有当……才；只有在……条件下",
+          "note": "极严格的必要条件限定，强调一旦资产价格停涨就会瞬间失血"
+        }
+      ],
+      "grammar": [
+        {
+          "label": "where 非限制性定语从句 + only if 严格生存条件",
+          "tag": "限定词避坑",
+          "focus": "where borrowers cannot even pay interest out of income and survive only if asset prices keep rising",
+          "body": "关系副词 where 修饰抽象金融形态 Ponzi finance（相当于 in which）；从句内主语 borrowers 带出两个并列谓语 cannot even pay 和 survive，后者受 only if 严格约束，精准刻画“停涨即死”的脆弱边界。"
+        }
+      ]
+    },
+    "p3s1": {
+      "translation": "一旦资产负债表绷得如此单薄，根本不需要什么历史级大灾难，就能把整排多米诺骨牌推倒。",
+      "plainExplain": "说白了：等系统里塞满投机型和庞氏型债务时，整个经济就像搭到顶层的积木塔——不需要十级大地震，随便一阵小微风就能让它哗啦啦全塌。这句从“为什么积聚风险”切入第三段“危机怎么突然引爆”。",
+      "readingSteps": [
+        {
+          "role": "Once 条件时间从句",
+          "en": "Once balance sheets stretch that thin,",
+          "zh": "一旦资产负债表绷得那样单薄，"
+        },
+        {
+          "role": "主句主干（形式主语 it）",
+          "en": "it takes no historic disaster to knock down the dominoes.",
+          "zh": "根本不需要什么历史性的大灾难，就能把多米诺骨牌全推倒。"
+        }
+      ],
+      "vocab": [
+        {
+          "word": "stretch",
+          "pos": "v.",
+          "zh": "拉紧；透支绷到极限",
+          "note": "stretch thin 形象比喻自有资金垫子被高杠杆拉得极薄、一戳就破"
+        },
+        {
+          "word": "dominoes",
+          "pos": "n.",
+          "zh": "多米诺骨牌（比喻连锁违约崩盘）",
+          "note": "单数 domino，复数常加 -es，金融学常借用来描绘连锁违约效应"
+        }
+      ],
+      "phrases": [
+        {
+          "en": "balance sheets",
+          "zh": "资产负债表（记录资产、负债与净资产的账本）",
+          "note": "既适用于企业与银行，也适用于背负房贷的普通家庭"
+        },
+        {
+          "en": "knock down",
+          "zh": "推倒；撞塌",
+          "note": "典型动词 + 副词小品词短语，生动呈现危机连锁倒塌"
+        }
+      ],
+      "grammar": [
+        {
+          "label": "指示副词 that 修饰形容词 + 形式主语 it takes ... to do",
+          "tag": "重点复现",
+          "focus": "Once balance sheets stretch that thin, it takes no historic disaster to knock down the dominoes",
+          "body": "注意前句中的 that 不是连词，而是程度副词修饰 thin（意为“那么薄”，相当于 so thin）；主句使用形式主语结构 it takes + 名词 + to do，配否定词 no 强有力地表达“压根儿用不着大灾难”。"
+        }
+      ]
+    },
+    "p3s2": {
+      "translation": "一次寻常的加息、略显疲软的企业盈利，或是房价涨势的一次短暂停顿，都足以触发突如其来的“明斯基时刻”。",
+      "plainExplain": "说白了：不需要战争或天灾，哪怕央行常规加一次息、企业利润稍微慢一点，甚至房价仅仅是“不涨了、横盘了”，庞氏借款人的资金链立马绷断——市场瞬间从狂热翻脸成恐慌，这就是大名鼎鼎的“明斯基时刻”。",
+      "readingSteps": [
+        {
+          "role": "三项并列触发主语",
+          "en": "A routine rate hike, softer corporate profits, or a pause in house-price gains",
+          "zh": "一次常规加息、走软的企业利润，或房价涨幅的一次停顿，"
+        },
+        {
+          "role": "主句谓语与宾语",
+          "en": "can trigger a sudden Minsky moment.",
+          "zh": "都可能触发突如其来的“明斯基时刻”。"
+        }
+      ],
+      "vocab": [
+        {
+          "word": "routine",
+          "pos": "adj.",
+          "zh": "例行的；寻常的",
+          "note": "故意与上句 historic disaster 形成强烈反差：连最平常的微小变化都能点爆火药桶"
+        },
+        {
+          "word": "trigger",
+          "pos": "v.",
+          "zh": "触发；引爆",
+          "note": "高频因果动词，指扣动扳机让原本积压的风险瞬间爆发"
+        }
+      ],
+      "phrases": [
+        {
+          "en": "softer corporate profits",
+          "zh": "走软/略微放缓的企业盈利",
+          "note": "财经英语里 soft 并非“柔软”，而是指经济数据“偏弱、不及预期”"
+        },
+        {
+          "en": "Minsky moment",
+          "zh": "明斯基时刻",
+          "note": "金融市场高频词：指泡沫顶点因信用过度扩张骤然引发资产价格崩塌的拐点时刻"
+        }
+      ],
+      "grammar": [
+        {
+          "label": "or 连接三项并列单数/名词短语作主语 + can 可能性限定",
+          "tag": "限定词避坑",
+          "focus": "A routine rate hike, softer corporate profits, or a pause in house-price gains can trigger a sudden Minsky moment",
+          "body": "主语列举三个看似温和的诱因，以 or 连接说明“三者任意其一就够了”；情态动词 can 客观表达“足以触发”（而非每次加息必然崩盘），准确承接上句的脆弱前提。"
+        }
+      ]
+    },
+    "p3s3": {
+      "translation": "捉襟见肘的借款人为了偿还刚性债务纷纷在同一时间抢着变卖资产，反而把资产价格进一步砸得更低。",
+      "plainExplain": "说白了：欠债到期要还现金，手头没钱怎么办？只能卖房卖股筹钱！可要是满大街欠债的人都在同一天挂牌大甩卖，根本没人接盘，价格越砸越惨，资产缩水更厉害，逼着更多人继续贱卖——这就是自我强化的下跌踩踏。",
+      "readingSteps": [
+        {
+          "role": "主句主干",
+          "en": "Cash-strapped borrowers rush to sell assets at the same time",
+          "zh": "资金拮据的借款人同时争相抛售资产，"
+        },
+        {
+          "role": "不定式目的状语",
+          "en": "to meet fixed debt payments,",
+          "zh": "以应付刚性的还债支出，"
+        },
+        {
+          "role": "现在分词结果状语",
+          "en": "pushing prices down even further.",
+          "zh": "把资产价格进一步压得更低。"
+        }
+      ],
+      "vocab": [
+        {
+          "word": "cash-strapped",
+          "pos": "adj.",
+          "zh": "资金拮据的；手头缺现金的",
+          "note": "复合形容词，比 poor 精准：这类借款人手里可能有房子或股票，但缺立刻能还债的流动现金"
+        }
+      ],
+      "phrases": [
+        {
+          "en": "meet debt payments",
+          "zh": "按期偿还到期债务",
+          "note": "熟词僻义：meet 不是“遇见”，金融中 meet payments/obligations 意为“按时足额履约付款”"
+        },
+        {
+          "en": "push ... down even further",
+          "zh": "把……进一步砸低",
+          "note": "even 修饰比较级 further，突出集体甩卖引发的价格螺旋下跌"
+        }
+      ],
+      "grammar": [
+        {
+          "label": "不定式表目的 + 现在分词作连带恶化结果状语",
+          "tag": "重点复现",
+          "focus": "rush to sell assets at the same time to meet fixed debt payments, pushing prices down even further",
+          "body": "本句包含双重非谓语：to meet ... 交代抛售资产的紧迫目的，逗号后 pushing ... 则客观揭示集体抛售带来的恶化后果，清楚呈现债务通缩（debt deflation）螺旋的第一环。"
+        }
+      ]
+    },
+    "p3s4": {
+      "translation": "随后，抵押品价值的下跌迫使银行全面收紧信贷，连经营稳健的企业也断了资金补给，从而把局部资产下跌演变成了全国性的经济低迷。",
+      "plainExplain": "说白了：房子和股票既是大家的财富，也是去银行借钱的“抵押品”！抵押品大跌，银行自己也怕坏账，立马把所有人的贷款额度一刀切收紧，搞得本来健康经营的好企业也借不到周转资金，于是局部跌价彻底扩散成全社会大萧条。",
+      "readingSteps": [
+        {
+          "role": "主句主干",
+          "en": "Falling collateral values then force banks to tighten lending across the board,",
+          "zh": "下跌的抵押品价值随后迫使银行全面收紧放贷，"
+        },
+        {
+          "role": "第一现在分词结果状语",
+          "en": "starving even sound firms of credit",
+          "zh": "让哪怕稳健经营的好企业也断了信贷补给，"
+        },
+        {
+          "role": "第二并列现在分词结果状语",
+          "en": "and turning a localized drop into a nationwide slump.",
+          "zh": "并把局部价格下跌演变成全国性的经济低迷。"
+        }
+      ],
+      "vocab": [
+        {
+          "word": "collateral",
+          "pos": "n.",
+          "zh": "抵押品；担保资产",
+          "note": "银行放贷时用来防违约的资产保障（如房产、厂房、证券），一旦贬值就会触发信贷紧缩"
+        },
+        {
+          "word": "sound",
+          "pos": "adj.",
+          "zh": "稳健的；财务健康的",
+          "note": "熟词僻义：不是“声音”，金融中 sound firms/banks 意为“经营扎实、基本面健康的企业或银行”"
+        },
+        {
+          "word": "slump",
+          "pos": "n.",
+          "zh": "经济急剧低迷；萧条滑坡",
+          "note": "与 localized drop（局部回调）形成范围与烈度的鲜明升级对比"
+        }
+      ],
+      "phrases": [
+        {
+          "en": "across the board",
+          "zh": "全面地；无差别地一刀切",
+          "note": "地道商业短语，形容银行不再细挑好坏，把所有行业和客户的信贷统一收紧"
+        },
+        {
+          "en": "starve A of B",
+          "zh": "使 A 严重匮乏 B；切断 A 的 B 供给",
+          "note": "极富画面感的动词搭配，比 deny 更强烈地刻画健康企业被“断血”的窒息感"
+        }
+      ],
+      "grammar": [
+        {
+          "label": "双并列现在分词（starving ... and turning ...）串起连环结果",
+          "tag": "重点复现",
+          "focus": "starving even sound firms of credit and turning a localized drop into a nationwide slump",
+          "body": "主句主语为 Falling collateral values；逗号后由 and 连接的两个现在分词短语 starving ... 和 turning ... 递进呈现银行全面收贷的两步恶果，结构对称紧凑，无需另起长句。"
+        }
+      ]
+    },
+    "p4s1": {
+      "translation": "这种资产负债表挤压正好解释了金融麻烦是如何从华尔街跳到普通街区商铺街上的。",
+      "plainExplain": "说白了：上一段讲清了银行和借款人怎么被债务卡住脖子，这一句把镜头从华尔街高楼摇回老百姓楼下的小吃店和服装店，开启第四段讲“需求传染”的核心心理机制。",
+      "readingSteps": [
+        {
+          "role": "主句主干",
+          "en": "That balance-sheet squeeze explains",
+          "zh": "那种资产负债表挤压正好解释了"
+        },
+        {
+          "role": "how 宾语从句",
+          "en": "how trouble jumps from Wall Street onto neighborhood main streets.",
+          "zh": "危机如何从华尔街一路跳进普通社区的商业街。"
+        }
+      ],
+      "vocab": [
+        {
+          "word": "squeeze",
+          "pos": "n.",
+          "zh": "挤压；紧缩困境",
+          "note": "balance-sheet squeeze 指资产缩水与刚性债务双面夹击财务空间的窘境"
+        }
+      ],
+      "phrases": [
+        {
+          "en": "Wall Street",
+          "zh": "华尔街（代指金融市场与大银行）",
+          "note": "借代用法，与后半句的 main streets 构成美式经济学经典双峰对照"
+        },
+        {
+          "en": "main streets",
+          "zh": "普通社区主干商街（代指实体小商户与普通家庭经济）",
+          "note": "英语财经惯用“Wall Street vs. Main Street”比喻金融部门与实体民生的区别与联动"
+        }
+      ],
+      "grammar": [
+        {
+          "label": "回指主语 + how 引导宾语从句（from A onto B 空间迁移）",
+          "tag": "指代",
+          "focus": "That balance-sheet squeeze explains how trouble jumps from Wall Street onto neighborhood main streets",
+          "body": "主语 That balance-sheet squeeze 概括第三段整套抵押品贬值与信贷收缩链条；how 引导陈述语序宾语从句，介词短语 from ... onto ... 形象呈现危机跨部门蔓延的物理画面。"
+        }
+      ]
+    },
+    "p4s2": {
+      "translation": "在这场传染的核心，潜伏着个人审慎与集体生存之间的尖锐冲突——约翰·梅纳德·凯恩斯称之为“节俭悖论”。",
+      "plainExplain": "说白了：微观上每个人都觉得很对的选择，放到宏观上大家一起做反而酿成灾难！这句请出宏观经济学开山鼻祖凯恩斯，把这种“越省钱大家越穷”的怪圈定名为“节俭悖论”。",
+      "readingSteps": [
+        {
+          "role": "地点状语前置倒装开头",
+          "en": "At the center of contagion sits",
+          "zh": "位于这场传染正中央的，是"
+        },
+        {
+          "role": "真正主语（含 between 对比）",
+          "en": "a clash between individual prudence and collective survival",
+          "zh": "个人审慎与集体生存之间的一场冲突——"
+        },
+        {
+          "role": "that 定语从句（修饰 clash）",
+          "en": "that John Maynard Keynes called the paradox of thrift.",
+          "zh": "约翰·梅纳德·凯恩斯称之为“节俭悖论”。"
+        }
+      ],
+      "vocab": [
+        {
+          "word": "contagion",
+          "pos": "n.",
+          "zh": "（危机的）传染蔓延",
+          "note": "借用传染病学术语，形容局部冲击通过债务与消费链条在全经济体扩散"
+        },
+        {
+          "word": "prudence",
+          "pos": "n.",
+          "zh": "审慎；精打细算、未雨绸缪",
+          "note": "本身是中性偏褒义词，正因为个人省钱完全合情合理，才衬托出集体后果的悖论感"
+        }
+      ],
+      "phrases": [
+        {
+          "en": "a clash between A and B",
+          "zh": "A 与 B 之间的尖锐冲突",
+          "note": "精准点出微观理性（individual）与宏观合成谬误（collective）的对立"
+        },
+        {
+          "en": "paradox of thrift",
+          "zh": "节俭悖论（凯恩斯 1936 年经典命题）",
+          "note": "thrift 意为节俭储蓄：衰退中人人增加储蓄反而压低全社会总收入，导致总储蓄未必增加"
+        }
+      ],
+      "grammar": [
+        {
+          "label": "地点介词短语前置触发全部倒装 + that 定语从句",
+          "tag": "重点复现",
+          "focus": "At the center of contagion sits a clash between individual prudence and collective survival that John Maynard Keynes called the paradox of thrift",
+          "body": "本句为典型倒装，真正主语是位于动词 sits 之后的单数名词短语 a clash ...，采用倒装可把长主语和后置 that 定语从句留在句尾，保持流畅且把焦点稳稳落在“节俭悖论”上。"
+        }
+      ]
+    },
+    "p4s3": {
+      "translation": "当乌云密布时，缩减开支、囤积现金对任何单个家庭或企业来说都显得完全合情合理。",
+      "plainExplain": "说白了：听见外面经济不好、隔壁在裁员，换作你我也会立刻取消旅游、推迟换手机、多存点现金防身——单看每一家，这都是再聪明不过的自保选择！这句先肯定个体理性，为下一句的宏观大反转铺路。",
+      "readingSteps": [
+        {
+          "role": "When 时间条件从句",
+          "en": "When storm clouds gather,",
+          "zh": "当暴风雨前的乌云聚集时，"
+        },
+        {
+          "role": "并列动名词作主语",
+          "en": "trimming expenses and hoarding cash",
+          "zh": "削减开支与囤积现金"
+        },
+        {
+          "role": "系表结构 + 对象限定",
+          "en": "looks entirely sensible for any single family or firm.",
+          "zh": "对任何单个家庭或企业来说都显得完全合情合理。"
+        }
+      ],
+      "vocab": [
+        {
+          "word": "hoard",
+          "pos": "v.",
+          "zh": "囤积；紧紧攥着不花",
+          "note": "比 save 更强调出于不安和防备心理把现金死死留作应急储备"
+        },
+        {
+          "word": "sensible",
+          "pos": "adj.",
+          "zh": "明智的；合情合理的",
+          "note": "易混词辨析：sensible（理智明智）不同于 sensitive（敏感易受伤的）"
+        }
+      ],
+      "phrases": [
+        {
+          "en": "storm clouds gather",
+          "zh": "乌云密布；危机山雨欲来",
+          "note": "地道气象隐喻，形象描绘经济转冷、裁员风声四起的前兆"
+        },
+        {
+          "en": "trim expenses",
+          "zh": "精简开支；压减非必要花销",
+          "note": "trim 原指修剪枝叶，比 cut 更温和日常，贴合普通家庭缩减预算的举动"
+        }
+      ],
+      "grammar": [
+        {
+          "label": "并列动名词视为整体策略作单数主语（looks）",
+          "tag": "限定词避坑",
+          "focus": "trimming expenses and hoarding cash looks entirely sensible for any single family or firm",
+          "body": "注意 trimming expenses and hoarding cash 虽然由 and 连接，但在句中被视为同一套“自保节俭策略”，因此系动词用单数 looks；末尾 for any single family or firm 精准圈定前提——只对“单个主体”成立，埋下反转伏笔。"
+        }
+      ]
+    },
+    "p4s4": {
+      "translation": "然而，因为一个人的消费就是另一个人的薪水，当所有人都同时勒紧裤腰带时，总销售额便会塌陷，裁员成倍增加，整个社会最终只会变得更穷而非更安全。",
+      "plainExplain": "说白了：你的开销就是理发师、餐馆老板和快递员的收入！如果全城人同一天都不出门吃饭、不买衣服，餐馆老板赚不到钱就得辞退服务员，服务员没工资就更不敢消费，最后大家的收入一起腰斩，谁也没变得更安全！这句把宏观循环流讲透了。",
+      "readingSteps": [
+        {
+          "role": "Yet 转折 + because 原因从句",
+          "en": "Yet because one person's spending is another person's paycheck,",
+          "zh": "然而，因为一个人的花销就是另一个人的薪水，"
+        },
+        {
+          "role": "when 同步条件从句",
+          "en": "when everyone tightens their belt at once,",
+          "zh": "当所有人同时勒紧裤腰带时，"
+        },
+        {
+          "role": "三连并列结果主句",
+          "en": "total sales collapse, layoffs multiply, and society ends up poorer rather than safer.",
+          "zh": "总销售额崩塌，裁员成倍扩散，全社会最终变得更穷而不是更安全。"
+        }
+      ],
+      "vocab": [
+        {
+          "word": "paycheck",
+          "pos": "n.",
+          "zh": "薪水；工资收入",
+          "note": "美式英语极其直白的日常词，比 income 更让人一眼体会消费与打工者生计的直接绑定"
+        },
+        {
+          "word": "multiply",
+          "pos": "v.",
+          "zh": "成倍增加；迅速扩散",
+          "note": "不及物动词用法，体现衰退一旦启动就会通过收入—消费反馈自我放大"
+        }
+      ],
+      "phrases": [
+        {
+          "en": "tighten one's belt",
+          "zh": "勒紧裤腰带；大幅节衣缩食",
+          "note": "与中文习语完全对应，形象描绘全社会同时压缩消费"
+        },
+        {
+          "en": "end up",
+          "zh": "最终落得……结果",
+          "note": "后接形容词 poorer rather than safer，点出“本想求稳，结果更穷”的强烈讽刺反差"
+        }
+      ],
+      "grammar": [
+        {
+          "label": "双从句嵌套（because + when）引出三连快节奏结果主句",
+          "tag": "重点复现",
+          "focus": "when everyone tightens their belt at once, total sales collapse, layoffs multiply, and society ends up poorer rather than safer",
+          "body": "句首连用 because（阐明宏观收入循环本质）和 when（触发全员同步缩减）两层从句蓄势，主句用三个短促有力的分句连续输出连锁恶果；注意 everyone 后配单数动词 tightens，而物主代词用现代通用单数 their。"
+        }
+      ]
+    },
+    "p5s1": {
+      "translation": "由于经济低迷对不同行业的冲击并不均衡，判断一个经济体何时正式步入衰退，要比电视新闻标题暗示的微妙得多。",
+      "plainExplain": "说白了：现实里的衰退很少所有行业齐步往下掉，有时候制造业冷了但服务业还在招人，所以“现在算不算正式衰退”远没有新闻弹窗里一句话那么简单。这句自然切入第五段：澄清大众对衰退定义的常见误区。",
+      "readingSteps": [
+        {
+          "role": "Because 原因状语从句",
+          "en": "Because downturns hit industries unevenly,",
+          "zh": "由于经济下行对各个行业的打击并不均衡，"
+        },
+        {
+          "role": "动名词短语作主语（内嵌 when 从句）",
+          "en": "deciding when an economy has officially entered a recession",
+          "zh": "判定一个经济体何时正式步入衰退"
+        },
+        {
+          "role": "比较级主句谓语",
+          "en": "is subtler than TV headlines imply.",
+          "zh": "要比电视新闻标题暗示的微妙得多。"
+        }
+      ],
+      "vocab": [
+        {
+          "word": "unevenly",
+          "pos": "adv.",
+          "zh": "不均衡地；参差不齐地",
+          "note": "un- + even + -ly，解释为什么只盯单一综合数字容易误判经济冷暖"
+        },
+        {
+          "word": "subtle",
+          "pos": "adj.",
+          "zh": "微妙的；需要细致甄别的（比较级 subtler）",
+          "note": "注意发音中 b 不发音，说明判定衰退不能靠粗暴一刀切的规则"
+        }
+      ],
+      "phrases": [
+        {
+          "en": "enter a recession",
+          "zh": "步入经济衰退",
+          "note": "财经新闻高频动宾搭配，配副词 officially 表示得到权威学术/官方机构正式定性"
+        }
+      ],
+      "grammar": [
+        {
+          "label": "动名词短语内嵌 when 宾语从句作单数主语",
+          "tag": "重点复现",
+          "focus": "deciding when an economy has officially entered a recession is subtler than TV headlines imply",
+          "body": "主句主语是整个动名词结构 deciding when ... recession，因此系动词用单数 is；when 从句用现在完成时 has officially entered 强调“已经跨越衰退门槛”的状态，than 后为比较状语从句。"
+        }
+      ]
+    },
+    "p5s2": {
+      "translation": "大众评论经常依赖一个省事的快捷标准：连续两个季度 GDP 负增长。",
+      "plainExplain": "说白了：你在财经短视频和报纸上最常听到的口诀就是“只要 GDP 连续两个季度负增长，就算经济衰退了”。这句先摆出流行说法，方便下一句拿权威机构的真实标准来拆穿它。",
+      "readingSteps": [
+        {
+          "role": "主句主干",
+          "en": "Popular commentary often relies on a tidy shortcut:",
+          "zh": "大众评论往往依赖一个工整省事的快捷规则："
+        },
+        {
+          "role": "冒号后同位语说明",
+          "en": "two consecutive quarters of negative GDP growth.",
+          "zh": "即连续两个季度的 GDP 负增长。"
+        }
+      ],
+      "vocab": [
+        {
+          "word": "commentary",
+          "pos": "n.",
+          "zh": "媒体评论；时评解读",
+          "note": "popular commentary 指大众媒体与非专业讨论中的流行说法，与下句权威学术委员会相对"
+        },
+        {
+          "word": "consecutive",
+          "pos": "adj.",
+          "zh": "连续不断的；接连两个的",
+          "note": "two consecutive quarters 即连续紧挨着的两个季度（共半年）"
+        }
+      ],
+      "phrases": [
+        {
+          "en": "rely on",
+          "zh": "依赖；惯用",
+          "note": "搭配 a tidy shortcut（工整的捷径），温和提示这个流行口诀其实过度简化了现实"
+        },
+        {
+          "en": "negative GDP growth",
+          "zh": "GDP 负增长（国内生产总值环比萎缩）",
+          "note": "宏观统计中常用“负增长”指代产出环比下降"
+        }
+      ],
+      "grammar": [
+        {
+          "label": "冒号后名词短语作 shortcut 的精准同位语",
+          "tag": "限定词避坑",
+          "focus": "a tidy shortcut: two consecutive quarters of negative GDP growth",
+          "body": "形容词 tidy（工整省事）和名词 shortcut（捷径）都在暗中提醒读者这只是经验口诀，而非官方定义；冒号后用无动词名词短语直接给出该经验规则的具体内容。"
+        }
+      ]
+    },
+    "p5s3": {
+      "translation": "然而在美国，全国经济研究所（NBER）经济周期测定委员会明确拒绝这种机械规则。",
+      "plainExplain": "说白了：美国到底什么时候进衰退、什么时候出衰退，不是媒体投票决定的，而是由权威学术机构 NBER 专门的委员会一锤定音——而人家官网白纸黑字写得很清楚：不认“两季 GDP 负增长”这套死板公式！",
+      "readingSteps": [
+        {
+          "role": "地点与转折状语",
+          "en": "In the United States, however,",
+          "zh": "然而在美国，"
+        },
+        {
+          "role": "机构专名主语",
+          "en": "the National Bureau of Economic Research Business Cycle Dating Committee",
+          "zh": "美国全国经济研究所经济周期测定委员会"
+        },
+        {
+          "role": "主句谓语与宾语",
+          "en": "explicitly rejects that mechanical rule.",
+          "zh": "明确拒绝那条机械规则。"
+        }
+      ],
+      "vocab": [
+        {
+          "word": "explicitly",
+          "pos": "adv.",
+          "zh": "明确地；白纸黑字地",
+          "note": "与 implicitly（暗中）相对，强调 NBER 在官方说明里直接点名否定了两季口诀"
+        },
+        {
+          "word": "mechanical",
+          "pos": "adj.",
+          "zh": "机械死板的；生搬硬套的",
+          "note": "批评单看两个季度 GDP 数值就自动拍板缺乏全面判断"
+        }
+      ],
+      "phrases": [
+        {
+          "en": "Business Cycle Dating Committee",
+          "zh": "经济周期测定委员会（NBER 官方判定衰退起止日期的权威小组）",
+          "note": "注意此处 dating 不是“约会”，而是“标定历史起止日期”"
+        },
+        {
+          "en": "mechanical rule",
+          "zh": "机械规则；死板公式",
+          "note": "回指上句“两季 GDP 负增长”的经验捷径"
+        }
+      ],
+      "grammar": [
+        {
+          "label": "超长专有名词主语识别 + however 句中转折",
+          "tag": "重点复现",
+          "focus": "the National Bureau of Economic Research Business Cycle Dating Committee explicitly rejects that mechanical rule",
+          "body": "本句主语由 10 个大写专有名词词连缀而成，阅读时把整串当作一个机构名打包（中心词是末尾的 Committee），立刻就能接上单数谓语 explicitly rejects；that mechanical rule 回指上句两季负增长口诀。"
+        }
+      ]
+    },
+    "p5s4": {
+      "translation": "相反，它从深度、广度和持续时间三个维度综合权衡就业、收入、销售和生产数据——这也解释了为什么 2022 年上半年尽管 GDP 温和连降两季、但招聘依旧红火，最终并未被宣布为衰退。",
+      "plainExplain": "说白了：NBER 看衰退讲究三个硬标准——跌得够不够深（深度）、是不是各行各业普遍在跌（广度）、跌的时间够不够长（持续时间），而且重点盯紧就业和老百姓收入！2022 上半年美国 GDP 虽然微跌了两季，但找工作超级好找、企业还在抢人，压根算不上全面萧条，所以没定为衰退。",
+      "readingSteps": [
+        {
+          "role": "转折主句主干",
+          "en": "Instead, it weighs depth, diffusion, and duration across jobs, income, sales, and production—",
+          "zh": "相反，它从深度、广度与持续时间三方面综合权衡就业、收入、销售与生产——"
+        },
+        {
+          "role": "破折号后现在分词解释（内嵌 why 从句）",
+          "en": "explaining why early 2022, despite two mild GDP dips alongside brisk hiring, was not declared a recession.",
+          "zh": "这解释了为何 2022 年上半年尽管伴随旺盛招聘出现了两次温和 GDP 下滑，却未被宣布为衰退。"
+        }
+      ],
+      "vocab": [
+        {
+          "word": "diffusion",
+          "pos": "n.",
+          "zh": "广度；波及面（是否蔓延到全经济多数部门）",
+          "note": "NBER 官方三大标准之一（depth, diffusion, duration），原指物理扩散，此处指衰退覆盖行业的广泛程度"
+        },
+        {
+          "word": "brisk",
+          "pos": "adj.",
+          "zh": "旺盛的；活跃强劲的",
+          "note": "brisk hiring 形象说明 2022 年上半年劳动力市场不仅没崩，反而招人相当火热"
+        },
+        {
+          "word": "dip",
+          "pos": "n.",
+          "zh": "小幅下探；轻微下滑",
+          "note": "与 mild（温和的）搭配，准确区分轻微技术性回调与真正伤筋动骨的衰退"
+        }
+      ],
+      "phrases": [
+        {
+          "en": "weigh A across B",
+          "zh": "跨越 B 各维度来综合权衡 A",
+          "note": "weigh 熟词僻义：不是“称体重”，而是“仔细斟酌评估多项指标”"
+        },
+        {
+          "en": "be declared a recession",
+          "zh": "被正式宣布为经济衰退",
+          "note": "被动语态配主语补足语 a recession，呼应 NBER 作为官方裁定者的身份"
+        }
+      ],
+      "grammar": [
+        {
+          "label": "破折号现在分词解释 + 主谓被 despite 插入短语隔开",
+          "tag": "重点复现",
+          "focus": "explaining why early 2022, despite two mild GDP dips alongside brisk hiring, was not declared a recession",
+          "body": "代词 it 回指上句的 NBER 委员会；破折号后 explaining ... 对前句三大标准给出真实历史注脚；why 从句中主语 early 2022 与谓语 was not declared 被双逗号夹住的介词让步短语 despite ... 隔开，读时跨过插入语即可秒抓主干。"
+        }
+      ]
+    },
+    "p6s1": {
+      "translation": "这些框架把繁荣与崩盘的解剖结构描绘得清晰得多，然而宏观经济学家仍在争论最棘手的现实边界究竟在哪里。",
+      "plainExplain": "说白了：学完明斯基、米安苏菲、节俭悖论和 NBER，我们对经济周期的理解已经比外行深刻得多，但诚实讲，经济学界自己也远没把经济周期彻底驯服。这句收拢前五段框架，自然转入末段的研究边界与未解难题。",
+      "readingSteps": [
+        {
+          "role": "第一分句主干",
+          "en": "These frameworks map the anatomy of booms and busts far more sharply,",
+          "zh": "这些框架把繁荣与崩盘的内在解剖结构勾勒得清晰得多，"
+        },
+        {
+          "role": "yet 转折分句（含 where 宾语从句）",
+          "en": "yet macroeconomists still debate where the hardest boundaries lie.",
+          "zh": "但宏观经济学家仍在争论最难缠的边界究竟位于何处。"
+        }
+      ],
+      "vocab": [
+        {
+          "word": "anatomy",
+          "pos": "n.",
+          "zh": "解剖结构；内在机理剖析",
+          "note": "借用医学解剖比喻把危机背后的债务、信心与传导骨架一层层剖开看清"
+        },
+        {
+          "word": "sharply",
+          "pos": "adv.",
+          "zh": "清晰锐利地；精准地",
+          "note": "修饰 map（描绘），表示理论框架大幅提升了分析清晰度"
+        }
+      ],
+      "phrases": [
+        {
+          "en": "booms and busts",
+          "zh": "繁荣与崩盘（经济周期的大起大落）",
+          "note": "押头韵的经典经济学配对短语，贯穿全课标题与总结"
+        },
+        {
+          "en": "where ... lie",
+          "zh": "……究竟在哪里；症结/边界所在",
+          "note": "动词 lie 在此表示“存在、位于”（非“说谎”），引导陈述语序的宾语从句"
+        }
+      ],
+      "grammar": [
+        {
+          "label": "yet 转折引出学界开放争论 + where 宾语从句",
+          "tag": "指代",
+          "focus": "These frameworks map the anatomy of booms and busts far more sharply, yet macroeconomists still debate where the hardest boundaries lie",
+          "body": "These frameworks 总括全篇核心理论（家庭去杠杆、明斯基假说、节俭悖论）；yet 之后客观指出学界仍在辩论（still debate），where 引导陈述语序宾语从句，展现科学诚实而非故作万能。"
+        }
+      ]
+    },
+    "p6s2": {
+      "translation": "现实中的衰退很少拥有单一工整的病因：有的像 2008 年那样源自家庭债务泡沫，另一些则源于能源冲击、激进加息，或像 2020 年那样突如其来的大流行病。",
+      "plainExplain": "说白了：千万别拿一套模板套所有历史衰退！2008 年是房地产和家庭债务爆雷，1970 年代是石油危机，2020 年是突如其来的新冠疫情，每次诱因长得都不一样，所以绝不存在一招鲜吃遍天的预测神器。",
+      "readingSteps": [
+        {
+          "role": "主句主干（否定频率限定）",
+          "en": "Real recessions rarely share one neat cause:",
+          "zh": "现实中的衰退很少共用单一工整的病因："
+        },
+        {
+          "role": "冒号后第一类病因",
+          "en": "some erupt from household debt bubbles like 2008,",
+          "zh": "有的像 2008 年那样从家庭债务泡沫中爆发，"
+        },
+        {
+          "role": "while 对比第二类多源病因",
+          "en": "while others stem from energy shocks, aggressive rate hikes, or sudden pandemics like 2020.",
+          "zh": "另一些则源于能源冲击、激进加息，或像 2020 年那样突发的全球大流行。"
+        }
+      ],
+      "vocab": [
+        {
+          "word": "erupt",
+          "pos": "v.",
+          "zh": "骤然爆发（如火山喷发）",
+          "note": "形象对应 2008 年积聚已久的家庭债务泡沫突然喷发"
+        },
+        {
+          "word": "pandemic",
+          "pos": "n.",
+          "zh": "全球性大流行病",
+          "note": "2020 年新冠疫情引发的停摆属于典型外部非金融冲击，提醒我们危机并非都源自杠杆泡沫"
+        }
+      ],
+      "phrases": [
+        {
+          "en": "some ... while others ...",
+          "zh": "有的……而另一些……",
+          "note": "经典分类对比框架，把不同历史衰退的异质诱因清晰分开"
+        },
+        {
+          "en": "stem from",
+          "zh": "源于；由……引发",
+          "note": "同义变换前文的 erupt from，用来列举能源、加息与疫情三类不同源头"
+        }
+      ],
+      "grammar": [
+        {
+          "label": "否定副词 rarely 严守边界 + some ... while others ... 对比列举",
+          "tag": "限定词避坑",
+          "focus": "Real recessions rarely share one neat cause: some erupt from household debt bubbles like 2008, while others stem from energy shocks, aggressive rate hikes, or sudden pandemics like 2020",
+          "body": "副词 rarely（很少）避免把结论说成绝对的 never；冒号后以 some ... while others ... 展开真实历史多因性，some 和 others 均代指前文的 Real recessions，防止把 2008 年债务模型误当成唯一衰退模板。"
+        }
+      ]
+    },
+    "p6s3": {
+      "translation": "更棘手的是，在当下实时区分健康创新与庞氏狂热历来极其困难，而大刀阔斧的危机救助又可能助长下一轮加杠杆冲动。",
+      "plainExplain": "说白了：事后诸葛亮人人都会当，但泡沫正在吹大那会儿，谁能拍胸脯说“这到底是划时代创新还是庞氏骗局”？而且危机来了政府猛救市虽然保住了饭碗，却可能让投机者更笃信“反正跌狠了国家会兜底”，又暗中催生下一轮泡沫！",
+      "readingSteps": [
+        {
+          "role": "递进副词 + 动名词短语作第一分句主语",
+          "en": "Worse still, distinguishing healthy innovation from Ponzi-style excess in real time",
+          "zh": "更糟糕的是，在当下实时把健康创新与庞氏狂热区分开来"
+        },
+        {
+          "role": "第一分句谓语",
+          "en": "remains notoriously hard,",
+          "zh": "历来出了名地困难，"
+        },
+        {
+          "role": "and 并列第二分句",
+          "en": "and aggressive rescues risk encouraging the next wave of leverage.",
+          "zh": "而且大刀阔斧的救助又冒着助长下一波加杠杆的风险。"
+        }
+      ],
+      "vocab": [
+        {
+          "word": "notoriously",
+          "pos": "adv.",
+          "zh": "众所周知地；出了名地（常饰困难或负面特性）",
+          "note": "notoriously hard 是学术英语极常见搭配，表示“业内公认难于登天”"
+        },
+        {
+          "word": "leverage",
+          "pos": "n.",
+          "zh": "财务杠杆（借债放大投资规模）",
+          "note": "与第 17 课的道德风险遥相呼应：大力托底可能变相鼓励新一轮借债豪赌"
+        }
+      ],
+      "phrases": [
+        {
+          "en": "worse still",
+          "zh": "更棘手的是；雪上加霜的是",
+          "note": "承接上句“病因多样”，引出“事前难识破、事后救市有副作用”的双重难题"
+        },
+        {
+          "en": "distinguish A from B",
+          "zh": "把 A 与 B 区分开来",
+          "note": "后配 in real time（实时、事中），对比事后复盘的容易与事前识别的艰难"
+        },
+        {
+          "en": "in real time",
+          "zh": "在当下实时；身处事件进行中",
+          "note": "精准点出监管者面临的最大信息盲区：泡沫往往破了之后才人人看得清"
+        }
+      ],
+      "grammar": [
+        {
+          "label": "动名词长主语配单数系动词 + risk doing 结构",
+          "tag": "重点复现",
+          "focus": "distinguishing healthy innovation from Ponzi-style excess in real time remains notoriously hard, and aggressive rescues risk encouraging the next wave of leverage",
+          "body": "前半句主语是动名词短语 distinguishing ... in real time，因此系动词用单数 remains；后半句动词 risk 后必须接动名词 encouraging，把危机救助与未来道德风险无缝串联起来。"
+        }
+      ]
+    },
+    "p6s4": {
+      "translation": "经济周期之所以经久不息，恰恰因为摇摆的预期、刚性的债务契约与环环相扣的消费支出，总在一次次把平静的扩张变成脆弱的豪赌。",
+      "plainExplain": "说白了：只要人类还会盲目乐观和集体恐慌、借钱合同还是白纸黑字刚性还本、你的花销还是别人的工资，经济就很难变成一条毫无波澜的直线——这就是经济周期反复起伏的底层密码。这句有力收束第 17–19 课整套货币与宏观周期主线。",
+      "readingSteps": [
+        {
+          "role": "主句主干",
+          "en": "Business cycles endure",
+          "zh": "经济周期之所以经久不息，"
+        },
+        {
+          "role": "precisely because 原因从句（三项并列主语）",
+          "en": "precisely because shifting expectations, fixed debt contracts, and interconnected spending",
+          "zh": "恰恰因为摇摆的预期、刚性的债务契约与彼此相连的消费支出，"
+        },
+        {
+          "role": "原因从句谓语与结果",
+          "en": "keep turning calm expansions into fragile bets.",
+          "zh": "总在不断把平静的扩张变成脆弱的豪赌。"
+        }
+      ],
+      "vocab": [
+        {
+          "word": "endure",
+          "pos": "v.",
+          "zh": "持续存在；经久不息",
+          "note": "比 continue 更庄重深刻，点明经济周期伴随现代信用经济长期共存的本质"
+        },
+        {
+          "word": "interconnected",
+          "pos": "adj.",
+          "zh": "环环相扣的；彼此高度联动的",
+          "note": "inter-（互相）+ connected，精准凝练第四段凯恩斯“你的消费=我的薪水”的核心洞见"
+        }
+      ],
+      "phrases": [
+        {
+          "en": "precisely because",
+          "zh": "恰恰是因为；归根结底在于",
+          "note": "副词 precisely 加强 because，作为全篇压轴点出三大根本驱动力"
+        },
+        {
+          "en": "keep turning A into B",
+          "zh": "一再把 A 变成 B",
+          "note": "keep doing 体现这种演化不是偶然一次，而是周期性反复重演的机制"
+        }
+      ],
+      "grammar": [
+        {
+          "label": "precisely because 原因从句汇总三大核心机制（三主语并列）",
+          "tag": "重点复现",
+          "focus": "precisely because shifting expectations, fixed debt contracts, and interconnected spending keep turning calm expansions into fragile bets",
+          "body": "原因从句由三个精准凝练全篇核心的名词短语（明斯基预期摇摆、米安-苏菲刚性债务、凯恩斯联动消费）并列充当复数主语，因此谓语用复数原形 keep turning ...，为全课画下高密度且首尾呼应的句号。"
+        }
+      ]
+    }
+  },
+  "visuals": [
+    {
+      "id": "minsky-thrift-sim",
+      "title": "经济周期双实验室：家庭债务不对称 × 节俭悖论传染链",
+      "kind": "interactive",
+      "badge": "危机传染沙盒",
+      "anchorPara": "P4",
+      "summary": "切换顶部两个标签页：在「明斯基杠杆与债务刚性」里切换三类融资阶段并拖动房价暴跌滑块，亲眼看名义债务死死不动如何吞噬净资产；在「凯恩斯节俭悖论」里拖动全社会削减消费比例，追踪裁员与收入塌陷如何逐轮传染。",
+      "height": 430,
+      "css": "\n.clab{display:flex;flex-direction:column;gap:10px;padding:10px;color:var(--foreground);font-family:-apple-system,BlinkMacSystemFont,'PingFang SC',sans-serif;}\n.tabs{display:flex;gap:6px;flex-wrap:wrap;}\n.tbtn{flex:1;min-width:140px;min-height:36px;padding:6px 10px;border-radius:9px;border:1px solid var(--border);background:var(--card);color:var(--muted-foreground);font-size:12px;font-weight:650;cursor:pointer;}\n.tbtn.on{background:var(--primary);border-color:var(--primary);color:var(--primary-foreground);}\n.pane{display:none;flex-direction:column;gap:10px;}\n.pane.on{display:flex;}\n.seg{display:flex;gap:6px;flex-wrap:wrap;}\n.sbtn{flex:1;min-width:100px;min-height:34px;padding:5px 8px;border-radius:8px;border:1px solid var(--border);background:var(--card);color:var(--muted-foreground);font-size:11.5px;font-weight:650;cursor:pointer;}\n.sbtn.on{background:var(--primary);border-color:var(--primary);color:var(--primary-foreground);}\n.ctrl{padding:8px 10px;border-radius:9px;border:1px solid var(--border);background:var(--card);display:flex;flex-direction:column;gap:4px;}\n.ctrl-top{display:flex;justify-content:space-between;font-size:11.5px;font-weight:600;}\n.ctrl input[type=range]{width:100%;accent-color:var(--primary);cursor:pointer;}\n.bars{display:flex;flex-direction:column;gap:7px;padding:9px 10px;border-radius:9px;border:1px solid var(--border);background:var(--card);}\n.brow{display:flex;flex-direction:column;gap:3px;}\n.blabel{display:flex;justify-content:space-between;font-size:11px;font-weight:600;}\n.track{height:12px;border-radius:99px;background:var(--secondary);overflow:hidden;}\n.fill{height:100%;border-radius:99px;transition:width .2s,background .2s;}\n.kpis{display:grid;grid-template-columns:repeat(3,1fr);gap:6px;}\n.kpi{padding:7px 6px;border-radius:8px;border:1px solid var(--border);background:color-mix(in srgb,var(--secondary) 55%,var(--card));text-align:center;}\n.kpi small{display:block;font-size:10px;color:var(--muted-foreground);margin-bottom:2px;}\n.kpi strong{font-size:13.5px;font-variant-numeric:tabular-nums;}\n.rounds{display:grid;grid-template-columns:repeat(3,1fr);gap:6px;}\n.rcard{padding:8px;border-radius:8px;border:1px solid var(--border);background:var(--card);display:flex;flex-direction:column;gap:3px;}\n.rcard small{font-size:10px;color:var(--muted-foreground);font-weight:650;}\n.rcard strong{font-size:13px;font-variant-numeric:tabular-nums;}\n.rcard span{font-size:10.5px;color:var(--muted-foreground);line-height:1.35;}\n.box{padding:9px 11px;border-radius:9px;border-left:3px solid var(--primary);background:color-mix(in srgb,var(--primary) 9%,transparent);font-size:11.8px;line-height:1.58;}\n.box.ok{border-left-color:var(--success);background:color-mix(in srgb,var(--success) 10%,transparent);}\n.box.warn{border-left-color:var(--warning);background:color-mix(in srgb,var(--warning) 12%,transparent);}\n.box.bad{border-left-color:var(--error);background:color-mix(in srgb,var(--error) 10%,transparent);}\n.note{font-size:10.5px;color:var(--muted-foreground);margin:0;line-height:1.45;}\n",
+      "html": "\n<div class=\"clab\">\n  <div class=\"tabs\" role=\"tablist\">\n    <button type=\"button\" class=\"tbtn on\" data-p=\"debt\">① 明斯基杠杆 × 债务刚性</button>\n    <button type=\"button\" class=\"tbtn\" data-p=\"thrift\">② 凯恩斯“节俭悖论”传染链</button>\n  </div>\n\n  <div class=\"pane on\" id=\"pane-debt\">\n    <div class=\"seg\" role=\"group\" aria-label=\"选择明斯基融资阶段\">\n      <button type=\"button\" class=\"sbtn\" data-m=\"hedge\">对冲型（负债 45%）</button>\n      <button type=\"button\" class=\"sbtn on\" data-m=\"spec\">投机型（负债 80%）</button>\n      <button type=\"button\" class=\"sbtn\" data-m=\"ponzi\">庞氏型（负债 95%）</button>\n    </div>\n    <div class=\"ctrl\">\n      <div class=\"ctrl-top\"><span>房价 / 资产市价变动（基准 $500k）</span><strong id=\"hpTxt\">−20%</strong></div>\n      <input type=\"range\" id=\"hpRange\" min=\"-30\" max=\"20\" step=\"5\" value=\"-20\">\n    </div>\n    <div class=\"bars\">\n      <div class=\"brow\">\n        <div class=\"blabel\"><span>当前房产 / 资产市值</span><strong id=\"assetTxt\">$400k</strong></div>\n        <div class=\"track\"><div class=\"fill\" id=\"assetBar\" style=\"width:67%;background:var(--primary);\"></div></div>\n      </div>\n      <div class=\"brow\">\n        <div class=\"blabel\"><span>名义固定债务（一分不少！）</span><strong id=\"debtTxt\">$400k</strong></div>\n        <div class=\"track\"><div class=\"fill\" id=\"debtBar\" style=\"width:67%;background:var(--error);\"></div></div>\n      </div>\n    </div>\n    <div class=\"kpis\">\n      <div class=\"kpi\"><small>初始净资产</small><strong id=\"initEqTxt\">$100k</strong></div>\n      <div class=\"kpi\"><small>冲击后净资产</small><strong id=\"nowEqTxt\">$0k</strong></div>\n      <div class=\"kpi\"><small>净资产变动幅度</small><strong id=\"pctEqTxt\">−100%</strong></div>\n    </div>\n    <div class=\"box\" id=\"debtMsg\"></div>\n    <p class=\"note\">教学演示对应 Mian &amp; Sufi (2011) 债务刚性机制与 Minsky 三阶段分类，数值为 $500k 房屋简化例示。</p>\n  </div>\n\n  <div class=\"pane\" id=\"pane-thrift\">\n    <div class=\"ctrl\">\n      <div class=\"ctrl-top\"><span>全镇每个家庭与企业同时削减开支比例（恐慌自保）</span><strong id=\"cutTxt\">20%</strong></div>\n      <input type=\"range\" id=\"cutRange\" min=\"0\" max=\"35\" step=\"5\" value=\"20\">\n    </div>\n    <div class=\"rounds\">\n      <div class=\"rcard\">\n        <small>第 1 轮 · 家庭砍预算</small>\n        <strong id=\"r1Val\">−20% 消费</strong>\n        <span>大家减少下馆子与购物，本地商铺立刻少收现金</span>\n      </div>\n      <div class=\"rcard\">\n        <small>第 2 轮 · 餐馆零售裁员</small>\n        <strong id=\"r2Val\">营收骤降</strong>\n        <span>没沾过次贷的本地店主被迫裁员或砍工时</span>\n      </div>\n      <div class=\"rcard\">\n        <small>多轮传染 · 全镇总收入</small>\n        <strong id=\"r3Val\">−$43k / 百元基数</strong>\n        <span>失业员工进一步压缩开销，收入螺旋萎缩</span>\n      </div>\n    </div>\n    <div class=\"kpis\">\n      <div class=\"kpi\"><small>全镇总收入指数（初始 100）</small><strong id=\"incIdx\">58</strong></div>\n      <div class=\"kpi\"><small>本地服务业岗位冲击</small><strong id=\"jobDrop\">−28%</strong></div>\n      <div class=\"kpi\"><small>系统最终安全度</small><strong id=\"safeTag\">更脆弱</strong></div>\n    </div>\n    <div class=\"box\" id=\"thriftMsg\"></div>\n    <p class=\"note\">教学演示凯恩斯“节俭悖论”（边际消费倾向设为 0.65 的三轮循环流近似），展示为何个体理性缩支会导致集体收入下滑。</p>\n  </div>\n</div>\n",
+      "js": "\nconst tbtns = document.querySelectorAll('.tbtn');\nconst pDebt = document.getElementById('pane-debt');\nconst pThrift = document.getElementById('pane-thrift');\ntbtns.forEach(b => {\n  b.addEventListener('click', () => {\n    tbtns.forEach(x => x.classList.toggle('on', x === b));\n    const isD = b.dataset.p === 'debt';\n    pDebt.classList.toggle('on', isD);\n    pThrift.classList.toggle('on', !isD);\n  });\n});\n\nconst modes = {\n  hedge: { name: '对冲型融资', debt: 225, desc: '日常收入可轻松覆盖本息' },\n  spec:  { name: '投机型融资', debt: 400, desc: '到期本金须不断借新还旧' },\n  ponzi: { name: '庞氏型融资', debt: 475, desc: '连利息都付不起，纯靠房价续涨' }\n};\nlet curMode = 'spec';\nconst sbtns = document.querySelectorAll('.sbtn');\nconst hpRange = document.getElementById('hpRange');\nconst hpTxt = document.getElementById('hpTxt');\nconst assetTxt = document.getElementById('assetTxt');\nconst debtTxt = document.getElementById('debtTxt');\nconst assetBar = document.getElementById('assetBar');\nconst debtBar = document.getElementById('debtBar');\nconst initEqTxt = document.getElementById('initEqTxt');\nconst nowEqTxt = document.getElementById('nowEqTxt');\nconst pctEqTxt = document.getElementById('pctEqTxt');\nconst debtMsg = document.getElementById('debtMsg');\n\nfunction renderDebt() {\n  const chg = parseInt(hpRange.value, 10);\n  const m = modes[curMode];\n  const baseVal = 500;\n  const asset = Math.round(baseVal * (1 + chg / 100));\n  const debt = m.debt;\n  const initEq = baseVal - debt;\n  const nowEq = asset - debt;\n  const eqPct = Math.round(((nowEq - initEq) / initEq) * 100);\n\n  hpTxt.textContent = (chg > 0 ? '+' : '') + chg + '%';\n  assetTxt.textContent = '$' + asset + 'k';\n  debtTxt.textContent = '$' + debt + 'k（合同锁死）';\n  assetBar.style.width = Math.max(8, Math.min(100, Math.round((asset / 600) * 100))) + '%';\n  debtBar.style.width = Math.max(8, Math.min(100, Math.round((debt / 600) * 100))) + '%';\n  initEqTxt.textContent = '$' + initEq + 'k';\n  nowEqTxt.textContent = (nowEq >= 0 ? '$' : '−$') + Math.abs(nowEq) + 'k';\n  pctEqTxt.textContent = (eqPct >= 0 ? '+' : '') + eqPct + '%';\n\n  if (nowEq < 0) {\n    nowEqTxt.style.color = 'var(--error)';\n    pctEqTxt.style.color = 'var(--error)';\n    assetBar.style.background = 'var(--error)';\n    debtMsg.className = 'box bad';\n    debtMsg.innerHTML = '<strong>触发“明斯基时刻”（资不抵债！）：</strong>房价跌去 ' + Math.abs(chg) + '%，但 <strong>$' + debt + 'k</strong> 名义债务分毫不减，家庭净资产击穿归零（<strong>−$' + Math.abs(nowEq) + 'k</strong>）。正如 Mian &amp; Sufi (2011) 所证，这类高负债家庭被迫急砍消费，迅速引爆本地裁员。';\n  } else if (curMode === 'ponzi' && chg <= 0) {\n    nowEqTxt.style.color = 'var(--error)';\n    pctEqTxt.style.color = 'var(--error)';\n    assetBar.style.background = 'var(--warning)';\n    debtMsg.className = 'box bad';\n    debtMsg.innerHTML = '<strong>庞氏融资断血警报：</strong>哪怕房价只是 <strong>' + chg + '% 停涨横盘</strong>，靠资产涨价续命的庞氏借款人也立刻借不到新钱付息，引发集体抛售砸盘！';\n  } else if (nowEq <= initEq * 0.4) {\n    nowEqTxt.style.color = 'var(--warning)';\n    pctEqTxt.style.color = 'var(--warning)';\n    assetBar.style.background = 'var(--warning)';\n    debtMsg.className = 'box warn';\n    debtMsg.innerHTML = '<strong>资产负债表严重承压：</strong>' + m.name + '下净资产已缩水 <strong>' + eqPct + '%</strong>，抵押品贬值迫使银行全面收紧授信，消费与投资开始明显刹车。';\n  } else {\n    nowEqTxt.style.color = 'var(--success)';\n    pctEqTxt.style.color = chg >= 0 ? 'var(--success)' : 'var(--foreground)';\n    assetBar.style.background = 'var(--primary)';\n    debtMsg.className = 'box ok';\n    debtMsg.innerHTML = '<strong>当前处于可控区（' + m.name + '）：</strong>' + m.desc + '，净资产缓冲仍余 <strong>$' + nowEq + 'k</strong>。试着切换到「投机型 / 庞氏型」再向左拖动房价下跌滑块，感受债务刚性的杠杆反噬！';\n  }\n}\nsbtns.forEach(b => {\n  b.addEventListener('click', () => {\n    sbtns.forEach(x => x.classList.toggle('on', x === b));\n    curMode = b.dataset.m;\n    renderDebt();\n  });\n});\nhpRange.addEventListener('input', renderDebt);\nrenderDebt();\n\nconst cutRange = document.getElementById('cutRange');\nconst cutTxt = document.getElementById('cutTxt');\nconst r1Val = document.getElementById('r1Val');\nconst r2Val = document.getElementById('r2Val');\nconst r3Val = document.getElementById('r3Val');\nconst incIdx = document.getElementById('incIdx');\nconst jobDrop = document.getElementById('jobDrop');\nconst safeTag = document.getElementById('safeTag');\nconst thriftMsg = document.getElementById('thriftMsg');\n\nfunction renderThrift() {\n  const cut = parseInt(cutRange.value, 10);\n  cutTxt.textContent = cut + '%';\n  const mpc = 0.65;\n  const drop1 = cut;\n  const drop2 = Math.round(drop1 * mpc);\n  const drop3 = Math.round(drop2 * mpc);\n  const totalDrop = Math.min(72, Math.round(drop1 + drop2 + drop3));\n  const remInc = 100 - totalDrop;\n  const jobs = Math.round(totalDrop * 0.65);\n\n  r1Val.textContent = cut === 0 ? '正常消费' : '−' + drop1 + '% 支出';\n  r2Val.textContent = cut === 0 ? '营收稳定' : '再减 −' + drop2 + '% 薪资';\n  r3Val.textContent = cut === 0 ? '无传染收缩' : '累计 −' + totalDrop + '% 收入';\n  incIdx.textContent = String(remInc);\n  jobDrop.textContent = jobs === 0 ? '0%' : '−' + jobs + '%';\n\n  if (cut === 0) {\n    incIdx.style.color = 'var(--success)';\n    safeTag.textContent = '循环平稳';\n    safeTag.style.color = 'var(--success)';\n    thriftMsg.className = 'box ok';\n    thriftMsg.innerHTML = '<strong>正常收入循环：</strong>A 的消费变成 B 的工资，B 的消费又撑起 C 的店铺。向右拖动滑块，看人人同时自保省钱时“节俭悖论”如何爆发！';\n  } else if (cut <= 15) {\n    incIdx.style.color = 'var(--warning)';\n    safeTag.textContent = '需求降温';\n    safeTag.style.color = 'var(--warning)';\n    thriftMsg.className = 'box warn';\n    thriftMsg.innerHTML = '<strong>温和传染启动：</strong>大家同步削减 <strong>' + cut + '%</strong> 开支，经三轮循环流放大后，全镇总收入萎缩约 <strong>' + totalDrop + '%</strong>——商铺订单下降已开始传导至本地岗位。';\n  } else {\n    incIdx.style.color = 'var(--error)';\n    safeTag.textContent = '更穷更脆弱';\n    safeTag.style.color = 'var(--error)';\n    thriftMsg.className = 'box bad';\n    thriftMsg.innerHTML = '<strong>节俭悖论全面爆发！</strong>人人只想多留 <strong>' + cut + '%</strong> 现金保平安，结果一个人的省钱直接砍掉了另一个人的薪水：经过连环放大，全镇总收入跌至 <strong>' + remInc + '</strong>（萎缩 ' + totalDrop + '%），本地服务业岗位承压，整个社会反而更穷也并未更安全。';\n  }\n}\ncutRange.addEventListener('input', renderThrift);\nrenderThrift();\n"
+    },
+    {
+      "id": "cycle-contagion-nber-svg",
+      "title": "繁荣过热、明斯基崩盘传染链与 NBER 衰退三维度判定",
+      "kind": "svg",
+      "badge": "周期全景图谱",
+      "anchorPara": "P5",
+      "summary": "上半部分勾勒从平稳繁荣到明斯基时刻、高负债家庭去杠杆与节俭悖论传染的完整链条；下半部分对比“两季 GDP 负增长”流行捷径与美国 NBER 委员会的深度、广度、持续时间三标准。",
+      "svg": "<svg viewBox=\"0 0 560 375\" xmlns=\"http://www.w3.org/2000/svg\" font-family=\"-apple-system,BlinkMacSystemFont,'PingFang SC',sans-serif\">\n  <defs>\n    <marker id=\"c-pri\" viewBox=\"0 0 10 10\" refX=\"8\" refY=\"5\" markerWidth=\"6\" markerHeight=\"6\" orient=\"auto-start-reverse\">\n      <path d=\"M 0 1 L 10 5 L 0 9 z\" fill=\"var(--primary)\"/>\n    </marker>\n    <marker id=\"c-err\" viewBox=\"0 0 10 10\" refX=\"8\" refY=\"5\" markerWidth=\"6\" markerHeight=\"6\" orient=\"auto-start-reverse\">\n      <path d=\"M 0 1 L 10 5 L 0 9 z\" fill=\"var(--error)\"/>\n    </marker>\n  </defs>\n\n  <!-- Part 1 Title -->\n  <text x=\"16\" y=\"21\" font-size=\"13\" font-weight=\"700\" fill=\"var(--foreground)\">一、繁荣如何过热，萧条又怎样传染？（Minsky × Mian-Sufi × Keynes）</text>\n\n  <!-- Stage 1 -->\n  <rect x=\"16\" y=\"32\" width=\"158\" height=\"76\" rx=\"9\" fill=\"var(--success)\" fill-opacity=\"0.10\" stroke=\"var(--success)\" stroke-opacity=\"0.48\"/>\n  <text x=\"95\" y=\"50\" text-anchor=\"middle\" font-size=\"11.5\" font-weight=\"700\" fill=\"var(--success)\">1. 平稳期 · 对冲型</text>\n  <text x=\"95\" y=\"67\" text-anchor=\"middle\" font-size=\"10.2\" fill=\"var(--foreground)\">日常收入足额覆盖本息</text>\n  <text x=\"95\" y=\"83\" text-anchor=\"middle\" font-size=\"10.2\" fill=\"var(--muted-foreground)\">违约极少 → 信心渐涨</text>\n  <text x=\"95\" y=\"99\" text-anchor=\"middle\" font-size=\"9.8\" fill=\"var(--muted-foreground)\">“稳定自身悄悄埋下隐患”</text>\n\n  <line x1=\"174\" y1=\"70\" x2=\"197\" y2=\"70\" stroke=\"var(--primary)\" stroke-width=\"1.6\" marker-end=\"url(#c-pri)\"/>\n\n  <!-- Stage 2 -->\n  <rect x=\"200\" y=\"32\" width=\"160\" height=\"76\" rx=\"9\" fill=\"var(--warning)\" fill-opacity=\"0.12\" stroke=\"var(--warning)\" stroke-opacity=\"0.55\"/>\n  <text x=\"280\" y=\"50\" text-anchor=\"middle\" font-size=\"11.5\" font-weight=\"700\" fill=\"var(--foreground)\">2. 过热期 · 投机 → 庞氏</text>\n  <text x=\"280\" y=\"67\" text-anchor=\"middle\" font-size=\"10.2\" fill=\"var(--foreground)\">借新还旧 → 靠资产涨价续命</text>\n  <text x=\"280\" y=\"83\" text-anchor=\"middle\" font-size=\"10.2\" fill=\"var(--muted-foreground)\">2002–06 拿房屋净值猛借贷</text>\n  <text x=\"280\" y=\"99\" text-anchor=\"middle\" font-size=\"9.8\" fill=\"var(--warning)\">资产负债表绷到极限</text>\n\n  <line x1=\"360\" y1=\"70\" x2=\"383\" y2=\"70\" stroke=\"var(--error)\" stroke-width=\"1.6\" marker-end=\"url(#c-err)\"/>\n\n  <!-- Stage 3 -->\n  <rect x=\"386\" y=\"32\" width=\"158\" height=\"76\" rx=\"9\" fill=\"var(--error)\" fill-opacity=\"0.11\" stroke=\"var(--error)\" stroke-opacity=\"0.52\"/>\n  <text x=\"465\" y=\"50\" text-anchor=\"middle\" font-size=\"11.5\" font-weight=\"700\" fill=\"var(--error)\">3. 拐点 · 明斯基时刻</text>\n  <text x=\"465\" y=\"67\" text-anchor=\"middle\" font-size=\"10.2\" fill=\"var(--foreground)\">加息/盈利走软/房价停涨</text>\n  <text x=\"465\" y=\"83\" text-anchor=\"middle\" font-size=\"10.2\" fill=\"var(--foreground)\">集体卖资产砸价 → 抵押贬值</text>\n  <text x=\"465\" y=\"99\" text-anchor=\"middle\" font-size=\"9.8\" fill=\"var(--error)\">银行全面收紧信贷</text>\n\n  <!-- Down arrow from Stage 3 to Contagion Box -->\n  <path d=\"M 465 108 L 465 128 L 280 128 L 280 137\" fill=\"none\" stroke=\"var(--error)\" stroke-width=\"1.6\" marker-end=\"url(#c-err)\"/>\n\n  <!-- Contagion Loop Box -->\n  <rect x=\"16\" y=\"140\" width=\"528\" height=\"74\" rx=\"9\" fill=\"var(--card)\" stroke=\"var(--error)\" stroke-opacity=\"0.48\"/>\n  <text x=\"28\" y=\"159\" font-size=\"11.8\" font-weight=\"700\" fill=\"var(--error)\">4. 跨部门传染：债务刚性（Mian &amp; Sufi 2011）× 节俭悖论（Keynes）</text>\n  <text x=\"28\" y=\"178\" font-size=\"10.6\" fill=\"var(--foreground)\">• 房价崩盘后账面财富归零，但名义房贷一分不减 → 高负债县居民大幅削减消费</text>\n  <text x=\"28\" y=\"196\" font-size=\"10.6\" fill=\"var(--foreground)\">• “你的消费 = 我的薪水”：人人同时勒紧裤腰带 → 无辜餐馆与零售店裁员 → 社会总收入螺旋塌陷</text>\n\n  <!-- Divider -->\n  <line x1=\"16\" y1=\"228\" x2=\"544\" y2=\"228\" stroke=\"var(--border)\" stroke-width=\"1\"/>\n\n  <!-- Part 2 Title -->\n  <text x=\"16\" y=\"248\" font-size=\"13\" font-weight=\"700\" fill=\"var(--foreground)\">二、衰退怎么认定？打破“连续两季 GDP 负增长”的流行捷径</text>\n\n  <!-- Left Myth Box -->\n  <rect x=\"16\" y=\"258\" width=\"232\" height=\"104\" rx=\"9\" fill=\"var(--secondary)\" stroke=\"var(--border)\" stroke-dasharray=\"4 3\"/>\n  <text x=\"28\" y=\"278\" font-size=\"11.6\" font-weight=\"700\" fill=\"var(--muted-foreground)\">× 媒体常见经验口诀</text>\n  <text x=\"28\" y=\"297\" font-size=\"10.8\" font-weight=\"650\" fill=\"var(--foreground)\">“连续两个季度 GDP 负增长 = 衰退”</text>\n  <text x=\"28\" y=\"316\" font-size=\"10.2\" fill=\"var(--muted-foreground)\">缺陷：过于机械，只看单一总量数字。</text>\n  <text x=\"28\" y=\"333\" font-size=\"10.2\" fill=\"var(--error)\">真实反例：2022 上半年美国 GDP 温和连降</text>\n  <text x=\"28\" y=\"349\" font-size=\"10.2\" fill=\"var(--error)\">两季，但招聘依旧红火，未被认定为衰退。</text>\n\n  <!-- Right NBER Official Box -->\n  <rect x=\"264\" y=\"258\" width=\"280\" height=\"104\" rx=\"9\" fill=\"var(--primary)\" fill-opacity=\"0.09\" stroke=\"var(--primary)\" stroke-opacity=\"0.5\"/>\n  <text x=\"276\" y=\"278\" font-size=\"11.6\" font-weight=\"700\" fill=\"var(--primary)\">✓ 美国 NBER 官方委员会三维度标准</text>\n  <rect x=\"276\" y=\"287\" width=\"80\" height=\"24\" rx=\"5\" fill=\"var(--card)\" stroke=\"var(--primary)\" stroke-opacity=\"0.45\"/>\n  <text x=\"316\" y=\"303\" text-anchor=\"middle\" font-size=\"10.5\" font-weight=\"700\" fill=\"var(--foreground)\">深度 Depth</text>\n  <rect x=\"364\" y=\"287\" width=\"82\" height=\"24\" rx=\"5\" fill=\"var(--card)\" stroke=\"var(--primary)\" stroke-opacity=\"0.45\"/>\n  <text x=\"405\" y=\"303\" text-anchor=\"middle\" font-size=\"10.5\" font-weight=\"700\" fill=\"var(--foreground)\">广度 Diffusion</text>\n  <rect x=\"454\" y=\"287\" width=\"78\" height=\"24\" rx=\"5\" fill=\"var(--card)\" stroke=\"var(--primary)\" stroke-opacity=\"0.45\"/>\n  <text x=\"493\" y=\"303\" text-anchor=\"middle\" font-size=\"10.5\" font-weight=\"700\" fill=\"var(--foreground)\">时长 Duration</text>\n  <text x=\"276\" y=\"330\" font-size=\"10.5\" fill=\"var(--foreground)\">综合追踪：就业人数 · 个人收入 · 零售 · 工业产出</text>\n  <text x=\"276\" y=\"349\" font-size=\"10\" fill=\"var(--muted-foreground)\">边界提醒：每次衰退诱因各异（2008 债务 vs 2020 疫情），难事前精准切分</text>\n</svg>"
+    }
+  ],
+  "queued": true,
+  "answers": {},
+  "notes": [],
+  "addedAt": "2026-12-21T00:33:36.337997+08:00"
+}

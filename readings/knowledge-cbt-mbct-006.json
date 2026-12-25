@@ -1,0 +1,1639 @@
+{
+  "id": "knowledge-cbt-mbct-006",
+  "title": "The Maintenance Cycle: How Avoidance and Safety Behaviors Turn Short-Term Relief into a Long-Term Trap",
+  "level": "CBT 与 MBCT · 第 06 课",
+  "subtitle": "第 6 课 · 维持循环：回避与安全行为如何把短期解脱锁死成长期焦虑",
+  "knowledgeCourse": "cbt-mbct",
+  "exam": {
+    "type": "other"
+  },
+  "authorship": {
+    "assistant": "Antigravity"
+  },
+  "source": {
+    "kind": "original",
+    "materialLabel": "维持循环与安全行为 · Mowrer (1947) 双因素理论、Salkovskis (1991, 1999)、Wells et al. (1995) 与 Rachman et al. (2008)",
+    "passageLabel": "第 6 课 · 维持循环（Maintenance Cycle）：安全行为与回避怎样把短期安慰变成长期牢笼？",
+    "publisher": "参考 O. Hobart Mowrer (1947), Paul M. Salkovskis (1991, 1999), Adrian Wells et al. (1995), Stanley Rachman et al. (2008)",
+    "library": [
+      {
+        "url": "https://doi.org/10.1017/S0141347300011472",
+        "label": "Salkovskis (1991) · Behavioural Psychotherapy 19(1): 6–19 (The Importance of Behaviour in the Maintenance of Anxiety and Panic)"
+      },
+      {
+        "url": "https://doi.org/10.1016/S0005-7894(05)80088-7",
+        "label": "Wells, Clark, Salkovskis et al. (1995) · Behavior Therapy 26(1): 153–161 (Social Phobia: In-Situation Safety Behaviors)"
+      },
+      {
+        "url": "https://doi.org/10.1016/S0005-7967(98)00153-3",
+        "label": "Salkovskis, Clark, Hackmann, Wells & Gelder (1999) · Behaviour Research and Therapy 37(6): 559–574 (Panic Disorder Safety-Seeking Behaviours)"
+      },
+      {
+        "url": "https://doi.org/10.1016/j.brat.2007.11.008",
+        "label": "Rachman, Radomsky & Shafran (2008) · Behaviour Research and Therapy 46(2): 163–173 (Safety Behaviour: A Reconsideration)"
+      }
+    ],
+    "setNumberNote": "本课收束第一阶段基础模型，拆解焦虑何以经久不散的双引擎机制：既包括 Mowrer (1947) 双因素理论中由短期解脱驱动的显性回避与负强化，也涵盖 Salkovskis (1991) 提出的现场安全行为及“险些出事（near miss）”认知归因；随后呈现 Wells 等人 (1995, n=8) 与 Salkovskis 等人 (1999, n=18) 两项经典临床试验、安全行为的反噬效应，以及 Rachman 等人 (2008) 对合理防护与阶段性过渡辅助的审慎边界，并自然引出第二阶段的个案概念化（case formulation）。"
+  },
+  "paragraphs": [
+    {
+      "label": "P1",
+      "sentences": [
+        {
+          "sid": "p1s1",
+          "html": "Imagine someone terrified of fainting in crowded supermarkets or trembling during office conversations who walks through those exact settings dozens of times over five years."
+        },
+        {
+          "sid": "p1s2",
+          "html": "Yet on visit fifty, that person still feels just as frightened as on visit one."
+        },
+        {
+          "sid": "p1s3",
+          "html": "Why does repeated survival fail to teach the brain that the threat was a false alarm?"
+        },
+        {
+          "sid": "p1s4",
+          "html": "That clinical paradox points to the maintenance cycle, a self-perpetuating loop through which protective habits turn short-term relief into a long-term trap."
+        }
+      ]
+    },
+    {
+      "label": "P2",
+      "sentences": [
+        {
+          "sid": "p2s1",
+          "html": "The most visible engine of this cycle is overt avoidance, first explained by O. Hobart Mowrer's 1947 two-factor theory of avoidance learning."
+        },
+        {
+          "sid": "p2s2",
+          "html": "Under Mowrer's model, fear first attaches to a cue or setting through classical conditioning, and escaping that cue then gets locked in through negative reinforcement."
+        },
+        {
+          "sid": "p2s3",
+          "html": "When an anxious commuter steps off a packed train or cancels a party, distress plunges immediately, delivering a rush of short-term relief."
+        },
+        {
+          "sid": "p2s4",
+          "html": "That instant comfort rewards the habit of fleeing while cutting off the chance to stay long enough for natural fear extinction to occur."
+        }
+      ]
+    },
+    {
+      "label": "P3",
+      "sentences": [
+        {
+          "sid": "p3s1",
+          "html": "Yet overt escape cannot explain why anxious people remain terrified even when they stay physically inside the feared situation."
+        },
+        {
+          "sid": "p3s2",
+          "html": "In 1991, Paul M. Salkovskis solved this puzzle by identifying a subtler cognitive engine: in-situation safety-seeking behaviors aimed at preventing a feared catastrophe."
+        },
+        {
+          "sid": "p3s3",
+          "html": "Someone may grip a shopping cart to keep from fainting, sit beside an exit, check her pulse repeatedly, or silently rehearse every sentence before speaking."
+        },
+        {
+          "sid": "p3s4",
+          "html": "When no catastrophe occurs, she rarely concludes that the situation was safe; instead, she attributes survival to the precaution, thinking, \"I only stayed upright because I gripped the cart.\""
+        },
+        {
+          "sid": "p3s5",
+          "html": "In Salkovskis's influential phrase, this attribution turns harmless endurance into a perceived \"near miss,\" shielding the catastrophic belief from ever being disconfirmed."
+        }
+      ]
+    },
+    {
+      "label": "P4",
+      "sentences": [
+        {
+          "sid": "p4s1",
+          "html": "Two landmark clinical experiments put Salkovskis's cognitive account directly to the test."
+        },
+        {
+          "sid": "p4s2",
+          "html": "In a 1995 counterbalanced crossover study of 8 patients with social phobia, Adrian Wells, David M. Clark, Salkovskis, and colleagues compared standard exposure with exposure while dropping safety behaviors."
+        },
+        {
+          "sid": "p4s3",
+          "html": "Letting go of those protective behaviors produced significantly larger drops in both within-situation anxiety and catastrophic belief than standard exposure alone."
+        },
+        {
+          "sid": "p4s4",
+          "html": "Four years later, Salkovskis and colleagues randomly assigned 18 patients with panic disorder and agoraphobia either to maintain or to drop their safety-seeking behaviors during a brief 15-minute exposure."
+        },
+        {
+          "sid": "p4s5",
+          "html": "At follow-up within two days, the group that dropped safety behaviors showed significantly greater reductions in both catastrophic beliefs and anxiety."
+        }
+      ]
+    },
+    {
+      "label": "P5",
+      "sentences": [
+        {
+          "sid": "p5s1",
+          "html": "Worse still, safety behaviors do not merely preserve old fears; they can backfire directly and create the very symptoms people dread."
+        },
+        {
+          "sid": "p5s2",
+          "html": "Tightly gripping a mug to hide trembling tenses forearm muscles and makes hands shake harder, while hyper-monitoring one's voice causes awkward pauses in conversation."
+        },
+        {
+          "sid": "p5s3",
+          "html": "Similarly, asking friends for endless reassurance strains close relationships, feeding fresh \"evidence\" of weakness or rejection right back into the maintenance cycle."
+        }
+      ]
+    },
+    {
+      "label": "P6",
+      "sentences": [
+        {
+          "sid": "p6s1",
+          "html": "Clinical judgment still requires clear boundaries, because not every protective habit counts as a harmful safety behavior."
+        },
+        {
+          "sid": "p6s2",
+          "html": "Buckling a seatbelt, leaving a genuinely dangerous situation, or pacing activity during physical illness reflects proportionate, adaptive safety rather than a self-defeating trap."
+        },
+        {
+          "sid": "p6s3",
+          "html": "Moreover, Stanley Rachman, Adam S. Radomsky, and Roz Shafran argued in 2008 that the judicious, temporary use of safety aids can sometimes help severely anxious patients step into treatment before clinicians gradually phase those aids out."
+        },
+        {
+          "sid": "p6s4",
+          "html": "With behavior now linked to thoughts and emotions, Stage 1 is complete; before changing beliefs or dropping safety behaviors, however, clinicians first map the whole person's system through case formulation."
+        }
+      ]
+    }
+  ],
+  "questions": [],
+  "sentenceAnalysis": {
+    "p1s1": {
+      "translation": "设想这样一个人：他极度害怕在拥挤的超市里晕倒，或者在办公室交谈时发抖，却在五年间把这些完全相同的场景走了几十遍。",
+      "plainExplain": "说白了，就是你身边那种“最怕什么，却又不得不反复去面对”的人——比如怕在超市晕倒却五年去了几十次。这句先立起一个极其日常、让人一眼就懂的临床画面，为下一句的反差做铺垫。",
+      "readingSteps": [
+        {
+          "role": "祈使主句主干",
+          "en": "Imagine someone",
+          "zh": "设想这样一个人"
+        },
+        {
+          "role": "过去分词短语作后置定语",
+          "en": "terrified of fainting in crowded supermarkets or trembling during office conversations",
+          "zh": "极度害怕在拥挤超市里晕倒或在办公室交谈时发抖"
+        },
+        {
+          "role": "who 引导定语从句",
+          "en": "who walks through those exact settings dozens of times over five years.",
+          "zh": "却在五年间把这些完全相同的场景走过几十遍。"
+        }
+      ],
+      "vocab": [
+        {
+          "word": "faint",
+          "pos": "v.",
+          "zh": "晕倒；昏厥",
+          "note": "惊恐障碍患者最常见的灾难担忧之一，常和头晕感联系在一起"
+        },
+        {
+          "word": "tremble",
+          "pos": "v.",
+          "zh": "发抖；颤抖",
+          "note": "社交焦虑患者常担心被他人看见的生理表现"
+        },
+        {
+          "word": "setting",
+          "pos": "n.",
+          "zh": "场景；环境",
+          "note": "临床心理学里常指触发焦虑的具体情境，不只是软件“设置”"
+        }
+      ],
+      "phrases": [
+        {
+          "en": "terrified of",
+          "zh": "极度害怕……",
+          "note": "介词 of 后接并列动名词 fainting ... or trembling ..."
+        },
+        {
+          "en": "walk through",
+          "zh": "走过；经历（某场景）",
+          "note": "此处兼具字面走进超市与反复经历同一情境的双重画面感"
+        },
+        {
+          "en": "dozens of times",
+          "zh": "几十次",
+          "note": "dozen 表“一打（12个）”，复数 dozens of 表示“几十、许多个”"
+        }
+      ],
+      "grammar": [
+        {
+          "label": "后置过去分词定语 + 远距离 who 定语从句",
+          "tag": "长修饰拆解",
+          "focus": "someone terrified of fainting in crowded supermarkets or trembling during office conversations who walks",
+          "body": "中心词 someone 先被很长的过去分词短语 terrified of ... 修饰，然后才接关系代词 who 引导的定语从句。阅读时别误以为 who 指代 conversations，它跨越整段恐惧描述回指主干人物 someone，因此谓语动词用第三人称单数 walks。"
+        }
+      ]
+    },
+    "p1s2": {
+      "translation": "然而到了第五十次走进那里，这个人的恐惧程度竟然和第一次一模一样。",
+      "plainExplain": "说白了，照常理“一回生二回熟”，去了五十次早该脱敏了，可焦虑症患者第五十次照样吓得腿软。这句用 Yet 猛地拉出反直觉的临床悖论，紧扣上一句的“五年几十次”。",
+      "readingSteps": [
+        {
+          "role": "转折连词 + 时间状语",
+          "en": "Yet on visit fifty,",
+          "zh": "然而在第五十次到访时，"
+        },
+        {
+          "role": "主句主谓",
+          "en": "that person still feels",
+          "zh": "那个人依然感到"
+        },
+        {
+          "role": "同级比较结构",
+          "en": "just as frightened as on visit one.",
+          "zh": "和第一次到访时一样恐惧。"
+        }
+      ],
+      "vocab": [
+        {
+          "word": "frightened",
+          "pos": "adj.",
+          "zh": "感到害怕的；受惊的",
+          "note": "-ed 形容人的感受，区别于 frightening（令人害怕的）"
+        }
+      ],
+      "phrases": [
+        {
+          "en": "just as ... as ...",
+          "zh": "和……一样……",
+          "note": "just 加强程度，强调恐惧感丝毫没有衰减"
+        },
+        {
+          "en": "on visit fifty",
+          "zh": "在第五十次到访时",
+          "note": "英文常用“名词 + 基数词”（如 visit fifty / visit one）表序次，简洁有力"
+        }
+      ],
+      "grammar": [
+        {
+          "label": "as ... as 比较从句省略重复成分",
+          "tag": "省略陷阱",
+          "focus": "just as frightened as on visit one",
+          "body": "第二个 as 后面只保留了介词短语 on visit one，省略了与主句相同的主语和系动词，完整形式为 as (that person felt) on visit one。这种紧凑省略让“第 50 次”与“第 1 次”的对称反差格外醒目。"
+        }
+      ]
+    },
+    "p1s3": {
+      "translation": "为什么一次又一次的安然无恙，还是没能教会大脑“那个威胁只是场误报”？",
+      "plainExplain": "说白了，整篇文章其实就围绕这一个灵魂拷问展开：明明五十次都没真出事，大脑为什么死活学不会“这里安全”？这一问把读者的好奇心直接推向核心机制。",
+      "readingSteps": [
+        {
+          "role": "疑问主干（主语 + 否定性动词）",
+          "en": "Why does repeated survival fail to teach the brain",
+          "zh": "为什么反复的安然渡过没能教会大脑"
+        },
+        {
+          "role": "that 引导宾语从句",
+          "en": "that the threat was a false alarm?",
+          "zh": "那个威胁其实只是一场假警报？"
+        }
+      ],
+      "vocab": [
+        {
+          "word": "survival",
+          "pos": "n.",
+          "zh": "安然渡过；幸存",
+          "note": "此处并非战场求生，而是指焦虑者熬过一次次自以为会出大事的场景"
+        },
+        {
+          "word": "threat",
+          "pos": "n.",
+          "zh": "威胁；危险信号",
+          "note": "认知模型中常区分真实威胁与大脑误判的主观威胁"
+        }
+      ],
+      "phrases": [
+        {
+          "en": "fail to",
+          "zh": "未能；没能够",
+          "note": "比单纯用 not 更强调“本来按理应该发生、结果却落空”"
+        },
+        {
+          "en": "false alarm",
+          "zh": "误报；假警报",
+          "note": "CBT 常用隐喻：焦虑像过度灵敏的烟雾报警器，烤焦面包也会拉响警铃"
+        }
+      ],
+      "grammar": [
+        {
+          "label": "teach sb. that... 双宾语结构",
+          "tag": "句型识别",
+          "focus": "teach the brain that the threat was a false alarm",
+          "body": "动词 teach 带双宾语：间接宾语是 the brain，直接宾语是 that 引导的完整陈述从句。注意主语 repeated survival 是抽象名词短语，用“无灵主语”做动作发出者，是英语学术写作的典型手法。"
+        }
+      ]
+    },
+    "p1s4": {
+      "translation": "这个临床悖论指向“维持循环”——一个自我延续的闭环，各种保护性习惯正是借由它把短期解脱变成了长期陷阱。",
+      "plainExplain": "说白了，大脑学不乖不是因为蠢，而是因为你为了立刻舒服一点所做的保护动作，反过来把焦虑养成了死循环。这句正式亮出全篇主旨“维持循环”，统领后文五段。",
+      "readingSteps": [
+        {
+          "role": "主句主干",
+          "en": "That clinical paradox points to the maintenance cycle,",
+          "zh": "这一临床悖论指向维持循环，"
+        },
+        {
+          "role": "同位语核心名词",
+          "en": "a self-perpetuating loop",
+          "zh": "一个自我延续的闭环"
+        },
+        {
+          "role": "through which 定语从句",
+          "en": "through which protective habits turn short-term relief into a long-term trap.",
+          "zh": "借由它，保护性习惯把短期解脱变成了长期陷阱。"
+        }
+      ],
+      "vocab": [
+        {
+          "word": "paradox",
+          "pos": "n.",
+          "zh": "悖论；看似矛盾的现象",
+          "note": "回指前文“经历 50 次平安却依然同样害怕”的矛盾"
+        },
+        {
+          "word": "self-perpetuating",
+          "pos": "adj.",
+          "zh": "自我延续的；自我强化的",
+          "note": "perpetuate 意为“使永久持续”，形容闭环无需外力也能自己转下去"
+        }
+      ],
+      "phrases": [
+        {
+          "en": "point to",
+          "zh": "指向；揭示",
+          "note": "学术语境中常表示某个现象背后的深层原因或理论机制"
+        },
+        {
+          "en": "maintenance cycle",
+          "zh": "维持循环",
+          "note": "CBT 核心术语，专门解释“问题为什么一直好不了”，区别于“最初怎么得病”"
+        },
+        {
+          "en": "turn ... into ...",
+          "zh": "把……变成……",
+          "note": "精准浓缩本课副标题的核心对比：短期解脱 → 长期陷阱"
+        }
+      ],
+      "grammar": [
+        {
+          "label": "同位语 + 介词前置定语从句（through which）",
+          "tag": "重点复现",
+          "focus": "a self-perpetuating loop through which protective habits turn short-term relief into a long-term trap",
+          "body": "逗号后的 a self-perpetuating loop 是 the maintenance cycle 的同位语，紧接着用“介词 + 关系代词”through which 引导定语从句修饰 loop，表示“通过这个闭环”，比口语的 which ... through 更紧凑正式。"
+        }
+      ]
+    },
+    "p2s1": {
+      "translation": "这一循环最显眼的一台引擎是显性回避，最早由 O. 霍巴特·莫勒在 1947 年提出的回避学习双因素理论加以解释。",
+      "plainExplain": "说白了，维持循环有两台发动机，最容易看出来的第一台就是“直接躲着不去”。这句切入机制拆解，并交代该机制的学术源头——心理学家莫勒 1947 年的经典理论。",
+      "readingSteps": [
+        {
+          "role": "主句主干",
+          "en": "The most visible engine of this cycle is overt avoidance,",
+          "zh": "这一循环最显眼的引擎是显性回避，"
+        },
+        {
+          "role": "过去分词短语作后置定语",
+          "en": "first explained by O. Hobart Mowrer's 1947 two-factor theory of avoidance learning.",
+          "zh": "最早由莫勒 1947 年的回避学习双因素理论所解释。"
+        }
+      ],
+      "vocab": [
+        {
+          "word": "overt",
+          "pos": "adj.",
+          "zh": "显性的；外显公开的",
+          "note": "与第三段更隐蔽的“现场安全行为”形成鲜明对照，指旁人一眼就能看到的回避"
+        },
+        {
+          "word": "avoidance",
+          "pos": "n.",
+          "zh": "回避；逃避",
+          "note": "焦虑障碍中最常见、也最直接的维持行为"
+        }
+      ],
+      "phrases": [
+        {
+          "en": "overt avoidance",
+          "zh": "显性回避",
+          "note": "指彻底不去或中途离开恐惧场所等外显行为"
+        },
+        {
+          "en": "two-factor theory",
+          "zh": "双因素理论",
+          "note": "Mowrer (1947) 提出：经典条件反射习得恐惧 + 操作条件反射维持回避"
+        }
+      ],
+      "grammar": [
+        {
+          "label": "逗号后过去分词短语作非限定性后置定语",
+          "tag": "省略陷阱",
+          "focus": "first explained by O. Hobart Mowrer's 1947 two-factor theory of avoidance learning",
+          "body": "逗号后的 first explained by... 相当于省略了 which was 的非限定性定语从句，修饰前面的 overt avoidance。注意不要把 explained 误看作主句的过去时谓语，主句真正的谓语是前面的系动词 is。"
+        }
+      ]
+    },
+    "p2s2": {
+      "translation": "在莫勒的模型中，恐惧先是通过经典条件反射附着在某个线索或场景上，随后逃离这一线索的行为又借由负强化被彻底锁死。",
+      "plainExplain": "说白了，“双因素”就是分两步把人套牢：第一步大脑把某地方和可怕感觉绑在一起，第二步只要一逃就立马不难受，逃跑习惯从此生根。这句把上句的“双因素”拆开讲透。",
+      "readingSteps": [
+        {
+          "role": "介词状语",
+          "en": "Under Mowrer's model,",
+          "zh": "在莫勒的模型下，"
+        },
+        {
+          "role": "并列分句 1（因素一）",
+          "en": "fear first attaches to a cue or setting through classical conditioning,",
+          "zh": "恐惧先通过经典条件反射附着于某个线索或场景，"
+        },
+        {
+          "role": "并列分句 2（因素二）",
+          "en": "and escaping that cue then gets locked in through negative reinforcement.",
+          "zh": "而逃离该线索随后便通过负强化被锁定下来。"
+        }
+      ],
+      "vocab": [
+        {
+          "word": "cue",
+          "pos": "n.",
+          "zh": "线索；触发提示",
+          "note": "心理学中指能自动唤起某种情绪或行为反应的特定信号"
+        },
+        {
+          "word": "reinforcement",
+          "pos": "n.",
+          "zh": "强化；加固",
+          "note": "行为心理学专词：凡是让某行为今后出现频率上升的结果都叫“强化”"
+        }
+      ],
+      "phrases": [
+        {
+          "en": "attach to",
+          "zh": "附着于；与……绑定",
+          "note": "形象表达原本中性的场景如何沾染上恐惧反应"
+        },
+        {
+          "en": "classical conditioning",
+          "zh": "经典条件反射",
+          "note": "巴甫洛夫式联结学习，即双因素模型中的第一因素"
+        },
+        {
+          "en": "get locked in",
+          "zh": "被锁死；固化下来",
+          "note": "get + 过去分词构成的动态被动语态，突出“逐渐卡死”的过程感"
+        },
+        {
+          "en": "negative reinforcement",
+          "zh": "负强化",
+          "note": "极易误解为“惩罚”！其实是“移走痛苦/不适，从而增强该行为”"
+        }
+      ],
+      "grammar": [
+        {
+          "label": "动名词短语作主语 + get 被动结构",
+          "tag": "结构拆解",
+          "focus": "escaping that cue then gets locked in through negative reinforcement",
+          "body": "后半句用动名词短语 escaping that cue 作主语（单数概念），所以谓语用 gets。这里的 gets locked in 属于口语与学术皆常用的 get-被动语态，比 is locked in 更强调行为从“偶尔逃一次”演变成“彻底锁死”的动态结果。"
+        }
+      ]
+    },
+    "p2s3": {
+      "translation": "当焦虑的通勤者走下拥挤的列车，或临时取消一场聚会时，痛苦感会在瞬间骤降，带来一阵强烈的短期解脱。",
+      "plainExplain": "说白了，你挤地铁喘不上气时中途冲下车，或者临出门前发消息鸽掉聚会，那一秒如释重负的爽感，就是教科书级的“负强化”。这句用两个生活场景把抽象术语彻底具象化。",
+      "readingSteps": [
+        {
+          "role": "when 时间状语从句",
+          "en": "When an anxious commuter steps off a packed train or cancels a party,",
+          "zh": "当焦虑的通勤者走下挤满人的列车或取消聚会时，"
+        },
+        {
+          "role": "主句主干",
+          "en": "distress plunges immediately,",
+          "zh": "痛苦感立刻骤降，"
+        },
+        {
+          "role": "现在分词作结果状语",
+          "en": "delivering a rush of short-term relief.",
+          "zh": "从而带来一阵强烈的短期解脱。"
+        }
+      ],
+      "vocab": [
+        {
+          "word": "commuter",
+          "pos": "n.",
+          "zh": "通勤者；上下班族",
+          "note": "日常高频人物，让临床机制立刻落地到普通人生活"
+        },
+        {
+          "word": "distress",
+          "pos": "n.",
+          "zh": "痛苦；焦虑困扰",
+          "note": "临床文献中泛指强烈的负面情绪与身心不适"
+        },
+        {
+          "word": "plunge",
+          "pos": "v.",
+          "zh": "骤降；猛跌",
+          "note": "比 drop 更强调“几秒内垂直跳水”的速度感，正因落差大才最具强化力"
+        }
+      ],
+      "phrases": [
+        {
+          "en": "step off",
+          "zh": "走下（车/船等）",
+          "note": "动词 + 介词小品词，直观表现中途逃离封闭车厢的动作"
+        },
+        {
+          "en": "a rush of",
+          "zh": "一阵强烈的（情绪/感觉）",
+          "note": "常搭配 relief、adrenaline、guilt，强调情绪瞬间涌上的冲击感"
+        },
+        {
+          "en": "short-term relief",
+          "zh": "短期解脱；暂时舒缓",
+          "note": "本课核心关键词，与长期焦虑牢笼形成核心张力"
+        }
+      ],
+      "grammar": [
+        {
+          "label": "现在分词短语作自然结果状语",
+          "tag": "非谓语逻辑",
+          "focus": "distress plunges immediately, delivering a rush of short-term relief",
+          "body": "逗号后的 delivering... 是现在分词短语，逻辑主语不是单纯的 distress 一词，而是前面整个“痛苦感瞬间骤降”的事件；它表示顺理成章带来的直接后果，读作“进而带来……”。"
+        }
+      ]
+    },
+    "p2s4": {
+      "translation": "这种立竿见影的舒坦感奖赏了逃跑习惯，同时也掐断了在场停留足够久、让恐惧通过自然消退而平息的机会。",
+      "plainExplain": "说白了，立刻逃跑有“双重副作用”：一方面大脑记住了“逃就能爽”，下次更想逃；另一方面你跑得太快，压根没看到情绪其实撑过几分钟就会自己退潮。这句给第二段做因果收束。",
+      "readingSteps": [
+        {
+          "role": "主句主干",
+          "en": "That instant comfort rewards the habit of fleeing",
+          "zh": "这种立竿见影的舒坦奖赏了逃跑的习惯"
+        },
+        {
+          "role": "while 伴随状语",
+          "en": "while cutting off the chance to stay long enough",
+          "zh": "同时掐断了停留足够久的机会"
+        },
+        {
+          "role": "for...to... 目的/结果不定式",
+          "en": "for natural fear extinction to occur.",
+          "zh": "以让自然的恐惧消退得以发生。"
+        }
+      ],
+      "vocab": [
+        {
+          "word": "flee",
+          "pos": "v.",
+          "zh": "逃离；逃跑",
+          "note": "此处作介词 of 的动名词宾语 fleeing，比 leave 更突出慌忙撤离感"
+        },
+        {
+          "word": "extinction",
+          "pos": "n.",
+          "zh": "消退（心理学）；灭绝",
+          "note": "熟词僻义！在行为学习理论中指条件恐惧在无灾难发生时逐渐减弱，而非物种灭绝"
+        }
+      ],
+      "phrases": [
+        {
+          "en": "cut off",
+          "zh": "掐断；阻断",
+          "note": "动词短语，此处指提前逃跑直接切断了大脑学习“其实安全”的通路"
+        },
+        {
+          "en": "long enough for ... to ...",
+          "zh": "足够久以至于……能够……",
+          "note": "常见程度结果结构，for 引出不定式 to occur 的逻辑主语 natural fear extinction"
+        },
+        {
+          "en": "fear extinction",
+          "zh": "恐惧消退",
+          "note": "暴露疗法经典术语：反复安全接触后，原有恐惧反应逐步衰减"
+        }
+      ],
+      "grammar": [
+        {
+          "label": "while + 现在分词省略结构 + for sb./sth. to do",
+          "tag": "长修饰拆解",
+          "focus": "while cutting off the chance to stay long enough for natural fear extinction to occur",
+          "body": "while cutting off... 省略了与主句相同的主语 That instant comfort，表示“在奖赏逃跑的同时阻断机会”。尾部 for natural fear extinction to occur 是带逻辑主语的不定式结构，修饰前面的 long enough，切勿把 for 错译成“为了消退而发生”。"
+        }
+      ]
+    },
+    "p3s1": {
+      "translation": "然而，显性逃避无法解释，为什么焦虑的人哪怕身体一直留在令他们恐惧的情境里，却依然惊恐万分。",
+      "plainExplain": "说白了，莫勒的理论只能解释“躲着不去”，但第一段那位超市购物者可是硬着头皮进了五十次超市啊！这句用一个漂亮的转折，把旧理论的盲区挑破，引出更隐蔽的第二台引擎。",
+      "readingSteps": [
+        {
+          "role": "转折主句主干",
+          "en": "Yet overt escape cannot explain",
+          "zh": "然而，显性逃离无法解释"
+        },
+        {
+          "role": "why 宾语从句",
+          "en": "why anxious people remain terrified",
+          "zh": "为什么焦虑的人依然极度恐惧"
+        },
+        {
+          "role": "even when 让步时间状语从句",
+          "en": "even when they stay physically inside the feared situation.",
+          "zh": "哪怕他们身体就留在所恐惧的情境之中。"
+        }
+      ],
+      "vocab": [
+        {
+          "word": "physically",
+          "pos": "adv.",
+          "zh": "在身体上；人确实在场",
+          "note": "精准暗示“人虽然没走，心理上却悄悄搭了防空洞”，为下句埋伏笔"
+        }
+      ],
+      "phrases": [
+        {
+          "en": "overt escape",
+          "zh": "显性逃离",
+          "note": "承接第二段的 overt avoidance，概括“当场跑掉”的行为"
+        },
+        {
+          "en": "even when",
+          "zh": "即使在……时候",
+          "note": "强让步时间连词，凸显“人在现场却照样怕”的理论缺口"
+        }
+      ],
+      "grammar": [
+        {
+          "label": "why 宾语从句内嵌 even when 让步从句",
+          "tag": "从句嵌套",
+          "focus": "explain why anxious people remain terrified even when they stay physically inside the feared situation",
+          "body": "explain 后接 why 引导的陈述语序宾语从句，从句内系动词 remain 接表语 terrified；结尾 even when 从句附着在 why 从句内部作让步限定，整体严密回扣第一段提出的“去过 50 次仍害怕”的谜题。"
+        }
+      ]
+    },
+    "p3s2": {
+      "translation": "1991 年，保罗·M·萨尔科夫斯基斯通过识别一台更隐蔽的认知引擎解开了这一谜题：旨在阻止恐惧灾难发生的现场安全寻求行为。",
+      "plainExplain": "说白了，1991 年萨尔科夫斯基斯一语点破天机：人虽然留在原地，但暗地里偷偷做了各种“保命小动作”，这就叫现场安全行为。这句正式抛出本课最核心的 CBT 概念。",
+      "readingSteps": [
+        {
+          "role": "时间状语 + 主句主干",
+          "en": "In 1991, Paul M. Salkovskis solved this puzzle",
+          "zh": "1991 年，保罗·萨尔科夫斯基斯解开了这一谜题"
+        },
+        {
+          "role": "by 方式状语",
+          "en": "by identifying a subtler cognitive engine:",
+          "zh": "方式是识别出一台更隐蔽的认知引擎："
+        },
+        {
+          "role": "冒号同位语 + 过去分词定语",
+          "en": "in-situation safety-seeking behaviors aimed at preventing a feared catastrophe.",
+          "zh": "旨在预防所恐惧灾难的现场安全寻求行为。"
+        }
+      ],
+      "vocab": [
+        {
+          "word": "subtle",
+          "pos": "adj.",
+          "zh": "隐蔽的；不易察觉的",
+          "note": "比较级 subtler，与第二段最显眼的 visible engine 形成对照"
+        },
+        {
+          "word": "catastrophe",
+          "pos": "n.",
+          "zh": "灾难；惨祸",
+          "note": "CBT 焦虑模型高频词，指患者脑中预演的极端后果（如当众晕倒、彻底出丑）"
+        }
+      ],
+      "phrases": [
+        {
+          "en": "in-situation safety-seeking behaviors",
+          "zh": "现场安全寻求行为（简称安全行为）",
+          "note": "Salkovskis (1991) 标志性术语，连字符复合定语精准限定“人在情境中做的保命动作”"
+        },
+        {
+          "en": "aimed at",
+          "zh": "旨在；意图在于",
+          "note": "过去分词短语作后置定语，介词 at 后必须接动名词 preventing"
+        }
+      ],
+      "grammar": [
+        {
+          "label": "冒号解释同位语 + 过去分词后置定语",
+          "tag": "结构拆解",
+          "focus": "in-situation safety-seeking behaviors aimed at preventing a feared catastrophe",
+          "body": "冒号后的长名词短语用来具体定义前面的 a subtler cognitive engine；核心词 behaviors 前由两个连字符复合定语限定，后由过去分词短语 aimed at preventing... 说明其心理动机——判断是否为安全行为，关键看“意图是不是为了防灾难”。"
+        }
+      ]
+    },
+    "p3s3": {
+      "translation": "一个人可能会紧抓购物车以防晕倒、挑靠出口的座位坐下、反复摸脉搏，或者在开口前把每一句话都在心里默默演练一遍。",
+      "plainExplain": "说白了，安全行为不一定大张旗鼓，常藏在不起眼的细节里：死抓推车、专坐门边、偷偷把脉、说话前狂打腹稿，全是隐形拐杖。这句一口气给出四个真实案例，帮读者对号入座。",
+      "readingSteps": [
+        {
+          "role": "主语 + 并列动作 1",
+          "en": "Someone may grip a shopping cart to keep from fainting,",
+          "zh": "有人可能会紧抓购物车以防晕倒，"
+        },
+        {
+          "role": "并列动作 2",
+          "en": "sit beside an exit,",
+          "zh": "坐在出口旁边，"
+        },
+        {
+          "role": "并列动作 3",
+          "en": "check her pulse repeatedly,",
+          "zh": "反复检查自己的脉搏，"
+        },
+        {
+          "role": "并列动作 4",
+          "en": "or silently rehearse every sentence before speaking.",
+          "zh": "或者在开口前把每句话都默默排练一遍。"
+        }
+      ],
+      "vocab": [
+        {
+          "word": "grip",
+          "pos": "v.",
+          "zh": "紧握；死死抓住",
+          "note": "比 hold 用力得多，突出紧张时手指发白的抓握状态"
+        },
+        {
+          "word": "pulse",
+          "pos": "n.",
+          "zh": "脉搏；心率",
+          "note": "惊恐障碍患者常借摸脉搏监控“心脏是不是要出事”"
+        },
+        {
+          "word": "rehearse",
+          "pos": "v.",
+          "zh": "排练；在心里反复预演",
+          "note": "社交焦虑中常见的隐蔽认知安全行为：脑内逐字打草稿"
+        }
+      ],
+      "phrases": [
+        {
+          "en": "keep from",
+          "zh": "防止；避免（发生某事）",
+          "note": "此处 to keep from fainting 省略了反身代词 herself，意为“防止自己晕倒”"
+        },
+        {
+          "en": "shopping cart",
+          "zh": "超市购物车",
+          "note": "惊恐障碍文献中最经典的现场物理依托案例"
+        }
+      ],
+      "grammar": [
+        {
+          "label": "情态动词 may 统领四项平行动词短语",
+          "tag": "限定词避坑",
+          "focus": "may grip a shopping cart to keep from fainting, sit beside an exit, check her pulse repeatedly, or silently rehearse every sentence",
+          "body": "助动词 may 一口气管辖四个原形动词 grip、sit、check、rehearse，中间用逗号隔开、末项用 or 收尾。同时注意 may 表示临床举例的“可能出现”，并不意味着每位焦虑者都会同时做这四件事。"
+        }
+      ]
+    },
+    "p3s4": {
+      "translation": "当没有灾难发生时，她很少会得出“情境本身很安全”的结论；相反，她把安然无恙归功于那项预防措施，心想：“我没倒下全是因为我抓紧了推车。”",
+      "plainExplain": "说白了，安全行为最坑人的地方在于“抢功劳”——本来超市就没事，可你抓了推车，大脑就把平安记在了推车账上，错失了修正误判的机会。这句精准点破认知归因是如何跑偏的。",
+      "readingSteps": [
+        {
+          "role": "when 时间状语从句",
+          "en": "When no catastrophe occurs,",
+          "zh": "当没有灾难发生时，"
+        },
+        {
+          "role": "前半主句（否定性判断）",
+          "en": "she rarely concludes that the situation was safe;",
+          "zh": "她很少得出“情境原本安全”的结论；"
+        },
+        {
+          "role": "分号转折 + 主干",
+          "en": "instead, she attributes survival to the precaution,",
+          "zh": "相反，她把平安渡过归功于预防措施，"
+        },
+        {
+          "role": "现在分词伴随 + 直接引语",
+          "en": "thinking, \"I only stayed upright because I gripped the cart.\"",
+          "zh": "心想：“我只是因为抓紧了推车才站得住。”"
+        }
+      ],
+      "vocab": [
+        {
+          "word": "precaution",
+          "pos": "n.",
+          "zh": "预防措施；防备举措",
+          "note": "词根 pre-（提前）+ caution（小心），此处回指前面紧抓推车等安全行为"
+        },
+        {
+          "word": "upright",
+          "pos": "adj.",
+          "zh": "直立的；站稳未倒的",
+          "note": "stay upright 意为“保持站立不倒”，精准对应前面害怕晕倒的恐惧"
+        }
+      ],
+      "phrases": [
+        {
+          "en": "attribute ... to ...",
+          "zh": "把……归因于/归功于……",
+          "note": "学术高频因果归因结构：attribute 结果 to 原因，切勿弄反前后方向"
+        },
+        {
+          "en": "stay upright",
+          "zh": "站稳没倒下",
+          "note": "系动词 stay + 形容词表状态维持"
+        }
+      ],
+      "grammar": [
+        {
+          "label": "分号副词转折（; instead,）+ 伴随分词引出内心独白",
+          "tag": "限定词避坑",
+          "focus": "she rarely concludes that the situation was safe; instead, she attributes survival to the precaution, thinking",
+          "body": "分号后副词 instead 不能单独充当连词，需配合分号连接两个完整分句；前半句用频度副词 rarely 保持科学严谨（留有例外余地），后半句用现在分词 thinking 顺带引出第一人称内心独白，其中的 only 暴露了“全靠推车才活命”的绝对化归因。"
+        }
+      ]
+    },
+    "p3s5": {
+      "translation": "用萨尔科夫斯基斯广具影响力的说法来讲，这种归因把原本无害的坚持变成了主观认定的“险些出事”，从而保护那条灾难信念永远免遭证伪。",
+      "plainExplain": "说白了，本来是平平安安逛完一趟超市，经大脑这么一归因，却被记成了“差点出大事、好险躲过一劫”！这样一来，老观念永远不会被事实打脸。这句给第三段画上点睛之笔。",
+      "readingSteps": [
+        {
+          "role": "介词短语作方式状语",
+          "en": "In Salkovskis's influential phrase,",
+          "zh": "用萨尔科夫斯基斯极有影响力的措辞来说，"
+        },
+        {
+          "role": "主句主干",
+          "en": "this attribution turns harmless endurance into a perceived \"near miss,\"",
+          "zh": "这种归因把无害的熬过变成了主观感知的“险些出事”，"
+        },
+        {
+          "role": "现在分词作结果状语",
+          "en": "shielding the catastrophic belief from ever being disconfirmed.",
+          "zh": "从而保护灾难性信念永远免于被证伪。"
+        }
+      ],
+      "vocab": [
+        {
+          "word": "attribution",
+          "pos": "n.",
+          "zh": "归因；原因解释",
+          "note": "上句动词 attribute 的名词形式，回指“把没晕倒归功于抓推车”的心理判断"
+        },
+        {
+          "word": "endurance",
+          "pos": "n.",
+          "zh": "忍耐；撑过某段经历",
+          "note": "此处指人在现场硬撑着把事情做完的无害经历"
+        },
+        {
+          "word": "disconfirm",
+          "pos": "v.",
+          "zh": "证伪；用反例推翻",
+          "note": "否定前缀 dis- + confirm（证实），CBT 行为实验的核心目标就是 disconfirm 灾难预测"
+        }
+      ],
+      "phrases": [
+        {
+          "en": "near miss",
+          "zh": "险些出事；擦肩而过的险情",
+          "note": "原用于航空安全，Salkovskis (1991) 借用它精准描绘焦虑者“差点就完蛋”的错觉"
+        },
+        {
+          "en": "shield ... from ...",
+          "zh": "保护……免受……",
+          "note": "此处带反讽意味：安全行为没保护你的生活，反而“保护”了错误信念不被推翻"
+        }
+      ],
+      "grammar": [
+        {
+          "label": "现在分词结果状语 + 动名词被动式（being disconfirmed）",
+          "tag": "非谓语逻辑",
+          "focus": "shielding the catastrophic belief from ever being disconfirmed",
+          "body": "逗号后 shielding... 说明前文归因造成的直接后果；介词 from 后接动名词的被动形式 being disconfirmed，逻辑宾语是 the catastrophic belief（信念被证据推翻），副词 ever 强调“一次都没有机会被推翻”。"
+        }
+      ]
+    },
+    "p4s1": {
+      "translation": "两项里程碑式的临床实验对萨尔科夫斯基斯的认知解释进行了直接检验。",
+      "plainExplain": "说白了，光在纸上讲机制还不够，科学家得拉真实患者进实验室做对照验证，看看“去掉安全行为”到底管不管用。这句干脆利落，总起第四段的两项经典实证研究。",
+      "readingSteps": [
+        {
+          "role": "主语",
+          "en": "Two landmark clinical experiments",
+          "zh": "两项里程碑式的临床实验"
+        },
+        {
+          "role": "谓语 + 宾语 + 状语",
+          "en": "put Salkovskis's cognitive account directly to the test.",
+          "zh": "将萨尔科夫斯基斯的认知解释直接置于检验之下。"
+        }
+      ],
+      "vocab": [
+        {
+          "word": "landmark",
+          "pos": "adj.",
+          "zh": "里程碑式的；具有划时代意义的",
+          "note": "名词作定语用法，常修饰 study、trial、ruling 等关键成果"
+        },
+        {
+          "word": "account",
+          "pos": "n.",
+          "zh": "解释；理论阐述",
+          "note": "熟词僻义！学术写作中 cognitive account 指“认知层面的理论解释”，不是“账户”"
+        }
+      ],
+      "phrases": [
+        {
+          "en": "put ... to the test",
+          "zh": "检验……；使……接受考验",
+          "note": "固定搭配，直接引出科学实证检验，注意副词 directly 插在宾语和 to the test 之间"
+        }
+      ],
+      "grammar": [
+        {
+          "label": "固定短语中置宾语 + 动词时态判别",
+          "tag": "词汇语境",
+          "focus": "put Salkovskis's cognitive account directly to the test",
+          "body": "动词 put 的原形与过去式拼写相同，但结合主语复数 Two landmark clinical experiments 以及后文 1995、1999 两项历史试验可知，此处为一般过去时；短语 put X to the test 把较长的宾语 X 嵌在中间，副词 directly 修饰整个检验动作。"
+        }
+      ]
+    },
+    "p4s2": {
+      "translation": "在 1995 年一项针对 8 名社交恐惧症患者的平衡交叉研究中，阿德里安·威尔斯、大卫·M·克拉克、萨尔科夫斯基斯及其同事将常规暴露与“同时撤除安全行为的暴露”进行了对比。",
+      "plainExplain": "说白了，第一项实验找来 8 位社交恐惧症患者，让每个人把两种方法都试一遍且打乱先后顺序：一种是只硬着头皮上场，另一种是上场同时放下背词、避眼神等拐杖，直接比高下。",
+      "readingSteps": [
+        {
+          "role": "介词短语作研究背景状语",
+          "en": "In a 1995 counterbalanced crossover study of 8 patients with social phobia,",
+          "zh": "在 1995 年一项针对 8 名社交恐惧症患者的平衡交叉研究中，"
+        },
+        {
+          "role": "并列主语（研究团队）",
+          "en": "Adrian Wells, David M. Clark, Salkovskis, and colleagues",
+          "zh": "威尔斯、克拉克、萨尔科夫斯基斯及其同事"
+        },
+        {
+          "role": "谓语 + 对比结构（compare A with B）",
+          "en": "compared standard exposure with exposure while dropping safety behaviors.",
+          "zh": "比较了常规暴露与在撤除安全行为的同时进行的暴露。"
+        }
+      ],
+      "vocab": [
+        {
+          "word": "counterbalanced",
+          "pos": "adj.",
+          "zh": "顺序平衡的；抵消顺序效应的",
+          "note": "实验设计术语：一半人先做 A 后做 B，另一半先做 B 后做 A，防止先后顺序干扰结果"
+        },
+        {
+          "word": "crossover",
+          "pos": "n./adj.",
+          "zh": "交叉（实验设计）",
+          "note": "指同一批受试者先后体验两种实验条件，便于自己和自己对比"
+        },
+        {
+          "word": "exposure",
+          "pos": "n.",
+          "zh": "暴露（疗法）",
+          "note": "心理学核心干预：有计划地接触所害怕的场景或刺激"
+        }
+      ],
+      "phrases": [
+        {
+          "en": "social phobia",
+          "zh": "社交恐惧症（现多称社交焦虑障碍）",
+          "note": "1995 年论文原用的临床诊断名称"
+        },
+        {
+          "en": "compare A with B",
+          "zh": "将 A 与 B 进行对比",
+          "note": "切分关键：先锁定 with，左边是 standard exposure，右边是 exposure while dropping..."
+        }
+      ],
+      "grammar": [
+        {
+          "label": "长介词背景状语 + compare A with B 对照结构",
+          "tag": "结构拆解",
+          "focus": "compared standard exposure with exposure while dropping safety behaviors",
+          "body": "句首长介词短语交代年份、设计与样本，真正主语是逗号后的四位研究者；核心动词 compared 借 with 精确对齐两种干预，右边 while dropping... 是省略主语的状语，紧紧修饰第二个 exposure，突出唯一变量就是“是否撤除安全行为”。"
+        }
+      ]
+    },
+    "p4s3": {
+      "translation": "放下这些保护性行为后，患者在情境内的焦虑感和灾难信念下降幅度均显著大于单纯的常规暴露。",
+      "plainExplain": "说白了，实验结果一边倒：同样是直面社交场合，撤掉安全行为那一轮，焦虑掉得更狠、灾难念头松动得也更明显——光“硬撑在场”远不如“放手一试”。这句直接交代第一项实验的结论。",
+      "readingSteps": [
+        {
+          "role": "动名词短语作主语",
+          "en": "Letting go of those protective behaviors",
+          "zh": "放下这些保护性行为"
+        },
+        {
+          "role": "谓语 + 比较级宾语",
+          "en": "produced significantly larger drops",
+          "zh": "带来了显著更大的降幅"
+        },
+        {
+          "role": "in 范围定语（both...and...）",
+          "en": "in both within-situation anxiety and catastrophic belief",
+          "zh": "同时体现在情境焦虑与灾难信念两方面"
+        },
+        {
+          "role": "than 比较状语",
+          "en": "than standard exposure alone.",
+          "zh": "优于单纯的常规暴露。"
+        }
+      ],
+      "vocab": [
+        {
+          "word": "significantly",
+          "pos": "adv.",
+          "zh": "显著地；具有统计学意义地",
+          "note": "论文汇报实验结果时的关键词，意味着差异大到不太可能只是巧合"
+        },
+        {
+          "word": "within-situation",
+          "pos": "adj.",
+          "zh": "情境内的；身处现场时的",
+          "note": "连字符合成定语，指患者正处在社交场景当下测得的焦虑感"
+        }
+      ],
+      "phrases": [
+        {
+          "en": "let go of",
+          "zh": "放手；放弃（某种依赖或执念）",
+          "note": "生动对应上句的 dropping safety behaviors，体现主动松开心理拐杖"
+        },
+        {
+          "en": "both ... and ...",
+          "zh": "既……又……",
+          "note": "明确指出情感（焦虑）与认知（灾难信念）两个维度同时受益"
+        }
+      ],
+      "grammar": [
+        {
+          "label": "长距离比较级结构（larger drops in ... than ...）",
+          "tag": "长修饰拆解",
+          "focus": "larger drops in both within-situation anxiety and catastrophic belief than standard exposure alone",
+          "body": "比较级 larger drops 与比较连词 than 之间插着很长的范围限定 in both... and...。阅读时要把 larger... than... 连成骨架，明白比较的是“放下安全行为”与“单靠常规暴露（standard exposure alone）”两种条件的效果差。"
+        }
+      ]
+    },
+    "p4s4": {
+      "translation": "四年后，萨尔科夫斯基斯及其同事将 18 名患有惊恐障碍伴广场恐惧症的患者随机分组，让他们在短短 15 分钟的暴露中要么维持、要么撤除自己的安全寻求行为。",
+      "plainExplain": "说白了，为了证明这不只是社交焦虑的特例，四年后团队又用更严格的随机分组，找了 18 位惊恐障碍患者做对比——而且暴露一共才 15 分钟，只改变“留不留拐杖”这一个条件。",
+      "readingSteps": [
+        {
+          "role": "时间状语 + 主谓宾",
+          "en": "Four years later, Salkovskis and colleagues randomly assigned 18 patients with panic disorder and agoraphobia",
+          "zh": "四年后，萨尔科夫斯基斯及其同事将 18 名惊恐障碍伴广场恐惧症患者随机分配"
+        },
+        {
+          "role": "并列不定式补语（either...or...）",
+          "en": "either to maintain or to drop their safety-seeking behaviors",
+          "zh": "要么维持、要么撤除其安全寻求行为"
+        },
+        {
+          "role": "during 时间状语",
+          "en": "during a brief 15-minute exposure.",
+          "zh": "在短短 15 分钟的暴露期间。"
+        }
+      ],
+      "vocab": [
+        {
+          "word": "agoraphobia",
+          "pos": "n.",
+          "zh": "广场恐惧症；场所恐惧症",
+          "note": "并非只怕“广场”，核心是害怕身处难以逃离或求助的场所（如拥挤超市、地铁）"
+        },
+        {
+          "word": "assign",
+          "pos": "v.",
+          "zh": "分配；分组",
+          "note": "randomly assign 是随机对照试验（RCT）的标志性表达"
+        }
+      ],
+      "phrases": [
+        {
+          "en": "panic disorder",
+          "zh": "惊恐障碍",
+          "note": "以反复突发剧烈惊恐发作及担心灾难后果为特征的焦虑障碍"
+        },
+        {
+          "en": "either ... or ...",
+          "zh": "要么……要么……",
+          "note": "精准对应实验中的两个随机对照组条件"
+        }
+      ],
+      "grammar": [
+        {
+          "label": "assign sb. either to do or to do 双不定式宾补",
+          "tag": "结构拆解",
+          "focus": "assigned 18 patients with panic disorder and agoraphobia either to maintain or to drop their safety-seeking behaviors",
+          "body": "动词 assigned 的宾语是带后置定语的长名词短语 18 patients with...，其后接由 either ... or ... 连接的并列不定式 to maintain / to drop 作宾语补足语，共同支配宾语 their safety-seeking behaviors，结构严谨对称。"
+        }
+      ]
+    },
+    "p4s5": {
+      "translation": "在两天内的随访测试中，撤除安全行为的那一组在灾难信念和焦虑水平上都表现出显著更大的降幅。",
+      "plainExplain": "说白了，短短 15 分钟的差别在两天内复测时就立竿见影：肯放下拐杖的那组不仅当下松了一口气，连两天后对灾难的笃信度也掉得更深。这句为第二项试验和整段证据画上扎实句号。",
+      "readingSteps": [
+        {
+          "role": "时间状语",
+          "en": "At follow-up within two days,",
+          "zh": "在两天内的随访复测时，"
+        },
+        {
+          "role": "主语 + that 定语从句",
+          "en": "the group that dropped safety behaviors",
+          "zh": "撤除了安全行为的那一组"
+        },
+        {
+          "role": "谓语 + 宾语及范围定语",
+          "en": "showed significantly greater reductions in both catastrophic beliefs and anxiety.",
+          "zh": "在灾难信念和焦虑两方面都展现出显著更大的降幅。"
+        }
+      ],
+      "vocab": [
+        {
+          "word": "follow-up",
+          "pos": "n.",
+          "zh": "随访；后续复测",
+          "note": "临床研究常用词，指干预结束一段时间后再次评估效果是否留存"
+        },
+        {
+          "word": "reduction",
+          "pos": "n.",
+          "zh": "减少；下降幅度",
+          "note": "动词 reduce 的名词形式，搭配介词 in 表示“在某指标上的下降”"
+        }
+      ],
+      "phrases": [
+        {
+          "en": "at follow-up",
+          "zh": "在随访复测时",
+          "note": "医学与心理学论文固定时间表达，说明效果并非昙花一现"
+        },
+        {
+          "en": "reductions in",
+          "zh": "在……方面的下降",
+          "note": "注意名词 reduction 后固定接介词 in 引出具体下降的变量"
+        }
+      ],
+      "grammar": [
+        {
+          "label": "限定性定语从句精准区分实验组",
+          "tag": "指代清晰",
+          "focus": "the group that dropped safety behaviors showed significantly greater reductions",
+          "body": "that dropped safety behaviors 紧贴 the group 作限定性定语从句，明确锁定上句随机分出的两组中“撤除安全行为组”；比较级 greater reductions 虽未重复写出 than the group that maintained them，但承接上文对照语境含义完全自明。"
+        }
+      ]
+    },
+    "p5s1": {
+      "translation": "更糟的是，安全行为不只是维持旧有的恐惧；它们还会直接适得其反，亲手制造出人们最害怕的那些症状。",
+      "plainExplain": "说白了，前面讲安全行为像“保护罩”一样挡住了真相，这句更进一步：它甚至会直接倒戈，把你最怕的东西给逼出来！用 Worse still 把递进关系拉满，开启第五段。",
+      "readingSteps": [
+        {
+          "role": "递进副词短语",
+          "en": "Worse still,",
+          "zh": "更糟糕的是，"
+        },
+        {
+          "role": "分号前分句（递进铺垫）",
+          "en": "safety behaviors do not merely preserve old fears;",
+          "zh": "安全行为并不仅仅是保留旧恐惧；"
+        },
+        {
+          "role": "分号后分句（核心递进）",
+          "en": "they can backfire directly and create the very symptoms people dread.",
+          "zh": "它们还可能直接适得其反，制造出人们最畏惧的症状本身。"
+        }
+      ],
+      "vocab": [
+        {
+          "word": "backfire",
+          "pos": "v.",
+          "zh": "适得其反；弄巧成拙",
+          "note": "原指枪炮或引擎回火伤到自己，形容安全行为“越防越糟”极其传神"
+        },
+        {
+          "word": "dread",
+          "pos": "v.",
+          "zh": "极度畏惧；提心吊胆地怕",
+          "note": "比 fear 更强调对即将到来之事的沉重恐惧"
+        }
+      ],
+      "phrases": [
+        {
+          "en": "worse still",
+          "zh": "更糟的是；雪上加霜的是",
+          "note": "典型语篇递进信号，提示下文将给出更严重的一层机制"
+        },
+        {
+          "en": "not merely",
+          "zh": "不仅仅；不只是",
+          "note": "与分号后内容构成隐性“不仅……而且……”递进对比"
+        },
+        {
+          "en": "the very + n.",
+          "zh": "正是那个……；恰恰是……",
+          "note": "very 在此处不是副词“非常”，而是形容词表强烈强调"
+        }
+      ],
+      "grammar": [
+        {
+          "label": "the very 强调限定 + 省略关系代词的定语从句",
+          "tag": "省略陷阱",
+          "focus": "create the very symptoms people dread",
+          "body": "symptoms 后面省略了作 dread 宾语的关系代词 that/which，完整为 the very symptoms (that) people dread。其中形容词 very 意为“恰恰就是”，凸显“你越拼命防它、它越被你亲手造出来”的讽刺反差；情态动词 can 则严谨限定这是可能发生的机制。"
+        }
+      ]
+    },
+    "p5s2": {
+      "translation": "为了掩饰发抖而死死攥紧杯子会让前臂肌肉紧绷，结果手抖得更厉害；而在交谈中过度监控自己的声音，则会引发尴尬的停顿。",
+      "plainExplain": "说白了，你越怕别人看出手抖就越用力捏杯子，肌肉一僵反而抖成筛子；越怕说错话就越死盯自己每个字，结果大脑卡壳冷场。这句用两个瞬间能共鸣的例子证实上句的“直接反噬”。",
+      "readingSteps": [
+        {
+          "role": "动名词主语 + 目的不定式",
+          "en": "Tightly gripping a mug to hide trembling",
+          "zh": "为了掩饰发抖而紧紧攥住杯子"
+        },
+        {
+          "role": "双并列谓语",
+          "en": "tenses forearm muscles and makes hands shake harder,",
+          "zh": "会让前臂肌肉紧绷并使双手抖得更剧烈，"
+        },
+        {
+          "role": "while 对比分句",
+          "en": "while hyper-monitoring one's voice causes awkward pauses in conversation.",
+          "zh": "而过度监控自己的声音则在交谈中导致尴尬停顿。"
+        }
+      ],
+      "vocab": [
+        {
+          "word": "tense",
+          "pos": "v.",
+          "zh": "使紧绷；绷紧（肌肉）",
+          "note": "词性活用！这里不是形容词“紧张的”，而是作第三人称单数谓语动词 tenses"
+        },
+        {
+          "word": "hyper-monitoring",
+          "pos": "n.",
+          "zh": "过度监控；超高度自我审视",
+          "note": "前缀 hyper- 表“过度、超常”，指把全部注意力死死盯在自身表现上"
+        },
+        {
+          "word": "awkward",
+          "pos": "adj.",
+          "zh": "尴尬的；不自然的",
+          "note": "形容对话中因过度紧张而出现的生硬卡顿"
+        }
+      ],
+      "phrases": [
+        {
+          "en": "make ... shake harder",
+          "zh": "让……抖得更厉害",
+          "note": "使役动词 make + 宾语 + 动词原形（不带 to）"
+        },
+        {
+          "en": "in conversation",
+          "zh": "在交谈中",
+          "note": "抽象泛指对话场合时，conversation 前常不加冠词"
+        }
+      ],
+      "grammar": [
+        {
+          "label": "双动名词主语由 while 平行对照 + 词性转换陷阱",
+          "tag": "重点复现",
+          "focus": "Tightly gripping a mug to hide trembling tenses forearm muscles and makes hands shake harder",
+          "body": "前半句主语是整个动名词短语 Tightly gripping a mug to hide trembling（视为单数），因此紧跟其后的 tenses 是谓语动词“使紧绷”，切勿把它看成形容词或复数名词！while 在此处表并列对照（“与此同时／而”），连接另一个同样以动名词作主语的分句。"
+        }
+      ]
+    },
+    "p5s3": {
+      "translation": "同样地，没完没了地向朋友寻求保证会让亲密关系承压，从而把有关软弱或遭拒的新“证据”直接喂回维持循环之中。",
+      "plainExplain": "说白了，老问伴侣或朋友“你真没生我气吧？我真的没事吧？”，问到对方不耐烦冷淡下来，你反倒觉得“看吧，果然没人喜欢我”——焦虑又吃饱了新弹药。这句把反噬从身体拓展到人际关系。",
+      "readingSteps": [
+        {
+          "role": "类比过渡 + 动名词主语",
+          "en": "Similarly, asking friends for endless reassurance",
+          "zh": "同样地，向朋友索要没完没了的保证"
+        },
+        {
+          "role": "谓语 + 宾语",
+          "en": "strains close relationships,",
+          "zh": "会让亲密关系陷入紧绷承压，"
+        },
+        {
+          "role": "现在分词作结果状语",
+          "en": "feeding fresh \"evidence\" of weakness or rejection right back into the maintenance cycle.",
+          "zh": "将关于软弱或被拒绝的新“证据”直接喂回维持循环。"
+        }
+      ],
+      "vocab": [
+        {
+          "word": "reassurance",
+          "pos": "n.",
+          "zh": "保证；反复安抚确认",
+          "note": "reassurance-seeking（寻求保证）是广泛性焦虑与强迫症中极典型的人际安全行为"
+        },
+        {
+          "word": "strain",
+          "pos": "v.",
+          "zh": "使紧张承压；拉伤",
+          "note": "从物理“拉紧受损”引申到人际关系“被过度消耗而产生裂痕”"
+        }
+      ],
+      "phrases": [
+        {
+          "en": "ask ... for ...",
+          "zh": "向……索要/请求……",
+          "note": "固定动词搭配：ask 对象 for 所需之物"
+        },
+        {
+          "en": "feed ... right back into ...",
+          "zh": "把……直接喂回/重新输入……",
+          "note": "副词 right 强化“径直、毫不偏离地”，生动再现闭环自我供能的动态"
+        }
+      ],
+      "grammar": [
+        {
+          "label": "动名词主语 + 现在分词闭环结果状语 + 引号反讽",
+          "tag": "非谓语逻辑",
+          "focus": "feeding fresh \"evidence\" of weakness or rejection right back into the maintenance cycle",
+          "body": "逗号后的 feeding... 是现在分词作结果状语，承接前文“消耗亲密关系”造成的恶果；作者特意给 evidence 打上引号，提示这种“证据”并非客观事实，而是由过度索求保证亲手诱发、又被扭曲解读的自我实现预言。"
+        }
+      ]
+    },
+    "p6s1": {
+      "translation": "临床判断依然需要清晰的边界，因为并不是每一种保护性习惯都算得上有害的安全行为。",
+      "plainExplain": "说白了，学完安全行为千万别走极端、把所有小心谨慎都当成病态！真正的临床专业在于分清界限。这句在收尾段先立起科学边界，防止读者一刀切地误解概念。",
+      "readingSteps": [
+        {
+          "role": "主句主干",
+          "en": "Clinical judgment still requires clear boundaries,",
+          "zh": "临床判断依然需要清晰的边界，"
+        },
+        {
+          "role": "because 原因从句（部分否定）",
+          "en": "because not every protective habit counts as a harmful safety behavior.",
+          "zh": "因为并非每一种保护性习惯都算有害的安全行为。"
+        }
+      ],
+      "vocab": [
+        {
+          "word": "boundary",
+          "pos": "n.",
+          "zh": "边界；界限",
+          "note": "科学概念的核心素质之一，明确理论适用和不适用的范围"
+        }
+      ],
+      "phrases": [
+        {
+          "en": "not every",
+          "zh": "并非每一个（部分否定）",
+          "note": "高频易错点！意为“有些是、有些不是”，切忌错译成“每一个都不是”"
+        },
+        {
+          "en": "count as",
+          "zh": "算作；被归类为",
+          "note": "地道学术动词短语，用于概念界定与归类判断"
+        }
+      ],
+      "grammar": [
+        {
+          "label": "not every 部分否定结构",
+          "tag": "限定词避坑",
+          "focus": "not every protective habit counts as a harmful safety behavior",
+          "body": "not 与 every 连用构成典型的英文“部分否定”，意思是“并不是每一种保护习惯都算有害安全行为”（即区分出合理防护与病态安全行为），而不是全盘否定；谓语动词跟随单数名词 habit 用第三人称单数 counts。"
+        }
+      ]
+    },
+    "p6s2": {
+      "translation": "系上安全带、离开真正危险的处境，或在躯体患病期间量力安排活动，这些都体现了合乎比例、具有适应性的安全防护，而非作茧自缚的陷阱。",
+      "plainExplain": "说白了，开车系安全带、躲开真危险、生病时歇着，这些和真实风险是匹配的，叫“合理保护”，绝不是 CBT 要你戒掉的安全行为。这句用三个硬例子把“正常防护”和“焦虑陷阱”划清界线。",
+      "readingSteps": [
+        {
+          "role": "三项并列动名词主语",
+          "en": "Buckling a seatbelt, leaving a genuinely dangerous situation, or pacing activity during physical illness",
+          "zh": "系安全带、离开真正危险的处境，或在躯体患病期间合理调整活动节奏"
+        },
+        {
+          "role": "谓语 + 宾语",
+          "en": "reflects proportionate, adaptive safety",
+          "zh": "体现的是合乎比例的、适应性的安全防护"
+        },
+        {
+          "role": "rather than 对比排除",
+          "en": "rather than a self-defeating trap.",
+          "zh": "而非适得其反的陷阱。"
+        }
+      ],
+      "vocab": [
+        {
+          "word": "proportionate",
+          "pos": "adj.",
+          "zh": "成比例的；与真实风险相称的",
+          "note": "区分正常防护与焦虑安全行为的试金石：防护力度是否和客观风险匹配"
+        },
+        {
+          "word": "adaptive",
+          "pos": "adj.",
+          "zh": "适应性的；有益生存功能的",
+          "note": "心理学核心褒义词，反义词为 maladaptive（适应不良的）"
+        },
+        {
+          "word": "pace",
+          "pos": "v.",
+          "zh": "调整节奏；量力而行地分配体力",
+          "note": "熟词僻义！作动词常用于康复与健康管理，指避免过度透支"
+        }
+      ],
+      "phrases": [
+        {
+          "en": "buckle a seatbelt",
+          "zh": "系上安全带",
+          "note": "直观展示基于真实客观风险的合理防护"
+        },
+        {
+          "en": "rather than",
+          "zh": "而不是；而非",
+          "note": "连接两个平行名词短语，划清“适应性安全”与“自毁式陷阱”的界限"
+        },
+        {
+          "en": "self-defeating",
+          "zh": "适得其反的；作茧自缚的",
+          "note": "精准总结前文：原本想求安全，结果反而把恐惧养大"
+        }
+      ],
+      "grammar": [
+        {
+          "label": "or 连接多项动名词主语 + 单数谓语一致",
+          "tag": "结构拆解",
+          "focus": "Buckling a seatbelt, leaving a genuinely dangerous situation, or pacing activity during physical illness reflects",
+          "body": "主语由三个并列动名词短语构成，末尾用 or 连接表示“三者中的任意一种”，因此谓语动词采用单数形式 reflects。这种长主语找谓语的句式在学术写作里很常见，抓准 or 后最后一个短语结尾就能快速定位主干动词。"
+        }
+      ]
+    },
+    "p6s3": {
+      "translation": "此外，斯坦利·拉赫曼、亚当·S·拉多姆斯基和罗兹·沙夫兰在 2008 年指出，审慎、暂时地使用安全辅助手段，有时反而能帮助重度焦虑患者迈出接受治疗的第一步，随后治疗师再将这些辅助手段逐步撤除。",
+      "plainExplain": "说白了，就算真是安全行为，临床上也不是非得第一天就粗暴没收——2008 年拉赫曼等人指出，重度焦虑者初期可以先借根拐杖走进诊室，站稳后再一步步撤掉。这句补上前沿学术的温和修正。",
+      "readingSteps": [
+        {
+          "role": "递进副词 + 主句主谓",
+          "en": "Moreover, Stanley Rachman, Adam S. Radomsky, and Roz Shafran argued in 2008",
+          "zh": "此外，拉赫曼、拉多姆斯基与沙夫兰于 2008 年提出"
+        },
+        {
+          "role": "that 宾语从句主体",
+          "en": "that the judicious, temporary use of safety aids can sometimes help severely anxious patients step into treatment",
+          "zh": "审慎而暂时地使用安全辅助手段，有时能帮助重度焦虑患者迈入治疗"
+        },
+        {
+          "role": "before 时间状语从句（后续撤除）",
+          "en": "before clinicians gradually phase those aids out.",
+          "zh": "随后临床工作者再逐步撤除这些辅助手段。"
+        }
+      ],
+      "vocab": [
+        {
+          "word": "judicious",
+          "pos": "adj.",
+          "zh": "审慎明智的；有分寸的",
+          "note": "强调并非放任不管，而是经过临床评估、有策略地节制使用"
+        },
+        {
+          "word": "temporary",
+          "pos": "adj.",
+          "zh": "暂时的；过渡性的",
+          "note": "与后文 gradually phase ... out 紧密呼应，守住最终撤除的底线"
+        }
+      ],
+      "phrases": [
+        {
+          "en": "safety aids",
+          "zh": "安全辅助物/手段",
+          "note": "指治疗初期允许暂留的过渡性“脚手架”，如随身带药或初期陪伴"
+        },
+        {
+          "en": "step into",
+          "zh": "迈入；开始进入（某阶段/治疗）",
+          "note": "形象对应重度患者克服门槛、愿意开启暴露治疗的关键一步"
+        },
+        {
+          "en": "phase ... out",
+          "zh": "逐步淘汰；分阶段撤除",
+          "note": "可分动词短语，把宾语 those aids 夹在中间，强调循序渐进撤离而非一刀切"
+        }
+      ],
+      "grammar": [
+        {
+          "label": "多重审慎限定词 + before 引出分阶段临床流程",
+          "tag": "限定词避坑",
+          "focus": "the judicious, temporary use of safety aids can sometimes help severely anxious patients step into treatment before clinicians gradually phase those aids out",
+          "body": "作者一口气叠加了 judicious（审慎的）、temporary（暂时的）、can sometimes（有时能够）和 severely anxious（重度焦虑的）四重限定，精准还原 Rachman 等人 (2008) 的克制立场——绝非鼓励长期保留安全行为，且用 before 从句把“最终逐步撤除”写成硬前提。"
+        }
+      ]
+    },
+    "p6s4": {
+      "translation": "随着行为如今与想法和情绪串联起来，第一阶段的学习就此完成；不过，在着手改变信念或撤除安全行为之前，临床工作者会先通过“个案概念化”来绘制一整套属于该个体的系统地图。",
+      "plainExplain": "说白了，到这儿为止，想法、情绪、身体和行为怎么咬合转动的“底层原理课”就全部通关啦！不过先别急着动手硬拆习惯——下一阶段咱们先学临床医生开工前的第一招：画一张专属全景地图（个案概念化）。",
+      "readingSteps": [
+        {
+          "role": "with 独立主格结构",
+          "en": "With behavior now linked to thoughts and emotions,",
+          "zh": "随着行为如今与想法和情绪衔接起来，"
+        },
+        {
+          "role": "前半主句（阶段收束）",
+          "en": "Stage 1 is complete;",
+          "zh": "第一阶段就此完成；"
+        },
+        {
+          "role": "before 时间状语 + 插入转折",
+          "en": "before changing beliefs or dropping safety behaviors, however,",
+          "zh": "不过，在改变信念或撤除安全行为之前，"
+        },
+        {
+          "role": "后半主句（引出第二阶段）",
+          "en": "clinicians first map the whole person's system through case formulation.",
+          "zh": "临床工作者会先通过个案概念化绘制整个人的系统图景。"
+        }
+      ],
+      "vocab": [
+        {
+          "word": "clinician",
+          "pos": "n.",
+          "zh": "临床工作者；心理治疗师",
+          "note": "涵盖临床心理学家、精神科医师与受训治疗师的专业统称"
+        },
+        {
+          "word": "map",
+          "pos": "v.",
+          "zh": "绘制图谱；系统梳理",
+          "note": "熟词僻义！作动词表示把错综复杂的诱因、想法与维持循环清晰勾画出来"
+        }
+      ],
+      "phrases": [
+        {
+          "en": "linked to",
+          "zh": "与……关联/串联在一起",
+          "note": "呼应前几课的认知三角与情绪机制，标明行为是拼齐闭环的最后一块拼图"
+        },
+        {
+          "en": "case formulation",
+          "zh": "个案概念化",
+          "note": "CBT 第二阶段开篇核心技能：为具体来访者量身绘制问题成因与维持机制的“全景地图”"
+        }
+      ],
+      "grammar": [
+        {
+          "label": "with 复合结构作背景状语 + 分号句中插入 however",
+          "tag": "重点复现",
+          "focus": "With behavior now linked to thoughts and emotions, Stage 1 is complete; before changing beliefs or dropping safety behaviors, however,",
+          "body": "句首“With + 宾语 behavior + 过去分词 linked to...”构成经典 with 复合结构，紧凑交代第一阶段各模块已全部拼齐；分号后用插入语 however 轻轻一转，同时在 before 后接并列动名词 changing ... or dropping ...，把第一阶段的机制理解自然过渡到第二阶段的临床实操起点。"
+        }
+      ]
+    }
+  },
+  "visuals": [
+    {
+      "id": "cbt-006-maintenance-sim",
+      "title": "维持循环对比器：保留安全行为 vs 撤除安全行为的 5 次遭遇演化",
+      "kind": "interactive",
+      "badge": "维持模拟",
+      "anchorPara": "P4",
+      "summary": "切换上方两条应对路径，点击“第 1 次 → 第 5 次”或“下一次遭遇”，观察“当下短期解脱感”与“灾难信念强度（%）”在 5 次超市/社交遭遇中的截然不同走势，以及大脑每一步写下的真实结论。",
+      "height": 440,
+      "css": ".mc-sim{display:flex;flex-direction:column;gap:10px;padding:10px;color:var(--foreground);font-family:-apple-system,BlinkMacSystemFont,'PingFang SC',sans-serif;}\n.mode-tabs{display:grid;grid-template-columns:1fr 1fr;gap:6px;}\n.mode-tabs button{padding:8px 10px;border-radius:10px;border:1px solid var(--border);background:var(--card);color:var(--muted-foreground);font-size:11.8px;font-weight:700;line-height:1.35;cursor:pointer;min-height:42px;transition:all .15s;text-align:center;}\n.mode-tabs button.on-keep{background:color-mix(in srgb,var(--error) 14%,var(--card));border-color:var(--error);color:var(--error);}\n.mode-tabs button.on-drop{background:color-mix(in srgb,var(--success) 15%,var(--card));border-color:var(--success);color:var(--success);}\n.step-bar{display:flex;align-items:center;gap:6px;flex-wrap:wrap;}\n.step-pills{display:grid;grid-template-columns:repeat(5,1fr);gap:5px;flex:1;min-width:210px;}\n.step-pills button{padding:6px 4px;border-radius:8px;border:1px solid var(--border);background:var(--secondary);color:var(--muted-foreground);font-size:11.5px;font-weight:700;cursor:pointer;min-height:34px;transition:all .15s;}\n.step-pills button.on{background:var(--primary);border-color:var(--primary);color:var(--primary-foreground);}\n.nav-btns{display:flex;gap:5px;}\n.nav-btns button{padding:6px 10px;border-radius:8px;border:1px solid var(--border);background:var(--card);color:var(--foreground);font-size:11.5px;font-weight:600;cursor:pointer;min-height:34px;}\n.nav-btns button:disabled{opacity:.42;cursor:not-allowed;}\n.chart-box{padding:10px 10px 6px;border-radius:10px;background:var(--card);border:1px solid var(--border);}\n.chart-box svg{width:100%;height:auto;display:block;}\n.legend-row{display:flex;flex-wrap:wrap;gap:12px;margin-top:6px;font-size:11px;color:var(--muted-foreground);align-items:center;}\n.legend-row span{display:inline-flex;align-items:center;gap:5px;}\n.sw-line{width:16px;height:3px;border-radius:2px;display:inline-block;}\n.sw-dash{width:16px;height:0;border-top:2.4px dashed var(--primary);display:inline-block;}\n.metrics{display:grid;grid-template-columns:1fr 1fr;gap:8px;}\n.m-card{padding:8px 10px;border-radius:9px;background:var(--secondary);border:1px solid var(--border);display:flex;flex-direction:column;gap:2px;}\n.m-card small{font-size:10.8px;color:var(--muted-foreground);}\n.m-card strong{font-size:16px;font-variant-numeric:tabular-nums;color:var(--foreground);}\n.m-card span{font-size:10.5px;color:var(--muted-foreground);}\n.brain-box{padding:10px 12px;border-radius:10px;border-left:3.5px solid var(--error);background:color-mix(in srgb,var(--error) 9%,var(--card));display:flex;flex-direction:column;gap:4px;}\n.brain-box.drop{border-left-color:var(--success);background:color-mix(in srgb,var(--success) 10%,var(--card));}\n.brain-act{font-size:11.2px;color:var(--muted-foreground);line-height:1.48;}\n.brain-quote{font-size:12.4px;font-weight:700;color:var(--foreground);line-height:1.52;}\n.brain-mech{font-size:11.3px;color:var(--muted-foreground);line-height:1.5;}\n.foot-note{margin:0;font-size:10.4px;color:var(--muted-foreground);line-height:1.48;}",
+      "html": "<div class=\"mc-sim\">\n  <div class=\"mode-tabs\" id=\"modeTabs\" role=\"tablist\">\n    <button type=\"button\" data-mode=\"keep\" class=\"on-keep\">路径 A：回避或死抓推车 / 背台词</button>\n    <button type=\"button\" data-mode=\"drop\">路径 B：停留现场并撤除安全行为</button>\n  </div>\n\n  <div class=\"step-bar\">\n    <div class=\"step-pills\" id=\"stepPills\">\n      <button type=\"button\" data-step=\"0\" class=\"on\">第 1 次</button>\n      <button type=\"button\" data-step=\"1\">第 2 次</button>\n      <button type=\"button\" data-step=\"2\">第 3 次</button>\n      <button type=\"button\" data-step=\"3\">第 4 次</button>\n      <button type=\"button\" data-step=\"4\">第 5 次</button>\n    </div>\n    <div class=\"nav-btns\">\n      <button type=\"button\" id=\"prevBtn\">上一步</button>\n      <button type=\"button\" id=\"nextBtn\">下一次遭遇 →</button>\n    </div>\n  </div>\n\n  <div class=\"chart-box\">\n    <svg viewBox=\"0 0 430 162\" xmlns=\"http://www.w3.org/2000/svg\">\n      <!-- Horizontal grid lines -->\n      <line x1=\"44\" y1=\"22\" x2=\"404\" y2=\"22\" stroke=\"var(--border)\" stroke-width=\"1\" stroke-dasharray=\"3 3\"/>\n      <line x1=\"44\" y1=\"76\" x2=\"404\" y2=\"76\" stroke=\"var(--border)\" stroke-width=\"1\" stroke-dasharray=\"3 3\"/>\n      <line x1=\"44\" y1=\"130\" x2=\"404\" y2=\"130\" stroke=\"var(--border)\" stroke-width=\"1.4\"/>\n      <line x1=\"44\" y1=\"18\" x2=\"44\" y2=\"130\" stroke=\"var(--border)\" stroke-width=\"1.4\"/>\n\n      <!-- Y axis labels -->\n      <text x=\"38\" y=\"26\" text-anchor=\"end\" font-size=\"10\" fill=\"var(--muted-foreground)\">100%</text>\n      <text x=\"38\" y=\"80\" text-anchor=\"end\" font-size=\"10\" fill=\"var(--muted-foreground)\">50%</text>\n      <text x=\"38\" y=\"134\" text-anchor=\"end\" font-size=\"10\" fill=\"var(--muted-foreground)\">0%</text>\n\n      <!-- X axis labels -->\n      <text x=\"64\" y=\"149\" text-anchor=\"middle\" font-size=\"10.2\" fill=\"var(--muted-foreground)\">第 1 次</text>\n      <text x=\"144\" y=\"149\" text-anchor=\"middle\" font-size=\"10.2\" fill=\"var(--muted-foreground)\">第 2 次</text>\n      <text x=\"224\" y=\"149\" text-anchor=\"middle\" font-size=\"10.2\" fill=\"var(--muted-foreground)\">第 3 次</text>\n      <text x=\"304\" y=\"149\" text-anchor=\"middle\" font-size=\"10.2\" fill=\"var(--muted-foreground)\">第 4 次</text>\n      <text x=\"384\" y=\"149\" text-anchor=\"middle\" font-size=\"10.2\" fill=\"var(--muted-foreground)\">第 5 次</text>\n\n      <!-- Counterpart ghost belief line for comparison -->\n      <polyline id=\"otherBeliefLine\" fill=\"none\" stroke=\"var(--muted-foreground)\" stroke-width=\"1.6\" stroke-dasharray=\"2 3\" stroke-opacity=\"0.38\"/>\n\n      <!-- Full path faint preview -->\n      <polyline id=\"beliefPreview\" fill=\"none\" stroke=\"var(--error)\" stroke-width=\"2\" stroke-opacity=\"0.24\"/>\n      <polyline id=\"reliefPreview\" fill=\"none\" stroke=\"var(--primary)\" stroke-width=\"1.8\" stroke-dasharray=\"5 3\" stroke-opacity=\"0.24\"/>\n\n      <!-- Active progress lines up to current step -->\n      <polyline id=\"beliefActive\" fill=\"none\" stroke=\"var(--error)\" stroke-width=\"2.8\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/>\n      <polyline id=\"reliefActive\" fill=\"none\" stroke=\"var(--primary)\" stroke-width=\"2.3\" stroke-dasharray=\"5 3\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/>\n\n      <!-- Vertical cursor -->\n      <line id=\"stepGuide\" x1=\"64\" y1=\"18\" x2=\"64\" y2=\"130\" stroke=\"var(--muted-foreground)\" stroke-width=\"1.2\" stroke-dasharray=\"3 3\"/>\n\n      <!-- Dots group -->\n      <g id=\"chartDots\"></g>\n    </svg>\n    <div class=\"legend-row\">\n      <span><i class=\"sw-line\" style=\"background:var(--error)\"></i>灾难信念强度（%）</span>\n      <span><i class=\"sw-dash\"></i>当下短期解脱感（%）</span>\n      <span><i class=\"sw-line\" style=\"background:var(--muted-foreground);opacity:.45\"></i>另一路径信念对照</span>\n    </div>\n  </div>\n\n  <div class=\"metrics\">\n    <div class=\"m-card\">\n      <small>本次遭遇 · 当下短期解脱感</small>\n      <strong id=\"reliefVal\">82%</strong>\n      <span id=\"reliefSub\">立刻逃离/防卫带来快速舒坦</span>\n    </div>\n    <div class=\"m-card\">\n      <small>本次结束后 · 灾难信念强度</small>\n      <strong id=\"beliefVal\">86%</strong>\n      <span id=\"beliefSub\">“不抓推车/不背词肯定出事”</span>\n    </div>\n  </div>\n\n  <div class=\"brain-box\" id=\"brainBox\">\n    <div class=\"brain-act\" id=\"brainAct\"></div>\n    <div class=\"brain-quote\" id=\"brainQuote\"></div>\n    <div class=\"brain-mech\" id=\"brainMech\"></div>\n  </div>\n\n  <p class=\"foot-note\">说明：以上数值为依据 Salkovskis (1991, 1999) 与 Wells 等人 (1995) 理论机制构建的教学示意模型，用于直观对比两种应对方式的演化方向，并非原临床试验的患者原始测量分数。</p>\n</div>",
+      "js": "const XS = [64, 144, 224, 304, 384];\nconst yOf = v => 130 - (v / 100) * 108;\n\nconst DATA = {\n  keep: {\n    belief: [86, 85, 86, 87, 86],\n    relief: [82, 84, 83, 85, 84],\n    steps: [\n      {\n        act: '第 1 次进入拥挤超市：刚觉头晕，立刻死死抓住推车并盯紧出口。',\n        quote: '大脑结论：“好险！刚才险些晕倒，幸亏我死死抓住了推车！”',\n        mech: '机制：平安无事被误判为“险些出事（near miss）”，功劳全算在安全行为头上，灾难信念毫发无损。',\n        reliefSub: '防卫动作带来即刻安心',\n        beliefSub: '深信“全靠抓紧推车才保命”'\n      },\n      {\n        act: '第 2 次办公闲聊：提前在脑海逐字背诵台词，说话时紧盯着自己的声音。',\n        quote: '大脑结论：“幸好我反复打了草稿，不然肯定结巴出丑！”',\n        mech: '机制：高度自我监控反而引起卡顿停顿，大脑却更坚信下次必须把稿子背得更死。',\n        reliefSub: '紧绷防卫换来短暂掌控感',\n        beliefSub: '信念未松动，规则更僵化'\n      },\n      {\n        act: '第 3 次挤地铁：胸口发闷，立刻在下一站冲下车并反复摸脉搏。',\n        quote: '大脑结论：“冲下车那一下太舒服了！晚一秒我可能就要休克。”',\n        mech: '机制：Mowrer (1947) 负强化生效——痛苦骤降像奖赏一样强化了“逃跑习惯”，彻底掐断自然消退。',\n        reliefSub: '焦虑骤降产生强烈负强化',\n        beliefSub: '逃离让人以为危机真的迫在眉睫'\n      },\n      {\n        act: '第 4 次端杯发言：生怕手抖被看见，用双手死攥咖啡杯并向同事求安慰。',\n        quote: '大脑结论：“你看我的手抖得更厉害了，说明我真的快失控了！”',\n        mech: '机制：安全行为直接反噬——肌肉紧绷放大震颤，无休止求证消耗关系，源源不断喂回新的恐惧“证据”。',\n        reliefSub: '短期拉住心理拐杖止痛',\n        beliefSub: '反噬症状反而抬高灾难确信度'\n      },\n      {\n        act: '第 5 次回到同一超市：又一次靠全套防卫与提前撤离“熬完”购物。',\n        quote: '大脑结论：“我都来五次了还是怕得要命——这里果然极度危险！”',\n        mech: '机制：维持循环闭环锁死。哪怕经历 50 次安全遭遇，只要逃避与安全行为还在，恐惧就停在第一次的起点。',\n        reliefSub: '短期依然解脱，长期彻底被困',\n        beliefSub: '灾难信念原封不动停在高位'\n      }\n    ]\n  },\n  drop: {\n    belief: [86, 66, 46, 28, 16],\n    relief: [22, 36, 54, 70, 80],\n    steps: [\n      {\n        act: '第 1 次进入拥挤超市：故意松开推车、不靠货架也不摸脉搏，在过道停留数分钟。',\n        quote: '大脑结论：“前几分钟确实难熬，但我松开手也没晕倒——预测落空了！”',\n        mech: '机制：刚撤除拐杖时短期解脱感很低（焦虑先升后缓），但大脑第一次拿到无法甩锅给安全行为的真实反证。',\n        reliefSub: '初期不适感高，暂无逃避止痛',\n        beliefSub: '灾难预期首次遭遇正面证伪'\n      },\n      {\n        act: '第 2 次办公闲聊：放下默背草稿，把注意力从自己嗓音转向对方的表情与话题。',\n        quote: '大脑结论：“没背台词也没冷场，偶尔停顿根本没人嘲笑我！”',\n        mech: '机制：呼应 Wells 等人 (1995) 社交恐惧试验——撤除现场安全行为后，情境焦虑与灾难信念双双大幅下降。',\n        reliefSub: '不再紧绷监控，交流渐趋自然',\n        beliefSub: '“必须完美预演”的信念显著松动'\n      },\n      {\n        act: '第 3 次留在拥挤空间：心跳加快时不逃离、不盯出口，静待身体警报自行回落。',\n        quote: '大脑结论：“原来心慌只是假警报，不用逃走，几分钟后它自己就退下去了。”',\n        mech: '机制：呼应 Salkovskis 等人 (1999) 惊恐障碍试验——不借拐杖完成暴露，才能真正改写灾难评估。',\n        reliefSub: '自然消退启动，真实轻松感上升',\n        beliefSub: '信念跌破半数，警报可信度骤降'\n      },\n      {\n        act: '第 4 次端杯发言：单手放松握杯，不再向朋友反复确认“我刚才是不是很怪”。',\n        quote: '大脑结论：“手不死攥反而稳多了，紧张并没有把我推向崩溃。”',\n        mech: '机制：停止安全行为的反噬效应后，连带着被人为放大的手抖与社交紧绷也随之消失。',\n        reliefSub: '不再消耗精力防卫，体感轻松',\n        beliefSub: '身体信号不再被自动解读成危险'\n      },\n      {\n        act: '第 5 次走进超市与谈话：无需任何预防仪式，按正常节奏完成购物与交流。',\n        quote: '大脑结论：“不需要任何拐杖，我照样安稳度过——那不过是一场误报。”',\n        mech: '机制：维持循环被打破。用初期短暂的不适，换回可迁移、可持续的长期自由与真实安全感。',\n        reliefSub: '收获踏实持久的自然平静',\n        beliefSub: '灾难信念大幅回落至低位'\n      }\n    ]\n  }\n};\n\nlet mode = 'keep';\nlet step = 0;\n\nconst modeTabs = document.querySelectorAll('#modeTabs button');\nconst stepPills = document.querySelectorAll('#stepPills button');\nconst prevBtn = document.getElementById('prevBtn');\nconst nextBtn = document.getElementById('nextBtn');\nconst otherBeliefLine = document.getElementById('otherBeliefLine');\nconst beliefPreview = document.getElementById('beliefPreview');\nconst reliefPreview = document.getElementById('reliefPreview');\nconst beliefActive = document.getElementById('beliefActive');\nconst reliefActive = document.getElementById('reliefActive');\nconst stepGuide = document.getElementById('stepGuide');\nconst chartDots = document.getElementById('chartDots');\nconst reliefVal = document.getElementById('reliefVal');\nconst beliefVal = document.getElementById('beliefVal');\nconst reliefSub = document.getElementById('reliefSub');\nconst beliefSub = document.getElementById('beliefSub');\nconst brainBox = document.getElementById('brainBox');\nconst brainAct = document.getElementById('brainAct');\nconst brainQuote = document.getElementById('brainQuote');\nconst brainMech = document.getElementById('brainMech');\n\nfunction pts(arr, count) {\n  return arr.slice(0, count).map((v, i) => XS[i] + ',' + yOf(v).toFixed(1)).join(' ');\n}\n\nfunction render() {\n  const cur = DATA[mode];\n  const other = DATA[mode === 'keep' ? 'drop' : 'keep'];\n\n  modeTabs.forEach(b => {\n    const m = b.dataset.mode;\n    b.className = m === mode ? (m === 'keep' ? 'on-keep' : 'on-drop') : '';\n  });\n\n  stepPills.forEach((b, i) => b.classList.toggle('on', i === step));\n  prevBtn.disabled = step === 0;\n  nextBtn.disabled = step === 4;\n\n  otherBeliefLine.setAttribute('points', pts(other.belief, 5));\n  beliefPreview.setAttribute('points', pts(cur.belief, 5));\n  reliefPreview.setAttribute('points', pts(cur.relief, 5));\n  beliefActive.setAttribute('points', pts(cur.belief, step + 1));\n  reliefActive.setAttribute('points', pts(cur.relief, step + 1));\n\n  const gx = XS[step];\n  stepGuide.setAttribute('x1', String(gx));\n  stepGuide.setAttribute('x2', String(gx));\n\n  const SVG_NS = 'http://www.w3.org/2000/svg';\n  while (chartDots.firstChild) chartDots.removeChild(chartDots.firstChild);\n  function addCircle(cx, cy, r, fill, op) {\n    const c = document.createElementNS(SVG_NS, 'circle');\n    c.setAttribute('cx', String(cx));\n    c.setAttribute('cy', cy.toFixed(1));\n    c.setAttribute('r', String(r));\n    c.setAttribute('fill', fill);\n    c.setAttribute('fill-opacity', op);\n    chartDots.appendChild(c);\n  }\n  for (let i = 0; i < 5; i++) {\n    const cx = XS[i];\n    const by = yOf(cur.belief[i]);\n    const ry = yOf(cur.relief[i]);\n    const active = i === step;\n    const past = i <= step;\n    const op = past ? '1' : '0.3';\n    if (active) {\n      addCircle(cx, by, 10, 'var(--error)', '0.18');\n      addCircle(cx, ry, 9, 'var(--primary)', '0.16');\n    }\n    addCircle(cx, by, active ? 5.2 : 3.6, 'var(--error)', op);\n    addCircle(cx, ry, active ? 4.8 : 3.4, 'var(--primary)', op);\n  }\n\n  const info = cur.steps[step];\n  const bv = cur.belief[step];\n  const rv = cur.relief[step];\n\n  reliefVal.textContent = rv + '%';\n  reliefVal.style.color = 'var(--primary)';\n  beliefVal.textContent = bv + '%';\n  beliefVal.style.color = bv >= 65 ? 'var(--error)' : bv >= 35 ? 'var(--warning)' : 'var(--success)';\n  reliefSub.textContent = info.reliefSub;\n  beliefSub.textContent = info.beliefSub;\n\n  brainBox.className = mode === 'drop' ? 'brain-box drop' : 'brain-box';\n  brainAct.textContent = info.act;\n  brainQuote.textContent = info.quote;\n  brainMech.textContent = info.mech;\n}\n\nmodeTabs.forEach(btn => {\n  btn.addEventListener('click', () => {\n    mode = btn.dataset.mode;\n    render();\n  });\n});\n\nstepPills.forEach(btn => {\n  btn.addEventListener('click', () => {\n    step = parseInt(btn.dataset.step, 10);\n    render();\n  });\n});\n\nprevBtn.addEventListener('click', () => {\n  if (step > 0) { step -= 1; render(); }\n});\n\nnextBtn.addEventListener('click', () => {\n  if (step < 4) { step += 1; render(); }\n});\n\nrender();"
+    },
+    {
+      "id": "cbt-006-trap-diagram",
+      "title": "焦虑为何越躲越怕？负强化与‘险些出事’双引擎维持闭环",
+      "kind": "svg",
+      "badge": "双引擎闭环",
+      "anchorPara": "P3",
+      "summary": "左栏呈现 Mowrer (1947) 的显性回避与负强化闭环，右栏呈现 Salkovskis (1991) 的现场安全行为与“险些出事”认知归因闭环，底栏标注合理防护与 Rachman 等人 (2008) 阶段性过渡辅助的临床边界。",
+      "svg": "<svg viewBox=\"0 0 560 355\" xmlns=\"http://www.w3.org/2000/svg\" font-family=\"-apple-system,BlinkMacSystemFont,'PingFang SC',sans-serif\">\n  <defs>\n    <marker id=\"arrW\" viewBox=\"0 0 10 10\" refX=\"7.5\" refY=\"5\" markerWidth=\"6\" markerHeight=\"6\" orient=\"auto-start-reverse\">\n      <path d=\"M 1 1.5 L 8.5 5 L 1 8.5 z\" fill=\"var(--warning)\"/>\n    </marker>\n    <marker id=\"arrE\" viewBox=\"0 0 10 10\" refX=\"7.5\" refY=\"5\" markerWidth=\"6\" markerHeight=\"6\" orient=\"auto-start-reverse\">\n      <path d=\"M 1 1.5 L 8.5 5 L 1 8.5 z\" fill=\"var(--error)\"/>\n    </marker>\n  </defs>\n\n  <!-- Main Title -->\n  <text x=\"280\" y=\"21\" text-anchor=\"middle\" font-size=\"14\" font-weight=\"700\" fill=\"var(--foreground)\">焦虑为何越躲越怕？负强化与“险些出事”双引擎维持闭环</text>\n\n  <!-- LEFT PANEL: Mowrer (1947) Behavioral Engine -->\n  <rect x=\"12\" y=\"33\" width=\"262\" height=\"233\" rx=\"10\" fill=\"var(--warning)\" fill-opacity=\"0.08\" stroke=\"var(--warning)\" stroke-opacity=\"0.45\"/>\n  <rect x=\"22\" y=\"42\" width=\"242\" height=\"22\" rx=\"6\" fill=\"var(--warning)\" fill-opacity=\"0.18\"/>\n  <text x=\"143\" y=\"57\" text-anchor=\"middle\" font-size=\"11.4\" font-weight=\"700\" fill=\"var(--warning)\">行为引擎：显性回避（Mowrer, 1947）</text>\n\n  <!-- Left Step 1 -->\n  <rect x=\"42\" y=\"72\" width=\"218\" height=\"32\" rx=\"7\" fill=\"var(--card)\" stroke=\"var(--warning)\" stroke-opacity=\"0.45\"/>\n  <text x=\"151\" y=\"86\" text-anchor=\"middle\" font-size=\"10.8\" font-weight=\"700\" fill=\"var(--foreground)\">1. 触发焦虑与危险警报</text>\n  <text x=\"151\" y=\"99\" text-anchor=\"middle\" font-size=\"9.6\" fill=\"var(--muted-foreground)\">拥挤车厢、社交聚会引发心跳加速</text>\n\n  <line x1=\"151\" y1=\"104\" x2=\"151\" y2=\"115\" stroke=\"var(--warning)\" stroke-width=\"1.6\" marker-end=\"url(#arrW)\"/>\n\n  <!-- Left Step 2 -->\n  <rect x=\"42\" y=\"117\" width=\"218\" height=\"32\" rx=\"7\" fill=\"var(--card)\" stroke=\"var(--warning)\" stroke-opacity=\"0.45\"/>\n  <text x=\"151\" y=\"131\" text-anchor=\"middle\" font-size=\"10.8\" font-weight=\"700\" fill=\"var(--foreground)\">2. 立刻逃离或提前回避</text>\n  <text x=\"151\" y=\"144\" text-anchor=\"middle\" font-size=\"9.6\" fill=\"var(--muted-foreground)\">中途下车、取消聚会、彻底绕开</text>\n\n  <line x1=\"151\" y1=\"149\" x2=\"151\" y2=\"160\" stroke=\"var(--warning)\" stroke-width=\"1.6\" marker-end=\"url(#arrW)\"/>\n\n  <!-- Left Step 3 -->\n  <rect x=\"42\" y=\"162\" width=\"218\" height=\"34\" rx=\"7\" fill=\"var(--warning)\" fill-opacity=\"0.15\" stroke=\"var(--warning)\" stroke-opacity=\"0.6\"/>\n  <text x=\"151\" y=\"176\" text-anchor=\"middle\" font-size=\"10.8\" font-weight=\"700\" fill=\"var(--warning)\">3. 短期瞬间解脱【负强化】</text>\n  <text x=\"151\" y=\"190\" text-anchor=\"middle\" font-size=\"9.6\" fill=\"var(--foreground)\">不适感几秒骤降，强力奖赏逃跑行为</text>\n\n  <line x1=\"151\" y1=\"196\" x2=\"151\" y2=\"207\" stroke=\"var(--warning)\" stroke-width=\"1.6\" marker-end=\"url(#arrW)\"/>\n\n  <!-- Left Step 4 -->\n  <rect x=\"42\" y=\"209\" width=\"218\" height=\"34\" rx=\"7\" fill=\"var(--card)\" stroke=\"var(--warning)\" stroke-opacity=\"0.5\"/>\n  <text x=\"151\" y=\"223\" text-anchor=\"middle\" font-size=\"10.8\" font-weight=\"700\" fill=\"var(--foreground)\">4. 强化下次回避、阻断消退</text>\n  <text x=\"151\" y=\"237\" text-anchor=\"middle\" font-size=\"9.6\" fill=\"var(--muted-foreground)\">没机会停留验证“恐惧会自然回落”</text>\n\n  <!-- Left Loop-back arrow -->\n  <path d=\"M 42 226 L 25 226 L 25 88 L 40 88\" fill=\"none\" stroke=\"var(--warning)\" stroke-width=\"1.7\" stroke-dasharray=\"4 2.5\" marker-end=\"url(#arrW)\"/>\n  <text x=\"143\" y=\"257\" text-anchor=\"middle\" font-size=\"9.6\" fill=\"var(--muted-foreground)\">循环结果：逃得越快，下次越不敢踏入</text>\n\n  <!-- RIGHT PANEL: Salkovskis (1991) Cognitive Engine -->\n  <rect x=\"286\" y=\"33\" width=\"262\" height=\"233\" rx=\"10\" fill=\"var(--error)\" fill-opacity=\"0.08\" stroke=\"var(--error)\" stroke-opacity=\"0.45\"/>\n  <rect x=\"296\" y=\"42\" width=\"242\" height=\"22\" rx=\"6\" fill=\"var(--error)\" fill-opacity=\"0.17\"/>\n  <text x=\"417\" y=\"57\" text-anchor=\"middle\" font-size=\"11.4\" font-weight=\"700\" fill=\"var(--error)\">认知引擎：安全行为（Salkovskis, 1991）</text>\n\n  <!-- Right Step 1 -->\n  <rect x=\"300\" y=\"72\" width=\"218\" height=\"32\" rx=\"7\" fill=\"var(--card)\" stroke=\"var(--error)\" stroke-opacity=\"0.45\"/>\n  <text x=\"409\" y=\"86\" text-anchor=\"middle\" font-size=\"10.8\" font-weight=\"700\" fill=\"var(--foreground)\">1. 留在现场但启动安全行为</text>\n  <text x=\"409\" y=\"99\" text-anchor=\"middle\" font-size=\"9.6\" fill=\"var(--muted-foreground)\">死抓推车、背台词、坐出口旁、摸脉搏</text>\n\n  <line x1=\"409\" y1=\"104\" x2=\"409\" y2=\"115\" stroke=\"var(--error)\" stroke-width=\"1.6\" marker-end=\"url(#arrE)\"/>\n\n  <!-- Right Step 2 -->\n  <rect x=\"300\" y=\"117\" width=\"218\" height=\"32\" rx=\"7\" fill=\"var(--card)\" stroke=\"var(--error)\" stroke-opacity=\"0.45\"/>\n  <text x=\"409\" y=\"131\" text-anchor=\"middle\" font-size=\"10.8\" font-weight=\"700\" fill=\"var(--foreground)\">2. 灾难未发生（或反噬生出新症状）</text>\n  <text x=\"409\" y=\"144\" text-anchor=\"middle\" font-size=\"9.6\" fill=\"var(--muted-foreground)\">没晕倒，但攥杯更抖、盯声更卡壳</text>\n\n  <line x1=\"409\" y1=\"149\" x2=\"409\" y2=\"160\" stroke=\"var(--error)\" stroke-width=\"1.6\" marker-end=\"url(#arrE)\"/>\n\n  <!-- Right Step 3 -->\n  <rect x=\"300\" y=\"162\" width=\"218\" height=\"34\" rx=\"7\" fill=\"var(--error)\" fill-opacity=\"0.14\" stroke=\"var(--error)\" stroke-opacity=\"0.6\"/>\n  <text x=\"409\" y=\"176\" text-anchor=\"middle\" font-size=\"10.8\" font-weight=\"700\" fill=\"var(--error)\">3. 归因给安全行为【“险些出事”】</text>\n  <text x=\"409\" y=\"190\" text-anchor=\"middle\" font-size=\"9.6\" fill=\"var(--foreground)\">“多亏抓紧推车，不然刚才早晕倒了”</text>\n\n  <line x1=\"409\" y1=\"196\" x2=\"409\" y2=\"207\" stroke=\"var(--error)\" stroke-width=\"1.6\" marker-end=\"url(#arrE)\"/>\n\n  <!-- Right Step 4 -->\n  <rect x=\"300\" y=\"209\" width=\"218\" height=\"34\" rx=\"7\" fill=\"var(--card)\" stroke=\"var(--error)\" stroke-opacity=\"0.5\"/>\n  <text x=\"409\" y=\"223\" text-anchor=\"middle\" font-size=\"10.8\" font-weight=\"700\" fill=\"var(--foreground)\">4. 灾难信念原封不动（免于证伪）</text>\n  <text x=\"409\" y=\"237\" text-anchor=\"middle\" font-size=\"9.6\" fill=\"var(--muted-foreground)\">连平安经历也被改写成“危险证据”</text>\n\n  <!-- Right Loop-back arrow -->\n  <path d=\"M 518 226 L 535 226 L 535 88 L 520 88\" fill=\"none\" stroke=\"var(--error)\" stroke-width=\"1.7\" stroke-dasharray=\"4 2.5\" marker-end=\"url(#arrE)\"/>\n  <text x=\"417\" y=\"257\" text-anchor=\"middle\" font-size=\"9.6\" fill=\"var(--muted-foreground)\">循环结果：身在现场 50 次，恐惧仍如第 1 次</text>\n\n  <!-- BOTTOM BAR: Clinical Boundaries -->\n  <rect x=\"12\" y=\"276\" width=\"536\" height=\"69\" rx=\"10\" fill=\"var(--card)\" stroke=\"var(--border)\"/>\n  <text x=\"280\" y=\"293\" text-anchor=\"middle\" font-size=\"11.2\" font-weight=\"700\" fill=\"var(--foreground)\">临床边界：区分维持焦虑的安全行为、合理防护与阶段性过渡辅助</text>\n\n  <rect x=\"22\" y=\"301\" width=\"252\" height=\"36\" rx=\"7\" fill=\"var(--success)\" fill-opacity=\"0.12\" stroke=\"var(--success)\" stroke-opacity=\"0.45\"/>\n  <text x=\"148\" y=\"316\" text-anchor=\"middle\" font-size=\"10.4\" font-weight=\"700\" fill=\"var(--success)\">合理适应性防护 ≠ 有害安全行为</text>\n  <text x=\"148\" y=\"330\" text-anchor=\"middle\" font-size=\"9.5\" fill=\"var(--muted-foreground)\">系安全带、远离真实危险、患病时调整节奏</text>\n\n  <rect x=\"286\" y=\"301\" width=\"252\" height=\"36\" rx=\"7\" fill=\"var(--primary)\" fill-opacity=\"0.12\" stroke=\"var(--primary)\" stroke-opacity=\"0.45\"/>\n  <text x=\"412\" y=\"316\" text-anchor=\"middle\" font-size=\"10.4\" font-weight=\"700\" fill=\"var(--primary)\">审慎过渡策略（Rachman et al., 2008）</text>\n  <text x=\"412\" y=\"330\" text-anchor=\"middle\" font-size=\"9.5\" fill=\"var(--muted-foreground)\">重度焦虑初期可暂时借助辅助入场，随后逐步撤除</text>\n</svg>"
+    }
+  ],
+  "queued": true,
+  "answers": {},
+  "notes": [],
+  "addedAt": "2026-12-23T20:46:45.835263+08:00"
+}

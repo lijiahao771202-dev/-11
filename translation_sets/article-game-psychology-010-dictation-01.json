@@ -1,0 +1,405 @@
+{
+  "id": "article-game-psychology-010-dictation-01",
+  "title": "第 10 课听写｜美元拍卖陷阱",
+  "level": "其他",
+  "articleId": "knowledge-game-psychology-010",
+  "modes": [
+    "dictation"
+  ],
+  "requestedAt": "2026-12-19T13:08:18+08:00",
+  "authorship": {
+    "assistant": "Antigravity"
+  },
+  "learnerRationale": "依用户 2026-12-19 明确要求为第 10 课准备 6 道仅听写题。覆盖规则不对称、locks in / show for it、locally reasonable、no longer ... but ...、双动名词让步与混合虚拟语气，词数 16–20 词；注意 takes / bids / locks / feels / leads / costs 等三单词尾与 quitting / admitting 双写拼写。",
+  "source": {
+    "kind": "article-adaptation",
+    "materialLabel": "The Dollar Auction: How Sunk Costs Trap Rational Bidders in Escalation",
+    "path": "readings/knowledge-game-psychology-010.json",
+    "page": "P1–P6"
+  },
+  "questions": [
+    {
+      "id": "q1",
+      "english": "Both the highest bidder and the second-highest bidder must pay, yet only the winner takes the dollar.",
+      "chinese": "最高出价者和第二高出价者都必须付钱，但只有赢家能拿走那一美元。",
+      "dictationChunks": [
+        {
+          "start": 0,
+          "end": 4,
+          "chinese": "最高出价者"
+        },
+        {
+          "start": 4,
+          "end": 9,
+          "chinese": "和第二高出价者（两者都）"
+        },
+        {
+          "start": 9,
+          "end": 11,
+          "chinese": "必须付钱"
+        },
+        {
+          "start": 11,
+          "end": 18,
+          "chinese": "然而只有赢家拿走那一美元"
+        }
+      ],
+      "dictationPhonetics": [
+        {
+          "index": 15,
+          "word": "takes",
+          "ipa": "teɪks",
+          "source": "美式英语标准词形音标核对（依据常规词典与屈折变化发音规则；仅作单词参考音标）"
+        }
+      ],
+      "learningFocus": "Both ... and ...；second-highest 连字符；yet 转折；only 限定与 takes 三单。",
+      "adaptationReason": "略去 their final bids，精准保留美元拍卖最核心的“两人付钱、一人拿奖”不对称规则。",
+      "hints": [
+        "注意 both ... and ... 后的两个 bidder。",
+        "转折词 yet 后是单数 winner 配 takes。"
+      ],
+      "vocabulary": [
+        {
+          "term": "bidder",
+          "meaning": "出价者；竞拍人"
+        },
+        {
+          "term": "yet",
+          "meaning": "然而；但是"
+        }
+      ],
+      "explanation": "second-highest 拆为两个词格；only the winner takes the dollar 强调不对称奖励。",
+      "source": {
+        "kind": "article-adaptation",
+        "materialLabel": "The Dollar Auction: How Sunk Costs Trap Rational Bidders in Escalation",
+        "path": "readings/knowledge-game-psychology-010.json",
+        "page": "P1",
+        "sid": "p1s2",
+        "originalEnglish": "There is only one twist: both the highest bidder and the second-highest bidder must pay their final bids, yet only the winner takes the dollar."
+      }
+    },
+    {
+      "id": "q2",
+      "english": "When your rival bids one dollar, quitting locks in a loss with nothing to show for it.",
+      "chinese": "当你的对手出价一美元时，退出就会锁死一笔亏损，而且什么也捞不着。",
+      "dictationChunks": [
+        {
+          "start": 0,
+          "end": 6,
+          "chinese": "当你的对手出价一美元时"
+        },
+        {
+          "start": 6,
+          "end": 9,
+          "chinese": "退出会锁死"
+        },
+        {
+          "start": 9,
+          "end": 11,
+          "chinese": "一笔亏损"
+        },
+        {
+          "start": 11,
+          "end": 17,
+          "chinese": "而且落得一场空"
+        }
+      ],
+      "dictationPhonetics": [
+        {
+          "index": 3,
+          "word": "bids",
+          "ipa": "bɪdz",
+          "source": "美式英语标准词形音标核对（依据常规词典与屈折变化发音规则；仅作单词参考音标）"
+        },
+        {
+          "index": 6,
+          "word": "quitting",
+          "ipa": "ˈkwɪtɪŋ",
+          "source": "美式英语标准词形音标核对（依据常规词典与屈折变化发音规则；仅作单词参考音标）"
+        },
+        {
+          "index": 7,
+          "word": "locks",
+          "ipa": "lɑːks",
+          "source": "美式英语标准词形音标核对（依据常规词典与屈折变化发音规则；仅作单词参考音标）"
+        }
+      ],
+      "learningFocus": "rival 拼写；bids / locks 三单；quitting 双写 t；with nothing to show for it。",
+      "adaptationReason": "精简掉前段 ninety-five cents，聚焦“退出即锁死亏损且毫无回报”的核心短语。",
+      "hints": [
+        "注意两个三单动词 bids、locks 和双写 t 的 quitting。",
+        "结尾是固定短语 with nothing to show for it。"
+      ],
+      "vocabulary": [
+        {
+          "term": "locks in",
+          "meaning": "锁死（亏损／收益）"
+        },
+        {
+          "term": "nothing to show for it",
+          "meaning": "落得一场空"
+        }
+      ],
+      "explanation": "quitting 作主语配单数 locks in；with nothing to show for it 是伴随状态短语。",
+      "source": {
+        "kind": "article-adaptation",
+        "materialLabel": "The Dollar Auction: How Sunk Costs Trap Rational Bidders in Escalation",
+        "path": "readings/knowledge-game-psychology-010.json",
+        "page": "P2",
+        "sid": "p2s4",
+        "originalEnglish": "If you have bid ninety-five cents and your rival bids a dollar, quitting locks in a loss of ninety-five cents with nothing to show for it."
+      }
+    },
+    {
+      "id": "q3",
+      "english": "Every single step feels locally reasonable, even though the whole staircase leads straight off a cliff.",
+      "chinese": "每一步单独看都合情合理，尽管整段楼梯笔直通向悬崖。",
+      "dictationChunks": [
+        {
+          "start": 0,
+          "end": 3,
+          "chinese": "每一步"
+        },
+        {
+          "start": 3,
+          "end": 6,
+          "chinese": "感觉局部合理"
+        },
+        {
+          "start": 6,
+          "end": 8,
+          "chinese": "尽管"
+        },
+        {
+          "start": 8,
+          "end": 11,
+          "chinese": "整段楼梯"
+        },
+        {
+          "start": 11,
+          "end": 16,
+          "chinese": "笔直通向悬崖"
+        }
+      ],
+      "dictationPhonetics": [
+        {
+          "index": 3,
+          "word": "feels",
+          "ipa": "fiːlz",
+          "source": "美式英语标准词形音标核对（依据常规词典与屈折变化发音规则；仅作单词参考音标）"
+        },
+        {
+          "index": 11,
+          "word": "leads",
+          "ipa": "liːdz",
+          "source": "美式英语标准词形音标核对（依据常规词典与屈折变化发音规则；仅作单词参考音标）"
+        }
+      ],
+      "learningFocus": "Every single 配单数 feels；locally 副词；even though 让步；leads (/liːdz/) 三单与 off。",
+      "adaptationReason": "去掉开头 Notice the cruel twist，直奔全课最具画面感的悖论句，保留全部逻辑与隐喻。",
+      "hints": [
+        "注意单数动词 feels 和 leads（此处读 /liːdz/）。",
+        "even though 后接完整分句，结尾是 straight off a cliff。"
+      ],
+      "vocabulary": [
+        {
+          "term": "locally reasonable",
+          "meaning": "单就这一步看合理"
+        },
+        {
+          "term": "cliff",
+          "meaning": "悬崖"
+        }
+      ],
+      "explanation": "every single step 为单数；even though 引出局部合理与全局失控的强烈反差。",
+      "source": {
+        "kind": "article-adaptation",
+        "materialLabel": "The Dollar Auction: How Sunk Costs Trap Rational Bidders in Escalation",
+        "path": "readings/knowledge-game-psychology-010.json",
+        "page": "P3",
+        "sid": "p3s1",
+        "originalEnglish": "Notice the cruel twist: every single step feels locally reasonable, even though the whole staircase leads straight off a cliff."
+      }
+    },
+    {
+      "id": "q4",
+      "english": "Once you pass the one-dollar mark, you are no longer bidding to profit, but to shrink a painful loss.",
+      "chinese": "一旦跨过一美元关口，你出价就不再是为了盈利，而是为了缩小一笔痛苦的亏损。",
+      "dictationChunks": [
+        {
+          "start": 0,
+          "end": 7,
+          "chinese": "一旦你跨过一美元关口"
+        },
+        {
+          "start": 7,
+          "end": 12,
+          "chinese": "你就不再出价"
+        },
+        {
+          "start": 12,
+          "end": 14,
+          "chinese": "为了盈利"
+        },
+        {
+          "start": 14,
+          "end": 20,
+          "chinese": "而是为了缩小痛苦亏损"
+        }
+      ],
+      "dictationPhonetics": [],
+      "learningFocus": "Once 条件句；one-dollar 连字符；no longer ... but ...；shrink 拼写。",
+      "adaptationReason": "微调跨过关口的动词为 pass、将分号改为更清晰的 no longer ... but ... 平行对照。",
+      "hints": [
+        "先抓时间条件 Once you pass the one-dollar mark。",
+        "后面是 no longer ... but ... 的对比结构。"
+      ],
+      "vocabulary": [
+        {
+          "term": "mark",
+          "meaning": "关口；刻度线"
+        },
+        {
+          "term": "shrink",
+          "meaning": "缩小；缩减"
+        }
+      ],
+      "explanation": "to profit 与 to shrink 平行充当目的状语，凸显跨过一美元后动机的彻底翻转。",
+      "source": {
+        "kind": "article-adaptation",
+        "materialLabel": "The Dollar Auction: How Sunk Costs Trap Rational Bidders in Escalation",
+        "path": "readings/knowledge-game-psychology-010.json",
+        "page": "P3",
+        "sid": "p3s2",
+        "originalEnglish": "Once you cross the one-dollar mark, you are no longer bidding to earn a profit; you are bidding to shrink a painful loss."
+      }
+    },
+    {
+      "id": "q5",
+      "english": "Once you have paid heavily, walking away feels like admitting waste, even when staying costs even more.",
+      "chinese": "一旦你付出了沉重代价，转身离开感觉就像承认浪费，即使留下来会付出更多。",
+      "dictationChunks": [
+        {
+          "start": 0,
+          "end": 5,
+          "chinese": "一旦你付出了高昂代价"
+        },
+        {
+          "start": 5,
+          "end": 7,
+          "chinese": "转身离开"
+        },
+        {
+          "start": 7,
+          "end": 11,
+          "chinese": "感觉像承认浪费"
+        },
+        {
+          "start": 11,
+          "end": 17,
+          "chinese": "即使留下来代价更大"
+        }
+      ],
+      "dictationPhonetics": [
+        {
+          "index": 7,
+          "word": "feels",
+          "ipa": "fiːlz",
+          "source": "美式英语标准词形音标核对（依据常规词典与屈折变化发音规则；仅作单词参考音标）"
+        },
+        {
+          "index": 9,
+          "word": "admitting",
+          "ipa": "ədˈmɪtɪŋ",
+          "source": "美式英语标准词形音标核对（依据常规词典与屈折变化发音规则；仅作单词参考音标）"
+        },
+        {
+          "index": 14,
+          "word": "costs",
+          "ipa": "kɔːsts",
+          "source": "美式英语标准词形音标核对（依据常规词典与屈折变化发音规则；仅作单词参考音标）"
+        }
+      ],
+      "learningFocus": "have paid heavily；双动名词主语 walking away / staying 配三单 feels / costs；admitting 双写 t。",
+      "adaptationReason": "基本沿用原句紧凑结构，仅将 costs you even more 略简为 costs even more，方便集中听写动名词与词尾。",
+      "hints": [
+        "注意 admitting 双写 t 以及两个单数谓语 feels、costs。",
+        "后半句是 even when 引导的让步对比。"
+      ],
+      "vocabulary": [
+        {
+          "term": "walking away",
+          "meaning": "抽身止损"
+        },
+        {
+          "term": "admitting",
+          "meaning": "承认"
+        }
+      ],
+      "explanation": "walking away 与 staying 对称作动名词主语；costs 为第三人称单数。",
+      "source": {
+        "kind": "article-adaptation",
+        "materialLabel": "The Dollar Auction: How Sunk Costs Trap Rational Bidders in Escalation",
+        "path": "readings/knowledge-game-psychology-010.json",
+        "page": "P4",
+        "sid": "p4s5",
+        "originalEnglish": "Once you have paid heavily, walking away feels like admitting waste, even when staying costs you even more."
+      }
+    },
+    {
+      "id": "q6",
+      "english": "If I had not spent a cent yet, would I still invest this next dollar today?",
+      "chinese": "如果我到现在一分钱还没花，今天我还会投入这下一美元吗？",
+      "dictationChunks": [
+        {
+          "start": 0,
+          "end": 8,
+          "chinese": "如果我到现在还没花一分钱"
+        },
+        {
+          "start": 8,
+          "end": 12,
+          "chinese": "我还会投入"
+        },
+        {
+          "start": 12,
+          "end": 15,
+          "chinese": "这下一美元"
+        },
+        {
+          "start": 15,
+          "end": 16,
+          "chinese": "在今天吗"
+        }
+      ],
+      "dictationPhonetics": [],
+      "learningFocus": "混合虚拟语气：had not spent（过去条件）+ would I still invest（现在结果）。",
+      "adaptationReason": "直接提炼结尾最实用的抗沉没成本提问，去掉引导冒号便于独立听辨。",
+      "hints": [
+        "注意虚拟条件句的过去完成时 had not spent。",
+        "主句是倒装疑问 would I still invest。"
+      ],
+      "vocabulary": [
+        {
+          "term": "a cent",
+          "meaning": "一分钱"
+        },
+        {
+          "term": "invest",
+          "meaning": "投入；投资"
+        }
+      ],
+      "explanation": "混合虚拟语气清晰切断过去已经沉没的成本与今天的未来决策。",
+      "source": {
+        "kind": "article-adaptation",
+        "materialLabel": "The Dollar Auction: How Sunk Costs Trap Rational Bidders in Escalation",
+        "path": "readings/knowledge-game-psychology-010.json",
+        "page": "P6",
+        "sid": "p6s3",
+        "originalEnglish": "The practical antidote is to ask a single forward-looking question: if I had not spent a cent yet, would I still invest this next dollar today?"
+      }
+    }
+  ],
+  "createdAt": "2026-12-19T13:16:25.857463+08:00",
+  "importedAt": "2026-12-19T13:16:25.857463+08:00"
+}

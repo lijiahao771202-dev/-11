@@ -1,0 +1,1504 @@
+{
+  "id": "knowledge-economics-016",
+  "title": "The Engines of Long-Run Growth: Productivity, Ideas, and the Institutions Behind Them",
+  "level": "经济学 · 第 16 课",
+  "subtitle": "宏观经济 · 全要素生产率、非竞争性想法与制度土壤",
+  "knowledgeCourse": "economics",
+  "exam": {
+    "type": "other"
+  },
+  "authorship": {
+    "assistant": "Antigravity"
+  },
+  "source": {
+    "kind": "original",
+    "materialLabel": "经济增长经济学 · 索洛余值、内生增长、非竞争性想法与制度决定论",
+    "passageLabel": "第 16 课 · 长期经济增长的引擎：生产率、人力资本与技术进步",
+    "publisher": "参考 Robert M. Solow (1957 Review of Economics and Statistics)、Paul M. Romer (1990 Journal of Political Economy)、Daron Acemoglu, Simon Johnson & James A. Robinson (2001 AER / 2024 诺贝尔经济学奖) 与 CORE Econ",
+    "library": [
+      {
+        "url": "https://doi.org/10.2307/1926047",
+        "label": "Robert M. Solow (1957) · Technical Change and the Aggregate Production Function, The Review of Economics and Statistics 39(3): 312–320"
+      },
+      {
+        "url": "https://doi.org/10.1086/261725",
+        "label": "Paul M. Romer (1990) · Endogenous Technological Change, Journal of Political Economy 98(5): S71–S102"
+      },
+      {
+        "url": "https://doi.org/10.1257/aer.91.5.1369",
+        "label": "Daron Acemoglu, Simon Johnson & James A. Robinson (2001) · The Colonial Origins of Comparative Development: An Empirical Investigation, American Economic Review 91(5): 1369–1401"
+      },
+      {
+        "url": "https://www.core-econ.org/",
+        "label": "CORE Econ · The Economy 2.0: Macroeconomics (Technological Progress and Long-Run Growth)"
+      }
+    ],
+    "setNumberNote": "本课以 1950–70 年代苏联重工业资本堆砌熄火之谜切入，串联三大诺奖级增长里程碑：Robert Solow (1957) 测算美国 1909–1949 年约 87.5% 人均产出增长源自技术与组织进步（TFP）；Paul Romer (1990) 揭示非竞争性想法与人力资本的递增收益；Acemoglu, Johnson & Robinson (2001 / 2024 诺奖) 借朝鲜半岛自然实验阐明包容性制度的底层作用，最后诚实交代生态能源与技术分配边界。"
+  },
+  "paragraphs": [
+    {
+      "label": "P1",
+      "sentences": [
+        {
+          "sid": "p1s1",
+          "html": "In the 1950s, the Soviet Union poured steel, concrete, and tractors into heavy industry so rapidly that many Western observers expected brute investment to overtake America."
+        },
+        {
+          "sid": "p1s2",
+          "html": "Yet by the 1970s, that colossal capital engine began to sputter, exposing a central puzzle of long-run economic growth."
+        },
+        {
+          "sid": "p1s3",
+          "html": "Giving a worker a first bulldozer multiplies daily output, but parking a fourth bulldozer beside her adds far less—a wall called diminishing returns to capital."
+        },
+        {
+          "sid": "p1s4",
+          "html": "Over decades, small gaps in annual growth compound into completely different worlds, so if piling up machines eventually stalls, what actually keeps prosperity rising?"
+        }
+      ]
+    },
+    {
+      "label": "P2",
+      "sentences": [
+        {
+          "sid": "p2s1",
+          "html": "In 1957, MIT economist Robert Solow tackled that question in the Review of Economics and Statistics by dissecting American growth from 1909 to 1949."
+        },
+        {
+          "sid": "p2s2",
+          "html": "Most experts assumed bigger factories and extra machinery explained the bulk of rising US output per worker over those four decades."
+        },
+        {
+          "sid": "p2s3",
+          "html": "Solow's accounting delivered a shock: extra capital per worker explained roughly 12.5 percent of that gain, leaving about 87.5 percent driven by technological and organizational progress."
+        },
+        {
+          "sid": "p2s4",
+          "html": "Economists call this decisive residual total factor productivity—not working longer hours or stacking more gear, but discovering smarter recipes to combine labor and capital."
+        }
+      ]
+    },
+    {
+      "label": "P3",
+      "sentences": [
+        {
+          "sid": "p3s1",
+          "html": "Why do smarter recipes escape the diminishing returns that eventually trap physical machines?"
+        },
+        {
+          "sid": "p3s2",
+          "html": "In a landmark 1990 Journal of Political Economy paper that later earned a Nobel Prize, Paul Romer highlighted a sharp divide between objects and ideas."
+        },
+        {
+          "sid": "p3s3",
+          "html": "A ton of steel or a delivery truck is rival: once one factory uses it, another cannot use that same unit simultaneously."
+        },
+        {
+          "sid": "p3s4",
+          "html": "By contrast, an idea—whether an mRNA vaccine blueprint, an assembly workflow, or a software algorithm—is non-rival, meaning millions of firms can reuse it without wearing it out."
+        }
+      ]
+    },
+    {
+      "label": "P4",
+      "sentences": [
+        {
+          "sid": "p4s1",
+          "html": "Still, brilliant blueprints gather dust unless workers possess the human capital—education, technical training, and practical know-how—to absorb and adapt them."
+        },
+        {
+          "sid": "p4s2",
+          "html": "When nations invest in both schooling and open research, ideas and skills reinforce each other, turning each breakthrough into a springboard for the next."
+        },
+        {
+          "sid": "p4s3",
+          "html": "Even so, non-rival ideas pose a classic dilemma: inventing a breakthrough costs billions, whereas copying it can cost almost nothing."
+        },
+        {
+          "sid": "p4s4",
+          "html": "Societies therefore walk a tightrope between temporary patents that reward inventors and open competition that lets new tools spread swiftly."
+        }
+      ]
+    },
+    {
+      "label": "P5",
+      "sentences": [
+        {
+          "sid": "p5s1",
+          "html": "If blueprints and schooling explain so much, why have many poor nations not simply copied global technology and caught up?"
+        },
+        {
+          "sid": "p5s2",
+          "html": "Consider the Korean peninsula, a stark natural experiment where two halves shared language, history, and geography in 1945 yet diverged sharply within two generations."
+        },
+        {
+          "sid": "p5s3",
+          "html": "In a 2001 American Economic Review study that helped win the 2024 Nobel Prize, Daron Acemoglu, Simon Johnson, and James Robinson traced such gaps to institutions."
+        },
+        {
+          "sid": "p5s4",
+          "html": "Under inclusive institutions that protect property rights and open market entry, innovators dare to invest; under extractive regimes that seize profits or shield cronies, talent hides or flees."
+        }
+      ]
+    },
+    {
+      "label": "P6",
+      "sentences": [
+        {
+          "sid": "p6s1",
+          "html": "Sustained productivity growth has lifted billions out of extreme poverty and doubled life expectancy, yet tough boundaries remain."
+        },
+        {
+          "sid": "p6s2",
+          "html": "Production still rests on finite ecosystems and energy supplies, forcing economies to decouple prosperity from carbon emissions instead of assuming endless material use."
+        },
+        {
+          "sid": "p6s3",
+          "html": "Nor do technological leaps lift every worker automatically: automation and AI can boost national output while leaving displaced workers behind unless retraining and fair rules share the gains."
+        },
+        {
+          "sid": "p6s4",
+          "html": "Lasting prosperity is therefore never an automatic gift of steel or silicon—it demands smarter ideas, skilled people, and trustworthy institutions working together."
+        }
+      ]
+    }
+  ],
+  "questions": [],
+  "sentenceAnalysis": {
+    "p1s1": {
+      "translation": "在 1950 年代，苏联以惊人的速度向重工业狂砸钢铁、水泥和拖拉机，令许多西方观察家一度以为单靠蛮力投资就能赶超美国。",
+      "plainExplain": "说白了，上世纪五十年代苏联拼命修工厂、造拖拉机，账面增长快得吓人，连西方专家都紧张坏了，以为只要砸钱买机器就能一直赢下去。文章一开篇抛出这个著名历史大反转，立刻吊起“到底什么驱动长期增长”的胃口。",
+      "readingSteps": [
+        {
+          "role": "时间状语",
+          "en": "In the 1950s,",
+          "zh": "在 1950 年代，"
+        },
+        {
+          "role": "主句主干",
+          "en": "the Soviet Union poured steel, concrete, and tractors into heavy industry so rapidly",
+          "zh": "苏联如此迅猛地把钢铁、水泥和拖拉机倾注进重工业，"
+        },
+        {
+          "role": "so... that 结果从句",
+          "en": "that many Western observers expected brute investment to overtake America.",
+          "zh": "以至于许多西方观察家预料这种蛮力投资将会超过美国。"
+        }
+      ],
+      "vocab": [
+        {
+          "word": "brute",
+          "pos": "adj.",
+          "zh": "蛮力的；纯靠体量堆砌的",
+          "note": "brute investment 指不动脑子搞创新、纯粹靠砸巨量人力和机器硬顶的粗放式投入"
+        },
+        {
+          "word": "overtake",
+          "pos": "v.",
+          "zh": "赶超；迎头超过",
+          "note": "over-（越过）+ take，经济赛跑里表示后来居上反超领先者"
+        }
+      ],
+      "phrases": [
+        {
+          "en": "pour ... into ...",
+          "zh": "把大量……倾注投入到……中",
+          "note": "极有画面感的动词短语，突出苏联当年把全国资源倾泻进重工业的架势"
+        },
+        {
+          "en": "expect A to do B",
+          "zh": "预料/预计 A 会做 B",
+          "note": "复合宾语结构，此处不表“期待欢迎”，而是西方阵营客观（甚至担忧地）预估"
+        }
+      ],
+      "grammar": [
+        {
+          "label": "so + 副词 + that 结果状语从句",
+          "tag": "结构拆解",
+          "focus": "so rapidly that many Western observers expected brute investment to overtake America",
+          "body": "副词 rapidly 修饰动词 poured，so... that... 引导结果从句；从句内用 expected brute investment to overtake 表达“当时许多人真的预判粗放堆资本能反超”，为下一句的反转埋好高反差伏笔。"
+        }
+      ]
+    },
+    "p1s2": {
+      "translation": "然而到了 1970 年代，那台庞大的资本引擎开始熄火喘息，暴露出长期经济增长最核心的一个谜题。",
+      "plainExplain": "说白了，好景不长——到了七十年代，那套光靠砸钱建厂的增长发动机突然跑不动了、一顿一顿快熄火了，让全世界经济学家不得不重新发问。这句用 Yet 急转直下，正式引出全课核心问题。",
+      "readingSteps": [
+        {
+          "role": "转折时间状语",
+          "en": "Yet by the 1970s,",
+          "zh": "然而到了 1970 年代，"
+        },
+        {
+          "role": "主句主干",
+          "en": "that colossal capital engine began to sputter,",
+          "zh": "那台庞大的资本引擎开始发闷熄火，"
+        },
+        {
+          "role": "现在分词结果状语",
+          "en": "exposing a central puzzle of long-run economic growth.",
+          "zh": "暴露出长期经济增长的一个核心谜题。"
+        }
+      ],
+      "vocab": [
+        {
+          "word": "colossal",
+          "pos": "adj.",
+          "zh": "庞大无比的；巨型的",
+          "note": "源自希腊太阳神巨像 Colossus，形容苏联体量惊人的资本动员体系"
+        },
+        {
+          "word": "sputter",
+          "pos": "v.",
+          "zh": "（引擎）突突作响、快要熄火；失去后劲",
+          "note": "拟声感极强的动词，把重工业驱动熄火比作老旧发动机断油咳嗽"
+        }
+      ],
+      "phrases": [
+        {
+          "en": "long-run economic growth",
+          "zh": "长期经济增长",
+          "note": "宏观经济学核心分野：区别于短期经济周期波动，专门看几十年维度的生活水平跃升"
+        }
+      ],
+      "grammar": [
+        {
+          "label": "现在分词短语作结果状语 + 隐喻主语",
+          "tag": "结构拆解",
+          "focus": "that colossal capital engine began to sputter, exposing a central puzzle of long-run economic growth",
+          "body": "that colossal capital engine 回指上句苏联的重工业资本投资模式；逗号后的 exposing... 是现在分词作自然结果状语，逻辑主语是“资本引擎开始熄火”这一整件事，顺滑引出下一句的机理拆解。"
+        }
+      ]
+    },
+    "p1s3": {
+      "translation": "给一名工人配第一台推土机，能让她的日产出翻倍再翻倍，但在她旁边停放第四台推土机所增加的新产出就少得多——这道墙叫做“资本边际收益递减”。",
+      "plainExplain": "说白了，一个人光靠铁锹挖土很慢，给他第一台推土机效率瞬间暴涨；可一个人就两只手，再在他旁边摆四五台推土机也开不过来，多买的机器几乎白占地方！这句用大白话推土机例子秒懂经济增长里的第一条铁律。",
+      "readingSteps": [
+        {
+          "role": "前半主句（动名词主语）",
+          "en": "Giving a worker a first bulldozer multiplies daily output,",
+          "zh": "给一名工人配第一台推土机能让日产出成倍放大，"
+        },
+        {
+          "role": "but 后半主句（动名词主语）",
+          "en": "but parking a fourth bulldozer beside her adds far less",
+          "zh": "但在她旁边停第四台推土机带来的增量就少得多"
+        },
+        {
+          "role": "破折号同位语命名",
+          "en": "—a wall called diminishing returns to capital.",
+          "zh": "——一道被称为“资本边际收益递减”的墙。"
+        }
+      ],
+      "vocab": [
+        {
+          "word": "multiply",
+          "pos": "v.",
+          "zh": "使成倍增长；大幅放大",
+          "note": "形象对比从手工到机械化的第一跳效率爆发"
+        },
+        {
+          "word": "diminishing",
+          "pos": "adj.",
+          "zh": "逐渐递减的；越来越少的",
+          "note": "现在分词作定语，经济学核心规律 diminishing returns（边际报酬递减）的固定用词"
+        }
+      ],
+      "phrases": [
+        {
+          "en": "far less",
+          "zh": "少得多",
+          "note": "程度副词 far 修饰比较级 less，强化第一台与第四台推土机的天壤之别"
+        },
+        {
+          "en": "diminishing returns to capital",
+          "zh": "资本边际收益递减",
+          "note": "宏观增长模型第一铁律：固定人数下只增加资本，每多一台机器带来的增量终将趋近于零"
+        }
+      ],
+      "grammar": [
+        {
+          "label": "双动名词主语工整对仗 + 破折号概念定名",
+          "tag": "重点复现",
+          "focus": "but parking a fourth bulldozer beside her adds far less—a wall called diminishing returns to capital",
+          "body": "but 前后分别用 Giving... 和 parking... 两个动名词短语作单数主语（谓语分别为 multiplies 和 adds），形成极清晰的边际对比；破折号后 a wall called... 用比喻性同位语概括“越堆越涨不动”的瓶颈，并自然引入专业术语。"
+        }
+      ]
+    },
+    "p1s4": {
+      "translation": "跨越几十年，年增速上看似微小的差距会通过复利拉开成截然不同的两个世界，因此既然堆砌机器终会熄火，究竟是什么在持续推高生活繁荣？",
+      "plainExplain": "说白了，一年多涨 1% 看似不起眼，可复利滚上五十年，两个国家的生活水平就能差出好几倍！既然光买机器迟早撞墙，那人类这百年生活越过越好的真正发动机到底是谁？这句抛出全篇总悬念。",
+      "readingSteps": [
+        {
+          "role": "前半主句（复利后果）",
+          "en": "Over decades, small gaps in annual growth compound into completely different worlds,",
+          "zh": "几十年下来，年增速上的微小差距会复利滚成完全不同的世界，"
+        },
+        {
+          "role": "so + if 既成条件从句",
+          "en": "so if piling up machines eventually stalls,",
+          "zh": "所以既然不断堆砌机器终究会熄火，"
+        },
+        {
+          "role": "核心提问主句",
+          "en": "what actually keeps prosperity rising?",
+          "zh": "到底是什么让繁荣持续攀升呢？"
+        }
+      ],
+      "vocab": [
+        {
+          "word": "compound",
+          "pos": "v.",
+          "zh": "按复利滚雪球放大",
+          "note": "第 14 课讲通胀复利刚见过，这里是复利正向造富的另一面：compound into 滚成巨大落差"
+        },
+        {
+          "word": "prosperity",
+          "pos": "n.",
+          "zh": "繁荣；富裕的生活水平",
+          "note": "形容词 prosperous 的名词形式，指长期可持续的富足"
+        }
+      ],
+      "phrases": [
+        {
+          "en": "pile up",
+          "zh": "不断堆积；成堆叠加",
+          "note": "动名词 piling up 作 if 从句主语，传神概括“只加机器不改配方”的粗放增长"
+        },
+        {
+          "en": "keep ... rising",
+          "zh": "让……持续保持上升",
+          "note": "keep + 宾语 + 现在分词，强调长期不停歇的动态增长"
+        }
+      ],
+      "grammar": [
+        {
+          "label": "compound into 结果搭配 + so 引出条件反问",
+          "tag": "结构拆解",
+          "focus": "so if piling up machines eventually stalls, what actually keeps prosperity rising",
+          "body": "前半句主语核心词是复数名词 small gaps，故谓语用原形 compound；so 后用 if 承接前句已证实的前提（堆机器终会熄火），其中动名词 piling up machines 作单数主语（谓语用 stalls），最后用 what 精准把悬念抛向第二段。"
+        }
+      ]
+    },
+    "p2s1": {
+      "translation": "1957 年，麻省理工学院经济学家罗伯特·索洛在《经济学与统计学评论》上直面了这个问题，解剖了 1909 年至 1949 年间美国的经济增长。",
+      "plainExplain": "说白了，为了回答“到底是谁拉动了增长”，麻省理工大神索洛在 1957 年做了场著名的“增长大体检”，把美国整整四十年的经济账本逐项拆开算清楚。这句正式引入第一位诺奖级里程碑学者与经典文献。",
+      "readingSteps": [
+        {
+          "role": "时间 + 主句主干",
+          "en": "In 1957, MIT economist Robert Solow tackled that question",
+          "zh": "1957 年，麻省理工经济学家罗伯特·索洛直面了那个问题"
+        },
+        {
+          "role": "期刊出处",
+          "en": "in the Review of Economics and Statistics",
+          "zh": "在《经济学与统计学评论》上"
+        },
+        {
+          "role": "by 方式状语",
+          "en": "by dissecting American growth from 1909 to 1949.",
+          "zh": "通过解剖 1909 到 1949 年间的美国经济增长。"
+        }
+      ],
+      "vocab": [
+        {
+          "word": "tackle",
+          "pos": "v.",
+          "zh": "着手攻克；直面破解（难题）",
+          "note": "比 answer / solve 更有迎难而上、动手拆解硬骨头的劲头"
+        },
+        {
+          "word": "dissect",
+          "pos": "v.",
+          "zh": "解剖；精细拆解分析",
+          "note": "原指医学解剖，用在这里比喻索洛把 40 年产出增长拆成不同贡献项的增长核算"
+        }
+      ],
+      "phrases": [
+        {
+          "en": "from 1909 to 1949",
+          "zh": "从 1909 年到 1949 年",
+          "note": "Solow (1957) 论文实际核算的 40 年美国非农私人部门历史数据区间"
+        },
+        {
+          "en": "by doing sth.",
+          "zh": "通过做某事（交代研究手段）",
+          "note": "介词 by 后接动名词 dissecting，精准连接问题与实证方法"
+        }
+      ],
+      "grammar": [
+        {
+          "label": "by + 动名词方式状语衔接理论问题与实证方法",
+          "tag": "结构拆解",
+          "focus": "tackled that question in the Review of Economics and Statistics by dissecting American growth from 1909 to 1949",
+          "body": "that question 精准回指第一段结尾“究竟是什么推动长期繁荣”的总问题；in + 期刊名点明权威出处，句尾 by dissecting... 交代研究方法，一气呵成交代人物、时间、期刊与实证样本。"
+        }
+      ]
+    },
+    "p2s2": {
+      "translation": "大多数专家原本以为，更大的工厂和更多的机器设备解释了那四十年间美国人均产出攀升的绝大部分。",
+      "plainExplain": "说白了，在索洛算账之前，大伙儿都按常识猜：美国那四十年变富，八成是因为修了更大工厂、添了更多机床吧？这句先把当时的主流直觉摆出来，准备用下一句的惊人数据来一次颠覆。",
+      "readingSteps": [
+        {
+          "role": "主句主谓",
+          "en": "Most experts assumed",
+          "zh": "大多数专家原本假设"
+        },
+        {
+          "role": "宾语从句主语与谓语",
+          "en": "bigger factories and extra machinery explained the bulk of rising US output per worker",
+          "zh": "更大的工厂和额外的机器解释了美国人均产出增长的大头"
+        },
+        {
+          "role": "时间跨度状语",
+          "en": "over those four decades.",
+          "zh": "在那四十年间。"
+        }
+      ],
+      "vocab": [
+        {
+          "word": "machinery",
+          "pos": "n.",
+          "zh": "机器设备（总称，不可数）",
+          "note": "集合名词，作主语一部分且无复数形式，比 machines 更偏宏观工业语体"
+        },
+        {
+          "word": "bulk",
+          "pos": "n.",
+          "zh": "绝大部分；主体大头",
+          "note": "the bulk of + 名词是地道学术表达，意为“占了大头”"
+        }
+      ],
+      "phrases": [
+        {
+          "en": "the bulk of",
+          "zh": "……的绝大部分；大头",
+          "note": "高频量化表达，常用来和后面的惊人小占比形成反差"
+        },
+        {
+          "en": "output per worker",
+          "zh": "劳均产出；每个工人的平均产出",
+          "note": "衡量劳动生产率与长期生活水平的核心指标，比单纯总量更有意义"
+        }
+      ],
+      "grammar": [
+        {
+          "label": "assume 后省 that 宾语从句（立靶待破）",
+          "tag": "省略陷阱",
+          "focus": "Most experts assumed bigger factories and extra machinery explained the bulk of rising US output per worker",
+          "body": "学术英语中 Most experts assumed... 几乎总是下一句转折打脸的信号词；assumed 后省略引导词 that，rising US output per worker 是名词短语作介词 of 的宾语，意为“持续攀升的美国劳均产出”。"
+        }
+      ]
+    },
+    "p2s3": {
+      "translation": "索洛的核算投下了一颗震撼弹：每个工人新增的资本仅解释了大约 12.5% 的增长，剩下约 87.5% 全由技术与组织进步驱动。",
+      "plainExplain": "说白了，结果把所有人的下巴都惊掉了——多买厂房机器其实只贡献了八分之一（12.5%），真正撑起近九成（87.5%）财富增长的，全是更好的技术、流程和管理方法！这句亮出经济学史上最颠覆性的实证比例之一。",
+      "readingSteps": [
+        {
+          "role": "主句主干",
+          "en": "Solow's accounting delivered a shock:",
+          "zh": "索洛的增长核算投下了一记震撼："
+        },
+        {
+          "role": "冒号后核心数据主干",
+          "en": "extra capital per worker explained roughly 12.5 percent of that gain,",
+          "zh": "劳均额外资本只解释了那份增长的大约 12.5%，"
+        },
+        {
+          "role": "现在分词结果状语（leave + 宾语 + 过去分词）",
+          "en": "leaving about 87.5 percent driven by technological and organizational progress.",
+          "zh": "留下约 87.5% 由技术与组织进步所驱动。"
+        }
+      ],
+      "vocab": [
+        {
+          "word": "accounting",
+          "pos": "n.",
+          "zh": "核算；账目拆解",
+          "note": "growth accounting（增长核算）是宏观经济学专门拆分资本、劳动与生产率贡献的方法"
+        },
+        {
+          "word": "organizational",
+          "pos": "adj.",
+          "zh": "组织管理层面的",
+          "note": "非常严谨的限定：索洛余值不只是高科技发明，还包括流水线、物流调度等组织革新"
+        }
+      ],
+      "phrases": [
+        {
+          "en": "deliver a shock",
+          "zh": "投下震撼弹；带来令人震惊的结果",
+          "note": "生动动宾搭配，凸显 12.5% vs 87.5% 对当时学界直觉的冲击力"
+        },
+        {
+          "en": "capital per worker",
+          "zh": "人均资本（每个工人配备的机器设备量）",
+          "note": "与上句 output per worker 对偶，对应索洛模型中的 K/L"
+        }
+      ],
+      "grammar": [
+        {
+          "label": "leaving + 宾语 + 过去分词补语（呈现剩余占比）",
+          "tag": "重点复现",
+          "focus": "leaving about 87.5 percent driven by technological and organizational progress",
+          "body": "现在分词 leaving 表示前文扣除 12.5% 之后“自然剩下”的结果，其后采用 leave + 宾语（about 87.5 percent）+ 过去分词补语（driven by...）的紧凑结构，因为这 87.5% 的增长是被技术与组织进步“驱动”的，所以用被动分词 driven。"
+        }
+      ]
+    },
+    "p2s4": {
+      "translation": "经济学家把这一决定性的余值称为“全要素生产率”——它不是靠加班更久或堆砌更多装备，而是发现更聪明的配方来组合同样的劳动与资本。",
+      "plainExplain": "说白了，全要素生产率（TFP）听着高大上，其实就叫“更聪明的干活配方”——好比同样一斤面、一把火，换个烘焙工艺就能烤出更好吃、产量翻倍的面包，靠的不是硬堆面粉，而是方法升级。这句把抽象术语翻译成人人秒懂的生活画面。",
+      "readingSteps": [
+        {
+          "role": "主句主干（call A B）",
+          "en": "Economists call this decisive residual total factor productivity",
+          "zh": "经济学家把这个决定性的余值称为全要素生产率"
+        },
+        {
+          "role": "破折号后否定解释",
+          "en": "—not working longer hours or stacking more gear,",
+          "zh": "——不是工作更长时间或堆叠更多设备，"
+        },
+        {
+          "role": "肯定解释（含目的不定式）",
+          "en": "but discovering smarter recipes to combine labor and capital.",
+          "zh": "而是发现更聪明的配方来组合劳动与资本。"
+        }
+      ],
+      "vocab": [
+        {
+          "word": "residual",
+          "pos": "n.",
+          "zh": "余值；残差项",
+          "note": "扣除资本与劳动数量增长后“剩下的那一大块”，学界著名简称即 Solow residual（索洛余值）"
+        },
+        {
+          "word": "stack",
+          "pos": "v.",
+          "zh": "堆叠；摞起",
+          "note": "stacking more gear 用极简画面复述“纯堆机器”的旧路子"
+        },
+        {
+          "word": "recipe",
+          "pos": "n.",
+          "zh": "配方；方法诀窍",
+          "note": "经济学家保罗·罗默最爱用的经典比喻：经济增长本质上是把有限食材变成更好“菜谱”的过程"
+        }
+      ],
+      "phrases": [
+        {
+          "en": "total factor productivity",
+          "zh": "全要素生产率（TFP）",
+          "note": "宏观增长头号术语，衡量扣除全部要素投入量后由技术、效率与组织带来的产出跃升"
+        },
+        {
+          "en": "not ... but ...",
+          "zh": "不是……而是……",
+          "note": "连接动名词 working/stacking 与 discovering，干净划清“苦干堆量”和“巧干提效”的界线"
+        }
+      ],
+      "grammar": [
+        {
+          "label": "双宾语命名结构 call A B + 破折号动名词对比",
+          "tag": "结构拆解",
+          "focus": "call this decisive residual total factor productivity—not working longer hours or stacking more gear, but discovering smarter recipes",
+          "body": "注意 call 后紧跟宾语 this decisive residual 与宾语补足语 total factor productivity 两个名词成分，中间没有逗号也没有 as，阅读时要切清边界；破折号后用 not A or B, but C 三组动名词形象解构术语内核。"
+        }
+      ]
+    },
+    "p3s1": {
+      "translation": "为什么更聪明的配方能够逃脱最终困住实体机器的边际收益递减？",
+      "plainExplain": "说白了，推土机摆多了就会边际递减，那凭什么“好配方、好点子”不会撞上同一堵墙呢？这句短促发问承上启下，把接力棒从索洛交到保罗·罗默手里。",
+      "readingSteps": [
+        {
+          "role": "疑问主句",
+          "en": "Why do smarter recipes escape the diminishing returns",
+          "zh": "为什么更聪明的配方能逃脱那种边际收益递减"
+        },
+        {
+          "role": "that 定语从句",
+          "en": "that eventually trap physical machines?",
+          "zh": "最终困住实体机器的那种规律？"
+        }
+      ],
+      "vocab": [
+        {
+          "word": "escape",
+          "pos": "v.",
+          "zh": "摆脱；不受……束缚",
+          "note": "这里不是“逃跑”，而是指想法在经济学性质上跳出了报酬递减定律的牢笼"
+        },
+        {
+          "word": "physical",
+          "pos": "adj.",
+          "zh": "实体的；有形物质的",
+          "note": "精准预告下一句 objects（有形物）与 ideas（无形想法）的本质分水岭"
+        }
+      ],
+      "phrases": [
+        {
+          "en": "diminishing returns",
+          "zh": "边际收益递减",
+          "note": "复现第一段核心规律，作定语从句先行词，故从句动词 trap 用复数原形"
+        }
+      ],
+      "grammar": [
+        {
+          "label": "that 引导限制性定语从句（复数先行词主谓一致）",
+          "tag": "指代",
+          "focus": "the diminishing returns that eventually trap physical machines",
+          "body": "关系代词 that 指代复数名词短语 the diminishing returns 并作从句主语，因此动词 trap 必须用复数原形而不能加 -s；简短的过渡问句精准锚定第三段要解开的机制核心。"
+        }
+      ]
+    },
+    "p3s2": {
+      "translation": "在 1990 年发表于《政治经济学杂志》、日后赢得诺贝尔奖的一篇里程碑论文中，保罗·罗默点出了实体物件与想法之间一道锋利的分水岭。",
+      "plainExplain": "说白了，保罗·罗默靠 1990 年这篇重磅论文拿了诺奖，他最核心的洞见简单得像闪电：我们以前老把“实物”和“想法”混为一谈，其实它俩遵循完全不同的物理和经济法则！这句引入第二大理论支柱。",
+      "readingSteps": [
+        {
+          "role": "文献状语（含 that 定语从句）",
+          "en": "In a landmark 1990 Journal of Political Economy paper that later earned a Nobel Prize,",
+          "zh": "在 1990 年《政治经济学杂志》一篇日后赢得诺贝尔奖的里程碑论文中，"
+        },
+        {
+          "role": "主句主干",
+          "en": "Paul Romer highlighted a sharp divide between objects and ideas.",
+          "zh": "保罗·罗默凸显了实物与想法之间的一道鲜明分界线。"
+        }
+      ],
+      "vocab": [
+        {
+          "word": "landmark",
+          "pos": "adj.",
+          "zh": "里程碑式的；划时代的",
+          "note": "名词作前置定语，常用来形容改变整个学科走向的奠基性论文"
+        },
+        {
+          "word": "divide",
+          "pos": "n.",
+          "zh": "分水岭；根本界线",
+          "note": "熟词作名词，a sharp divide between A and B 比 difference 更有“截然二分”的力度"
+        }
+      ],
+      "phrases": [
+        {
+          "en": "a sharp divide between A and B",
+          "zh": "A 与 B 之间一道鲜明的分水岭",
+          "note": "学术对比常用框架，预告接下来两句分别解剖 objects 与 ideas"
+        }
+      ],
+      "grammar": [
+        {
+          "label": "长介词状语内嵌定语从句 + 主句极简落点",
+          "tag": "结构拆解",
+          "focus": "In a landmark 1990 Journal of Political Economy paper that later earned a Nobel Prize",
+          "body": "句首介词短语看似较长，实则核心名词只是 paper，后面紧贴 that later earned a Nobel Prize 作定语从句交代历史地位；读完逗号后立即进入极其简明的主谓宾主干 Paul Romer highlighted a sharp divide..."
+        }
+      ]
+    },
+    "p3s3": {
+      "translation": "一吨钢材或一辆送货卡车是“竞争性的”：一旦某家工厂用了它，另一家工厂就不可能在同一时间使用同一个单位。",
+      "plainExplain": "说白了，什么叫“竞争性”？就是有你没我——这一吨钢拿去造了你的汽车，我就没法同时拿它去盖房子；这辆货车在给你送快递，别人就用不了。这句用极其直白的日常物把微观属性讲透。",
+      "readingSteps": [
+        {
+          "role": "主句主干",
+          "en": "A ton of steel or a delivery truck is rival:",
+          "zh": "一吨钢材或一辆送货卡车是具有竞争性的："
+        },
+        {
+          "role": "冒号后 once 条件从句",
+          "en": "once one factory uses it,",
+          "zh": "一旦一家工厂使用了它，"
+        },
+        {
+          "role": "主干结论",
+          "en": "another cannot use that same unit simultaneously.",
+          "zh": "另一家就不能同时使用那同一个单位。"
+        }
+      ],
+      "vocab": [
+        {
+          "word": "rival",
+          "pos": "adj.",
+          "zh": "（经济学）竞争性的；排他消耗的",
+          "note": "高频学术熟词僻义！日常义是“对手”，经济学与第 8 课公共物品一脉相承：指一人使用会排挤他人同时使用"
+        },
+        {
+          "word": "simultaneously",
+          "pos": "adv.",
+          "zh": "同时地；在同一时刻",
+          "note": "拉丁词根 simul-（相同、同时），精准限定“同一时刻不可共享”的物理约束"
+        }
+      ],
+      "phrases": [
+        {
+          "en": "a ton of",
+          "zh": "一吨……",
+          "note": "具体量词把抽象的 rival goods 瞬间落地为可触摸的工业实物"
+        },
+        {
+          "en": "one ... another ...",
+          "zh": "一个……另一个……",
+          "note": "another 后面省略了重复名词 factory，读时自动补全即可"
+        }
+      ],
+      "grammar": [
+        {
+          "label": "or 并列单数主语主谓一致 + 省略名词的 another",
+          "tag": "省略陷阱",
+          "focus": "A ton of steel or a delivery truck is rival: once one factory uses it, another cannot use that same unit simultaneously",
+          "body": "由 or 连接的两个单数概念（a ton of steel / a delivery truck）作主语遵循就近原则，故系动词用单数 is；冒号后 another 独立作主语，其实是 another factory 的省略，避免重复同时保持定义干净利落。"
+        }
+      ]
+    },
+    "p3s4": {
+      "translation": "相比之下，一个想法——无论是 mRNA 疫苗蓝图、装配线工艺流程，还是软件算法——都是“非竞争性的”，意味着数百万家企业可以同时复用它而不会把它用坏。",
+      "plainExplain": "说白了，好点子完全反着来：一个厉害的算法或疫苗配方一旦琢磨出来，全世界上百万家公司可以同一秒一起用，而且绝不会因为用的人多就磨损掉半点！这句把罗默“内生增长”最神奇的底层魔力彻底点破。",
+      "readingSteps": [
+        {
+          "role": "对比过渡 + 主语（含破折号举例）",
+          "en": "By contrast, an idea—whether an mRNA vaccine blueprint, an assembly workflow, or a software algorithm—",
+          "zh": "相比之下，一个想法——无论是 mRNA 疫苗蓝图、装配流程还是软件算法——"
+        },
+        {
+          "role": "主句系表",
+          "en": "is non-rival,",
+          "zh": "是非竞争性的，"
+        },
+        {
+          "role": "现在分词解释状语",
+          "en": "meaning millions of firms can reuse it without wearing it out.",
+          "zh": "意味着数百万企业可以反复使用它而不会将其磨损殆尽。"
+        }
+      ],
+      "vocab": [
+        {
+          "word": "non-rival",
+          "pos": "adj.",
+          "zh": "非竞争性的（可多人同时复用而不减损）",
+          "note": "罗默内生增长理论的灵魂关键词，与上句 rival 构成一对核心概念"
+        },
+        {
+          "word": "algorithm",
+          "pos": "n.",
+          "zh": "算法；计算步骤规则",
+          "note": "现代数字经济里最典型的非竞争性知识资产"
+        }
+      ],
+      "phrases": [
+        {
+          "en": "by contrast",
+          "zh": "相比之下；与之相反",
+          "note": "清晰衔接上句 rival 与本句 non-rival 的核心对立"
+        },
+        {
+          "en": "wear ... out",
+          "zh": "把……用旧；磨损耗尽",
+          "note": "动词短语，此处代词 it 放在中间（wear it out），形象对比机器会磨坏而配方永不磨损"
+        }
+      ],
+      "grammar": [
+        {
+          "label": "双破折号插入 whether... or... 列举 + meaning 分词释义",
+          "tag": "重点复现",
+          "focus": "an idea—whether an mRNA vaccine blueprint, an assembly workflow, or a software algorithm—is non-rival, meaning millions of firms can reuse it without wearing it out",
+          "body": "双破折号内用 whether A, B, or C 列举三类横跨医药、制造与数字时代的典型想法，跨越插入语后主句主干极简（an idea is non-rival）；句尾 meaning...（省略 that）用现在分词把学术词 non-rival 立刻翻译成大白话，且 without 后接动名词 wearing。"
+        }
+      ]
+    },
+    "p4s1": {
+      "translation": "尽管如此，再绝妙的蓝图也会在书架上落灰，除非劳动者具备足以吸收并改造它们的人力资本——也就是教育、技术培训与实战诀窍。",
+      "plainExplain": "说白了，把芯片图纸免费塞给一个全员文盲的村子，图纸也只能当废纸落灰——想法再好，也必须要有受过教育、懂实操的“人”去读懂它、用活它。这句把“想法”和“人力资本”两大引擎严丝合缝咬合在一起。",
+      "readingSteps": [
+        {
+          "role": "转折主句主干",
+          "en": "Still, brilliant blueprints gather dust",
+          "zh": "尽管如此，再精妙的蓝图也只会蒙尘落灰"
+        },
+        {
+          "role": "unless 否定条件从句（含破折号同位语）",
+          "en": "unless workers possess the human capital—education, technical training, and practical know-how—",
+          "zh": "除非劳动者拥有人力资本——即教育、技术培训和实战诀窍——"
+        },
+        {
+          "role": "目的/能力不定式定语",
+          "en": "to absorb and adapt them.",
+          "zh": "来吸收并因地制宜地改造它们。"
+        }
+      ],
+      "vocab": [
+        {
+          "word": "know-how",
+          "pos": "n.",
+          "zh": "实战诀窍；操作本领",
+          "note": "指书本上写不透、靠实操和经验积累的工艺本领（tacit knowledge）"
+        },
+        {
+          "word": "adapt",
+          "pos": "v.",
+          "zh": "改造适配；因地制宜调整",
+          "note": "注意与 adopt（采纳）拼写一字之差：引进技术不仅要吸收（absorb），更要按本地条件改造（adapt）"
+        }
+      ],
+      "phrases": [
+        {
+          "en": "gather dust",
+          "zh": "束之高阁；无人问津而落灰",
+          "note": "极其地道的英文习语，形象写出没有人才承接的技术蓝图毫无用处"
+        },
+        {
+          "en": "human capital",
+          "zh": "人力资本",
+          "note": "经济学核心术语，指凝结在劳动者身上的知识、技能与健康存量"
+        }
+      ],
+      "grammar": [
+        {
+          "label": "unless 唯一必要条件从句 + 代词 them 跨插入语回指",
+          "tag": "指代",
+          "focus": "unless workers possess the human capital—education, technical training, and practical know-how—to absorb and adapt them",
+          "body": "unless（除非，等于 if... not）点明人力资本是蓝图变现的必要前提；双破折号拆解 human capital 的三大要素，紧接着不定式 to absorb and adapt them 修饰 human capital，注意末尾 them 跨越长距离回指句首复数名词 brilliant blueprints。"
+        }
+      ]
+    },
+    "p4s2": {
+      "translation": "当国家同时投资于教育与开放科研时，想法与技能会彼此放大，把每一次突破都变成下一次发明的跳板。",
+      "plainExplain": "说白了，好点子配上高技能人才，会产生滚雪球式的正向飞轮：蒸汽机催生了铁路和精密机床，互联网催生了智能手机和 AI，每一代创新都在为下一代搭起更高的起跳台。这句揭示了“递增收益”为什么能打破增长天花板。",
+      "readingSteps": [
+        {
+          "role": "When 条件时间从句",
+          "en": "When nations invest in both schooling and open research,",
+          "zh": "当国家同时投资于学校教育与开放科研时，"
+        },
+        {
+          "role": "主句主干",
+          "en": "ideas and skills reinforce each other,",
+          "zh": "想法与技能就会彼此强化放大，"
+        },
+        {
+          "role": "现在分词结果状语",
+          "en": "turning each breakthrough into a springboard for the next.",
+          "zh": "把每一次突破都变成下一次突破的跳板。"
+        }
+      ],
+      "vocab": [
+        {
+          "word": "reinforce",
+          "pos": "v.",
+          "zh": "相互加强；巩固放大",
+          "note": "re-（再）+ in + force（力量），常搭配 each other 描述双因素正反馈"
+        },
+        {
+          "word": "springboard",
+          "pos": "n.",
+          "zh": "跳板；起跳助力台",
+          "note": "原指跳水或体操的弹性跳板，极精准描绘知识累积带来的跃升效应"
+        }
+      ],
+      "phrases": [
+        {
+          "en": "invest in",
+          "zh": "投资于；在……上持续投入",
+          "note": "both ... and ... 并列教育（schooling）与科研（open research）两大支点"
+        },
+        {
+          "en": "for the next",
+          "zh": "为下一次（突破）",
+          "note": "the next 后省略了前文刚出现的单数名词 breakthrough，简洁利落"
+        }
+      ],
+      "grammar": [
+        {
+          "label": "现在分词结果状语 + 末尾省名词 the next",
+          "tag": "省略陷阱",
+          "focus": "ideas and skills reinforce each other, turning each breakthrough into a springboard for the next",
+          "body": "逗号后 turning... into... 承接前句“想法与技能相互强化”的整体作用；句尾 the next 其实是 the next breakthrough 的省略形式，既避免同词重复，又凸显技术进步环环相扣、永不止步的连锁特征。"
+        }
+      ]
+    },
+    "p4s3": {
+      "translation": "即便如此，非竞争性想法也带来了一个经典两难：发明一项突破动辄耗资数十亿，而复制它却可能几乎不花一分钱。",
+      "plainExplain": "说白了，好点子“人人都能白抄”既是它的超能力，也是它的死穴——药厂花几十亿美金研发新药，竞争对手花几块钱就能仿制，那以后谁还傻傻砸钱搞研发呢？这句诚实切入知识经济的激励悖论。",
+      "readingSteps": [
+        {
+          "role": "让步转折主句",
+          "en": "Even so, non-rival ideas pose a classic dilemma:",
+          "zh": "即便如此，非竞争性想法也提出了一个经典两难："
+        },
+        {
+          "role": "冒号后对比前分句",
+          "en": "inventing a breakthrough costs billions,",
+          "zh": "发明一项突破耗资数十亿，"
+        },
+        {
+          "role": "whereas 对比后分句",
+          "en": "whereas copying it can cost almost nothing.",
+          "zh": "而复制它却可能几乎零成本。"
+        }
+      ],
+      "vocab": [
+        {
+          "word": "pose",
+          "pos": "v.",
+          "zh": "提出；造成（难题/挑战）",
+          "note": "高频学术动宾搭配：pose a dilemma / pose a challenge / pose a risk"
+        },
+        {
+          "word": "dilemma",
+          "pos": "n.",
+          "zh": "两难困境；进退维谷的难题",
+          "note": "源自希腊语“双前提”，特指两个想要的目标（激励研发 vs 广泛扩散）互相打架"
+        }
+      ],
+      "phrases": [
+        {
+          "en": "even so",
+          "zh": "即便如此；话虽如此",
+          "note": "前几课多次出现并留作观察的高频让步过渡短语，用于把讨论拉向现实反面"
+        },
+        {
+          "en": "almost nothing",
+          "zh": "几乎不花钱；微乎其微",
+          "note": "副词 almost 精准留出余地——复制虽极便宜但仍有极低边际成本"
+        }
+      ],
+      "grammar": [
+        {
+          "label": "双动名词主语 + whereas 尖锐成本对比",
+          "tag": "重点复现",
+          "focus": "inventing a breakthrough costs billions, whereas copying it can cost almost nothing",
+          "body": "冒号后用动名词 inventing a breakthrough（单数，故动词用 costs）与 copying it 构成极简强对比；注意前句用一般现在时 costs 陈述高昂研发常态，后句用 can cost 说明数字化或配方类知识“复制成本可低至近零”，用词极有分寸。"
+        }
+      ]
+    },
+    "p4s4": {
+      "translation": "因此，社会必须在奖励发明者的临时专利权与让新工具迅速扩散的开放竞争之间走钢丝。",
+      "plainExplain": "说白了，专利给太短甚至不给，没人肯烧钱研发；专利给一百年，新药和新技术又被一家垄断、普通人用不起。所以各国只能给个限时保护期，既让发明人赚回本，到期后又让大家自由推广。这句给出知识经济最关键的制度平衡术。",
+      "readingSteps": [
+        {
+          "role": "主句主干",
+          "en": "Societies therefore walk a tightrope",
+          "zh": "社会因此要小心走钢丝"
+        },
+        {
+          "role": "between A（含 that 定语从句）",
+          "en": "between temporary patents that reward inventors",
+          "zh": "在奖励发明者的临时专利权"
+        },
+        {
+          "role": "and B（含 that 定语从句）",
+          "en": "and open competition that lets new tools spread swiftly.",
+          "zh": "与让新工具迅速传播的开放竞争之间。"
+        }
+      ],
+      "vocab": [
+        {
+          "word": "tightrope",
+          "pos": "n.",
+          "zh": "高空钢丝",
+          "note": "walk a tightrope 是极其传神的习语，比喻在两种互相冲突的利益间小心拿捏分寸"
+        },
+        {
+          "word": "patent",
+          "pos": "n.",
+          "zh": "专利权",
+          "note": "注意前面定语 temporary（临时的），点明专利保护必须有期限上限"
+        },
+        {
+          "word": "swiftly",
+          "pos": "adv.",
+          "zh": "迅速地；敏捷地",
+          "note": "修饰动词 spread，与 temporary patents 的限时垄断形成张力"
+        }
+      ],
+      "phrases": [
+        {
+          "en": "walk a tightrope between A and B",
+          "zh": "在 A 与 B 之间走钢丝般寻求平衡",
+          "note": "固定比喻结构，清晰勾勒公共政策权衡的两端"
+        },
+        {
+          "en": "let ... spread",
+          "zh": "让……扩散普及",
+          "note": "使役动词 let 后接不带 to 的动词原形 spread"
+        }
+      ],
+      "grammar": [
+        {
+          "label": "between A and B 嵌套双对称 that 定语从句",
+          "tag": "结构拆解",
+          "focus": "between temporary patents that reward inventors and open competition that lets new tools spread swiftly",
+          "body": "介词 between 管辖两个高度对称的名词成分——复数 temporary patents（从句谓语用复数 reward）与不可数 open competition（从句谓语用单数 lets），两条并列定语从句把专利制度“保激励”与“促扩散”的两难讲得一目了然。"
+        }
+      ]
+    },
+    "p5s1": {
+      "translation": "如果技术蓝图和学校教育能解释这么多增长，为什么许多贫穷国家没有干脆抄来全球最先进的技术、迎头赶上呢？",
+      "plainExplain": "说白了，既然想法可以全世界共享，那落后国家照着发达国家抄作业、开学校学技术，按理说很快就能追平呀——可现实里贫富差距为什么几十年还是那么大？这句一针见血抛出终极追问，引出最底层的制度答案。",
+      "readingSteps": [
+        {
+          "role": "If 承接前提从句",
+          "en": "If blueprints and schooling explain so much,",
+          "zh": "如果蓝图和教育能解释这么多，"
+        },
+        {
+          "role": "否定疑问主句",
+          "en": "why have many poor nations not simply copied global technology and caught up?",
+          "zh": "为什么许多贫穷国家没有简单地复制全球技术并迎头赶上呢？"
+        }
+      ],
+      "vocab": [
+        {
+          "word": "blueprint",
+          "pos": "n.",
+          "zh": "技术蓝图；设计方案",
+          "note": "回扣第三、四段，把现代工业与科技配方具象为现成可复制的图纸"
+        },
+        {
+          "word": "schooling",
+          "pos": "n.",
+          "zh": "学校教育；正规教育投入",
+          "note": "不可数名词，简洁指代基础与高等教育体系"
+        }
+      ],
+      "phrases": [
+        {
+          "en": "catch up",
+          "zh": "追赶上来；迎头赶上（缩小经济差距）",
+          "note": "增长经济学里著名的 catch-up growth（追赶型增长）的动词原形，此处用过去分词 caught up 与 copied 并列"
+        }
+      ],
+      "grammar": [
+        {
+          "label": "现在完成时否定疑问 + 双过去分词并列",
+          "tag": "结构拆解",
+          "focus": "why have many poor nations not simply copied global technology and caught up",
+          "body": "主句用现在完成时（have... copied and caught up）强调“从过去几十年直到今天依然未能追平”的持续现实；助动词 have 同时管辖 copied 与 caught up 两个过去分词，simply 带出反讽意味——暗示现实远非“照抄”那么简单。"
+        }
+      ]
+    },
+    "p5s2": {
+      "translation": "看看朝鲜半岛吧——这是一场触目惊心的自然实验：1945 年时南北两半共享着同一种语言、历史与地理，却在短短两代人之内分道扬镳、差距悬殊。",
+      "plainExplain": "说白了，社会科学没法把国家抓进实验室做对照试验，但 1945 年一分为二的朝鲜半岛恰好成了最震撼的“天然对照组”：同一个民族、同一种文化、同一片土地，只换了制度，两代人之后生活水平竟天差地别！这句用教科书级经典案例直接击穿读者的直觉。",
+      "readingSteps": [
+        {
+          "role": "祈使引入 + 同位语",
+          "en": "Consider the Korean peninsula, a stark natural experiment",
+          "zh": "看看朝鲜半岛，一个鲜明残酷的自然实验"
+        },
+        {
+          "role": "where 定语从句（相同起点）",
+          "en": "where two halves shared language, history, and geography in 1945",
+          "zh": "1945 年时南北两半共享着语言、历史和地理，"
+        },
+        {
+          "role": "yet 并列转折（悬殊结果）",
+          "en": "yet diverged sharply within two generations.",
+          "zh": "却在两代人之内剧烈分道扬镳。"
+        }
+      ],
+      "vocab": [
+        {
+          "word": "stark",
+          "pos": "adj.",
+          "zh": "鲜明触目的；反差刺眼的",
+          "note": "形容对比极其强烈、容不得半点含糊"
+        },
+        {
+          "word": "diverge",
+          "pos": "v.",
+          "zh": "分道扬镳；走向截然不同的轨迹",
+          "note": "di-（分开）+ verge（转向），与 converge（趋同）成对记忆，增长经济学高频核心词"
+        }
+      ],
+      "phrases": [
+        {
+          "en": "natural experiment",
+          "zh": "自然实验（历史意外制造的对照样本）",
+          "note": "实证经济学王牌方法：当历史事件像随机分组一样切开原本相同的群体，就能干净剥离因果"
+        },
+        {
+          "en": "within two generations",
+          "zh": "在短短两代人之内",
+          "note": "突出制度分化在相对很短的历史跨度里就能制造巨大鸿沟"
+        }
+      ],
+      "grammar": [
+        {
+          "label": "名词同位语 + where 抽象场景定语从句内嵌转折",
+          "tag": "重点复现",
+          "focus": "a stark natural experiment where two halves shared language, history, and geography in 1945 yet diverged sharply within two generations",
+          "body": "a stark natural experiment 作 the Korean peninsula 的同位语，紧接关系副词 where 修饰 experiment；从句内同一主语 two halves 由 yet 连接两个一般过去时谓语 shared 与 diverged，把“同一起点”和“天壤之别”浓缩在一口气里。"
+        }
+      ]
+    },
+    "p5s3": {
+      "translation": "在 2001 年发表于《美国经济评论》、并助推他们荣获 2024 年诺贝尔经济学奖的研究中，达龙·阿西莫格鲁、西蒙·约翰逊与詹姆斯·罗宾逊将这类鸿沟追溯至制度差异。",
+      "plainExplain": "说白了，2024 年刚拿到诺贝尔经济学奖的三位学者（阿西莫格鲁、约翰逊、罗宾逊），靠横跨几百年的历史数据在顶级期刊上指出：国家穷富最底层的分水岭，不是天气地理，而是背后一整套政治与经济制度。这句给出最新诺奖权威文献。",
+      "readingSteps": [
+        {
+          "role": "研究出处（含 that 定语从句）",
+          "en": "In a 2001 American Economic Review study that helped win the 2024 Nobel Prize,",
+          "zh": "在 2001 年《美国经济评论》一篇助推赢得 2024 年诺贝尔奖的研究中，"
+        },
+        {
+          "role": "主句主干",
+          "en": "Daron Acemoglu, Simon Johnson, and James Robinson traced such gaps to institutions.",
+          "zh": "阿西莫格鲁、约翰逊与罗宾逊将这类差距追溯到了制度层面。"
+        }
+      ],
+      "vocab": [
+        {
+          "word": "institution",
+          "pos": "n.",
+          "zh": "制度（产权、法治、政治与市场规则体系）",
+          "note": "经济学核心词：绝不只是“机构大楼”，而是决定人们面对什么奖惩激励的游戏规则"
+        },
+        {
+          "word": "trace",
+          "pos": "v.",
+          "zh": "追溯根源至……",
+          "note": "trace A to B 是极高频学术动词短语，意为“把结果 A 追根溯源到原因 B”"
+        }
+      ],
+      "phrases": [
+        {
+          "en": "trace A to B",
+          "zh": "将 A 追溯至 B；把 A 归因于 B",
+          "note": "明确交代两位因果方向：such gaps（繁荣鸿沟）← institutions（制度）"
+        },
+        {
+          "en": "help win",
+          "zh": "助力赢得；促成获得",
+          "note": "help 后可直接省去 to 接动词原形 win，精准表达该论文是 2024 诺奖成果体系的重要基石而非唯一一篇"
+        }
+      ],
+      "grammar": [
+        {
+          "label": "helped (to) win 严谨限定 + trace A to B 因果框架",
+          "tag": "限定词避坑",
+          "focus": "a 2001 American Economic Review study that helped win the 2024 Nobel Prize",
+          "body": "定语从句使用 helped win 而不是单独的 won，体现了严谨的学术分寸——2024 年诺贝尔经济学奖表彰的是三位学者关于制度与繁荣的一系列长期研究，2001 年 AER 是其中最负盛名的奠基代表作；主句 such gaps 精准回指上句南北朝鲜等国的发展鸿沟。"
+        }
+      ]
+    },
+    "p5s4": {
+      "translation": "在保护产权并开放市场准入的包容性制度下，创新者敢于真金白银地投入；而在掠夺利润或庇护权贵的榨取性体制下，人才要么隐藏实力，要么远走高飞。",
+      "plainExplain": "说白了，制度好不好就看一件事：你辛辛苦苦搞出好技术、赚了钱，这钱是不是真归你、普通人有没有机会上场竞争？如果赚了钱随时会被权贵抢走、市场只给关系户开绿灯，那聪明人谁还干实业，早就躺平或者润走了！这句一针见血拆透两种制度的激励机制。",
+      "readingSteps": [
+        {
+          "role": "前半条件（包容性制度）",
+          "en": "Under inclusive institutions that protect property rights and open market entry,",
+          "zh": "在保护产权并开放市场准入的包容性制度下，"
+        },
+        {
+          "role": "前半主干",
+          "en": "innovators dare to invest;",
+          "zh": "创新者才敢于投资；"
+        },
+        {
+          "role": "分号后对比条件（榨取性体制）",
+          "en": "under extractive regimes that seize profits or shield cronies,",
+          "zh": "在掠夺利润或庇护亲信权贵的榨取性体制下，"
+        },
+        {
+          "role": "后半主干",
+          "en": "talent hides or flees.",
+          "zh": "人才就会藏匿或逃离。"
+        }
+      ],
+      "vocab": [
+        {
+          "word": "inclusive",
+          "pos": "adj.",
+          "zh": "包容性的（向大众开放机会并保障产权）",
+          "note": "Acemoglu 与 Robinson 标志性核心术语，与 extractive 构成全书最重要的一对概念"
+        },
+        {
+          "word": "extractive",
+          "pos": "adj.",
+          "zh": "榨取性的（少数精英抽取多数人财富的）",
+          "note": "词根 extract（抽取、榨取），专指为少数既得利益者服务、扼杀大众创新的体制"
+        },
+        {
+          "word": "crony",
+          "pos": "n.",
+          "zh": "权贵亲信；裙带关系户",
+          "note": "复数 cronies，政治经济学常见词（crony capitalism 即裙带资本主义）"
+        }
+      ],
+      "phrases": [
+        {
+          "en": "property rights",
+          "zh": "产权（对合法财产与创新收益的归属保障）",
+          "note": "长期投资与研发的基石，没有产权保障就没有人愿意做十年回本的投入"
+        },
+        {
+          "en": "market entry",
+          "zh": "市场准入（新创业者进入行业竞争的门槛）",
+          "note": "open market entry 保证有新想法的新秀能挑战老巨头"
+        },
+        {
+          "en": "dare to invest",
+          "zh": "敢于真金白银地投资",
+          "note": "一个 dare 道破创新天然高风险，只有规则可信，企业才敢押注长期未来"
+        }
+      ],
+      "grammar": [
+        {
+          "label": "分号连接双对称结构（inclusive vs extractive）",
+          "tag": "结构拆解",
+          "focus": "Under inclusive institutions that protect property rights and open market entry, innovators dare to invest; under extractive regimes that seize profits or shield cronies, talent hides or flees",
+          "body": "分号前后严格镜像对仗：Under + 制度类型 + that 定语从句，主语 + 极简动词；注意后半句不可数集合名词 talent（人才整体）作单数主语，因此并列动词 hides 和 flees 均须用第三人称单数，四个短动词把激励反差写得力透纸背。"
+        }
+      ]
+    },
+    "p6s1": {
+      "translation": "持续的生产率增长已经让数十亿人摆脱极端贫困，并使人类预期寿命翻了一番，但严峻的边界依然存在。",
+      "plainExplain": "说白了，我们既要实事求是承认长期经济增长创造了人类历史上最伟大的减贫和长寿奇迹，也不能把增长当成毫无代价的万能童话。这句用极稳健的平衡语气开启收尾段，过渡到现实边界。",
+      "readingSteps": [
+        {
+          "role": "前半主句（历史成就）",
+          "en": "Sustained productivity growth has lifted billions out of extreme poverty and doubled life expectancy,",
+          "zh": "持续的生产率增长已经把数十亿人拉出极端贫困，并让预期寿命翻倍，"
+        },
+        {
+          "role": "yet 转折分句（现实边界）",
+          "en": "yet tough boundaries remain.",
+          "zh": "但严峻的边界依然存在。"
+        }
+      ],
+      "vocab": [
+        {
+          "word": "sustained",
+          "pos": "adj.",
+          "zh": "持续不断的；长期稳健的",
+          "note": "过去分词作定语，强调不是昙花一现的短期刺激，而是跨越世代的持久提升"
+        },
+        {
+          "word": "boundary",
+          "pos": "n.",
+          "zh": "边界；约束极限",
+          "note": "复数 boundaries，对应下文生态能源与收入分配两大硬约束"
+        }
+      ],
+      "phrases": [
+        {
+          "en": "lift ... out of extreme poverty",
+          "zh": "使……摆脱极端贫困",
+          "note": "发展经济学最经典动词短语，把脱贫描绘成把人从泥潭中托举出来"
+        },
+        {
+          "en": "life expectancy",
+          "zh": "预期寿命",
+          "note": "衡量长期增长是否转化为真实人类福祉的核心非货币指标"
+        }
+      ],
+      "grammar": [
+        {
+          "label": "现在完成时双过去分词并列 + yet 短促转折",
+          "tag": "结构拆解",
+          "focus": "Sustained productivity growth has lifted billions out of extreme poverty and doubled life expectancy, yet tough boundaries remain",
+          "body": "主语 Sustained productivity growth 为不可数单数，助动词 has 同时带出 lifted 与 doubled 两个过去分词，总结过去两百年直到今天仍延续的历史成果；随后仅用四个词 yet tough boundaries remain 急转，为下两句的冷静反思腾出空间。"
+        }
+      ]
+    },
+    "p6s2": {
+      "translation": "生产活动依然依托于有限的生态系统和能源供给，这迫使各经济体必须把繁荣与碳排放脱钩，而不能假定物质消耗可以永无止境。",
+      "plainExplain": "说白了，想法确实无限，但地球的淡水、矿产和大气碳容量是有限的！所以未来的真本事不是靠多烧煤多挖矿换增长，而是靠绿色技术实现“生活越来越好、碳排放却往下掉”。这句诚实交代第一条硬边界——资源与气候约束。",
+      "readingSteps": [
+        {
+          "role": "主句主干",
+          "en": "Production still rests on finite ecosystems and energy supplies,",
+          "zh": "生产依然建立在有限的生态系统和能源供应之上，"
+        },
+        {
+          "role": "现在分词结果状语",
+          "en": "forcing economies to decouple prosperity from carbon emissions",
+          "zh": "迫使各经济体把繁荣与碳排放脱钩"
+        },
+        {
+          "role": "instead of 对比短语",
+          "en": "instead of assuming endless material use.",
+          "zh": "而不是假设物质消耗可以无穷无尽。"
+        }
+      ],
+      "vocab": [
+        {
+          "word": "finite",
+          "pos": "adj.",
+          "zh": "有限的；有尽头的",
+          "note": "与 infinite（无限的）相对，和句尾 endless 构成直接反义呼应"
+        },
+        {
+          "word": "decouple",
+          "pos": "v.",
+          "zh": "使脱钩；解绑分离",
+          "note": "de-（解除）+ couple（挂钩耦合），气候经济学高频术语，指经济增长不再同步推高排放"
+        }
+      ],
+      "phrases": [
+        {
+          "en": "rest on",
+          "zh": "建立在……之上；依托于",
+          "note": "动词短语，提醒读者再高科技的经济活动最终也踩在物理地球的基础之上"
+        },
+        {
+          "en": "decouple A from B",
+          "zh": "将 A 与 B 脱钩",
+          "note": "精准表达绿色转型的核心挑战：保住 prosperity，甩掉 carbon emissions"
+        },
+        {
+          "en": "instead of doing sth.",
+          "zh": "而不是做某事",
+          "note": "介词短语后接动名词 assuming，否定过去粗放高耗能的默认假设"
+        }
+      ],
+      "grammar": [
+        {
+          "label": "现在分词 forcing 引出 force sb. to do + instead of 对比",
+          "tag": "结构拆解",
+          "focus": "forcing economies to decouple prosperity from carbon emissions instead of assuming endless material use",
+          "body": "逗号后 forcing... 的逻辑主语是前面整句“生产依托于有限生态与能源”的客观现实，用 force A to do B 表达不得不转型的硬约束，再借 instead of assuming... 否定“资源无限”的旧思路。"
+        }
+      ]
+    },
+    "p6s3": {
+      "translation": "技术跃升也绝不会自动惠及每一位劳动者：自动化与人工智能可以在抬高全国总产出的同时把被替代的工人甩在身后，除非再培训与公平规则能够共享这份红利。",
+      "plainExplain": "说白了，蛋糕做大了不代表每个人都能自动分到更大一块——就像 AI 和机器人让公司总产出猛涨，但如果不管那些被替代的普通打工人，社会反而会更撕裂。这句补上第二条核心边界：增长红利的公平分配。",
+      "readingSteps": [
+        {
+          "role": "Nor 倒装主句",
+          "en": "Nor do technological leaps lift every worker automatically:",
+          "zh": "技术跃升也不会自动抬升每一位劳动者："
+        },
+        {
+          "role": "冒号后核心主干",
+          "en": "automation and AI can boost national output",
+          "zh": "自动化与人工智能可以提振全国总产出"
+        },
+        {
+          "role": "while 伴随代价",
+          "en": "while leaving displaced workers behind",
+          "zh": "却同时把被替代的工人甩在身后，"
+        },
+        {
+          "role": "unless 条件从句",
+          "en": "unless retraining and fair rules share the gains.",
+          "zh": "除非再培训和公平规则来共享这些收益。"
+        }
+      ],
+      "vocab": [
+        {
+          "word": "leap",
+          "pos": "n.",
+          "zh": "飞跃；跨越式进步",
+          "note": "technological leaps 比 small changes 更凸显人工智能、自动化这类剧烈代际跃迁"
+        },
+        {
+          "word": "boost",
+          "pos": "v.",
+          "zh": "强劲提振；推高",
+          "note": "财经高频动词，指显著拉升产出或效率"
+        }
+      ],
+      "phrases": [
+        {
+          "en": "leave ... behind",
+          "zh": "把……甩在身后；让……掉队",
+          "note": "极其形象的社会分配表达，描绘技术列车呼啸而过时部分群体被抛下"
+        },
+        {
+          "en": "share the gains",
+          "zh": "共享增长红利",
+          "note": "gains 复数常指技术进步或贸易开放带来的整体经济好处"
+        }
+      ],
+      "grammar": [
+        {
+          "label": "Nor 句首部分倒装 + while 省主语分词 + unless 边界",
+          "tag": "重点复现",
+          "focus": "Nor do technological leaps lift every worker automatically: automation and AI can boost national output while leaving displaced workers behind unless retraining and fair rules share the gains",
+          "body": "本句一口气练到三个高频语法点：① 句首否定词 Nor 引发倒装（do 提前到主语 technological leaps 前）；② while leaving... 省去主语和 be 动词，凸显“总产出升”与“局部掉队”同时发生；③ 句末 unless 划出扭转分化的政策前提。"
+        }
+      ]
+    },
+    "p6s4": {
+      "translation": "因此，持久的繁荣从来不是钢铁或芯片自动奉上的礼物——它需要更聪明的想法、训练有素的人才以及值得信赖的制度协同运转。",
+      "plainExplain": "说白了，把整篇文章压成一句话带走：不管是当年的钢铁水泥还是今天的芯片算力，光靠堆硬件都堆不出长久富裕，必须让“好想法 + 懂行的人 + 靠谱的制度”三股绳拧在一起才行！这句有力收束整篇与宏观增长单元。",
+      "readingSteps": [
+        {
+          "role": "否定主句主干",
+          "en": "Lasting prosperity is therefore never an automatic gift of steel or silicon",
+          "zh": "因此，持久的繁荣从来不是钢铁或芯片自动奉上的礼物"
+        },
+        {
+          "role": "破折号后肯定主干",
+          "en": "—it demands smarter ideas, skilled people, and trustworthy institutions working together.",
+          "zh": "——它需要更聪明的想法、熟练的人才与值得信赖的制度协同发力。"
+        }
+      ],
+      "vocab": [
+        {
+          "word": "silicon",
+          "pos": "n.",
+          "zh": "硅；代指芯片与数字硬件",
+          "note": "精妙借代！与开篇的 steel（苏联重工业钢铁）形成首尾跨时代呼应：哪怕换到芯片时代，单堆硬件一样不够"
+        },
+        {
+          "word": "lasting",
+          "pos": "adj.",
+          "zh": "持久的；经得起时间检验的",
+          "note": "呼应全文 long-run 主题，区别于靠砸钱烧出来的短暂虚火"
+        }
+      ],
+      "phrases": [
+        {
+          "en": "steel or silicon",
+          "zh": "钢铁或芯片（代指重工业与现代数字硬件）",
+          "note": "头韵修辞（s- / s-）把 1950 年代工业资本与当代算力资本串联成一句金句"
+        },
+        {
+          "en": "work together",
+          "zh": "协同运转；合力共进",
+          "note": "现在分词 working together 作前面三项并列宾语的共同补语"
+        }
+      ],
+      "grammar": [
+        {
+          "label": "破折号正反收束 + 三元并列宾语共带现在分词补语",
+          "tag": "结构拆解",
+          "focus": "it demands smarter ideas, skilled people, and trustworthy institutions working together",
+          "body": "破折号后的代词 it 明确回指句首 Lasting prosperity；demands 后并列三大核心支柱（想法、人才、制度），句末现在分词 working together 共同修饰这三者，点明三驾马车缺一不可、必须协同发力。"
+        }
+      ]
+    }
+  },
+  "visuals": [
+    {
+      "id": "growth-engine-sim",
+      "title": "增长引擎实验室：纯堆机器 vs 想法与制度复利",
+      "kind": "interactive",
+      "badge": "40 年增长模拟",
+      "anchorPara": "P2",
+      "summary": "一键切换“苏联式堆机器 / 索洛启示 / 榨取性制度”，或手动拖动资本投入与 TFP 增速、切换制度土壤，观察 40 年人均产出曲线如何因想法复利与制度而拉开天壤之别。",
+      "height": 445,
+      "css": "\n.grow-sim{display:flex;flex-direction:column;gap:10px;padding:10px;color:var(--foreground);font-family:-apple-system,BlinkMacSystemFont,'PingFang SC',sans-serif;}\n.presets{display:flex;flex-wrap:wrap;gap:6px;}\n.presets button{flex:1;min-width:120px;padding:6px 8px;border-radius:8px;border:1px solid var(--border);background:var(--card);color:var(--muted-foreground);font-size:11.5px;font-weight:650;cursor:pointer;min-height:34px;transition:all .15s;}\n.presets button.on{background:var(--primary);border-color:var(--primary);color:var(--primary-foreground);}\n.ctrls{display:grid;grid-template-columns:1fr 1fr;gap:8px;padding:10px;border-radius:10px;background:var(--card);border:1px solid var(--border);}\n@media (max-width:440px){.ctrls{grid-template-columns:1fr;}}\n.citem{display:flex;flex-direction:column;gap:4px;}\n.chead{display:flex;justify-content:space-between;font-size:11.5px;color:var(--muted-foreground);}\n.chead strong{color:var(--foreground);font-variant-numeric:tabular-nums;}\n.citem input[type=\"range\"]{width:100%;accent-color:var(--primary);cursor:pointer;min-height:26px;}\n.inst-row{grid-column:1 / -1;display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:6px;padding-top:6px;border-top:1px dashed var(--border);}\n.inst-row span{font-size:11.5px;color:var(--muted-foreground);}\n.inst-btns{display:flex;gap:6px;flex-wrap:wrap;}\n.inst-btns button{padding:5px 10px;border-radius:999px;border:1px solid var(--border);background:var(--secondary);color:var(--foreground);font-size:11.5px;font-weight:650;cursor:pointer;min-height:32px;}\n.inst-btns button.on.inc{background:color-mix(in srgb,var(--success) 16%,var(--card));border-color:var(--success);color:var(--success);}\n.inst-btns button.on.ext{background:color-mix(in srgb,var(--error) 16%,var(--card));border-color:var(--error);color:var(--error);}\n.svg-card{padding:10px;border-radius:10px;background:var(--card);border:1px solid var(--border);}\n.svg-card svg{width:100%;height:auto;display:block;}\n.kpis{display:grid;grid-template-columns:repeat(3,1fr);gap:6px;}\n.kpi{padding:8px 6px;border-radius:8px;background:var(--card);border:1px solid var(--border);text-align:center;}\n.kpi small{display:block;font-size:10.5px;color:var(--muted-foreground);margin-bottom:2px;}\n.kpi strong{font-size:14px;color:var(--foreground);font-variant-numeric:tabular-nums;}\n.kpi em{display:block;font-style:normal;font-size:10px;color:var(--muted-foreground);margin-top:1px;}\n.explain{padding:9px 11px;border-radius:9px;border-left:3px solid var(--primary);background:color-mix(in srgb,var(--primary) 9%,transparent);font-size:12px;line-height:1.58;}\n.explain.ok{border-left-color:var(--success);background:color-mix(in srgb,var(--success) 10%,transparent);}\n.explain.warn{border-left-color:var(--warning);background:color-mix(in srgb,var(--warning) 10%,transparent);}\n.explain.err{border-left-color:var(--error);background:color-mix(in srgb,var(--error) 10%,transparent);}\n.foot{margin:0;font-size:10.5px;color:var(--muted-foreground);line-height:1.48;}\n",
+      "html": "\n<div class=\"grow-sim\">\n  <div class=\"presets\" id=\"presetRow\">\n    <button type=\"button\" data-p=\"soviet\">苏联式堆机器（高资本·低想法）</button>\n    <button type=\"button\" data-p=\"solow\" class=\"on\">索洛 1957 启示（想法主导复利）</button>\n    <button type=\"button\" data-p=\"extractive\">榨取性制度（有技术难落地）</button>\n  </div>\n\n  <div class=\"ctrls\">\n    <div class=\"citem\">\n      <div class=\"chead\"><span>物质资本堆砌强度（机器/厂房）</span><strong id=\"capVal\">中等（2.0×）</strong></div>\n      <input id=\"capSlider\" type=\"range\" min=\"1\" max=\"5\" step=\"0.5\" value=\"2\" />\n    </div>\n    <div class=\"citem\">\n      <div class=\"chead\"><span>想法与全要素生产率年增速（TFP）</span><strong id=\"tfpVal\">1.8% / 年</strong></div>\n      <input id=\"tfpSlider\" type=\"range\" min=\"0\" max=\"3\" step=\"0.2\" value=\"1.8\" />\n    </div>\n    <div class=\"inst-row\">\n      <span>制度土壤（Acemoglu et al. 2001）：</span>\n      <div class=\"inst-btns\" id=\"instBtns\">\n        <button type=\"button\" data-inst=\"inclusive\" class=\"on inc\">包容性制度（护产权·开放准入）</button>\n        <button type=\"button\" data-inst=\"extractive\" class=\"ext\">榨取性制度（寻租·保护权贵）</button>\n      </div>\n    </div>\n  </div>\n\n  <div class=\"svg-card\">\n    <svg viewBox=\"0 0 430 178\" xmlns=\"http://www.w3.org/2000/svg\">\n      <line x1=\"42\" y1=\"146\" x2=\"404\" y2=\"146\" stroke=\"var(--border)\" stroke-width=\"1.3\"/>\n      <line x1=\"42\" y1=\"18\" x2=\"42\" y2=\"146\" stroke=\"var(--border)\" stroke-width=\"1.3\"/>\n      <line x1=\"42\" y1=\"106\" x2=\"404\" y2=\"106\" stroke=\"var(--border)\" stroke-dasharray=\"3 3\" stroke-opacity=\"0.5\"/>\n      <line x1=\"42\" y1=\"62\" x2=\"404\" y2=\"62\" stroke=\"var(--border)\" stroke-dasharray=\"3 3\" stroke-opacity=\"0.5\"/>\n      <text x=\"36\" y=\"149\" text-anchor=\"end\" font-size=\"9.5\" fill=\"var(--muted-foreground)\">1×</text>\n      <text x=\"36\" y=\"109\" text-anchor=\"end\" font-size=\"9.5\" fill=\"var(--muted-foreground)\">2×</text>\n      <text x=\"36\" y=\"65\" text-anchor=\"end\" font-size=\"9.5\" fill=\"var(--muted-foreground)\">3×</text>\n      <text x=\"36\" y=\"25\" text-anchor=\"end\" font-size=\"9.5\" fill=\"var(--muted-foreground)\">4×</text>\n      <text x=\"223\" y=\"168\" text-anchor=\"middle\" font-size=\"10.5\" fill=\"var(--muted-foreground)\">40 年人均产出轨迹（初始 = 1.0×，实线 = 当前组合｜虚线 = 纯堆资本对照）</text>\n\n      <!-- Capital-only diminishing returns baseline -->\n      <path id=\"capOnlyPath\" d=\"\" fill=\"none\" stroke=\"var(--warning)\" stroke-width=\"2\" stroke-dasharray=\"5 3\"/>\n      <!-- Combined TFP + Capital + Institutions trajectory -->\n      <path id=\"totalPath\" d=\"\" fill=\"none\" stroke=\"var(--success)\" stroke-width=\"2.8\"/>\n\n      <circle id=\"endCapDot\" cx=\"400\" cy=\"120\" r=\"4.5\" fill=\"var(--warning)\"/>\n      <circle id=\"endTotDot\" cx=\"400\" cy=\"52\" r=\"5.5\" fill=\"var(--success)\"/>\n      <text id=\"endCapLbl\" x=\"392\" y=\"114\" text-anchor=\"end\" font-size=\"10\" font-weight=\"600\" fill=\"var(--warning)\">纯堆机器</text>\n      <text id=\"endTotLbl\" x=\"392\" y=\"42\" text-anchor=\"end\" font-size=\"10.5\" font-weight=\"700\" fill=\"var(--success)\">综合产出</text>\n    </svg>\n  </div>\n\n  <div class=\"kpis\">\n    <div class=\"kpi\"><small>40 年后人均产出</small><strong id=\"kpiOut\">2.60×</strong><em id=\"kpiSub\">初始水平 = 1.00×</em></div>\n    <div class=\"kpi\"><small>纯堆资本贡献份额</small><strong id=\"kpiCapShare\">24%</strong><em>边际收益递减</em></div>\n    <div class=\"kpi\"><small>想法与组织贡献份额</small><strong id=\"kpiTfpShare\">76%</strong><em id=\"kpiInstTag\">包容制度充分转化</em></div>\n  </div>\n\n  <div class=\"explain ok\" id=\"expBox\"></div>\n  <p class=\"foot\">说明：上方 40 年曲线为索洛生产函数 Y/L = A · (K/L)^0.33 教学模拟（资本边际报酬递减）；历史实证参考：Solow (1957) 测算美国 1909–1949 年人均产出增长中约 87.5% 来自技术与组织进步（TFP），仅约 12.5% 来自资本堆砌。</p>\n</div>\n",
+      "js": "\nconst capSlider = document.getElementById('capSlider');\nconst tfpSlider = document.getElementById('tfpSlider');\nconst capVal = document.getElementById('capVal');\nconst tfpVal = document.getElementById('tfpVal');\nconst presetRow = document.querySelectorAll('#presetRow button');\nconst instBtns = document.querySelectorAll('#instBtns button');\nconst capOnlyPath = document.getElementById('capOnlyPath');\nconst totalPath = document.getElementById('totalPath');\nconst endCapDot = document.getElementById('endCapDot');\nconst endTotDot = document.getElementById('endTotDot');\nconst endCapLbl = document.getElementById('endCapLbl');\nconst endTotLbl = document.getElementById('endTotLbl');\nconst kpiOut = document.getElementById('kpiOut');\nconst kpiSub = document.getElementById('kpiSub');\nconst kpiCapShare = document.getElementById('kpiCapShare');\nconst kpiTfpShare = document.getElementById('kpiTfpShare');\nconst kpiInstTag = document.getElementById('kpiInstTag');\nconst expBox = document.getElementById('expBox');\n\nlet inst = 'inclusive';\n\nfunction mapY(mult) {\n  // mult from 1.0 -> y=146, up to 4.2 -> y=20\n  const clamped = Math.max(0.8, Math.min(4.2, mult));\n  return 146 - ((clamped - 1.0) / 3.2) * 124;\n}\n\nfunction update() {\n  const capTarget = parseFloat(capSlider.value); // final K/L multiplier over 40y\n  const rawTfp = parseFloat(tfpSlider.value) / 100;\n  const effTfp = inst === 'inclusive' ? rawTfp : rawTfp * 0.22;\n\n  capVal.textContent = (capTarget >= 4 ? '狂堆资本' : capTarget >= 2.5 ? '高投入' : '稳健') + '（' + capTarget.toFixed(1) + '×）';\n  tfpVal.textContent = (rawTfp * 100).toFixed(1) + '% / 年';\n\n  const ptsCap = [];\n  const ptsTot = [];\n  let finalCap = 1;\n  let finalTot = 1;\n\n  for (let yr = 0; yr <= 40; yr += 2) {\n    const frac = yr / 40;\n    // Rapid early capital accumulation flattening out\n    const k = 1 + (capTarget - 1) * (1 - Math.pow(1 - frac, 1.7));\n    const capOut = Math.pow(k, 0.33);\n    const tfpFactor = Math.pow(1 + effTfp, yr);\n    const totOut = capOut * tfpFactor;\n\n    const x = 42 + frac * 358;\n    ptsCap.push((yr === 0 ? 'M ' : 'L ') + x.toFixed(1) + ' ' + mapY(capOut).toFixed(1));\n    ptsTot.push((yr === 0 ? 'M ' : 'L ') + x.toFixed(1) + ' ' + mapY(totOut).toFixed(1));\n    if (yr === 40) {\n      finalCap = capOut;\n      finalTot = totOut;\n    }\n  }\n\n  capOnlyPath.setAttribute('d', ptsCap.join(' '));\n  totalPath.setAttribute('d', ptsTot.join(' '));\n\n  const totColor = inst === 'extractive' ? 'var(--error)' : (rawTfp < 0.005 ? 'var(--warning)' : 'var(--success)');\n  totalPath.setAttribute('stroke', totColor);\n  endTotDot.setAttribute('fill', totColor);\n  endTotLbl.setAttribute('fill', totColor);\n\n  const yCap = mapY(finalCap);\n  const yTot = mapY(finalTot);\n  endCapDot.setAttribute('cy', yCap.toFixed(1));\n  endTotDot.setAttribute('cy', yTot.toFixed(1));\n  endCapLbl.setAttribute('y', Math.min(142, yCap + 14).toFixed(1));\n  endCapLbl.textContent = '仅堆资本 ' + finalCap.toFixed(2) + '×';\n  endTotLbl.setAttribute('y', Math.max(24, yTot - 9).toFixed(1));\n  endTotLbl.textContent = '总产出 ' + finalTot.toFixed(2) + '×';\n\n  const logTot = Math.log(Math.max(1.0001, finalTot));\n  const logCap = Math.log(Math.max(1.0001, finalCap));\n  const capShare = logTot > 0.001 ? Math.round((logCap / logTot) * 100) : 100;\n  const tfpShare = Math.max(0, 100 - capShare);\n\n  kpiOut.textContent = finalTot.toFixed(2) + '×';\n  kpiOut.style.color = totColor;\n  kpiSub.textContent = '年均复合增长 ' + ((Math.pow(finalTot, 1/40) - 1) * 100).toFixed(2) + '%';\n  kpiCapShare.textContent = capShare + '%';\n  kpiTfpShare.textContent = tfpShare + '%';\n  kpiInstTag.textContent = inst === 'inclusive' ? '包容制度放大复利' : '榨取制度压制转化';\n\n  if (inst === 'extractive') {\n    expBox.className = 'explain err';\n    expBox.innerHTML = '<strong>制度瓶颈（Acemoglu, Johnson &amp; Robinson 2001）：</strong>即使实验室里有好想法，榨取性制度缺乏产权保护、纵容权贵寻租，导致创新者不敢投入、人才外流——实际有效 TFP 增速被大幅打折，40 年后人均产出停滞在 <strong>' + finalTot.toFixed(2) + '×</strong>。';\n  } else if (rawTfp < 0.006) {\n    expBox.className = 'explain warn';\n    expBox.innerHTML = '<strong>资本边际递减天花板（苏联重工业教训）：</strong>把人均机器堆到 <strong>' + capTarget.toFixed(1) + '×</strong>，头十年见效很快，但很快撞上边际递减墙——40 年后两条线几乎重合，仅增长到 <strong>' + finalTot.toFixed(2) + '×</strong>，后劲彻底熄火！';\n  } else {\n    expBox.className = 'explain ok';\n    expBox.innerHTML = '<strong>非竞争性想法的指数复利（Solow 1957 + Romer 1990）：</strong>机器有上限，但“更聪明的配方”可供数百万企业同时复用且不会磨损。搭配包容性制度与人力资本，想法贡献了本轮增长的 <strong>' + tfpShare + '%</strong>，把 40 年人均产出推升到 <strong>' + finalTot.toFixed(2) + '×</strong>！';\n  }\n}\n\npresetRow.forEach(btn => {\n  btn.addEventListener('click', () => {\n    presetRow.forEach(b => b.classList.toggle('on', b === btn));\n    const p = btn.dataset.p;\n    if (p === 'soviet') {\n      capSlider.value = '4.5';\n      tfpSlider.value = '0.2';\n      inst = 'inclusive';\n    } else if (p === 'solow') {\n      capSlider.value = '1.5';\n      tfpSlider.value = '2.0';\n      inst = 'inclusive';\n    } else {\n      capSlider.value = '2.5';\n      tfpSlider.value = '2.0';\n      inst = 'extractive';\n    }\n    instBtns.forEach(b => b.classList.toggle('on', b.dataset.inst === inst));\n    update();\n  });\n});\n\ninstBtns.forEach(btn => {\n  btn.addEventListener('click', () => {\n    inst = btn.dataset.inst;\n    instBtns.forEach(b => b.classList.toggle('on', b === btn));\n    presetRow.forEach(b => b.classList.remove('on'));\n    update();\n  });\n});\n\ncapSlider.addEventListener('input', () => { presetRow.forEach(b => b.classList.remove('on')); update(); });\ntfpSlider.addEventListener('input', () => { presetRow.forEach(b => b.classList.remove('on')); update(); });\n\nupdate();\n"
+    },
+    {
+      "id": "growth-three-layers-svg",
+      "title": "长期经济增长的三层引擎与现实边界",
+      "kind": "svg",
+      "badge": "三层架构图谱",
+      "anchorPara": "P5",
+      "summary": "从顶层“物质资本堆砌”向下深挖至中层“非竞争性想法 × 人力资本（Solow 1957 & Romer 1990）”与底层“包容性制度土壤（Acemoglu et al. 2001）”，并在底部标出生态与分配边界。",
+      "svg": "<svg viewBox=\"0 0 560 355\" xmlns=\"http://www.w3.org/2000/svg\" font-family=\"-apple-system,BlinkMacSystemFont,'PingFang SC',sans-serif\">\n  <defs>\n    <marker id=\"arr-up\" viewBox=\"0 0 10 10\" refX=\"8\" refY=\"5\" markerWidth=\"6\" markerHeight=\"6\" orient=\"auto-start-reverse\">\n      <path d=\"M 0 1 L 10 5 L 0 9 z\" fill=\"var(--success)\"/>\n    </marker>\n  </defs>\n\n  <text x=\"280\" y=\"22\" text-anchor=\"middle\" font-size=\"14\" font-weight=\"700\" fill=\"var(--foreground)\">长期经济增长的三层引擎：为什么单靠堆机器走不远？</text>\n\n  <!-- Layer 1 (Top): Physical Capital -->\n  <rect x=\"64\" y=\"38\" width=\"432\" height=\"62\" rx=\"10\" fill=\"var(--warning)\" fill-opacity=\"0.11\" stroke=\"var(--warning)\" stroke-opacity=\"0.52\"/>\n  <text x=\"80\" y=\"57\" font-size=\"12\" font-weight=\"700\" fill=\"var(--warning)\">表层投入：物质资本堆砌（钢铁、厂房、推土机）</text>\n  <text x=\"480\" y=\"57\" text-anchor=\"end\" font-size=\"10.2\" font-weight=\"600\" fill=\"var(--muted-foreground)\">Solow 1957：仅解释 ~12.5%</text>\n  <text x=\"80\" y=\"75\" font-size=\"10.5\" fill=\"var(--foreground)\">特点：具有“竞争性”（一厂用了别厂不能用），且必遇“资本边际收益递减”</text>\n  <text x=\"80\" y=\"91\" font-size=\"10\" fill=\"var(--muted-foreground)\">反例：1950–70 年代苏联猛砸重工业资本，前期提速极快，最终难逃熄火停滞</text>\n\n  <!-- Upward arrow 2 -> 1 -->\n  <line x1=\"280\" y1=\"116\" x2=\"280\" y2=\"103\" stroke=\"var(--success)\" stroke-width=\"1.8\" marker-end=\"url(#arr-up)\"/>\n\n  <!-- Layer 2 (Middle): Ideas + Human Capital -->\n  <rect x=\"34\" y=\"118\" width=\"492\" height=\"78\" rx=\"10\" fill=\"var(--primary)\" fill-opacity=\"0.09\" stroke=\"var(--primary)\" stroke-opacity=\"0.55\" stroke-width=\"1.5\"/>\n  <text x=\"50\" y=\"138\" font-size=\"12.2\" font-weight=\"700\" fill=\"var(--primary)\">核心引擎：全要素生产率（TFP）= 非竞争性想法 × 人力资本</text>\n  <text x=\"510\" y=\"138\" text-anchor=\"end\" font-size=\"10.2\" font-weight=\"700\" fill=\"var(--primary)\">Solow 1957：约占 87.5%</text>\n  <text x=\"50\" y=\"157\" font-size=\"10.5\" fill=\"var(--foreground)\">• Romer (1990)：想法/算法/疫苗配方具“非竞争性”，数百万企业可同时复用且不磨损</text>\n  <text x=\"50\" y=\"173\" font-size=\"10.5\" fill=\"var(--foreground)\">• 互补放大：需搭配教育与技能（人力资本），并在“专利激励 vs 开放扩散”之间走钢丝</text>\n  <text x=\"50\" y=\"188\" font-size=\"10\" fill=\"var(--muted-foreground)\">→ 突破资本边际递减墙，让每次技术突破成为下一波创新的跳板（递增收益）</text>\n\n  <!-- Upward arrow 3 -> 2 -->\n  <line x1=\"280\" y1=\"212\" x2=\"280\" y2=\"199\" stroke=\"var(--success)\" stroke-width=\"1.8\" marker-end=\"url(#arr-up)\"/>\n\n  <!-- Layer 3 (Base): Institutions -->\n  <rect x=\"14\" y=\"214\" width=\"532\" height=\"78\" rx=\"10\" fill=\"var(--card)\" stroke=\"var(--success)\" stroke-opacity=\"0.6\" stroke-width=\"1.5\"/>\n  <text x=\"30\" y=\"234\" font-size=\"12.2\" font-weight=\"700\" fill=\"var(--success)\">底层土壤：制度环境（Acemoglu, Johnson &amp; Robinson 2001 / 2024 诺奖）</text>\n\n  <rect x=\"28\" y=\"244\" width=\"246\" height=\"39\" rx=\"7\" fill=\"var(--success)\" fill-opacity=\"0.12\" stroke=\"var(--success)\" stroke-opacity=\"0.4\"/>\n  <text x=\"40\" y=\"260\" font-size=\"10.8\" font-weight=\"700\" fill=\"var(--success)\">包容性制度 Inclusive（如韩国）</text>\n  <text x=\"40\" y=\"275\" font-size=\"9.8\" fill=\"var(--muted-foreground)\">保护产权、契约可执行、开放准入→敢创新投资</text>\n\n  <rect x=\"286\" y=\"244\" width=\"246\" height=\"39\" rx=\"7\" fill=\"var(--error)\" fill-opacity=\"0.11\" stroke=\"var(--error)\" stroke-opacity=\"0.4\"/>\n  <text x=\"298\" y=\"260\" font-size=\"10.8\" font-weight=\"700\" fill=\"var(--error)\">榨取性制度 Extractive（如朝鲜）</text>\n  <text x=\"298\" y=\"275\" font-size=\"9.8\" fill=\"var(--muted-foreground)\">掠夺利润、庇护权贵→同地同文却悬殊分化</text>\n\n  <!-- Bottom boundary strip -->\n  <rect x=\"14\" y=\"302\" width=\"532\" height=\"42\" rx=\"9\" fill=\"var(--secondary)\" stroke=\"var(--border)\"/>\n  <text x=\"280\" y=\"319\" text-anchor=\"middle\" font-size=\"11.2\" font-weight=\"700\" fill=\"var(--foreground)\">诚实的现实边界：生态与能源约束 + 技术红利分配不均</text>\n  <text x=\"280\" y=\"335\" text-anchor=\"middle\" font-size=\"10\" fill=\"var(--muted-foreground)\">繁荣需与碳排放脱钩；AI 与自动化抬升总生产率时，若缺乏再培训与公平规则，被替代工人仍会掉队</text>\n</svg>"
+    }
+  ],
+  "queued": true,
+  "answers": {},
+  "notes": [],
+  "addedAt": "2026-12-21T00:33:36.104488+08:00"
+}

@@ -1,0 +1,1292 @@
+{
+  "id": "knowledge-game-psychology-012",
+  "title": "Overconfidence and the Empathy Gap: Why Calm Plans Collapse in the Heat of the Moment",
+  "level": "知识课程 · 博弈心理学",
+  "subtitle": "第 12 课｜过度自信与冷热共情落差：为什么平静时立下的决定，临场会崩？",
+  "knowledgeCourse": "game-psychology",
+  "exam": {
+    "type": "other"
+  },
+  "authorship": {
+    "assistant": "Antigravity"
+  },
+  "source": {
+    "kind": "original",
+    "materialLabel": "博弈心理学 · 过度自信与冷热共情落差",
+    "passageLabel": "第 12 课 · 行为博弈论与自我预测偏差",
+    "publisher": "参考 Svenson (1981)、Moore & Healy (2008)、Loewenstein (1996, 2005) 及 Read & van Leeuwen (1998)",
+    "library": [
+      {
+        "url": "https://doi.org/10.1016/0001-6918(81)90005-6",
+        "label": "Svenson (1981) · Acta Psychologica (Are we all less risky and more skillful than our fellow drivers?)"
+      },
+      {
+        "url": "https://doi.org/10.1037/0033-295X.115.2.502",
+        "label": "Moore & Healy (2008) · Psychological Review (The Trouble with Overconfidence)"
+      },
+      {
+        "url": "https://doi.org/10.1037/0278-6133.24.4.S49",
+        "label": "Loewenstein (2005) · Health Psychology (Hot-Cold Empathy Gaps and Medical Decision Making)"
+      },
+      {
+        "url": "https://doi.org/10.1006/obhd.1998.2803",
+        "label": "Read & van Leeuwen (1998) · Organizational Behavior and Human Decision Processes (Predicting Hunger)"
+      }
+    ],
+    "setNumberNote": "本课为第二阶段收官篇，整合 Svenson (1981) 驾驶能力自评、Moore & Healy (2008) 三类过度自信框架、Loewenstein (1996/2005) 冷热共情落差及 Read & van Leeuwen (1998) 办公室零食实验，说明为何冷静计划在情绪临场时频频失效及应对规则。"
+  },
+  "paragraphs": [
+    {
+      "label": "P1",
+      "sentences": [
+        {
+          "sid": "p1s1",
+          "html": "On a calm Sunday night, almost everyone sounds like a master strategist."
+        },
+        {
+          "sid": "p1s2",
+          "html": "We promise to stay polite during tomorrow’s negotiation, walk away if the price gets too high, and never let anger drive our choices."
+        },
+        {
+          "sid": "p1s3",
+          "html": "Yet by Tuesday afternoon, once voices rise and pride gets bruised, those cool promises often vanish in seconds."
+        },
+        {
+          "sid": "p1s4",
+          "html": "Two stubborn mental blind spots explain why: overconfidence and the hot-cold empathy gap."
+        }
+      ]
+    },
+    {
+      "label": "P2",
+      "sentences": [
+        {
+          "sid": "p2s1",
+          "html": "Start with overconfidence, famously captured in a 1981 survey of drivers by psychologist Ola Svenson."
+        },
+        {
+          "sid": "p2s2",
+          "html": "Ninety-three percent of American drivers rated themselves more skillful than the median driver, and 88 percent rated themselves safer."
+        },
+        {
+          "sid": "p2s3",
+          "html": "Among Swedish drivers, the figures were smaller yet still impossible mathematically: 69 percent for skill and 77 percent for safety."
+        },
+        {
+          "sid": "p2s4",
+          "html": "By definition, only half of any group can sit above the median, yet human intuition routinely pushes most of us into the top half."
+        }
+      ]
+    },
+    {
+      "label": "P3",
+      "sentences": [
+        {
+          "sid": "p3s1",
+          "html": "In a sharp 2008 review, Don Moore and Paul Healy warned that “overconfidence” actually lumps together three distinct errors."
+        },
+        {
+          "sid": "p3s2",
+          "html": "Overestimation means believing your absolute score or ability is higher than it truly is."
+        },
+        {
+          "sid": "p3s3",
+          "html": "Overplacement means ranking yourself above peers—though interestingly, this effect often flips to underplacement on very hard tasks."
+        },
+        {
+          "sid": "p3s4",
+          "html": "Overprecision, perhaps the most stubborn of the three, means feeling far too certain that your guess is right, leaving almost no margin for surprise."
+        }
+      ]
+    },
+    {
+      "label": "P4",
+      "sentences": [
+        {
+          "sid": "p4s1",
+          "html": "The second blind spot hits even harder when emotions heat up."
+        },
+        {
+          "sid": "p4s2",
+          "html": "Psychologist George Loewenstein coined the term hot-cold empathy gap to describe how poorly we predict our own desires across different bodily and emotional states."
+        },
+        {
+          "sid": "p4s3",
+          "html": "In a calm, “cold” state, we underestimate how powerfully anger, hunger, fear, or excitement will hijack our judgment in a “hot” state."
+        },
+        {
+          "sid": "p4s4",
+          "html": "The gap runs backward too: when you are furious or starving, it feels almost impossible to imagine calming down later."
+        }
+      ]
+    },
+    {
+      "label": "P5",
+      "sentences": [
+        {
+          "sid": "p5s1",
+          "html": "A clever 1998 workplace study by Daniel Read and Barbara van Leeuwen caught this gap on the record."
+        },
+        {
+          "sid": "p5s2",
+          "html": "Office workers picked a free snack—either healthy fruit or an unhealthy treat—to be delivered one full week later."
+        },
+        {
+          "sid": "p5s3",
+          "html": "When choosing for a future hungry afternoon, 78 percent of currently hungry workers picked the unhealthy snack, compared with only 42 percent of workers who had just eaten lunch."
+        },
+        {
+          "sid": "p5s4",
+          "html": "Even for a future time when they expected to be full, hungry choosers still picked unhealthy snacks 56 percent of the time, versus 26 percent for satiated peers."
+        }
+      ]
+    },
+    {
+      "label": "P6",
+      "sentences": [
+        {
+          "sid": "p6s1",
+          "html": "Put these two biases together and the behavioral games from Stage Two snap into focus."
+        },
+        {
+          "sid": "p6s2",
+          "html": "Overprecision tricks bidders into thinking they can outlast rivals in a dollar auction, while the empathy gap hides how fiercely an unfair ultimatum offer will sting in the room."
+        },
+        {
+          "sid": "p6s3",
+          "html": "Remember that neither bias is cured by willpower alone—knowing the theory on Sunday does not automatically cool your temper on Tuesday."
+        },
+        {
+          "sid": "p6s4",
+          "html": "What actually works is designing friction before the heat arrives: mandatory cooling-off pauses, written walk-away rules, and asking an outsider to reality-check your odds."
+        }
+      ]
+    }
+  ],
+  "questions": [],
+  "sentenceAnalysis": {
+    "p1s1": {
+      "translation": "在一个平静的周日晚上，几乎每个人听起来都像是一位顶级策略大师。",
+      "plainExplain": "开头画面太戳中生活了！夜深人静复盘时谁都是清醒军师，把明天的谈判、沟通、自律安排得明明白白。",
+      "readingSteps": [
+        {
+          "role": "时间状语",
+          "en": "On a calm Sunday night,",
+          "zh": "在一个平静的周日晚上，"
+        },
+        {
+          "role": "主句主干",
+          "en": "almost everyone sounds like a master strategist.",
+          "zh": "几乎每个人听起来都像策略大师。"
+        }
+      ],
+      "vocab": [
+        {
+          "word": "strategist",
+          "pos": "n.",
+          "zh": "策略大师；战略家",
+          "note": "此处带有轻微调侃感，反衬周二临场翻车"
+        }
+      ],
+      "phrases": [
+        {
+          "en": "sound like",
+          "zh": "听起来像是",
+          "note": "暗示只是“嘴上和冷静脑袋里”听起来特别厉害"
+        }
+      ],
+      "grammar": [
+        {
+          "label": "almost everyone 单数一致与介词 On",
+          "tag": "基础稳固",
+          "focus": "On a calm Sunday night, almost everyone sounds like",
+          "body": "具体某一天晚上用介词 On（而非 In）；不定代词 everyone 作主语配第三人称单数动词 sounds，与后文现实转折构成反差。"
+        }
+      ]
+    },
+    "p1s2": {
+      "translation": "我们发誓在明天的谈判中保持礼貌，一旦价格太高就果断走开，而且绝不让愤怒主导自己的选择。",
+      "plainExplain": "列举三个最常见的“周日誓言”——是不是觉得像极了自己在重要会议、吵架或砍价前给自己的打气？",
+      "readingSteps": [
+        {
+          "role": "主干与不定式一",
+          "en": "We promise to stay polite during tomorrow’s negotiation,",
+          "zh": "我们承诺在明天的谈判中保持礼貌，"
+        },
+        {
+          "role": "并列不定式二（含条件从句）",
+          "en": "walk away if the price gets too high,",
+          "zh": "如果价格太高就走开，"
+        },
+        {
+          "role": "并列不定式三",
+          "en": "and never let anger drive our choices.",
+          "zh": "并且绝不让愤怒驱动我们的选择。"
+        }
+      ],
+      "vocab": [
+        {
+          "word": "polite",
+          "pos": "adj.",
+          "zh": "礼貌的；克制的",
+          "note": "代表冷静状态下的理想社交姿态"
+        }
+      ],
+      "phrases": [
+        {
+          "en": "walk away",
+          "zh": "果断离场；止损",
+          "note": "复用第 10 课核心短语"
+        },
+        {
+          "en": "let anger drive our choices",
+          "zh": "让愤怒左右我们的选择",
+          "note": "生动的驾驶隐喻，呼应后面情绪劫持判断"
+        }
+      ],
+      "grammar": [
+        {
+          "label": "三组并列不定式共享 promise to",
+          "tag": "省略陷阱",
+          "focus": "walk away if the price gets too high, and never let anger drive",
+          "body": "walk 和 never let 都省略了前面的 to，与 stay 并列充当 promise 的宾语；注意 let 后接省 to 不定式 drive，不要加 to drive。"
+        }
+      ]
+    },
+    "p1s3": {
+      "translation": "然而到了周二下午，一旦说话声调提高、自尊心受了伤，那些冷静的承诺往往在几秒钟内就烟消云散。",
+      "plainExplain": "时间快进两天，瞬间破功！从周日晚上到周二下午，变化的不一定是你的智商，而是你的情绪温度。",
+      "readingSteps": [
+        {
+          "role": "转折与时间状语",
+          "en": "Yet by Tuesday afternoon,",
+          "zh": "然而到了周二下午，"
+        },
+        {
+          "role": "once 时间条件从句",
+          "en": "once voices rise and pride gets bruised,",
+          "zh": "一旦声音提高且自尊受挫，"
+        },
+        {
+          "role": "主句",
+          "en": "those cool promises often vanish in seconds.",
+          "zh": "那些冷静的承诺往往在几秒内消失。"
+        }
+      ],
+      "vocab": [
+        {
+          "word": "bruised",
+          "pos": "adj.",
+          "zh": "挫伤的；淤青的",
+          "note": "比喻义：pride gets bruised 就是“面子挂不住、自尊被刺痛”"
+        },
+        {
+          "word": "vanish",
+          "pos": "v.",
+          "zh": "瞬间消失",
+          "note": "比 disappear 更有“一眨眼没影了”的速度感"
+        }
+      ],
+      "phrases": [
+        {
+          "en": "in seconds",
+          "zh": "在几秒钟内",
+          "note": "凸显理智坍塌的速度惊人"
+        }
+      ],
+      "grammar": [
+        {
+          "label": "get + 过去分词被动表状态变化",
+          "tag": "高频结构",
+          "focus": "pride gets bruised",
+          "body": "get bruised 比 is bruised 更强调“突然受到撞击而变受伤”的动态变化过程；cool 在此为双关“冷静的”。"
+        }
+      ]
+    },
+    "p1s4": {
+      "translation": "两个顽固的心理盲点解释了原因：过度自信，以及冷热共情落差。",
+      "plainExplain": "干脆利落地亮出本课双主角！就像给读者一张导航图，后面先讲第一个（P2–P3），再讲第二个（P4–P5），最后合体回扣全阶段（P6）。",
+      "readingSteps": [
+        {
+          "role": "主句主干",
+          "en": "Two stubborn mental blind spots explain why:",
+          "zh": "两个顽固的心理盲点解释了原因："
+        },
+        {
+          "role": "冒号后并列名词",
+          "en": "overconfidence and the hot-cold empathy gap.",
+          "zh": "过度自信与冷热共情落差。"
+        }
+      ],
+      "vocab": [
+        {
+          "word": "stubborn",
+          "pos": "adj.",
+          "zh": "顽固的；难改的",
+          "note": "提前预告这两个偏差光靠提醒很难消失"
+        }
+      ],
+      "phrases": [
+        {
+          "en": "blind spot",
+          "zh": "盲点",
+          "note": "原指开车后视镜看不到的死角，喻指自己察觉不到的认知漏洞"
+        },
+        {
+          "en": "hot-cold empathy gap",
+          "zh": "冷热共情落差",
+          "note": "本课核心术语，hot 指情绪/欲望上头，cold 指冷静理智"
+        }
+      ],
+      "grammar": [
+        {
+          "label": "explain why 省略从句与冒号列举",
+          "tag": "结构切分",
+          "focus": "Two stubborn mental blind spots explain why",
+          "body": "explain why 省略了上文已讲过的重复内容（why calm promises vanish）；复数主语 blind spots 配动词原形 explain。"
+        }
+      ]
+    },
+    "p2s1": {
+      "translation": "先看过度自信：心理学家奥拉·斯文森在 1981 年对司机做的一项调查将它刻画得入木三分。",
+      "plainExplain": "用一个最经典也最好笑的例子切入：问问马路上的司机“你开车技术比平均水平高吗？”结果你猜怎么着？",
+      "readingSteps": [
+        {
+          "role": "祈使句引导话题",
+          "en": "Start with overconfidence,",
+          "zh": "先从过度自信说起，"
+        },
+        {
+          "role": "过去分词补充定语",
+          "en": "famously captured in a 1981 survey of drivers by psychologist Ola Svenson.",
+          "zh": "它被心理学家奥拉·斯文森 1981 年的司机调查著名地捕捉下来。"
+        }
+      ],
+      "vocab": [
+        {
+          "word": "capture",
+          "pos": "v.",
+          "zh": "精准捕捉；呈现",
+          "note": "熟词僻义：科研写作中常指某项研究生动地拍出了某种规律"
+        }
+      ],
+      "phrases": [
+        {
+          "en": "start with",
+          "zh": "从……开始",
+          "note": "清晰的段落路标词，对应第 4 段的 The second blind spot"
+        }
+      ],
+      "grammar": [
+        {
+          "label": "祈使开场与被动分词定语",
+          "tag": "结构切分",
+          "focus": "famously captured in a 1981 survey of drivers",
+          "body": "captured 是省略了 which was 的过去分词短语，补充说明 overconfidence；by 引出调查实施者。"
+        }
+      ]
+    },
+    "p2s2": {
+      "translation": "93% 的美国司机认为自己的驾驶技术高于中位数司机，还有 88% 认为自己比中位数司机更安全。",
+      "plainExplain": "笑喷了！如果 93% 的人都觉得自己在前 50%，那到底是谁在后面拖后腿？数学上这根本不可能，说明大批人把自己高估了一截。",
+      "readingSteps": [
+        {
+          "role": "分句一（技术自评）",
+          "en": "Ninety-three percent of American drivers rated themselves more skillful than the median driver,",
+          "zh": "93% 的美国司机把自己评得比中位数司机更熟练，"
+        },
+        {
+          "role": "分句二（安全自评）",
+          "en": "and 88 percent rated themselves safer.",
+          "zh": "88% 把自己评得更安全。"
+        }
+      ],
+      "vocab": [
+        {
+          "word": "skillful",
+          "pos": "adj.",
+          "zh": "技术娴熟的",
+          "note": "与后面的 safer 形成“车技”和“安全”两个评价维度"
+        },
+        {
+          "word": "median",
+          "pos": "adj.",
+          "zh": "中位数的",
+          "note": "复用第 11 课概念：把群体对半分的那个中间点"
+        }
+      ],
+      "phrases": [
+        {
+          "en": "rate oneself",
+          "zh": "自我评价为……",
+          "note": "rate + 反身代词 + 形容词比较级，地道实验汇报句式"
+        }
+      ],
+      "grammar": [
+        {
+          "label": "百分比作主语的数一致与末尾省略",
+          "tag": "省略陷阱",
+          "focus": "and 88 percent rated themselves safer",
+          "body": "百分比短语后的名词是复数 drivers，故为复数概念；后半句 safer 后省略了前句重复的 than the median driver。"
+        }
+      ]
+    },
+    "p2s3": {
+      "translation": "在瑞典司机中，这两个数字低一些，但在数学上依然不可能成立：技术是 69%，安全是 77%。",
+      "plainExplain": "跨文化对比一下子让证据更硬了！不只是美国人爱吹，连以低调著称的瑞典人也有 69% 和 77% 觉得自己高于中位数——说明这是人类共性。",
+      "readingSteps": [
+        {
+          "role": "范围状语",
+          "en": "Among Swedish drivers,",
+          "zh": "在瑞典司机中，"
+        },
+        {
+          "role": "主句主干",
+          "en": "the figures were smaller yet still impossible mathematically:",
+          "zh": "数字小一些，但在数学上仍不可能："
+        },
+        {
+          "role": "冒号后数据补充",
+          "en": "69 percent for skill and 77 percent for safety.",
+          "zh": "技术 69%，安全 77%。"
+        }
+      ],
+      "vocab": [
+        {
+          "word": "figure",
+          "pos": "n.",
+          "zh": "统计数字",
+          "note": "熟词僻义：复数 figures 在新闻和数据报告里常指统计数值"
+        }
+      ],
+      "phrases": [
+        {
+          "en": "impossible mathematically",
+          "zh": "在数学上不可能",
+          "note": "强调超过 50% 就违反了中位数的定义"
+        }
+      ],
+      "grammar": [
+        {
+          "label": "yet still 加强转折与冒号平行短语",
+          "tag": "数据解读",
+          "focus": "smaller yet still impossible mathematically",
+          "body": "yet still 联合强调“虽然幅度缩小了，但逻辑矛盾一点没消失”；冒号后的两组 percentage for ... 省略了重复的谓语。"
+        }
+      ]
+    },
+    "p2s4": {
+      "translation": "按定义，任何群体里只有一半人能排在中位数之上，但人类的直觉却惯常性地把我们绝大多数人推向了上半区。",
+      "plainExplain": "用一句最清爽的大白话把数学定义和心理错觉摆一块：中位数只能切一半，可人的直觉老喜欢自动把“我”划到尖子生那一边。",
+      "readingSteps": [
+        {
+          "role": "定义状语与分句一",
+          "en": "By definition, only half of any group can sit above the median,",
+          "zh": "按定义，任何群体只有一半能位于中位数之上，"
+        },
+        {
+          "role": "yet 转折分句二",
+          "en": "yet human intuition routinely pushes most of us into the top half.",
+          "zh": "但人类直觉常把我们大多数人推入上半区。"
+        }
+      ],
+      "vocab": [
+        {
+          "word": "routinely",
+          "pos": "adv.",
+          "zh": "惯常地；习以为常地",
+          "note": "强调这不是偶然错觉，而是反复出现的系统偏差"
+        }
+      ],
+      "phrases": [
+        {
+          "en": "by definition",
+          "zh": "根据定义",
+          "note": "逻辑论证常用短语，点明 50% 是无需实验的数学铁律"
+        },
+        {
+          "en": "the top half",
+          "zh": "上半区；前 50%",
+          "note": "呼应前文的 above the median"
+        }
+      ],
+      "grammar": [
+        {
+          "label": "only half + 抽象单数主语 intuition",
+          "tag": "结构切分",
+          "focus": "yet human intuition routinely pushes most of us into the top half",
+          "body": "push A into B 是形象的空间隐喻，把主观自评说成直觉“把你推进了前一半”；single subject intuition 配第三人称单数 pushes。"
+        }
+      ]
+    },
+    "p3s1": {
+      "translation": "在 2008 年一篇犀利的综述中，唐·摩尔和保罗·希利提醒道，“过度自信”实际上把三种截然不同的错误打包在了一起。",
+      "plainExplain": "做学问最怕概念一锅炖！这句带出 2008 年极其经典的拆解：平时嘴里说的“过度自信”，其实分成三个完全不同的毛病，别混着治。",
+      "readingSteps": [
+        {
+          "role": "文献状语",
+          "en": "In a sharp 2008 review,",
+          "zh": "在 2008 年一篇犀利的综述中，"
+        },
+        {
+          "role": "主句主谓",
+          "en": "Don Moore and Paul Healy warned",
+          "zh": "摩尔和希利提醒道"
+        },
+        {
+          "role": "that 宾语从句",
+          "en": "that “overconfidence” actually lumps together three distinct errors.",
+          "zh": "“过度自信”实际上混装了三种不同的错误。"
+        }
+      ],
+      "vocab": [
+        {
+          "word": "distinct",
+          "pos": "adj.",
+          "zh": "截然不同的；各具特征的",
+          "note": "提示下面三句要分别介绍三个独立子概念"
+        }
+      ],
+      "phrases": [
+        {
+          "en": "lump together",
+          "zh": "把……混为一谈；打包塞一起",
+          "note": "形象批评过去研究把三类现象当成同一个词"
+        }
+      ],
+      "grammar": [
+        {
+          "label": "lump together 宾语后置",
+          "tag": "动词短语边界",
+          "focus": "lumps together three distinct errors",
+          "body": "lump together 是固定动词短语，这里因为宾语较长（three distinct errors），把副词 together 紧跟在动词 lumps 后面，阅读更顺畅。"
+        }
+      ]
+    },
+    "p3s2": {
+      "translation": "“过高估计”是指相信自己的绝对分数或能力高于真实水平。",
+      "plainExplain": "第一种很好记：跟“真实的自己”比，以为自己能考 90 分，结果只考了 70 分。",
+      "readingSteps": [
+        {
+          "role": "主语与谓语",
+          "en": "Overestimation means",
+          "zh": "过高估计意思是"
+        },
+        {
+          "role": "动名词作宾语（含省略 that 从句）",
+          "en": "believing your absolute score or ability is higher than it truly is.",
+          "zh": "相信你的绝对分数或能力高于其真实值。"
+        }
+      ],
+      "vocab": [
+        {
+          "word": "overestimation",
+          "pos": "n.",
+          "zh": "过高估计",
+          "note": "对应“高估自己的绝对表现”"
+        },
+        {
+          "word": "absolute",
+          "pos": "adj.",
+          "zh": "绝对的",
+          "note": "与下句相对他人的排名（relative ranking）形成精确区分"
+        }
+      ],
+      "phrases": [
+        {
+          "en": "mean doing",
+          "zh": "意味着……",
+          "note": "mean 后接动名词表示定义解释，不表示“打算做某事”"
+        }
+      ],
+      "grammar": [
+        {
+          "label": "省略 that 的宾语从句与比较回指",
+          "tag": "指代",
+          "focus": "higher than it truly is",
+          "body": "代词 it 回指 your absolute score or ability；than it truly is 完整含义为“比它真实所在的水平高”。"
+        }
+      ]
+    },
+    "p3s3": {
+      "translation": "“过高定位”是指把自己排在同伴之上——不过有趣的是，在非常困难的任务上，这种效应常常反转为“过低定位”。",
+      "plainExplain": "第二种是跟“别人”比排名！司机开车觉得简单，人人觉得自己比别人强；可要是换道超难高数题，大家又会觉得“我肯定比不过别人”——很有趣的反差！",
+      "readingSteps": [
+        {
+          "role": "主句定义",
+          "en": "Overplacement means ranking yourself above peers—",
+          "zh": "过高定位是指把自己排在同伴之上——"
+        },
+        {
+          "role": "破折号后转折边界",
+          "en": "though interestingly, this effect often flips to underplacement on very hard tasks.",
+          "zh": "不过有趣的是，在极难的任务上这效应常反转为过低定位。"
+        }
+      ],
+      "vocab": [
+        {
+          "word": "overplacement",
+          "pos": "n.",
+          "zh": "过高定位（优于平均效应）",
+          "note": "place（排名定位）加 over-，对应刚才的司机实验"
+        },
+        {
+          "word": "peer",
+          "pos": "n.",
+          "zh": "同龄人；同行；同伴",
+          "note": "指用来做横向对比的同组人"
+        }
+      ],
+      "phrases": [
+        {
+          "en": "flip to",
+          "zh": "反转为……",
+          "note": "呼应第 11 课的翻面动作"
+        }
+      ],
+      "grammar": [
+        {
+          "label": "破折号 + though 补充限制条件",
+          "tag": "限定词避坑",
+          "focus": "this effect often flips to underplacement on very hard tasks",
+          "body": "this effect 回指 overplacement；often 和 on very hard tasks 精准限定反转的发生条件，防止把过度自信误解为“任何情况下都觉得比别人强”。"
+        }
+      ]
+    },
+    "p3s4": {
+      "translation": "“过度精确”或许是这三者中最顽固的一个：它指你过于确信自己的猜测是对的，几乎没给意外留任何余地。",
+      "plainExplain": "第三种在博弈里最致命！你不一定觉得自己万能，但就是坚信“对方绝对会先退缩”或“价格肯定会涨”——一旦出现意外，整个人直接懵掉。",
+      "readingSteps": [
+        {
+          "role": "主语与插入语",
+          "en": "Overprecision, perhaps the most stubborn of the three,",
+          "zh": "过度精确（或许是三者中最顽固的）"
+        },
+        {
+          "role": "谓语与动名词宾语",
+          "en": "means feeling far too certain that your guess is right,",
+          "zh": "指过于确信你的猜测是正确的，"
+        },
+        {
+          "role": "现在分词结果状语",
+          "en": "leaving almost no margin for surprise.",
+          "zh": "几乎不给意外留下任何缓冲余地。"
+        }
+      ],
+      "vocab": [
+        {
+          "word": "overprecision",
+          "pos": "n.",
+          "zh": "过度精确（过度确信）",
+          "note": "指信心区间缩得太窄、低估了世界的不确定性"
+        },
+        {
+          "word": "margin",
+          "pos": "n.",
+          "zh": "余地；容错空间",
+          "note": "no margin for surprise = 没留一点兜底缓冲"
+        }
+      ],
+      "phrases": [
+        {
+          "en": "far too certain",
+          "zh": "过分笃定",
+          "note": "far 加强 too 的程度"
+        }
+      ],
+      "grammar": [
+        {
+          "label": "插入同位语与现在分词结果状语",
+          "tag": "结构切分",
+          "focus": "leaving almost no margin for surprise",
+          "body": "两个逗号之间是修饰 Overprecision 的同位语；句尾 leaving ... 说明“过分笃定”直接导致缺乏容错缓冲，为第 6 段美元拍卖的翻车埋下伏笔。"
+        }
+      ]
+    },
+    "p4s1": {
+      "translation": "而当情绪升温时，第二个盲点打得还要更狠。",
+      "plainExplain": "超利落的过渡句！前面讲的是静态的“算错自己”，接下来切进动态的“情绪上头后判若两人”。",
+      "readingSteps": [
+        {
+          "role": "主句主干",
+          "en": "The second blind spot hits even harder",
+          "zh": "第二个盲点打击得还要更重"
+        },
+        {
+          "role": "when 时间条件从句",
+          "en": "when emotions heat up.",
+          "zh": "当情绪升温时。"
+        }
+      ],
+      "vocab": [
+        {
+          "word": "emotion",
+          "pos": "n.",
+          "zh": "情绪",
+          "note": "引出下文乔治·勒文斯坦研究的各种生理与情绪驱动"
+        }
+      ],
+      "phrases": [
+        {
+          "en": "hit even harder",
+          "zh": "打击更狠；影响更猛烈",
+          "note": "even 修饰比较级 harder，突出杀伤力"
+        },
+        {
+          "en": "heat up",
+          "zh": "升温；激动起来",
+          "note": "双关呼应 hot-cold empathy gap 里的 hot（热状态）"
+        }
+      ],
+      "grammar": [
+        {
+          "label": "比较级强化与动感隐喻",
+          "tag": "篇章衔接",
+          "focus": "hits even harder when emotions heat up",
+          "body": "hits harder 用拳击/撞击感形容心理盲点的破坏力，heat up 与紧接着引出的 cold/hot 状态直接扣合。"
+        }
+      ]
+    },
+    "p4s2": {
+      "translation": "心理学家乔治·勒文斯坦创造了“冷热共情落差”这个术语，用来形容我们在不同身体与情绪状态下，对自己未来欲望的预测有多差劲。",
+      "plainExplain": "给第二个核心概念上户口！所谓“冷热共情落差”，说白了就是“吃饱的你根本懂不了饿肚子的你，平静的你根本懂不了发飙的你”。",
+      "readingSteps": [
+        {
+          "role": "主句主干",
+          "en": "Psychologist George Loewenstein coined the term hot-cold empathy gap",
+          "zh": "勒文斯坦创造了“冷热共情落差”这一术语"
+        },
+        {
+          "role": "不定式目的（含 how 宾语从句）",
+          "en": "to describe how poorly we predict our own desires across different bodily and emotional states.",
+          "zh": "用来描述我们在不同生理和情绪状态下预测自身欲望有多糟糕。"
+        }
+      ],
+      "vocab": [
+        {
+          "word": "coin",
+          "pos": "v.",
+          "zh": "创造（新词／术语）",
+          "note": "熟词僻义：动词指发明一个新词组，不是“硬币”"
+        },
+        {
+          "word": "empathy",
+          "pos": "n.",
+          "zh": "共情；换位理解",
+          "note": "这里甚至指“和不同状态下的自己换位理解”"
+        }
+      ],
+      "phrases": [
+        {
+          "en": "coin a term",
+          "zh": "创造一个术语",
+          "note": "学术介绍高频固定搭配"
+        }
+      ],
+      "grammar": [
+        {
+          "label": "how + 副词引导感叹式宾语从句",
+          "tag": "结构切分",
+          "focus": "how poorly we predict our own desires",
+          "body": "how poorly 修饰动词 predict，充当 describe 的宾语，意思是“预测得有多么不准”；注意 bodily 是形容词“身体／生理上的”。"
+        }
+      ]
+    },
+    "p4s3": {
+      "translation": "在平静、“冷静”的状态下，我们总会低估愤怒、饥饿、恐惧或兴奋在“发热”状态时会如何强力劫持我们的判断力。",
+      "plainExplain": "这就是“冷→热”落差！周日平静坐在沙发上，你以为周二吵架时自己还能保持微笑讲道理——你根本想象不到肾上腺素一冲上来脑子有多烫。",
+      "readingSteps": [
+        {
+          "role": "状态状语",
+          "en": "In a calm, “cold” state,",
+          "zh": "在平静的“冷”状态下，"
+        },
+        {
+          "role": "主句主谓",
+          "en": "we underestimate",
+          "zh": "我们低估了"
+        },
+        {
+          "role": "how 宾语从句",
+          "en": "how powerfully anger, hunger, fear, or excitement will hijack our judgment in a “hot” state.",
+          "zh": "愤怒、饥饿、恐惧或兴奋在“热”状态下会如何强力劫持我们的判断。"
+        }
+      ],
+      "vocab": [
+        {
+          "word": "underestimate",
+          "pos": "v.",
+          "zh": "低估",
+          "note": "与前面 overestimation 正好形成“高估自己理性、低估情绪威力”的对仗"
+        },
+        {
+          "word": "hijack",
+          "pos": "v.",
+          "zh": "劫持；夺走控制权",
+          "note": "原指劫机，形象写情绪像劫匪一样把理性赶下驾驶座"
+        }
+      ],
+      "phrases": [
+        {
+          "en": "in a “hot” state",
+          "zh": "处于情绪或生理“热”状态",
+          "note": "与前面的 cold state 对称"
+        }
+      ],
+      "grammar": [
+        {
+          "label": "how 宾语从句内的未来预测时态",
+          "tag": "时态与搭配",
+          "focus": "will hijack our judgment in a “hot” state",
+          "body": "主句用一般现在时 underestimate 阐述普遍规律，宾语从句用 will hijack 表示处于冷状态时对未来热状态的预判。"
+        }
+      ]
+    },
+    "p4s4": {
+      "translation": "这道鸿沟反过来也同样成立：当你气炸了或者饿扁了的时候，你几乎无法想象自己待会儿还能冷静下来。",
+      "plainExplain": "别忘了双向车道！不仅冷静时看不懂上头的自己，上头时也看不懂冷静的自己——这就是为什么人在吵架当下总觉得“这辈子没法过了”，睡一觉却觉得挺可笑。",
+      "readingSteps": [
+        {
+          "role": "总括分句",
+          "en": "The gap runs backward too:",
+          "zh": "这道落差反向也成立："
+        },
+        {
+          "role": "when 时间从句",
+          "en": "when you are furious or starving,",
+          "zh": "当你暴怒或饿极时，"
+        },
+        {
+          "role": "形式主语主句",
+          "en": "it feels almost impossible to imagine calming down later.",
+          "zh": "几乎不可能想象待会儿会冷静下来。"
+        }
+      ],
+      "vocab": [
+        {
+          "word": "furious",
+          "pos": "adj.",
+          "zh": "暴怒的",
+          "note": "比 angry 程度强得多，典型“热状态”"
+        },
+        {
+          "word": "starving",
+          "pos": "adj.",
+          "zh": "饿坏了的",
+          "note": "直接引出下一段关于“饿肚子选零食”的真实实验"
+        }
+      ],
+      "phrases": [
+        {
+          "en": "run backward",
+          "zh": "反向起作用",
+          "note": "简洁说明共情落差是双向对称的"
+        },
+        {
+          "en": "calm down",
+          "zh": "冷静下来",
+          "note": "imagine 后接动名词 calming down"
+        }
+      ],
+      "grammar": [
+        {
+          "label": "形式主语 it 与 imagine doing 嵌套",
+          "tag": "高频句型",
+          "focus": "it feels almost impossible to imagine calming down later",
+          "body": "it 是形式主语，真正主语是 to imagine calming down later；imagine 后再次遵循必接动名词规则（calming 而非 to calm）。"
+        }
+      ]
+    },
+    "p5s1": {
+      "translation": "丹尼尔·里德和芭芭拉·范·勒文在 1998 年做的一项巧妙职场研究，把这道落差抓了个现行。",
+      "plainExplain": "理论讲透，立刻甩出最接地气的真实实验！而且用了一个超级好玩的短语 caught this gap on the record（抓了现行记录在案）。",
+      "readingSteps": [
+        {
+          "role": "主语",
+          "en": "A clever 1998 workplace study by Daniel Read and Barbara van Leeuwen",
+          "zh": "1998 年一项巧妙的职场研究"
+        },
+        {
+          "role": "谓语与宾语",
+          "en": "caught this gap on the record.",
+          "zh": "将这道落差记录在案。"
+        }
+      ],
+      "vocab": [
+        {
+          "word": "workplace",
+          "pos": "n./adj.",
+          "zh": "职场（的）；办公室（的）",
+          "note": "这是在真实上班族里做的实验，而非只测大学生"
+        }
+      ],
+      "phrases": [
+        {
+          "en": "on the record",
+          "zh": "有正式记录地；抓现行",
+          "note": "与 catch 搭配，形容用真实数据把人类盲点拍了个正着"
+        }
+      ],
+      "grammar": [
+        {
+          "label": "隐喻动词短语与长主语识别",
+          "tag": "结构切分",
+          "focus": "caught this gap on the record",
+          "body": "主语较长（含年份、属性和作者），读时直接跨到动词 caught，即可抓准主干“某研究抓住了这个落差”。"
+        }
+      ]
+    },
+    "p5s2": {
+      "translation": "办公室员工要挑选一份免费零食——要么是健康水果，要么是不健康的甜食/垃圾零食——在一整周之后才送达。",
+      "plainExplain": "妙就妙在“一周后才送达”！按理性来说，我现在饿不饿，跟我下周三想吃苹果还是巧克力有什么关系？完全没关系！",
+      "readingSteps": [
+        {
+          "role": "主句主干",
+          "en": "Office workers picked a free snack—",
+          "zh": "办公室员工挑选了一份免费零食——"
+        },
+        {
+          "role": "破折号插入选项",
+          "en": "either healthy fruit or an unhealthy treat—",
+          "zh": "健康水果或不健康的零食——"
+        },
+        {
+          "role": "被动不定式定语",
+          "en": "to be delivered one full week later.",
+          "zh": "于整整一周后送达。"
+        }
+      ],
+      "vocab": [
+        {
+          "word": "treat",
+          "pos": "n.",
+          "zh": "美味小食；解馋零食",
+          "note": "熟词僻义：名词指甜点、巧克力等让人开心的小零食"
+        }
+      ],
+      "phrases": [
+        {
+          "en": "either ... or ...",
+          "zh": "要么……要么……",
+          "note": "清晰给出实验里的二选一零食"
+        }
+      ],
+      "grammar": [
+        {
+          "label": "被动不定式 to be delivered 表未来安排",
+          "tag": "时态与语态",
+          "focus": "to be delivered one full week later",
+          "body": "零食是被送达的，且动作发生在“挑选”的一周以后，因此精准使用被动不定式 to be delivered。"
+        }
+      ]
+    },
+    "p5s3": {
+      "translation": "当为未来某天同样会饿的下午做决定时，当下正饿着的员工有 78% 选了不健康零食，而刚吃过午饭的员工里只有 42% 这么选。",
+      "plainExplain": "数据太炸裂了！都是给下周同一个“下午会饿”的时刻挑零食，仅仅因为“此时此刻肚子叫没叫”，选高热量零食的比例就从 42% 飙到了 78%！",
+      "readingSteps": [
+        {
+          "role": "when 省略主语时间状语",
+          "en": "When choosing for a future hungry afternoon,",
+          "zh": "当为一个未来会饿的下午挑选时，"
+        },
+        {
+          "role": "主句统计",
+          "en": "78 percent of currently hungry workers picked the unhealthy snack,",
+          "zh": "当下正饿的员工有 78% 选了不健康零食，"
+        },
+        {
+          "role": "compared with 对照短语（含定语从句）",
+          "en": "compared with only 42 percent of workers who had just eaten lunch.",
+          "zh": "相比之下，刚吃过午饭的员工中只有 42%。"
+        }
+      ],
+      "vocab": [
+        {
+          "word": "currently",
+          "pos": "adv.",
+          "zh": "当下；此时此刻",
+          "note": "与后面的 future 形成鲜明时间对照"
+        }
+      ],
+      "phrases": [
+        {
+          "en": "compared with",
+          "zh": "与……相比",
+          "note": "引出刚吃饱饭的对照组比例"
+        }
+      ],
+      "grammar": [
+        {
+          "label": "状语从句省略与过去完成时",
+          "tag": "时态",
+          "focus": "who had just eaten lunch",
+          "body": "When choosing 省略了 workers were；定语从句里的 had just eaten 用过去完成时，标明“吃午饭”发生在“挑选零食”之前。"
+        }
+      ]
+    },
+    "p5s4": {
+      "translation": "哪怕是为未来一个他们预计自己会吃饱的时刻做选择，当下饿着的人仍有 56% 的时间选了不健康零食，而吃饱的同伴只有 26%。",
+      "plainExplain": "更绝的是这个双保险证据！哪怕明知道下周那会儿自己刚吃完饭不会饿，只要当下肚子空着，还是超过一半人（56%）忍不住替未来的自己点了垃圾食品。",
+      "readingSteps": [
+        {
+          "role": "让步范围状语（含 when 定语从句）",
+          "en": "Even for a future time when they expected to be full,",
+          "zh": "甚至对于一个他们预期会吃饱的未来时刻，"
+        },
+        {
+          "role": "主句统计",
+          "en": "hungry choosers still picked unhealthy snacks 56 percent of the time,",
+          "zh": "饿着的选择者仍有 56% 的概率选了不健康零食，"
+        },
+        {
+          "role": "versus 对照",
+          "en": "versus 26 percent for satiated peers.",
+          "zh": "而吃饱的同伴仅为 26%。"
+        }
+      ],
+      "vocab": [
+        {
+          "word": "satiated",
+          "pos": "adj.",
+          "zh": "吃饱满足的",
+          "note": "学术里专门表示“处于饱腹状态”，与 hungry 对偶"
+        }
+      ],
+      "phrases": [
+        {
+          "en": "56 percent of the time",
+          "zh": "56% 的情况下／比例",
+          "note": "美式英语里极常用的实验比例表达"
+        },
+        {
+          "en": "versus",
+          "zh": "对比；相对",
+          "note": "简明对比两组数据（56% vs. 26%）"
+        }
+      ],
+      "grammar": [
+        {
+          "label": "when 关系副词修饰时间名词与 versus 对照",
+          "tag": "数据解读",
+          "focus": "for a future time when they expected to be full",
+          "body": "when 引导定语从句修饰 a future time；versus 是介词“与……相比”，紧接精简的名词短语 26 percent for satiated peers。"
+        }
+      ]
+    },
+    "p6s1": {
+      "translation": "把这两个偏差拼在一起，第二阶段读过的所有行为博弈瞬间就清晰对焦了。",
+      "plainExplain": "第二阶段收官总回扣！第 7–12 课一路读下来，原来背后有一根红线把所有心理实验串成了一串珍珠。",
+      "readingSteps": [
+        {
+          "role": "祈使句（条件功能）",
+          "en": "Put these two biases together",
+          "zh": "把这两个偏差放在一起"
+        },
+        {
+          "role": "and 结果分句",
+          "en": "and the behavioral games from Stage Two snap into focus.",
+          "zh": "第二阶段的行为博弈就瞬间清晰对焦了。"
+        }
+      ],
+      "vocab": [
+        {
+          "word": "bias",
+          "pos": "n.",
+          "zh": "认知偏差",
+          "note": "概括过度自信与冷热共情落差两类系统性误判"
+        }
+      ],
+      "phrases": [
+        {
+          "en": "put ... together",
+          "zh": "把……结合起来",
+          "note": "祈使句 + and + 陈述句，相当于“只要你把……拼起来，就会……”"
+        },
+        {
+          "en": "snap into focus",
+          "zh": "瞬间清晰对焦；豁然开朗",
+          "note": "比喻相机镜头咔哒对上焦，画面一下子清楚了"
+        }
+      ],
+      "grammar": [
+        {
+          "label": "祈使句 + and 表条件与结果",
+          "tag": "高频句型",
+          "focus": "Put these two biases together",
+          "body": "句首的 Put ... together 等价于 If you put ... together；and 引出必然出现的清晰领悟结果。"
+        }
+      ]
+    },
+    "p6s2": {
+      "translation": "过度精确哄骗着竞拍者以为自己能在美元拍卖里熬过对手，而共情落差则掩盖了一场不公平的最后通牒在现场会带来多么火辣的刺痛。",
+      "plainExplain": "直接用今天学的两把钥匙开第 8 课和第 10 课的锁！以前看“凭啥拒绝白给的钱”和“凭啥死磕美元拍卖”觉得不可思议，现在一看全明白了。",
+      "readingSteps": [
+        {
+          "role": "分句一（回扣美元拍卖）",
+          "en": "Overprecision tricks bidders into thinking they can outlast rivals in a dollar auction,",
+          "zh": "过度精确哄骗竞拍者以为能在美元拍卖中熬过对手，"
+        },
+        {
+          "role": "while 对比分句二（回扣最后通牒）",
+          "en": "while the empathy gap hides how fiercely an unfair ultimatum offer will sting in the room.",
+          "zh": "而共情落差掩盖了不公平的最后通牒在现场有多刺痛。"
+        }
+      ],
+      "vocab": [
+        {
+          "word": "outlast",
+          "pos": "v.",
+          "zh": "比……撑得更久；熬过",
+          "note": "out-（超过）+ last（持续），极其传神地刻画死磕博弈"
+        },
+        {
+          "word": "fiercely",
+          "pos": "adv.",
+          "zh": "猛烈地；强烈地",
+          "note": "修饰 sting，形容不公被当面抛出来时的情绪冲击"
+        }
+      ],
+      "phrases": [
+        {
+          "en": "trick sb. into doing",
+          "zh": "诱骗某人去相信／做某事",
+          "note": "固定动词短语，这里指认知偏差悄悄骗过了自己"
+        }
+      ],
+      "grammar": [
+        {
+          "label": "trick sb. into doing 与 how 宾语从句",
+          "tag": "跨课回扣",
+          "focus": "hides how fiercely an unfair ultimatum offer will sting in the room",
+          "body": "thinking 后省去了 that；后半句 hides 的宾语是 how fiercely 引导的宾语从句，精确指出“冷状态下很难预测现场愤怒的强度”。"
+        }
+      ]
+    },
+    "p6s3": {
+      "translation": "请记住，这两个偏差都不是单靠意志力就能治好的——周日懂再多道理，也不会自动给你周二的脾气降温。",
+      "plainExplain": "最诚实、最不灌鸡汤的一句大实话：别以为读完书就能靠“咬牙硬忍”变圣人。知道原理只是第一步，真正管用得靠下一句的“规则设计”。",
+      "readingSteps": [
+        {
+          "role": "祈使提示（含宾语从句）",
+          "en": "Remember that neither bias is cured by willpower alone—",
+          "zh": "记住，两个偏差都无法仅靠意志力治愈——"
+        },
+        {
+          "role": "破折号后解释（动名词主语）",
+          "en": "knowing the theory on Sunday does not automatically cool your temper on Tuesday.",
+          "zh": "周日懂理论不会自动让周二的脾气降温。"
+        }
+      ],
+      "vocab": [
+        {
+          "word": "willpower",
+          "pos": "n.",
+          "zh": "意志力",
+          "note": "反衬单靠脑子硬撑很难抵抗热状态劫持"
+        }
+      ],
+      "phrases": [
+        {
+          "en": "by ... alone",
+          "zh": "单靠……",
+          "note": "复用第 9 课结尾 on goodwill alone 的严谨表达"
+        },
+        {
+          "en": "cool one's temper",
+          "zh": "给脾气降温；平息怒火",
+          "note": "cool 与前文的 heat / cold 一脉相承"
+        }
+      ],
+      "grammar": [
+        {
+          "label": "neither 单数否定主语与动名词对称呼应",
+          "tag": "易错点",
+          "focus": "neither bias is cured by willpower alone",
+          "body": "neither 修饰单数名词 bias，故谓语用单数被动 is cured；破折号后用 on Sunday 与 on Tuesday 呼应开头 p1s1–p1s3，形成首尾闭环。"
+        }
+      ]
+    },
+    "p6s4": {
+      "translation": "真正管用的是在热火朝天之前先设计好“摩擦力”：强制冷静暂停、白纸黑字的离场规则，以及请局外人来给你的胜算做一次现实核查。",
+      "plainExplain": "全文收官行动清单！既然临场管不住自己，那就提前给自己装上“减速带”：① 强行停一停；② 提前写死规则；③ 找清醒的局外人泼盆冷水。",
+      "readingSteps": [
+        {
+          "role": "What 主语从句",
+          "en": "What actually works",
+          "zh": "真正起作用的"
+        },
+        {
+          "role": "系表结构",
+          "en": "is designing friction before the heat arrives:",
+          "zh": "是在热潮到来前设计好摩擦力："
+        },
+        {
+          "role": "冒号后三项并列措施",
+          "en": "mandatory cooling-off pauses, written walk-away rules, and asking an outsider to reality-check your odds.",
+          "zh": "强制冷静期、书面离场规则，以及请局外人对胜算做现实核查。"
+        }
+      ],
+      "vocab": [
+        {
+          "word": "friction",
+          "pos": "n.",
+          "zh": "摩擦力；刻意设置的缓冲门槛",
+          "note": "产品与行为设计高频词，指故意放慢冲动决策的小障碍"
+        },
+        {
+          "word": "mandatory",
+          "pos": "adj.",
+          "zh": "强制性的；必须执行的",
+          "note": "强调不能由情绪上头的当下自由决定要不要暂停"
+        }
+      ],
+      "phrases": [
+        {
+          "en": "cooling-off pause",
+          "zh": "冷静期暂停",
+          "note": "复合修饰语，如重大合同或冲突前的 24 小时冷静期"
+        },
+        {
+          "en": "reality-check",
+          "zh": "现实核查；泼冷水校准",
+          "note": "此处巧妙用作动词，专门对抗过度精确与盲目自信"
+        }
+      ],
+      "grammar": [
+        {
+          "label": "What 主语从句与冒号列举结构",
+          "tag": "篇章收束",
+          "focus": "What actually works is designing friction before the heat arrives",
+          "body": "What actually works 整体作单数主语配系动词 is；冒号后前两项是名词短语，第三项是动名词短语 asking an outsider to ...，语义上完全平行地给出三件防失控工具。"
+        }
+      ]
+    }
+  },
+  "visuals": [
+    {
+      "id": "v1",
+      "title": "Read & van Leeuwen (1998)：饥饿状态如何扭曲“下周”的零食选择",
+      "kind": "interactive",
+      "badge": "交互实验",
+      "anchorPara": "P5",
+      "summary": "切换“下周拿零食时你预计饿不饿”，直观对比当下吃饱 vs 当下正饿的人选不健康零食的真实百分比。",
+      "height": 300,
+      "html": "<div class=\"eg-wrap\"><div class=\"eg-tabs\"><button type=\"button\" class=\"active\" id=\"eg-fut-h\">预测下周那时：会饿</button><button type=\"button\" id=\"eg-fut-s\">预测下周那时：吃饱了</button></div><div class=\"eg-bars\"><div class=\"eg-item\"><div class=\"eg-lbl\">当下刚吃饱饭（冷状态）</div><div class=\"eg-track\"><div class=\"eg-fill eg-cold\" id=\"eg-b-cold\"></div></div><div class=\"eg-val\" id=\"eg-v-cold\"></div></div><div class=\"eg-item\"><div class=\"eg-lbl\">当下正饿着（热状态）</div><div class=\"eg-track\"><div class=\"eg-fill eg-hot\" id=\"eg-b-hot\"></div></div><div class=\"eg-val\" id=\"eg-v-hot\"></div></div></div><div class=\"eg-msg\" id=\"eg-msg\"></div><div class=\"eg-note\">数据来源：Read &amp; van Leeuwen (1998), Organizational Behavior and Human Decision Processes。比例为选择不健康零食（而非水果）的参与者占比。</div></div>",
+      "css": ".eg-wrap{font-family:inherit;color:var(--foreground);background:var(--card);border:1px solid var(--border);border-radius:12px;padding:14px;display:flex;flex-direction:column;gap:12px}.eg-tabs{display:grid;grid-template-columns:1fr 1fr;gap:8px}.eg-tabs button{min-height:36px;border-radius:8px;border:1px solid var(--border);background:var(--secondary);color:var(--foreground);font-size:12.5px;font-weight:600;cursor:pointer}.eg-tabs button.active{background:var(--primary);color:var(--primary-foreground);border-color:var(--primary)}.eg-bars{display:flex;flex-direction:column;gap:10px}.eg-item{background:var(--secondary);border-radius:10px;padding:10px 12px}.eg-lbl{font-size:12.5px;color:var(--muted-foreground);margin-bottom:6px}.eg-track{height:16px;background:color-mix(in srgb,var(--border) 65%,transparent);border-radius:999px;overflow:hidden}.eg-fill{height:100%;border-radius:999px;transition:width .25s ease}.eg-cold{background:var(--primary)}.eg-hot{background:var(--warning)}.eg-val{margin-top:6px;font-size:15px;font-weight:700}.eg-msg{font-size:12.5px;padding:8px 10px;border-radius:8px;background:color-mix(in srgb,var(--primary) 10%,transparent);line-height:1.5}.eg-note{font-size:11px;color:var(--muted-foreground)}@media(max-width:460px){.eg-tabs{grid-template-columns:1fr}}",
+      "js": "const fh=document.getElementById('eg-fut-h'),fs=document.getElementById('eg-fut-s');function setMode(m){const h=m==='h';fh.classList.toggle('active',h);fs.classList.toggle('active',!h);if(h){document.getElementById('eg-b-cold').style.width='42%';document.getElementById('eg-v-cold').textContent='42% 选不健康零食';document.getElementById('eg-b-hot').style.width='78%';document.getElementById('eg-v-hot').textContent='78% 选不健康零食（高出 36 个百分点）';document.getElementById('eg-msg').textContent='即使未来情境完全一样（下周下午也会饿），当下的饥饿感仍把不健康选择从 42% 推高到 78%。';}else{document.getElementById('eg-b-cold').style.width='26%';document.getElementById('eg-v-cold').textContent='26% 选不健康零食';document.getElementById('eg-b-hot').style.width='56%';document.getElementById('eg-v-hot').textContent='56% 选不健康零食（高出 30 个百分点）';document.getElementById('eg-msg').textContent='哪怕明知下周那会儿自己已经吃饱，当下饿着肚子仍让超过一半的人替未来的自己点了高热量零食。';}}fh.addEventListener('click',()=>setMode('h'));fs.addEventListener('click',()=>setMode('s'));setMode('h');"
+    },
+    {
+      "id": "v2",
+      "title": "Svenson (1981) 司机自评：多少人自认高于“中位数”（理论上限仅 50%）",
+      "kind": "svg",
+      "badge": "数据对比",
+      "anchorPara": "P2",
+      "summary": "对比美国与瑞典司机在驾驶技术与安全感上的自评比例，虚线为数学上绝对不可能突破的 50% 中位数红线。",
+      "svg": "<svg viewBox=\"0 0 560 285\" xmlns=\"http://www.w3.org/2000/svg\" style=\"width:100%;height:auto;font-family:system-ui,-apple-system,sans-serif\"><rect x=\"8\" y=\"8\" width=\"544\" height=\"269\" rx=\"14\" fill=\"var(--card)\" stroke=\"var(--border)\" stroke-width=\"1.2\"/><text x=\"280\" y=\"34\" text-anchor=\"middle\" font-size=\"14.5\" font-weight=\"700\" fill=\"var(--foreground)\">Svenson (1981)：自认“高于中位数”的司机比例</text><line x1=\"68\" y1=\"216\" x2=\"505\" y2=\"216\" stroke=\"var(--border)\" stroke-width=\"1.4\"/><line x1=\"68\" y1=\"64\" x2=\"68\" y2=\"216\" stroke=\"var(--border)\" stroke-width=\"1.4\"/><text x=\"58\" y=\"220\" text-anchor=\"end\" font-size=\"11\" fill=\"var(--muted-foreground)\">0%</text><text x=\"58\" y=\"144\" text-anchor=\"end\" font-size=\"11\" fill=\"var(--muted-foreground)\">50%</text><text x=\"58\" y=\"68\" text-anchor=\"end\" font-size=\"11\" fill=\"var(--muted-foreground)\">100%</text><line x1=\"68\" y1=\"140\" x2=\"505\" y2=\"140\" stroke=\"var(--error)\" stroke-width=\"1.6\" stroke-dasharray=\"6 4\"/><text x=\"502\" y=\"133\" text-anchor=\"end\" font-size=\"10.5\" font-weight=\"600\" fill=\"var(--error)\">数学上限：50%</text><rect x=\"105\" y=\"75\" width=\"58\" height=\"141\" rx=\"5\" fill=\"var(--primary)\"/><text x=\"134\" y=\"68\" text-anchor=\"middle\" font-size=\"12\" font-weight=\"700\" fill=\"var(--primary)\">93%</text><text x=\"134\" y=\"236\" text-anchor=\"middle\" font-size=\"11.5\" fill=\"var(--foreground)\">美国·技术</text><rect x=\"195\" y=\"82\" width=\"58\" height=\"134\" rx=\"5\" fill=\"var(--primary)\" fill-opacity=\"0.68\"/><text x=\"224\" y=\"75\" text-anchor=\"middle\" font-size=\"12\" font-weight=\"700\" fill=\"var(--primary)\">88%</text><text x=\"224\" y=\"236\" text-anchor=\"middle\" font-size=\"11.5\" fill=\"var(--foreground)\">美国·安全</text><rect x=\"305\" y=\"111\" width=\"58\" height=\"105\" rx=\"5\" fill=\"var(--warning)\"/><text x=\"334\" y=\"104\" text-anchor=\"middle\" font-size=\"12\" font-weight=\"700\" fill=\"var(--warning)\">69%</text><text x=\"334\" y=\"236\" text-anchor=\"middle\" font-size=\"11.5\" fill=\"var(--foreground)\">瑞典·技术</text><rect x=\"395\" y=\"99\" width=\"58\" height=\"117\" rx=\"5\" fill=\"var(--warning)\" fill-opacity=\"0.7\"/><text x=\"424\" y=\"92\" text-anchor=\"middle\" font-size=\"12\" font-weight=\"700\" fill=\"var(--warning)\">77%</text><text x=\"424\" y=\"236\" text-anchor=\"middle\" font-size=\"11.5\" fill=\"var(--foreground)\">瑞典·安全</text><text x=\"280\" y=\"261\" text-anchor=\"middle\" font-size=\"11\" fill=\"var(--muted-foreground)\">跨越两国，绝大多数人都把自我排名放进了不可能容下所有人的“前一半”。</text></svg>"
+    }
+  ],
+  "queued": true,
+  "answers": {},
+  "notes": [],
+  "addedAt": "2026-12-19T13:15:24.079342+08:00"
+}

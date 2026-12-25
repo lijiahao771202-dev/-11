@@ -1,0 +1,1541 @@
+{
+  "id": "knowledge-economics-023",
+  "title": "Personal Finance as Life Economics: Human Capital, Inflation, and the Hidden Price of Time",
+  "level": "经济学 · 第 23 课",
+  "subtitle": "人生经济学 · 人力资本投资、通胀对冲与隐性成本",
+  "knowledgeCourse": "economics",
+  "exam": {
+    "type": "other"
+  },
+  "authorship": {
+    "assistant": "Antigravity"
+  },
+  "source": {
+    "kind": "original",
+    "materialLabel": "人生经济学 · 人力资本、跨期储蓄、通胀对冲与时间价值",
+    "passageLabel": "第 23 课 · 个人财务与人生经济学：人力资本投资、通胀对冲与隐性成本",
+    "publisher": "参考 Gary Becker (1964, 1992 Nobel Prize)、Franco Modigliani & Richard Brumberg (1954)、Richard Thaler & Shlomo Benartzi (2004 JPE)、Ashley Whillans 等 (2017 PNAS) 与 CORE Econ",
+    "library": [
+      {
+        "url": "https://www.nobelprize.org/prizes/economic-sciences/1992/press-release/",
+        "label": "The Nobel Prize in Economic Sciences 1992 · Gary S. Becker (Human Capital & Economic Approach to Human Behavior)"
+      },
+      {
+        "url": "https://doi.org/10.1086/380085",
+        "label": "Thaler & Benartzi (2004) · Journal of Political Economy 112(S1): S164–S187 (Save More Tomorrow)"
+      },
+      {
+        "url": "https://doi.org/10.1073/pnas.1706541114",
+        "label": "Whillans, Dunn, Smeets, Bekkers & Norton (2017) · PNAS 114(32): 8523–8527 (Buying time promotes happiness)"
+      },
+      {
+        "url": "https://www.core-econ.org/",
+        "label": "CORE Econ · The Economy 2.0 (Human Capital, Intertemporal Choice, and Real Interest Rates)"
+      }
+    ],
+    "setNumberNote": "本课以 Gary Becker (1964) 人力资本与隐性放弃收入、Modigliani-Brumberg (1954) 生命周期假说对照 Thaler & Benartzi (2004) 40 个月将员工储蓄率从 3.5% 推升至 13.6% 的“明日多存”实地实验、货币幻觉与费雪实际收益逻辑，以及 Whillans 等 (2017 PNAS) 逾 6,000 人跨国调查与 $40 周末实地对照实验为核心，拆解个人财务决策的底层经济机制与现实边界。"
+  },
+  "paragraphs": [
+    {
+      "label": "P1",
+      "sentences": [
+        {
+          "sid": "p1s1",
+          "html": "Suppose a two-year master's program charges $40,000 in tuition and forces you to quit a $60,000-a-year job."
+        },
+        {
+          "sid": "p1s2",
+          "html": "Most students tally the tuition bill first, yet the silent $120,000 in foregone earnings dwarfs the sticker price."
+        },
+        {
+          "sid": "p1s3",
+          "html": "In his 1964 book Human Capital, Nobel laureate Gary Becker argued that schooling and training act just like capital investments in a factory."
+        },
+        {
+          "sid": "p1s4",
+          "html": "You sacrifice income and leisure today to raise your future productivity, which is why early-career skills have decades longer to compound."
+        }
+      ]
+    },
+    {
+      "label": "P2",
+      "sentences": [
+        {
+          "sid": "p2s1",
+          "html": "Even so, treating every credential as an automatic windfall ignores wide gaps across fields, completion rates, and debt burdens."
+        },
+        {
+          "sid": "p2s2",
+          "html": "Leaving a degree half-finished saddles a borrower with loan payments while delivering none of the earnings premium attached to graduation."
+        },
+        {
+          "sid": "p2s3",
+          "html": "Meanwhile, high-tuition degrees in low-paying fields can take decades to break even once interest and lost work experience enter the ledger."
+        },
+        {
+          "sid": "p2s4",
+          "html": "Becker's framework therefore asks a sharper question than \"Is education good?\": does the expected lifetime wage gain clear both direct tuition and the unseen opportunity cost?"
+        }
+      ]
+    },
+    {
+      "label": "P3",
+      "sentences": [
+        {
+          "sid": "p3s1",
+          "html": "Once paychecks start arriving, Franco Modigliani and Richard Brumberg's 1954 Life-Cycle Hypothesis predicts that rational households will smooth spending across youth, peak earning years, and retirement."
+        },
+        {
+          "sid": "p3s2",
+          "html": "In practice, saving collapses under two stubborn habits: present bias makes today's spending feel urgent, and loss aversion makes any cut in take-home pay feel painful."
+        },
+        {
+          "sid": "p3s3",
+          "html": "To outsmart both biases, Richard Thaler and Shlomo Benartzi designed \"Save More Tomorrow\" (2004), inviting factory workers to pre-commit slices of future pay raises to retirement accounts."
+        },
+        {
+          "sid": "p3s4",
+          "html": "Because contributions stepped up only when salaries rose, workers never felt a pay cut, and participants' average saving rate jumped from 3.5% to 13.6% over 40 months."
+        }
+      ]
+    },
+    {
+      "label": "P4",
+      "sentences": [
+        {
+          "sid": "p4s1",
+          "html": "Setting money aside is only half the battle, because inflation quietly taxes cash left idle in low-yield accounts."
+        },
+        {
+          "sid": "p4s2",
+          "html": "Under money illusion, a 4% bank deposit looks reassuring until you notice that 5% annual inflation leaves you roughly 1% poorer in real purchasing power every year."
+        },
+        {
+          "sid": "p4s3",
+          "html": "Economists capture this gap through the Fisher logic: your real return is approximately your nominal return minus the inflation rate."
+        },
+        {
+          "sid": "p4s4",
+          "html": "Over long horizons, productive skills, diversified equities, and real assets tend to keep pace with rising prices far better than idle cash, though they carry short-term volatility that emergency savings cannot afford."
+        }
+      ]
+    },
+    {
+      "label": "P5",
+      "sentences": [
+        {
+          "sid": "p5s1",
+          "html": "Personal finance goes astray when people obsess over visible dollar prices while treating their own hours as free."
+        },
+        {
+          "sid": "p5s2",
+          "html": "Driving twenty minutes across town to save five dollars on groceries actually values your time below minimum wage once fuel and stress are counted."
+        },
+        {
+          "sid": "p5s3",
+          "html": "Across surveys of over 6,000 adults in four countries, Ashley Whillans and colleagues (2017) found that people who spent money to save time reported higher life satisfaction."
+        },
+        {
+          "sid": "p5s4",
+          "html": "To test cause and effect, they gave working adults $40 on two separate weekends and showed that outsourcing disliked chores lifted happiness more than buying material goods."
+        }
+      ]
+    },
+    {
+      "label": "P6",
+      "sentences": [
+        {
+          "sid": "p6s1",
+          "html": "Taken together, these findings turn personal finance from moralizing thrift advice into an allocation problem across money, skills, and time."
+        },
+        {
+          "sid": "p6s2",
+          "html": "Good financial rules respect behavioral limits by automating savings, adjusting returns for inflation, and pricing hidden time costs honestly."
+        },
+        {
+          "sid": "p6s3",
+          "html": "None of these tools erase real constraints: a low-income household living paycheck to paycheck cannot easily outsource chores or lock up cash in volatile stocks."
+        },
+        {
+          "sid": "p6s4",
+          "html": "Still, seeing tuition, pay raises, interest rates, and spare hours through the same economic lens reveals which quiet trade-offs actually shape a lifetime."
+        }
+      ]
+    }
+  ],
+  "questions": [],
+  "sentenceAnalysis": {
+    "p1s1": {
+      "translation": "假设一个两年制硕士项目收 4 万美元学费，而且迫使你辞去一份年薪 6 万美元的工作。",
+      "plainExplain": "说白了：算读研贵不贵，别只盯着学校官网上的学费，你为了脱产读书辞掉的那份工资也得摊在台面上。这句用一个最直观的日常账目开场，立刻把读者拉进隐性成本的计算里。",
+      "readingSteps": [
+        {
+          "role": "假设祈使引导",
+          "en": "Suppose",
+          "zh": "假设"
+        },
+        {
+          "role": "从句主语与第一谓语",
+          "en": "a two-year master's program charges $40,000 in tuition",
+          "zh": "一个两年制硕士项目收取 4 万美元学费"
+        },
+        {
+          "role": "并列第二谓语与宾补",
+          "en": "and forces you to quit a $60,000-a-year job.",
+          "zh": "并且迫使你辞掉一份年薪 6 万美元的工作。"
+        }
+      ],
+      "vocab": [
+        {
+          "word": "tuition",
+          "pos": "n.",
+          "zh": "学费",
+          "note": "不可数名词，特指高校或培训机构收取的教学费用，不含生活费"
+        },
+        {
+          "word": "charge",
+          "pos": "v.",
+          "zh": "收取（费用）",
+          "note": "熟词僻义注意：此处不是“充电”或“控告”，而是“向……要价/收费”"
+        }
+      ],
+      "phrases": [
+        {
+          "en": "charges $40,000 in tuition",
+          "zh": "收取 4 万美元学费",
+          "note": "charge + 金额 + in + 费用类别，表示“以某名目收费多少”"
+        },
+        {
+          "en": "force someone to do",
+          "zh": "迫使某人做某事",
+          "note": "固定动词搭配，后接带 to 的不定式作宾语补足语"
+        }
+      ],
+      "grammar": [
+        {
+          "label": "Suppose 省略 that 的假设从句 + 连字符复合前置定语",
+          "tag": "核心句法",
+          "focus": "forces you to quit a $60,000-a-year job",
+          "body": "句首 Suppose 相当于 If，引导假设情景，其后省略了连接词 that；主语 a two-year master's program 带动并列谓语 charges 与 forces，复合定语 $60,000-a-year 用连字符打包修饰 job，避免错看成独立时间状语。"
+        }
+      ]
+    },
+    "p1s2": {
+      "translation": "大多数学生首先算的是学费账单，但那笔无声消失的 12 万美元放弃收入却让标牌上的学费显得微不足道。",
+      "plainExplain": "说白了：两年不上班少赚的 12 万美元虽然不会有人寄账单向你催收，但它其实是学费的三倍！这句承接上句的数字，用强烈反差直接点出人力资本里最大却最容易被漏算的暗账。",
+      "readingSteps": [
+        {
+          "role": "前半句主干",
+          "en": "Most students tally the tuition bill first,",
+          "zh": "大多数学生先盘算学费账单，"
+        },
+        {
+          "role": "转折连词与新主语",
+          "en": "yet the silent $120,000 in foregone earnings",
+          "zh": "然而那笔无声的 12 万美元放弃收入"
+        },
+        {
+          "role": "谓语与宾语",
+          "en": "dwarfs the sticker price.",
+          "zh": "让标面价格相形见绌。"
+        }
+      ],
+      "vocab": [
+        {
+          "word": "tally",
+          "pos": "v.",
+          "zh": "统计；合计；算账",
+          "note": "常指逐项清点账目或票数，比 count 更带“列账合计”的语感"
+        },
+        {
+          "word": "dwarf",
+          "pos": "v.",
+          "zh": "使相形见绌；远远超过",
+          "note": "名转动用法：原意是“矮人”，作动词表示 A 比 B 大得多，把 B 衬得很小"
+        }
+      ],
+      "phrases": [
+        {
+          "en": "foregone earnings",
+          "zh": "放弃的收入；机会成本工资",
+          "note": "劳动经济学核心术语，指因求学或培训而没能赚到的工资"
+        },
+        {
+          "en": "sticker price",
+          "zh": "标牌价；表面标价",
+          "note": "美式常用短语，原指新车车窗上的标价贴纸，这里指肉眼可见的明面学费"
+        }
+      ],
+      "grammar": [
+        {
+          "label": "yet 并列转折 + 数量短语作主语的单数一致",
+          "tag": "限定词避坑",
+          "focus": "the silent $120,000 in foregone earnings dwarfs the sticker price",
+          "body": "并列连词 yet 强烈转折，引出被忽视的大头成本；主语中心词 the silent $120,000 作为一笔整体金额视为单数，因此谓语动词用第三人称单数 dwarfs，不要被紧跟在前的复数名词 earnings 误导。"
+        }
+      ]
+    },
+    "p1s3": {
+      "translation": "诺贝尔奖得主加里·贝克尔在 1964 年的著作《人力资本》中提出，上学和培训的运作方式就像给工厂做资本投资一样。",
+      "plainExplain": "说白了：以前人们把读书当成“消费”，花钱买文凭和修养；贝克尔换了个视角——你学一门硬技能，就跟工厂花钱买一台新机床一样，是在给自己未来的赚钱机器升级。这句正式把前两句的直觉抬升到经典经济学理论。",
+      "readingSteps": [
+        {
+          "role": "出处介词状语",
+          "en": "In his 1964 book Human Capital,",
+          "zh": "在他 1964 年的著作《人力资本》中，"
+        },
+        {
+          "role": "主句主谓",
+          "en": "Nobel laureate Gary Becker argued",
+          "zh": "诺奖得主加里·贝克尔主张"
+        },
+        {
+          "role": "宾语从句",
+          "en": "that schooling and training act just like capital investments in a factory.",
+          "zh": "学校教育和职业培训的作用就像工厂里的资本投资一样。"
+        }
+      ],
+      "vocab": [
+        {
+          "word": "laureate",
+          "pos": "n.",
+          "zh": "（尤指诺贝尔奖）得主；桂冠获得者",
+          "note": "常构成固定称谓 Nobel laureate，作同位语前置修饰人名"
+        },
+        {
+          "word": "schooling",
+          "pos": "n.",
+          "zh": "学校教育；受教育年限",
+          "note": "在劳动经济学中比 education 更具体，常指可量化的在校学习年数"
+        }
+      ],
+      "phrases": [
+        {
+          "en": "human capital",
+          "zh": "人力资本",
+          "note": "经济学核心概念：凝结在个人身上的知识、技能、健康与工作经验"
+        },
+        {
+          "en": "act just like",
+          "zh": "表现得就像；运作机制如同",
+          "note": "用于把抽象行为类比成熟悉对象，比 is like 更强调功能与回报机制相似"
+        },
+        {
+          "en": "capital investments",
+          "zh": "资本投资",
+          "note": "指为换取长期产出而投入机器、设备或技能的支出，区别于一次性消费"
+        }
+      ],
+      "grammar": [
+        {
+          "label": "职务同位语前置 + that 宾语从句",
+          "tag": "核心句法",
+          "focus": "that schooling and training act just like capital investments in a factory",
+          "body": "主语中 Nobel laureate 作前置头衔修饰 Gary Becker；动词 argued 后接完整的 that 宾语从句，从句主语为并列动名词 schooling and training，故谓语 act 用复数，末段介词短语 in a factory 作后置定语修饰 capital investments。"
+        }
+      ]
+    },
+    "p1s4": {
+      "translation": "你今天牺牲收入与闲暇来提升未来的生产率，这也正是为什么职业生涯早期学到的技能能有更长几十年的复利积累期。",
+      "plainExplain": "说白了：25 岁学会一项硬技能，后面三四十年每年都能多挣钱；55 岁才学，离退休就剩几年了，回本窗口短得多。这句紧扣上句的“资本投资”比喻，把年龄和时间维度引入人力资本回报。",
+      "readingSteps": [
+        {
+          "role": "主句主干",
+          "en": "You sacrifice income and leisure today",
+          "zh": "你今天牺牲收入和闲暇"
+        },
+        {
+          "role": "目的不定式状语",
+          "en": "to raise your future productivity,",
+          "zh": "来提高你未来的生产率，"
+        },
+        {
+          "role": "非限制性定语从句",
+          "en": "which is why early-career skills have decades longer to compound.",
+          "zh": "而这正是早期职场技能拥有多出几十年复利增长期的原因。"
+        }
+      ],
+      "vocab": [
+        {
+          "word": "productivity",
+          "pos": "n.",
+          "zh": "生产率；单位时间产出能力",
+          "note": "经济学核心词，指每小时工作创造的价值，长期决定工资上限"
+        },
+        {
+          "word": "compound",
+          "pos": "v.",
+          "zh": "复利增长；滚雪球式累积",
+          "note": "动词熟词僻义：金融与能力成长中常指“收益生收益、经验叠经验”的滚雪球效应"
+        }
+      ],
+      "phrases": [
+        {
+          "en": "which is why",
+          "zh": "这正是为什么……",
+          "note": "引导结果型非限制性定语从句，which 指代前面整句话的因果机制"
+        },
+        {
+          "en": "decades longer",
+          "zh": "多出几十年（的时间）",
+          "note": "时间数量词 decades 修饰比较级 longer，表示“在时间跨度上长出数十年”"
+        }
+      ],
+      "grammar": [
+        {
+          "label": "which 指代整句的非限制性定语从句 + 比较级时间修饰",
+          "tag": "指代",
+          "focus": "which is why early-career skills have decades longer to compound",
+          "body": "逗号后的 which 并非指代单个名词 productivity，而是回指前面“先牺牲当下、再换取未来高生产率”的整套机制；why 引导表语从句，其中 decades 作副词性程度状语修饰 longer，不定式 to compound 作定语说明这段时间用来做什么。"
+        }
+      ]
+    },
+    "p2s1": {
+      "translation": "即便如此，把每一张文凭都当成稳赚不赔的横财，会忽略专业方向、毕业率与负债压力之间的巨大差异。",
+      "plainExplain": "说白了：别把贝克尔的话听偏了，以为只要花钱读书就一定划算——选错专业、读不下来或背上高息学贷，文凭照样会变成赔本买卖。这句开启第二段转折，专门给第一段的人力资本理论画上清醒的边界。",
+      "readingSteps": [
+        {
+          "role": "让步转折连接",
+          "en": "Even so,",
+          "zh": "即便如此，"
+        },
+        {
+          "role": "动名词短语作主语",
+          "en": "treating every credential as an automatic windfall",
+          "zh": "把每张文凭都视作自动到手的横财"
+        },
+        {
+          "role": "谓语与三项并列宾语",
+          "en": "ignores wide gaps across fields, completion rates, and debt burdens.",
+          "zh": "忽视了不同专业、毕业率与债务负担之间的巨大差距。"
+        }
+      ],
+      "vocab": [
+        {
+          "word": "credential",
+          "pos": "n.",
+          "zh": "文凭；资格证书",
+          "note": "泛指学位、执业证等证明能力与学历的正式凭证"
+        },
+        {
+          "word": "windfall",
+          "pos": "n.",
+          "zh": "意外之财；稳赚的丰厚收益",
+          "note": "原指被风吹落、白捡的果实，这里指“不费劲就必然到手的暴利”"
+        }
+      ],
+      "phrases": [
+        {
+          "en": "Even so",
+          "zh": "即便如此；话虽如此",
+          "note": "承认上文大体成立，随即引出关键例外或现实边界，是极高频的逻辑转折信号"
+        },
+        {
+          "en": "treat A as B",
+          "zh": "把 A 当作 B 看待",
+          "note": "高频动词搭配，此处动名词化后整体充当主语"
+        },
+        {
+          "en": "completion rates",
+          "zh": "毕业率；学业完成率",
+          "note": "教育经济学常见指标，强调“入学”不等于“拿到学位”"
+        }
+      ],
+      "grammar": [
+        {
+          "label": "动名词短语作主语 + 谓语单数一致",
+          "tag": "核心句法",
+          "focus": "treating every credential as an automatic windfall ignores wide gaps",
+          "body": "本句真正主语不是 credential 或 windfall，而是整段动名词短语 treating every credential as an automatic windfall（把……当作……这种做法），因此谓语动词 ignores 必须用第三人称单数形式。"
+        }
+      ]
+    },
+    "p2s2": {
+      "translation": "读到一半就退学，会让借款人背上沉重的贷款月供，却根本拿不到毕业才附带的收入溢价。",
+      "plainExplain": "说白了：最吃亏的情况就是书没读完、贷背一身——钱已经花出去了，银行照样催还款，可招聘市场只认毕业证，你根本享受不到涨薪红利。这句用第一个具体案例坐实上句说的“毕业率风险”。",
+      "readingSteps": [
+        {
+          "role": "动名词作主语",
+          "en": "Leaving a degree half-finished",
+          "zh": "让学位半途而废"
+        },
+        {
+          "role": "主句谓语与宾语",
+          "en": "saddles a borrower with loan payments",
+          "zh": "会让借款人背上贷款还款负担"
+        },
+        {
+          "role": "while 对比分词状语",
+          "en": "while delivering none of the earnings premium attached to graduation.",
+          "zh": "同时却完全带不来与毕业挂钩的收入溢价。"
+        }
+      ],
+      "vocab": [
+        {
+          "word": "saddle",
+          "pos": "v.",
+          "zh": "使背负（重担、债务）",
+          "note": "原意是“给马套鞍”，引申为强加沉重负担，常用 saddle sb. with sth."
+        },
+        {
+          "word": "premium",
+          "pos": "n.",
+          "zh": "溢价；额外报酬",
+          "note": "熟词僻义：保险里指“保费”，在劳动经济学里 earnings premium 指“高出平均水平的额外工资回报”"
+        }
+      ],
+      "phrases": [
+        {
+          "en": "saddle someone with",
+          "zh": "使某人背上……负担",
+          "note": "带明显负面色彩的动词短语，后常接 debt、loan payments 或 costs"
+        },
+        {
+          "en": "earnings premium",
+          "zh": "收入溢价；学历工资加成",
+          "note": "指拥有某学位或技能相比未拥有者所多赚的薪资差额"
+        },
+        {
+          "en": "attached to",
+          "zh": "附着于；与……绑定",
+          "note": "过去分词短语作后置定语，说明溢价只有“毕业”这一刻才兑现"
+        }
+      ],
+      "grammar": [
+        {
+          "label": "leave + 宾语 + 宾补 + while 省略主谓的分词对比结构",
+          "tag": "省略陷阱",
+          "focus": "while delivering none of the earnings premium attached to graduation",
+          "body": "句首 Leaving a degree half-finished 中 half-finished 作宾语补足语；后半句 while delivering... 省略了与主语一致的逻辑主语（即退学这件事），构成强烈对比，句尾 attached to graduation 为过去分词短语后置修饰 earnings premium。"
+        }
+      ]
+    },
+    "p2s3": {
+      "translation": "与此同时，低薪领域的高学费学位，一旦把贷款利息和损失的工作经验也算进账本，可能需要几十年才能回本。",
+      "plainExplain": "说白了：就算顺利毕业，如果学费极贵、对口行业起薪又偏低，再加上利息滚雪球和少干那几年的资历断层，可能干到大半辈子才刚把成本赚回来。这句给出第二类现实反例，进一步细化专业与负债差异。",
+      "readingSteps": [
+        {
+          "role": "并列过渡与主语",
+          "en": "Meanwhile, high-tuition degrees in low-paying fields",
+          "zh": "与此同时，低薪领域的高学费学位"
+        },
+        {
+          "role": "谓语与不定式",
+          "en": "can take decades to break even",
+          "zh": "可能需要几十年才能回本"
+        },
+        {
+          "role": "once 条件状语从句",
+          "en": "once interest and lost work experience enter the ledger.",
+          "zh": "一旦利息和损失的工作经验被计入账本。"
+        }
+      ],
+      "vocab": [
+        {
+          "word": "ledger",
+          "pos": "n.",
+          "zh": "总账；账本",
+          "note": "会计与经济隐喻高频词，enter the ledger 形象表示“正式算进总账里”"
+        },
+        {
+          "word": "interest",
+          "pos": "n.",
+          "zh": "利息",
+          "note": "语境多义词注意：此处不是“兴趣”或“利益”，而是学贷产生的“利息”"
+        }
+      ],
+      "phrases": [
+        {
+          "en": "break even",
+          "zh": "收支平衡；回本",
+          "note": "财务核心短语，指累计净收益刚好抵平前期全部投入，不赚不赔"
+        },
+        {
+          "en": "enter the ledger",
+          "zh": "进入账本；被纳入核算",
+          "note": "比喻把之前被忽略的隐性成本正式计入总评估"
+        }
+      ],
+      "grammar": [
+        {
+          "label": "take + 时间 + to do + once 引导条件时间从句",
+          "tag": "限定词避坑",
+          "focus": "can take decades to break even once interest and lost work experience enter the ledger",
+          "body": "情态动词 can 表示现实可能性而非绝对必然；once 在此处是连词“一旦……就……”，引导条件从句，不要误当成副词“曾经”；从句中 interest 与 lost work experience 构成复数主语，故谓语 enter 用原形。"
+        }
+      ]
+    },
+    "p2s4": {
+      "translation": "因此，贝克尔的框架提出了一个比“教育好不好”更犀利的问题：预期的终身工资增量，能否同时跨过直接学费和看不见的机会成本？",
+      "plainExplain": "说白了：经济学不问“读书好不好”这种空话，而是逼你算一笔清醒账——毕业后一辈子多赚的钱，能不能盖过明面学费加暗面少赚的工资？这句用冒号收束前两段，把人力资本投资压缩成一条可落地的决策标准。",
+      "readingSteps": [
+        {
+          "role": "总结主句与比较结构",
+          "en": "Becker's framework therefore asks a sharper question than \"Is education good?\":",
+          "zh": "因此贝克尔的框架提出了比“教育好不好”更尖锐的问题："
+        },
+        {
+          "role": "冒号后疑问主干",
+          "en": "does the expected lifetime wage gain clear",
+          "zh": "预期的终身工资增量能否跨过"
+        },
+        {
+          "role": "双项并列宾语",
+          "en": "both direct tuition and the unseen opportunity cost?",
+          "zh": "直接学费与看不见的机会成本这两道门槛？"
+        }
+      ],
+      "vocab": [
+        {
+          "word": "clear",
+          "pos": "v.",
+          "zh": "越过（门槛）；抵过；净赚超过",
+          "note": "熟词僻义重点：此处不是“清除”，而是体育跨栏与财务里的“越过某道成本门槛”"
+        },
+        {
+          "word": "lifetime",
+          "pos": "adj.",
+          "zh": "终身的；一生的",
+          "note": "名词作定语修饰 wage gain，提醒人看整个职业周期而非毕业头一年"
+        }
+      ],
+      "phrases": [
+        {
+          "en": "opportunity cost",
+          "zh": "机会成本",
+          "note": "贯穿全课程的底层核心术语：为了选 A 而放弃的最佳替代方案价值"
+        },
+        {
+          "en": "both A and B",
+          "zh": "同时包含 A 和 B",
+          "note": "强调两项成本必须一并覆盖，只够抵掉学费不算真正盈利"
+        }
+      ],
+      "grammar": [
+        {
+          "label": "冒号引出直接问句 + 多重前置定语名词组",
+          "tag": "核心句法",
+          "focus": "does the expected lifetime wage gain clear both direct tuition and the unseen opportunity cost",
+          "body": "冒号将抽象的 sharper question 具体化为一个一般疑问句；主语 the expected lifetime wage gain 连用三层定语修饰核心名词 gain，动词 clear 在此处作及物动词，接 both ... and ... 构成的复合宾语。"
+        }
+      ]
+    },
+    "p3s1": {
+      "translation": "一旦工资开始到账，弗兰科·莫迪利亚尼和理查德·布伦伯格在 1954 年提出的生命周期假说预测，理性家庭会在青年期、收入巅峰期和退休期之间平滑消费。",
+      "plainExplain": "说白了：按标准经济学算盘，人年轻挣得少时别乱透支，中年收入最高时多存钱，等退休没工资了再取出来花，这样一辈子生活水平稳稳当当。这句转入“开始赚钱后怎么存钱”的新阶段，先立起理性理论的标杆。",
+      "readingSteps": [
+        {
+          "role": "时间条件从句",
+          "en": "Once paychecks start arriving,",
+          "zh": "一旦工资支票开始到账，"
+        },
+        {
+          "role": "主句主语与谓语",
+          "en": "Franco Modigliani and Richard Brumberg's 1954 Life-Cycle Hypothesis predicts",
+          "zh": "莫迪利亚尼与布伦伯格 1954 年的生命周期假说预测"
+        },
+        {
+          "role": "that 宾语从句",
+          "en": "that rational households will smooth spending across youth, peak earning years, and retirement.",
+          "zh": "理性家庭会在青年、收入高峰期和退休阶段之间平滑消费。"
+        }
+      ],
+      "vocab": [
+        {
+          "word": "smooth",
+          "pos": "v.",
+          "zh": "使平滑；拉平波动",
+          "note": "形转动用法：宏观与个人理财术语 smooth spending/consumption 指避免大起大落、维持稳定生活水平"
+        },
+        {
+          "word": "hypothesis",
+          "pos": "n.",
+          "zh": "假说；理论假设",
+          "note": "学术高频词，复数为 hypotheses，指提出待经验检验的系统理论模型"
+        }
+      ],
+      "phrases": [
+        {
+          "en": "Life-Cycle Hypothesis",
+          "zh": "生命周期假说",
+          "note": "Modigliani 与 Brumberg (1954) 提出的跨期消费理论，Modigliani 借此获 1985 年诺贝尔经济学奖"
+        },
+        {
+          "en": "peak earning years",
+          "zh": "收入巅峰期；赚钱黄金期",
+          "note": "指职业生涯中薪资最高的阶段，通常是储蓄主力期"
+        }
+      ],
+      "grammar": [
+        {
+          "label": "共同所有格修饰长主语 + 宾语从句并列阶段",
+          "tag": "核心句法",
+          "focus": "Franco Modigliani and Richard Brumberg's 1954 Life-Cycle Hypothesis predicts",
+          "body": "两位学者人名后只在第二人名末尾加 's，表示两人共同提出的同一个假说，因此整体核心主语是单数名词 Hypothesis，谓语动词 predicts 用单数；宾语从句中 across 管辖后面三个并列人生阶段。"
+        }
+      ]
+    },
+    "p3s2": {
+      "translation": "在现实中，储蓄计划往往败给两个顽固习惯：当下偏误让今天的消费显得无比迫切，而损失厌恶让任何实发工资的减少都让人肉疼。",
+      "plainExplain": "说白了：道理谁都懂，但真发工资那天，总觉得“眼下更需要花钱”，一想到每月从到手工资里硬扣一笔去存养老，心里就像被割肉一样难受。这句立刻戳破上一句的理性假设，给出行为经济学的双重病根。",
+      "readingSteps": [
+        {
+          "role": "现实转折主干",
+          "en": "In practice, saving collapses under two stubborn habits:",
+          "zh": "在实践中，储蓄会在两个顽固习惯下崩盘："
+        },
+        {
+          "role": "解释分句一",
+          "en": "present bias makes today's spending feel urgent,",
+          "zh": "当下偏误让今天的消费显得迫在眉睫，"
+        },
+        {
+          "role": "解释分句二",
+          "en": "and loss aversion makes any cut in take-home pay feel painful.",
+          "zh": "而损失厌恶让到手工资的任何缩水都令人痛苦。"
+        }
+      ],
+      "vocab": [
+        {
+          "word": "collapse",
+          "pos": "v.",
+          "zh": "崩盘；瓦解；撑不下去",
+          "note": "此处不是建筑物倒塌，而是形容“看似完美的储蓄计划在现实中彻底失灵”"
+        },
+        {
+          "word": "stubborn",
+          "pos": "adj.",
+          "zh": "顽固的；难以克服的",
+          "note": "形容心理偏差根深蒂固，靠口头说教很难改掉"
+        }
+      ],
+      "phrases": [
+        {
+          "en": "present bias",
+          "zh": "当下偏误；即时满足偏好",
+          "note": "行为经济学核心词：人会不成比例地看重眼前享乐、低估未来需要"
+        },
+        {
+          "en": "loss aversion",
+          "zh": "损失厌恶",
+          "note": "卡尼曼与特沃斯基提出的经典概念：同样金额的损失带来的痛苦远大于获益的快乐"
+        },
+        {
+          "en": "take-home pay",
+          "zh": "税后实发工资；到手收入",
+          "note": "扣除税费与社保后真正打进银行卡里的钱，人对其减少极其敏感"
+        }
+      ],
+      "grammar": [
+        {
+          "label": "冒号并列双使役结构 make + 宾语 + 省略 to 的动词原形",
+          "tag": "平行结构",
+          "focus": "makes any cut in take-home pay feel painful",
+          "body": "冒号后两个对称分句均采用 make + 宾语 + feel + 形容词的使役句型（feel 前不带 to）；第二分句中介词短语 in take-home pay 后置修饰 any cut，切莫把 pay 误当成谓语动词。"
+        }
+      ]
+    },
+    "p3s3": {
+      "translation": "为了智取这两种偏差，理查德·塞勒和什洛莫·贝纳齐在 2004 年设计了“明日多存”计划，邀请工厂员工提前承诺把未来加薪的一部分自动划进退休账户。",
+      "plainExplain": "说白了：既然人现在舍不得少拿钱、但对“以后涨工资时顺手多存一点”没什么心理阻力，塞勒干脆顺着人性设计规则——今天一分钱不扣，等你下次涨薪时自动截留一部分去养老。这句引出最著名的真实制度创新案例。",
+      "readingSteps": [
+        {
+          "role": "目的不定式状语",
+          "en": "To outsmart both biases,",
+          "zh": "为了绕过这两种偏差，"
+        },
+        {
+          "role": "主句主干",
+          "en": "Richard Thaler and Shlomo Benartzi designed \"Save More Tomorrow\" (2004),",
+          "zh": "理查德·塞勒和什洛莫·贝纳齐设计了“明日多存”（2004），"
+        },
+        {
+          "role": "现在分词伴随说明",
+          "en": "inviting factory workers to pre-commit slices of future pay raises to retirement accounts.",
+          "zh": "邀请工厂员工提前承诺将未来加薪的一部分划入退休账户。"
+        }
+      ],
+      "vocab": [
+        {
+          "word": "outsmart",
+          "pos": "v.",
+          "zh": "智取；巧妙绕过",
+          "note": "构词 out-（胜过）+ smart（聪明），指不用蛮力硬扛人性弱点，而是用机制巧解"
+        },
+        {
+          "word": "pre-commit",
+          "pos": "v.",
+          "zh": "预先承诺；提前锁定",
+          "note": "行为经济学高频动词，指在冷静时提前为未来的自己设好自动选项"
+        }
+      ],
+      "phrases": [
+        {
+          "en": "pay raises",
+          "zh": "加薪；涨工资",
+          "note": "美式地道表达（英式常称 pay rises），注意 raise 在此处作可数名词"
+        },
+        {
+          "en": "retirement accounts",
+          "zh": "退休储蓄账户（如 401(k)）",
+          "note": "美国企业常见的养老金储蓄账户，通常由工资自动代扣"
+        }
+      ],
+      "grammar": [
+        {
+          "label": "目的不定式提前 + 现在分词作补充伴随状语",
+          "tag": "非谓语",
+          "focus": "inviting factory workers to pre-commit slices of future pay raises to retirement accounts",
+          "body": "句首 To outsmart both biases 点明方案设计目标；逗号后 inviting... 是现在分词短语，补充解释该计划具体怎么运作，内部嵌套 invite sb. to do 和 pre-commit A to B 两层介词/不定式搭配。"
+        }
+      ]
+    },
+    "p3s4": {
+      "translation": "由于缴费比例只在涨工资时同步上调，员工从未有过减薪的痛感，参与者的平均储蓄率在 40 个月内从 3.5% 跃升至 13.6%。",
+      "plainExplain": "说白了：每次涨薪时，到手工资还是比以前多，只不过涨出来的那一块分了一半去存养老，大家压根不觉得亏，不知不觉三年多就把储蓄率翻了近四倍。这句用实打实的 JPE 论文数据收尾，证明改机制比空喊自律管用得多。",
+      "readingSteps": [
+        {
+          "role": "原因从句套时间从句",
+          "en": "Because contributions stepped up only when salaries rose,",
+          "zh": "因为缴费额只在工资上涨时才随之提高，"
+        },
+        {
+          "role": "主句结果一",
+          "en": "workers never felt a pay cut,",
+          "zh": "员工从未感受到减薪，"
+        },
+        {
+          "role": "并列结果二与实证数据",
+          "en": "and participants' average saving rate jumped from 3.5% to 13.6% over 40 months.",
+          "zh": "参与者的平均储蓄率在 40 个月内从 3.5% 跃升至 13.6%。"
+        }
+      ],
+      "vocab": [
+        {
+          "word": "contribution",
+          "pos": "n.",
+          "zh": "（养老金或储蓄账户的）缴费额；缴款",
+          "note": "熟词僻义：日常指“贡献”，在退休金融语境中特指个人每月存入账户的缴款"
+        },
+        {
+          "word": "participant",
+          "pos": "n.",
+          "zh": "参与者；加入计划的员工",
+          "note": "注意范围限定：3.5% 到 13.6% 是指“加入 SMarT 计划的参与者”，不是全厂所有人"
+        }
+      ],
+      "phrases": [
+        {
+          "en": "step up",
+          "zh": "逐步提高；自动加码",
+          "note": "动词短语，此处为不及物用法，形容缴费比例按台阶逐次上调"
+        },
+        {
+          "en": "pay cut",
+          "zh": "减薪；到手工资减少",
+          "note": "名词短语，对应前文 loss aversion 触发的心理痛点"
+        },
+        {
+          "en": "over 40 months",
+          "zh": "在 40 个月的时间跨度内",
+          "note": "over + 时间段表示“历经这段期间逐渐发生”，强调这是四轮涨薪累积的结果"
+        }
+      ],
+      "grammar": [
+        {
+          "label": "Because 原因从句嵌套 when 时间从句 + 限定词 only",
+          "tag": "限定词避坑",
+          "focus": "Because contributions stepped up only when salaries rose",
+          "body": "副词 only 精准限定时间从句 when salaries rose，说明“绝不在没涨薪时扣钱”是化解损失厌恶的唯一关键条件；后半句用 and 连接两个并列主句，分别交代心理机制（never felt a pay cut）与量化结果。"
+        }
+      ]
+    },
+    "p4s1": {
+      "translation": "把钱存下来只是成功了一半，因为通货膨胀会对闲置在低息账户里的现金悄悄征税。",
+      "plainExplain": "说白了：辛辛苦苦把钱存进活期或极低利息的账户里，以为很安全，其实物价年年涨，你的钱就算一分没花也在悄悄缩水。这句从“存得住”顺畅切换到第四段主题“跑赢通胀”。",
+      "readingSteps": [
+        {
+          "role": "动名词主语与主句",
+          "en": "Setting money aside is only half the battle,",
+          "zh": "把钱存下来只赢了一半的仗，"
+        },
+        {
+          "role": "原因从句主干",
+          "en": "because inflation quietly taxes cash",
+          "zh": "因为通胀会悄悄给现金“征税”"
+        },
+        {
+          "role": "过去分词短语作后置定语",
+          "en": "left idle in low-yield accounts.",
+          "zh": "——即那些闲置在低收益账户里的现金。"
+        }
+      ],
+      "vocab": [
+        {
+          "word": "idle",
+          "pos": "adj.",
+          "zh": "闲置的；未发挥生产力的",
+          "note": "在金融语境中指“趴在账上没参与增值、收益率极低的资金”"
+        },
+        {
+          "word": "low-yield",
+          "pos": "adj.",
+          "zh": "低收益的；低利息的",
+          "note": "yield 在金融里指“收益率/年化回报”，与农业的“产量”同源"
+        }
+      ],
+      "phrases": [
+        {
+          "en": "set money aside",
+          "zh": "把钱留存下来；拨出存款",
+          "note": "极地道理财动词短语，此处动名词化作句子主语"
+        },
+        {
+          "en": "only half the battle",
+          "zh": "只是成功的一半；刚过半关",
+          "note": "高频习语，用于引出后面同等重要却常被忽视的第二步"
+        }
+      ],
+      "grammar": [
+        {
+          "label": "动名词作主语 + 过去分词短语作后置定语",
+          "tag": "省略陷阱",
+          "focus": "cash left idle in low-yield accounts",
+          "body": "动词 taxes 是比喻用法，意为“像隐形税一样侵蚀”；其后的 left idle in low-yield accounts 相当于定语从句 (which is) left idle in low-yield accounts，作后置定语修饰 cash，注意 left 不是谓语动词。"
+        }
+      ]
+    },
+    "p4s2": {
+      "translation": "在货币幻觉的作用下，一笔 4% 利率的银行存款看起来让人安心，直到你发现 5% 的年通胀率让你每年的真实购买力大约缩水 1%。",
+      "plainExplain": "说白了：存 100 块一年后变成 104 块，看着账面多了 4 块很开心，可如果同一篮子东西已经涨到了 105 块，你其实比去年买得更少了！这句用一个一眼算得清的 4% 对 5% 实例，把抽象的“货币幻觉”讲透。",
+      "readingSteps": [
+        {
+          "role": "条件背景状语",
+          "en": "Under money illusion,",
+          "zh": "在货币幻觉下，"
+        },
+        {
+          "role": "主句主干",
+          "en": "a 4% bank deposit looks reassuring",
+          "zh": "一笔 4% 的银行存款显得令人安心"
+        },
+        {
+          "role": "until 时间转折从句",
+          "en": "until you notice that 5% annual inflation leaves you roughly 1% poorer in real purchasing power every year.",
+          "zh": "直到你察觉 5% 的年通胀让你每年的真实购买力大约穷了 1%。"
+        }
+      ],
+      "vocab": [
+        {
+          "word": "reassuring",
+          "pos": "adj.",
+          "zh": "令人安心的；让人宽心的",
+          "note": "由动词 reassure（使安心）变化而来，形容账面正利率给人带来的虚假安全感"
+        },
+        {
+          "word": "roughly",
+          "pos": "adv.",
+          "zh": "大约；粗略地",
+          "note": "严谨限定词：按精确费雪公式 (1.04/1.05 - 1) 约为 -0.95%，故用 roughly 1%"
+        }
+      ],
+      "phrases": [
+        {
+          "en": "money illusion",
+          "zh": "货币幻觉",
+          "note": "欧文·费雪命名的经典概念：人们只盯着货币面值涨跌，却忘了扣除物价通胀"
+        },
+        {
+          "en": "purchasing power",
+          "zh": "购买力",
+          "note": "衡量同样一笔钱实际能换回多少商品与服务的真实尺度"
+        }
+      ],
+      "grammar": [
+        {
+          "label": "until 引导反转从句 + leave + 宾语 + 比较级宾补",
+          "tag": "限定词避坑",
+          "focus": "leaves you roughly 1% poorer in real purchasing power every year",
+          "body": "主句系表结构 looks reassuring 与 until 后的现实形成反转；that 从句中动词 leaves 表示“使处于某种状态”，其后 roughly 1% 修饰比较级宾补 poorer，in real purchasing power 限定“穷在哪里”，而非账面数字减少。"
+        }
+      ]
+    },
+    "p4s3": {
+      "translation": "经济学家用费雪逻辑概括这一差额：你的实际收益率大约等于名义收益率减去通货膨胀率。",
+      "plainExplain": "说白了：以后看任何理财产品或银行利率，别只看宣传单上的大字，脑子里顺手把物价涨幅减掉，剩下的才是你真赚到的购买力。这句把上句的 4% 减 5% 提炼成通用的费雪近似公式。",
+      "readingSteps": [
+        {
+          "role": "主句主干",
+          "en": "Economists capture this gap through the Fisher logic:",
+          "zh": "经济学家通过费雪逻辑刻画这一差额："
+        },
+        {
+          "role": "冒号解释主干",
+          "en": "your real return is approximately",
+          "zh": "你的实际回报率大约等于"
+        },
+        {
+          "role": "表语差值表达",
+          "en": "your nominal return minus the inflation rate.",
+          "zh": "你的名义回报率减去通货膨胀率。"
+        }
+      ],
+      "vocab": [
+        {
+          "word": "nominal",
+          "pos": "adj.",
+          "zh": "名义上的；未扣除通胀的",
+          "note": "经济学必会反义对：nominal（名义/账面）vs real（实际/扣通胀后）"
+        },
+        {
+          "word": "approximately",
+          "pos": "adv.",
+          "zh": "大约；近似地",
+          "note": "低通胀时 r ≈ i - π 很准，高通胀时须用精确式 (1+i)/(1+π)-1，故用此词守住数学严谨性"
+        }
+      ],
+      "phrases": [
+        {
+          "en": "Fisher logic",
+          "zh": "费雪逻辑（费雪方程式思想）",
+          "note": "源于美国经济学家 Irving Fisher，区分名义利率、实际利率与通胀预期"
+        },
+        {
+          "en": "real return",
+          "zh": "实际收益率",
+          "note": "扣除通货膨胀后，投资所带来的真实购买力增幅"
+        }
+      ],
+      "grammar": [
+        {
+          "label": "冒号定义解释 + minus 介词表示算术减法",
+          "tag": "核心句法",
+          "focus": "your real return is approximately your nominal return minus the inflation rate",
+          "body": "冒号后用简洁主系表结构给出公式定义；minus 在英文中作介词连接两个名词短语（A minus B），整体充当表语，避免把它误拆成动词或从句。"
+        }
+      ]
+    },
+    "p4s4": {
+      "translation": "在较长的时间跨度里，生产性技能、分散配置的股票以及实物资产往往比闲置现金更能跟上物价上涨，尽管它们带有应急储蓄承受不起的短期波动。",
+      "plainExplain": "说白了：想长期抗通胀，靠的是会涨薪的本事、分散买下的优质企业股权或实物资产，而不是死存现金；但反过来，下个月要交房租和看病的救命钱绝不能拿去赌股市波动。这句既给出对冲方向，又立刻划清风险边界。",
+      "readingSteps": [
+        {
+          "role": "时间范围状语",
+          "en": "Over long horizons,",
+          "zh": "在长期视角下，"
+        },
+        {
+          "role": "三项并列主语与谓语",
+          "en": "productive skills, diversified equities, and real assets tend to keep pace with rising prices far better than idle cash,",
+          "zh": "生产性技能、分散化股票与实物资产往往比闲置现金更能跟上物价上涨，"
+        },
+        {
+          "role": "though 让步从句及定语从句",
+          "en": "though they carry short-term volatility that emergency savings cannot afford.",
+          "zh": "尽管它们带有应急储蓄承受不起的短期波动。"
+        }
+      ],
+      "vocab": [
+        {
+          "word": "equities",
+          "pos": "n.",
+          "zh": "股票；权益类资产（常用复数）",
+          "note": "金融术语注意：equity 单数常指“公平”或“净资产”，复数 equities 特指股票资产"
+        },
+        {
+          "word": "volatility",
+          "pos": "n.",
+          "zh": "波动性；价格剧烈起伏",
+          "note": "衡量资产价格短期上下震荡幅度的核心金融词"
+        }
+      ],
+      "phrases": [
+        {
+          "en": "keep pace with",
+          "zh": "跟上……的步伐；与……同步增长",
+          "note": "高频动词短语，此处指资产名义价值增速不落后于物价通胀"
+        },
+        {
+          "en": "over long horizons",
+          "zh": "在较长的时间跨度内",
+          "note": "金融学常用时间限定语，强调“长期规律不能套用在几个月内”"
+        },
+        {
+          "en": "emergency savings",
+          "zh": "应急储蓄；紧急备用金",
+          "note": "个人财务里专门应对失业、医疗等突发开支的流动性资金"
+        }
+      ],
+      "grammar": [
+        {
+          "label": "tend to 谨慎限定 + though 让步从句嵌套定语从句",
+          "tag": "限定词避坑",
+          "focus": "though they carry short-term volatility that emergency savings cannot afford",
+          "body": "主句用 Over long horizons 和 tend to 双重限定，绝不把长期统计规律说成稳赚不赔；though 引导让步状语从句，主语 they 回指前面三类抗通胀资产，句末 that 引导定语从句修饰 volatility，并在从句中作 afford 的宾语。"
+        }
+      ]
+    },
+    "p5s1": {
+      "translation": "当人们只死盯着肉眼可见的标价数字、却把自己的时间当成免费品时，个人财务就会走偏。",
+      "plainExplain": "说白了：很多人精打细算到每一块钱，却从不给自己的一小时定价，结果省了小钱、白搭进去大把精力和生命。这句把视角从“钱与通胀”切入第五段核心——“时间也是昂贵资产”。",
+      "readingSteps": [
+        {
+          "role": "主句主干",
+          "en": "Personal finance goes astray",
+          "zh": "个人财务会走偏"
+        },
+        {
+          "role": "when 条件从句前半",
+          "en": "when people obsess over visible dollar prices",
+          "zh": "当人们执着于看得见的美元价格"
+        },
+        {
+          "role": "while 对比分词结构",
+          "en": "while treating their own hours as free.",
+          "zh": "同时却把自己的时间当作免费的。"
+        }
+      ],
+      "vocab": [
+        {
+          "word": "astray",
+          "pos": "adv.",
+          "zh": "误入歧途；偏离正轨",
+          "note": "多与 go 或 lead 搭配，go astray 表示思路或计划跑偏"
+        },
+        {
+          "word": "obsess",
+          "pos": "v.",
+          "zh": "过度执着；念念不忘",
+          "note": "常接介词 over 或 about，表示把过多注意力钉在次要细节上"
+        }
+      ],
+      "phrases": [
+        {
+          "en": "go astray",
+          "zh": "走偏；误入歧途",
+          "note": "固定动词短语，形容精打细算反而弄巧成拙"
+        },
+        {
+          "en": "obsess over",
+          "zh": "过度纠结于；死盯着",
+          "note": "比 focus on 情绪更强，带“抓小放大”的批判意味"
+        }
+      ],
+      "grammar": [
+        {
+          "label": "when 时间条件从句 + while 省略主谓的对比分词",
+          "tag": "省略陷阱",
+          "focus": "while treating their own hours as free",
+          "body": "主句为简单主系表式结构 goes astray；when 从句内部用 while treating... 省略了重复的主语和系动词 (they are)，形成“紧盯标价 vs 无视时间成本”的鲜明对照。"
+        }
+      ]
+    },
+    "p5s2": {
+      "translation": "为了买菜省下 5 美元而开车横穿全城花掉 20 分钟，一旦把油费和焦虑烦躁算进去，实际上是把你自己的时间估得比最低工资还低。",
+      "plainExplain": "说白了：专门绕路 20 分钟（一来一回更久）就为省 5 块钱，听着像会过日子，可算上油钱、堵车和心烦，相当于你自己给自己发了一份比最低时薪还低的工资。这句用最日常的买菜场景把上句的抽象道理具象化。",
+      "readingSteps": [
+        {
+          "role": "动名词短语作主语",
+          "en": "Driving twenty minutes across town to save five dollars on groceries",
+          "zh": "开车二十分钟穿城去买菜省下五美元"
+        },
+        {
+          "role": "谓语与宾语",
+          "en": "actually values your time below minimum wage",
+          "zh": "实际上把你的时间估价在最低工资以下"
+        },
+        {
+          "role": "once 条件状语从句",
+          "en": "once fuel and stress are counted.",
+          "zh": "一旦油费和精力损耗被算进去。"
+        }
+      ],
+      "vocab": [
+        {
+          "word": "value",
+          "pos": "v.",
+          "zh": "给……估价；折算价值",
+          "note": "名转动用法：此处不是“珍惜”，而是财务估算里的“隐含定价为多少”"
+        },
+        {
+          "word": "groceries",
+          "pos": "n.",
+          "zh": "食品杂货；日常菜品",
+          "note": "常以复数形式出现，指超市购买的蔬菜、米面与日用食品"
+        }
+      ],
+      "phrases": [
+        {
+          "en": "minimum wage",
+          "zh": "法定最低工资",
+          "note": "经济学常见基准词，用来反衬这种“省小钱”折算出来的隐性时薪有多低"
+        },
+        {
+          "en": "save ... on ...",
+          "zh": "在某项开支上省下多少钱",
+          "note": "固定介词搭配：save + 金额 + on + 商品/项目"
+        }
+      ],
+      "grammar": [
+        {
+          "label": "动名词长主语内嵌目的不定式 + once 被动条件从句",
+          "tag": "核心句法",
+          "focus": "Driving twenty minutes across town to save five dollars on groceries actually values your time",
+          "body": "本句主语是长达 11 个词的动名词短语 Driving ... groceries，其中 to save... 是目的状语而非主干谓语，直到 values 才出现真正谓语（且因动名词主语用第三人称单数），避免误把 save 看成主谓语。"
+        }
+      ]
+    },
+    "p5s3": {
+      "translation": "在横跨四个国家、覆盖 6,000 多名成年人的调查中，阿什莉·惠兰斯及合作者（2017）发现，花钱买时间的人报告了更高的生活满意度。",
+      "plainExplain": "说白了：这不是拍脑袋的个人感悟——学者在美、加、丹麦、荷兰四国调查了六千多人，发现愿意花钱外包杂事、把时间买回来的人，生活满意度普遍更高。这句从日常直觉升级为大样本跨国实证证据。",
+      "readingSteps": [
+        {
+          "role": "调查范围介词状语",
+          "en": "Across surveys of over 6,000 adults in four countries,",
+          "zh": "在四国超过 6,000 名成年人的调查中，"
+        },
+        {
+          "role": "主句主谓",
+          "en": "Ashley Whillans and colleagues (2017) found",
+          "zh": "阿什莉·惠兰斯及同事（2017）发现"
+        },
+        {
+          "role": "that 宾语从句嵌套定语从句",
+          "en": "that people who spent money to save time reported higher life satisfaction.",
+          "zh": "花钱节省时间的人报告了更高的生活满意度。"
+        }
+      ],
+      "vocab": [
+        {
+          "word": "colleague",
+          "pos": "n.",
+          "zh": "同事；研究合作者",
+          "note": "科普与学术文章高频表达 X and colleagues，等价于论文引文里的 X et al."
+        },
+        {
+          "word": "satisfaction",
+          "pos": "n.",
+          "zh": "满意度；满足感",
+          "note": "主观幸福感研究的核心测度指标之一，常构成搭配 life satisfaction"
+        }
+      ],
+      "phrases": [
+        {
+          "en": "life satisfaction",
+          "zh": "生活满意度",
+          "note": "心理学与幸福经济学衡量长期主观福祉的标准术语"
+        },
+        {
+          "en": "spend money to do",
+          "zh": "花钱去做某事",
+          "note": "此处 to save time 作目的状语，点明这笔钱买的是时间而非实物"
+        }
+      ],
+      "grammar": [
+        {
+          "label": "宾语从句内部嵌套 who 定语从句",
+          "tag": "长难句拆解",
+          "focus": "that people who spent money to save time reported higher life satisfaction",
+          "body": "读宾语从句时需跳过夹在中间的定语从句 who spent money to save time，直接把主语 people 和谓语 reported 连起来读；注意全句用 found/reported 说明这里还只是调查相关性，为下句因果实验埋下伏笔。"
+        }
+      ]
+    },
+    "p5s4": {
+      "translation": "为了检验因果关系，他们在两个不同的周末给在职成年人各发了 40 美元，结果证明外包讨厌的家务比购买物质商品更能提升幸福感。",
+      "plainExplain": "说白了：光看问卷还不能下定论，因为可能是原本更有钱、更开心的人恰好爱雇保洁；于是研究者直接做对照实验——同一个人这周末拿 40 美元买外卖或请人干杂活，下周末拿 40 美元买东西，结果买时间那周明显更开心。这句漂亮补上了“相关性不等于因果”的实证闭环。",
+      "readingSteps": [
+        {
+          "role": "目的不定式状语",
+          "en": "To test cause and effect,",
+          "zh": "为了检验因果关系，"
+        },
+        {
+          "role": "第一并列谓语",
+          "en": "they gave working adults $40 on two separate weekends",
+          "zh": "他们在两个不同周末发给在职成年人各 40 美元"
+        },
+        {
+          "role": "第二并列谓语与宾语从句",
+          "en": "and showed that outsourcing disliked chores lifted happiness more than buying material goods.",
+          "zh": "并证明外包讨厌的家务比购买物质商品更能提升幸福感。"
+        }
+      ],
+      "vocab": [
+        {
+          "word": "outsource",
+          "pos": "v.",
+          "zh": "外包；花钱委托他人完成",
+          "note": "原为企业管理词，在个人时间经济学里指“花钱把不喜欢且低价值的杂活交给别人做”"
+        },
+        {
+          "word": "chore",
+          "pos": "n.",
+          "zh": "日常家务；琐碎杂活",
+          "note": "常指扫地、洗碗、跑腿等重复且令人心烦的日常杂务"
+        }
+      ],
+      "phrases": [
+        {
+          "en": "cause and effect",
+          "zh": "因果关系",
+          "note": "科学实证核心短语，用来区分“随机实验证明的因果”和“调查里的相关”"
+        },
+        {
+          "en": "material goods",
+          "zh": "物质商品；实物消费品",
+          "note": "指衣服、摆件、书本等有形物品，与 time-saving purchase 构成实验对照"
+        }
+      ],
+      "grammar": [
+        {
+          "label": "并列谓语 + 动名词对称比较结构",
+          "tag": "平行结构",
+          "focus": "outsourcing disliked chores lifted happiness more than buying material goods",
+          "body": "主语 they 回指 Whillans 等研究者，带动 gave 和 showed 两个并列谓语；that 从句中比较双方严格平行，前者为动名词短语 outsourcing disliked chores，后者为 buying material goods，对比一目了然。"
+        }
+      ]
+    },
+    "p6s1": {
+      "translation": "综合来看，这些研究发现把个人财务从居高临下的节俭说教，变成了一道横跨金钱、技能与时间的资源配置题。",
+      "plainExplain": "说白了：理财不是天天苦行僧式地背诵“少喝奶茶多存钱”，而是把你的钱、本事和时间放在同一张棋盘上统筹安排。这句开启收尾段，把前五段四个独立主题拧成一条总主线。",
+      "readingSteps": [
+        {
+          "role": "总结分词短语",
+          "en": "Taken together,",
+          "zh": "综合来看，"
+        },
+        {
+          "role": "主句主谓宾",
+          "en": "these findings turn personal finance",
+          "zh": "这些发现把个人财务"
+        },
+        {
+          "role": "from ... into ... 转化补语",
+          "en": "from moralizing thrift advice into an allocation problem across money, skills, and time.",
+          "zh": "从说教式节俭忠告转化为横跨金钱、技能与时间的资源配置问题。"
+        }
+      ],
+      "vocab": [
+        {
+          "word": "moralizing",
+          "pos": "adj.",
+          "zh": "说教式的；居高临下讲道德的",
+          "note": "带批评意味，讽刺把理财简化成“你穷是因为不够自律/爱乱花”的鸡汤"
+        },
+        {
+          "word": "allocation",
+          "pos": "n.",
+          "zh": "配置；分配",
+          "note": "经济学核心名词，对应动词 allocate，指把有限资源放到边际回报最高之处"
+        }
+      ],
+      "phrases": [
+        {
+          "en": "Taken together",
+          "zh": "综合来看；合在一起看",
+          "note": "经典收尾过渡短语，过去分词短语作状语，逻辑主语为 these findings"
+        },
+        {
+          "en": "turn A from B into C",
+          "zh": "把 A 从 B 转变为 C",
+          "note": "长距离框架结构，先找 turn ... into 就能迅速看清“由旧变新”的逻辑"
+        }
+      ],
+      "grammar": [
+        {
+          "label": "过去分词短语作状语 + turn A from B into C 转化框架",
+          "tag": "长难句拆解",
+          "focus": "turn personal finance from moralizing thrift advice into an allocation problem across money, skills, and time",
+          "body": "句首 Taken together 省略了被动引导词 (When they are)，逻辑主语与主句主语 these findings 一致；谓语结构 turn A from B into C 跨度较长，先锚定 from 与 into 即可把对比边界切得一清二楚。"
+        }
+      ]
+    },
+    "p6s2": {
+      "translation": "好的财务规则尊重人类行为的局限，通过自动储蓄、按通胀校正收益以及诚实给隐性时间成本标价来落地。",
+      "plainExplain": "说白了：靠谱的财务习惯不是拼命考验意志力，而是干脆设好发薪自动定投、算清真实购买力、别拿宝贵时间去换微薄折扣。这句把前面三组实证直接翻译成三条可执行原则。",
+      "readingSteps": [
+        {
+          "role": "主句主干",
+          "en": "Good financial rules respect behavioral limits",
+          "zh": "好的财务规则尊重行为局限"
+        },
+        {
+          "role": "by 方式状语（三项并列动名词）",
+          "en": "by automating savings, adjusting returns for inflation, and pricing hidden time costs honestly.",
+          "zh": "——通过自动化储蓄、按通胀调整收益，以及诚实地为隐性时间成本定价。"
+        }
+      ],
+      "vocab": [
+        {
+          "word": "automate",
+          "pos": "v.",
+          "zh": "使自动化；设为自动执行",
+          "note": "呼应 SMarT 计划核心：用系统默认动作取代每月一次的意志力煎熬"
+        },
+        {
+          "word": "price",
+          "pos": "v.",
+          "zh": "给……定价；标明代价",
+          "note": "名转动用法，此处指在心里给原本免费看待的时间算出真实成本"
+        }
+      ],
+      "phrases": [
+        {
+          "en": "behavioral limits",
+          "zh": "行为局限；人性心理边界",
+          "note": "指当下偏误、损失厌恶等普遍存在的认知与自控上限"
+        },
+        {
+          "en": "adjust A for B",
+          "zh": "根据 B 对 A 进行校正/调整",
+          "note": "统计与金融必会搭配，adjust returns for inflation 即“扣除通胀算出实际回报”"
+        }
+      ],
+      "grammar": [
+        {
+          "label": "by + 三项平行动名词作方式状语",
+          "tag": "平行结构",
+          "focus": "by automating savings, adjusting returns for inflation, and pricing hidden time costs honestly",
+          "body": "介词 by 一次性统领三个并列动名词短语 automating...、adjusting... 与 pricing...，准确回扣前文 P3 储蓄自动化、P4 费雪通胀校正与 P5 时间定价三大核心板块。"
+        }
+      ]
+    },
+    "p6s3": {
+      "translation": "这些工具都无法抹去现实的硬约束：一个入不敷出、靠每笔工资勉强糊口的低收入家庭，既很难外包家务，也无法把现金锁进剧烈波动的股市。",
+      "plainExplain": "说白了：经济学最忌讳“何不食肉糜”——如果一个家庭月底连房租都紧巴巴，你让人家去雇人做家务或买长期股票就是站着说话不腰疼。这句主动亮明整套工具的适用前提与收入约束边界。",
+      "readingSteps": [
+        {
+          "role": "否定主句",
+          "en": "None of these tools erase real constraints:",
+          "zh": "这些工具没有哪一种能消除现实约束："
+        },
+        {
+          "role": "冒号后实例主语（含分词定语）",
+          "en": "a low-income household living paycheck to paycheck",
+          "zh": "一个靠每张工资单勉强周转的低收入家庭"
+        },
+        {
+          "role": "否定谓语与双项并列动作",
+          "en": "cannot easily outsource chores or lock up cash in volatile stocks.",
+          "zh": "既难以轻松外包家务，也无法把现金锁进高波动股票里。"
+        }
+      ],
+      "vocab": [
+        {
+          "word": "constraint",
+          "pos": "n.",
+          "zh": "约束；硬性限制条件",
+          "note": "经济学高频词，budget constraint（预算约束）决定了选择空间的真实边界"
+        },
+        {
+          "word": "volatile",
+          "pos": "adj.",
+          "zh": "剧烈波动的；不稳定的",
+          "note": "对应前文名词 volatility，形容股票短期可能大幅回调的风险特性"
+        }
+      ],
+      "phrases": [
+        {
+          "en": "live paycheck to paycheck",
+          "zh": "月光；靠每期工资勉强维持生计",
+          "note": "地道美式财经短语，形容毫无储蓄缓冲、一断薪就付不起账单的财务状态"
+        },
+        {
+          "en": "lock up cash",
+          "zh": "把现金锁死/长期套牢",
+          "note": "动词短语，指资金失去短期流动性，急用时无法按合理价格变现"
+        }
+      ],
+      "grammar": [
+        {
+          "label": "现在分词作后置定语 + 否定句中 or 连接两项并列动作",
+          "tag": "限定词避坑",
+          "focus": "a low-income household living paycheck to paycheck cannot easily outsource chores or lock up cash",
+          "body": "冒号后现在分词短语 living paycheck to paycheck 后置修饰 household；否定情态动词 cannot 后用 or 连接 outsource 和 lock up，译为“既不能……也不能……”，同时副词 easily 留出分寸，不把现实说死。"
+        }
+      ]
+    },
+    "p6s4": {
+      "translation": "尽管如此，用同一副经济学透镜去审视学费、加薪、利率与闲暇时间，会让你看清究竟是哪些悄无声息的权衡取舍塑造了人的一生。",
+      "plainExplain": "说白了：哪怕起点不同、预算有松有紧，一旦你学会把学费、涨薪、利息和空闲时间放到同一把“隐性代价”尺子上衡量，人生里那些最容易被忽略的大分水岭就会清晰浮现。这句稳稳收束全篇，既不鸡汤，又有余味。",
+      "readingSteps": [
+        {
+          "role": "转折副词与动名词主语",
+          "en": "Still, seeing tuition, pay raises, interest rates, and spare hours through the same economic lens",
+          "zh": "尽管如此，透过同一副经济学透镜来看待学费、加薪、利率和空闲时间"
+        },
+        {
+          "role": "主句谓语",
+          "en": "reveals",
+          "zh": "会揭示出"
+        },
+        {
+          "role": "which 宾语从句",
+          "en": "which quiet trade-offs actually shape a lifetime.",
+          "zh": "究竟是哪些无声的权衡取舍真正在塑造一生。"
+        }
+      ],
+      "vocab": [
+        {
+          "word": "lens",
+          "pos": "n.",
+          "zh": "透镜；观察视角",
+          "note": "学术评论常用隐喻，through the same economic lens 意为“用同一套经济学分析框架审视”"
+        },
+        {
+          "word": "trade-off",
+          "pos": "n.",
+          "zh": "权衡取舍；此消彼长的代价",
+          "note": "与第 1 课首尾呼应的经济学基石词，指得到一样必然放弃另一样"
+        }
+      ],
+      "phrases": [
+        {
+          "en": "through the same lens",
+          "zh": "透过同一视角/同一套分析框架",
+          "note": "强调看似零散的生活财务选择背后遵循同一套成本与激励规律"
+        },
+        {
+          "en": "spare hours",
+          "zh": "空闲时间；可支配余暇",
+          "note": "用 hours 替代抽象的 time，呼应前文“按小时给时间标价”的思路"
+        }
+      ],
+      "grammar": [
+        {
+          "label": "超长动名词主语 + which 引导宾语从句",
+          "tag": "长难句拆解",
+          "focus": "seeing tuition, pay raises, interest rates, and spare hours through the same economic lens reveals",
+          "body": "Still 放在句首表温和转折“即便存在现实约束”；主语是动名词短语 seeing ... lens（管辖四个并列宾语），故谓语 reveals 用第三人称单数，后接 which 引导的宾语从句作揭示的内容。"
+        }
+      ]
+    }
+  },
+  "visuals": [
+    {
+      "id": "human-capital-inflation-lab",
+      "title": "人生财务双账本：人力资本回本测算 & 费雪实际收益试算",
+      "kind": "interactive",
+      "badge": "交互测算",
+      "anchorPara": "P1",
+      "summary": "切换两个标签页动手调参数：① 测算读研/脱产进修时“显性学费 + 隐性放弃收入”的真实成本与回本年限（含退学风险开关）；② 调名义利率与通胀率，直观验证 4% 存款遇 5% 通胀时的货币幻觉。",
+      "height": 420,
+      "css": "\n.lab{display:flex;flex-direction:column;gap:10px;padding:10px;color:var(--foreground);font-family:-apple-system,BlinkMacSystemFont,'PingFang SC',sans-serif;}\n.tabs{display:grid;grid-template-columns:1fr 1fr;gap:6px;}\n.tabs button{min-height:36px;padding:6px 10px;border-radius:9px;border:1px solid var(--border);background:var(--card);color:var(--muted-foreground);font-size:12px;font-weight:650;cursor:pointer;transition:all .15s;}\n.tabs button.on{background:var(--primary);border-color:var(--primary);color:var(--primary-foreground);}\n.pane{display:none;flex-direction:column;gap:10px;}\n.pane.on{display:flex;}\n.controls{display:grid;grid-template-columns:1fr 1fr;gap:8px;padding:10px;border:1px solid var(--border);border-radius:10px;background:var(--card);}\n.ctrl{display:flex;flex-direction:column;gap:4px;}\n.ctrl-top{display:flex;justify-content:space-between;align-items:center;font-size:11.5px;color:var(--muted-foreground);}\n.ctrl-top strong{color:var(--foreground);font-variant-numeric:tabular-nums;}\n.ctrl input[type=range]{width:100%;accent-color:var(--primary);cursor:pointer;}\n.toggle-row{grid-column:1 / -1;display:flex;justify-content:space-between;align-items:center;gap:8px;padding-top:4px;border-top:1px dashed var(--border);}\n.drop-btn{min-height:32px;padding:4px 10px;border-radius:999px;border:1px solid var(--border);background:var(--secondary);color:var(--foreground);font-size:11.5px;font-weight:600;cursor:pointer;}\n.drop-btn.active{background:color-mix(in srgb,var(--error) 15%,var(--card));border-color:var(--error);color:var(--error);}\n.bar-box{padding:10px;border:1px solid var(--border);border-radius:10px;background:var(--card);display:flex;flex-direction:column;gap:7px;}\n.bar-head{display:flex;justify-content:space-between;font-size:11.5px;color:var(--muted-foreground);}\n.stack-bar{height:22px;border-radius:7px;overflow:hidden;display:flex;background:var(--secondary);border:1px solid var(--border);}\n.seg-tuition{background:var(--primary);transition:width .2s;}\n.seg-foregone{background:var(--warning);transition:width .2s;}\n.legend{display:flex;gap:12px;flex-wrap:wrap;font-size:11px;color:var(--muted-foreground);}\n.leg-dot{display:inline-block;width:9px;height:9px;border-radius:3px;margin-right:4px;vertical-align:middle;}\n.stats{display:grid;grid-template-columns:repeat(3,1fr);gap:6px;}\n.stat{padding:8px 6px;border-radius:8px;background:color-mix(in srgb,var(--secondary) 65%,var(--card));border:1px solid var(--border);text-align:center;}\n.stat small{display:block;font-size:10.5px;color:var(--muted-foreground);margin-bottom:2px;}\n.stat strong{font-size:14px;font-variant-numeric:tabular-nums;color:var(--foreground);}\n.dual-bars{display:flex;flex-direction:column;gap:8px;}\n.d-row{display:flex;flex-direction:column;gap:3px;}\n.d-label{display:flex;justify-content:space-between;font-size:11.5px;color:var(--muted-foreground);}\n.d-label strong{color:var(--foreground);font-variant-numeric:tabular-nums;}\n.d-track{height:16px;border-radius:6px;background:var(--secondary);overflow:hidden;border:1px solid var(--border);}\n.d-fill{height:100%;border-radius:5px;transition:width .2s;}\n.verdict{padding:9px 11px;border-radius:9px;border-left:3px solid var(--primary);background:color-mix(in srgb,var(--primary) 9%,transparent);font-size:12px;line-height:1.58;}\n.verdict.bad{border-left-color:var(--error);background:color-mix(in srgb,var(--error) 10%,transparent);}\n.verdict.good{border-left-color:var(--success);background:color-mix(in srgb,var(--success) 10%,transparent);}\n.note{margin:0;font-size:10.5px;color:var(--muted-foreground);line-height:1.45;}\n@media (max-width:420px){.controls{grid-template-columns:1fr;}}\n",
+      "html": "\n<div class=\"lab\">\n  <div class=\"tabs\" role=\"tablist\">\n    <button type=\"button\" id=\"tabHc\" class=\"on\" role=\"tab\" aria-selected=\"true\">① 人力资本真实成本（Becker）</button>\n    <button type=\"button\" id=\"tabInf\" role=\"tab\" aria-selected=\"false\">② 货币幻觉与费雪实际收益</button>\n  </div>\n\n  <div id=\"paneHc\" class=\"pane on\">\n    <div class=\"controls\">\n      <div class=\"ctrl\">\n        <div class=\"ctrl-top\"><span>每年显性学费</span><strong id=\"vTuition\">$20k</strong></div>\n        <input type=\"range\" id=\"rTuition\" min=\"5\" max=\"50\" step=\"5\" value=\"20\" aria-label=\"每年显性学费\">\n      </div>\n      <div class=\"ctrl\">\n        <div class=\"ctrl-top\"><span>放弃的当前年薪</span><strong id=\"vSalary\">$60k</strong></div>\n        <input type=\"range\" id=\"rSalary\" min=\"20\" max=\"100\" step=\"5\" value=\"60\" aria-label=\"放弃的当前年薪\">\n      </div>\n      <div class=\"ctrl\">\n        <div class=\"ctrl-top\"><span>脱产求学年限</span><strong id=\"vYears\">2 年</strong></div>\n        <input type=\"range\" id=\"rYears\" min=\"1\" max=\"4\" step=\"1\" value=\"2\" aria-label=\"脱产求学年限\">\n      </div>\n      <div class=\"ctrl\">\n        <div class=\"ctrl-top\"><span>毕业后年薪增量</span><strong id=\"vGain\">+$20k/年</strong></div>\n        <input type=\"range\" id=\"rGain\" min=\"0\" max=\"40\" step=\"2\" value=\"20\" aria-label=\"毕业后年薪增量\">\n      </div>\n      <div class=\"toggle-row\">\n        <span style=\"font-size:11.5px;color:var(--muted-foreground);\">拖动滑块看“隐性工资”占比，或测试半途退学后果：</span>\n        <button type=\"button\" id=\"dropBtn\" class=\"drop-btn\" aria-pressed=\"false\">模拟中途退学：关</button>\n      </div>\n    </div>\n\n    <div class=\"bar-box\">\n      <div class=\"bar-head\"><span>总投资构成（明面学费 vs 隐性放弃收入）</span><strong id=\"hcRatio\">隐性成本占 75%</strong></div>\n      <div class=\"stack-bar\"><div class=\"seg-tuition\" id=\"segT\"></div><div class=\"seg-foregone\" id=\"segF\"></div></div>\n      <div class=\"legend\">\n        <span><i class=\"leg-dot\" style=\"background:var(--primary);\"></i>直接学费 <b id=\"legT\">$40k</b></span>\n        <span><i class=\"leg-dot\" style=\"background:var(--warning);\"></i>放弃收入 <b id=\"legF\">$120k</b></span>\n      </div>\n    </div>\n\n    <div class=\"stats\">\n      <div class=\"stat\"><small>真实总投入</small><strong id=\"hcTotal\">$160k</strong></div>\n      <div class=\"stat\"><small>不计利息回本期</small><strong id=\"hcPayback\">8.0 年</strong></div>\n      <div class=\"stat\"><small>隐性成本倍数</small><strong id=\"hcMult\">3.0× 学费</strong></div>\n    </div>\n\n    <div class=\"verdict\" id=\"hcVerdict\"></div>\n    <p class=\"note\">提示：默认参数对应正文第 1 段算例（两年学费 $40k + 放弃年薪 $60k×2）；以上为教学简算模型（未含复利折现与学贷利息），用于演示 Becker (1964) 的机会成本核算逻辑。</p>\n  </div>\n\n  <div id=\"paneInf\" class=\"pane\">\n    <div class=\"controls\">\n      <div class=\"ctrl\">\n        <div class=\"ctrl-top\"><span>名义年化收益率 (i)</span><strong id=\"vNom\">4.0%</strong></div>\n        <input type=\"range\" id=\"rNom\" min=\"0\" max=\"10\" step=\"0.5\" value=\"4\" aria-label=\"名义年化收益率\">\n      </div>\n      <div class=\"ctrl\">\n        <div class=\"ctrl-top\"><span>年通货膨胀率 (π)</span><strong id=\"vPi\">5.0%</strong></div>\n        <input type=\"range\" id=\"rPi\" min=\"0\" max=\"10\" step=\"0.5\" value=\"5\" aria-label=\"年通货膨胀率\">\n      </div>\n      <div class=\"ctrl\" style=\"grid-column:1 / -1;\">\n        <div class=\"ctrl-top\"><span>持有年限（初始本金 $100,000）</span><strong id=\"vHor\">10 年</strong></div>\n        <input type=\"range\" id=\"rHor\" min=\"1\" max=\"30\" step=\"1\" value=\"10\" aria-label=\"持有年限\">\n      </div>\n    </div>\n\n    <div class=\"stats\">\n      <div class=\"stat\"><small>近似实际利率 (i−π)</small><strong id=\"sApprox\">-1.0%</strong></div>\n      <div class=\"stat\"><small>精确费雪实际利率</small><strong id=\"sExact\">-0.95%</strong></div>\n      <div class=\"stat\"><small>期末真实购买力</small><strong id=\"sRealEnd\">$90,881</strong></div>\n    </div>\n\n    <div class=\"bar-box\">\n      <div class=\"dual-bars\">\n        <div class=\"d-row\">\n          <div class=\"d-label\"><span>账面名义金额（货币幻觉看到的数字）</span><strong id=\"nomAmt\">$148,024</strong></div>\n          <div class=\"d-track\"><div class=\"d-fill\" id=\"barNom\" style=\"background:var(--primary);\"></div></div>\n        </div>\n        <div class=\"d-row\">\n          <div class=\"d-label\"><span>折算回今日物价的真实购买力</span><strong id=\"realAmt\">$90,881</strong></div>\n          <div class=\"d-track\"><div class=\"d-fill\" id=\"barReal\" style=\"background:var(--error);\"></div></div>\n        </div>\n      </div>\n    </div>\n\n    <div class=\"verdict\" id=\"infVerdict\"></div>\n    <p class=\"note\">提示：默认 4% 名义利率对比 5% 通胀率对应正文第 4 段算例；教学公式演示费雪精确式 r = (1+i)/(1+π) − 1 与近似式 r ≈ i − π，不代表对未来市场回报的预测。</p>\n  </div>\n</div>\n",
+      "js": "\nconst tabHc = document.getElementById('tabHc');\nconst tabInf = document.getElementById('tabInf');\nconst paneHc = document.getElementById('paneHc');\nconst paneInf = document.getElementById('paneInf');\n\nfunction setTab(mode) {\n  const isHc = mode === 'hc';\n  tabHc.classList.toggle('on', isHc);\n  tabInf.classList.toggle('on', !isHc);\n  tabHc.setAttribute('aria-selected', String(isHc));\n  tabInf.setAttribute('aria-selected', String(!isHc));\n  paneHc.classList.toggle('on', isHc);\n  paneInf.classList.toggle('on', !isHc);\n}\ntabHc.addEventListener('click', () => setTab('hc'));\ntabInf.addEventListener('click', () => setTab('inf'));\n\nlet dropped = false;\nconst rTuition = document.getElementById('rTuition');\nconst rSalary = document.getElementById('rSalary');\nconst rYears = document.getElementById('rYears');\nconst rGain = document.getElementById('rGain');\nconst dropBtn = document.getElementById('dropBtn');\n\nfunction renderHc() {\n  const tYr = Number(rTuition.value);\n  const sal = Number(rSalary.value);\n  const yrs = Number(rYears.value);\n  const gain = Number(rGain.value);\n  const effYrs = dropped ? Math.max(1, yrs * 0.5) : yrs;\n  const totalT = Math.round(tYr * effYrs);\n  const totalF = Math.round(sal * effYrs);\n  const total = totalT + totalF;\n  const fShare = Math.round((totalF / total) * 100);\n\n  document.getElementById('vTuition').textContent = '$' + tYr + 'k/年';\n  document.getElementById('vSalary').textContent = '$' + sal + 'k/年';\n  document.getElementById('vYears').textContent = yrs + ' 年';\n  document.getElementById('vGain').textContent = dropped ? '$0（无文凭溢价）' : '+$' + gain + 'k/年';\n  dropBtn.classList.toggle('active', dropped);\n  dropBtn.setAttribute('aria-pressed', String(dropped));\n  dropBtn.textContent = dropped ? '模拟中途退学：开' : '模拟中途退学：关';\n\n  document.getElementById('segT').style.width = (100 - fShare) + '%';\n  document.getElementById('segF').style.width = fShare + '%';\n  document.getElementById('hcRatio').textContent = '隐性放弃收入占 ' + fShare + '%';\n  document.getElementById('legT').textContent = '$' + totalT + 'k';\n  document.getElementById('legF').textContent = '$' + totalF + 'k';\n  document.getElementById('hcTotal').textContent = '$' + total + 'k';\n  document.getElementById('hcMult').textContent = (totalF / Math.max(1, totalT)).toFixed(1) + '× 学费';\n\n  const payEl = document.getElementById('hcPayback');\n  const verd = document.getElementById('hcVerdict');\n  if (dropped || gain <= 0) {\n    payEl.textContent = '无法回本';\n    payEl.style.color = 'var(--error)';\n    verd.className = 'verdict bad';\n    verd.innerHTML = dropped\n      ? '<strong>半途而废陷阱：</strong>你已经付出了约 <strong>$' + total + 'k</strong> 的学费与隐性工资成本（并可能背上助学贷款），却因未拿到毕业证而拿不到任何薪资溢价——这是人力资本投资里最伤元气的情形。'\n      : '<strong>零溢价预警：</strong>如果所选领域在毕业后无法带来稳定薪资增量，即便拿到学位，<strong>$' + total + 'k</strong> 的显性与隐性投入也难以跨过回本门槛。';\n  } else {\n    const pb = total / gain;\n    payEl.textContent = pb.toFixed(1) + ' 年';\n    if (pb <= 8) {\n      payEl.style.color = 'var(--success)';\n      verd.className = 'verdict good';\n      verd.innerHTML = '<strong>清晰跨过门槛：</strong>虽然真实总投入高达 <strong>$' + total + 'k</strong>（其中隐性工资占 <strong>' + fShare + '%</strong>），但每年 <strong>+$' + gain + 'k</strong> 的增益约 <strong>' + pb.toFixed(1) + ' 年</strong>即可回本；职业越早期投入，后续复利窗口越长。';\n    } else if (pb <= 16) {\n      payEl.style.color = 'var(--warning)';\n      verd.className = 'verdict';\n      verd.innerHTML = '<strong>回本偏慢，须慎算利息与年龄：</strong>不计贷款利息已需 <strong>' + pb.toFixed(1) + ' 年</strong>才刚打平，一旦加上学贷利息与少积累的职场资历，净收益将明显收窄。';\n    } else {\n      payEl.style.color = 'var(--error)';\n      verd.className = 'verdict bad';\n      verd.innerHTML = '<strong>高成本低回报警示：</strong>仅靠每年 +$' + gain + 'k 的工资增幅，要 <strong>' + pb.toFixed(1) + ' 年</strong>才能填平 $' + total + 'k 的成本坑；对高学费低薪领域务必核算清楚再举债。';\n    }\n  }\n}\n\n[rTuition, rSalary, rYears, rGain].forEach(el => el.addEventListener('input', renderHc));\ndropBtn.addEventListener('click', () => { dropped = !dropped; renderHc(); });\n\nconst rNom = document.getElementById('rNom');\nconst rPi = document.getElementById('rPi');\nconst rHor = document.getElementById('rHor');\n\nfunction fmtUSD(n) {\n  return '$' + Math.round(n).toLocaleString('en-US');\n}\n\nfunction renderInf() {\n  const nom = Number(rNom.value);\n  const pi = Number(rPi.value);\n  const hor = Number(rHor.value);\n  document.getElementById('vNom').textContent = nom.toFixed(1) + '%';\n  document.getElementById('vPi').textContent = pi.toFixed(1) + '%';\n  document.getElementById('vHor').textContent = hor + ' 年';\n\n  const approx = nom - pi;\n  const exact = (((1 + nom / 100) / (1 + pi / 100)) - 1) * 100;\n  const nomEnd = 100000 * Math.pow(1 + nom / 100, hor);\n  const realEnd = nomEnd / Math.pow(1 + pi / 100, hor);\n\n  const sApprox = document.getElementById('sApprox');\n  const sExact = document.getElementById('sExact');\n  const sRealEnd = document.getElementById('sRealEnd');\n  sApprox.textContent = (approx >= 0 ? '+' : '') + approx.toFixed(1) + '%';\n  sExact.textContent = (exact >= 0 ? '+' : '') + exact.toFixed(2) + '%';\n  sRealEnd.textContent = fmtUSD(realEnd);\n\n  const color = exact < -0.01 ? 'var(--error)' : (exact > 0.01 ? 'var(--success)' : 'var(--warning)');\n  sApprox.style.color = color;\n  sExact.style.color = color;\n  sRealEnd.style.color = color;\n\n  const maxVal = Math.max(120000, nomEnd, realEnd);\n  document.getElementById('nomAmt').textContent = fmtUSD(nomEnd);\n  document.getElementById('realAmt').textContent = fmtUSD(realEnd);\n  document.getElementById('barNom').style.width = Math.min(100, (nomEnd / maxVal) * 100).toFixed(1) + '%';\n  const barReal = document.getElementById('barReal');\n  barReal.style.width = Math.min(100, (realEnd / maxVal) * 100).toFixed(1) + '%';\n  barReal.style.background = color;\n\n  const infV = document.getElementById('infVerdict');\n  if (exact < -0.01) {\n    const lossPct = ((1 - realEnd / 100000) * 100).toFixed(1);\n    infV.className = 'verdict bad';\n    infV.innerHTML = '<strong>货币幻觉正在生效：</strong>' + hor + ' 年后账面余额涨到 <strong>' + fmtUSD(nomEnd) + '</strong>，看似赚了钱；但扣除 ' + pi.toFixed(1) + '% 通胀后，真实购买力反而缩水了 <strong>' + lossPct + '%</strong>（仅值今日 ' + fmtUSD(realEnd) + '）。';\n  } else if (exact > 0.01) {\n    const gainPct = (((realEnd / 100000) - 1) * 100).toFixed(1);\n    infV.className = 'verdict good';\n    infV.innerHTML = '<strong>跑赢通胀：</strong>名义回报覆盖了物价上涨，' + hor + ' 年后真实购买力净增 <strong>+' + gainPct + '%</strong>（值今日 ' + fmtUSD(realEnd) + '）。但请记住：高收益资产往往伴随短期波动，应急现金仍需留足稳健缓冲。';\n  } else {\n    infV.className = 'verdict';\n    infV.innerHTML = '<strong>购买力刚好打平：</strong>' + hor + ' 年后账面涨到 <strong>' + fmtUSD(nomEnd) + '</strong>，实际能买到的东西与今天的 $100,000 基本持平，没有真实增值。';\n  }\n}\n\n[rNom, rPi, rHor].forEach(el => el.addEventListener('input', renderInf));\nrenderHc();\nrenderInf();\n"
+    },
+    {
+      "id": "life-finance-evidence-map",
+      "title": "人生经济学四大支柱：真实研究证据与现实边界一览",
+      "kind": "svg",
+      "badge": "实证图谱",
+      "anchorPara": "P3",
+      "summary": "汇总本课四项核心经济学框架与实证数字（Becker 人力资本、Thaler & Benartzi 明日多存 3.5%→13.6%、费雪实际利率、Whillans 等花钱买时间），并标注各自的适用边界。",
+      "svg": "<svg viewBox=\"0 0 560 350\" xmlns=\"http://www.w3.org/2000/svg\" font-family=\"-apple-system,BlinkMacSystemFont,'PingFang SC',sans-serif\">\n  <rect x=\"12\" y=\"10\" width=\"536\" height=\"32\" rx=\"8\" fill=\"var(--primary)\" fill-opacity=\"0.12\" stroke=\"var(--primary)\" stroke-opacity=\"0.42\"/>\n  <text x=\"280\" y=\"31\" text-anchor=\"middle\" font-size=\"13.5\" font-weight=\"700\" fill=\"var(--primary)\">个人财务 = 金钱 × 技能 × 时间的跨期资源配置</text>\n\n  <!-- Card 1: Human Capital -->\n  <rect x=\"12\" y=\"52\" width=\"260\" height=\"118\" rx=\"10\" fill=\"var(--card)\" stroke=\"var(--border)\"/>\n  <rect x=\"12\" y=\"52\" width=\"260\" height=\"26\" rx=\"10\" fill=\"var(--primary)\" fill-opacity=\"0.10\"/>\n  <text x=\"24\" y=\"69\" font-size=\"12\" font-weight=\"700\" fill=\"var(--primary)\">1. 人力资本投资（Becker 1964）</text>\n  <text x=\"24\" y=\"93\" font-size=\"11\" fill=\"var(--foreground)\">两年读研算例：学费 $40k + 放弃年薪 $120k</text>\n  <rect x=\"24\" y=\"101\" width=\"56\" height=\"14\" rx=\"3\" fill=\"var(--primary)\" fill-opacity=\"0.85\"/>\n  <rect x=\"82\" y=\"101\" width=\"170\" height=\"14\" rx=\"3\" fill=\"var(--warning)\" fill-opacity=\"0.82\"/>\n  <text x=\"52\" y=\"111\" text-anchor=\"middle\" font-size=\"9.5\" font-weight=\"700\" fill=\"var(--primary-foreground)\">$40k</text>\n  <text x=\"167\" y=\"111\" text-anchor=\"middle\" font-size=\"9.5\" font-weight=\"700\" fill=\"var(--foreground)\">隐性放弃收入 $120k (75%)</text>\n  <text x=\"24\" y=\"133\" font-size=\"10.5\" fill=\"var(--muted-foreground)\">• 早期技能复利期长，但绝非每张文凭都稳赚</text>\n  <text x=\"24\" y=\"149\" font-size=\"10.5\" fill=\"var(--muted-foreground)\">• 边界：谨防半途退学与高学费低薪专业债务坑</text>\n\n  <!-- Card 2: Save More Tomorrow -->\n  <rect x=\"288\" y=\"52\" width=\"260\" height=\"118\" rx=\"10\" fill=\"var(--card)\" stroke=\"var(--border)\"/>\n  <rect x=\"288\" y=\"52\" width=\"260\" height=\"26\" rx=\"10\" fill=\"var(--success)\" fill-opacity=\"0.11\"/>\n  <text x=\"300\" y=\"69\" font-size=\"11.5\" font-weight=\"700\" fill=\"var(--success)\">2. 明日多存（Thaler &amp; Benartzi 2004）</text>\n  <text x=\"300\" y=\"92\" font-size=\"10.5\" fill=\"var(--foreground)\">锁定未来加薪自动储蓄，绕开当下偏误与损失厌恶</text>\n  <!-- Mini rising bars: 3.5% to 13.6% -->\n  <rect x=\"304\" y=\"123\" width=\"30\" height=\"14\" rx=\"3\" fill=\"var(--muted-foreground)\" fill-opacity=\"0.45\"/>\n  <text x=\"319\" y=\"119\" text-anchor=\"middle\" font-size=\"10\" font-weight=\"700\" fill=\"var(--muted-foreground)\">3.5%</text>\n  <text x=\"319\" y=\"148\" text-anchor=\"middle\" font-size=\"9.5\" fill=\"var(--muted-foreground)\">入组前</text>\n  <rect x=\"350\" y=\"114\" width=\"30\" height=\"23\" rx=\"3\" fill=\"var(--success)\" fill-opacity=\"0.42\"/>\n  <rect x=\"396\" y=\"105\" width=\"30\" height=\"32\" rx=\"3\" fill=\"var(--success)\" fill-opacity=\"0.66\"/>\n  <rect x=\"442\" y=\"97\" width=\"36\" height=\"40\" rx=\"3\" fill=\"var(--success)\" fill-opacity=\"0.92\"/>\n  <text x=\"460\" y=\"93\" text-anchor=\"middle\" font-size=\"10.5\" font-weight=\"700\" fill=\"var(--success)\">13.6%</text>\n  <text x=\"460\" y=\"148\" text-anchor=\"middle\" font-size=\"9.5\" fill=\"var(--success)\">40个月后</text>\n  <text x=\"492\" y=\"116\" font-size=\"10\" fill=\"var(--muted-foreground)\">实发工资</text>\n  <text x=\"492\" y=\"130\" font-size=\"10\" fill=\"var(--muted-foreground)\">从未下降</text>\n  <text x=\"300\" y=\"162\" font-size=\"10\" fill=\"var(--muted-foreground)\">来源：JPE 2004 工厂实地研究（参与者平均储蓄率）</text>\n\n  <!-- Card 3: Real vs Nominal / Fisher -->\n  <rect x=\"12\" y=\"180\" width=\"260\" height=\"112\" rx=\"10\" fill=\"var(--card)\" stroke=\"var(--border)\"/>\n  <rect x=\"12\" y=\"180\" width=\"260\" height=\"26\" rx=\"10\" fill=\"var(--warning)\" fill-opacity=\"0.13\"/>\n  <text x=\"24\" y=\"197\" font-size=\"12\" font-weight=\"700\" fill=\"var(--warning)\">3. 货币幻觉与费雪实际收益</text>\n  <rect x=\"24\" y=\"214\" width=\"236\" height=\"26\" rx=\"6\" fill=\"var(--error)\" fill-opacity=\"0.10\" stroke=\"var(--error)\" stroke-opacity=\"0.35\"/>\n  <text x=\"142\" y=\"231\" text-anchor=\"middle\" font-size=\"11\" font-weight=\"700\" fill=\"var(--error)\">4% 名义存款 − 5% 年通胀 ≈ −1% 真实购买力</text>\n  <text x=\"24\" y=\"257\" font-size=\"10.5\" fill=\"var(--foreground)\">• 长期对冲：生产性技能、分散权益、实物资产</text>\n  <text x=\"24\" y=\"273\" font-size=\"10.5\" fill=\"var(--muted-foreground)\">• 边界：高收益带短期波动，应急储备不能冒此险</text>\n\n  <!-- Card 4: Buying Time -->\n  <rect x=\"288\" y=\"180\" width=\"260\" height=\"112\" rx=\"10\" fill=\"var(--card)\" stroke=\"var(--border)\"/>\n  <rect x=\"288\" y=\"180\" width=\"260\" height=\"26\" rx=\"10\" fill=\"var(--primary)\" fill-opacity=\"0.11\"/>\n  <text x=\"300\" y=\"197\" font-size=\"11.5\" font-weight=\"700\" fill=\"var(--primary)\">4. 花钱买时间（Whillans 等 2017）</text>\n  <text x=\"300\" y=\"221\" font-size=\"10.5\" fill=\"var(--foreground)\">• 4 国逾 6,000 人调查：花钱买时间 → 满意度更高</text>\n  <text x=\"300\" y=\"238\" font-size=\"10.5\" fill=\"var(--foreground)\">• $40 双周末对照实验：外包讨厌杂务 &gt; 买实物</text>\n  <text x=\"300\" y=\"256\" font-size=\"10.5\" fill=\"var(--muted-foreground)\">• 警惕：绕城 20 分钟省 $5 反而把时薪压过底线</text>\n  <text x=\"300\" y=\"273\" font-size=\"10.5\" fill=\"var(--muted-foreground)\">• 边界：前提是基本收支有余量，非强制消费</text>\n\n  <!-- Bottom boundary banner -->\n  <rect x=\"12\" y=\"302\" width=\"536\" height=\"38\" rx=\"9\" fill=\"var(--secondary)\" stroke=\"var(--border)\"/>\n  <text x=\"280\" y=\"319\" text-anchor=\"middle\" font-size=\"11.5\" font-weight=\"700\" fill=\"var(--foreground)\">清醒边界：没有任何理财规则能抹去真实收入约束</text>\n  <text x=\"280\" y=\"334\" text-anchor=\"middle\" font-size=\"10.5\" fill=\"var(--muted-foreground)\">月光家庭无法轻易外包家务或承受股市波动，但认清隐性代价能帮人把每一分余量用在刀刃上</text>\n</svg>"
+    }
+  ],
+  "queued": true,
+  "answers": {},
+  "notes": [],
+  "addedAt": "2026-12-21T00:33:36.649204+08:00"
+}

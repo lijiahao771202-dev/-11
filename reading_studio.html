@@ -7,7 +7,7 @@
   <script>
     try {
       const savedTheme = localStorage.getItem('reading-studio.theme.v1');
-      if (['light','cloud','paper','cream','linen','oat','sepia','sand','apricot','peach','rose','lavender','mint','sage','matcha','mist','glacier','sky','silver','dark','forest','dusk','nord','espresso','crimson','plum','eink','obsidian'].includes(savedTheme)) {
+      if (['light','cloud','paper','cream','linen','oat','sepia','sand','apricot','peach','rose','lavender','mint','sage','matcha','mist','glacier','sky','silver','ivory','celadon','champagne','cashmere','wisteria','camellia','dark','forest','dusk','nord','espresso','crimson','plum','eink','obsidian','abyss','indigo','olive','amber','terracotta','jade','violet','slate','charcoal','midnight','velvet','mahogany','sapphire','aubergine','bronze','onyx'].includes(savedTheme)) {
         document.documentElement.dataset.theme = savedTheme;
       }
       const savedTypo = JSON.parse(localStorage.getItem('reading-studio.typography.v1') || 'null');
@@ -258,7 +258,14 @@
             <button type="button" data-theme-choice="glacier" aria-pressed="false" title="清冽冰川浅蓝"><i class="theme-swatch swatch-glacier" aria-hidden="true"></i><span>冰川</span></button>
             <button type="button" data-theme-choice="sky" aria-pressed="false" title="清爽晴蓝"><i class="theme-swatch swatch-sky" aria-hidden="true"></i><span>晴蓝</span></button>
             <button type="button" data-theme-choice="silver" aria-pressed="false" title="极简期刊素银"><i class="theme-swatch swatch-silver" aria-hidden="true"></i><span>素银</span></button>
-            <div class="theme-group-label">深色夜间（9）</div>
+            <div class="theme-group-label">高定浅色（6）</div>
+            <button type="button" data-theme-choice="ivory" aria-pressed="false" title="古籍象牙金"><i class="theme-swatch swatch-ivory" aria-hidden="true"></i><span>象牙</span></button>
+            <button type="button" data-theme-choice="celadon" aria-pressed="false" title="汝窑天青瓷"><i class="theme-swatch swatch-celadon" aria-hidden="true"></i><span>天青</span></button>
+            <button type="button" data-theme-choice="champagne" aria-pressed="false" title="香槟绸缎金"><i class="theme-swatch swatch-champagne" aria-hidden="true"></i><span>香槟</span></button>
+            <button type="button" data-theme-choice="cashmere" aria-pressed="false" title="莫兰迪灰驼"><i class="theme-swatch swatch-cashmere" aria-hidden="true"></i><span>羊绒</span></button>
+            <button type="button" data-theme-choice="wisteria" aria-pressed="false" title="烟紫鸢尾纸"><i class="theme-swatch swatch-wisteria" aria-hidden="true"></i><span>藤萝</span></button>
+            <button type="button" data-theme-choice="camellia" aria-pressed="false" title="灰调枯玫瑰"><i class="theme-swatch swatch-camellia" aria-hidden="true"></i><span>山茶</span></button>
+            <div class="theme-group-label">深色夜间（19）</div>
             <button type="button" data-theme-choice="dark" aria-pressed="false" title="松墨深色"><i class="theme-swatch swatch-dark" aria-hidden="true"></i><span>深色</span></button>
             <button type="button" data-theme-choice="forest" aria-pressed="false" title="深夜苔绿"><i class="theme-swatch swatch-forest" aria-hidden="true"></i><span>苔绿</span></button>
             <button type="button" data-theme-choice="dusk" aria-pressed="false" title="静谧暮蓝"><i class="theme-swatch swatch-dusk" aria-hidden="true"></i><span>暮蓝</span></button>
@@ -268,6 +275,23 @@
             <button type="button" data-theme-choice="plum" aria-pressed="false" title="暗夜紫檀"><i class="theme-swatch swatch-plum" aria-hidden="true"></i><span>夜樱</span></button>
             <button type="button" data-theme-choice="eink" aria-pressed="false" title="极简水墨灰阶"><i class="theme-swatch swatch-eink" aria-hidden="true"></i><span>水墨</span></button>
             <button type="button" data-theme-choice="obsidian" aria-pressed="false" title="纯粹墨黑"><i class="theme-swatch swatch-obsidian" aria-hidden="true"></i><span>墨黑</span></button>
+            <button type="button" data-theme-choice="abyss" aria-pressed="false" title="深海靛青"><i class="theme-swatch swatch-abyss" aria-hidden="true"></i><span>深海</span></button>
+            <button type="button" data-theme-choice="indigo" aria-pressed="false" title="午夜星靛"><i class="theme-swatch swatch-indigo" aria-hidden="true"></i><span>黛蓝</span></button>
+            <button type="button" data-theme-choice="olive" aria-pressed="false" title="暗橄榄书页"><i class="theme-swatch swatch-olive" aria-hidden="true"></i><span>橄榄</span></button>
+            <button type="button" data-theme-choice="amber" aria-pressed="false" title="暖灯琥珀夜"><i class="theme-swatch swatch-amber" aria-hidden="true"></i><span>琥珀</span></button>
+            <button type="button" data-theme-choice="terracotta" aria-pressed="false" title="暖陶赤褐"><i class="theme-swatch swatch-terracotta" aria-hidden="true"></i><span>陶赭</span></button>
+            <button type="button" data-theme-choice="jade" aria-pressed="false" title="深翠冷玉"><i class="theme-swatch swatch-jade" aria-hidden="true"></i><span>碧玉</span></button>
+            <button type="button" data-theme-choice="violet" aria-pressed="false" title="星云紫灰"><i class="theme-swatch swatch-violet" aria-hidden="true"></i><span>暮紫</span></button>
+            <button type="button" data-theme-choice="slate" aria-pressed="false" title="高级冷岩灰"><i class="theme-swatch swatch-slate" aria-hidden="true"></i><span>岩灰</span></button>
+            <button type="button" data-theme-choice="charcoal" aria-pressed="false" title="暖炭羊皮暗"><i class="theme-swatch swatch-charcoal" aria-hidden="true"></i><span>炭暖</span></button>
+            <button type="button" data-theme-choice="midnight" aria-pressed="false" title="极夜纯黑蓝"><i class="theme-swatch swatch-midnight" aria-hidden="true"></i><span>子夜</span></button>
+            <div class="theme-group-label">高定暗色（6）</div>
+            <button type="button" data-theme-choice="velvet" aria-pressed="false" title="皇室墨绿金"><i class="theme-swatch swatch-velvet" aria-hidden="true"></i><span>丝绒</span></button>
+            <button type="button" data-theme-choice="mahogany" aria-pressed="false" title="红木雪茄书房"><i class="theme-swatch swatch-mahogany" aria-hidden="true"></i><span>檀木</span></button>
+            <button type="button" data-theme-choice="sapphire" aria-pressed="false" title="皇家午夜蓝金"><i class="theme-swatch swatch-sapphire" aria-hidden="true"></i><span>蓝宝</span></button>
+            <button type="button" data-theme-choice="aubergine" aria-pressed="false" title="暗酒丝绒紫"><i class="theme-swatch swatch-aubergine" aria-hidden="true"></i><span>茄紫</span></button>
+            <button type="button" data-theme-choice="bronze" aria-pressed="false" title="博物馆青铜夜"><i class="theme-swatch swatch-bronze" aria-hidden="true"></i><span>青铜</span></button>
+            <button type="button" data-theme-choice="onyx" aria-pressed="false" title="高定暖曜银"><i class="theme-swatch swatch-onyx" aria-hidden="true"></i><span>玛瑙</span></button>
           </div>
         </details>
         <details class="reading-history" id="reading-history">
@@ -411,25 +435,27 @@
       const phrases=(Array.isArray(data.phrases)?data.phrases:[]).filter(p=>p?.en && p?.zh);
       const grammar=(Array.isArray(data.grammar)?data.grammar:[]).filter(g=>g?.label && g?.body);
 
-      const stepsHtml=steps.length?`<div class="an-block an-skeleton"><div class="an-kicker">句子骨架</div><ol class="an-steps">${steps.map((st,i)=>`<li class="an-step"><span class="an-role tone-${roleTone(st.role)}">${escapeHtml(st.role || `片段 ${i+1}`)}</span><span class="an-step-text"><strong class="an-en">${escapeHtml(st.en)}</strong><span class="an-sep" aria-hidden="true">·</span><span class="an-zh">${escapeHtml(st.zh)}</span></span></li>`).join('')}</ol></div>`:'';
+      const stepsHtml=steps.length?`<div class="an-block an-skeleton"><div class="an-kicker">句子骨架</div><ol class="an-steps">${steps.map((st,i)=>{const tone=roleTone(st.role);return `<li class="an-step tone-${tone}"><div class="an-step-head"><span class="an-role tone-${tone}">${escapeHtml(st.role || `片段 ${i+1}`)}</span></div><div class="an-step-en">${escapeHtml(st.en)}</div><div class="an-step-zh">${escapeHtml(st.zh)}</div></li>`;}).join('')}</ol></div>`:'';
 
+      const singleWordRe=/^[A-Za-z]+(?:[-'’][A-Za-z]+)*$/;
       const lexItems=[
-        ...phrases.map(p=>`<li class="an-lex-item is-phrase"><span class="an-lex-tag">短语</span><strong class="an-lex-term">${escapeHtml(p.en)}</strong><span class="an-lex-zh">${escapeHtml(p.zh)}</span>${p.note?`<span class="an-lex-note">${escapeHtml(p.note)}</span>`:''}</li>`),
-        ...vocab.map(v=>`<li class="an-lex-item is-vocab"><strong class="an-lex-term">${escapeHtml(v.word)}</strong>${v.pos?`<span class="an-lex-pos">${escapeHtml(v.pos)}</span>`:''}<span class="an-lex-zh">${escapeHtml(v.zh)}</span>${v.note?`<span class="an-lex-note">${escapeHtml(v.note)}</span>`:''}</li>`)
+        ...phrases.map(p=>`<li class="an-lex-item is-phrase"><div class="an-lex-head"><strong class="an-lex-term">${escapeHtml(p.en)}</strong><span class="an-lex-tag">短语</span><span class="an-lex-zh">${escapeHtml(p.zh)}</span></div>${p.note?`<p class="an-lex-note">${escapeHtml(p.note)}</p>`:''}</li>`),
+        ...vocab.map(v=>{const w=String(v.word||'').trim();const termHtml=singleWordRe.test(w)?`<button type="button" class="an-lex-term is-speakable" data-an-speak="${escapeHtml(w)}" title="点击播放发音">${escapeHtml(w)}</button>`:`<strong class="an-lex-term">${escapeHtml(w)}</strong>`;return `<li class="an-lex-item is-vocab"><div class="an-lex-head">${termHtml}${v.pos?`<span class="an-lex-pos">${escapeHtml(v.pos)}</span>`:''}<span class="an-lex-zh">${escapeHtml(v.zh)}</span></div>${v.note?`<p class="an-lex-note">${escapeHtml(v.note)}</p>`:''}</li>`;})
       ];
       const lexHtml=lexItems.length?`<div class="an-block an-lex"><div class="an-kicker">难词与特殊短语</div><ul class="an-lex-list">${lexItems.join('')}</ul></div>`:'';
 
-      const grammarHtml=grammar.length?`<div class="an-block an-grammar"><div class="an-kicker">语法与易错点</div><ul class="an-grammar-list">${grammar.map(g=>`<li class="an-grammar-item"><div class="an-grammar-head"><span class="an-grammar-label">${escapeHtml(g.label)}</span>${g.tag?`<span class="an-grammar-tag">${escapeHtml(g.tag)}</span>`:''}${g.focus?`<span class="an-grammar-focus">${escapeHtml(g.focus)}</span>`:''}</div><p class="an-grammar-body">${escapeHtml(g.body)}</p></li>`).join('')}</ul></div>`:'';
+      const grammarHtml=grammar.length?`<div class="an-block an-grammar"><div class="an-kicker">语法与易错点</div><ul class="an-grammar-list">${grammar.map(g=>`<li class="an-grammar-item"><div class="an-grammar-head"><span class="an-grammar-label">${escapeHtml(g.label)}</span>${g.tag?`<span class="an-grammar-tag">${escapeHtml(g.tag)}</span>`:''}</div>${g.focus?`<div class="an-grammar-focus-row"><span class="an-grammar-focus">${escapeHtml(g.focus)}</span></div>`:''}<p class="an-grammar-body">${escapeHtml(g.body)}</p></li>`).join('')}</ul></div>`:'';
 
       const dockSwitchHtml=`<div class="an-dock-switch" role="group" aria-label="切换解析显示位置"><button type="button" data-dock-mode="left" aria-pressed="${analysisDockMode==='left'}" title="解析放左侧">左</button><button type="button" data-dock-mode="below" aria-pressed="${analysisDockMode==='below'}" title="解析放段落下方">下</button><button type="button" data-dock-mode="right" aria-pressed="${analysisDockMode==='right'}" title="解析放右侧">右</button></div>`;
       const isDockedCard=card.closest('#analysis-dock')!==null;
       const paraLabel=paragraph.id.replace(/^paragraph-/,'');
       const visualsCount=window.ReadingVisuals?.getCount?.()||0;
       const visualsJumpBtn=visualsCount?`<button type="button" class="kv-mode-tab" data-open-visuals aria-selected="false">知识图解 (${visualsCount})</button>`:'';
-      const dockBar=isDockedCard?`<div class="an-dock-bar"><div class="kv-mode-tabs"><span class="an-dock-title"><span class="an-dock-para">${escapeHtml(paraLabel)}</span><span>中英解析</span></span>${visualsJumpBtn}</div>${dockSwitchHtml}</div>`:'';
+      const closeBtnHtml=`<button type="button" class="an-nav-btn an-close" data-card-close aria-label="收起解析" title="收起解析">×</button>`;
+      const dockBar=isDockedCard?`<div class="an-dock-bar"><div class="kv-mode-tabs"><span class="an-dock-para">${escapeHtml(paraLabel)}</span><span class="kv-mode-tab" aria-selected="true">中英解析</span>${visualsJumpBtn}</div><div class="kv-bar-actions">${dockSwitchHtml}${closeBtnHtml}</div></div>`:'';
       const plainExplain=typeof data.plainExplain==='string'?data.plainExplain.trim():'';
       const plainHtml=plainExplain?`<div class="an-plain"><div class="an-plain-kicker">大白话点拨</div><p class="an-plain-body">${escapeHtml(plainExplain)}</p></div>`:'';
-      const headHtml=`<div class="an-head"><div class="an-tabs" role="tablist" aria-label="选择本段句子">${tabs}</div><div class="an-nav">${isDockedCard?'':dockSwitchHtml}<button type="button" class="an-nav-btn" data-card-step="-1" ${activeIndex===0?'disabled':''} aria-label="上一句" title="上一句">‹</button><button type="button" class="an-nav-btn" data-card-step="1" ${activeIndex===sentences.length-1?'disabled':''} aria-label="下一句" title="下一句">›</button><button type="button" class="an-nav-btn an-close" data-card-close aria-label="收起解析" title="收起解析">×</button></div></div>`;
+      const headHtml=`<div class="an-head"><div class="an-tabs" role="tablist" aria-label="选择本段句子">${tabs}</div><div class="an-nav">${isDockedCard?'':dockSwitchHtml}<button type="button" class="an-nav-btn" data-card-step="-1" ${activeIndex===0?'disabled':''} aria-label="上一句" title="上一句">‹</button><button type="button" class="an-nav-btn" data-card-step="1" ${activeIndex===sentences.length-1?'disabled':''} aria-label="下一句" title="下一句">›</button>${isDockedCard?'':closeBtnHtml}</div></div>`;
       const topBlock=isDockedCard?`<div class="an-dock-sticky">${dockBar}${headHtml}</div>`:headHtml;
       card.innerHTML=`${topBlock}<div class="an-body">${data.translation?`<p class="an-translation">${escapeHtml(data.translation)}</p>`:''}${plainHtml}${stepsHtml}${lexHtml}${grammarHtml}</div>`;
     }
@@ -627,7 +653,32 @@
         syncLayout();
       };
       window.ReadingAnalysis={close,refresh,setDockMode};
+      let anSpeakAudio=null, anSpeakToken=0;
+      const playAnWord=(btn)=>{
+        const word=btn?.dataset?.anSpeak;
+        if(!word)return;
+        anSpeakToken++;
+        const token=anSpeakToken;
+        if(!anSpeakAudio){anSpeakAudio=new Audio();anSpeakAudio.preload='none';}
+        else anSpeakAudio.pause();
+        document.querySelectorAll('.an-lex-term.is-speaking').forEach(el=>el.classList.remove('is-speaking'));
+        btn.classList.add('is-speaking');
+        const clear=()=>{if(token===anSpeakToken)btn.classList.remove('is-speaking');};
+        anSpeakAudio.onended=clear;
+        anSpeakAudio.onpause=clear;
+        anSpeakAudio.onerror=clear;
+        const voice=window.readingListening?.state?.voice || 'en-US-JennyNeural';
+        anSpeakAudio.src='/api/pronunciation?'+new URLSearchParams({word,voice});
+        anSpeakAudio.playbackRate=Number(window.readingListening?.state?.speed) || 1;
+        anSpeakAudio.preservesPitch=true;
+        try{anSpeakAudio.play()?.catch(clear);}catch{clear();}
+      };
       const handleCardAction=(event, defaultPara)=>{
+        const speakBtn=event.target.closest('[data-an-speak]');
+        if(speakBtn) {
+          playAnWord(speakBtn);
+          return true;
+        }
         if(event.target.closest('[data-open-visuals]')) {
           window.ReadingVisuals?.open?.();
           return true;
@@ -945,7 +996,7 @@
     function wireThemeAndMobileJump(){
       const key='reading-studio.theme.v1';
       const questionsKey='reading-studio.questions-hidden.v1';
-      const themeNames={light:'浅色',cloud:'云白',paper:'米白',cream:'奶油',linen:'素麻',oat:'燕麦',sepia:'护眼',sand:'陶沙',apricot:'杏仁',peach:'白桃',rose:'浅樱',lavender:'丁香',mint:'竹青',sage:'鼠尾草',matcha:'抹茶',mist:'晨雾',glacier:'冰川',sky:'晴蓝',silver:'素银',dark:'深色',forest:'苔绿',dusk:'暮蓝',nord:'北欧',espresso:'咖棕',crimson:'酒红',plum:'夜樱',eink:'水墨',obsidian:'墨黑'};
+      const themeNames={light:'浅色',cloud:'云白',paper:'米白',cream:'奶油',linen:'素麻',oat:'燕麦',sepia:'护眼',sand:'陶沙',apricot:'杏仁',peach:'白桃',rose:'浅樱',lavender:'丁香',mint:'竹青',sage:'鼠尾草',matcha:'抹茶',mist:'晨雾',glacier:'冰川',sky:'晴蓝',silver:'素银',ivory:'象牙',celadon:'天青',champagne:'香槟',cashmere:'羊绒',wisteria:'藤萝',camellia:'山茶',dark:'深色',forest:'苔绿',dusk:'暮蓝',nord:'北欧',espresso:'咖棕',crimson:'酒红',plum:'夜樱',eink:'水墨',obsidian:'墨黑',abyss:'深海',indigo:'黛蓝',olive:'橄榄',amber:'琥珀',terracotta:'陶赭',jade:'碧玉',violet:'暮紫',slate:'岩灰',charcoal:'炭暖',midnight:'子夜',velvet:'丝绒',mahogany:'檀木',sapphire:'蓝宝',aubergine:'茄紫',bronze:'青铜',onyx:'玛瑙'};
       const root=document.documentElement;
       const themeMenu=$('theme-switcher');
       const activeSwatch=$('theme-active-swatch'),activeName=$('theme-active-name');

@@ -1,0 +1,1497 @@
+{
+  "id": "knowledge-economics-017",
+  "title": "How Banks Create Money: Credit Expansion, Maturity Mismatch, and Modern Runs",
+  "level": "经济学 · 第 17 课",
+  "subtitle": "货币与银行 · 贷款创造存款、期限错配与数字挤兑",
+  "knowledgeCourse": "economics",
+  "exam": {
+    "type": "other"
+  },
+  "authorship": {
+    "assistant": "Antigravity"
+  },
+  "source": {
+    "kind": "original",
+    "materialLabel": "宏观经济学 · 商业银行货币创造、期限错配与金融脆弱性",
+    "passageLabel": "第 17 课 · 银行怎样创造货币？部分准备金、信用扩张与挤兑风险",
+    "publisher": "参考 Michael McLeay, Amar Radia & Ryland Thomas (2014 Bank of England Quarterly Bulletin)、Douglas W. Diamond & Philip H. Dybvig (1983 JPE, 2022 诺贝尔经济学奖) 及美联储 2023 年硅谷银行监管审查报告",
+    "library": [
+      {
+        "url": "https://www.bankofengland.co.uk/quarterly-bulletin/2014/q1/money-creation-in-the-modern-economy",
+        "label": "McLeay, Radia & Thomas (2014) · Bank of England Quarterly Bulletin 2014 Q1: Money Creation in the Modern Economy"
+      },
+      {
+        "url": "https://doi.org/10.1086/261155",
+        "label": "Diamond & Dybvig (1983) · Journal of Political Economy 91(3): 401–419: Bank Runs, Deposit Insurance, and Liquidity"
+      },
+      {
+        "url": "https://www.federalreserve.gov/publications/review-of-the-federal-reserves-supervision-and-regulation-of-silicon-valley-bank.htm",
+        "label": "Federal Reserve Board (2023) · Review of the Federal Reserve's Supervision and Regulation of Silicon Valley Bank"
+      }
+    ],
+    "setNumberNote": "本课以 2023 年 3 月硅谷银行单日被提走 420 亿美元并在 48 小时内倒闭的真实案例切入，依据英格兰银行 2014 年研究破除旧教科书“先存款后放贷”的货币乘数误区，阐明现代银行“贷款创造存款”及盈利、竞争与资本金三重约束；随后结合 2022 年诺奖得主 Diamond 与 Dybvig (1983) 的期限错配与双均衡理论剖析数字时代挤兑，并探讨存款保险、最后贷款人与道德风险的制度张力。"
+  },
+  "paragraphs": [
+    {
+      "label": "P1",
+      "sentences": [
+        {
+          "sid": "p1s1",
+          "html": "On March 9, 2023, anxious startup founders pulled $42 billion out of Silicon Valley Bank in a single day through mobile apps and group chats."
+        },
+        {
+          "sid": "p1s2",
+          "html": "By the next morning, America's sixteenth-largest bank had collapsed in under forty-eight hours—even though it held tens of billions of dollars in safe U.S. government bonds."
+        },
+        {
+          "sid": "p1s3",
+          "html": "That startling failure exposes a central paradox of modern finance: commercial banks both create most of the money we spend and remain permanently vulnerable to sudden panic."
+        },
+        {
+          "sid": "p1s4",
+          "html": "To see why, we first have to toss out the tidy textbook myth that banks merely collect cash from thrifty savers and lend those same coins out."
+        }
+      ]
+    },
+    {
+      "label": "P2",
+      "sentences": [
+        {
+          "sid": "p2s1",
+          "html": "In a landmark 2014 Bank of England study, economists Michael McLeay, Amar Radia, and Ryland Thomas overturned the old \"money multiplier\" story taught to generations of students."
+        },
+        {
+          "sid": "p2s2",
+          "html": "Modern banks do not wait for deposits to arrive before making loans, nor do they mechanically multiply central-bank reserves into fixed stacks of credit."
+        },
+        {
+          "sid": "p2s3",
+          "html": "Instead, whenever a bank approves a $300,000 mortgage, it creates a new $300,000 deposit in the borrower's account with a few keystrokes—meaning loans actually create deposits."
+        },
+        {
+          "sid": "p2s4",
+          "html": "Just as quietly, whenever households or firms pay down their debts, the principal disappears from the banking system and broad money shrinks."
+        }
+      ]
+    },
+    {
+      "label": "P3",
+      "sentences": [
+        {
+          "sid": "p3s1",
+          "html": "If banks can generate spending power at a keyboard, why do they not lend endlessly and turn every borrower into a millionaire?"
+        },
+        {
+          "sid": "p3s2",
+          "html": "Three hard constraints keep credit creation in check: lending profitability, competition for customers, and regulatory capital rules."
+        },
+        {
+          "sid": "p3s3",
+          "html": "Banks lend only when borrowers can likely repay at prevailing rates and when equity capital is thick enough to absorb potential defaults."
+        },
+        {
+          "sid": "p3s4",
+          "html": "Because risk judgments swing with the mood of the market, credit expands rapidly during euphoric booms and dries up abruptly the moment lenders turn nervous."
+        }
+      ]
+    },
+    {
+      "label": "P4",
+      "sentences": [
+        {
+          "sid": "p4s1",
+          "html": "Even careful lenders face a deeper structural trap that Douglas Diamond and Philip Dybvig formalized in a 1983 paper awarded the 2022 Nobel Prize."
+        },
+        {
+          "sid": "p4s2",
+          "html": "Banks earn their keep through maturity transformation: they fund long-term, hard-to-sell loans and bonds with short-term deposits that customers can withdraw on demand."
+        },
+        {
+          "sid": "p4s3",
+          "html": "That mismatch creates huge social value by turning patient household savings into productive factories and homes, yet it leaves every bank balancing between two fragile equilibria."
+        },
+        {
+          "sid": "p4s4",
+          "html": "If depositors stay calm, the bank runs smoothly; if rumors spark a stampede, even a solvent bank must dump long-term assets at steep discounts, turning fear into a self-fulfilling collapse."
+        }
+      ]
+    },
+    {
+      "label": "P5",
+      "sentences": [
+        {
+          "sid": "p5s1",
+          "html": "Silicon Valley Bank turned that textbook vulnerability into a real-world digital flash flood."
+        },
+        {
+          "sid": "p5s2",
+          "html": "During the tech boom, startups parked piles of cash at the bank, leaving the vast majority of its deposits far above the $250,000 federal insurance limit."
+        },
+        {
+          "sid": "p5s3",
+          "html": "Management invested that flood of cash in long-dated Treasury bonds, whose market value plunged into deep unrealized losses once the Federal Reserve hiked rates sharply in 2022."
+        },
+        {
+          "sid": "p5s4",
+          "html": "Once venture investors spotted the gap and spread alarms across private chats, smartphones let depositors flee in hours rather than queuing outside branches for days."
+        }
+      ]
+    },
+    {
+      "label": "P6",
+      "sentences": [
+        {
+          "sid": "p6s1",
+          "html": "To keep rumors from toppling whole economies, governments built two circuit breakers: deposit insurance for ordinary savers and a central bank acting as lender of last resort."
+        },
+        {
+          "sid": "p6s2",
+          "html": "When savers trust that insured accounts are safe and emergency cash can bridge temporary runs, panic loses its incentive to spread."
+        },
+        {
+          "sid": "p6s3",
+          "html": "Yet rescues breed moral hazard: if executives and big depositors expect bailouts when risky bets sour, they have far less incentive to stay cautious."
+        },
+        {
+          "sid": "p6s4",
+          "html": "Banking policy therefore walks a permanent tightrope—protecting the flow of credit without subsidizing the next fragile boom."
+        }
+      ]
+    }
+  ],
+  "questions": [],
+  "sentenceAnalysis": {
+    "p1s1": {
+      "translation": "2023 年 3 月 9 日，焦急的创业公司创始人通过手机应用和群聊，在短短一天内从硅谷银行提走了 420 亿美元。",
+      "plainExplain": "说白了：以前挤兑还要搬着小马扎去银行门口排大队，而 2023 年硅谷银行出事那天，科技圈创始人们在群里互相通风报信，掏出手机点几下，一天就把 420 亿美元转空了。这句用极具冲击力的真实事件开篇，直接把读者拉进银行脆弱性的现场。",
+      "readingSteps": [
+        {
+          "role": "时间状语",
+          "en": "On March 9, 2023,",
+          "zh": "2023 年 3 月 9 日，"
+        },
+        {
+          "role": "主句主干",
+          "en": "anxious startup founders pulled $42 billion out of Silicon Valley Bank",
+          "zh": "焦虑的创业公司创始人从硅谷银行抽走了 420 亿美元"
+        },
+        {
+          "role": "时间范围与方式状语",
+          "en": "in a single day through mobile apps and group chats.",
+          "zh": "在短短一天之内，借由手机应用与群聊完成。"
+        }
+      ],
+      "vocab": [
+        {
+          "word": "anxious",
+          "pos": "adj.",
+          "zh": "焦急的；忧心忡忡的",
+          "note": "比 nervous 更强调对资金安全或未来的深层忧虑"
+        },
+        {
+          "word": "startup",
+          "pos": "n.",
+          "zh": "初创公司",
+          "note": "硅谷银行的核心客户群正是依赖风投资金的科技初创企业"
+        }
+      ],
+      "phrases": [
+        {
+          "en": "pull ... out of",
+          "zh": "从……中撤出；把资金从……提走",
+          "note": "典型带小品词的动词短语，宾语 $42 billion 插在 pull 和 out of 之间"
+        },
+        {
+          "en": "in a single day",
+          "zh": "在短短一天之内",
+          "note": "single 在此加强震撼感，突出数字时代资金外流的速度"
+        }
+      ],
+      "grammar": [
+        {
+          "label": "及物动词短语分隔结构与双介词状语",
+          "tag": "重点复现",
+          "focus": "pulled $42 billion out of Silicon Valley Bank in a single day through mobile apps and group chats",
+          "body": "核心结构为 pull + 资金 + out of + 机构，注意把宾语 $42 billion 与后面的 out of 连成整体理解；末尾连续两个介词短语 in a single day（耗时）与 through ...（渠道）共同修饰动作 pulled，突出挤兑既快又数字化。"
+        }
+      ]
+    },
+    "p1s2": {
+      "translation": "到了次日清晨，这家美国第十六大银行在不到 48 小时内就轰然倒闭——尽管它账上还持有数百亿美元安全的美国国债。",
+      "plainExplain": "说白了：最反直觉的地方在于，硅谷银行并不是把钱全拿去赌博输光了，它手里攥着大把公认最安全的美国国债，结果还是两天不到就没了。这句承接上句的提款规模，制造出强烈的悬念和反差。",
+      "readingSteps": [
+        {
+          "role": "截止时间状语",
+          "en": "By the next morning,",
+          "zh": "到了次日清晨，"
+        },
+        {
+          "role": "主句主干（过去完成时）",
+          "en": "America's sixteenth-largest bank had collapsed in under forty-eight hours—",
+          "zh": "美国第十六大银行已在不到 48 小时内轰然倒闭——"
+        },
+        {
+          "role": "破折号后让步状语从句",
+          "en": "even though it held tens of billions of dollars in safe U.S. government bonds.",
+          "zh": "尽管它还持有数百亿美元安全的美国政府债券。"
+        }
+      ],
+      "vocab": [
+        {
+          "word": "collapse",
+          "pos": "v.",
+          "zh": "倒闭；崩塌",
+          "note": "在金融语境中常指银行、基金或信用体系突发性的垮台"
+        },
+        {
+          "word": "bond",
+          "pos": "n.",
+          "zh": "债券",
+          "note": "熟词僻义：不是“纽带/胶水”，U.S. government bonds 即美国国债"
+        }
+      ],
+      "phrases": [
+        {
+          "en": "in under forty-eight hours",
+          "zh": "在不到 48 小时之内",
+          "note": "in + under + 时间段，表示“在短于某时长内就完成”，under 在此相当于 less than"
+        },
+        {
+          "en": "tens of billions of",
+          "zh": "数百亿的",
+          "note": "数量级表达：billion 为十亿，tens of billions 即“几十个十亿 = 数百亿”"
+        }
+      ],
+      "grammar": [
+        {
+          "label": "By + 过去时间配过去完成时 + even though 让步反差",
+          "tag": "限定词避坑",
+          "focus": "By the next morning, America's sixteenth-largest bank had collapsed in under forty-eight hours—even though it held tens of billions of dollars in safe U.S. government bonds",
+          "body": "介词 by the next morning 表示“截至次日早上”，因此主句严格使用过去完成时 had collapsed 强调动作在此之前已彻底结束；破折号后由连词 even though 引出完整从句，与“持有安全国债”形成尖锐反差，注意 held ... in bonds 中 in 表示资产配置形态。"
+        }
+      ]
+    },
+    "p1s3": {
+      "translation": "这场令人震惊的倒闭揭示了现代金融的一个核心悖论：商业银行一方面创造了我们花掉的大部分货币，另一方面却永远容易受到突发恐慌的冲击。",
+      "plainExplain": "说白了：银行就像整个经济体的供血心脏，大家平时刷卡、转账花的钱绝大部分都是它“造”出来的，但恰恰也是这同一套机制，让它天生经不起储户一起恐慌。这句把硅谷银行个案拔高到全篇的核心主题。",
+      "readingSteps": [
+        {
+          "role": "主句主干",
+          "en": "That startling failure exposes a central paradox of modern finance:",
+          "zh": "那场令人震惊的倒闭揭示了现代金融的核心悖论："
+        },
+        {
+          "role": "冒号后并列谓语第一分枝",
+          "en": "commercial banks both create most of the money we spend",
+          "zh": "商业银行既创造了我们花掉的大部分货币，"
+        },
+        {
+          "role": "并列谓语第二分枝",
+          "en": "and remain permanently vulnerable to sudden panic.",
+          "zh": "又永远容易受到突发恐慌的冲击。"
+        }
+      ],
+      "vocab": [
+        {
+          "word": "paradox",
+          "pos": "n.",
+          "zh": "悖论；自相矛盾的现象",
+          "note": "指看似互相冲突却同时成立的事实：既是造币主力，又天生脆弱"
+        },
+        {
+          "word": "vulnerable",
+          "pos": "adj.",
+          "zh": "脆弱的；易受冲击的",
+          "note": "固定搭配 be/remain vulnerable to sth.，表示“容易受到某事打击”"
+        }
+      ],
+      "phrases": [
+        {
+          "en": "commercial banks",
+          "zh": "商业银行",
+          "note": "指面向公众和企业存贷款的普通银行，与制定政策的央行（central bank）相区分"
+        },
+        {
+          "en": "vulnerable to",
+          "zh": "易受……伤害；对……脆弱",
+          "note": "后接风险源名词，如 sudden panic（突发恐慌）"
+        }
+      ],
+      "grammar": [
+        {
+          "label": "both ... and ... 并列双谓语 + 省略关系代词定语从句",
+          "tag": "省略陷阱",
+          "focus": "commercial banks both create most of the money we spend and remain permanently vulnerable to sudden panic",
+          "body": "冒号后解释 paradox 的具体内容：主语 commercial banks 通过 both ... and ... 同时连接两个谓语动词 create 和系动词 remain；the money we spend 省略了作 spend 宾语的 that/which，不要把 spend 误当成主句谓语。"
+        }
+      ]
+    },
+    "p1s4": {
+      "translation": "要弄明白背后的原因，我们首先得抛弃那个工整的教科书迷思——仿佛银行只是把节俭储户的现金收进来，再把同一批硬币借出去。",
+      "plainExplain": "说白了：以前很多人以为银行就是个大存钱罐，张三存进来一万块，银行再把这一万块转手借给李四；其实大错特错！这句起承上启下作用，先立一个靶子，引出下一段真正颠覆常识的“造币机制”。",
+      "readingSteps": [
+        {
+          "role": "目的状语",
+          "en": "To see why,",
+          "zh": "要看清原因，"
+        },
+        {
+          "role": "主句主干",
+          "en": "we first have to toss out the tidy textbook myth",
+          "zh": "我们首先必须抛掉那个工整的教科书迷思："
+        },
+        {
+          "role": "that 同位语从句（解释 myth）",
+          "en": "that banks merely collect cash from thrifty savers and lend those same coins out.",
+          "zh": "以为银行只是从节俭储户手里收集现金，再把那同一批钱借出去。"
+        }
+      ],
+      "vocab": [
+        {
+          "word": "myth",
+          "pos": "n.",
+          "zh": "迷思；流传甚广的误解",
+          "note": "在科普与经济学文章中不指神话故事，而是指“看似合理实则错误的旧观念”"
+        },
+        {
+          "word": "thrifty",
+          "pos": "adj.",
+          "zh": "节俭的；省吃俭用的",
+          "note": "修饰 savers，带有一丝反讽旧教科书田园牧歌式想象的意味"
+        }
+      ],
+      "phrases": [
+        {
+          "en": "toss out",
+          "zh": "扔掉；抛弃（旧观念）",
+          "note": "口语感强且生动的动词短语，比 discard 更鲜活，表示彻底放弃旧说法"
+        },
+        {
+          "en": "lend ... out",
+          "zh": "把……借出去",
+          "note": "宾语 those same coins 位于 lend 和副词 out 之间，避免把 out 孤立错看"
+        }
+      ],
+      "grammar": [
+        {
+          "label": "that 引导同位语从句解释抽象名词 myth",
+          "tag": "重点复现",
+          "focus": "the tidy textbook myth that banks merely collect cash from thrifty savers and lend those same coins out",
+          "body": "that 引出同位语从句完整摊开 myth 的具体内容，它在从句中不充当任何成分，绝不能省略；从句内部由 and 连接两个并列动词 collect 和 lend，副词 merely（仅仅）点明旧看法的局限所在。"
+        }
+      ]
+    },
+    "p2s1": {
+      "translation": "在英格兰银行 2014 年发表的一项里程碑式研究中，经济学家迈克尔·麦克利、阿马尔·拉迪亚和赖兰·托马斯推翻了教了一代又一代学生的旧“货币乘数”故事。",
+      "plainExplain": "说白了：这可不是某个小众学者的怪论，而是英国央行官方刊物在 2014 年亲自发文辟谣，直接把教科书里讲了几十年的“货币乘数”老模型给推翻了。这句给出权威文献依据，正式开启正本清源。",
+      "readingSteps": [
+        {
+          "role": "地点/出处介词短语",
+          "en": "In a landmark 2014 Bank of England study,",
+          "zh": "在英格兰银行 2014 年一项里程碑式研究中，"
+        },
+        {
+          "role": "主句主干",
+          "en": "economists Michael McLeay, Amar Radia, and Ryland Thomas overturned the old \"money multiplier\" story",
+          "zh": "经济学家麦克利、拉迪亚与托马斯推翻了旧的“货币乘数”故事"
+        },
+        {
+          "role": "过去分词短语作后置定语",
+          "en": "taught to generations of students.",
+          "zh": "那个曾被传授给一代代学生的旧故事。"
+        }
+      ],
+      "vocab": [
+        {
+          "word": "landmark",
+          "pos": "adj.",
+          "zh": "里程碑式的；具有划时代意义的",
+          "note": "名词作定语修饰 study，强调该论文在货币经济学界影响深远"
+        },
+        {
+          "word": "overturn",
+          "pos": "v.",
+          "zh": "推翻；彻底颠覆",
+          "note": "over（翻转）+ turn（转动），比 question 语气强得多，意为“彻底否定了旧结论”"
+        }
+      ],
+      "phrases": [
+        {
+          "en": "money multiplier",
+          "zh": "货币乘数",
+          "note": "传统宏观经济学术语，旧教材认为基础货币乘以固定倍数决定广义货币"
+        },
+        {
+          "en": "generations of",
+          "zh": "一代又一代的",
+          "note": "强调该错误简化模型在大学课堂里流传极广、根深蒂固"
+        }
+      ],
+      "grammar": [
+        {
+          "label": "过去分词短语 taught to ... 作后置定语",
+          "tag": "省略陷阱",
+          "focus": "the old \"money multiplier\" story taught to generations of students",
+          "body": "taught 不是主句谓语（主句谓语已在前面的 overturned 完成），而是过去分词作后置定语修饰 story，相当于省略了 which was 的定语从句，表示“被教给一代代学生的那个故事”。"
+        }
+      ]
+    },
+    "p2s2": {
+      "translation": "现代银行并不会先等存款进门才放贷，也不会机械地把央行准备金按固定倍数放大成一堆信贷。",
+      "plainExplain": "说白了：老教材说“央行先给银行 100 块准备金，银行留 10 块放贷 90 块，一圈圈滚成 1000 块”，英格兰银行指出真实顺序完全反了：银行既不用干等别人来存钱，也不是拿准备金像复印机一样机械倍增。这句先破旧机制。",
+      "readingSteps": [
+        {
+          "role": "第一否定分句",
+          "en": "Modern banks do not wait for deposits to arrive before making loans,",
+          "zh": "现代银行不会在放贷前干等存款到来，"
+        },
+        {
+          "role": "nor 引导部分倒装并列分句",
+          "en": "nor do they mechanically multiply central-bank reserves into fixed stacks of credit.",
+          "zh": "也不会机械地将央行准备金倍增成固定倍数的信贷。"
+        }
+      ],
+      "vocab": [
+        {
+          "word": "reserve",
+          "pos": "n.",
+          "zh": "准备金（银行存在央行的资金）",
+          "note": "复数 reserves 在金融学里特指商业银行存放在中央银行账户里的结算准备金"
+        },
+        {
+          "word": "credit",
+          "pos": "n.",
+          "zh": "信贷；信用贷款",
+          "note": "熟词僻义：不是“学分”或“功劳”，这里指银行向社会发放的贷款总额"
+        }
+      ],
+      "phrases": [
+        {
+          "en": "wait for ... to arrive",
+          "zh": "等待……到来",
+          "note": "wait for + 宾语 + to do，明确表示“等存款先到账”这一动作"
+        },
+        {
+          "en": "multiply A into B",
+          "zh": "将 A 倍增放大为 B",
+          "note": "与副词 mechanically（机械地）连用，批评旧教科书把银行当成了无脑算术机器"
+        }
+      ],
+      "grammar": [
+        {
+          "label": "否定并列连词 nor 触发部分倒装",
+          "tag": "重点复现",
+          "focus": "nor do they mechanically multiply central-bank reserves",
+          "body": "前半句已有否定 do not，后半句用 nor 承接表示“也不”，因此必须把助动词 do 提前到主语 they 之前形成部分倒装；主语 they 清楚回指前句的 Modern banks。"
+        }
+      ]
+    },
+    "p2s3": {
+      "translation": "相反，每当银行批准一笔 30 万美元的房贷时，它只需敲几下键盘就在借款人账户里生成一笔全新的 30 万美元存款——也就是说，实际上是贷款创造了存款。",
+      "plainExplain": "说白了：你去买房向银行贷 30 万美元，银行并不是跑去金库搬别人存的现金给你，而是直接往你账上记一笔 +30 万的活期存款，同时它自己账上多了一笔 +30 万的债权！敲几下键盘，市面上可花的钱就凭空多了 30 万。这句揭示现代货币创造最核心的真相。",
+      "readingSteps": [
+        {
+          "role": "转折副词 + 条件时间从句",
+          "en": "Instead, whenever a bank approves a $300,000 mortgage,",
+          "zh": "相反，每当一家银行批准一笔 30 万美元的房贷时，"
+        },
+        {
+          "role": "主句主干",
+          "en": "it creates a new $300,000 deposit in the borrower's account with a few keystrokes—",
+          "zh": "它敲几下键盘就在借款人账户中凭空创造出一笔新的 30 万美元存款——"
+        },
+        {
+          "role": "破折号后现在分词总结",
+          "en": "meaning loans actually create deposits.",
+          "zh": "这意味着实际上是贷款创造了存款。"
+        }
+      ],
+      "vocab": [
+        {
+          "word": "mortgage",
+          "pos": "n.",
+          "zh": "房屋抵押贷款；房贷",
+          "note": "注意发音中 t 不发音，是银行面向家庭发放的最典型长期贷款"
+        },
+        {
+          "word": "keystroke",
+          "pos": "n.",
+          "zh": "敲击键盘的动作",
+          "note": "with a few keystrokes 极其形象地说明现代货币本质上是电子记账条目"
+        }
+      ],
+      "phrases": [
+        {
+          "en": "approve a mortgage",
+          "zh": "批准一笔房贷",
+          "note": "金融机构审批通过贷款的标准搭配"
+        },
+        {
+          "en": "loans create deposits",
+          "zh": "贷款创造存款",
+          "note": "英格兰银行 2014 年报告的核心金句，直接颠倒了大众常识里的因果方向"
+        }
+      ],
+      "grammar": [
+        {
+          "label": "whenever 条件时间从句 + 破折号现在分词总结句",
+          "tag": "指代",
+          "focus": "it creates a new $300,000 deposit in the borrower's account with a few keystrokes—meaning loans actually create deposits",
+          "body": "主句代词 it 回指从句里的 a bank；破折号后的 meaning 并非修饰 keystrokes，而是对整个前面主句事实作结果/含义总结，相当于 which means (that) loans actually create deposits。"
+        }
+      ]
+    },
+    "p2s4": {
+      "translation": "同样悄无声息的是，每当家庭或企业偿还债务时，这笔本金就会从银行体系中消失，广义货币总量也随之收缩。",
+      "plainExplain": "说白了：既然放贷是“凭空造钱”，那还贷就是反向的“凭空消钱”！当你把欠银行的贷款本金还清，账户里的存款和银行的债权同时一笔勾销，市面上流通的货币总量就悄悄变少了。这句补全了造币机制的另一半闭环。",
+      "readingSteps": [
+        {
+          "role": "类比方式状语",
+          "en": "Just as quietly,",
+          "zh": "同样悄无声息地，"
+        },
+        {
+          "role": "whenever 时间条件从句",
+          "en": "whenever households or firms pay down their debts,",
+          "zh": "每当家庭或企业还清债务时，"
+        },
+        {
+          "role": "并列主句（结果）",
+          "en": "the principal disappears from the banking system and broad money shrinks.",
+          "zh": "这笔本金就从银行体系中消失，广义货币随之收缩。"
+        }
+      ],
+      "vocab": [
+        {
+          "word": "principal",
+          "pos": "n.",
+          "zh": "本金（区别于利息）",
+          "note": "熟词僻义：不是“校长”或“原则 principle”，金融语境中指贷款的原始本金"
+        },
+        {
+          "word": "shrink",
+          "pos": "v.",
+          "zh": "收缩；缩水",
+          "note": "与前文造币扩张对应，说明广义货币量随还贷而减少"
+        }
+      ],
+      "phrases": [
+        {
+          "en": "pay down",
+          "zh": "逐步还清；偿还（债务本金）",
+          "note": "动词短语，比单纯 pay 更强调把欠款余额一点点降下来"
+        },
+        {
+          "en": "broad money",
+          "zh": "广义货币（含现金与活期/定期银行存款）",
+          "note": "宏观金融标准术语（如 M2），涵盖经济体中实际用于支付和储蓄的大部分银行存款"
+        }
+      ],
+      "grammar": [
+        {
+          "label": "Just as 程度类比副词 + whenever 规律从句",
+          "tag": "限定词避坑",
+          "focus": "Just as quietly, whenever households or firms pay down their debts, the principal disappears",
+          "body": "句首 Just as quietly 隐含与前句“敲键盘造币”的对称比较（完整意为 just as quietly as money is created）；主句使用一般现在时 disappears 与 shrinks 表达放贷与还贷的普遍客观规律。"
+        }
+      ]
+    },
+    "p3s1": {
+      "translation": "既然银行敲敲键盘就能变出购买力，它们为什么不无休止地放贷、把每个借款人都变成百万富翁呢？",
+      "plainExplain": "说白了：读到上一句你肯定会立刻冒出一个大问号——“合着银行敲键盘就能印钱？那它干嘛不拼命给所有人放贷发大财？”这句替读者问出最自然的反问，顺势转入第三段讲清楚限制银行造币的真实刹车片。",
+      "readingSteps": [
+        {
+          "role": "假设条件从句",
+          "en": "If banks can generate spending power at a keyboard,",
+          "zh": "如果银行敲键盘就能生成购买力，"
+        },
+        {
+          "role": "反问主句",
+          "en": "why do they not lend endlessly and turn every borrower into a millionaire?",
+          "zh": "它们为何不无休止地放贷，把每个借款人都变成百万富翁呢？"
+        }
+      ],
+      "vocab": [
+        {
+          "word": "generate",
+          "pos": "v.",
+          "zh": "产生；生成",
+          "note": "同义替换前文的 create，避免词汇重复，常搭配 power/income/credit"
+        },
+        {
+          "word": "endlessly",
+          "pos": "adv.",
+          "zh": "无休止地；没完没了地",
+          "note": "修饰 lend，突出“如果没有刹车会怎样”的极限反问"
+        }
+      ],
+      "phrases": [
+        {
+          "en": "spending power",
+          "zh": "购买力；消费能力",
+          "note": "比 money supply 更直观，指借款人拿到新存款后立刻能去买房买东西的能力"
+        },
+        {
+          "en": "turn A into B",
+          "zh": "把 A 变成 B",
+          "note": "核心动词搭配，与前面的 lend 并列受同一个助动词 do ... not 管辖"
+        }
+      ],
+      "grammar": [
+        {
+          "label": "否定疑问句中共用助动词的并列动词结构",
+          "tag": "省略陷阱",
+          "focus": "why do they not lend endlessly and turn every borrower into a millionaire",
+          "body": "这是一个修辞性反问句：and 连接的 lend 与 turn 共享前面的助动词 do they not，因此 turn 也处于否定范围内（意为“为什么不放贷并且不把借款人变成百万富翁”），阅读时不要漏掉否定作用域。"
+        }
+      ]
+    },
+    "p3s2": {
+      "translation": "有三道硬约束把信贷创造牢牢管住：放贷盈利能力、争夺客户的竞争，以及监管机构的资本金规定。",
+      "plainExplain": "说白了：银行可不敢瞎按键盘，头顶上悬着三把锁——第一得算账能不能赚到钱，第二得怕别人转去竞争对手银行，第三监管规定你自家本钱不够就不准多放贷。这句用总领结构一口气亮出三大约束。",
+      "readingSteps": [
+        {
+          "role": "主句主干",
+          "en": "Three hard constraints keep credit creation in check:",
+          "zh": "三道硬约束将信贷创造控制在合理范围内："
+        },
+        {
+          "role": "冒号后三项并列同位语",
+          "en": "lending profitability, competition for customers, and regulatory capital rules.",
+          "zh": "放贷盈利能力、对客户的竞争以及监管资本金规定。"
+        }
+      ],
+      "vocab": [
+        {
+          "word": "constraint",
+          "pos": "n.",
+          "zh": "约束；限制条件",
+          "note": "经济学高频词，hard constraints 指无法随意绕开的刚性限制"
+        },
+        {
+          "word": "regulatory",
+          "pos": "adj.",
+          "zh": "监管的；法规要求的",
+          "note": "源自 regulate，regulatory capital rules 即巴塞尔协议等银行资本充足率规定"
+        }
+      ],
+      "phrases": [
+        {
+          "en": "keep ... in check",
+          "zh": "控制住；抑制；不让……失控",
+          "note": "非常地道的高频动词短语，原意源自国际象棋“将军/牵制”，常用于约束风险或通胀"
+        },
+        {
+          "en": "credit creation",
+          "zh": "信贷创造；信用货币派生",
+          "note": "指商业银行通过放贷扩张存款与社会融资的过程"
+        }
+      ],
+      "grammar": [
+        {
+          "label": "keep + 宾语 + 介词短语作宾补 + 冒号列举同位语",
+          "tag": "重点复现",
+          "focus": "Three hard constraints keep credit creation in check: lending profitability, competition for customers, and regulatory capital rules",
+          "body": "in check 作宾语 credit creation 的补足语，表示“使其处于受控状态”；冒号后三个名词短语依次展开解释主语 Three hard constraints，形成清晰的总—分信息架构。"
+        }
+      ]
+    },
+    "p3s3": {
+      "translation": "银行只有在借款人很可能按现行利率还款、并且自身股本资本足够厚实以吸收潜在违约时，才会放贷。",
+      "plainExplain": "说白了：放出去的钱要是收不回来，亏的可是银行股东自己的真金白银！所以央行利率高了、借款人还不上的风险大了，或者银行自家抗风险的“老本”（股本）快撑不住了，银行自然会主动收手。这句把上一句的三把锁落到了具体的商业算账上。",
+      "readingSteps": [
+        {
+          "role": "主句主干",
+          "en": "Banks lend only",
+          "zh": "银行只有在以下情况下才会放贷："
+        },
+        {
+          "role": "第一条件从句",
+          "en": "when borrowers can likely repay at prevailing rates",
+          "zh": "当借款人很可能按现行利率偿还时，"
+        },
+        {
+          "role": "第二并列条件从句",
+          "en": "and when equity capital is thick enough to absorb potential defaults.",
+          "zh": "并且当股本资本足够厚实以吸收潜在违约损失时。"
+        }
+      ],
+      "vocab": [
+        {
+          "word": "prevailing",
+          "pos": "adj.",
+          "zh": "现行的；当时普遍通行的",
+          "note": "prevailing rates 指当下由央行政策与市场共同决定的通行利率水平"
+        },
+        {
+          "word": "default",
+          "pos": "n.",
+          "zh": "违约；无力还贷",
+          "note": "熟词僻义：不是电脑里的“默认设置”，在金融中指借款人按期还不上本息"
+        }
+      ],
+      "phrases": [
+        {
+          "en": "equity capital",
+          "zh": "股本资本；银行自有资本",
+          "note": "股东投入与留存收益构成的安全垫，不同于储户存款，专门用来扛坏账亏损"
+        },
+        {
+          "en": "absorb potential defaults",
+          "zh": "吸收潜在违约损失",
+          "note": "absorb 形象表达“用自家资本金兜住坏账冲击，不让银行资不抵债”"
+        }
+      ],
+      "grammar": [
+        {
+          "label": "only when ... and when ... 严格限定双条件状语从句",
+          "tag": "限定词避坑",
+          "focus": "only when borrowers can likely repay at prevailing rates and when equity capital is thick enough to absorb potential defaults",
+          "body": "副词 only 管辖后面由 and 连接的两个并列 when 条件从句，说明“还款能力”与“资本缓冲”必须同时满足；第二从句内 thick enough to do 为“形容词 + enough + 不定式”结构，表达“足够厚实以致能够吸收违约”。"
+        }
+      ]
+    },
+    "p3s4": {
+      "translation": "由于风险判断会随着市场情绪摇摆，信贷在狂热繁荣期会飞速扩张，而一旦放贷方转趋紧张，信贷又会骤然枯竭。",
+      "plainExplain": "说白了：银行对风险的看法特别“顺周期”——经济红火时看谁都像靠谱客户，放贷如洪水猛兽；风向一变吓坏了，立刻一毛不拔，这就是为什么信贷经常晴天送伞、雨天收伞。这句总结出“贷款造币”带来的宏观波动特征。",
+      "readingSteps": [
+        {
+          "role": "原因状语从句",
+          "en": "Because risk judgments swing with the mood of the market,",
+          "zh": "因为风险判断会随着市场情绪摆动，"
+        },
+        {
+          "role": "主句第一分句",
+          "en": "credit expands rapidly during euphoric booms",
+          "zh": "信贷在狂热繁荣期迅速扩张，"
+        },
+        {
+          "role": "主句第二分句 + the moment 时间从句",
+          "en": "and dries up abruptly the moment lenders turn nervous.",
+          "zh": "而一旦放贷方变得紧张，信贷便骤然枯竭。"
+        }
+      ],
+      "vocab": [
+        {
+          "word": "euphoric",
+          "pos": "adj.",
+          "zh": "狂热乐观的；极度亢奋的",
+          "note": "形容繁荣高点人们盲目自信、低估风险的群体情绪"
+        },
+        {
+          "word": "abruptly",
+          "pos": "adv.",
+          "zh": "骤然地；突然中断地",
+          "note": "与前文 rapidly 形成强烈节奏对比：放水快，收水往往更猛、更突然"
+        }
+      ],
+      "phrases": [
+        {
+          "en": "dry up",
+          "zh": "枯竭；突然断流",
+          "note": "原指河水干涸，金融语境中高频形容信贷或流动性突然消失"
+        },
+        {
+          "en": "the moment",
+          "zh": "一……就……（引导时间从句）",
+          "note": "名词短语直接充当连词，相当于 as soon as，语气比 when 更紧迫"
+        }
+      ],
+      "grammar": [
+        {
+          "label": "名词短语 the moment 直接作连词引导时间从句",
+          "tag": "重点复现",
+          "focus": "dries up abruptly the moment lenders turn nervous",
+          "body": "主句由 and 连接 expands 与 dries up 两个并列谓语，主语都是不可数名词 credit；the moment 后面直接接完整主谓结构 lenders turn nervous（其中 turn 为系动词“变得”），无需加 when 或 that，表示“就在放贷方刚一紧张的那一刻”。"
+        }
+      ]
+    },
+    "p4s1": {
+      "translation": "哪怕是行事谨慎的放贷机构，也面临着一个更深层的结构性陷阱——经济学家道格拉斯·戴蒙德与菲利普·迪布维格在 1983 年一篇荣获 2022 年诺贝尔奖的论文中将其形式化阐明。",
+      "plainExplain": "说白了：就算银行不乱放坏账、老老实实做生意，骨子里依然藏着一个致命弱点！为了讲透这个弱点，这句正式请出 2022 年诺奖得主戴蒙德和迪布维格的经典模型，把话题从“怎么造钱”切入到“为什么会挤兑”。",
+      "readingSteps": [
+        {
+          "role": "主句主干",
+          "en": "Even careful lenders face a deeper structural trap",
+          "zh": "哪怕谨慎的放贷机构也面临一个更深层的结构性陷阱，"
+        },
+        {
+          "role": "that 定语从句（修饰 trap）",
+          "en": "that Douglas Diamond and Philip Dybvig formalized in a 1983 paper",
+          "zh": "那是戴蒙德与迪布维格在 1983 年一篇论文中形式化提出的，"
+        },
+        {
+          "role": "过去分词短语作后置定语（修饰 paper）",
+          "en": "awarded the 2022 Nobel Prize.",
+          "zh": "该论文后来荣获 2022 年诺贝尔奖。"
+        }
+      ],
+      "vocab": [
+        {
+          "word": "formalize",
+          "pos": "v.",
+          "zh": "将……形式化；建立严谨数学模型",
+          "note": "学术语境中指把直觉现象写成清晰、可推导的经济学理论模型"
+        },
+        {
+          "word": "structural",
+          "pos": "adj.",
+          "zh": "结构性的；根植于机制本身的",
+          "note": "强调这不是个别高管犯蠢，而是银行商业模式天生自带的矛盾"
+        }
+      ],
+      "phrases": [
+        {
+          "en": "structural trap",
+          "zh": "结构性陷阱",
+          "note": "与前文 Even careful lenders 形成呼应，说明光靠“谨慎”躲不开机制本身的风险"
+        },
+        {
+          "en": "be awarded the Nobel Prize",
+          "zh": "获颁诺贝尔奖",
+          "note": "此处以过去分词短语 awarded ... 作后置定语，简洁压缩了获奖背景"
+        }
+      ],
+      "grammar": [
+        {
+          "label": "定语从句内嵌过去分词后置定语的双重修饰",
+          "tag": "省略陷阱",
+          "focus": "that Douglas Diamond and Philip Dybvig formalized in a 1983 paper awarded the 2022 Nobel Prize",
+          "body": "that 引导定语从句修饰 trap（在从句中作 formalized 的宾语）；从句末尾 awarded the 2022 Nobel Prize 则是过去分词短语修饰 a 1983 paper（省去 which was），注意不要把 awarded 误认成主句第二个谓语。"
+        }
+      ]
+    },
+    "p4s2": {
+      "translation": "银行靠“期限错配（期限转换）”安身立命：它们用储户随时可取的短期活期存款，去支撑长期且难以迅速变现的贷款与债券。",
+      "plainExplain": "说白了：银行最核心的生意经就叫“短借长贷”——你存进去的活期随时想取就取，但银行转手放出去的是 30 年房贷或十年期长债，根本不可能一秒钟要回来。这句一针见血地定义了银行的看家本领与风险根源。",
+      "readingSteps": [
+        {
+          "role": "主句主干",
+          "en": "Banks earn their keep through maturity transformation:",
+          "zh": "银行通过“期限转换”谋生："
+        },
+        {
+          "role": "冒号后解释主干",
+          "en": "they fund long-term, hard-to-sell loans and bonds with short-term deposits",
+          "zh": "它们用短期存款为长期且难以变现的贷款和债券提供资金，"
+        },
+        {
+          "role": "that 定语从句（修饰 deposits）",
+          "en": "that customers can withdraw on demand.",
+          "zh": "而这些存款是客户随时要求就能提取的。"
+        }
+      ],
+      "vocab": [
+        {
+          "word": "maturity",
+          "pos": "n.",
+          "zh": "到期期限（金融工具距偿还日的时长）",
+          "note": "熟词僻义：不是“性格成熟”，金融中指存款或债券的到期时间长短"
+        },
+        {
+          "word": "withdraw",
+          "pos": "v.",
+          "zh": "取款；提取（资金）",
+          "note": "银行核心动词，名词形式为 withdrawal（提款）"
+        }
+      ],
+      "phrases": [
+        {
+          "en": "earn one's keep",
+          "zh": "安身立命；靠……赚取报酬、证明存在价值",
+          "note": "地道惯用表达，原指“挣回自己的食宿钱”，这里说明银行靠什么创造利润与价值"
+        },
+        {
+          "en": "maturity transformation",
+          "zh": "期限转换；期限错配",
+          "note": "现代银行学核心术语：把短期流动负债转化为长期非流动资产"
+        },
+        {
+          "en": "on demand",
+          "zh": "随时；一经要求立刻",
+          "note": "活期存款（demand deposits）之所以叫 demand，正是因为储户有权随时要求兑付"
+        }
+      ],
+      "grammar": [
+        {
+          "label": "fund A with B 搭配 + 冒号定义解释与定语从句",
+          "tag": "重点复现",
+          "focus": "they fund long-term, hard-to-sell loans and bonds with short-term deposits that customers can withdraw on demand",
+          "body": "动词结构为 fund A with B（用 B 为 A 筹资），阅读时先抓住 with 才能把资产端（long-term loans and bonds）和负债端（short-term deposits）清晰切开；末尾 that 引导定语从句修饰 deposits，精准点出短期资金的流动性承诺。"
+        }
+      ]
+    },
+    "p4s3": {
+      "translation": "这种错配通过把耐心的家庭储蓄转化为富有生产力的工厂和住房，创造了巨大的社会价值，但它也让每家银行永远在两个脆弱的均衡之间走钢丝。",
+      "plainExplain": "说白了：如果银行不做“短借长贷”，大家只敢把钱压在枕头底下，企业就盖不起工厂，社会也就没法发展；但硬币的另一面是，这套机制天然有两个完全相反的结局——要么大家都信它相安无事，要么大家一起慌神直接崩盘。这句点出了期限错配的双刃剑本质。",
+      "readingSteps": [
+        {
+          "role": "第一分句主干",
+          "en": "That mismatch creates huge social value",
+          "zh": "那种错配创造了巨大的社会价值，"
+        },
+        {
+          "role": "方式状语（by + 动名词）",
+          "en": "by turning patient household savings into productive factories and homes,",
+          "zh": "通过把耐心的家庭储蓄转化为高产出的工厂和住房，"
+        },
+        {
+          "role": "yet 转折分句",
+          "en": "yet it leaves every bank balancing between two fragile equilibria.",
+          "zh": "但它也让每家银行徘徊在两个脆弱的均衡之间。"
+        }
+      ],
+      "vocab": [
+        {
+          "word": "mismatch",
+          "pos": "n.",
+          "zh": "错配；不匹配",
+          "note": "mis-（错）+ match（匹配），直指资产端长期与负债端短期的期限落差"
+        },
+        {
+          "word": "equilibria",
+          "pos": "n.",
+          "zh": "均衡状态（equilibrium 的复数）",
+          "note": "注意拉丁不规则复数形式：单数 equilibrium → 复数 equilibria"
+        }
+      ],
+      "phrases": [
+        {
+          "en": "turn A into B",
+          "zh": "把 A 转化为 B",
+          "note": "此处以 by turning ... into ... 说明银行作为金融中介的正面社会功能"
+        },
+        {
+          "en": "leave ... balancing between",
+          "zh": "让……一直处于在两者间艰难平衡的状态",
+          "note": "leave + 宾语 + 现在分词，形象刻画银行长期悬而未决的脆弱处境"
+        }
+      ],
+      "grammar": [
+        {
+          "label": "by doing 方式状语 + leave sb./sth. doing 复合结构",
+          "tag": "指代",
+          "focus": "yet it leaves every bank balancing between two fragile equilibria",
+          "body": "前句 That mismatch 与后句主语 it 均回指上句的期限错配（maturity transformation）；yet 转折后用 leave + every bank + 现在分词 balancing 作宾补，生动表示“使每家银行持续处于摇摇欲坠的平衡之中”。"
+        }
+      ]
+    },
+    "p4s4": {
+      "translation": "如果储户保持冷静，银行就能平稳运转；但如果谣言引发挤兑潮，哪怕是一家本来有偿付能力的银行，也必须以惨重折扣抛售长期资产，从而把恐惧变成自我实现的崩塌。",
+      "plainExplain": "说白了：这就是戴蒙德-迪布维格模型最震撼的洞察——一家本来好端端、资产足够还债的银行，仅仅因为大家听说“隔壁都在取钱”，怕晚一步拿不回来而抢着去取，结果逼得银行贱卖资产真就破产了！恐惧本身制造了恐惧的结果。",
+      "readingSteps": [
+        {
+          "role": "第一条件句（稳定均衡）",
+          "en": "If depositors stay calm, the bank runs smoothly;",
+          "zh": "如果储户保持冷静，银行就平稳运转；"
+        },
+        {
+          "role": "第二条件从句（恐慌均衡）",
+          "en": "if rumors spark a stampede,",
+          "zh": "如果谣言点燃抢提狂潮，"
+        },
+        {
+          "role": "主句主干",
+          "en": "even a solvent bank must dump long-term assets at steep discounts,",
+          "zh": "哪怕是一家有偿付能力的银行，也不得不以大幅折价抛售长期资产，"
+        },
+        {
+          "role": "现在分词结果状语",
+          "en": "turning fear into a self-fulfilling collapse.",
+          "zh": "把恐惧演变成一场自我实现的崩塌。"
+        }
+      ],
+      "vocab": [
+        {
+          "word": "stampede",
+          "pos": "n.",
+          "zh": "蜂拥奔逃；恐慌性抢提潮",
+          "note": "原指受惊牛群四散狂奔，极为贴切地形容储户互相踩踏式挤兑"
+        },
+        {
+          "word": "solvent",
+          "pos": "adj.",
+          "zh": "有偿付能力的；资可抵债的",
+          "note": "金融关键区分：solvent（资产总值≥负债）不同于 liquid（手头立刻能拿出多少现金）"
+        },
+        {
+          "word": "dump",
+          "pos": "v.",
+          "zh": "廉价抛售；甩卖",
+          "note": "比 sell 强烈得多，强调被迫不计成本地急于出手变现"
+        }
+      ],
+      "phrases": [
+        {
+          "en": "at steep discounts",
+          "zh": "以惨重折扣；大幅折价",
+          "note": "steep 熟词僻义：不是“陡峭的山坡”，修饰价格/折扣时意为“幅度极大的”"
+        },
+        {
+          "en": "self-fulfilling collapse",
+          "zh": "自我实现的崩塌",
+          "note": "源自 self-fulfilling prophecy（自我实现的预言），指“相信它会倒”直接导致它真的倒了"
+        }
+      ],
+      "grammar": [
+        {
+          "label": "分号对照双 If 条件句 + 现在分词作结果状语",
+          "tag": "限定词避坑",
+          "focus": "even a solvent bank must dump long-term assets at steep discounts, turning fear into a self-fulfilling collapse",
+          "body": "分号前后用两组平行 If 条件句直观展示“冷静均衡 vs 挤兑均衡”；注意前句 runs 作动词表示“运转”（区别于名词 bank run 挤兑）；后句 even 强化程度，逗号后现在分词 turning ... 对整个前句动作补充必然结果。"
+        }
+      ]
+    },
+    "p5s1": {
+      "translation": "硅谷银行把教科书里的这种脆弱性，变成了一场真实世界的数字山洪暴发。",
+      "plainExplain": "说白了：上一段讲的还是 1983 年的理论模型，这一句立刻切回开篇的硅谷银行，点明 40 年前的纸面危机到了智能手机时代，直接升级成了防不胜防的“数字山洪”。",
+      "readingSteps": [
+        {
+          "role": "主句主干",
+          "en": "Silicon Valley Bank turned that textbook vulnerability",
+          "zh": "硅谷银行将那种教科书里的脆弱性"
+        },
+        {
+          "role": "转化结果宾补",
+          "en": "into a real-world digital flash flood.",
+          "zh": "变成了一场现实世界中的数字山洪。"
+        }
+      ],
+      "vocab": [
+        {
+          "word": "vulnerability",
+          "pos": "n.",
+          "zh": "脆弱性；易损点",
+          "note": "呼应 P1 的形容词 vulnerable，名词化用来回指上段讲的期限错配陷阱"
+        }
+      ],
+      "phrases": [
+        {
+          "en": "flash flood",
+          "zh": "突发性山洪；暴洪",
+          "note": "用气象灾害隐喻数字银行挤兑来得极猛、毫无预警时间"
+        },
+        {
+          "en": "turn A into B",
+          "zh": "把 A 变成 B",
+          "note": "承上启下的简洁过渡，把抽象理论与具体历史案例牢牢扣在一起"
+        }
+      ],
+      "grammar": [
+        {
+          "label": "回指指示词 that + 隐喻性 turn A into B 结构",
+          "tag": "指代",
+          "focus": "turned that textbook vulnerability into a real-world digital flash flood",
+          "body": "that textbook vulnerability 紧扣第四段刚讲完的 Diamond-Dybvig 期限错配风险，实现段落间的无缝衔接；real-world 和 digital 双复合定语修饰 flash flood，突出理论在手机银行时代的真实威力。"
+        }
+      ]
+    },
+    "p5s2": {
+      "translation": "在科技繁荣期间，初创公司把成堆现金停放在这家银行，使得它的绝大部分存款都远远高出 25 万美元的联邦存款保险上限。",
+      "plainExplain": "说白了：普通老百姓存银行也就几万块，都在 25 万美元的政府全额保险兜底范围内，根本不慌；但硅谷银行的客户全是刚拿到巨额风投的科技公司，动辄存几千万美元，超额部分全没保险，一有风吹草动肯定跑得比谁都快！这句交代了硅谷银行独特的“大户集中”隐患。",
+      "readingSteps": [
+        {
+          "role": "时间背景状语",
+          "en": "During the tech boom,",
+          "zh": "在科技繁荣期间，"
+        },
+        {
+          "role": "主句主干",
+          "en": "startups parked piles of cash at the bank,",
+          "zh": "初创公司将成堆现金存放在该行，"
+        },
+        {
+          "role": "现在分词结果状语",
+          "en": "leaving the vast majority of its deposits far above the $250,000 federal insurance limit.",
+          "zh": "致使该行绝大部分存款都远远高于 25 万美元的联邦保险上限。"
+        }
+      ],
+      "vocab": [
+        {
+          "word": "park",
+          "pos": "v.",
+          "zh": "暂时停放（资金）",
+          "note": "熟词僻义：不是“停车”，金融英语里 park cash 指把闲置资金暂存进银行或国债"
+        },
+        {
+          "word": "federal",
+          "pos": "adj.",
+          "zh": "联邦的（美国国家层面的）",
+          "note": "指美国联邦存款保险公司（FDIC）提供的 $250,000 存款保障"
+        }
+      ],
+      "phrases": [
+        {
+          "en": "the vast majority of",
+          "zh": "绝大部分的；绝大多数的",
+          "note": "数量程度表达，强调硅谷银行未投保存款占比极高（远高于普通零售银行）"
+        },
+        {
+          "en": "far above",
+          "zh": "远远高于",
+          "note": "副词 far 强化介词 above 的落差幅度，说明保险兜底对大额企业账户杯水车薪"
+        }
+      ],
+      "grammar": [
+        {
+          "label": "leaving + 宾语 + 介词短语作结果状语",
+          "tag": "重点复现",
+          "focus": "leaving the vast majority of its deposits far above the $250,000 federal insurance limit",
+          "body": "逗号后的现在分词 leaving 表示前面 startups parked ... 造成的自然结果；其内部结构为 leave + 宾语（the vast majority of its deposits）+ 介词短语补语（far above ...），代词 its 指代 the bank（硅谷银行）。"
+        }
+      ]
+    },
+    "p5s3": {
+      "translation": "管理层把这股现金洪流投进了长期美国国债，结果一旦美联储在 2022 年大幅加息，这些固定利率债券的市场价值便暴跌，酿成了巨额未实现亏损。",
+      "plainExplain": "说白了：利率和旧债券价格是跷跷板——硅谷银行低利率时买了大批十几年才到期的固定收益国债，等 2022 年美联储猛加息，新国债利息高得多，它手里那些低息老债券立马贬值一大截！不卖还只是账面浮亏，可一旦被迫变现就全成真金白银的巨亏了。这句精准拆出了危机爆发的导火索。",
+      "readingSteps": [
+        {
+          "role": "主句主干",
+          "en": "Management invested that flood of cash in long-dated Treasury bonds,",
+          "zh": "管理层把那股现金洪流投资于长期国债，"
+        },
+        {
+          "role": "whose 非限制性定语从句",
+          "en": "whose market value plunged into deep unrealized losses",
+          "zh": "这些债券的市场价值暴跌至巨额未实现亏损，"
+        },
+        {
+          "role": "once 时间条件从句",
+          "en": "once the Federal Reserve hiked rates sharply in 2022.",
+          "zh": "一旦美联储在 2022 年大幅加息之后。"
+        }
+      ],
+      "vocab": [
+        {
+          "word": "plunge",
+          "pos": "v.",
+          "zh": "暴跌；骤然下挫",
+          "note": "形象描述债券市价因加息幅度大、久期长而急剧缩水"
+        },
+        {
+          "word": "hike",
+          "pos": "v.",
+          "zh": "大幅上调（利率或价格）",
+          "note": "熟词僻义：不是“徒步远足”，财经新闻中 hike rates 专指央行加息"
+        }
+      ],
+      "phrases": [
+        {
+          "en": "long-dated Treasury bonds",
+          "zh": "长期美国国债",
+          "note": "long-dated 指距离到期日很长（如 10 年以上），对利率上升极其敏感"
+        },
+        {
+          "en": "unrealized losses",
+          "zh": "未实现亏损；账面浮亏",
+          "note": "只要持有到期本金还能拿回，但若中途被迫抛售，浮亏立刻坐实为真亏"
+        }
+      ],
+      "grammar": [
+        {
+          "label": "whose 引导非限制性定语从句 + once 时间条件从句",
+          "tag": "指代",
+          "focus": "long-dated Treasury bonds, whose market value plunged into deep unrealized losses once the Federal Reserve hiked rates sharply in 2022",
+          "body": "关系代词 whose 准确回指前面的复数名词 long-dated Treasury bonds（意为“这些国债的市场价值”），不可误解为修饰 Management；其后连词 once（一旦……就）引出触发债价暴跌的外部政策事件。"
+        }
+      ]
+    },
+    "p5s4": {
+      "translation": "一旦风险投资人察觉了这个窟窿并在私密群聊里拉响警报，智能手机就让储户在数小时内夺门而出，再也不必像从前那样在银行网点外排上几天长队。",
+      "plainExplain": "说白了：储户全是同一个硅谷圈子里的朋友，又都拿着没保险的大额存款，投资人一个微信/群消息发出去，大家几分钟就在手机 App 上点完转账，把原本需要好多天的挤兑压缩成了几个小时。这句合上了硅谷银行案例的最后一环。",
+      "readingSteps": [
+        {
+          "role": "once 时间从句（双并列动词）",
+          "en": "Once venture investors spotted the gap and spread alarms across private chats,",
+          "zh": "一旦风投机构发现这一缺口并在私密群聊里拉响警报，"
+        },
+        {
+          "role": "主句主干",
+          "en": "smartphones let depositors flee in hours",
+          "zh": "智能手机让储户在几小时内撤离，"
+        },
+        {
+          "role": "rather than 对比结构",
+          "en": "rather than queuing outside branches for days.",
+          "zh": "而不是在银行网点外排上几天队。"
+        }
+      ],
+      "vocab": [
+        {
+          "word": "flee",
+          "pos": "v.",
+          "zh": "迅速撤离；逃离",
+          "note": "动词原形作 let 的宾补（不带 to），生动呈现资金惊慌出逃的态势"
+        },
+        {
+          "word": "branch",
+          "pos": "n.",
+          "zh": "银行网点；分行",
+          "note": "熟词僻义：不是“树枝”，在银行业中指实体营业网点"
+        }
+      ],
+      "phrases": [
+        {
+          "en": "venture investors",
+          "zh": "风险投资人；风投机构",
+          "note": "指投资硅谷初创公司的 VC 机构，他们在极度紧密的圈子里迅速同步了预警"
+        },
+        {
+          "en": "rather than",
+          "zh": "而不是（表鲜明对比）",
+          "note": "把现代几小时手机转账与传统几天线下排队直接拉出对比"
+        }
+      ],
+      "grammar": [
+        {
+          "label": "Once 引导时间从句 + let sb. do + rather than 对比结构",
+          "tag": "重点复现",
+          "focus": "smartphones let depositors flee in hours rather than queuing outside branches for days",
+          "body": "使役动词 let 后接不带 to 的不定式 flee；注意 rather than 后既可接原形也可接动名词 queuing，此处把“几小时线上撤离（in hours）”与“几天线下排队（for days）”形成鲜明的时间与方式对照。"
+        }
+      ]
+    },
+    "p6s1": {
+      "translation": "为了防止谣言拖垮整个经济体，各国政府修建了两道“断路器”：面向普通储户的存款保险，以及充当最后贷款人的中央银行。",
+      "plainExplain": "说白了：既然银行天生怕挤兑，现代国家就在电路里装了两个保险丝——一个叫存款保险（政府给小额储户兜底），一个叫央行最后贷款人（银行一时缺现金时央行紧急借钱周转），防止一家着火烧成全城大火。这句从危机转向制度应对。",
+      "readingSteps": [
+        {
+          "role": "不定式目的状语",
+          "en": "To keep rumors from toppling whole economies,",
+          "zh": "为了阻止谣言拖垮整个经济体，"
+        },
+        {
+          "role": "主句主干",
+          "en": "governments built two circuit breakers:",
+          "zh": "各国政府搭建了两道“断路器”："
+        },
+        {
+          "role": "冒号后并列解释",
+          "en": "deposit insurance for ordinary savers and a central bank acting as lender of last resort.",
+          "zh": "面向普通储户的存款保险，以及充当最后贷款人的中央银行。"
+        }
+      ],
+      "vocab": [
+        {
+          "word": "topple",
+          "pos": "v.",
+          "zh": "推倒；拖垮",
+          "note": "形象表示多米诺骨牌式地把整个金融与经济体系撞倒"
+        }
+      ],
+      "phrases": [
+        {
+          "en": "keep ... from doing",
+          "zh": "阻止……去做某事",
+          "note": "等同于 prevent ... from doing，注意介词 from 不可省略"
+        },
+        {
+          "en": "circuit breaker",
+          "zh": "断路器；熔断机制",
+          "note": "借用电力安全术语，比喻在恐慌蔓延成系统性危机前果断切断传染链的制度"
+        },
+        {
+          "en": "lender of last resort",
+          "zh": "最后贷款人",
+          "note": "央行核心职能术语：当市场没人肯借钱给遭遇挤兑的银行时，央行作为最后防线提供紧急流动性"
+        }
+      ],
+      "grammar": [
+        {
+          "label": "To keep A from doing 目的状语 + 现在分词作后置定语",
+          "tag": "重点复现",
+          "focus": "a central bank acting as lender of last resort",
+          "body": "句首 To keep rumors from toppling ... 明确制度设计目的；冒号后并列给出两项制度，第二项中现在分词短语 acting as ... 作后置定语修饰 a central bank，表示“扮演最后贷款人角色的中央银行”。"
+        }
+      ]
+    },
+    "p6s2": {
+      "translation": "当储户相信受保账户安全无虞、且紧急现金能帮银行渡过暂时挤兑时，恐慌也就失去了蔓延的动力。",
+      "plainExplain": "说白了：挤兑本质上是“先跑先拿钱、后跑全归零”的博弈。只要大家确信哪怕排在最后一个也能拿回全部存款，谁还大清早慌慌张张去抢提呢？这句点明了上述两道防线真正起作用的心理机制。",
+      "readingSteps": [
+        {
+          "role": "When 时间条件从句（含双 that 宾语从句）",
+          "en": "When savers trust that insured accounts are safe and emergency cash can bridge temporary runs,",
+          "zh": "当储户相信受保账户安全且紧急现金能帮银行渡过暂时挤兑时，"
+        },
+        {
+          "role": "主句主干",
+          "en": "panic loses its incentive to spread.",
+          "zh": "恐慌便失去了扩散的动机。"
+        }
+      ],
+      "vocab": [
+        {
+          "word": "bridge",
+          "pos": "v.",
+          "zh": "渡过；弥合（短期资金缺口）",
+          "note": "熟词僻义：动词用法，指用临时流动资金搭座“桥”，帮银行撑过挤兑高峰"
+        },
+        {
+          "word": "incentive",
+          "pos": "n.",
+          "zh": "动机；激励",
+          "note": "经济学核心词，panic loses its incentive to spread 意为储户不再有“抢跑”的理性动机"
+        }
+      ],
+      "phrases": [
+        {
+          "en": "insured accounts",
+          "zh": "受存款保险保障的账户",
+          "note": "与前文硅谷银行未受保的大额存款形成直接对照"
+        },
+        {
+          "en": "temporary runs",
+          "zh": "暂时性挤兑",
+          "note": "注意 run 在金融语境中指“银行挤兑”，与前文动词 runs smoothly 意思不同"
+        }
+      ],
+      "grammar": [
+        {
+          "label": "trust 后并列宾语从句省略第二个 that",
+          "tag": "省略陷阱",
+          "focus": "trust that insured accounts are safe and emergency cash can bridge temporary runs",
+          "body": "动词 trust 后接由 and 连接的两个并列宾语从句，第二个从句 emergency cash can bridge ... 省去了引导词 that，两者都属于储户所信任的内容；主句中不定式 to spread 作后置定语修饰 incentive。"
+        }
+      ]
+    },
+    "p6s3": {
+      "translation": "然而，救助会滋生道德风险：如果银行高管和大额储户指望豪赌失败时总有人兜底，他们保持审慎的动力就会大打折扣。",
+      "plainExplain": "说白了：好事也有副作用！要是银行老板觉得“赚了算我的、赔了国家帮我擦屁股”，大储户也觉得“反正出事政府会全额赔付，我才不管这家银行靠不靠谱”，那下次大家只会胆子更大、赌得更凶。这句诚实点出安全网绕不开的制度边界。",
+      "readingSteps": [
+        {
+          "role": "转折主句主干",
+          "en": "Yet rescues breed moral hazard:",
+          "zh": "然而，救助会滋生道德风险："
+        },
+        {
+          "role": "冒号后条件从句（嵌套 when 从句）",
+          "en": "if executives and big depositors expect bailouts when risky bets sour,",
+          "zh": "如果高管和大储户指望在冒险豪赌变质时获得救助，"
+        },
+        {
+          "role": "结果主干",
+          "en": "they have far less incentive to stay cautious.",
+          "zh": "他们保持谨慎的动力就会小得多。"
+        }
+      ],
+      "vocab": [
+        {
+          "word": "breed",
+          "pos": "v.",
+          "zh": "滋生；孕育（常指负面后果）",
+          "note": "比 cause 更生动，强调不良后果是在过度保护的土壤里慢慢长出来的"
+        },
+        {
+          "word": "bailout",
+          "pos": "n.",
+          "zh": "紧急财务救助；兜底纾困",
+          "note": "源自给快沉的船往外舀水（bail out），金融中指政府/央行出手挽救濒危机构"
+        },
+        {
+          "word": "sour",
+          "pos": "v.",
+          "zh": "变坏；演变成亏损",
+          "note": "熟词僻义：作动词指投资或贷款“发酸变质”，即由盈利转为暴雷"
+        }
+      ],
+      "phrases": [
+        {
+          "en": "moral hazard",
+          "zh": "道德风险",
+          "note": "经济学核心概念：一方因风险有人兜底而倾向于采取更冒险的行为"
+        },
+        {
+          "en": "far less incentive",
+          "zh": "少得多的动力",
+          "note": "far 修饰比较级 less，突出救助预期对市场自律的削弱幅度"
+        }
+      ],
+      "grammar": [
+        {
+          "label": "if 条件从句内嵌 when 时间从句 + 比较级修饰",
+          "tag": "限定词避坑",
+          "focus": "if executives and big depositors expect bailouts when risky bets sour, they have far less incentive to stay cautious",
+          "body": "冒号后具体解释 moral hazard 的机制：if 从句内部嵌套了 when risky bets sour（何时期待救助），主语 they 准确回指 executives and big depositors；注意作者用 far less（少得多）而非 no，措辞审慎且符合经济学真实边界。"
+        }
+      ]
+    },
+    "p6s4": {
+      "translation": "因此，银行业政策永远是在走钢丝——既要守护信贷血脉的畅通，又不能变相补贴下一场脆弱的繁荣。",
+      "plainExplain": "说白了：管银行从来没有一劳永逸的完美公式——不管不行，怕一场恐慌冻死实体经济；兜底太松也不行，怕养出下一个更大的泡沫。这句收束全篇，把银行造币、期限错配与监管两难串成一条清晰的思考主线。",
+      "readingSteps": [
+        {
+          "role": "结论主句主干",
+          "en": "Banking policy therefore walks a permanent tightrope—",
+          "zh": "因此，银行业政策永远在走一根钢丝——"
+        },
+        {
+          "role": "破折号后动名词解释（正反对照）",
+          "en": "protecting the flow of credit without subsidizing the next fragile boom.",
+          "zh": "既要保护信贷顺畅流动，又不能变相补贴下一场脆弱的繁荣。"
+        }
+      ],
+      "vocab": [
+        {
+          "word": "tightrope",
+          "pos": "n.",
+          "zh": "钢丝；高难度平衡木",
+          "note": "walk a tightrope 形象比喻政策制定者左右为难、稍有偏颇就可能失衡"
+        },
+        {
+          "word": "subsidize",
+          "pos": "v.",
+          "zh": "补贴；变相资助",
+          "note": "这里并非真发补贴款，而是指隐性兜底让冒险者不用承担全部风险成本"
+        }
+      ],
+      "phrases": [
+        {
+          "en": "walk a tightrope",
+          "zh": "走钢丝；在两难间维持微妙平衡",
+          "note": "高频比喻短语，常用于总结宏观政策或监管取舍"
+        },
+        {
+          "en": "the flow of credit",
+          "zh": "信贷流动；资金供给血脉",
+          "note": "指银行向家庭和企业持续输血的正常融资通道"
+        }
+      ],
+      "grammar": [
+        {
+          "label": "破折号后动名词短语解释喻体 + without 反向限定",
+          "tag": "重点复现",
+          "focus": "walks a permanent tightrope—protecting the flow of credit without subsidizing the next fragile boom",
+          "body": "副词 therefore 承接全段作逻辑收束；破折号后用 protecting ... without subsidizing ... 这一动名词短语具体展开喻体 tightrope 的两端张力，结构紧凑对称，无需额外补写主谓。"
+        }
+      ]
+    }
+  },
+  "visuals": [
+    {
+      "id": "bank-balance-run-sim",
+      "title": "商业银行双实验室：贷款造币账本 × SVB 数字挤兑沙盒",
+      "kind": "interactive",
+      "badge": "互动沙盒",
+      "anchorPara": "P5",
+      "summary": "切换顶部两个标签页：在「贷款创造存款」里亲手放贷与还贷，观察广义货币如何随键盘同步伸缩；在「期限错配与数字挤兑」里拖动加息与提款滑块，体验 SVB 式浮亏如何触发自我实现挤兑，并测试安全网与道德风险。",
+      "height": 430,
+      "css": "\n.lab{display:flex;flex-direction:column;gap:10px;padding:10px;color:var(--foreground);font-family:-apple-system,BlinkMacSystemFont,'PingFang SC',sans-serif;}\n.tabs{display:flex;gap:6px;flex-wrap:wrap;}\n.tab-btn{flex:1;min-width:140px;min-height:36px;padding:6px 10px;border-radius:9px;border:1px solid var(--border);background:var(--card);color:var(--muted-foreground);font-size:12px;font-weight:650;cursor:pointer;transition:all .15s;}\n.tab-btn.on{background:var(--primary);border-color:var(--primary);color:var(--primary-foreground);}\n.panel{display:none;flex-direction:column;gap:10px;}\n.panel.on{display:flex;}\n.actions{display:flex;flex-wrap:wrap;gap:6px;}\n.act-btn{min-height:34px;padding:5px 11px;border-radius:8px;border:1px solid var(--border);background:var(--card);color:var(--foreground);font-size:11.5px;font-weight:650;cursor:pointer;}\n.act-btn.pri{background:var(--primary);border-color:var(--primary);color:var(--primary-foreground);}\n.act-btn.warn{background:color-mix(in srgb,var(--warning) 15%,var(--card));border-color:var(--warning);color:var(--foreground);}\n.act-btn:disabled{opacity:.42;cursor:not-allowed;}\n.t-acct{display:grid;grid-template-columns:1fr 1fr;gap:8px;}\n.col{padding:9px;border-radius:9px;border:1px solid var(--border);background:var(--card);display:flex;flex-direction:column;gap:6px;}\n.col-hd{font-size:11.5px;font-weight:700;color:var(--muted-foreground);border-bottom:1px solid var(--border);padding-bottom:4px;display:flex;justify-content:space-between;}\n.row{display:flex;justify-content:space-between;font-size:11.5px;padding:4px 6px;border-radius:6px;background:color-mix(in srgb,var(--secondary) 65%,var(--card));}\n.row.hi{background:color-mix(in srgb,var(--primary) 13%,var(--card));font-weight:650;}\n.row strong{font-variant-numeric:tabular-nums;}\n.kpis{display:grid;grid-template-columns:repeat(3,1fr);gap:6px;}\n.kpi{padding:7px 6px;border-radius:8px;border:1px solid var(--border);background:color-mix(in srgb,var(--secondary) 55%,var(--card));text-align:center;}\n.kpi small{display:block;font-size:10px;color:var(--muted-foreground);margin-bottom:2px;}\n.kpi strong{font-size:13px;font-variant-numeric:tabular-nums;}\n.ctrl{display:flex;flex-direction:column;gap:4px;padding:8px 10px;border-radius:9px;border:1px solid var(--border);background:var(--card);}\n.ctrl-top{display:flex;justify-content:space-between;font-size:11.5px;font-weight:600;}\n.ctrl input[type=range]{width:100%;accent-color:var(--primary);cursor:pointer;}\n.toggle-row{display:flex;align-items:center;justify-content:space-between;gap:8px;flex-wrap:wrap;}\n.shield-btn{min-height:34px;padding:5px 11px;border-radius:999px;border:1px solid var(--border);background:var(--card);color:var(--foreground);font-size:11.5px;font-weight:650;cursor:pointer;}\n.shield-btn.on{background:color-mix(in srgb,var(--success) 16%,var(--card));border-color:var(--success);color:var(--success);}\n.box{padding:9px 11px;border-radius:9px;border-left:3px solid var(--primary);background:color-mix(in srgb,var(--primary) 9%,transparent);font-size:11.8px;line-height:1.58;}\n.box.ok{border-left-color:var(--success);background:color-mix(in srgb,var(--success) 10%,transparent);}\n.box.warn{border-left-color:var(--warning);background:color-mix(in srgb,var(--warning) 12%,transparent);}\n.box.bad{border-left-color:var(--error);background:color-mix(in srgb,var(--error) 10%,transparent);}\n.note{font-size:10.5px;color:var(--muted-foreground);margin:0;line-height:1.45;}\n",
+      "html": "\n<div class=\"lab\">\n  <div class=\"tabs\" role=\"tablist\">\n    <button type=\"button\" class=\"tab-btn on\" data-tab=\"create\">① 贷款创造存款（BoE 2014）</button>\n    <button type=\"button\" class=\"tab-btn\" data-tab=\"run\">② 期限错配与数字挤兑（SVB）</button>\n  </div>\n\n  <div class=\"panel on\" id=\"panel-create\">\n    <div class=\"actions\">\n      <button type=\"button\" class=\"act-btn pri\" id=\"btnLoan\">+ 批准一笔 $300k 房贷</button>\n      <button type=\"button\" class=\"act-btn warn\" id=\"btnRepay\">− 借款人偿还 $300k 本金</button>\n      <button type=\"button\" class=\"act-btn\" id=\"btnReset1\">重置账本</button>\n    </div>\n    <div class=\"t-acct\">\n      <div class=\"col\">\n        <div class=\"col-hd\"><span>资产 Assets</span><span id=\"totAssets\">$1,000k</span></div>\n        <div class=\"row\"><span>央行准备金</span><strong>$200k</strong></div>\n        <div class=\"row hi\"><span>已发放房贷</span><strong id=\"loansVal\">$800k</strong></div>\n      </div>\n      <div class=\"col\">\n        <div class=\"col-hd\"><span>负债与资本 L &amp; E</span><span id=\"totLiab\">$1,000k</span></div>\n        <div class=\"row hi\"><span>客户活期存款</span><strong id=\"depVal\">$850k</strong></div>\n        <div class=\"row\"><span>股东自有资本</span><strong>$150k</strong></div>\n      </div>\n    </div>\n    <div class=\"kpis\">\n      <div class=\"kpi\"><small>已操作房贷笔数</small><strong id=\"loanCnt\">0 笔新增</strong></div>\n      <div class=\"kpi\"><small>银行体系广义货币</small><strong id=\"broadMoney\">$850k</strong></div>\n      <div class=\"kpi\"><small>资本充足缓冲（底线 8%）</small><strong id=\"capRatio\">15.0%</strong></div>\n    </div>\n    <div class=\"box\" id=\"createMsg\"></div>\n    <p class=\"note\">提示：点击“批准房贷”看左右两栏如何同时增加 $300k（央行准备金未变）；再试连续放贷，观察资本缓冲触碰 8% 监管底线。</p>\n  </div>\n\n  <div class=\"panel\" id=\"panel-run\">\n    <div class=\"ctrl\">\n      <div class=\"ctrl-top\"><span>美联储累计加息冲击（压低长期国债市价）</span><strong id=\"hikeTxt\">+3.0%</strong></div>\n      <input type=\"range\" id=\"hikeRange\" min=\"0\" max=\"5\" step=\"0.5\" value=\"3\">\n    </div>\n    <div class=\"ctrl\">\n      <div class=\"ctrl-top\"><span>大额未投保存户集中提款比例（现金缓冲仅 12%）</span><strong id=\"runTxt\">25%</strong></div>\n      <input type=\"range\" id=\"runRange\" min=\"0\" max=\"60\" step=\"5\" value=\"25\">\n    </div>\n    <div class=\"toggle-row\">\n      <button type=\"button\" class=\"shield-btn\" id=\"shieldBtn\" aria-pressed=\"false\">开启：存款保险 + 央行最后贷款人兜底</button>\n      <span class=\"note\" style=\"flex:1;text-align:right;\">SVB 真实事件：2023 年 3 月 9 日单日被提走 $420 亿</span>\n    </div>\n    <div class=\"kpis\">\n      <div class=\"kpi\"><small>长债账面浮亏</small><strong id=\"unrealVal\">−$13.5B</strong></div>\n      <div class=\"kpi\"><small>被迫卖债坐实亏损</small><strong id=\"realVal\">−$2.0B</strong></div>\n      <div class=\"kpi\"><small>银行剩余股本（初始 $12B）</small><strong id=\"eqLeft\">$10.0B</strong></div>\n    </div>\n    <div class=\"box\" id=\"runMsg\"></div>\n    <p class=\"note\">注：以上 $100B 资产负债表为教学简化模型，用于演示 Diamond-Dybvig (1983) 期限错配与 2023 SVB 机制，非 SVB 逐笔会计报表。</p>\n  </div>\n</div>\n",
+      "js": "\nconst tabs = document.querySelectorAll('.tab-btn');\nconst pCreate = document.getElementById('panel-create');\nconst pRun = document.getElementById('panel-run');\ntabs.forEach(btn => {\n  btn.addEventListener('click', () => {\n    tabs.forEach(b => b.classList.toggle('on', b === btn));\n    const isC = btn.dataset.tab === 'create';\n    pCreate.classList.toggle('on', isC);\n    pRun.classList.toggle('on', !isC);\n  });\n});\n\nlet deltaLoans = 0;\nconst baseRes = 200, baseLoan = 800, baseDep = 850, baseEq = 150;\nconst btnLoan = document.getElementById('btnLoan');\nconst btnRepay = document.getElementById('btnRepay');\nconst btnReset1 = document.getElementById('btnReset1');\nconst loansVal = document.getElementById('loansVal');\nconst depVal = document.getElementById('depVal');\nconst totAssets = document.getElementById('totAssets');\nconst totLiab = document.getElementById('totLiab');\nconst loanCnt = document.getElementById('loanCnt');\nconst broadMoney = document.getElementById('broadMoney');\nconst capRatio = document.getElementById('capRatio');\nconst createMsg = document.getElementById('createMsg');\n\nfunction renderCreate() {\n  const loans = baseLoan + deltaLoans * 300;\n  const deps = baseDep + deltaLoans * 300;\n  const assets = baseRes + loans;\n  const ratio = (baseEq / assets) * 100;\n  loansVal.textContent = '$' + loans.toLocaleString() + 'k';\n  depVal.textContent = '$' + deps.toLocaleString() + 'k';\n  totAssets.textContent = '$' + assets.toLocaleString() + 'k';\n  totLiab.textContent = '$' + (deps + baseEq).toLocaleString() + 'k';\n  loanCnt.textContent = deltaLoans === 0 ? '初始平衡' : (deltaLoans > 0 ? '+' + deltaLoans + ' 笔放贷' : deltaLoans + ' 笔还贷');\n  broadMoney.textContent = '$' + deps.toLocaleString() + 'k';\n  capRatio.textContent = ratio.toFixed(1) + '%';\n  const hitFloor = ratio < 8.5;\n  btnLoan.disabled = hitFloor;\n  btnRepay.disabled = loans <= 200;\n  if (hitFloor) {\n    capRatio.style.color = 'var(--error)';\n    createMsg.className = 'box bad';\n    createMsg.innerHTML = '<strong>触碰资本金硬约束！</strong>连续放贷让资产胀大，但股东自有资本仍是 $150k，资本缓冲跌近 <strong>8%</strong> 底线。银行无法靠敲键盘无限造币，必须增资或停止放贷。';\n  } else if (deltaLoans > 0) {\n    capRatio.style.color = 'var(--primary)';\n    createMsg.className = 'box ok';\n    createMsg.innerHTML = '<strong>贷款创造了新存款（BoE 2014）：</strong>银行并未等待新储户存钱，央行准备金也分文未动，但资产端房贷与负债端存款同步增加 <strong>$' + (deltaLoans * 300).toLocaleString() + 'k</strong>，社会广义货币立刻扩容！';\n  } else if (deltaLoans < 0) {\n    capRatio.style.color = 'var(--warning)';\n    createMsg.className = 'box warn';\n    createMsg.innerHTML = '<strong>还贷悄悄销毁了货币：</strong>借款人还清本金后，银行账上的债权和存款同步缩减 <strong>$' + Math.abs(deltaLoans * 300).toLocaleString() + 'k</strong>，广义货币总量收缩，资本缓冲随之回升。';\n  } else {\n    capRatio.style.color = 'var(--foreground)';\n    createMsg.className = 'box';\n    createMsg.innerHTML = '<strong>初始状态：</strong>试试点击上方按钮，亲眼验证现代商业银行是先批准贷款、再用键盘记账生成存款，而非先收现金再搬运放贷。';\n  }\n}\nbtnLoan.addEventListener('click', () => { deltaLoans++; renderCreate(); });\nbtnRepay.addEventListener('click', () => { deltaLoans--; renderCreate(); });\nbtnReset1.addEventListener('click', () => { deltaLoans = 0; renderCreate(); });\nrenderCreate();\n\nconst hikeRange = document.getElementById('hikeRange');\nconst runRange = document.getElementById('runRange');\nconst shieldBtn = document.getElementById('shieldBtn');\nconst hikeTxt = document.getElementById('hikeTxt');\nconst runTxt = document.getElementById('runTxt');\nconst unrealVal = document.getElementById('unrealVal');\nconst realVal = document.getElementById('realVal');\nconst eqLeft = document.getElementById('eqLeft');\nconst runMsg = document.getElementById('runMsg');\nlet shieldOn = false;\n\nfunction renderRun() {\n  const hike = parseFloat(hikeRange.value);\n  const withdrawPct = parseInt(runRange.value, 10);\n  hikeTxt.textContent = '+' + hike.toFixed(1) + '%';\n  runTxt.textContent = withdrawPct + '%';\n  shieldBtn.classList.toggle('on', shieldOn);\n  shieldBtn.setAttribute('aria-pressed', String(shieldOn));\n  shieldBtn.textContent = shieldOn ? '已开启：存款保险 + 央行最后贷款人兜底' : '开启：存款保险 + 央行最后贷款人兜底';\n\n  const bondsFace = 88;\n  const cashBuf = 12;\n  const initEq = 12;\n  const lossRate = Math.min(0.32, hike * 0.055);\n  const unrealized = bondsFace * lossRate;\n  const withdrawAmt = withdrawPct;\n  let forcedSellCashNeed = Math.max(0, withdrawAmt - cashBuf);\n  let realized = 0;\n  if (!shieldOn && forcedSellCashNeed > 0) {\n    const fireSaleExtra = withdrawPct >= 30 ? 0.06 : 0;\n    const effDiscount = Math.min(0.38, lossRate + fireSaleExtra);\n    const faceSold = Math.min(bondsFace, forcedSellCashNeed / (1 - effDiscount));\n    realized = faceSold * effDiscount;\n  }\n  const remEq = initEq - realized;\n  unrealVal.textContent = unrealized > 0 ? '−$' + unrealized.toFixed(1) + 'B' : '$0.0B';\n  realVal.textContent = realized > 0 ? '−$' + realized.toFixed(1) + 'B' : '$0.0B';\n  eqLeft.textContent = (remEq >= 0 ? '$' : '−$') + Math.abs(remEq).toFixed(1) + 'B';\n\n  if (shieldOn) {\n    eqLeft.style.color = 'var(--success)';\n    runMsg.className = 'box ok';\n    runMsg.innerHTML = '<strong>安全网止住挤兑，但引出道德风险：</strong>央行以国债面值提供紧急流动性贷款，银行不必折价甩卖债券，挤兑恐慌被截断。但长期看，若高管和大储户习惯“出事必救”，就会削弱事前风控约束（Moral Hazard）。';\n  } else if (remEq <= 0) {\n    eqLeft.style.color = 'var(--error)';\n    runMsg.className = 'box bad';\n    runMsg.innerHTML = '<strong>触发自我实现挤兑（资不抵债！）：</strong>提款潮耗尽 $12B 现金缓冲后，银行被迫在低谷贱卖长期国债，账面浮亏立刻坐实为 <strong>−$' + realized.toFixed(1) + 'B</strong> 真亏，彻底击穿 $12B 股本！这正是 SVB 在 2023 年 3 月不到 48 小时倒闭的微观机制。';\n  } else if (forcedSellCashNeed > 0 || unrealized >= 10) {\n    eqLeft.style.color = 'var(--warning)';\n    runMsg.className = 'box warn';\n    runMsg.innerHTML = '<strong>脆弱临界区：</strong>加息已造成 <strong>−$' + unrealized.toFixed(1) + 'B</strong> 长期国债浮亏。若储户保持冷静，银行尚可持有到期；但一旦群聊恐慌把提款推高到 35% 以上，被迫折价卖债将瞬间引爆崩塌。';\n  } else {\n    eqLeft.style.color = 'var(--success)';\n    runMsg.className = 'box ok';\n    runMsg.innerHTML = '<strong>冷静均衡（平稳运转）：</strong>提款量未超过 $12B 现金准备，银行无需贱卖长期债券，期限错配仍在可控范围内正常运行。试着拉高加息和提款滑块观察临界翻转！';\n  }\n}\nhikeRange.addEventListener('input', renderRun);\nrunRange.addEventListener('input', renderRun);\nshieldBtn.addEventListener('click', () => { shieldOn = !shieldOn; renderRun(); });\nrenderRun();\n"
+    },
+    {
+      "id": "banking-fragility-svg",
+      "title": "现代银行造币机制与 Diamond-Dybvig 双均衡图谱",
+      "kind": "svg",
+      "badge": "核心机制图谱",
+      "anchorPara": "P4",
+      "summary": "上半部分对照传统“先存后贷”误区与英格兰银行 (2014) 揭示的“贷款创造存款”及三重硬约束；下半部分梳理期限错配如何产生冷静均衡与数字挤兑均衡，以及安全网背后的道德风险张力。",
+      "svg": "<svg viewBox=\"0 0 560 365\" xmlns=\"http://www.w3.org/2000/svg\" font-family=\"-apple-system,BlinkMacSystemFont,'PingFang SC',sans-serif\">\n  <defs>\n    <marker id=\"arr-p\" viewBox=\"0 0 10 10\" refX=\"8\" refY=\"5\" markerWidth=\"6\" markerHeight=\"6\" orient=\"auto-start-reverse\">\n      <path d=\"M 0 1 L 10 5 L 0 9 z\" fill=\"var(--primary)\"/>\n    </marker>\n    <marker id=\"arr-g\" viewBox=\"0 0 10 10\" refX=\"8\" refY=\"5\" markerWidth=\"6\" markerHeight=\"6\" orient=\"auto-start-reverse\">\n      <path d=\"M 0 1 L 10 5 L 0 9 z\" fill=\"var(--success)\"/>\n    </marker>\n    <marker id=\"arr-r\" viewBox=\"0 0 10 10\" refX=\"8\" refY=\"5\" markerWidth=\"6\" markerHeight=\"6\" orient=\"auto-start-reverse\">\n      <path d=\"M 0 1 L 10 5 L 0 9 z\" fill=\"var(--error)\"/>\n    </marker>\n  </defs>\n\n  <!-- Part 1 Header -->\n  <text x=\"16\" y=\"22\" font-size=\"13\" font-weight=\"700\" fill=\"var(--foreground)\">一、破除旧迷思：商业银行如何创造（并销毁）货币</text>\n  <text x=\"544\" y=\"22\" text-anchor=\"end\" font-size=\"10.5\" fill=\"var(--muted-foreground)\">McLeay, Radia &amp; Thomas (2014, BoE)</text>\n\n  <!-- Old Myth Box -->\n  <rect x=\"16\" y=\"32\" width=\"172\" height=\"76\" rx=\"9\" fill=\"var(--secondary)\" stroke=\"var(--border)\" stroke-dasharray=\"4 3\"/>\n  <text x=\"102\" y=\"50\" text-anchor=\"middle\" font-size=\"11.5\" font-weight=\"700\" fill=\"var(--muted-foreground)\">× 过时的教科书“乘数”观</text>\n  <text x=\"102\" y=\"69\" text-anchor=\"middle\" font-size=\"10.5\" fill=\"var(--muted-foreground)\">先等储户存现金 / 央行给准备金</text>\n  <text x=\"102\" y=\"85\" text-anchor=\"middle\" font-size=\"10.5\" fill=\"var(--muted-foreground)\">→ 机械倍增后再借出同一笔钱</text>\n  <text x=\"102\" y=\"100\" text-anchor=\"middle\" font-size=\"9.8\" fill=\"var(--error)\">因果顺序与现实相反</text>\n\n  <!-- Modern Reality Box -->\n  <rect x=\"202\" y=\"32\" width=\"342\" height=\"76\" rx=\"9\" fill=\"var(--primary)\" fill-opacity=\"0.09\" stroke=\"var(--primary)\" stroke-opacity=\"0.48\"/>\n  <text x=\"214\" y=\"50\" font-size=\"11.5\" font-weight=\"700\" fill=\"var(--primary)\">✓ 现代真实机制：贷款直接创造存款（还款则销毁存款）</text>\n  <rect x=\"214\" y=\"57\" width=\"94\" height=\"22\" rx=\"5\" fill=\"var(--card)\" stroke=\"var(--border)\"/>\n  <text x=\"261\" y=\"72\" text-anchor=\"middle\" font-size=\"10.5\" font-weight=\"650\" fill=\"var(--foreground)\">批准 $300k 贷款</text>\n  <line x1=\"308\" y1=\"68\" x2=\"328\" y2=\"68\" stroke=\"var(--primary)\" stroke-width=\"1.5\" marker-end=\"url(#arr-p)\"/>\n  <rect x=\"330\" y=\"57\" width=\"104\" height=\"22\" rx=\"5\" fill=\"var(--card)\" stroke=\"var(--primary)\"/>\n  <text x=\"382\" y=\"72\" text-anchor=\"middle\" font-size=\"10.5\" font-weight=\"650\" fill=\"var(--primary)\">键盘记账 +$300k 存款</text>\n  <line x1=\"434\" y1=\"68\" x2=\"452\" y2=\"68\" stroke=\"var(--primary)\" stroke-width=\"1.5\" marker-end=\"url(#arr-p)\"/>\n  <rect x=\"454\" y=\"57\" width=\"78\" height=\"22\" rx=\"5\" fill=\"var(--card)\" stroke=\"var(--border)\"/>\n  <text x=\"493\" y=\"72\" text-anchor=\"middle\" font-size=\"10.5\" font-weight=\"650\" fill=\"var(--foreground)\">还本即收缩</text>\n  <text x=\"214\" y=\"99\" font-size=\"10\" fill=\"var(--muted-foreground)\">三重硬约束：① 利率与盈利评估  ② 客户与存款竞争  ③ 股本资本金监管</text>\n\n  <!-- Divider -->\n  <line x1=\"16\" y1=\"122\" x2=\"544\" y2=\"122\" stroke=\"var(--border)\" stroke-width=\"1\"/>\n\n  <!-- Part 2 Header -->\n  <text x=\"16\" y=\"142\" font-size=\"13\" font-weight=\"700\" fill=\"var(--foreground)\">二、期限错配为何让好银行也怕恐慌？（双均衡 × SVB）</text>\n  <text x=\"544\" y=\"142\" text-anchor=\"end\" font-size=\"10.5\" fill=\"var(--muted-foreground)\">Diamond &amp; Dybvig (1983, 2022 诺奖)</text>\n\n  <!-- Core Mismatch Box -->\n  <rect x=\"148\" y=\"152\" width=\"264\" height=\"42\" rx=\"9\" fill=\"var(--warning)\" fill-opacity=\"0.12\" stroke=\"var(--warning)\" stroke-opacity=\"0.55\"/>\n  <text x=\"280\" y=\"170\" text-anchor=\"middle\" font-size=\"12\" font-weight=\"700\" fill=\"var(--foreground)\">银行核心结构：期限错配（短借长贷）</text>\n  <text x=\"280\" y=\"186\" text-anchor=\"middle\" font-size=\"10.5\" fill=\"var(--muted-foreground)\">负债：随时可取的活期存款  ↔  资产：长期房贷与长债</text>\n\n  <!-- Branching arrows -->\n  <path d=\"M 210 194 L 140 218\" fill=\"none\" stroke=\"var(--success)\" stroke-width=\"1.6\" marker-end=\"url(#arr-g)\"/>\n  <path d=\"M 350 194 L 420 218\" fill=\"none\" stroke=\"var(--error)\" stroke-width=\"1.6\" marker-end=\"url(#arr-r)\"/>\n\n  <!-- Equilibrium A -->\n  <rect x=\"16\" y=\"220\" width=\"250\" height=\"82\" rx=\"9\" fill=\"var(--success)\" fill-opacity=\"0.10\" stroke=\"var(--success)\" stroke-opacity=\"0.48\"/>\n  <text x=\"28\" y=\"240\" font-size=\"12\" font-weight=\"700\" fill=\"var(--success)\">均衡 A · 储户保持冷静</text>\n  <text x=\"28\" y=\"258\" font-size=\"10.8\" fill=\"var(--foreground)\">• 仅少量日常取款，手头现金准备足以应付</text>\n  <text x=\"28\" y=\"274\" font-size=\"10.8\" fill=\"var(--foreground)\">• 长期房贷与债券安心持有到期，无需甩卖</text>\n  <text x=\"28\" y=\"291\" font-size=\"10.5\" fill=\"var(--muted-foreground)\">结果：将家庭储蓄高效转化为工厂与住房投资</text>\n\n  <!-- Equilibrium B -->\n  <rect x=\"294\" y=\"220\" width=\"250\" height=\"82\" rx=\"9\" fill=\"var(--error)\" fill-opacity=\"0.10\" stroke=\"var(--error)\" stroke-opacity=\"0.52\"/>\n  <text x=\"306\" y=\"240\" font-size=\"12\" font-weight=\"700\" fill=\"var(--error)\">均衡 B · 自我实现挤兑（2023 SVB）</text>\n  <text x=\"306\" y=\"258\" font-size=\"10.8\" fill=\"var(--foreground)\">• 美联储加息致长债浮亏 + 大额未投保存款集中</text>\n  <text x=\"306\" y=\"274\" font-size=\"10.8\" fill=\"var(--foreground)\">• 群聊预警 + 手机银行单日抽走 $420 亿</text>\n  <text x=\"306\" y=\"291\" font-size=\"10.5\" fill=\"var(--error)\">结果：被迫折价抛售坐实亏损，不到 48 小时倒闭</text>\n\n  <!-- Bottom Trade-off Bar -->\n  <rect x=\"16\" y=\"314\" width=\"528\" height=\"40\" rx=\"8\" fill=\"var(--secondary)\" stroke=\"var(--border)\"/>\n  <text x=\"280\" y=\"331\" text-anchor=\"middle\" font-size=\"11.2\" font-weight=\"700\" fill=\"var(--foreground)\">制度钢丝：存款保险 + 央行最后贷款人可截断恐慌，但过度兜底会滋生道德风险</text>\n  <text x=\"280\" y=\"346\" text-anchor=\"middle\" font-size=\"10.2\" fill=\"var(--muted-foreground)\">监管必须在“防止系统性信用冻结”与“避免变相鼓励高杠杆豪赌”之间持续权衡</text>\n</svg>"
+    }
+  ],
+  "queued": true,
+  "answers": {},
+  "notes": [],
+  "addedAt": "2026-12-21T00:33:36.183115+08:00"
+}

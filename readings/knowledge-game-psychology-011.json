@@ -1,0 +1,1312 @@
+{
+  "id": "knowledge-game-psychology-011",
+  "title": "Loss Aversion and Framing: Why Identical Odds Trigger Opposite Choices",
+  "level": "知识课程 · 博弈心理学",
+  "subtitle": "第 11 课｜损失厌恶与框架效应：同样的话换个说法，为什么选择就变了？",
+  "knowledgeCourse": "game-psychology",
+  "exam": {
+    "type": "other"
+  },
+  "authorship": {
+    "assistant": "Antigravity"
+  },
+  "source": {
+    "kind": "original",
+    "materialLabel": "博弈心理学 · 损失厌恶与框架效应",
+    "passageLabel": "第 11 课 · 行为博弈论与前景理论",
+    "publisher": "参考 Tversky & Kahneman (1979, 1981, 1992) 及 Kahneman, Knetsch & Thaler (1990)",
+    "library": [
+      {
+        "url": "https://doi.org/10.1126/science.7455683",
+        "label": "Tversky & Kahneman (1981) · Science (The Framing of Decisions and the Psychology of Choice)"
+      },
+      {
+        "url": "https://doi.org/10.1007/BF00122574",
+        "label": "Tversky & Kahneman (1992) · Journal of Risk and Uncertainty (Advances in Prospect Theory)"
+      },
+      {
+        "url": "https://doi.org/10.1086/261737",
+        "label": "Kahneman, Knetsch & Thaler (1990) · Journal of Political Economy (Endowment Effect)"
+      }
+    ],
+    "setNumberNote": "本课从 Tversky & Kahneman 1981 年《科学》经典疾病框架实验出发，结合前景理论 S 形价值函数、1992 年累积前景理论损失厌恶系数估计（中位数 λ ≈ 2.25）及 1990 年咖啡杯禀赋效应实验，解析等价表述如何翻转风险偏好及现实谈判边界。"
+  },
+  "paragraphs": [
+    {
+      "label": "P1",
+      "sentences": [
+        {
+          "sid": "p1s1",
+          "html": "Suppose two doctors describe the same medical treatment, yet one says it has a ninety percent survival rate while the other says ten percent of patients die."
+        },
+        {
+          "sid": "p1s2",
+          "html": "Mathematically, both sentences convey the exact same fact, so a purely rational listener should react identically."
+        },
+        {
+          "sid": "p1s3",
+          "html": "In reality, wording matters powerfully—and negotiators, marketers, and politicians exploit that shift every single day."
+        },
+        {
+          "sid": "p1s4",
+          "html": "Daniel Kahneman and Amos Tversky demonstrated this reversal in their famous 1981 study of the framing effect."
+        }
+      ]
+    },
+    {
+      "label": "P2",
+      "sentences": [
+        {
+          "sid": "p2s1",
+          "html": "In the classic Asian disease problem, participants imagined an outbreak expected to kill 600 people and chose between two programs."
+        },
+        {
+          "sid": "p2s2",
+          "html": "When the options were framed in terms of lives saved, 72 percent preferred saving 200 people for sure over a one-third chance of saving all 600."
+        },
+        {
+          "sid": "p2s3",
+          "html": "When a separate group saw the identical outcomes framed in terms of deaths, 78 percent rejected the sure loss of 400 lives and gambled on a two-thirds chance that everyone would die."
+        },
+        {
+          "sid": "p2s4",
+          "html": "Simply switching the label from “saved” to “die” flipped the majority from cautious to risk-seeking."
+        }
+      ]
+    },
+    {
+      "label": "P3",
+      "sentences": [
+        {
+          "sid": "p3s1",
+          "html": "To explain that flip, Kahneman and Tversky turned to prospect theory, which they had introduced in 1979."
+        },
+        {
+          "sid": "p3s2",
+          "html": "Unlike standard economics, which evaluates total wealth, humans judge outcomes as gains or losses relative to a mental reference point."
+        },
+        {
+          "sid": "p3s3",
+          "html": "In the domain of gains, each extra win brings slightly less joy than the last, pushing people to play safe and lock in a sure reward."
+        },
+        {
+          "sid": "p3s4",
+          "html": "In the domain of losses, the curve bends the other way: facing a guaranteed loss hurts so sharply that people gamble for even a slim chance of escaping to zero."
+        }
+      ]
+    },
+    {
+      "label": "P4",
+      "sentences": [
+        {
+          "sid": "p4s1",
+          "html": "Even more striking is the asymmetry between the two sides: losing hurts roughly twice as much as gaining the same amount feels good."
+        },
+        {
+          "sid": "p4s2",
+          "html": "In a 1992 follow-up study, Tversky and Kahneman estimated a median loss-aversion factor of about 2.25."
+        },
+        {
+          "sid": "p4s3",
+          "html": "That single tilt also explains the endowment effect, demonstrated by Kahneman, Jack Knetsch, and Richard Thaler in a classic 1990 mug experiment."
+        },
+        {
+          "sid": "p4s4",
+          "html": "Students randomly handed a coffee mug demanded roughly twice as much to sell it as classmates without a mug were willing to pay to buy it."
+        }
+      ]
+    },
+    {
+      "label": "P5",
+      "sentences": [
+        {
+          "sid": "p5s1",
+          "html": "In strategic bargaining, framing and loss aversion reshape what each side treats as a concession."
+        },
+        {
+          "sid": "p5s2",
+          "html": "Offering a discount sounds like a pleasant gain, whereas adding a surcharge triggers immediate resistance as a painful loss—even when both produce the exact same final price."
+        },
+        {
+          "sid": "p5s3",
+          "html": "Likewise, a side fighting to avoid losing territory or status will often take far greater risks than a rival fighting to expand."
+        },
+        {
+          "sid": "p5s4",
+          "html": "Remember the dollar auction from the last lesson: once losses dominate the frame, rational caution quietly gives way to desperate gambling."
+        }
+      ]
+    },
+    {
+      "label": "P6",
+      "sentences": [
+        {
+          "sid": "p6s1",
+          "html": "Still, it pays not to exaggerate these effects as unbreakable laws of human nature."
+        },
+        {
+          "sid": "p6s2",
+          "html": "Follow-up research shows that the size of loss aversion and framing shifts varies across cultures, stakes, emotional states, and personal experience."
+        },
+        {
+          "sid": "p6s3",
+          "html": "Experienced traders, for instance, often show a much smaller endowment effect when goods are bought specifically to be resold rather than kept."
+        },
+        {
+          "sid": "p6s4",
+          "html": "Even so, whenever someone presents you with a choice, reframing the exact same odds in the opposite words is one of the fastest ways to test whether your intuition is steering you straight."
+        }
+      ]
+    }
+  ],
+  "questions": [],
+  "sentenceAnalysis": {
+    "p1s1": {
+      "translation": "假设两位医生描述的是同一种治疗方案：一位说它有 90% 的存活率，另一位却说有 10% 的病人会死亡。",
+      "plainExplain": "开口就甩出一个日常超级熟悉的例子！明明是同一句话的硬币正反面，一听“活 90%”心里挺踏实，一听“死 10%”后背瞬间发凉。",
+      "readingSteps": [
+        {
+          "role": "祈使假设句",
+          "en": "Suppose two doctors describe the same medical treatment,",
+          "zh": "假设两位医生描述同一种医疗方案，"
+        },
+        {
+          "role": "yet 转折分句一",
+          "en": "yet one says it has a ninety percent survival rate",
+          "zh": "然而一位说它有 90% 的存活率"
+        },
+        {
+          "role": "while 对比分句二",
+          "en": "while the other says ten percent of patients die.",
+          "zh": "而另一位说 10% 的病人会死亡。"
+        }
+      ],
+      "vocab": [
+        {
+          "word": "survival",
+          "pos": "n.",
+          "zh": "存活；生存",
+          "note": "survival rate = 存活率，正面表达"
+        }
+      ],
+      "phrases": [
+        {
+          "en": "one ... while the other ...",
+          "zh": "一个……而另一个……",
+          "note": "two doctors 引出两者精确配对：one 与 the other"
+        }
+      ],
+      "grammar": [
+        {
+          "label": "yet 与 while 双重对比衔接",
+          "tag": "结构切分",
+          "focus": "one says it has a ninety percent survival rate while the other says ten percent of patients die",
+          "body": "yet 把“同一个方案”与“两种说法”拉开反差；while 在此作对比连词，对称呈现正面框架与负面框架，it 回指 the same medical treatment。"
+        }
+      ]
+    },
+    "p1s2": {
+      "translation": "在数学上，这两句话传达的事实一模一样，所以纯粹理性的听众应该做出完全相同的反应。",
+      "plainExplain": "先摆出理性标尺：90% 活 = 10% 死，数学上根本没有信息差别。按理说听完反应应该一模一样，不该有任何偏向。",
+      "readingSteps": [
+        {
+          "role": "视角副词与分句一",
+          "en": "Mathematically, both sentences convey the exact same fact,",
+          "zh": "在数学上，两句话传达完全相同的事实，"
+        },
+        {
+          "role": "so 结果分句",
+          "en": "so a purely rational listener should react identically.",
+          "zh": "所以纯理性的听众应当作出同样反应。"
+        }
+      ],
+      "vocab": [
+        {
+          "word": "convey",
+          "pos": "v.",
+          "zh": "传达；表达",
+          "note": "比 say 更正式，强调传递的信息内容"
+        },
+        {
+          "word": "identically",
+          "pos": "adv.",
+          "zh": "完全相同地",
+          "note": "修饰动词 react，与前面的 exact same 遥相呼应"
+        }
+      ],
+      "phrases": [
+        {
+          "en": "the exact same",
+          "zh": "完完全全相同的",
+          "note": "exact 加强相同程度，突出逻辑等价"
+        }
+      ],
+      "grammar": [
+        {
+          "label": "评注副词与情态推理",
+          "tag": "逻辑衔接",
+          "focus": "Mathematically, both sentences convey the exact same fact",
+          "body": "Mathematically 限定评价维度；so 引出经典理性人推论，用 should 表示理论上的“应当”，为下一句现实打脸做铺垫。"
+        }
+      ]
+    },
+    "p1s3": {
+      "translation": "但在现实里，措辞的威力大得惊人——谈判者、营销人员和政客每天都在利用这种心理偏移。",
+      "plainExplain": "一下子就能联想到生活！为什么广告写“含 95% 瘦肉”不写“含 5% 肥肉”？因为换个说法，你的脑子真的会替你拐弯。",
+      "readingSteps": [
+        {
+          "role": "主句一",
+          "en": "In reality, wording matters powerfully—",
+          "zh": "在现实中，措辞影响力极大——"
+        },
+        {
+          "role": "破折号后主句二",
+          "en": "and negotiators, marketers, and politicians exploit that shift every single day.",
+          "zh": "而且谈判者、营销人员和政客每天都在利用这种转变。"
+        }
+      ],
+      "vocab": [
+        {
+          "word": "wording",
+          "pos": "n.",
+          "zh": "措辞；表达方式",
+          "note": "指同样的意思选了哪些具体字眼去包装"
+        },
+        {
+          "word": "exploit",
+          "pos": "v.",
+          "zh": "利用",
+          "note": "此处偏中性或微带贬义，指精明地利用人的心理偏差"
+        }
+      ],
+      "phrases": [
+        {
+          "en": "every single day",
+          "zh": "每一天（强调频繁普遍）",
+          "note": "single 加强频率，表示这一招在现实里无处不在"
+        }
+      ],
+      "grammar": [
+        {
+          "label": "matter 作不及物动词与破折号递进",
+          "tag": "熟词用法",
+          "focus": "wording matters powerfully",
+          "body": "matter 此处是动词，意为“重要／起大作用”，配副词 powerfully；that shift 回指同一事实因措辞改变而引发的心理反应变化。"
+        }
+      ]
+    },
+    "p1s4": {
+      "translation": "丹尼尔·卡尼曼和阿莫斯·特沃斯基在他们 1981 年著名的框架效应研究中揭示了这种偏好反转。",
+      "plainExplain": "正式亮出两位诺奖级大佬的名字和论文年份，顺便把核心术语“框架效应”（framing effect）端上桌面。",
+      "readingSteps": [
+        {
+          "role": "主句主干",
+          "en": "Daniel Kahneman and Amos Tversky demonstrated this reversal",
+          "zh": "卡尼曼和特沃斯基展示了这种反转"
+        },
+        {
+          "role": "文献范围状语",
+          "en": "in their famous 1981 study of the framing effect.",
+          "zh": "在他们 1981 年关于框架效应的著名研究中。"
+        }
+      ],
+      "vocab": [
+        {
+          "word": "reversal",
+          "pos": "n.",
+          "zh": "反转；颠倒",
+          "note": "名词形式，指大多数人的选择方向完全掉了个个"
+        }
+      ],
+      "phrases": [
+        {
+          "en": "framing effect",
+          "zh": "框架效应",
+          "note": "行为心理学核心概念：等价信息因呈现框架不同导致决策变化"
+        }
+      ],
+      "grammar": [
+        {
+          "label": "一般过去时引出经典文献",
+          "tag": "学术表达",
+          "focus": "demonstrated this reversal in their famous 1981 study",
+          "body": "demonstrated 配具体年份 1981 用一般过去时；this reversal 回指前文“同一事实引发相反反应”的现象，study of 后接研究主题。"
+        }
+      ]
+    },
+    "p2s1": {
+      "translation": "在经典的“亚洲疾病问题”中，参与者被要求想象一场预计夺走 600 人生命的疫情，并在两个方案中二选一。",
+      "plainExplain": "这是心理学史上最出名的一道选择题！人数设定非常简单：600 人面临死亡威胁，现在只给两个救急方案，你选哪个？",
+      "readingSteps": [
+        {
+          "role": "背景状语",
+          "en": "In the classic Asian disease problem,",
+          "zh": "在经典的亚洲疾病问题中，"
+        },
+        {
+          "role": "主句主干一",
+          "en": "participants imagined an outbreak expected to kill 600 people",
+          "zh": "参与者想象一场预计杀死 600 人的疫情"
+        },
+        {
+          "role": "并列谓语二",
+          "en": "and chose between two programs.",
+          "zh": "并在两个方案之间作选择。"
+        }
+      ],
+      "vocab": [
+        {
+          "word": "outbreak",
+          "pos": "n.",
+          "zh": "（疾病等的）突然暴发",
+          "note": "常用于疫情、战争等突然爆发的事件"
+        }
+      ],
+      "phrases": [
+        {
+          "en": "choose between A and B",
+          "zh": "在两者之间做选择",
+          "note": "这里用复数名词 two programs 简洁概括两个方案"
+        }
+      ],
+      "grammar": [
+        {
+          "label": "过去分词短语作后置定语",
+          "tag": "结构切分",
+          "focus": "an outbreak expected to kill 600 people",
+          "body": "expected to kill 600 people 是省略了 that was 的定语，修饰 an outbreak；imagined 和 chose 为并列一般过去时谓语。"
+        }
+      ]
+    },
+    "p2s2": {
+      "translation": "当选项被包装成“能救活多少人”时，72% 的人宁可选择稳稳救活 200 人，而不愿去赌三分之一概率救活全部 600 人。",
+      "plainExplain": "算一下数学期望：稳救 200 人，和 1/3 × 600 = 200 人，期望值完全相等！但听到“救活”，大多数人（72%）立刻求稳，先把 200 条命落袋为安。",
+      "readingSteps": [
+        {
+          "role": "时间条件状语从句（收益框架）",
+          "en": "When the options were framed in terms of lives saved,",
+          "zh": "当选项以“获救生命”的方式表述时，"
+        },
+        {
+          "role": "主句（prefer A over B）",
+          "en": "72 percent preferred saving 200 people for sure over a one-third chance of saving all 600.",
+          "zh": "72% 的人偏好确定救活 200 人，而非 1/3 概率救活全部 600 人。"
+        }
+      ],
+      "vocab": [
+        {
+          "word": "frame",
+          "pos": "v.",
+          "zh": "表述；构建（语境框架）",
+          "note": "熟词僻义：动词指用特定角度或措辞来包装一个问题"
+        }
+      ],
+      "phrases": [
+        {
+          "en": "in terms of",
+          "zh": "以……的角度／方式",
+          "note": "高频逻辑短语，标明选项采用了哪种表述框架"
+        },
+        {
+          "en": "prefer A over B",
+          "zh": "比起 B 更喜欢／偏好 A",
+          "note": "注意介词是 over，A 和 B 分别是动名词 saving... 与名词短语 a one-third chance..."
+        },
+        {
+          "en": "for sure",
+          "zh": "确定无疑地；稳稳地",
+          "note": "与后面的 one-third chance 形成“确定”vs“冒险”对照"
+        }
+      ],
+      "grammar": [
+        {
+          "label": "prefer A over B 结构与分数表达",
+          "tag": "结构切分",
+          "focus": "preferred saving 200 people for sure over a one-third chance of saving all 600",
+          "body": "注意 lives saved 是后置过去分词作定语（被救下的生命）；分数 one-third 连字符合成复合形容词修饰 chance，of 后接动名词说明概率对应的具体事件。"
+        }
+      ]
+    },
+    "p2s3": {
+      "translation": "然而，当另一组人看到完全相同的结局被表述成“会死多少人”时，78% 的人拒绝了确定死掉 400 人的方案，宁可去赌三分之二概率 600 人全部死亡。",
+      "plainExplain": "反转炸裂！稳死 400 人其实就是稳救 200 人，三分之二全死其实就是三分之一全活——一模一样的题目，换上“死”字，居然从 72% 求稳猛翻成 78% 赌命！",
+      "readingSteps": [
+        {
+          "role": "条件从句（损失框架）",
+          "en": "When a separate group saw the identical outcomes framed in terms of deaths,",
+          "zh": "当另一组看到相同结果以“死亡”表述时，"
+        },
+        {
+          "role": "主句第一谓语",
+          "en": "78 percent rejected the sure loss of 400 lives",
+          "zh": "78% 的人拒绝了确定损失 400 条生命"
+        },
+        {
+          "role": "并列谓语（含同位语从句）",
+          "en": "and gambled on a two-thirds chance that everyone would die.",
+          "zh": "并赌上了 2/3 概率所有人都会死亡的方案。"
+        }
+      ],
+      "vocab": [
+        {
+          "word": "gamble",
+          "pos": "v.",
+          "zh": "赌博；冒险押注",
+          "note": "搭配介词 on，体现损失框架下人们突然变得爱冒险"
+        }
+      ],
+      "phrases": [
+        {
+          "en": "separate group",
+          "zh": "另一组独立参与者",
+          "note": "注意 separate 此处读作形容词 /ˈseprət/（分开的、独立的），不是动词"
+        },
+        {
+          "en": "gamble on",
+          "zh": "押注于；拿……冒险",
+          "note": "动词短语，突出从求稳变成豪赌"
+        }
+      ],
+      "grammar": [
+        {
+          "label": "see sth. done 与 that 同位语从句",
+          "tag": "重点语法",
+          "focus": "a two-thirds chance that everyone would die",
+          "body": "saw the identical outcomes framed 是 see + 宾语 + 过去分词（被表述为……）；末尾 that everyone would die 是说明 chance 具体内容的同位语从句，不可省略 that，且注意 separate 作形容词的发音。"
+        }
+      ]
+    },
+    "p2s4": {
+      "translation": "仅仅把标签从“获救”换成“死亡”，就把大多数人的态度从谨慎彻底翻转成了追逐风险。",
+      "plainExplain": "一句话把刚才两段的数据压成一个超级好记的规律：正面框架→求稳；负面框架→赌一把。",
+      "readingSteps": [
+        {
+          "role": "动名词作主语",
+          "en": "Simply switching the label from “saved” to “die”",
+          "zh": "仅仅把标签从“获救”换成“死亡”"
+        },
+        {
+          "role": "谓语与宾语",
+          "en": "flipped the majority",
+          "zh": "就翻转了绝大多数人"
+        },
+        {
+          "role": "from A to B 转变方向",
+          "en": "from cautious to risk-seeking.",
+          "zh": "从谨慎转向偏好风险。"
+        }
+      ],
+      "vocab": [
+        {
+          "word": "risk-seeking",
+          "pos": "adj.",
+          "zh": "偏好风险的；爱冒险的",
+          "note": "与 risk-averse（风险厌恶）正好相对"
+        }
+      ],
+      "phrases": [
+        {
+          "en": "from ... to ...",
+          "zh": "从……转变为……",
+          "note": "句中连续使用两组 from ... to ...，分别对应“词语变化”和“态度翻转”"
+        }
+      ],
+      "grammar": [
+        {
+          "label": "动名词主语配单数谓语与双 from ... to ...",
+          "tag": "结构切分",
+          "focus": "Simply switching the label from “saved” to “die” flipped the majority",
+          "body": "主语是动作切换 switching the label，副词 Simply 强调原因轻巧到令人难以置信；末尾的 cautious 和 risk-seeking 均是形容词，概括态度两端。"
+        }
+      ]
+    },
+    "p3s1": {
+      "translation": "为了解释这种翻转，卡尼曼和特沃斯基求助于他们在 1979 年提出的前景理论。",
+      "plainExplain": "看完魔术表演，第 3 段开始拆解机关！背后的总理论就是大名鼎鼎的“前景理论”（Prospect Theory）。",
+      "readingSteps": [
+        {
+          "role": "不定式目的状语",
+          "en": "To explain that flip,",
+          "zh": "为了解释那种翻转，"
+        },
+        {
+          "role": "主句主干",
+          "en": "Kahneman and Tversky turned to prospect theory,",
+          "zh": "两人转向了前景理论，"
+        },
+        {
+          "role": "非限定定语从句",
+          "en": "which they had introduced in 1979.",
+          "zh": "这是他们在 1979 年就已经提出的。"
+        }
+      ],
+      "vocab": [
+        {
+          "word": "prospect",
+          "pos": "n.",
+          "zh": "前景；预期结果",
+          "note": "prospect theory 是行为经济学最核心的基石理论"
+        }
+      ],
+      "phrases": [
+        {
+          "en": "turn to",
+          "zh": "求助于；转向（某个理论／方法）",
+          "note": "固定动词短语，此处指用已有理论框架解释新实验发现"
+        }
+      ],
+      "grammar": [
+        {
+          "label": "过去完成时拉开理论与实验的先后",
+          "tag": "时态",
+          "focus": "which they had introduced in 1979",
+          "body": "主句发生在 1981 年论文语境（turned），而前景理论发表于更早的 1979 年，因此非限定性定语从句中精准使用了过去完成时 had introduced。"
+        }
+      ]
+    },
+    "p3s2": {
+      "translation": "与评估总财富的传统经济学不同，人类是相对于一个心理参照点，把结果判断为“收益”或“损失”的。",
+      "plainExplain": "说白了就是：人类不是在看“我账户总共有多少钱”，而是在看“我比刚才多赚了还是亏了”！这个“刚才”的位置，就是心理参照点。",
+      "readingSteps": [
+        {
+          "role": "对比状语（含非限定定语从句）",
+          "en": "Unlike standard economics, which evaluates total wealth,",
+          "zh": "不同于评估总财富的传统经济学，"
+        },
+        {
+          "role": "主句主干",
+          "en": "humans judge outcomes as gains or losses",
+          "zh": "人类把结果判断为收益或损失"
+        },
+        {
+          "role": "参照短语",
+          "en": "relative to a mental reference point.",
+          "zh": "相对于一个心理参照点。"
+        }
+      ],
+      "vocab": [
+        {
+          "word": "evaluate",
+          "pos": "v.",
+          "zh": "评估；衡量",
+          "note": "比 look at 更精准，指计算价值大小"
+        }
+      ],
+      "phrases": [
+        {
+          "en": "relative to",
+          "zh": "相对于……",
+          "note": "关键介词短语，引出对比基准"
+        },
+        {
+          "en": "reference point",
+          "zh": "参照点",
+          "note": "前景理论核心词，通常是现状或心理预期值"
+        }
+      ],
+      "grammar": [
+        {
+          "label": "Unlike 对比前置与 judge A as B",
+          "tag": "高频结构",
+          "focus": "humans judge outcomes as gains or losses relative to a mental reference point",
+          "body": "Unlike 引出对照对象，后面的 which 从句修饰 standard economics；主句 judge A as B 意为“把 A 定性为 B”，后面的 relative to 限定这一判断高度依赖起点。"
+        }
+      ]
+    },
+    "p3s3": {
+      "translation": "在收益领域里，每多赢一点带来的快乐都比上一次略少，这推着人们选择稳妥、把确定的回报落袋为安。",
+      "plainExplain": "这就是“收益区求稳”的直观解释：捡到第一张 100 块开心炸了，再捡一张就没那么激动了，所以不如先保住手里确定到账的那份。",
+      "readingSteps": [
+        {
+          "role": "范围状语",
+          "en": "In the domain of gains,",
+          "zh": "在收益领域，"
+        },
+        {
+          "role": "主句主干",
+          "en": "each extra win brings slightly less joy than the last,",
+          "zh": "每次额外的获胜带来的快乐比上一次略少，"
+        },
+        {
+          "role": "现在分词结果状语",
+          "en": "pushing people to play safe and lock in a sure reward.",
+          "zh": "推着人们稳妥行事并锁住确定的回报。"
+        }
+      ],
+      "vocab": [
+        {
+          "word": "domain",
+          "pos": "n.",
+          "zh": "领域；区间",
+          "note": "指曲线上位于参照点右侧的收益半区"
+        }
+      ],
+      "phrases": [
+        {
+          "en": "play safe",
+          "zh": "稳妥行事；保守出牌",
+          "note": "口语与商业均常用，与下句 gamble 对比"
+        },
+        {
+          "en": "lock in",
+          "zh": "锁定；把（收益）稳稳攥住",
+          "note": "复用第 10 课短语，第 10 课是锁亏损，这里是锁收益"
+        }
+      ],
+      "grammar": [
+        {
+          "label": "the last 回指与现在分词推动结果",
+          "tag": "指代",
+          "focus": "slightly less joy than the last",
+          "body": "句中 the last 是省略了名词的代词用法，完整为 the last win（上一次赢）；pushing people to ... 表示边际快乐递减这一特性直接推动了求稳行为。"
+        }
+      ]
+    },
+    "p3s4": {
+      "translation": "而在损失领域里，这条曲线朝相反方向弯曲：面对稳稳会发生的亏损实在太痛了，人们宁愿去赌一个极其微小的翻盘归零机会。",
+      "plainExplain": "正好反过来！一旦知道“稳亏 400”，心理曲线陡得像悬崖——哪怕只有 1/3 的希望全救活、不亏一分钱，大脑也忍不住想抓那根稻草赌一把。",
+      "readingSteps": [
+        {
+          "role": "范围状语与主句一",
+          "en": "In the domain of losses, the curve bends the other way:",
+          "zh": "在损失领域，曲线朝另一边弯曲："
+        },
+        {
+          "role": "冒号后分词主语（原因感）",
+          "en": "facing a guaranteed loss hurts so sharply",
+          "zh": "面对确定的损失痛得如此尖锐"
+        },
+        {
+          "role": "that 结果状语从句",
+          "en": "that people gamble for even a slim chance of escaping to zero.",
+          "zh": "以至于人们为了哪怕一线逃回零点的机会去冒险。"
+        }
+      ],
+      "vocab": [
+        {
+          "word": "guaranteed",
+          "pos": "adj.",
+          "zh": "确定的；逃不掉的",
+          "note": "这里形容“肯定会落下的损失”，不是什么好担保"
+        },
+        {
+          "word": "slim",
+          "pos": "adj.",
+          "zh": "微薄的；渺茫的",
+          "note": "a slim chance = 极小的机会"
+        }
+      ],
+      "phrases": [
+        {
+          "en": "the other way",
+          "zh": "朝相反方向",
+          "note": "与前文收益区的凹曲线形成视觉对照（详见图解 S 形曲线）"
+        },
+        {
+          "en": "escape to zero",
+          "zh": "逃回零点（不亏不赚）",
+          "note": "形象描述人们想把亏损彻底抹平归零的执念"
+        }
+      ],
+      "grammar": [
+        {
+          "label": "so ... that 结果状语从句与动名词主语",
+          "tag": "重点语法",
+          "focus": "facing a guaranteed loss hurts so sharply that people gamble",
+          "body": "动名词短语 facing a guaranteed loss 作主语配单数 hurts；so sharply that ... 构成结果状语从句，说明疼痛强度直接催生了冒险赌博。"
+        }
+      ]
+    },
+    "p4s1": {
+      "translation": "更令人吃惊的是左右两边的不对称：亏钱的痛感，大约是赚到同样金额带来快乐的两倍。",
+      "plainExplain": "这就是“损失厌恶”最出圈的一句话！捡 100 块开心 1 分，丢 100 块难受 2 分——难怪我们这么害怕失手。",
+      "readingSteps": [
+        {
+          "role": "倒装主句",
+          "en": "Even more striking is the asymmetry between the two sides:",
+          "zh": "更显著的是两侧的不对称："
+        },
+        {
+          "role": "冒号后比较主句",
+          "en": "losing hurts roughly twice as much as gaining the same amount feels good.",
+          "zh": "失去的痛感大约是获得等量收益快感的两倍。"
+        }
+      ],
+      "vocab": [
+        {
+          "word": "asymmetry",
+          "pos": "n.",
+          "zh": "不对称",
+          "note": "对称词 symmetry 前加否定前缀 a-"
+        }
+      ],
+      "phrases": [
+        {
+          "en": "twice as much as",
+          "zh": "是……的两倍",
+          "note": "倍数表达经典公式：倍数 + as + 副词/形容词原级 + as"
+        }
+      ],
+      "grammar": [
+        {
+          "label": "形容词表语前置倒装与倍数比较",
+          "tag": "重点语法",
+          "focus": "Even more striking is the asymmetry",
+          "body": "正常语序为 The asymmetry between the two sides is even more striking；为了把更抢眼的对比感提前并紧接冒号解释，作者把表语前置形成倒装。"
+        }
+      ]
+    },
+    "p4s2": {
+      "translation": "在 1992 年的一项后续研究中，特沃斯基和卡尼曼估算出损失厌恶系数的中位数大约为 2.25。",
+      "plainExplain": "给上句那句“大约两倍”补上精确的学术来源！注意这里用了 median（中位数）和 about（约），因为每个人对亏钱的敏感度其实各不相同。",
+      "readingSteps": [
+        {
+          "role": "文献状语",
+          "en": "In a 1992 follow-up study,",
+          "zh": "在 1992 年的后续研究中，"
+        },
+        {
+          "role": "主句主干",
+          "en": "Tversky and Kahneman estimated a median loss-aversion factor of about 2.25.",
+          "zh": "特沃斯基和卡尼曼估算出中位数约 2.25 的损失厌恶系数。"
+        }
+      ],
+      "vocab": [
+        {
+          "word": "median",
+          "pos": "adj.",
+          "zh": "中位数的",
+          "note": "把所有人按高低排成一排站在正中间的那个数，不易被极端值拉偏"
+        },
+        {
+          "word": "factor",
+          "pos": "n.",
+          "zh": "系数；倍数因子",
+          "note": "loss-aversion factor 即前景理论里著名的参数 λ（lambda）"
+        }
+      ],
+      "phrases": [
+        {
+          "en": "follow-up study",
+          "zh": "后续研究",
+          "note": "指在 1979 年原始前景理论之后继续细化测量的论文"
+        }
+      ],
+      "grammar": [
+        {
+          "label": "复合形容词与 of 数值修饰",
+          "tag": "数据解读",
+          "focus": "a median loss-aversion factor of about 2.25",
+          "body": "of about 2.25 直接给出 factor 的估计数值；median 和 about 双重限定提醒读者 2.25 是典型中位数估计，不是所有人都精确等于 2.25。"
+        }
+      ]
+    },
+    "p4s3": {
+      "translation": "正是这一种心理倾斜，也解释了“禀赋效应”——卡尼曼、杰克·克内奇和理查德·塞勒在 1990 年经典的咖啡杯实验中展示了它。",
+      "plainExplain": "损失厌恶顺带生出了一个超级好玩的亲兄弟：只要东西进了你兜里成了“我的”，它在你心里立刻身价暴涨。",
+      "readingSteps": [
+        {
+          "role": "主句主干",
+          "en": "That single tilt also explains the endowment effect,",
+          "zh": "那同一个倾斜也解释了禀赋效应，"
+        },
+        {
+          "role": "过去分词后置定语",
+          "en": "demonstrated by Kahneman, Jack Knetsch, and Richard Thaler in a classic 1990 mug experiment.",
+          "zh": "由三位学者在 1990 年经典的马克杯实验中展示。"
+        }
+      ],
+      "vocab": [
+        {
+          "word": "tilt",
+          "pos": "n.",
+          "zh": "倾斜；偏向",
+          "note": "形象指损失这边权重更沉、把心理天平压歪了"
+        },
+        {
+          "word": "endowment",
+          "pos": "n.",
+          "zh": "禀赋；拥有",
+          "note": "endowment effect 指“一旦拥有就舍不得放手、心理估价骤升”"
+        }
+      ],
+      "phrases": [
+        {
+          "en": "endowment effect",
+          "zh": "禀赋效应",
+          "note": "解释为什么二手卖家具时你总觉得自己那件值挺多钱"
+        }
+      ],
+      "grammar": [
+        {
+          "label": "过去分词短语作非限定补充",
+          "tag": "结构切分",
+          "focus": "demonstrated by Kahneman, Jack Knetsch, and Richard Thaler",
+          "body": "逗号后的 demonstrated ... 相当于 which was demonstrated ...，专门补充说明 the endowment effect 的实验出处，不打断前面简短利落的主干。"
+        }
+      ]
+    },
+    "p4s4": {
+      "translation": "随机分到一只咖啡杯的学生，要求别人出大约两倍的价格才肯卖掉它，而没分到杯子的同学愿意掏的买价却只有它的一半左右。",
+      "plainExplain": "这实验太绝了：同一款印着校徽的杯子，分到的人突然觉得“卖掉它像割肉”（损失），没分到的人只觉得“买它算小惊喜”（收益）。就因为损失厌恶，买卖价格硬生生劈成两半。",
+      "readingSteps": [
+        {
+          "role": "主语（含分词定语）",
+          "en": "Students randomly handed a coffee mug",
+          "zh": "随机分到咖啡杯的学生"
+        },
+        {
+          "role": "谓语与比较前半段",
+          "en": "demanded roughly twice as much to sell it",
+          "zh": "索要大约两倍的价格才肯卖掉它"
+        },
+        {
+          "role": "as 比较从句",
+          "en": "as classmates without a mug were willing to pay to buy it.",
+          "zh": "相比于没杯子的同学愿意花去买它的价格。"
+        }
+      ],
+      "vocab": [
+        {
+          "word": "mug",
+          "pos": "n.",
+          "zh": "马克杯",
+          "note": "康奈尔大学经典实验里的学校纪念咖啡杯"
+        }
+      ],
+      "phrases": [
+        {
+          "en": "be willing to do",
+          "zh": "愿意做某事",
+          "note": "对应经济学里的 willingness to pay（支付意愿）"
+        },
+        {
+          "en": "twice as much ... as ...",
+          "zh": "是……的大约两倍",
+          "note": "注意中间夹着动词不定式 to sell it，末尾才是 as 比较对象"
+        }
+      ],
+      "grammar": [
+        {
+          "label": "后置被动分词定语与长跨度倍数比较",
+          "tag": "结构切分",
+          "focus": "demanded roughly twice as much to sell it as classmates without a mug were willing to pay to buy it",
+          "body": "主语 Students 后接被动分词 handed a coffee mug（被递给杯子的学生）；twice as much 与后面的 as classmates ... 跨越了 to sell it 才闭合，阅读时先配对 twice as much ... as。"
+        }
+      ]
+    },
+    "p5s1": {
+      "translation": "在策略性的讨价还价中，框架效应和损失厌恶会重塑双方眼中“什么才算让步”。",
+      "plainExplain": "回到博弈论主场！谈判桌上很多时候不是争真金白银，而是争“听起来像我占便宜了，还是像我割肉了”。",
+      "readingSteps": [
+        {
+          "role": "语境状语",
+          "en": "In strategic bargaining,",
+          "zh": "在策略性讨价还价中，"
+        },
+        {
+          "role": "主句主干",
+          "en": "framing and loss aversion reshape",
+          "zh": "框架效应和损失厌恶会重塑"
+        },
+        {
+          "role": "what 名词性宾语从句",
+          "en": "what each side treats as a concession.",
+          "zh": "每一方把什么当作让步。"
+        }
+      ],
+      "vocab": [
+        {
+          "word": "concession",
+          "pos": "n.",
+          "zh": "让步；妥协",
+          "note": "谈判核心词，指放弃原本持有的一点条件或要求"
+        }
+      ],
+      "phrases": [
+        {
+          "en": "treat A as B",
+          "zh": "把 A 视作 B",
+          "note": "这里 what 作 treat 的前置宾语，整句意为“被各方视为让步的东西”"
+        }
+      ],
+      "grammar": [
+        {
+          "label": "what 引导宾语从句",
+          "tag": "结构切分",
+          "focus": "what each side treats as a concession",
+          "body": "what 既是 reshape 的宾语连接点，又在从句里充当 treats 的宾语；each side 为单数配 treats。"
+        }
+      ]
+    },
+    "p5s2": {
+      "translation": "提供折扣听起来像令人愉快的收益，而加收附加费却会作为痛苦的损失立刻引来抵触——哪怕两者算下来最终价格一模一样。",
+      "plainExplain": "信用卡手续费最懂这一招！说“原价 105，付现金减 5 块”，顾客乐呵呵；说“原价 100，刷卡加收 5 块”，顾客马上觉得被宰了。",
+      "readingSteps": [
+        {
+          "role": "分句一（收益框架）",
+          "en": "Offering a discount sounds like a pleasant gain,",
+          "zh": "提供折扣听起来像令人愉快的收益，"
+        },
+        {
+          "role": "whereas 对比分句二（损失框架）",
+          "en": "whereas adding a surcharge triggers immediate resistance as a painful loss—",
+          "zh": "而加收附加费会作为痛苦损失引发立刻抵触——"
+        },
+        {
+          "role": "even when 让步从句",
+          "en": "even when both produce the exact same final price.",
+          "zh": "即使两者最终产出完全相同的价格。"
+        }
+      ],
+      "vocab": [
+        {
+          "word": "surcharge",
+          "pos": "n.",
+          "zh": "附加费；额外加价",
+          "note": "前缀 sur- 表示“超过、额外”，在基础价上另收的费用"
+        },
+        {
+          "word": "resistance",
+          "pos": "n.",
+          "zh": "抵触；反对",
+          "note": "常指客户或对手情绪上的强烈反弹"
+        }
+      ],
+      "phrases": [
+        {
+          "en": "sound like",
+          "zh": "听起来像",
+          "note": "突出这纯粹是心理包装差异"
+        },
+        {
+          "en": "even when",
+          "zh": "即使在……的时候",
+          "note": "点明最终账单其实完全等价"
+        }
+      ],
+      "grammar": [
+        {
+          "label": "whereas 对称比较两个动名词主语",
+          "tag": "对比结构",
+          "focus": "whereas adding a surcharge triggers immediate resistance",
+          "body": "whereas 是书面里极清晰的“而／然而”对比连词，连接两个动名词短语作主语的分句，末尾 both 回指 offering a discount 与 adding a surcharge 两种收费表述。"
+        }
+      ]
+    },
+    "p5s3": {
+      "translation": "同样地，一方如果是在为避免失去领地或地位而战，往往会比想趁势扩张的对手冒大得多的风险。",
+      "plainExplain": "这也能解释很多现实硬仗：守家的人往往比抢地盘的人拼命得多，因为“丢掉原本属于我的东西”在心理上太痛了。",
+      "readingSteps": [
+        {
+          "role": "类比过渡与主语（含分词定语）",
+          "en": "Likewise, a side fighting to avoid losing territory or status",
+          "zh": "同样，为避免失去领地或地位而战的一方"
+        },
+        {
+          "role": "谓语与比较",
+          "en": "will often take far greater risks than a rival fighting to expand.",
+          "zh": "往往会比谋求扩张的对手冒大得多的风险。"
+        }
+      ],
+      "vocab": [
+        {
+          "word": "territory",
+          "pos": "n.",
+          "zh": "领地；地盘（可喻指市场份额）",
+          "note": "既可指地缘政治，也常比喻公司已有的市场版图"
+        },
+        {
+          "word": "status",
+          "pos": "n.",
+          "zh": "地位；声望",
+          "note": "抽象的“已有拥有物”，同样会触发损失厌恶"
+        }
+      ],
+      "phrases": [
+        {
+          "en": "take risks",
+          "zh": "承担风险；冒险",
+          "note": "far greater 修饰复数 risks，突出双方风险偏好差距"
+        },
+        {
+          "en": "avoid doing",
+          "zh": "避免做某事",
+          "note": "后面必须跟动名词 losing"
+        }
+      ],
+      "grammar": [
+        {
+          "label": "对称现在分词后置定语",
+          "tag": "结构切分",
+          "focus": "than a rival fighting to expand",
+          "body": "前后两个主体都用 fighting to ... 作后置定语，直接把“止损防守方”和“扩张进攻方”并排对照，阅读一目了然。"
+        }
+      ]
+    },
+    "p5s4": {
+      "translation": "回想一下上一课的美元拍卖：一旦损失主导了心理框架，理性的谨慎就会悄然让位给绝望的豪赌。",
+      "plainExplain": "把第 10 课和第 11 课的线头彻底打个死结！美元拍卖里越过 1 块钱后之所以刹不住车，底层燃料正是今天讲的“损失框架让你突然变得爱豪赌”。",
+      "readingSteps": [
+        {
+          "role": "祈使回扣",
+          "en": "Remember the dollar auction from the last lesson:",
+          "zh": "回想上一课的美元拍卖："
+        },
+        {
+          "role": "once 条件状语从句",
+          "en": "once losses dominate the frame,",
+          "zh": "一旦损失占据了框架主导，"
+        },
+        {
+          "role": "主句",
+          "en": "rational caution quietly gives way to desperate gambling.",
+          "zh": "理性谨慎便会悄然让位于孤注一掷的赌博。"
+        }
+      ],
+      "vocab": [
+        {
+          "word": "dominate",
+          "pos": "v.",
+          "zh": "主导；占据支配地位",
+          "note": "指大脑里满脑子只剩“别亏钱”这一种框架"
+        },
+        {
+          "word": "desperate",
+          "pos": "adj.",
+          "zh": "绝望的；孤注一掷的",
+          "note": "传神描写出越亏越加注时的失控心理"
+        }
+      ],
+      "phrases": [
+        {
+          "en": "give way to",
+          "zh": "让位于；被……取代",
+          "note": "高频书面动词短语，形象写理智慢慢退场、赌性上头"
+        }
+      ],
+      "grammar": [
+        {
+          "label": "跨课衔接与 once 条件状语",
+          "tag": "篇章连贯",
+          "focus": "once losses dominate the frame, rational caution quietly gives way to",
+          "body": "冒号后用 once 引出临界条件，说明并非人们天生糊涂，而是框架切换后触发了不同的心理反应；gives way to 为固定短语，主语 caution 用单数。"
+        }
+      ]
+    },
+    "p6s1": {
+      "translation": "不过，不要把这些效应夸大成人类天性里不可违背的铁律，这样做才稳妥。",
+      "plainExplain": "又到了每篇最关键的“边界刹车”：心理规律是真的，但千万别把它神化成“谁也逃不掉的魔咒”。",
+      "readingSteps": [
+        {
+          "role": "转折与形式主语",
+          "en": "Still, it pays not to exaggerate these effects",
+          "zh": "不过，不要夸大这些效应是划算的"
+        },
+        {
+          "role": "as 身份宾补",
+          "en": "as unbreakable laws of human nature.",
+          "zh": "把它们说成人性中不可打破的铁律。"
+        }
+      ],
+      "vocab": [
+        {
+          "word": "exaggerate",
+          "pos": "v.",
+          "zh": "夸大；渲染过度",
+          "note": "科普写作里非常重要的克制提醒"
+        },
+        {
+          "word": "unbreakable",
+          "pos": "adj.",
+          "zh": "不可打破的",
+          "note": "un- + break + -able，与下句“会随条件变化”对比"
+        }
+      ],
+      "phrases": [
+        {
+          "en": "it pays (not) to do",
+          "zh": "（不）做某事是值得的／明智的",
+          "note": "地道习惯表达，it 是形式主语，真正主语是后面的不定式"
+        }
+      ],
+      "grammar": [
+        {
+          "label": "形式主语 it 与不定式否定",
+          "tag": "高频句型",
+          "focus": "it pays not to exaggerate these effects",
+          "body": "it 是形式主语，真正主语是不定式否定短语 not to exaggerate ...（注意 not 紧放在 to 的前面，而不是 doesn't pay）；句首 Still 表示转折“不过”。"
+        }
+      ]
+    },
+    "p6s2": {
+      "translation": "后续研究表明，损失厌恶和框架偏移的幅度，会随文化、赌注大小、情绪状态以及个人经验而变化。",
+      "plainExplain": "这句给你补足现代研究的严谨视角：2.25 不是写死在基因里的出厂参数，环境、经验和情绪都会把它拉大或缩小。",
+      "readingSteps": [
+        {
+          "role": "主句主谓",
+          "en": "Follow-up research shows",
+          "zh": "后续研究显示"
+        },
+        {
+          "role": "that 宾语从句（含长主语）",
+          "en": "that the size of loss aversion and framing shifts varies",
+          "zh": "损失厌恶与框架转变的幅度会变化"
+        },
+        {
+          "role": "范围状语",
+          "en": "across cultures, stakes, emotional states, and personal experience.",
+          "zh": "在不同的文化、赌注、情绪状态和个人经验之间。"
+        }
+      ],
+      "vocab": [
+        {
+          "word": "shift",
+          "pos": "n.",
+          "zh": "偏移；转变幅度",
+          "note": "与前面 p1s3 的 that shift 呼应"
+        }
+      ],
+      "phrases": [
+        {
+          "en": "vary across",
+          "zh": "在……之间存在差异",
+          "note": "表示跨群体或跨条件的变异"
+        }
+      ],
+      "grammar": [
+        {
+          "label": "单数核心主语 the size 配 varies",
+          "tag": "主谓一致",
+          "focus": "the size of loss aversion and framing shifts varies",
+          "body": "别被紧挨动词的复数 shifts 迷惑！真正的核心主语是单数 the size，所以谓语动词必须用单数 varies。"
+        }
+      ]
+    },
+    "p6s3": {
+      "translation": "例如，经验丰富的交易员在面对专门买来转售、而非留着自用的物品时，往往表现出的禀赋效应要小得多。",
+      "plainExplain": "举个特别解渴的例子：菜市场摊主不会舍不得卖掉自己的白菜，因为他本来就没把它当“我的宝贝”。经验会大幅削弱禀赋效应。",
+      "readingSteps": [
+        {
+          "role": "主句主干",
+          "en": "Experienced traders, for instance, often show a much smaller endowment effect",
+          "zh": "例如，有经验的交易员常表现出小得多的禀赋效应"
+        },
+        {
+          "role": "when 时间条件从句",
+          "en": "when goods are bought specifically to be resold rather than kept.",
+          "zh": "当商品是专门买来转售而非保留自用的时候。"
+        }
+      ],
+      "vocab": [
+        {
+          "word": "resell",
+          "pos": "v.",
+          "zh": "转售；倒卖",
+          "note": "re- + sell，被动不定式为 to be resold"
+        }
+      ],
+      "phrases": [
+        {
+          "en": "for instance",
+          "zh": "例如",
+          "note": "插入在主语后，承接上一句的 personal experience"
+        },
+        {
+          "en": "rather than",
+          "zh": "而不是",
+          "note": "对比两种持有目的：转售 vs 自留"
+        }
+      ],
+      "grammar": [
+        {
+          "label": "被动不定式与 rather than 省略",
+          "tag": "省略陷阱",
+          "focus": "to be resold rather than kept",
+          "body": "goods 是被转售的对象，所以用被动不定式 to be resold；rather than 后省略了重复的 to be，完整形式为 rather than to be kept。"
+        }
+      ]
+    },
+    "p6s4": {
+      "translation": "即便如此，每当有人摆给你一个选择题时，用相反的措辞把完全相同的概率重述一遍，依然是检验你的直觉有没有把你带偏的最快方法之一。",
+      "plainExplain": "收尾送你一把防忽悠万能小刀！下次遇到销售说“每天只要 3 块钱”或者医生说“90% 存活”，自己在心里反着翻译一句“一年 1095 块”或“10% 死亡”，瞬间清醒。",
+      "readingSteps": [
+        {
+          "role": "让步与时间状语从句",
+          "en": "Even so, whenever someone presents you with a choice,",
+          "zh": "即便如此，每当有人向你抛出一个选择，"
+        },
+        {
+          "role": "动名词作主语",
+          "en": "reframing the exact same odds in the opposite words",
+          "zh": "用相反措辞重构完全相同的概率"
+        },
+        {
+          "role": "系表结构（含 whether 宾语从句）",
+          "en": "is one of the fastest ways to test whether your intuition is steering you straight.",
+          "zh": "是检验你的直觉是否把你引向正轨的最快方法之一。"
+        }
+      ],
+      "vocab": [
+        {
+          "word": "reframe",
+          "pos": "v.",
+          "zh": "重新表述；换个框架看",
+          "note": "前缀 re- 表示“再、换个角度”，反击 framing effect 的核心动作"
+        }
+      ],
+      "phrases": [
+        {
+          "en": "even so",
+          "zh": "即便如此",
+          "note": "承认边界限制后再拉回核心实用工具"
+        },
+        {
+          "en": "present sb. with sth.",
+          "zh": "把某物摆到某人面前",
+          "note": "常用搭配，这里指给你一个需要拍板的选择题"
+        },
+        {
+          "en": "steer sb. straight",
+          "zh": "引导某人走直／不偏航",
+          "note": "生动的驾驶隐喻，呼应第 10 课结尾的 take the wheel"
+        }
+      ],
+      "grammar": [
+        {
+          "label": "动名词主语 + one of the + 最高级复数名词",
+          "tag": "高频结构",
+          "focus": "reframing the exact same odds in the opposite words is one of the fastest ways",
+          "body": "主语是动名词 reframing ...（注意不是 odds），所以系动词用单数 is；one of the fastest ways 后接复数 ways，to test 作后置定语。"
+        }
+      ]
+    }
+  },
+  "visuals": [
+    {
+      "id": "v1",
+      "title": "亚洲疾病问题：切换框架，亲眼看多数人态度如何大翻转",
+      "kind": "interactive",
+      "badge": "交互实验",
+      "anchorPara": "P2",
+      "summary": "一键在“获救框架”和“死亡框架”之间切换，对照 Tversky & Kahneman (1981) 真实选择比例——两个方案的期望值始终完全相等。",
+      "height": 310,
+      "html": "<div class=\"fr-wrap\"><div class=\"fr-tabs\"><button type=\"button\" class=\"active\" id=\"fr-gain\">正面框架（获救人数）</button><button type=\"button\" id=\"fr-loss\">负面框架（死亡人数）</button></div><div class=\"fr-cards\"><div class=\"fr-card\"><div class=\"fr-title\" id=\"fr-t1\"></div><div class=\"fr-desc\" id=\"fr-d1\"></div><div class=\"fr-track\"><div class=\"fr-fill fr-safe\" id=\"fr-b1\"></div></div><div class=\"fr-pct\" id=\"fr-p1\"></div></div><div class=\"fr-card\"><div class=\"fr-title\" id=\"fr-t2\"></div><div class=\"fr-desc\" id=\"fr-d2\"></div><div class=\"fr-track\"><div class=\"fr-fill fr-risk\" id=\"fr-b2\"></div></div><div class=\"fr-pct\" id=\"fr-p2\"></div></div></div><div class=\"fr-eq\" id=\"fr-eq\"></div><div class=\"fr-note\">数据来源：Tversky &amp; Kahneman (1981), Science。两套选项数学期望完全相等（均期望救活 200 人 / 死亡 400 人）。</div></div>",
+      "css": ".fr-wrap{font-family:inherit;color:var(--foreground);background:var(--card);border:1px solid var(--border);border-radius:12px;padding:14px;display:flex;flex-direction:column;gap:12px}.fr-tabs{display:grid;grid-template-columns:1fr 1fr;gap:8px}.fr-tabs button{min-height:36px;border-radius:8px;border:1px solid var(--border);background:var(--secondary);color:var(--foreground);font-size:13px;font-weight:600;cursor:pointer}.fr-tabs button.active{background:var(--primary);color:var(--primary-foreground);border-color:var(--primary)}.fr-cards{display:grid;grid-template-columns:1fr 1fr;gap:10px}.fr-card{background:var(--secondary);border-radius:10px;padding:12px;display:flex;flex-direction:column;gap:6px}.fr-title{font-size:13px;font-weight:700}.fr-desc{font-size:12px;color:var(--muted-foreground);min-height:36px;line-height:1.4}.fr-track{height:14px;background:color-mix(in srgb,var(--border) 65%,transparent);border-radius:999px;overflow:hidden}.fr-fill{height:100%;border-radius:999px;transition:width .25s ease}.fr-safe{background:var(--success)}.fr-risk{background:var(--warning)}.fr-pct{font-size:18px;font-weight:700}.fr-eq{font-size:12.5px;padding:8px 10px;border-radius:8px;background:color-mix(in srgb,var(--primary) 10%,transparent);line-height:1.5}.fr-note{font-size:11px;color:var(--muted-foreground)}@media(max-width:460px){.fr-cards,.fr-tabs{grid-template-columns:1fr}}",
+      "js": "const gBtn=document.getElementById('fr-gain'),lBtn=document.getElementById('fr-loss');function show(mode){const isGain=mode==='gain';gBtn.classList.toggle('active',isGain);lBtn.classList.toggle('active',!isGain);if(isGain){document.getElementById('fr-t1').textContent='方案 A（确定选项）';document.getElementById('fr-d1').textContent='确定救活 200 人。';document.getElementById('fr-b1').style.width='72%';document.getElementById('fr-p1').textContent='72% 选择（求稳）';document.getElementById('fr-t2').textContent='方案 B（冒险选项）';document.getElementById('fr-d2').textContent='1/3 概率救活 600 人，2/3 概率无人获救。';document.getElementById('fr-b2').style.width='28%';document.getElementById('fr-p2').textContent='28% 选择';document.getElementById('fr-eq').textContent='收益框架下，绝大多数人害怕失去“稳稳到手”的 200 条生命，因此明显厌恶风险。';}else{document.getElementById('fr-t1').textContent='方案 C（确定选项）';document.getElementById('fr-d1').textContent='确定死亡 400 人（等价于救活 200 人）。';document.getElementById('fr-b1').style.width='22%';document.getElementById('fr-p1').textContent='22% 选择';document.getElementById('fr-t2').textContent='方案 D（冒险选项）';document.getElementById('fr-d2').textContent='1/3 概率无人死亡，2/3 概率 600 人死亡。';document.getElementById('fr-b2').style.width='78%';document.getElementById('fr-p2').textContent='78% 选择（赌一把）';document.getElementById('fr-eq').textContent='损失框架下，一模一样的概率却让 78% 的人逃避“确定死亡”，转为风险偏好！';}}gBtn.addEventListener('click',()=>show('gain'));lBtn.addEventListener('click',()=>show('loss'));show('gain');"
+    },
+    {
+      "id": "v2",
+      "title": "前景理论 S 形价值函数：为什么损失比同等收益更陡更痛？",
+      "kind": "svg",
+      "badge": "因果曲线",
+      "anchorPara": "P3",
+      "summary": "横轴是相对心理参照点的收益与损失，纵轴是主观感受。注意左侧损失区更陡（λ ≈ 2.25），且两侧都呈边际敏感度递减。",
+      "svg": "<svg viewBox=\"0 0 560 300\" xmlns=\"http://www.w3.org/2000/svg\" style=\"width:100%;height:auto;font-family:system-ui,-apple-system,sans-serif\"><rect x=\"8\" y=\"8\" width=\"544\" height=\"284\" rx=\"14\" fill=\"var(--card)\" stroke=\"var(--border)\" stroke-width=\"1.2\"/><text x=\"280\" y=\"34\" text-anchor=\"middle\" font-size=\"14.5\" font-weight=\"700\" fill=\"var(--foreground)\">前景理论价值函数（概念示意 · Tversky &amp; Kahneman 1992）</text><line x1=\"60\" y1=\"140\" x2=\"500\" y2=\"140\" stroke=\"var(--muted-foreground)\" stroke-width=\"1.3\"/><line x1=\"280\" y1=\"50\" x2=\"280\" y2=\"268\" stroke=\"var(--muted-foreground)\" stroke-width=\"1.3\"/><text x=\"504\" y=\"144\" font-size=\"11\" fill=\"var(--muted-foreground)\">收益 +</text><text x=\"54\" y=\"144\" text-anchor=\"end\" font-size=\"11\" fill=\"var(--muted-foreground)\">损失 −</text><text x=\"288\" y=\"62\" font-size=\"11\" fill=\"var(--muted-foreground)\">主观开心</text><text x=\"288\" y=\"264\" font-size=\"11\" fill=\"var(--muted-foreground)\">主观痛苦</text><path d=\"M 280 140 C 315 102, 390 84, 480 78\" fill=\"none\" stroke=\"var(--success)\" stroke-width=\"3.2\" stroke-linecap=\"round\"/><path d=\"M 280 140 C 245 208, 175 242, 85 250\" fill=\"none\" stroke=\"var(--warning)\" stroke-width=\"3.2\" stroke-linecap=\"round\"/><circle cx=\"280\" cy=\"140\" r=\"4.5\" fill=\"var(--primary)\"/><text x=\"290\" y=\"156\" font-size=\"11\" font-weight=\"600\" fill=\"var(--primary)\">心理参照点</text><line x1=\"380\" y1=\"140\" x2=\"380\" y2=\"91\" stroke=\"var(--success)\" stroke-dasharray=\"4 3\"/><text x=\"390\" y=\"100\" font-size=\"11.5\" font-weight=\"600\" fill=\"var(--success)\">赚 100（较平缓 → 求稳）</text><line x1=\"180\" y1=\"140\" x2=\"180\" y2=\"222\" stroke=\"var(--warning)\" stroke-dasharray=\"4 3\"/><text x=\"72\" y=\"205\" font-size=\"11.5\" font-weight=\"600\" fill=\"var(--warning)\">亏 100（更陡 ≈ 2.25×）</text><text x=\"72\" y=\"222\" font-size=\"11\" fill=\"var(--muted-foreground)\">→ 宁可赌一把逃回零点</text><text x=\"280\" y=\"284\" text-anchor=\"middle\" font-size=\"10.5\" fill=\"var(--muted-foreground)\">示意曲线反映不对称特征；1992 年论文估计的损失厌恶系数中位数约为 2.25。</text></svg>"
+    }
+  ],
+  "queued": true,
+  "answers": {},
+  "notes": [],
+  "addedAt": "2026-12-19T13:15:24.004832+08:00"
+}

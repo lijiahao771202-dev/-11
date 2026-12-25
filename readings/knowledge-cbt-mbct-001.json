@@ -1,0 +1,1755 @@
+{
+  "id": "knowledge-cbt-mbct-001",
+  "title": "Why Events Alone Don't Decide How You Feel: The CBT Cognitive Model",
+  "level": "CBT 与 MBCT · 第 01 课",
+  "subtitle": "第 1 课 · CBT 认知模型与“情境—想法—情绪—生理—行为”五因素闭环",
+  "knowledgeCourse": "cbt-mbct",
+  "exam": {
+    "type": "other"
+  },
+  "authorship": {
+    "assistant": "Antigravity"
+  },
+  "source": {
+    "kind": "original",
+    "materialLabel": "CBT 认知模型基础 · Aaron Beck 认知理论、Greenberger & Padesky 五因素系统与 Hofmann 荟萃综述",
+    "passageLabel": "第 1 课 · 为什么不是事件本身让你痛苦？CBT 认知模型与“情境—想法—情绪—行为”闭环",
+    "publisher": "参考 Aaron T. Beck (1963), Judith S. Beck (2020), Dennis Greenberger & Christine A. Padesky (2016), Stefan G. Hofmann et al. (2012)",
+    "library": [
+      {
+        "url": "https://doi.org/10.1001/archpsyc.1963.01720160014002",
+        "label": "Beck (1963) · Archives of General Psychiatry 9: 324–333 (Thinking and Depression: I. Idiosyncratic Content and Cognitive Distortions)"
+      },
+      {
+        "url": "https://www.guilford.com/books/Cognitive-Behavior-Therapy/Judith-Beck/9781462544196",
+        "label": "Judith S. Beck (2020) · Cognitive Behavior Therapy: Basics and Beyond (3rd ed., Guilford Press)"
+      },
+      {
+        "url": "https://www.guilford.com/books/Mind-Over-Mood/Dennis-Greenberger-Christine-A-Padesky/9781462520428",
+        "label": "Greenberger & Padesky (2016) · Mind Over Mood (2nd ed., Guilford Press, Five-Part Model)"
+      },
+      {
+        "url": "https://doi.org/10.1007/s10608-012-9476-1",
+        "label": "Hofmann et al. (2012) · Cognitive Therapy and Research 36(5): 427–440 (The Efficacy of CBT: A Review of Meta-analyses)"
+      }
+    ],
+    "setNumberNote": "本课为《CBT 与 MBCT》开篇第一课，严格依据 Aaron T. Beck (1963) 认知模型、Judith S. Beck (2020) 临床标准教材、Greenberger & Padesky (2016)《理智胜过情感》五因素双向系统与 Hofmann 等人 (2012) 伞状综述（检索 269 项荟萃分析并剖析 106 项代表性研究）编写；同时明确界定科学及伦理边界——外部现实逆境绝非“想太多”，本系列科普阅读亦不替代临床诊断或专业治疗。"
+  },
+  "paragraphs": [
+    {
+      "label": "P1",
+      "sentences": [
+        {
+          "sid": "p1s1",
+          "html": "On a quiet Tuesday morning, two coworkers receive the exact same brief message from their manager: \"Let's talk briefly at 3 p.m.\""
+        },
+        {
+          "sid": "p1s2",
+          "html": "One coworker feels mild curiosity, assumes the meeting is a routine check-in, and spends ten minutes preparing a quick update."
+        },
+        {
+          "sid": "p1s3",
+          "html": "The other feels a tight chest and sudden dread, thinks, \"I'm about to be fired,\" and avoids answering the message all afternoon."
+        },
+        {
+          "sid": "p1s4",
+          "html": "That sharp contrast raises a central puzzle in modern psychology: why does a single external event spark two sharply different emotional worlds?"
+        }
+      ]
+    },
+    {
+      "label": "P2",
+      "sentences": [
+        {
+          "sid": "p2s1",
+          "html": "In the 1960s, psychiatrist Aaron T. Beck developed the cognitive model while studying the recurring thought patterns of depressed patients."
+        },
+        {
+          "sid": "p2s2",
+          "html": "Echoing the ancient Stoic philosopher Epictetus, whom Beck and his colleagues later cited, the model argues that situations alone rarely dictate how we feel."
+        },
+        {
+          "sid": "p2s3",
+          "html": "Instead, our emotional and behavioral reactions depend heavily on cognitive appraisal—the rapid interpretation and personal meaning we assign to an event."
+        },
+        {
+          "sid": "p2s4",
+          "html": "Cognitive appraisal acts as an interpretive bridge between an external trigger and our distress, turning the same brief note into either a routine chat or a career threat."
+        }
+      ]
+    },
+    {
+      "label": "P3",
+      "sentences": [
+        {
+          "sid": "p3s1",
+          "html": "To make this mechanism practical in everyday life, clinicians Dennis Greenberger and Christine Padesky organized it into a five-part model in Mind Over Mood."
+        },
+        {
+          "sid": "p3s2",
+          "html": "Their framework breaks any stressful moment into five interacting parts: the surrounding environment, thoughts, moods, physical reactions, and behaviors."
+        },
+        {
+          "sid": "p3s3",
+          "html": "Return to the anxious coworker: tense shoulders and a racing pulse feed the catastrophic thought of dismissal, which in turn fuels intense dread."
+        },
+        {
+          "sid": "p3s4",
+          "html": "Driven by that dread, the employee avoids the meeting or gives defensive answers, unintentionally creating friction with the manager that seems to confirm the original fear."
+        }
+      ]
+    },
+    {
+      "label": "P4",
+      "sentences": [
+        {
+          "sid": "p4s1",
+          "html": "Crucially, these five parts do not follow a rigid, one-way arrow; they operate as a bidirectional feedback loop."
+        },
+        {
+          "sid": "p4s2",
+          "html": "Because every node influences the others, a shift in one domain can ripple outward and reshape the entire experience."
+        },
+        {
+          "sid": "p4s3",
+          "html": "After poor sleep or during rapid breathing, a strained body can bias thoughts downward, just as pulling back from people tends to deepen sadness."
+        },
+        {
+          "sid": "p4s4",
+          "html": "This two-way wiring gives cognitive behavioral therapy its practical leverage."
+        },
+        {
+          "sid": "p4s5",
+          "html": "Rather than waiting for distress to fade on its own, a person can interrupt the whole loop by shifting any accessible entry point—a thought, a physical response, or a concrete behavior."
+        }
+      ]
+    },
+    {
+      "label": "P5",
+      "sentences": [
+        {
+          "sid": "p5s1",
+          "html": "Because this model turns vague suffering into observable habits, researchers have been able to test it across decades of clinical trials."
+        },
+        {
+          "sid": "p5s2",
+          "html": "In a landmark 2012 umbrella review, Stefan Hofmann and his colleagues identified 269 meta-analytic studies of CBT and closely examined a representative 106 meta-analyses."
+        },
+        {
+          "sid": "p5s3",
+          "html": "Across that evidence base, they found strong empirical support for CBT across anxiety disorders, depression, stress, anger, and related problems."
+        },
+        {
+          "sid": "p5s4",
+          "html": "Clinical guides such as Judith Beck's emphasize that CBT works best as a structured, skill-building framework rather than vague advice or forced positive thinking."
+        }
+      ]
+    },
+    {
+      "label": "P6",
+      "sentences": [
+        {
+          "sid": "p6s1",
+          "html": "Equally vital are the scientific and ethical boundaries of the cognitive model, which thoughtful clinicians keep clearly in view."
+        },
+        {
+          "sid": "p6s2",
+          "html": "CBT does not claim that grief, trauma, poverty, chronic illness, or workplace unfairness are \"all in your head,\" nor does it blame people for objective hardship."
+        },
+        {
+          "sid": "p6s3",
+          "html": "External reality matters enormously, and genuine structural problems often call for medical care, fair conditions, or social support rather than mental reframing alone."
+        },
+        {
+          "sid": "p6s4",
+          "html": "What the cognitive model targets are the amplifying loops—the runaway interpretations and defensive habits—that we can actually examine and influence."
+        },
+        {
+          "sid": "p6s5",
+          "html": "Even then, educational reading like this course serves only as a conceptual guide, never as a substitute for clinical diagnosis or professional care when distress is severe."
+        }
+      ]
+    }
+  ],
+  "questions": [],
+  "sentenceAnalysis": {
+    "p1s1": {
+      "translation": "在一个平静的周二上午，两位同事收到了经理发来的完全相同的简短消息：“下午 3 点简短聊一下。”",
+      "plainExplain": "说白了就是：先抛一个所有人上班都可能撞见的真实场景——老板只发了一句没头没尾的“下午三点聊两句”，信息完全一模一样。这句作为全篇开场，故意把外部刺激锁定成同一个变量，好在接下来对比两个人的天壤之别。",
+      "readingSteps": [
+        {
+          "role": "时间状语",
+          "en": "On a quiet Tuesday morning,",
+          "zh": "在一个平静的周二上午，"
+        },
+        {
+          "role": "主句主谓宾",
+          "en": "two coworkers receive the exact same brief message from their manager:",
+          "zh": "两位同事收到了经理发来的完全相同的简短消息："
+        },
+        {
+          "role": "冒号引出直接引语",
+          "en": "\"Let's talk briefly at 3 p.m.\"",
+          "zh": "“下午 3 点简短聊一下。”"
+        }
+      ],
+      "vocab": [
+        {
+          "word": "coworker",
+          "pos": "n.",
+          "zh": "同事",
+          "note": "前缀 co-（共同）+ worker，比 colleague 更日常口语化，常用于职场叙事"
+        },
+        {
+          "word": "brief",
+          "pos": "adj.",
+          "zh": "简短的；短暂的",
+          "note": "此处修饰 message 表示字数极少、语境信息留白很多，正好为不同解读留下空间"
+        }
+      ],
+      "phrases": [
+        {
+          "en": "the exact same",
+          "zh": "一模一样的；完全相同的",
+          "note": "口语与学术叙事中极高频的强调搭配，exact 放在 same 前强化“毫无差别”的对照感"
+        },
+        {
+          "en": "talk briefly",
+          "zh": "简短聊几句",
+          "note": "中性、信息密度极低的职场表达，既可能指例行同步，也常被焦虑大脑脑补成坏消息"
+        }
+      ],
+      "grammar": [
+        {
+          "label": "一般现在时作情景导入 + 冒号直接引语",
+          "tag": "叙事时态",
+          "focus": "two coworkers receive the exact same brief message from their manager:",
+          "body": "本句用一般现在时 receive 描绘典型假设情境（学术科普常用的场景导入法），让读者有身临其境的代入感；冒号后的直接引语充当 message 的同位说明，精确交代刺激内容。"
+        }
+      ]
+    },
+    "p1s2": {
+      "translation": "其中一位同事感到些许好奇，以为这场会只是例行进度同步，于是花了十分钟准备了一份简明的工作汇报。",
+      "plainExplain": "说白了就是：第一位同事看到消息没多想，觉得就是平常对一下进度，顺手整理十分钟材料就安心赴约了。这句承接开场白，专门展示面对同一条中性消息时“平稳务实”的那一条反应分支。",
+      "readingSteps": [
+        {
+          "role": "主语与第一个谓语",
+          "en": "One coworker feels mild curiosity,",
+          "zh": "一位同事感到些许好奇，"
+        },
+        {
+          "role": "并列第二个谓语（含宾语从句）",
+          "en": "assumes the meeting is a routine check-in,",
+          "zh": "认为这场会只是一次例行同步，"
+        },
+        {
+          "role": "并列第三个谓语",
+          "en": "and spends ten minutes preparing a quick update.",
+          "zh": "并且花了十分钟准备一份简短的进度汇报。"
+        }
+      ],
+      "vocab": [
+        {
+          "word": "mild",
+          "pos": "adj.",
+          "zh": "轻微的；温和的",
+          "note": "与下句的 sudden dread（骤然恐惧）形成情绪强度上的直接对比"
+        },
+        {
+          "word": "assume",
+          "pos": "v.",
+          "zh": "假定；以为",
+          "note": "指在证据还不全时先做出默认推断，不一定是错的，但在 CBT 中很值得留意"
+        },
+        {
+          "word": "routine",
+          "pos": "adj.",
+          "zh": "例行的；常规的",
+          "note": "放在 check-in 前表示“再正常不过的日常沟通”，直接把事件的威胁度降到很低"
+        }
+      ],
+      "phrases": [
+        {
+          "en": "routine check-in",
+          "zh": "例行进度沟通；日常碰头",
+          "note": "英语职场高频词，check-in 作名词带连字符，指简短核对近况或项目进展"
+        },
+        {
+          "en": "spend time doing sth.",
+          "zh": "花时间做某事",
+          "note": "固定句型，spend 后接时间再接动名词 preparing，切勿误接不定式 to prepare"
+        }
+      ],
+      "grammar": [
+        {
+          "label": "三并列谓语动词 + 省略 that 的宾语从句",
+          "tag": "省略陷阱",
+          "focus": "feels mild curiosity, assumes the meeting is a routine check-in, and spends ten minutes preparing",
+          "body": "同一主语 One coworker 连续带动三个并列谓语 feels ... assumes ... and spends ...，用紧凑动作串起“情绪—想法—行为”；其中 assumes 后省略了引导宾语从句的 that，完整为 assumes (that) the meeting is a routine check-in。"
+        }
+      ]
+    },
+    "p1s3": {
+      "translation": "另一位同事则顿时胸口发紧、心生恐惧，心里想着“我肯定要被开除了”，整个下午都躲着不回复那条消息。",
+      "plainExplain": "说白了就是：反观第二位同事，同样一句话却瞬间触发了警报——胸闷发慌、脑补被裁、吓得整个下午装看不见消息。这句和上一句形成鲜明对照，把生理反应、灾难想法和回避行为一次性摆上台面。",
+      "readingSteps": [
+        {
+          "role": "主语与第一个谓语（生理+情绪）",
+          "en": "The other feels a tight chest and sudden dread,",
+          "zh": "另一位同事感到胸口发紧和骤然的恐惧，"
+        },
+        {
+          "role": "并列第二个谓语（内心想法）",
+          "en": "thinks, \"I'm about to be fired,\"",
+          "zh": "心想“我马上要被开除了”，"
+        },
+        {
+          "role": "并列第三个谓语（回避行为）",
+          "en": "and avoids answering the message all afternoon.",
+          "zh": "并且整个下午都回避回复那条消息。"
+        }
+      ],
+      "vocab": [
+        {
+          "word": "dread",
+          "pos": "n.",
+          "zh": "极度恐惧；忧惧",
+          "note": "比一般 worry 或 fear 更沉重，常指对即将到来的坏事感到胃里发沉、心头发慌"
+        },
+        {
+          "word": "avoid",
+          "pos": "v.",
+          "zh": "回避；躲避",
+          "note": "CBT 中的高频核心行为词，后接动名词 answering，不接不定式 to answer"
+        }
+      ],
+      "phrases": [
+        {
+          "en": "a tight chest",
+          "zh": "胸口发紧；胸闷",
+          "note": "典型的焦虑躯体化表达，呼应后文五因素模型里的“生理反应（physical reactions）”"
+        },
+        {
+          "en": "be about to do sth.",
+          "zh": "即将发生某事；眼看就要……",
+          "note": "强调迫在眉睫的紧迫感，配合被动不定式 be fired 把“马上被炒”的恐慌感写活了"
+        },
+        {
+          "en": "avoid doing sth.",
+          "zh": "回避做某事",
+          "note": "动词搭配固定用动名词，此处指靠拖延不回消息来暂时逃离焦虑"
+        }
+      ],
+      "grammar": [
+        {
+          "label": "one ... the other 两者对照 + 被动不定式",
+          "tag": "指代",
+          "focus": "The other feels a tight chest and sudden dread, thinks, \"I'm about to be fired,\"",
+          "body": "The other 回指前文 two coworkers 中的第二位（共两人时必须加定冠词 the，不可用 another）；引号内 be about to be fired 使用不定式被动语态 to be fired，突出“自己即将被动遭解雇”的无力感。"
+        }
+      ]
+    },
+    "p1s4": {
+      "translation": "这种鲜明反差引出了现代心理学中的一个核心谜题：为什么同一个外部事件会激发出截然不同的两种情绪世界？",
+      "plainExplain": "说白了就是：看到这里大家都会纳闷——事儿明明是同一件事，凭啥俩人的内心戏差出十万八千里？这句顺势把前面具体的职场小故事拔高成整篇文章要解答的核心科学问题，自然过渡到第二段的理论拆解。",
+      "readingSteps": [
+        {
+          "role": "主句主谓宾",
+          "en": "That sharp contrast raises a central puzzle in modern psychology:",
+          "zh": "这种鲜明反差引出了现代心理学中的一个核心谜题："
+        },
+        {
+          "role": "冒号后同位疑问句",
+          "en": "why does a single external event spark two sharply different emotional worlds?",
+          "zh": "为什么单个外部事件会激发出两个截然不同的情绪世界？"
+        }
+      ],
+      "vocab": [
+        {
+          "word": "contrast",
+          "pos": "n.",
+          "zh": "鲜明反差；对比",
+          "note": "此处作名词重音在第一音节，指两位同事反应之间的强烈落差"
+        },
+        {
+          "word": "spark",
+          "pos": "v.",
+          "zh": "引发；激发",
+          "note": "本义是“火花”，作动词比 cause 更形象，写出一个微小触发点瞬间点燃连锁反应的感觉"
+        },
+        {
+          "word": "external",
+          "pos": "adj.",
+          "zh": "外部的；外在的",
+          "note": "与内心主观的 emotional worlds 形成内外对照，是理解认知模型的关键区分"
+        }
+      ],
+      "phrases": [
+        {
+          "en": "raise a puzzle",
+          "zh": "引出一个谜题；提出一个待解之问",
+          "note": "学术英语常用搭配（类似 raise a question），raise 为及物动词，切勿与不及物动词 rise 混淆"
+        },
+        {
+          "en": "sharply different",
+          "zh": "截然不同的；悬殊的",
+          "note": "副词 sharply 常修饰 different / contrast / divide，比 very different 更有准确度和画面感"
+        }
+      ],
+      "grammar": [
+        {
+          "label": "冒号引出完整特殊疑问句作解释",
+          "tag": "标点与句型",
+          "focus": "raises a central puzzle in modern psychology: why does a single external event spark",
+          "body": "冒号后直接给出独立疑问句具体点明 a central puzzle 的内容，因此使用助动词倒装语序 why does ... spark；注意区分：若改用同位语从句 the puzzle of why ...，则必须还原陈述语序 why a single external event sparks。"
+        }
+      ]
+    },
+    "p2s1": {
+      "translation": "20 世纪 60 年代，精神科医生阿伦·T·贝克在研究抑郁症患者反复出现的思维模式时，提出了认知模型。",
+      "plainExplain": "说白了就是：为了回答上一段留下的疑问，文章把视角拉回 60 年代——CBT 创始人贝克本来是在临床观察抑郁症患者老是往坏处想的习惯，结果从中提炼出了这套解释情绪的“认知模型”。这句正式引出理论源头。",
+      "readingSteps": [
+        {
+          "role": "时间状语",
+          "en": "In the 1960s,",
+          "zh": "在 20 世纪 60 年代，"
+        },
+        {
+          "role": "主句主谓宾",
+          "en": "psychiatrist Aaron T. Beck developed the cognitive model",
+          "zh": "精神科医生阿伦·T·贝克提出了认知模型，"
+        },
+        {
+          "role": "时间状语从句缩略",
+          "en": "while studying the recurring thought patterns of depressed patients.",
+          "zh": "这是他在研究抑郁症患者反复出现的思维模式时形成的。"
+        }
+      ],
+      "vocab": [
+        {
+          "word": "psychiatrist",
+          "pos": "n.",
+          "zh": "精神科医生",
+          "note": "与 psychologist（心理学家/心理咨询师）不同，psychiatrist 具备医学学位与处方权，贝克本人是医学博士"
+        },
+        {
+          "word": "recurring",
+          "pos": "adj.",
+          "zh": "反复出现的；一再重现的",
+          "note": "词根 re-（再次）+ cur（跑），形容负面念头不是偶发，而是像循环播放一样反复冒出来"
+        }
+      ],
+      "phrases": [
+        {
+          "en": "cognitive model",
+          "zh": "认知模型",
+          "note": "CBT 理论基石术语，指“认知解读中介于事件与情绪行为之间”的核心解释框架"
+        },
+        {
+          "en": "thought patterns",
+          "zh": "思维模式；思考习惯",
+          "note": "指稳定重复的思考套路，而非某一次孤立的念头"
+        }
+      ],
+      "grammar": [
+        {
+          "label": "while + 现在分词的时间状语省略结构",
+          "tag": "省略陷阱",
+          "focus": "while studying the recurring thought patterns of depressed patients",
+          "body": "while studying 是 while he was studying 的省略形式；因为从句主语与主句主语 Aaron T. Beck 一致，且动作同时发生，英文常省去主语和 be 动词，读时需自动补回主语，避免误以为 studying 修饰 model。"
+        }
+      ]
+    },
+    "p2s2": {
+      "translation": "正如贝克和同事后来所引用的古希腊斯多葛学派哲学家爱比克泰德的观点一样，该模型认为，单靠事件本身很少能决定我们的感受。",
+      "plainExplain": "说白了就是：贝克并不是凭空发明了这个洞见——早在两千年前，古希腊哲学家就说过“让人困扰的不是事情本身，而是人对事情的看法”，贝克把这句古老智慧做成了可检验的现代临床模型。这句点出模型的哲学渊源和核心论断。",
+      "readingSteps": [
+        {
+          "role": "现在分词状语（呼应来源）",
+          "en": "Echoing the ancient Stoic philosopher Epictetus,",
+          "zh": "呼应古希腊斯多葛学派哲学家爱比克泰德的观点，"
+        },
+        {
+          "role": "非限制性定语从句",
+          "en": "whom Beck and his colleagues later cited,",
+          "zh": "贝克及其同事后来曾引用过这位哲学家，"
+        },
+        {
+          "role": "主句主谓 + 宾语从句",
+          "en": "the model argues that situations alone rarely dictate how we feel.",
+          "zh": "该模型认为，情境本身很少直接决定我们的感受。"
+        }
+      ],
+      "vocab": [
+        {
+          "word": "echo",
+          "pos": "v.",
+          "zh": "呼应；与……相契合",
+          "note": "本义是“回声”，学术写作里常用来表示后世理论与前人思想不谋而合"
+        },
+        {
+          "word": "cite",
+          "pos": "v.",
+          "zh": "引用；援引",
+          "note": "指在论文或专著中正式引证文献（贝克等人在 1979 年经典抑郁症专著中引用了爱比克泰德）"
+        },
+        {
+          "word": "dictate",
+          "pos": "v.",
+          "zh": "支配；单方面决定",
+          "note": "比 decide 语气更强，带有“不由分说地左右”的意味；配合 rarely 表示“并非完全决定”，措辞严谨不绝对"
+        }
+      ],
+      "phrases": [
+        {
+          "en": "situations alone",
+          "zh": "单靠情境本身；仅凭事件自身",
+          "note": "名词后紧跟 alone 表示“仅仅是……本身”，不译作“孤独的情境”"
+        },
+        {
+          "en": "how we feel",
+          "zh": "我们的感受；我们会有怎样的情绪",
+          "note": "疑问词 how 引导的宾语从句作 dictate 的宾语，简洁自然"
+        }
+      ],
+      "grammar": [
+        {
+          "label": "分词伴随状语 + 非限制性定语从句嵌套",
+          "tag": "长句拆解",
+          "focus": "Echoing the ancient Stoic philosopher Epictetus, whom Beck and his colleagues later cited,",
+          "body": "句首 Echoing ... 作状语，逻辑主语是主句主语 the model；两个逗号之间的 whom ... cited 是修饰 Epictetus 的非限制性定语从句（whom 在从句中作 cited 的宾语）。阅读时可先跳过插入定语从句，直连 the model argues that ... 抓主干。"
+        }
+      ]
+    },
+    "p2s3": {
+      "translation": "相反，我们的情绪和行为反应在很大程度上取决于认知评估——也就是我们赋予某件事的迅速解读与个人意义。",
+      "plainExplain": "说白了就是：真正按动你情绪开关的，不是发生了什么，而是你大脑在一两秒内给这件事贴上的“标签”和赋予它的个人分量。这句紧承上一句的“不是什么”，正式给出正面答案并下定义解释“认知评估”。",
+      "readingSteps": [
+        {
+          "role": "转折副词与主干",
+          "en": "Instead, our emotional and behavioral reactions depend heavily on cognitive appraisal",
+          "zh": "相反，我们的情绪和行为反应在很大程度上取决于认知评估"
+        },
+        {
+          "role": "破折号同位语定义",
+          "en": "—the rapid interpretation and personal meaning we assign to an event.",
+          "zh": "——即我们赋予某一事件的迅速解读与个人意义。"
+        }
+      ],
+      "vocab": [
+        {
+          "word": "appraisal",
+          "pos": "n.",
+          "zh": "评估；评价",
+          "note": "动词 appraise 的名词形式；心理学中特指个体对情境是否有威胁、是否可控、与自己有何关系的即时评估"
+        },
+        {
+          "word": "interpretation",
+          "pos": "n.",
+          "zh": "解读；诠释",
+          "note": "强调主观赋予意义的过程，同一事实可以有多种截然不同的 interpretation"
+        },
+        {
+          "word": "assign",
+          "pos": "v.",
+          "zh": "赋予；指派",
+          "note": "日常常指“布置作业/指派任务”，此处与 meaning 搭配表示“给一件事贴上/赋予某种意义”"
+        }
+      ],
+      "phrases": [
+        {
+          "en": "depend heavily on",
+          "zh": "在很大程度上取决于",
+          "note": "副词 heavily 修饰 depend on，表达强相关性同时保留科学克制（不是 100% 唯一决定因素）"
+        },
+        {
+          "en": "cognitive appraisal",
+          "zh": "认知评估",
+          "note": "心理学核心术语，指大脑快速判断一件事“意味着什么、对我安不安全”的解释环节"
+        },
+        {
+          "en": "assign ... to",
+          "zh": "把……赋予……",
+          "note": "固定介词搭配，此处先行词 meaning 被提到前面，形成 (that) we assign to an event"
+        }
+      ],
+      "grammar": [
+        {
+          "label": "破折号同位语解释 + 省关系代词的定语从句",
+          "tag": "省略陷阱",
+          "focus": "—the rapid interpretation and personal meaning we assign to an event",
+          "body": "破折号后的名词短语作 cognitive appraisal 的同位语，帮助读者无需查词典就能读懂术语；其中 we assign to an event 是修饰 interpretation and personal meaning 的定语从句，省略了作 assign 宾语的 that/which。"
+        }
+      ]
+    },
+    "p2s4": {
+      "translation": "认知评估就像一座架在外部触发事件与内心痛苦之间的解读之桥，能把同一封简短通知变成一次例行聊天，或一场职业危机。",
+      "plainExplain": "说白了就是：你可以把“认知评估”想成一座桥——桥怎么搭，决定了同一条短短的老板微信最终把你带向“正常对进度”，还是带向“饭碗不保”。这句用一个形象比喻把抽象概念拉回第一段的职场案例，首尾呼应。",
+      "readingSteps": [
+        {
+          "role": "主句主谓表（比喻说明）",
+          "en": "Cognitive appraisal acts as an interpretive bridge between an external trigger and our distress,",
+          "zh": "认知评估充当外部触发事件与我们痛苦之间的解读之桥，"
+        },
+        {
+          "role": "现在分词结果状语",
+          "en": "turning the same brief note into either a routine chat or a career threat.",
+          "zh": "把同一份简短通知变成要么是一次例行聊天，要么是一场职业威胁。"
+        }
+      ],
+      "vocab": [
+        {
+          "word": "interpretive",
+          "pos": "adj.",
+          "zh": "解释性的；解读的",
+          "note": "由 interpret 派生而来，说明这座“桥”不是机械传递信息，而是会主动加工和翻译信息"
+        },
+        {
+          "word": "trigger",
+          "pos": "n.",
+          "zh": "触发事件；诱因",
+          "note": "本义是“扳机”，心理学中专指诱发情绪或想法连锁反应的外部情境或线索"
+        },
+        {
+          "word": "distress",
+          "pos": "n.",
+          "zh": "痛苦；困扰；焦虑不安",
+          "note": "临床心理学高频词，涵盖焦虑、悲伤、煎熬等广义心理痛苦，比单纯的 sadness 更准确"
+        }
+      ],
+      "phrases": [
+        {
+          "en": "act as",
+          "zh": "充当；起到……的作用",
+          "note": "学术解释机制时最常用的动词短语之一，后面直接接比喻身份 an interpretive bridge"
+        },
+        {
+          "en": "turn A into B",
+          "zh": "把 A 变成 B",
+          "note": "此处 B 位置接了 either ... or ... 并列对比结构，直观呈现两种相反走向"
+        },
+        {
+          "en": "either ... or ...",
+          "zh": "要么……要么……",
+          "note": "连接两个结构平行的名词短语 a routine chat 与 a career threat"
+        }
+      ],
+      "grammar": [
+        {
+          "label": "现在分词短语作自然结果状语",
+          "tag": "非谓语动词",
+          "focus": "turning the same brief note into either a routine chat or a career threat",
+          "body": "逗号后的 turning ... 是现在分词短语作结果状语，逻辑主语为句首的 Cognitive appraisal，说明“充当解读之桥”直接带来的后果就是把同一条简短通知转化成截然不同的两种体验。"
+        }
+      ]
+    },
+    "p3s1": {
+      "translation": "为了让这一机制在日常生活中更好落地，临床心理学家丹尼斯·格林伯格与克里斯汀·帕德斯基在《理智胜过情感》一书中，将其整理成了一个五因素模型。",
+      "plainExplain": "说白了就是：光知道“想法影响情绪”还不够好用，两位知名临床学者把这套理论做成了一张日常也能上手画的“五格地图”，收进经典自助与临床教材《理智胜过情感》里。这句承接上段的宏观理论，切入具体可拆解的模型工具。",
+      "readingSteps": [
+        {
+          "role": "不定式目的状语",
+          "en": "To make this mechanism practical in everyday life,",
+          "zh": "为了让这一机制在日常生活中切实可用，"
+        },
+        {
+          "role": "主句主谓宾",
+          "en": "clinicians Dennis Greenberger and Christine Padesky organized it into a five-part model",
+          "zh": "临床心理学家格林伯格与帕德斯基将其整理成一个五因素模型，"
+        },
+        {
+          "role": "地点/出处状语",
+          "en": "in Mind Over Mood.",
+          "zh": "收录于《理智胜过情感》一书。"
+        }
+      ],
+      "vocab": [
+        {
+          "word": "mechanism",
+          "pos": "n.",
+          "zh": "机制；运作原理",
+          "note": "科学写作核心词，指事物背后可拆解、可追踪的因果运转过程"
+        },
+        {
+          "word": "clinician",
+          "pos": "n.",
+          "zh": "临床医生；临床心理治疗师",
+          "note": "指在一线直接面对来访者或患者开展评估与治疗的专业人员，区别于只做实验室研究的学者"
+        }
+      ],
+      "phrases": [
+        {
+          "en": "in everyday life",
+          "zh": "在日常生活中",
+          "note": "注意 everyday 连写为形容词修饰 life，切勿与副词短语 every day（每天）混淆"
+        },
+        {
+          "en": "organize A into B",
+          "zh": "把 A 整理/编排成 B",
+          "note": "强调把零散或抽象的原理系统化、结构化地呈现出来"
+        },
+        {
+          "en": "five-part model",
+          "zh": "五因素模型",
+          "note": "Greenberger & Padesky 的经典 CBT 入门框架，用连字符构成复合形容词 five-part"
+        }
+      ],
+      "grammar": [
+        {
+          "label": "不定式目的状语 + make + 宾语 + 宾补 + 代词回指",
+          "tag": "指代",
+          "focus": "To make this mechanism practical in everyday life, clinicians Dennis Greenberger and Christine Padesky organized it into",
+          "body": "句首 To make ... practical 是目的状语，形容词 practical 作宾语 this mechanism 的补足语；主句中的代词 it 回指前面的 this mechanism（即第二段讲的认知评估机制），整句因果衔接紧凑。"
+        }
+      ]
+    },
+    "p3s2": {
+      "translation": "他们的框架把任何令人紧张的时刻拆解为五个相互作用的部分：所处环境、想法、情绪、生理反应和行为。",
+      "plainExplain": "说白了就是：遇到糟心事一团乱麻时，别只说一句“我好烦”，而是按这五个格子摊开看——周围发生了啥、脑子想了啥、心里啥感受、身体哪儿难受、手里干了啥。这句正式把五因素模型的五个零件逐一亮出来。",
+      "readingSteps": [
+        {
+          "role": "主句主谓宾",
+          "en": "Their framework breaks any stressful moment into five interacting parts:",
+          "zh": "他们的框架将任何充满压力的时刻拆解为五个相互作用的部分："
+        },
+        {
+          "role": "冒号引出五项同位列举",
+          "en": "the surrounding environment, thoughts, moods, physical reactions, and behaviors.",
+          "zh": "周围环境、想法、情绪、生理反应以及行为。"
+        }
+      ],
+      "vocab": [
+        {
+          "word": "framework",
+          "pos": "n.",
+          "zh": "框架；体系",
+          "note": "比 theory 更强调“可拿来套用、整理信息的实用骨架”"
+        },
+        {
+          "word": "interacting",
+          "pos": "adj.",
+          "zh": "相互作用的；彼此联动的",
+          "note": "动词 interact 的现在分词作前置定语，埋下伏笔——这五块不是孤立清单，而是会互相牵动"
+        },
+        {
+          "word": "mood",
+          "pos": "n.",
+          "zh": "情绪；心境",
+          "note": "在《理智胜过情感》原书中作者习惯用 moods 统称各类情绪体验，与 emotions 常互换使用"
+        }
+      ],
+      "phrases": [
+        {
+          "en": "break A into B",
+          "zh": "把 A 拆分成 B",
+          "note": "分析复杂问题时的高频动词短语，此处指把混沌的压力瞬间切分成可观察的五个要素"
+        },
+        {
+          "en": "physical reactions",
+          "zh": "生理反应；身体反应",
+          "note": "CBT 五因素固定译名，涵盖心跳加速、手心出汗、肌肉紧绷、胃部不适等躯体信号"
+        }
+      ],
+      "grammar": [
+        {
+          "label": "冒号同位列举 + 分词前置定语",
+          "tag": "名词短语结构",
+          "focus": "five interacting parts: the surrounding environment, thoughts, moods, physical reactions, and behaviors",
+          "body": "interacting 与 surrounding 均为现在分词作前置定语，分别表“相互影响的”和“周遭的”；冒号后五个并列名词短语严格对应前面的 five interacting parts，构成清晰的一一映射。"
+        }
+      ]
+    },
+    "p3s3": {
+      "translation": "再回到那位焦虑的同事身上：紧绷的肩膀和急促的心跳助推了“要被辞退”的灾难化念头，而这种念头又反过来加剧了强烈的恐惧。",
+      "plainExplain": "说白了就是：拿刚才那位吓坏了的同事对号入座——身体先僵硬、心跳加快，大脑一看身体这么慌就更笃定“真要被开了”，结果越想越怕。这句把抽象的五个格子重新装回具体人物里，让你亲眼看到情绪是怎么滚雪球的。",
+      "readingSteps": [
+        {
+          "role": "祈使句切回案例",
+          "en": "Return to the anxious coworker:",
+          "zh": "回到那位焦虑的同事身上："
+        },
+        {
+          "role": "主句主谓宾",
+          "en": "tense shoulders and a racing pulse feed the catastrophic thought of dismissal,",
+          "zh": "紧绷的肩膀和急促的脉搏助长了被解雇的灾难化念头，"
+        },
+        {
+          "role": "非限制性定语从句",
+          "en": "which in turn fuels intense dread.",
+          "zh": "这又反过来点燃了强烈的恐惧。"
+        }
+      ],
+      "vocab": [
+        {
+          "word": "catastrophic",
+          "pos": "adj.",
+          "zh": "灾难化的；灾难性的",
+          "note": "CBT 核心词 catastrophe 的形容词，指把尚无定论的小信号直接推演成最坏结局"
+        },
+        {
+          "word": "dismissal",
+          "pos": "n.",
+          "zh": "解雇；辞退",
+          "note": "动词 dismiss 的名词形式，比口语里的 getting fired 更书面正式"
+        },
+        {
+          "word": "fuel",
+          "pos": "v.",
+          "zh": "助长；火上浇油",
+          "note": "本义“燃料”，作动词形象表达一种反应不断给另一种负面情绪添柴加火"
+        }
+      ],
+      "phrases": [
+        {
+          "en": "a racing pulse",
+          "zh": "急促的脉搏；心跳加速",
+          "note": "race 作动词有“（心脏/思绪）飞速运转”之意，常用于描写紧张时的生理唤醒"
+        },
+        {
+          "en": "in turn",
+          "zh": "继而；反过来；依次",
+          "note": "极其重要的因果链连接短语，表明前一步的结果立刻成了下一步的推手"
+        }
+      ],
+      "grammar": [
+        {
+          "label": "非限制性定语从句（which 指代前项）与精准主谓一致",
+          "tag": "指代",
+          "focus": "feed the catastrophic thought of dismissal, which in turn fuels intense dread",
+          "body": "主句主语 tense shoulders and a racing pulse 为复数概念，故谓语用原形 feed；逗号后 which 引导非限制性定语从句，指代前面刚出现的 the catastrophic thought of dismissal（或这一灾难化念头被激发的事实），故从句谓语用单数第三人称 fuels。"
+        }
+      ]
+    },
+    "p3s4": {
+      "translation": "在这种恐惧的驱使下，这名员工回避参会或在会中给出防御性回答，无意间与经理制造了摩擦，而这种摩擦似乎正好印证了最初的担忧。",
+      "plainExplain": "说白了就是：心里怕得要命，于是人就开始躲着不见或者一进会议室就浑身带刺、处处防备；经理本来没打算批评他，看到这副态度反而觉得沟通别扭，结果真闹出了僵局，员工心里还暗想“你看，果然针对我”。这句把完整闭环扣死，揭示焦虑如何自我实现。",
+      "readingSteps": [
+        {
+          "role": "过去分词作原因状语",
+          "en": "Driven by that dread,",
+          "zh": "在那种恐惧的驱使下，"
+        },
+        {
+          "role": "主句主语与并列谓语",
+          "en": "the employee avoids the meeting or gives defensive answers,",
+          "zh": "这名员工回避会议或给出防御性回答，"
+        },
+        {
+          "role": "现在分词作结果状语",
+          "en": "unintentionally creating friction with the manager",
+          "zh": "无意间与经理产生了摩擦，"
+        },
+        {
+          "role": "定语从句修饰 friction",
+          "en": "that seems to confirm the original fear.",
+          "zh": "而这种摩擦似乎印证了最初的恐惧。"
+        }
+      ],
+      "vocab": [
+        {
+          "word": "defensive",
+          "pos": "adj.",
+          "zh": "防御性的；充满戒备的",
+          "note": "指生怕挨批而急于辩解、反驳或摆出冷漠姿态，反而容易让对方觉得难以沟通"
+        },
+        {
+          "word": "friction",
+          "pos": "n.",
+          "zh": "摩擦；隔阂；不和",
+          "note": "物理本义是“摩擦力”，引申为人际相处中的别扭、抵触与紧张关系"
+        },
+        {
+          "word": "confirm",
+          "pos": "v.",
+          "zh": "证实；印证",
+          "note": "配合前面的 seems to（似乎），准确提醒读者这只是看似证实，实际上是自己的回避行为亲手造出来的假证据"
+        }
+      ],
+      "phrases": [
+        {
+          "en": "driven by",
+          "zh": "受……驱使；被……推动",
+          "note": "过去分词短语置于句首交代行为背后的情绪动因，简洁有力"
+        },
+        {
+          "en": "seem to do sth.",
+          "zh": "似乎……；看起来像是……",
+          "note": "极关键的语义限定词：不是真的证明老板要开除他，而是让当事人主观觉得猜想被坐实了"
+        }
+      ],
+      "grammar": [
+        {
+          "label": "过去分词原因状语 + 现在分词结果状语 + 跨介词短语的定语从句",
+          "tag": "长句拆解",
+          "focus": "unintentionally creating friction with the manager that seems to confirm the original fear",
+          "body": "本句是三层因果链：Driven by ... 表原因，creating ... 表无意造成的后果；特别要注意结尾的 that seems to confirm ... 修饰的是核心名词 friction（摩擦），而不是紧挨着的 the manager（经理），靠语义与动词 confirm 的主语搭配就能防看串。"
+        }
+      ]
+    },
+    "p4s1": {
+      "translation": "关键在于，这五个部分并不是沿着一条僵化的单向箭头运转的，而是构成了一个双向反馈闭环。",
+      "plainExplain": "说白了就是：千万别误以为 CBT 是死板的“想法→情绪→行为”单行道——现实里它们更像一张互相拉扯的蛛网，谁都能反过来推着别人走。这句是第四段的总起句，用来纠正人们对认知模型最常见的一个单向误解。",
+      "readingSteps": [
+        {
+          "role": "句首评价副词",
+          "en": "Crucially,",
+          "zh": "关键在于，"
+        },
+        {
+          "role": "前分句（否定单向观）",
+          "en": "these five parts do not follow a rigid, one-way arrow;",
+          "zh": "这五个部分并不遵循一条僵化的单向箭头；"
+        },
+        {
+          "role": "分号后分句（确立双向观）",
+          "en": "they operate as a bidirectional feedback loop.",
+          "zh": "它们作为一个双向反馈闭环来运作。"
+        }
+      ],
+      "vocab": [
+        {
+          "word": "rigid",
+          "pos": "adj.",
+          "zh": "僵化的；死板的",
+          "note": "形容毫无弹性的固定模式，与下文灵活多入口的干预思路形成对比"
+        },
+        {
+          "word": "bidirectional",
+          "pos": "adj.",
+          "zh": "双向的",
+          "note": "构词极清晰：bi-（二、双）+ directional（方向的），指 A 影响 B 的同时 B 也反过来影响 A"
+        }
+      ],
+      "phrases": [
+        {
+          "en": "one-way arrow",
+          "zh": "单向箭头；单行因果线",
+          "note": "形象指代“只从 A 到 B、不可逆推”的线性思维误区"
+        },
+        {
+          "en": "feedback loop",
+          "zh": "反馈闭环；反馈回路",
+          "note": "系统科学与心理学的核心跨学科术语，指输出结果会回流并再次影响输入端"
+        }
+      ],
+      "grammar": [
+        {
+          "label": "分号连接正反对照并列句",
+          "tag": "逻辑衔接",
+          "focus": "do not follow a rigid, one-way arrow; they operate as a bidirectional feedback loop",
+          "body": "分号在这里相当于带转折意味的“而是”，前一句先否定常见误读（not ... one-way），后一句紧接给出正确机制（bidirectional），主语 they 明确回指 these five parts，节奏利落有力度。"
+        }
+      ]
+    },
+    "p4s2": {
+      "translation": "由于每个节点都会影响其他节点，只要某一个领域发生变化，就可能向外泛起涟漪，重塑整个身心体验。",
+      "plainExplain": "说白了就是：因为五个环节牵一发而动全身，哪怕你只拨动其中小小一块，连锁反应也会像水波一样荡开，把整套感受都带偏或者拉回正轨。这句承接上句的“双向闭环”，先从原理层面点明为什么局部变化能撬动全局。",
+      "readingSteps": [
+        {
+          "role": "原因状语从句",
+          "en": "Because every node influences the others,",
+          "zh": "由于每个节点都会影响其他节点，"
+        },
+        {
+          "role": "主句主语",
+          "en": "a shift in one domain",
+          "zh": "某一个领域的变化"
+        },
+        {
+          "role": "主句并列谓语",
+          "en": "can ripple outward and reshape the entire experience.",
+          "zh": "就可能向外泛起涟漪并重塑整个体验。"
+        }
+      ],
+      "vocab": [
+        {
+          "word": "node",
+          "pos": "n.",
+          "zh": "节点",
+          "note": "源自网络与系统术语，在这里指五因素模型中的任意一个组成部分"
+        },
+        {
+          "word": "domain",
+          "pos": "n.",
+          "zh": "领域；维度",
+          "note": "与前文的 part 和 node 轮换使用，避免英文重复，指想法、情绪、身体或行为中的任一维度"
+        },
+        {
+          "word": "ripple",
+          "pos": "v.",
+          "zh": "像涟漪般扩散",
+          "note": "动态画面感极强，准确写出“小改动逐层扩散到其他维度”的传导过程"
+        }
+      ],
+      "phrases": [
+        {
+          "en": "the others",
+          "zh": "其余所有（节点）",
+          "note": "带定冠词 the 表示固定集合（五个部分）里剩下的全部成员，不同于泛指的 others"
+        },
+        {
+          "en": "ripple outward",
+          "zh": "向外波及；层层扩散",
+          "note": "由内向外扩散的生动表达，常用于描写系统内的连锁效应"
+        }
+      ],
+      "grammar": [
+        {
+          "label": "情态动词 can 表达机制可能性 + 共享助动词并列谓语",
+          "tag": "限定词避坑",
+          "focus": "a shift in one domain can ripple outward and reshape the entire experience",
+          "body": "情态动词 can 同时管辖后面的两个动词原形 ripple 和 reshape，表示“在机制上有可能引发连锁变化”，而不是夸大为必然瞬间治愈；注意 the others 特指五因素中除该节点外的其余全部节点。"
+        }
+      ]
+    },
+    "p4s3": {
+      "translation": "在一夜没睡好或呼吸急促时，紧绷疲惫的身体会把念头往悲观方向拉，正如疏远人群往往会加深低落情绪一样。",
+      "plainExplain": "说白了就是：举两个天天见的生活例子——熬完大夜或者喘不上气时，人看啥都容易觉得完蛋（这是身体拖垮想法）；心情不好把自己关屋里不见人，反而越宅越丧（这是行为加重情绪）。这句用直观例子坐实“反方向也走得通”。",
+      "readingSteps": [
+        {
+          "role": "并列时间状语",
+          "en": "After poor sleep or during rapid breathing,",
+          "zh": "在没睡好之后或呼吸急促之时，"
+        },
+        {
+          "role": "主句主谓宾补",
+          "en": "a strained body can bias thoughts downward,",
+          "zh": "处于紧绷疲惫状态的身体会把念头往悲观方向拉偏，"
+        },
+        {
+          "role": "方式对比状语从句",
+          "en": "just as pulling back from people tends to deepen sadness.",
+          "zh": "正如退缩疏远人群往往会加深悲伤一样。"
+        }
+      ],
+      "vocab": [
+        {
+          "word": "strained",
+          "pos": "adj.",
+          "zh": "紧绷的；过劳的；承压的",
+          "note": "过去分词作形容词，形容身体因缺觉或过度唤醒而处于高度吃紧的状态"
+        },
+        {
+          "word": "bias",
+          "pos": "v.",
+          "zh": "使偏向；使产生偏差",
+          "note": "日常更熟悉其名词义“偏见”，此处作动词极其地道，指把思考方向系统性地往负向带偏"
+        },
+        {
+          "word": "deepen",
+          "pos": "v.",
+          "zh": "加深；加重",
+          "note": "动词后缀 -en 构成“使更深”，准确表达行为退缩对悲伤情绪的二次强化"
+        }
+      ],
+      "phrases": [
+        {
+          "en": "just as",
+          "zh": "正如……一样",
+          "note": "引导类比状语从句，把“身体→想法”和“行为→情绪”两条反向路径并列对照"
+        },
+        {
+          "en": "pull back from",
+          "zh": "从……退缩；疏远……",
+          "note": "高频动词短语，在抑郁与社交焦虑语境里常指减少联系、退出社交与日常活动"
+        },
+        {
+          "en": "tend to do sth.",
+          "zh": "往往会；倾向于",
+          "note": "科学表达中的常见缓和限定词，说明这是一种高频规律而非绝对宿命"
+        }
+      ],
+      "grammar": [
+        {
+          "label": "just as 类比从句 + 动名词短语作主语",
+          "tag": "非谓语动词",
+          "focus": "just as pulling back from people tends to deepen sadness",
+          "body": "just as 引导类比状语从句，从句主语是动名词短语 pulling back from people（退缩疏远人群这件事）；因为动名词短语作主语视作单数概念，所以从句谓语动词用单数第三人称 tends，千万别被紧挨着的复数名词 people 误导成 tend。"
+        }
+      ]
+    },
+    "p4s4": {
+      "translation": "这种双向联动结构，赋予了认知行为疗法切实可行的实践抓手。",
+      "plainExplain": "说白了就是：上面说的“互相拉扯”听着像坏消息，其实恰恰是 CBT 能帮上忙的最大好消息——因为它意味着你不必死磕唯一一扇门。这句是极精炼的过渡枢纽，把机制解释一秒切换成“那我们怎么利用它来改变”。",
+      "readingSteps": [
+        {
+          "role": "主语",
+          "en": "This two-way wiring",
+          "zh": "这种双向连线结构"
+        },
+        {
+          "role": "谓语与间接宾语",
+          "en": "gives cognitive behavioral therapy",
+          "zh": "赋予了认知行为疗法"
+        },
+        {
+          "role": "直接宾语",
+          "en": "its practical leverage.",
+          "zh": "切实可行的实践杠杆（抓手）。"
+        }
+      ],
+      "vocab": [
+        {
+          "word": "wiring",
+          "pos": "n.",
+          "zh": "线路连接；内在联动结构",
+          "note": "借用电路布线的比喻，形象指代情绪、想法、生理、行为之间四通八达的神经与心理连接"
+        },
+        {
+          "word": "leverage",
+          "pos": "n.",
+          "zh": "杠杆作用；发力点；抓手",
+          "note": "本义是物理杠杆，引申为“用较小、可行的动作撬动更大改变的关键支点”"
+        }
+      ],
+      "phrases": [
+        {
+          "en": "two-way wiring",
+          "zh": "双向联动机制",
+          "note": "用日常形象的 two-way wiring 换一种说法呼应前文专业词 bidirectional feedback loop"
+        },
+        {
+          "en": "cognitive behavioral therapy",
+          "zh": "认知行为疗法（CBT）",
+          "note": "本课程全称核心术语，既含 cognitive（认知层面）又含 behavioral（行为层面）"
+        }
+      ],
+      "grammar": [
+        {
+          "label": "双宾语结构 give + 间接宾语 + 直接宾语",
+          "tag": "句型主干",
+          "focus": "This two-way wiring gives cognitive behavioral therapy its practical leverage",
+          "body": "本句主干采用典型的 give sb./sth. sth. 双宾语结构：主语 This two-way wiring 回指前文整个双向反馈机制，间接宾语是 cognitive behavioral therapy，直接宾语是 its practical leverage（其中的 its 回指 CBT）。"
+        }
+      ]
+    },
+    "p4s5": {
+      "translation": "与其被动等待痛苦自行消退，一个人可以通过调整当下最容易入手的任一切入点——一个念头、一种身体反应或一个具体行为——来打断整个恶性循环。",
+      "plainExplain": "说白了就是：难受的时候别干等着情绪自己好；脑子实在转不过弯时，先慢下来做几组呼吸，或者直接给老板发条消息问一句会议议程——哪块现在下得去手就先动哪块，照样能把整条焦虑链条扯断。这句把上句的“实践抓手”彻底讲透。",
+      "readingSteps": [
+        {
+          "role": "对比状语（与其……）",
+          "en": "Rather than waiting for distress to fade on its own,",
+          "zh": "与其等待痛苦自行消退，"
+        },
+        {
+          "role": "主句主谓宾",
+          "en": "a person can interrupt the whole loop",
+          "zh": "一个人可以打断整个循环，"
+        },
+        {
+          "role": "by 方式状语",
+          "en": "by shifting any accessible entry point",
+          "zh": "方式是调整任何一个可及的切入点"
+        },
+        {
+          "role": "破折号同位列举",
+          "en": "—a thought, a physical response, or a concrete behavior.",
+          "zh": "——一个想法、一种生理反应，或一个具体行为。"
+        }
+      ],
+      "vocab": [
+        {
+          "word": "interrupt",
+          "pos": "v.",
+          "zh": "打断；中止",
+          "note": "日常常指“打断说话”，在心理干预语境中指主动叫停自动运转的恶性情绪循环"
+        },
+        {
+          "word": "accessible",
+          "pos": "adj.",
+          "zh": "容易入手的；当下可及的",
+          "note": "精妙选词：人在极度惊恐时未必讲得通大道理，但呼吸或一个小动作往往更 accessible"
+        },
+        {
+          "word": "concrete",
+          "pos": "adj.",
+          "zh": "具体的；实在的",
+          "note": "与后文第五段的 vague（空泛的）形成呼应，强调落到实处的可执行小动作"
+        }
+      ],
+      "phrases": [
+        {
+          "en": "rather than",
+          "zh": "与其……不如；而不是",
+          "note": "连接对比动作，此处置于句首后接动名词 waiting，与主句主动干预的做法对照"
+        },
+        {
+          "en": "on its own",
+          "zh": "自行地；靠自己",
+          "note": "介词短语作方式状语，形容痛苦“不经干预自己慢慢消散”"
+        },
+        {
+          "en": "entry point",
+          "zh": "切入点；入口",
+          "note": "CBT 实践中的常用隐喻，指从五因素中选一个最好撬动的位置动手"
+        }
+      ],
+      "grammar": [
+        {
+          "label": "Rather than + 动名词 + by + 动名词方式状语 + 破折号同位语",
+          "tag": "长句拆解",
+          "focus": "by shifting any accessible entry point—a thought, a physical response, or a concrete behavior",
+          "body": "句首 Rather than waiting for ... to fade 中，wait for sb./sth. to do 构成复合宾语；主句后用 by shifting ... 说明“打断循环”的具体路径，破折号后的三个并列名词短语作 any accessible entry point 的同位举例。"
+        }
+      ]
+    },
+    "p5s1": {
+      "translation": "正因为这个模型把模糊笼统的痛苦拆解成了可观察的习惯，研究者们才能在数十年的临床试验中对它进行检验。",
+      "plainExplain": "说白了就是：有些心理安慰听起来玄乎、没法验证，但 CBT 把“难受”拆成了看得见、数得清的想法和行为习惯，科学家才得以用几十年的严格临床试验来验证它到底管不管用。这句顺滑过渡到第五段的循证医学证据。",
+      "readingSteps": [
+        {
+          "role": "原因状语从句",
+          "en": "Because this model turns vague suffering into observable habits,",
+          "zh": "因为这个模型把模糊的痛苦转化成了可观察的习惯，"
+        },
+        {
+          "role": "主句主谓宾",
+          "en": "researchers have been able to test it",
+          "zh": "研究者们一直能够对它进行检验，"
+        },
+        {
+          "role": "时间跨度状语",
+          "en": "across decades of clinical trials.",
+          "zh": "这一检验跨越了数十年的临床试验。"
+        }
+      ],
+      "vocab": [
+        {
+          "word": "vague",
+          "pos": "adj.",
+          "zh": "模糊的；笼统的",
+          "note": "形容界定不清、难以衡量的感受或建议，与后面的 observable 形成鲜明对照"
+        },
+        {
+          "word": "observable",
+          "pos": "adj.",
+          "zh": "可观察的；可测量的",
+          "note": "科学实证的前提：只有能被清晰记录的念头、躯体反应与行为，才能设计对照试验来检验"
+        }
+      ],
+      "phrases": [
+        {
+          "en": "turn A into B",
+          "zh": "把 A 转化为 B",
+          "note": "与第二段呼应的简洁动词短语，此处写模型把主观痛苦操作化成研究对象"
+        },
+        {
+          "en": "clinical trials",
+          "zh": "临床试验",
+          "note": "循证医学核心术语，指在受试者群体中通过规范对照检验干预是否安全有效的研究"
+        }
+      ],
+      "grammar": [
+        {
+          "label": "现在完成时 have been able to + 跨度介词 across",
+          "tag": "时态与语境",
+          "focus": "researchers have been able to test it across decades of clinical trials",
+          "body": "主句用现在完成时 have been able to 表示“从过去一直延续至今的能力与积累”；介词 across 搭配 decades of 突出时间跨度之广与试验数量之多，代词 it 回指前面的 this model。"
+        }
+      ]
+    },
+    "p5s2": {
+      "translation": "在一篇具有里程碑意义的 2012 年伞状综述中，斯特凡·霍夫曼及其同事检索出 269 项关于 CBT 的荟萃分析研究，并重点剖析了其中具有代表性的 106 项荟萃分析。",
+      "plainExplain": "说白了就是：为了看清 CBT 几十年研究的总成绩单，霍夫曼团队在 2012 年做了一次“综述里的综述”——先汇总出 269 项大样本统计合并研究，再挑出 106 项代表性研究逐一深挖。这句用真实顶刊数字撑起全文的证据硬度。",
+      "readingSteps": [
+        {
+          "role": "出处与时间状语",
+          "en": "In a landmark 2012 umbrella review,",
+          "zh": "在一篇里程碑式的 2012 年伞状综述中，"
+        },
+        {
+          "role": "主语与第一个谓语",
+          "en": "Stefan Hofmann and his colleagues identified 269 meta-analytic studies of CBT",
+          "zh": "斯特凡·霍夫曼及其同事检索识别出 269 项 CBT 荟萃分析研究，"
+        },
+        {
+          "role": "并列第二个谓语",
+          "en": "and closely examined a representative 106 meta-analyses.",
+          "zh": "并细致剖析了其中具有代表性的 106 项荟萃分析。"
+        }
+      ],
+      "vocab": [
+        {
+          "word": "landmark",
+          "pos": "adj.",
+          "zh": "里程碑式的；具有划时代意义的",
+          "note": "名词作定语修饰 review，指在某学科内被广泛引用、奠定共识的关键文献"
+        },
+        {
+          "word": "meta-analysis",
+          "pos": "n.",
+          "zh": "荟萃分析；元分析",
+          "note": "复数为 meta-analyses，形容词为 meta-analytic；指用统计方法把多项独立试验的数据合并再分析"
+        },
+        {
+          "word": "representative",
+          "pos": "adj.",
+          "zh": "有代表性的",
+          "note": "注意不要漏看这个词：说明 106 项并非随意挑好结果，而是覆盖各类问题的代表性子集"
+        }
+      ],
+      "phrases": [
+        {
+          "en": "umbrella review",
+          "zh": "伞状综述（对多项荟萃分析的再综述）",
+          "note": "循证医学证据金字塔顶端的研究类型，把大量已有的 meta-analysis 再整合评估"
+        },
+        {
+          "en": "closely examine",
+          "zh": "细致剖析；深入审视",
+          "note": "与前文的 identified（检索找出）构成“先普查总量、再精审代表样本”的研究步骤"
+        }
+      ],
+      "grammar": [
+        {
+          "label": "a + 形容词 + 数词 + 复数名词结构",
+          "tag": "限定词避坑",
+          "focus": "closely examined a representative 106 meta-analyses",
+          "body": "英文中把复数数量视作一个整体样本时，可用“不定冠词 a + 形容词 + 基数词 + 复数名词”（如 a representative 106 meta-analyses），意为“作为代表性样本的一组 106 项荟萃分析”；同时注意单复数词形变化：单数 meta-analysis，复数 meta-analyses。"
+        }
+      ]
+    },
+    "p5s3": {
+      "translation": "纵观这一庞大的证据库，他们发现 CBT 在治疗焦虑障碍、抑郁、压力、愤怒及相关问题上均具有扎实的实证支持。",
+      "plainExplain": "说白了就是：这波大盘点得出的结论很硬核——不是某一家医院自吹自擂，而是跨上百项汇总研究都证实，CBT 对焦虑、抑郁、压力管理和愤怒调节等常见困扰确实有扎实的疗效支撑。这句紧跟上句的研究方法，亮出核心结论。",
+      "readingSteps": [
+        {
+          "role": "范围状语",
+          "en": "Across that evidence base,",
+          "zh": "纵观这一证据基础，"
+        },
+        {
+          "role": "主句主谓宾",
+          "en": "they found strong empirical support for CBT",
+          "zh": "他们发现 CBT 获得了强有力的实证支持，"
+        },
+        {
+          "role": "适用领域状语",
+          "en": "across anxiety disorders, depression, stress, anger, and related problems.",
+          "zh": "覆盖焦虑障碍、抑郁、压力、愤怒及相关问题。"
+        }
+      ],
+      "vocab": [
+        {
+          "word": "empirical",
+          "pos": "adj.",
+          "zh": "实证的；基于观察与实验数据的",
+          "note": "科学高频核心词，强调结论来自真实可检验的数据，而非凭空推理或个人感想"
+        },
+        {
+          "word": "disorder",
+          "pos": "n.",
+          "zh": "障碍；失调",
+          "note": "临床心理与精神医学中的规范术语，如 anxiety disorders（焦虑障碍），比日常的 problem 更偏临床分类"
+        }
+      ],
+      "phrases": [
+        {
+          "en": "evidence base",
+          "zh": "证据基础；证据库",
+          "note": "循证医学固定术语，指围绕某一疗法或问题长期积累起来的全部可靠研究集合"
+        },
+        {
+          "en": "empirical support for",
+          "zh": "对……的实证支持",
+          "note": "学术文献评价疗法有效性时的标准表述，介词固定用 for"
+        }
+      ],
+      "grammar": [
+        {
+          "label": "两个 across 短语的语义分工 + 平行名词列举",
+          "tag": "介词辨析",
+          "focus": "Across that evidence base, they found strong empirical support for CBT across anxiety disorders, depression, stress, anger, and related problems",
+          "body": "句首的 Across that evidence base 表示“遍及整个研究证据库”（证据广度），句尾的 across anxiety disorders ... 表示“横跨多个临床问题领域”（适用广度）；两处 across 用法相近但服务维度不同，读时注意区分。"
+        }
+      ]
+    },
+    "p5s4": {
+      "translation": "朱迪思·贝克等人的临床指南强调，CBT 之所以最有效，是因为它是一套结构化、注重技能训练的框架，而非空泛的安慰建议或强行积极思考。",
+      "plainExplain": "说白了就是：别把 CBT 误解成喝鸡汤或者逼自己每天默念“我很棒”——阿伦·贝克的女儿、同样是权威专家的朱迪思·贝克专门提醒过，CBT 管用的关键在于它像学一门手艺一样有步骤、有工具、靠练习，而不是空口劝人想开点。这句给上一句的“有效”补上关键前提。",
+      "readingSteps": [
+        {
+          "role": "主语与举例定语",
+          "en": "Clinical guides such as Judith Beck's",
+          "zh": "诸如朱迪思·贝克的著作之类的临床指南"
+        },
+        {
+          "role": "主句谓语 + 宾语从句前半",
+          "en": "emphasize that CBT works best as a structured, skill-building framework",
+          "zh": "强调 CBT 作为一套结构化、培养技能的框架时效果最好，"
+        },
+        {
+          "role": "对比排除结构",
+          "en": "rather than vague advice or forced positive thinking.",
+          "zh": "而不是空泛的建议或强行积极思考。"
+        }
+      ],
+      "vocab": [
+        {
+          "word": "structured",
+          "pos": "adj.",
+          "zh": "结构化的；有章法的",
+          "note": "指治疗与练习有清晰目标、议程、记录表与循序渐进的方法，而非漫无边际的闲聊"
+        },
+        {
+          "word": "forced",
+          "pos": "adj.",
+          "zh": "强行的；勉强的",
+          "note": "与 positive thinking 搭配精准指出“有毒正能量”的弊病——CBT 追求符合事实的平衡想法，而非硬夸自己"
+        }
+      ],
+      "phrases": [
+        {
+          "en": "such as",
+          "zh": "例如；诸如",
+          "note": "用于列举具体代表著作，后接名词短语 Judith Beck's（省去重复的 clinical guide）"
+        },
+        {
+          "en": "skill-building framework",
+          "zh": "技能培养型框架",
+          "note": "复合形容词 skill-building 突出 CBT 的本质是教人掌握长期可复用的认知与行为技能"
+        },
+        {
+          "en": "positive thinking",
+          "zh": "积极思考；乐观心态",
+          "note": "大众常把 CBT 误当成单纯的 positive thinking，句中特意加 forced 并用 rather than 划清界限"
+        }
+      ],
+      "grammar": [
+        {
+          "label": "名词所有格省略中心词 + rather than 平行对比",
+          "tag": "省略陷阱",
+          "focus": "Clinical guides such as Judith Beck's emphasize that CBT works best as a structured, skill-building framework rather than vague advice",
+          "body": "Judith Beck's 是所有格省去中心词的用法，完整理解为 Judith Beck's clinical guide（指其经典教材《认知行为疗法：基础与应用》）；从句中 as a structured ... framework 与 rather than vague advice ... 形成精准对比，点明 CBT 的核心边界。"
+        }
+      ]
+    },
+    "p6s1": {
+      "translation": "同样至关重要的，是认知模型的科学与伦理边界——严谨的临床工作者始终对此保持清醒认识。",
+      "plainExplain": "说白了就是：夸完 CBT 的证据和用处之后，必须立刻把“它不能干什么、用到哪儿算越界”讲明白，这是所有靠谱临床专家绝不会含糊的底线。这句作为收尾段的总起句，正式把视角转向科学边界与伦理责任。",
+      "readingSteps": [
+        {
+          "role": "表语前置构成全部倒装",
+          "en": "Equally vital are the scientific and ethical boundaries of the cognitive model,",
+          "zh": "同样重要的是认知模型的科学与伦理边界，"
+        },
+        {
+          "role": "非限制性定语从句",
+          "en": "which thoughtful clinicians keep clearly in view.",
+          "zh": "审慎的临床工作者始终对此保持清醒认识。"
+        }
+      ],
+      "vocab": [
+        {
+          "word": "vital",
+          "pos": "adj.",
+          "zh": "至关重要的；不可或缺的",
+          "note": "比 important 语气更重，强调不讲清边界就会导致滥用甚至伤害"
+        },
+        {
+          "word": "ethical",
+          "pos": "adj.",
+          "zh": "伦理的；道德规范的",
+          "note": "指临床与科普工作必须守住的不责怪受害者、不越权诊断等专业伦理"
+        },
+        {
+          "word": "boundary",
+          "pos": "n.",
+          "zh": "边界；适用范围",
+          "note": "复数 boundaries，科学写作高频词，指一个模型在哪儿管用、超出哪儿就失效"
+        }
+      ],
+      "phrases": [
+        {
+          "en": "keep ... in view",
+          "zh": "始终牢记；放在视野之内",
+          "note": "非常地道的学术与临床表达，比 remember 更强调在实践中持续保持警醒"
+        }
+      ],
+      "grammar": [
+        {
+          "label": "表语前置全部倒装 + 非限制性定语从句",
+          "tag": "倒装句型",
+          "focus": "Equally vital are the scientific and ethical boundaries of the cognitive model, which thoughtful clinicians keep clearly in view",
+          "body": "正常语序为 The scientific and ethical boundaries ... are equally vital；此处把形容词短语 Equally vital 提到句首触发主谓全部倒装，一是为了承接上段“疗效证据”形成“同样重要”的衔接，二是避免头重脚轻，方便后面顺接修饰 boundaries 的 which 非限制性定语从句。"
+        }
+      ]
+    },
+    "p6s2": {
+      "translation": "CBT 绝不声称丧亲之痛、创伤、贫困、慢性疾病或职场不公“全是你脑子想出来的”，也绝不把客观困境归咎于个人。",
+      "plainExplain": "说白了就是：最怕有人学了半吊子 CBT 去教训别人“你还不是自己心态不好”——真正的 CBT 绝不否认生病、穷困、丧亲、遭遇霸凌和不公是铁打的现实苦难，更不会反咬一口怪受害者。这句直接回应大众对认知疗法最常产生的伦理质疑。",
+      "readingSteps": [
+        {
+          "role": "前半主句与宾语从句",
+          "en": "CBT does not claim that grief, trauma, poverty, chronic illness, or workplace unfairness are \"all in your head,\"",
+          "zh": "CBT 并不声称丧亲、创伤、贫困、慢病或职场不公“全在你脑子里”，"
+        },
+        {
+          "role": "nor 引导的并列倒装分句",
+          "en": "nor does it blame people for objective hardship.",
+          "zh": "它也不因客观困境而责怪个人。"
+        }
+      ],
+      "vocab": [
+        {
+          "word": "grief",
+          "pos": "n.",
+          "zh": "丧亲之痛；深切悲恸",
+          "note": "特指失去亲友或重大丧失后的正常哀伤，并非“错误认知”"
+        },
+        {
+          "word": "chronic",
+          "pos": "adj.",
+          "zh": "慢性的；长期持续的",
+          "note": "医学高频词，与 acute（急性的）相对，如 chronic illness（慢性疾病）"
+        },
+        {
+          "word": "hardship",
+          "pos": "n.",
+          "zh": "艰难困苦；客观逆境",
+          "note": "搭配 objective（客观的），强调不以个人意志为转移的真实生活磨难"
+        }
+      ],
+      "phrases": [
+        {
+          "en": "all in your head",
+          "zh": "全是你胡思乱想出来的；纯属主观臆想",
+          "note": "英文日常习语，句中加引号特指对心理疗法的一种常见误解与污名化说法"
+        },
+        {
+          "en": "blame sb. for sth.",
+          "zh": "因某事责怪某人",
+          "note": "固定介词搭配用 for，明确划分 CBT 与“受害者有罪论”的界线"
+        }
+      ],
+      "grammar": [
+        {
+          "label": "否定并列连词 nor 触发部分倒装",
+          "tag": "倒装句型",
+          "focus": "nor does it blame people for objective hardship",
+          "body": "前文是否定句 CBT does not claim ...，后文用并列连词 nor 延续第二层否定（“也不……”），此时必须将助动词 does 提到主语 it（回指 CBT）之前构成部分倒装，不可写成 nor it blames。"
+        }
+      ]
+    },
+    "p6s3": {
+      "translation": "外部现实至关重要，真正由结构因素造成的难题往往需要医疗照护、公平的制度条件或社会支持，而不是单靠心理重构就能解决。",
+      "plainExplain": "说白了就是：现实就是现实——生了重病得看医生，公司违规压榨得维权或换环境，缺钱孤立需要社会托底，光靠自己在脑子里“换个角度看”根本替不了这些真刀真枪的现实支持。这句正面点出外部现实的不可替代性。",
+      "readingSteps": [
+        {
+          "role": "第一分句（确立外部现实权重）",
+          "en": "External reality matters enormously,",
+          "zh": "外部现实极为重要，"
+        },
+        {
+          "role": "第二分句主干",
+          "en": "and genuine structural problems often call for medical care, fair conditions, or social support",
+          "zh": "真正结构性的问题往往需要医疗照护、公平条件或社会支持，"
+        },
+        {
+          "role": "对比排除短语",
+          "en": "rather than mental reframing alone.",
+          "zh": "而非仅仅依靠心理重构。"
+        }
+      ],
+      "vocab": [
+        {
+          "word": "enormously",
+          "pos": "adv.",
+          "zh": "极大地；极其重要地",
+          "note": "修饰动词 matters（动词义“要紧、有分量”），旗帜鲜明地站住现实立场"
+        },
+        {
+          "word": "structural",
+          "pos": "adj.",
+          "zh": "结构性的；制度层面的",
+          "note": "指根源于社会经济、组织制度或政策环境的问题，超出单个人内心调节的范围"
+        },
+        {
+          "word": "reframing",
+          "pos": "n.",
+          "zh": "重构；换框思考",
+          "note": "源自 re-（重新）+ frame（框定），在 CBT 中指用更全面、贴近证据的视角重新审视一件事"
+        }
+      ],
+      "phrases": [
+        {
+          "en": "matter enormously",
+          "zh": "极其重要；分量极大",
+          "note": "matter 作不及物动词表“举足轻重”，简洁有力，比 be very important 更地道"
+        },
+        {
+          "en": "call for",
+          "zh": "需要；要求",
+          "note": "高频动词短语，比 need 更正式，常用于指出某类问题客观上需要怎样的应对方案"
+        }
+      ],
+      "grammar": [
+        {
+          "label": "rather than + 动名词/名词短语 + 后置副词 alone",
+          "tag": "限定词避坑",
+          "focus": "call for medical care, fair conditions, or social support rather than mental reframing alone",
+          "body": "rather than 后接与前文三项并列宾语平行的名词短语 mental reframing；结尾的副词 alone 极其精准，意为“单靠心理重构（不够）”，既指出认知调整不能包治百病，也保留了它作为辅助手段的合理位置。"
+        }
+      ]
+    },
+    "p6s4": {
+      "translation": "认知模型真正瞄准的，是那些我们确实能够审视并施加影响的放大闭环——也就是失控的解读与防御性习惯。",
+      "plainExplain": "说白了就是：既然外部苦难改不了全部，那 CBT 到底管哪一亩三分地？它专门盯紧“雪上加霜的那一截”——比如脑补失控、习惯性逃避和防卫，把我们手里真正拽得住的那部分拉回来。这句精准锁定了 CBT 的真正发力区。",
+      "readingSteps": [
+        {
+          "role": "what 引导的主语从句",
+          "en": "What the cognitive model targets",
+          "zh": "认知模型所瞄准的对象"
+        },
+        {
+          "role": "系表主干",
+          "en": "are the amplifying loops",
+          "zh": "正是那些放大闭环"
+        },
+        {
+          "role": "破折号同位解释",
+          "en": "—the runaway interpretations and defensive habits—",
+          "zh": "——即失控的解读与防御性习惯——"
+        },
+        {
+          "role": "定语从句修饰 loops",
+          "en": "that we can actually examine and influence.",
+          "zh": "也就是我们确实能够审视并影响的部分。"
+        }
+      ],
+      "vocab": [
+        {
+          "word": "amplify",
+          "pos": "v.",
+          "zh": "放大；加剧",
+          "note": "现在分词 amplifying 作定语，精准区分“原始痛苦”与“被闭环二次放大的痛苦”"
+        },
+        {
+          "word": "runaway",
+          "pos": "adj.",
+          "zh": "失控的；刹不住车的",
+          "note": "复合词 run + away，形容灾难化联想一旦启动就越跑越偏、停不下来"
+        }
+      ],
+      "phrases": [
+        {
+          "en": "amplifying loops",
+          "zh": "放大闭环；自我加剧的循环",
+          "note": "精准提炼第一课的边界核心：CBT 不否认现实，而是拆解把痛苦越滚越大的次生回路"
+        },
+        {
+          "en": "examine and influence",
+          "zh": "审视并施加影响",
+          "note": "先冷静观察检验（examine），再动手调整撬动（influence），高度概括 CBT 两步动作"
+        }
+      ],
+      "grammar": [
+        {
+          "label": "what 主语从句强调焦点 + 双破折号插入语后的定语从句",
+          "tag": "长句拆解",
+          "focus": "What the cognitive model targets are the amplifying loops—the runaway interpretations and defensive habits—that we can actually examine and influence",
+          "body": "句首 What the cognitive model targets 作主语从句，把读者注意力聚光到“瞄准的对象”；由于表语 the amplifying loops 是复数，系动词可用 are 呼应；读到双破折号插入语时可先跳过，就能看清结尾的 that 定语从句精准修饰前面的 the amplifying loops。"
+        }
+      ]
+    },
+    "p6s5": {
+      "translation": "即便如此，像本课程这样的科普阅读也只是提供一张概念地图，在痛苦严重时，它绝不能替代临床诊断或专业医疗照护。",
+      "plainExplain": "说白了就是：最后再划一道安全红线——看懂课程能帮你拥有一张清晰的“心理地图”，少走弯路；但如果你正处在严重的持续抑郁、惊恐或危机里，一定要去找专业医生和治疗师，看文章永远不能代替正式看诊。这句为全课画上负责任的句号。",
+      "readingSteps": [
+        {
+          "role": "让步过渡短语",
+          "en": "Even then,",
+          "zh": "即便如此，"
+        },
+        {
+          "role": "主句主谓宾（正面定位）",
+          "en": "educational reading like this course serves only as a conceptual guide,",
+          "zh": "像本课程这样的科普阅读仅仅充当一份概念指南，"
+        },
+        {
+          "role": "平行否定补足（边界红线）",
+          "en": "never as a substitute for clinical diagnosis or professional care",
+          "zh": "绝不是临床诊断或专业照护的替代品，"
+        },
+        {
+          "role": "时间条件状语从句",
+          "en": "when distress is severe.",
+          "zh": "尤其是在痛苦严重的时候。"
+        }
+      ],
+      "vocab": [
+        {
+          "word": "conceptual",
+          "pos": "adj.",
+          "zh": "概念性的；理解框架层面的",
+          "note": "来自 concept，明确区分“帮你懂原理的概念地图”与“一对一临床评估治疗”"
+        },
+        {
+          "word": "substitute",
+          "pos": "n.",
+          "zh": "替代品；代替物",
+          "note": "固定与介词 for 连用（a substitute for ...），表示“用来顶替某事物的东西”"
+        },
+        {
+          "word": "diagnosis",
+          "pos": "n.",
+          "zh": "诊断",
+          "note": "复数为 diagnoses，指由具备资质的临床专业人员按严谨标准做出的医学或心理评估结论"
+        }
+      ],
+      "phrases": [
+        {
+          "en": "even then",
+          "zh": "即便那样；即便如此",
+          "note": "高分逻辑衔接短语，承接前一句“就算精准瞄准了放大闭环”，再进一步收紧阅读定位边界"
+        },
+        {
+          "en": "serve as",
+          "zh": "充当；起到……的作用",
+          "note": "与第二段的 act as 互换使用，避免重复；后面接两组平行介词短语 only as ... / never as ..."
+        },
+        {
+          "en": "a substitute for",
+          "zh": "……的替代品",
+          "note": "医学与科普免责及安全提示中的标准搭配，介词务必用 for"
+        }
+      ],
+      "grammar": [
+        {
+          "label": "平行对比短语 only as ... never as ...（省略重复谓语）",
+          "tag": "省略陷阱",
+          "focus": "serves only as a conceptual guide, never as a substitute for clinical diagnosis or professional care",
+          "body": "逗号后的 never as a substitute for ... 承前省略了主语和动词（完整为 and it never serves as a substitute for ...），与前面的 only as a conceptual guide 形成对称强对比，既肯定了知识学习的价值，又把临床安全边界钉得清清楚楚。"
+        }
+      ]
+    }
+  },
+  "visuals": [
+    {
+      "id": "cbt-001-five-factor-lab",
+      "title": "同一封邮件，两条情绪线：CBT 五因素闭环模拟器",
+      "kind": "interactive",
+      "badge": "交互闭环",
+      "anchorPara": "P3",
+      "summary": "固定同一外部消息（下午三点简短谈话），切换 3 种不同认知评估并尝试不同干预切入点，直观看到想法、情绪、生理与行为如何双向联动并改变后续局面。",
+      "height": 430,
+      "html": "<div class=\"cbt-lab\" id=\"cbtLab\">\n  <div class=\"trigger-box\">\n    <div class=\"trigger-tag\">外部情境 · 固定不变（Situation）</div>\n    <div class=\"trigger-msg\">周二上午，经理发来一条简短消息：<strong>“Let's talk briefly at 3 p.m.”</strong>（下午 3 点简短聊一下）</div>\n  </div>\n\n  <div class=\"ctrl-block\">\n    <div class=\"ctrl-label\">① 切换大脑解读（Cognitive Appraisal）</div>\n    <div class=\"btn-row cols-3\" id=\"appraisalRow\" role=\"group\" aria-label=\"选择解读方式\">\n      <button type=\"button\" class=\"pill-btn is-active\" data-appraisal=\"catastrophic\">灾难化解读<small>“要被开了”</small></button>\n      <button type=\"button\" class=\"pill-btn\" data-appraisal=\"pragmatic\">务实中性<small>“例行同步进度”</small></button>\n      <button type=\"button\" class=\"pill-btn\" data-appraisal=\"selfblame\">过度自责<small>“上周肯定搞砸了”</small></button>\n    </div>\n  </div>\n\n  <div class=\"ctrl-block\">\n    <div class=\"ctrl-label\">② 选择 CBT 干预切入点（观察任一节点如何双向撬动整个闭环）</div>\n    <div class=\"btn-row cols-4\" id=\"entryRow\" role=\"group\" aria-label=\"选择干预切入点\">\n      <button type=\"button\" class=\"pill-btn sm is-active\" data-entry=\"none\">不干预</button>\n      <button type=\"button\" class=\"pill-btn sm\" data-entry=\"thought\">改想法</button>\n      <button type=\"button\" class=\"pill-btn sm\" data-entry=\"body\">调呼吸</button>\n      <button type=\"button\" class=\"pill-btn sm\" data-entry=\"behavior\">改行为</button>\n    </div>\n  </div>\n\n  <div class=\"loop-grid\" aria-live=\"polite\">\n    <div class=\"node-card\" id=\"nodeThought\">\n      <div class=\"node-head\"><span class=\"node-title\">想法 Thoughts</span><span class=\"entry-tag\" id=\"tagThought\" hidden>切入点</span></div>\n      <p class=\"node-body\" id=\"txtThought\"></p>\n    </div>\n    <div class=\"node-card\" id=\"nodeMood\">\n      <div class=\"node-head\"><span class=\"node-title\">情绪 Moods</span><span class=\"meter-num\" id=\"txtMeter\"></span></div>\n      <p class=\"node-body\" id=\"txtMood\"></p>\n      <div class=\"meter-track\"><div class=\"meter-fill\" id=\"barMeter\"></div></div>\n    </div>\n    <div class=\"node-card\" id=\"nodeBody\">\n      <div class=\"node-head\"><span class=\"node-title\">生理 Physical</span><span class=\"entry-tag\" id=\"tagBody\" hidden>切入点</span></div>\n      <p class=\"node-body\" id=\"txtBody\"></p>\n    </div>\n    <div class=\"node-card\" id=\"nodeBehavior\">\n      <div class=\"node-head\"><span class=\"node-title\">行为 Behaviors</span><span class=\"entry-tag\" id=\"tagBehavior\" hidden>切入点</span></div>\n      <p class=\"node-body\" id=\"txtBehavior\"></p>\n    </div>\n  </div>\n\n  <div class=\"outcome-box\" id=\"outcomeBox\">\n    <div class=\"outcome-head\">\n      <span class=\"outcome-badge\" id=\"outcomeBadge\"></span>\n      <span class=\"outcome-title\">闭环后果 · 对外部情境的反作用</span>\n    </div>\n    <p class=\"outcome-text\" id=\"txtOutcome\"></p>\n  </div>\n\n  <div class=\"lab-note\">教学演示模型：基于 Greenberger &amp; Padesky (2016) 五因素系统与 Judith Beck (2020) 认知模型构建，用于直观体会双向联动与多入口干预原理，情绪强度条为教学示意而非实测临床量表值。</div>\n</div>",
+      "css": ".cbt-lab{display:flex;flex-direction:column;gap:9px;padding:6px 4px 4px;color:var(--foreground);}\n.trigger-box{background:color-mix(in srgb,var(--secondary) 75%,var(--card));border:1px solid var(--border);border-left:3px solid var(--primary);border-radius:9px;padding:8px 10px;}\n.trigger-tag{font-size:10.5px;font-weight:700;color:var(--primary);margin-bottom:2px;}\n.trigger-msg{font-size:12px;line-height:1.45;color:var(--foreground);}\n.ctrl-block{display:flex;flex-direction:column;gap:5px;}\n.ctrl-label{font-size:11px;font-weight:700;color:var(--muted-foreground);}\n.btn-row{display:grid;gap:6px;}\n.btn-row.cols-3{grid-template-columns:repeat(3,minmax(0,1fr));}\n.btn-row.cols-4{grid-template-columns:repeat(4,minmax(0,1fr));}\n.pill-btn{min-height:38px;padding:5px 7px;border-radius:8px;border:1px solid var(--border);background:var(--card);color:var(--foreground);font-size:11.5px;font-weight:600;line-height:1.25;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:1px;text-align:center;transition:border-color .15s,background .15s,color .15s;}\n.pill-btn small{font-size:10px;font-weight:500;color:var(--muted-foreground);}\n.pill-btn.sm{min-height:34px;font-size:11.5px;}\n.pill-btn:hover{border-color:var(--primary);}\n.pill-btn.is-active{background:color-mix(in srgb,var(--primary) 14%,var(--card));border-color:var(--primary);color:var(--primary);}\n.pill-btn.is-active small{color:var(--primary);}\n.loop-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:7px;}\n.node-card{background:var(--card);border:1px solid var(--border);border-radius:9px;padding:8px 9px;display:flex;flex-direction:column;gap:4px;transition:border-color .18s,background .18s;}\n.node-card.is-entry{border-color:var(--success);background:color-mix(in srgb,var(--success) 10%,var(--card));}\n.node-head{display:flex;align-items:center;justify-content:space-between;gap:6px;}\n.node-title{font-size:11px;font-weight:700;color:var(--muted-foreground);}\n.node-card.is-entry .node-title{color:var(--success);}\n.entry-tag{font-size:10px;font-weight:700;padding:1px 6px;border-radius:999px;background:color-mix(in srgb,var(--success) 18%,transparent);color:var(--success);}\n.node-body{margin:0;font-size:11.5px;line-height:1.45;color:var(--foreground);}\n.meter-num{font-size:10.5px;font-weight:700;}\n.meter-track{height:6px;border-radius:999px;background:var(--secondary);overflow:hidden;margin-top:2px;}\n.meter-fill{height:100%;border-radius:999px;transition:width .22s ease,background .22s ease;}\n.outcome-box{border-radius:9px;padding:8px 10px;border:1px solid var(--border);background:var(--secondary);}\n.outcome-box.tone-high{border-color:color-mix(in srgb,var(--error) 55%,var(--border));background:color-mix(in srgb,var(--error) 9%,var(--card));}\n.outcome-box.tone-mid{border-color:color-mix(in srgb,var(--warning) 55%,var(--border));background:color-mix(in srgb,var(--warning) 10%,var(--card));}\n.outcome-box.tone-low{border-color:color-mix(in srgb,var(--success) 55%,var(--border));background:color-mix(in srgb,var(--success) 10%,var(--card));}\n.outcome-head{display:flex;align-items:center;gap:6px;flex-wrap:wrap;margin-bottom:3px;}\n.outcome-badge{font-size:10px;font-weight:700;padding:1px 6px;border-radius:999px;}\n.tone-high .outcome-badge{background:color-mix(in srgb,var(--error) 16%,transparent);color:var(--error);}\n.tone-mid .outcome-badge{background:color-mix(in srgb,var(--warning) 18%,transparent);color:var(--warning);}\n.tone-low .outcome-badge{background:color-mix(in srgb,var(--success) 16%,transparent);color:var(--success);}\n.outcome-title{font-size:11px;font-weight:700;color:var(--foreground);}\n.outcome-text{margin:0;font-size:11.5px;line-height:1.45;color:var(--foreground);}\n.lab-note{font-size:10.5px;line-height:1.4;color:var(--muted-foreground);padding:2px 2px 0;}\n@media (max-width:420px){.btn-row.cols-3{grid-template-columns:1fr;}.btn-row.cols-4{grid-template-columns:repeat(2,minmax(0,1fr));}.loop-grid{grid-template-columns:1fr;}}",
+      "js": "(function(){\n  const DATA = {\n    catastrophic: {\n      none: {\n        thought: \"“老板语气这么短，肯定是我要被辞退了，下午就是来谈离职的。”\",\n        mood: \"强烈恐惧与恐慌，几乎听不进别的事。\",\n        level: 88, tone: \"high\", label: \"焦虑强度 88%\",\n        body: \"胸口发紧、脉搏急促、肩颈僵硬、手心发凉。\",\n        behavior: \"整个下午躲着不回消息，拖到进会议室后说话充满防备、急于辩解。\",\n        badge: \"自我印证的放大闭环\",\n        outcome: \"经理原本只想同步排期，却被对方的回避和戒备弄得沟通别扭；新产生的摩擦反过来让员工更深信“老板果然针对我”。\"\n      },\n      thought: {\n        thought: \"【切入检验】“消息只有六个词，我并无裁员证据；也可能是问项目进度或临时调整分工。”\",\n        mood: \"从恐慌降为轻度忐忑，注意力重新回到可控任务上。\",\n        level: 36, tone: \"low\", label: \"焦虑强度 36%\",\n        body: \"胸口紧绷逐渐松开，心率在几分钟内回落。\",\n        behavior: \"花十分钟列出本周进度和待决问题，准时平稳赴约。\",\n        badge: \"想法切入 · 闭环降温\",\n        outcome: \"开会时表达清晰、配合顺畅，发现只是讨论下月排期——实际经历直接修正了灾难化预期。\"\n      },\n      body: {\n        thought: \"心跳放慢后，“马上被开除”的紧迫警报声减弱，开始能想起其他常见可能。\",\n        mood: \"惊慌感明显退潮，情绪从失控回到可承受区间。\",\n        level: 46, tone: \"mid\", label: \"焦虑强度 46%\",\n        body: \"【切入调节】放慢呼气（吸 4 秒、呼 6 秒）并刻意放松下垂的双肩，降低躯体警报。\",\n        behavior: \"不再被慌乱推着逃避，能够冷静回复“收到，3 点见”并简单翻看近期记录。\",\n        badge: \"生理切入 · 躯体带动认知\",\n        outcome: \"躯体唤醒降下来后，思考视野不再缩成“非生即死”，面谈过程自然平和得多。\"\n      },\n      behavior: {\n        thought: \"发出确认消息后，头脑从被动猜谜转向等待真实信息，灾难脑补失去燃料。\",\n        mood: \"不确定感快速缩小，焦虑明显回落。\",\n        level: 34, tone: \"low\", label: \"焦虑强度 34%\",\n        body: \"肩颈和胃部紧张随之缓解，恢复正常专注工作。\",\n        behavior: \"【切入行动】先回一句简短专业消息：“收到！请问需要我提前准备哪块材料吗？”\",\n        badge: \"行为切入 · 用现实检验打破回避\",\n        outcome: \"经理顺手回复“不用紧张，简单对一下下周客户演示”。一个小小的主动行为，直接把整条焦虑链条截断。\"\n      }\n    },\n    pragmatic: {\n      none: {\n        thought: \"“大概率是例行对一下项目进度，或者顺口交代一件短事。”\",\n        mood: \"轻微好奇、整体平稳，保持日常专注。\",\n        level: 18, tone: \"low\", label: \"焦虑强度 18%\",\n        body: \"呼吸均匀、肌肉放松，无明显应激唤醒。\",\n        behavior: \"回复“好的，3 点见”，花十分钟整理一份简洁进度要点。\",\n        badge: \"平稳务实闭环\",\n        outcome: \"沟通高效顺畅，会议十分钟结束；这次正常互动也进一步巩固了客观解读的习惯。\"\n      },\n      thought: {\n        thought: \"【切入核对】“保持开放：无论同步进度还是提改进意见，我都先听清楚具体事实。”\",\n        mood: \"从容稳定，对突发议题也有心理弹性。\",\n        level: 14, tone: \"low\", label: \"焦虑强度 14%\",\n        body: \"身体平稳放松，精力留在手头工作上。\",\n        behavior: \"带好记事本与核心数据，准备先倾听再回应。\",\n        badge: \"保持弹性 · 预防误判\",\n        outcome: \"即便会上临时聊到需要返工的问题，也能就事论事，不会瞬间滑入情绪崩溃。\"\n      },\n      body: {\n        thought: \"身心舒展，大脑维持清晰的问题解决模式。\",\n        mood: \"平和清醒，专注度高。\",\n        level: 12, tone: \"low\", label: \"焦虑强度 12%\",\n        body: \"【切入习惯】会前起身喝口水、伸展肩颈，维持低负荷稳定状态。\",\n        behavior: \"按原计划收尾手头任务，从容进入 3 点沟通。\",\n        badge: \"日常护栏 · 稳住基线\",\n        outcome: \"稳定的生理节律本身就是认知评估的缓冲垫，减少疲惫时把中性信息看歪的风险。\"\n      },\n      behavior: {\n        thought: \"“提前问清议程能省双方时间，效率更高。”\",\n        mood: \"踏实笃定，掌控感更强。\",\n        level: 12, tone: \"low\", label: \"焦虑强度 12%\",\n        body: \"全程平静自然，无紧张消耗。\",\n        behavior: \"【切入行动】简短回复确认是否需要提前带上某份数据表。\",\n        badge: \"主动协作 · 省时高效\",\n        outcome: \"提前对齐焦点让 3 点短谈直奔主题，双方合作体验更好。\"\n      }\n    },\n    selfblame: {\n      none: {\n        thought: \"“我上周那份周报肯定出大纰漏了，我总是粗心拖团队后腿。”\",\n        mood: \"强烈内疚、羞耻与持续低落。\",\n        level: 74, tone: \"high\", label: \"内疚/压力 74%\",\n        body: \"胃里发沉、精力骤降、头晕乏力、坐立不安。\",\n        behavior: \"反复翻看旧文件挑自己毛病，开会时还没等经理开口就急着连连道歉、贬低自己。\",\n        badge: \"过度自责维持闭环\",\n        outcome: \"自我否定不仅消耗整整半天效率，还让本来很普通的反馈显得格外沉重，强化“我总搞砸”的固定印象。\"\n      },\n      thought: {\n        thought: \"【切入检验】“就算上周有细节要修改，具体问题≠我这个人不行；而且现在还没确认议题。”\",\n        mood: \"羞耻与内疚感大幅减轻，转回理性面对。\",\n        level: 34, tone: \"low\", label: \"内疚/压力 34%\",\n        body: \"胸腹压迫感缓解，注意力回到当下任务。\",\n        behavior: \"客观复核一遍关键数字，不再反复自责，准备就具体事实讨论。\",\n        badge: \"区分事实与自我评价\",\n        outcome: \"把“单一环节可改进”与“否定整个人”拆开后，会议成了正常的协作复盘而非审判。\"\n      },\n      body: {\n        thought: \"身体不再缩成一团后，苛责自己的连环念头放缓，能暂停反刍。\",\n        mood: \"低落与紧缩感有所松动，不再越陷越深。\",\n        level: 44, tone: \"mid\", label: \"内疚/压力 44%\",\n        body: \"【切入调节】离开工位走动两分钟、舒展胸背并放慢呼吸，打破萎靡僵硬姿态。\",\n        behavior: \"停止无休止翻找旧错，转而列出自己已完成的工作项，客观赴约。\",\n        badge: \"生理松绑 · 中断内耗反刍\",\n        outcome: \"降低身体沉重感后，进入会议室时能保持平等对话姿态，不再未审先认罪。\"\n      },\n      behavior: {\n        thought: \"主动询问议程并把问题具象化后，泛化的自责想法失去凭空发酵空间。\",\n        mood: \"愧疚焦虑明显下降，重新拿回行动感。\",\n        level: 32, tone: \"low\", label: \"内疚/压力 32%\",\n        body: \"胃部发沉减轻，精力恢复正常水平。\",\n        behavior: \"【切入行动】先发消息询问沟通主题，若有待改项则准备一份建设性改进方案，而非空口自贬。\",\n        badge: \"行动替代自责 · 重建掌控\",\n        outcome: \"经理看到的是专业可靠的解决方案而非慌乱道歉，真正改善了职场沟通质量。\"\n      }\n    }\n  };\n\n  let curAppraisal = \"catastrophic\";\n  let curEntry = \"none\";\n\n  const el = id => document.getElementById(id);\n  const meterColor = tone => tone === \"high\" ? \"var(--error)\" : (tone === \"mid\" ? \"var(--warning)\" : \"var(--success)\");\n\n  function render(){\n    const item = DATA[curAppraisal][curEntry];\n    el(\"txtThought\").textContent = item.thought;\n    el(\"txtMood\").textContent = item.mood;\n    el(\"txtBody\").textContent = item.body;\n    el(\"txtBehavior\").textContent = item.behavior;\n    el(\"txtMeter\").textContent = item.label;\n    el(\"txtMeter\").style.color = meterColor(item.tone);\n    el(\"barMeter\").style.width = item.level + \"%\";\n    el(\"barMeter\").style.background = meterColor(item.tone);\n    el(\"outcomeBadge\").textContent = item.badge;\n    el(\"txtOutcome\").textContent = item.outcome;\n    el(\"outcomeBox\").className = \"outcome-box tone-\" + item.tone;\n\n    const map = { thought: [\"nodeThought\",\"tagThought\"], body: [\"nodeBody\",\"tagBody\"], behavior: [\"nodeBehavior\",\"tagBehavior\"] };\n    Object.keys(map).forEach(k => {\n      const active = curEntry === k;\n      el(map[k][0]).classList.toggle(\"is-entry\", active);\n      el(map[k][1]).hidden = !active;\n    });\n\n    document.querySelectorAll(\"#appraisalRow .pill-btn\").forEach(b => {\n      b.classList.toggle(\"is-active\", b.dataset.appraisal === curAppraisal);\n    });\n    document.querySelectorAll(\"#entryRow .pill-btn\").forEach(b => {\n      b.classList.toggle(\"is-active\", b.dataset.entry === curEntry);\n    });\n  }\n\n  el(\"appraisalRow\").addEventListener(\"click\", ev => {\n    const btn = ev.target.closest(\"[data-appraisal]\");\n    if (!btn) return;\n    curAppraisal = btn.dataset.appraisal;\n    render();\n  });\n\n  el(\"entryRow\").addEventListener(\"click\", ev => {\n    const btn = ev.target.closest(\"[data-entry]\");\n    if (!btn) return;\n    curEntry = btn.dataset.entry;\n    render();\n  });\n\n  render();\n})();"
+    },
+    {
+      "id": "cbt-001-model-map",
+      "title": "CBT 五因素双向交互图与现实边界",
+      "kind": "svg",
+      "badge": "机制图谱",
+      "anchorPara": "P2",
+      "summary": "一图梳理外部触发情境如何经过认知评估滤镜进入四节点双向闭环，并清晰对照“不可归咎于想太多的外部现实”与“CBT 可撬动的放大闭环”。",
+      "svg": "<svg viewBox=\"0 0 560 350\" xmlns=\"http://www.w3.org/2000/svg\" font-family=\"-apple-system,BlinkMacSystemFont,'PingFang SC','Microsoft YaHei',sans-serif\">\n  <defs>\n    <marker id=\"arr-p\" viewBox=\"0 0 10 10\" refX=\"8\" refY=\"5\" markerWidth=\"6\" markerHeight=\"6\" orient=\"auto-start-reverse\">\n      <path d=\"M 1 1.5 L 9 5 L 1 8.5 z\" fill=\"var(--primary)\"/>\n    </marker>\n    <marker id=\"arr-m\" viewBox=\"0 0 10 10\" refX=\"8\" refY=\"5\" markerWidth=\"5.5\" markerHeight=\"5.5\" orient=\"auto-start-reverse\">\n      <path d=\"M 1 1.5 L 9 5 L 1 8.5 z\" fill=\"var(--muted-foreground)\"/>\n    </marker>\n  </defs>\n\n  <!-- 1. Top Situation Box -->\n  <rect x=\"115\" y=\"8\" width=\"330\" height=\"40\" rx=\"9\" fill=\"var(--secondary)\" stroke=\"var(--border)\" stroke-width=\"1.2\"/>\n  <text x=\"280\" y=\"24\" text-anchor=\"middle\" font-size=\"12\" font-weight=\"700\" fill=\"var(--foreground)\">外部情境 / 触发事件（Environment / Situation）</text>\n  <text x=\"280\" y=\"40\" text-anchor=\"middle\" font-size=\"10.5\" fill=\"var(--muted-foreground)\">例：经理发来简短消息 “Let's talk briefly at 3 p.m.”</text>\n\n  <!-- Arrow: Situation -> Appraisal -->\n  <line x1=\"280\" y1=\"48\" x2=\"280\" y2=\"60\" stroke=\"var(--primary)\" stroke-width=\"1.6\" marker-end=\"url(#arr-p)\"/>\n\n  <!-- 2. Appraisal Filter -->\n  <rect x=\"135\" y=\"62\" width=\"290\" height=\"34\" rx=\"17\" fill=\"var(--primary)\" fill-opacity=\"0.14\" stroke=\"var(--primary)\" stroke-width=\"1.4\"/>\n  <text x=\"280\" y=\"77\" text-anchor=\"middle\" font-size=\"11.5\" font-weight=\"700\" fill=\"var(--primary)\">认知评估滤镜（Cognitive Appraisal）</text>\n  <text x=\"280\" y=\"90\" text-anchor=\"middle\" font-size=\"10\" fill=\"var(--foreground)\">瞬间赋予意义：例行进度沟通？还是职场危机？</text>\n\n  <!-- Arrow: Appraisal -> Internal Quad -->\n  <line x1=\"280\" y1=\"96\" x2=\"280\" y2=\"108\" stroke=\"var(--primary)\" stroke-width=\"1.6\" marker-end=\"url(#arr-p)\"/>\n\n  <!-- 3. Internal Five-Part Bidirectional Loop Enclosure -->\n  <rect x=\"18\" y=\"108\" width=\"524\" height=\"162\" rx=\"12\" fill=\"var(--card)\" fill-opacity=\"0.65\" stroke=\"var(--border)\" stroke-width=\"1.1\" stroke-dasharray=\"4 3\"/>\n  <text x=\"32\" y=\"123\" font-size=\"10\" font-weight=\"700\" fill=\"var(--muted-foreground)\">内部四节点双向反馈闭环（任一可行切入点均可撬动其余节点）</text>\n\n  <!-- Diagonal bidirectional connectors behind center pill -->\n  <line x1=\"244\" y1=\"176\" x2=\"316\" y2=\"214\" stroke=\"var(--primary)\" stroke-opacity=\"0.45\" stroke-width=\"1.3\" marker-start=\"url(#arr-p)\" marker-end=\"url(#arr-p)\"/>\n  <line x1=\"244\" y1=\"214\" x2=\"316\" y2=\"176\" stroke=\"var(--primary)\" stroke-opacity=\"0.45\" stroke-width=\"1.3\" marker-start=\"url(#arr-p)\" marker-end=\"url(#arr-p)\"/>\n\n  <!-- Orthogonal bidirectional connectors -->\n  <line x1=\"244\" y1=\"157\" x2=\"316\" y2=\"157\" stroke=\"var(--primary)\" stroke-width=\"1.6\" marker-start=\"url(#arr-p)\" marker-end=\"url(#arr-p)\"/>\n  <line x1=\"244\" y1=\"233\" x2=\"316\" y2=\"233\" stroke=\"var(--primary)\" stroke-width=\"1.6\" marker-start=\"url(#arr-p)\" marker-end=\"url(#arr-p)\"/>\n  <line x1=\"136\" y1=\"187\" x2=\"136\" y2=\"203\" stroke=\"var(--primary)\" stroke-width=\"1.6\" marker-start=\"url(#arr-p)\" marker-end=\"url(#arr-p)\"/>\n  <line x1=\"424\" y1=\"187\" x2=\"424\" y2=\"203\" stroke=\"var(--primary)\" stroke-width=\"1.6\" marker-start=\"url(#arr-p)\" marker-end=\"url(#arr-p)\"/>\n\n  <!-- Center pill -->\n  <rect x=\"250\" y=\"185\" width=\"60\" height=\"20\" rx=\"10\" fill=\"var(--card)\" stroke=\"var(--primary)\" stroke-width=\"1.2\"/>\n  <text x=\"280\" y=\"198.5\" text-anchor=\"middle\" font-size=\"10\" font-weight=\"700\" fill=\"var(--primary)\">双向联动</text>\n\n  <!-- Node 1: Thoughts (Top-Left) -->\n  <rect x=\"32\" y=\"130\" width=\"208\" height=\"54\" rx=\"9\" fill=\"var(--primary)\" fill-opacity=\"0.09\" stroke=\"var(--primary)\" stroke-opacity=\"0.6\" stroke-width=\"1.2\"/>\n  <text x=\"136\" y=\"150\" text-anchor=\"middle\" font-size=\"12\" font-weight=\"700\" fill=\"var(--primary)\">想法（Thoughts）</text>\n  <text x=\"136\" y=\"168\" text-anchor=\"middle\" font-size=\"10.5\" fill=\"var(--foreground)\">自动化念头、灾难化或客观看法</text>\n\n  <!-- Node 2: Moods (Top-Right) -->\n  <rect x=\"320\" y=\"130\" width=\"208\" height=\"54\" rx=\"9\" fill=\"var(--error)\" fill-opacity=\"0.09\" stroke=\"var(--error)\" stroke-opacity=\"0.6\" stroke-width=\"1.2\"/>\n  <text x=\"424\" y=\"150\" text-anchor=\"middle\" font-size=\"12\" font-weight=\"700\" fill=\"var(--error)\">情绪（Moods / Emotions）</text>\n  <text x=\"424\" y=\"168\" text-anchor=\"middle\" font-size=\"10.5\" fill=\"var(--foreground)\">焦虑、恐惧、低落、内疚或平静</text>\n\n  <!-- Node 3: Physical Reactions (Bottom-Left) -->\n  <rect x=\"32\" y=\"206\" width=\"208\" height=\"54\" rx=\"9\" fill=\"var(--warning)\" fill-opacity=\"0.10\" stroke=\"var(--warning)\" stroke-opacity=\"0.65\" stroke-width=\"1.2\"/>\n  <text x=\"136\" y=\"226\" text-anchor=\"middle\" font-size=\"12\" font-weight=\"700\" fill=\"var(--warning)\">生理反应（Physical）</text>\n  <text x=\"136\" y=\"244\" text-anchor=\"middle\" font-size=\"10.5\" fill=\"var(--foreground)\">胸闷、心跳加速、缺觉疲惫与紧绷</text>\n\n  <!-- Node 4: Behaviors (Bottom-Right) -->\n  <rect x=\"320\" y=\"206\" width=\"208\" height=\"54\" rx=\"9\" fill=\"var(--success)\" fill-opacity=\"0.10\" stroke=\"var(--success)\" stroke-opacity=\"0.65\" stroke-width=\"1.2\"/>\n  <text x=\"424\" y=\"226\" text-anchor=\"middle\" font-size=\"12\" font-weight=\"700\" fill=\"var(--success)\">行为反应（Behaviors）</text>\n  <text x=\"424\" y=\"244\" text-anchor=\"middle\" font-size=\"10.5\" fill=\"var(--foreground)\">回避拖延、防卫回应或主动确认</text>\n\n  <!-- Return Feedback Path: Behaviors -> Situation -->\n  <path d=\"M 528 233 L 548 233 L 548 28 L 448 28\" fill=\"none\" stroke=\"var(--muted-foreground)\" stroke-width=\"1.3\" stroke-dasharray=\"3 2.5\" marker-end=\"url(#arr-m)\"/>\n  <text x=\"496\" y=\"69\" text-anchor=\"middle\" font-size=\"9.5\" font-weight=\"600\" fill=\"var(--muted-foreground)\">行为反作用</text>\n  <text x=\"496\" y=\"82\" text-anchor=\"middle\" font-size=\"9.5\" fill=\"var(--muted-foreground)\">重塑后续情境</text>\n\n  <!-- 4. Bottom Boundary Contrast Banner -->\n  <rect x=\"18\" y=\"280\" width=\"256\" height=\"62\" rx=\"9\" fill=\"var(--warning)\" fill-opacity=\"0.10\" stroke=\"var(--warning)\" stroke-opacity=\"0.65\" stroke-width=\"1.2\"/>\n  <text x=\"146\" y=\"298\" text-anchor=\"middle\" font-size=\"10.5\" font-weight=\"700\" fill=\"var(--warning)\">外部现实与真实逆境（不归咎于“想太多”）</text>\n  <text x=\"146\" y=\"315\" text-anchor=\"middle\" font-size=\"10\" fill=\"var(--foreground)\">丧亲、创伤、贫困、慢病、职场不公真实存在</text>\n  <text x=\"146\" y=\"331\" text-anchor=\"middle\" font-size=\"10\" fill=\"var(--muted-foreground)\">需医疗、社会支持或制度改善，而非只靠换念头</text>\n\n  <rect x=\"286\" y=\"280\" width=\"256\" height=\"62\" rx=\"9\" fill=\"var(--success)\" fill-opacity=\"0.10\" stroke=\"var(--success)\" stroke-opacity=\"0.65\" stroke-width=\"1.2\"/>\n  <text x=\"414\" y=\"298\" text-anchor=\"middle\" font-size=\"10.5\" font-weight=\"700\" fill=\"var(--success)\">可调节的解读与维持闭环（CBT 发力点）</text>\n  <text x=\"414\" y=\"315\" text-anchor=\"middle\" font-size=\"10\" fill=\"var(--foreground)\">审视失控解读，松动回避拖延与防卫习惯</text>\n  <text x=\"414\" y=\"331\" text-anchor=\"middle\" font-size=\"10\" fill=\"var(--muted-foreground)\">从任一可行节点切入，打破情绪放大循环</text>\n</svg>"
+    }
+  ],
+  "queued": true,
+  "answers": {},
+  "notes": [],
+  "addedAt": "2026-12-23T20:46:45.831318+08:00"
+}

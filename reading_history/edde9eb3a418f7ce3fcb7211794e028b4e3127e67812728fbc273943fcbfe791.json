@@ -1,0 +1,1562 @@
+{
+  "id": "knowledge-economics-024",
+  "title": "Thinking Like an Economist: Seeing Unseen Costs, Shifting Incentives, and Policy Feedback",
+  "level": "经济学 · 第 24 课",
+  "subtitle": "经济学思维总复盘 · 成本、激励、均衡与真实证据",
+  "knowledgeCourse": "economics",
+  "exam": {
+    "type": "other"
+  },
+  "authorship": {
+    "assistant": "Antigravity"
+  },
+  "source": {
+    "kind": "original",
+    "materialLabel": "经济学思维总复盘 · 破窗谬误、卢卡斯批判、古德哈特定律与五步诊断清单",
+    "passageLabel": "第 24 课 · 经济学思维总复盘：用成本、激励与均衡看懂新闻与人生选择",
+    "publisher": "参考 Frédéric Bastiat (1850)、Robert E. Lucas Jr. (1976, 1995 Nobel Prize)、Charles Goodhart (1975)、CORE Econ 及本课程前 23 课真实政策案例",
+    "library": [
+      {
+        "url": "https://doi.org/10.1016/S0167-2231(76)80003-6",
+        "label": "Lucas (1976) · Carnegie-Rochester Conference Series on Public Policy 1(1): 19–46 (Econometric Policy Evaluation: A Critique)"
+      },
+      {
+        "url": "https://www.nobelprize.org/prizes/economic-sciences/1995/press-release/",
+        "label": "The Nobel Prize in Economic Sciences 1995 · Robert E. Lucas Jr. (Rational Expectations & Policy Analysis)"
+      },
+      {
+        "url": "https://www.econlib.org/library/Bastiat/basEss1.html",
+        "label": "Frédéric Bastiat (1850) · That Which Is Seen, and That Which Is Not Seen (The Broken Window Parable)"
+      },
+      {
+        "url": "https://www.core-econ.org/",
+        "label": "CORE Econ · The Economy 2.0 (Evidence, Institutions, and Policy Evaluation)"
+      }
+    ],
+    "setNumberNote": "本课作为《经济学》24 课收官总复盘，以 Frédéric Bastiat (1850) 破窗谬误、Robert Lucas (1976) 卢卡斯批判与 Charles Goodhart (1975) 古德哈特定律为核心骨架，将全课程四大阶段（01–23 课）浓缩为一套可用来拆解新闻头条、公共政策与个人重大选择的五步实证诊断清单，并明确界定实证证据与价值判断的边界。"
+  },
+  "paragraphs": [
+    {
+      "label": "P1",
+      "sentences": [
+        {
+          "sid": "p1s1",
+          "html": "After a storm rips off roofs across a coastal city, pundits often hail booming repair orders as a surprise boost to GDP."
+        },
+        {
+          "sid": "p1s2",
+          "html": "In his 1850 essay \"That Which Is Seen, and That Which Is Not Seen,\" French economist Frédéric Bastiat exposed this error through a broken shop window."
+        },
+        {
+          "sid": "p1s3",
+          "html": "Onlookers watch the shopkeeper pay a glazier six francs for glass and praise the extra work, yet miss the shoemaker who loses that same money."
+        },
+        {
+          "sid": "p1s4",
+          "html": "Society ends up with the same spending flow but one window poorer—a blind spot still distorting news on disaster booms, subsidies, and tariffs."
+        }
+      ]
+    },
+    {
+      "label": "P2",
+      "sentences": [
+        {
+          "sid": "p2s1",
+          "html": "Looking past visible headlines is only half the discipline; economists must also anticipate how people adapt once rules change."
+        },
+        {
+          "sid": "p2s2",
+          "html": "In a landmark 1976 critique, Nobel laureate Robert Lucas warned that households and firms are not billiard balls obeying fixed historical equations."
+        },
+        {
+          "sid": "p2s3",
+          "html": "When governments cap rents, alter taxes, or shift interest targets, people revise expectations and change how they build, shop, and invest."
+        },
+        {
+          "sid": "p2s4",
+          "html": "Because behavior adapts to the new regime, correlations estimated under old rules often collapse the moment officials try to exploit them."
+        }
+      ]
+    },
+    {
+      "label": "P3",
+      "sentences": [
+        {
+          "sid": "p3s1",
+          "html": "A year earlier, British economist Charles Goodhart spotted the same adaptive trap in central banking: any statistical regularity tends to collapse once used for control."
+        },
+        {
+          "sid": "p3s2",
+          "html": "Today, Goodhart's Law boils down to one sharp rule: when a measure becomes a target, it ceases to be a good measure."
+        },
+        {
+          "sid": "p3s3",
+          "html": "Tie school funding strictly to test scores, and classrooms drill exam tricks rather than reasoning; reward officials solely for headline GDP, and empty concrete towers multiply."
+        },
+        {
+          "sid": "p3s4",
+          "html": "Policies misfire not because citizens are irrational, but precisely because citizens react rationally to the scoreboards placed before them."
+        }
+      ]
+    },
+    {
+      "label": "P4",
+      "sentences": [
+        {
+          "sid": "p4s1",
+          "html": "Across all twenty-four lessons, economic thinking distills into five diagnostic questions you can test against any headline or personal choice."
+        },
+        {
+          "sid": "p4s2",
+          "html": "First, ask what the unseen opportunity cost and marginal trade-off are, instead of staring at averages or sunk costs already gone."
+        },
+        {
+          "sid": "p4s3",
+          "html": "Second, ask who responds to the new incentive and how—just as San Francisco landlords pulled rentals under rent caps, Philadelphia shoppers crossed borders after soda taxes, and 2018 tariffs passed into U.S. consumer prices."
+        },
+        {
+          "sid": "p4s4",
+          "html": "Third, ask which market failure or information gap is truly broken, from factory pollution and free riding on public goods to Akerlof's market for lemons."
+        }
+      ]
+    },
+    {
+      "label": "P5",
+      "sentences": [
+        {
+          "sid": "p5s1",
+          "html": "Fourth, trace how equilibrium, feedback loops, and lags unfold over time, because inflation expectations, bank runs, monetary lags, and fiscal multipliers rarely end at round one."
+        },
+        {
+          "sid": "p5s2",
+          "html": "Fifth, ask what empirical evidence—and its boundary—actually shows before treating one study as a universal law."
+        },
+        {
+          "sid": "p5s3",
+          "html": "A lab test or local natural experiment can isolate clean causality, yet its effect may shrink or flip under different institutions, cultures, or macroeconomic phases."
+        },
+        {
+          "sid": "p5s4",
+          "html": "As the open-access CORE Econ curriculum stresses, serious economics pairs formal logic with historical data rather than defending ideological slogans."
+        }
+      ]
+    },
+    {
+      "label": "P6",
+      "sentences": [
+        {
+          "sid": "p6s1",
+          "html": "Economics cannot tell you whether society should value faster growth over lower inequality, or whether you should pick a safer salary over a creative risk."
+        },
+        {
+          "sid": "p6s2",
+          "html": "Those value judgments belong to voters, families, and individuals, not to spreadsheets."
+        },
+        {
+          "sid": "p6s3",
+          "html": "What economics gives you is a clearer map of trade-offs: who pays hidden costs, which incentives bend behavior, and what feedback follows a tempting shortcut."
+        },
+        {
+          "sid": "p6s4",
+          "html": "Carry those five questions into tomorrow's news and your next major decision, and you will spot the unseen half before acting."
+        }
+      ]
+    }
+  ],
+  "questions": [],
+  "sentenceAnalysis": {
+    "p1s1": {
+      "translation": "一场风暴掀翻了一座沿海城市的屋顶后，评论员们常常把暴增的修缮订单欢呼为对 GDP 的意外提振。",
+      "plainExplain": "说白了：每次台风或地震过后，总有人指着热火朝天的施工队说“灾后重建拉动经济啦”！这句直接从真实财经新闻里最常见的荒唐论调切入，一上来就抛出全篇第一个思维盲区。",
+      "readingSteps": [
+        {
+          "role": "时间状语从句",
+          "en": "After a storm rips off roofs across a coastal city,",
+          "zh": "在一场风暴掀翻沿海城市屋顶之后，"
+        },
+        {
+          "role": "主句主谓宾",
+          "en": "pundits often hail booming repair orders",
+          "zh": "评论员常常欢呼激增的维修订单"
+        },
+        {
+          "role": "as 宾语补足语",
+          "en": "as a surprise boost to GDP.",
+          "zh": "称其为对 GDP 的意外提振。"
+        }
+      ],
+      "vocab": [
+        {
+          "word": "pundit",
+          "pos": "n.",
+          "zh": "（媒体）评论员；时事名嘴",
+          "note": "英文财经与政治报道高频词，常带轻微调侃，指在电视或专栏高谈阔论的人"
+        },
+        {
+          "word": "hail",
+          "pos": "v.",
+          "zh": "热烈赞扬；欢呼为",
+          "note": "熟词僻义注意：此处不是“下冰雹”或“招手打车”，而是 hail A as B（把 A 捧为 B）"
+        }
+      ],
+      "phrases": [
+        {
+          "en": "rip off",
+          "zh": "猛地掀掉；撕落",
+          "note": "此处是字面物理动作“把屋顶掀翻”，在日常消费语境中也可作“宰客/敲竹杠”"
+        },
+        {
+          "en": "hail A as B",
+          "zh": "将 A 欢呼/称赞为 B",
+          "note": "新闻高频动词搭配，后常接带有夸张色彩的评价名词短语"
+        },
+        {
+          "en": "a boost to",
+          "zh": "对……的提振/推动",
+          "note": "名词 boost 固定搭配介词 to，表示“给某指标带来拉升”"
+        }
+      ],
+      "grammar": [
+        {
+          "label": "After 时间状语从句 + hail A as B 评价结构",
+          "tag": "核心句法",
+          "focus": "pundits often hail booming repair orders as a surprise boost to GDP",
+          "body": "主句用一般现在时搭配频率副词 often，说明这种误读在历次灾害报道中反复出现；动词 hail 后接宾语 booming repair orders（现在分词 booming 作前置定语），再由 as 引出评论员贴上的错误标签。"
+        }
+      ]
+    },
+    "p1s2": {
+      "translation": "法国经济学家弗雷德里克·巴斯夏在 1850 年的论文《看得见的与看不见的》中，通过一扇被打碎的商店橱窗揭露了这一谬误。",
+      "plainExplain": "说白了：一百七十多年前，巴斯夏就讲过一个流传至今的“破窗寓言”，专门戳破“破坏也能刺激经济”的错觉。这句自然引出经济学史上最经典的思想实验。",
+      "readingSteps": [
+        {
+          "role": "出处介词状语",
+          "en": "In his 1850 essay \"That Which Is Seen, and That Which Is Not Seen,\"",
+          "zh": "在他 1850 年的论文《看得见的与看不见的》中，"
+        },
+        {
+          "role": "主句主谓宾",
+          "en": "French economist Frédéric Bastiat exposed this error",
+          "zh": "法国经济学家弗雷德里克·巴斯夏揭露了这个错误"
+        },
+        {
+          "role": "方式介词状语",
+          "en": "through a broken shop window.",
+          "zh": "——借助一扇被打碎的商店橱窗。"
+        }
+      ],
+      "vocab": [
+        {
+          "word": "expose",
+          "pos": "v.",
+          "zh": "揭露；戳穿（谬误）",
+          "note": "在论证语境中指撕开表面假象、亮出底层逻辑漏洞"
+        },
+        {
+          "word": "error",
+          "pos": "n.",
+          "zh": "谬误；推理错误",
+          "note": "此处 this error 回指上一句“把灾后维修当成净财富增长”的误判"
+        }
+      ],
+      "phrases": [
+        {
+          "en": "that which",
+          "zh": "那些……的事物（较正式/古典写法，相当于 what）",
+          "note": "19 世纪经典译题常见结构，that 作先行词、which 引导定语从句"
+        },
+        {
+          "en": "broken shop window",
+          "zh": "破损的商店橱窗（破窗谬误典故）",
+          "note": "经济学著名概念 Broken Window Fallacy 的出处"
+        }
+      ],
+      "grammar": [
+        {
+          "label": "古典定语从句 that which + 代词 this 回指上文论点",
+          "tag": "指代",
+          "focus": "exposed this error through a broken shop window",
+          "body": "篇名中 That Which Is Seen 是英语古典对称结构（等于 What Is Seen）；主句宾语 this error 精准回指 P1S1 里“把灾后修屋顶视为 GDP 惊喜提振”的逻辑漏洞，避免孤立理解。"
+        }
+      ]
+    },
+    "p1s3": {
+      "translation": "围观者看着店主付给玻璃匠六个法郎装新玻璃，纷纷夸赞这带来了额外生意，却漏看了那个因此失去同样六法郎订单的鞋匠。",
+      "plainExplain": "说白了：玻璃匠拿到 6 法郎修窗户是人人都能拍到的画面，但店主原本打算拿这 6 法郎去买双新鞋——鞋匠少赚了一笔生意，因为压根没发生，所以谁也看不见！这句把“看得见 vs 看不见”的对比演活了。",
+      "readingSteps": [
+        {
+          "role": "并列前半主干（含感官动词结构）",
+          "en": "Onlookers watch the shopkeeper pay a glazier six francs for glass and praise the extra work,",
+          "zh": "围观者看着店主付给玻璃匠六个法郎买玻璃并称赞多出来的生意，"
+        },
+        {
+          "role": "转折连词与并列谓语",
+          "en": "yet miss the shoemaker",
+          "zh": "却漏看了那位鞋匠"
+        },
+        {
+          "role": "who 定语从句",
+          "en": "who loses that same money.",
+          "zh": "——正是他失去了那同一笔钱。"
+        }
+      ],
+      "vocab": [
+        {
+          "word": "glazier",
+          "pos": "n.",
+          "zh": "玻璃匠；装玻璃工人",
+          "note": "由 glass 演变而来的职业名词，巴斯夏原典中的核心角色"
+        },
+        {
+          "word": "onlooker",
+          "pos": "n.",
+          "zh": "旁观者；围观群众",
+          "note": "构词 on + look + -er，暗指只看眼前热闹而不深究背后账目的人"
+        }
+      ],
+      "phrases": [
+        {
+          "en": "pay someone ... for ...",
+          "zh": "为某物付给某人多少钱",
+          "note": "双宾语搭配：pay + 收款人 + 金额 + for + 商品/服务"
+        },
+        {
+          "en": "that same money",
+          "zh": "那同一笔钱",
+          "note": "强调资金并非凭空变出来，只是从鞋匠口袋改道流进了玻璃匠口袋"
+        }
+      ],
+      "grammar": [
+        {
+          "label": "感官动词 watch + 宾语 + 省略 to 的动词原形 + 三项并列谓语",
+          "tag": "省略陷阱",
+          "focus": "watch the shopkeeper pay a glazier six francs for glass and praise the extra work, yet miss the shoemaker",
+          "body": "主语 Onlookers 实际带动 watch、praise 和 yet 后的 miss 三个谓语动作；感官动词 watch 后接省略 to 的不定式 pay 作宾补，切记不要把 praise 误并列到 the shopkeeper 头上——夸赞生意的是围观者而非丢钱的店主。"
+        }
+      ]
+    },
+    "p1s4": {
+      "translation": "结果整个社会的消费流水并没有变多，反而净少了一扇好窗户——这一盲点至今仍在扭曲关于灾后繁荣、补贴政策和关税的新闻报道。",
+      "plainExplain": "说白了：没砸窗时，社会同时拥有一扇窗和一双新鞋；砸了窗，社会只剩一扇补好的窗，鞋子没了，净财富实打实亏了一块！如今媒体吹捧灾后基建、高额补贴或保护性关税时，往往也只拍“玻璃匠”不拍“鞋匠”。这句把 1850 年寓言瞬间拉回当下新闻。",
+      "readingSteps": [
+        {
+          "role": "主句结果主干",
+          "en": "Society ends up with the same spending flow but one window poorer—",
+          "zh": "社会最终消费流水照旧，却穷了一扇窗户——"
+        },
+        {
+          "role": "破折号同位语核心",
+          "en": "a blind spot",
+          "zh": "这是一个思维盲点，"
+        },
+        {
+          "role": "现在分词后置定语",
+          "en": "still distorting news on disaster booms, subsidies, and tariffs.",
+          "zh": "至今仍在扭曲有关灾后繁荣、补贴与关税的新闻。"
+        }
+      ],
+      "vocab": [
+        {
+          "word": "distort",
+          "pos": "v.",
+          "zh": "扭曲；使失真",
+          "note": "新闻与经济分析高频词，指片面视角把真实因果讲歪"
+        },
+        {
+          "word": "subsidy",
+          "pos": "n.",
+          "zh": "政府补贴；财政补助",
+          "note": "复数为 subsidies；人们常看见拿补贴的行业扩产，却漏看纳税人被抽走的那部分消费"
+        }
+      ],
+      "phrases": [
+        {
+          "en": "end up with",
+          "zh": "最终落得……结果；以……告终",
+          "note": "极高频动词短语，引出综合算总账之后的净结果"
+        },
+        {
+          "en": "blind spot",
+          "zh": "盲区；思维死角",
+          "note": "原指开车后视镜照不到的死角，比喻只见眼前效果不见替代代价的认知盲区"
+        },
+        {
+          "en": "one window poorer",
+          "zh": "穷了一扇窗户；净损失一扇窗",
+          "note": "数量词 + 比较级形容词作补语，极凝练地表达净财富缩水"
+        }
+      ],
+      "grammar": [
+        {
+          "label": "破折号总结同位语 + 现在分词短语作后置定语",
+          "tag": "核心句法",
+          "focus": "a blind spot still distorting news on disaster booms, subsidies, and tariffs",
+          "body": "破折号后的 a blind spot 概括前文“只看流水、漏算被挤占财富”的整套错觉；紧跟其后的现在分词短语 still distorting... 作后置定语修饰 blind spot，点明这一错误跨越近两百年仍活跃于当代财经报道。"
+        }
+      ]
+    },
+    "p2s1": {
+      "translation": "穿透显眼的新闻标题只是经济学训练的一半；经济学家还必须预判一旦规则改变，真实的人会如何做出适应性调整。",
+      "plainExplain": "说白了：光学会挑“看不见的成本”还不够，更难也更关键的是猜出政策落地后，老百姓和企业会怎么见招拆招。这句用分号承上启下，把文章推进到第二段核心——政策改变下的行为适应。",
+      "readingSteps": [
+        {
+          "role": "动名词主语与前半主句",
+          "en": "Looking past visible headlines is only half the discipline;",
+          "zh": "穿透显眼的头条只占这门训练的一半；"
+        },
+        {
+          "role": "分号后并列主句",
+          "en": "economists must also anticipate",
+          "zh": "经济学家还必须预判"
+        },
+        {
+          "role": "how 宾语从句嵌套 once 条件从句",
+          "en": "how people adapt once rules change.",
+          "zh": "一旦规则改变，人们会如何适应调整。"
+        }
+      ],
+      "vocab": [
+        {
+          "word": "discipline",
+          "pos": "n.",
+          "zh": "学科训练；思维纪律",
+          "note": "一词多义注意：此处不是“惩罚/纪律处分”，而是指经济学这套系统的分析功底"
+        },
+        {
+          "word": "anticipate",
+          "pos": "v.",
+          "zh": "预判；提前料到",
+          "note": "比 expect 更强调“事先推演对方的下一步反应并提前纳入考量”"
+        }
+      ],
+      "phrases": [
+        {
+          "en": "look past",
+          "zh": "看穿；越过表面看到背后",
+          "note": "动词短语，指不被最显眼的头条数字遮住眼睛"
+        },
+        {
+          "en": "once rules change",
+          "zh": "一旦规则发生变化",
+          "note": "once 作连词引导条件时间从句，触发后文卢卡斯批判的开关"
+        }
+      ],
+      "grammar": [
+        {
+          "label": "分号并列递进 + 宾语从句内嵌条件从句",
+          "tag": "核心句法",
+          "focus": "economists must also anticipate how people adapt once rules change",
+          "body": "前半句动名词短语 Looking past visible headlines 作单数主语；分号后引出更高阶要求，anticipate 后接 how 引导的宾语从句，从句尾部又嵌套 once rules change 点明触发行为改变的前提。"
+        }
+      ]
+    },
+    "p2s2": {
+      "translation": "在一篇里程碑式的 1976 年批判论文中，诺奖得主罗伯特·卢卡斯警告说，家庭和企业并不是只会服从固定历史方程的台球。",
+      "plainExplain": "说白了：你拿球杆撞台球，球只会按牛顿公式死板滚出去，绝不会猜你下一杆想打哪；但人是活的，政府刚一动念头改政策，家庭和老板就已经开始打自己的小算盘了！这句用“台球”比喻把高深的“卢卡斯批判”瞬间讲透。",
+      "readingSteps": [
+        {
+          "role": "出处介词状语",
+          "en": "In a landmark 1976 critique,",
+          "zh": "在一篇具有里程碑意义的 1976 年批判论文中，"
+        },
+        {
+          "role": "主句主谓",
+          "en": "Nobel laureate Robert Lucas warned",
+          "zh": "诺奖得主罗伯特·卢卡斯警告说"
+        },
+        {
+          "role": "that 宾语从句（含现在分词定语）",
+          "en": "that households and firms are not billiard balls obeying fixed historical equations.",
+          "zh": "家庭和企业并不是服从固定历史方程的台球。"
+        }
+      ],
+      "vocab": [
+        {
+          "word": "landmark",
+          "pos": "adj.",
+          "zh": "里程碑式的；划时代的",
+          "note": "名词作定语修饰 critique，指这篇论文彻底改写了现代宏观政策评估方式"
+        },
+        {
+          "word": "equation",
+          "pos": "n.",
+          "zh": "方程式；数学关系式",
+          "note": "指传统计量经济学从过去数据里拟合出的静态统计公式"
+        }
+      ],
+      "phrases": [
+        {
+          "en": "billiard balls",
+          "zh": "台球（经济学经典隐喻：被动无思想的物体）",
+          "note": "用来反衬真实经济主体拥有预期和策略，不会像物理球一样机械反应"
+        },
+        {
+          "en": "fixed historical equations",
+          "zh": "固定不变的历史方程",
+          "note": "指用过去数据算出的回归参数，误以为换了政策也照样管用"
+        }
+      ],
+      "grammar": [
+        {
+          "label": "that 宾语从句 + 现在分词短语作后置定语",
+          "tag": "非谓语",
+          "focus": "billiard balls obeying fixed historical equations",
+          "body": "宾语从句通过否定比喻 are not billiard balls 制造画面感；末尾 obeying fixed historical equations 是现在分词短语作后置定语修饰 billiard balls，相当于 which obey...，强调传统模型把活人错当机械死物。"
+        }
+      ]
+    },
+    "p2s3": {
+      "translation": "当政府设定房租上限、调整税率或改变利率目标时，人们会修正预期，并随之改变建房、购物和投资的方式。",
+      "plainExplain": "说白了：政策一变，所有人脑子里的预期马上跟着刷新——开发商看到限租就不愿多建出租房，买家听说要加税就提前囤货或跨界采购，企业看利率走高就暂缓扩产。这句用三个并列动词把上句的“人不是台球”具体展开。",
+      "readingSteps": [
+        {
+          "role": "When 三项并列条件从句",
+          "en": "When governments cap rents, alter taxes, or shift interest targets,",
+          "zh": "当政府限定房租、调整税收或改变利率目标时，"
+        },
+        {
+          "role": "主句第一谓语",
+          "en": "people revise expectations",
+          "zh": "人们会修正预期"
+        },
+        {
+          "role": "主句第二谓语与方式从句",
+          "en": "and change how they build, shop, and invest.",
+          "zh": "并改变他们建设、消费和投资的方式。"
+        }
+      ],
+      "vocab": [
+        {
+          "word": "cap",
+          "pos": "v.",
+          "zh": "设定上限；封顶限制",
+          "note": "名转动用法：原指帽子，财经与政策语境中高频作动词“给价格/房租/排放设天花板”"
+        },
+        {
+          "word": "revise",
+          "pos": "v.",
+          "zh": "修正；重新调整（预期或计划）",
+          "note": "宏观经济学核心搭配 revise expectations，指人们吸收新信息后更新对未来的判断"
+        }
+      ],
+      "phrases": [
+        {
+          "en": "cap rents",
+          "zh": "限定房租上限；实施租金管制",
+          "note": "呼应第 11 课价格上限案例，cap + 名词简洁有力"
+        },
+        {
+          "en": "interest targets",
+          "zh": "利率目标",
+          "note": "指央行设定的基准政策利率目标区间，直接影响家庭和企业借贷预期"
+        }
+      ],
+      "grammar": [
+        {
+          "label": "双重三项平行结构（政策动作 vs 公众行为）",
+          "tag": "平行结构",
+          "focus": "change how they build, shop, and invest",
+          "body": "从句里 cap、alter、shift 三项政策动作与主句里 build、shop、invest 三项市场行为遥相呼应，精准呈现“政府改规则 → 预期先更新 → 实体行为跟着变”的传导链条；how 引导宾语从句作 change 的宾语。"
+        }
+      ]
+    },
+    "p2s4": {
+      "translation": "正因为人的行为会适应新制度，在旧规则下估算出来的统计相关性，往往在官员试图加以利用的那一刻就瓦解了。",
+      "plainExplain": "说白了：以前的数据显示“多印点钱就能压低失业率”，是因为当时大家还没防着通胀；一旦央行真拿这条历史规律当按钮狂按，工薪族和商家立刻提前涨工资涨物价，旧规律当场失效。这句精准总结卢卡斯批判的致命一击。",
+      "readingSteps": [
+        {
+          "role": "Because 原因状语从句",
+          "en": "Because behavior adapts to the new regime,",
+          "zh": "因为行为会适应新制度，"
+        },
+        {
+          "role": "主句主语（含分词定语）与谓语",
+          "en": "correlations estimated under old rules often collapse",
+          "zh": "在旧规则下估算出的相关性往往会崩塌"
+        },
+        {
+          "role": "the moment 时间状语从句",
+          "en": "the moment officials try to exploit them.",
+          "zh": "——就在官员试图利用它们的那一刻。"
+        }
+      ],
+      "vocab": [
+        {
+          "word": "regime",
+          "pos": "n.",
+          "zh": "制度框架；政策体制",
+          "note": "经济学高频词，policy regime 指一整套稳定的政策规则（如通胀目标制），不带政治贬义"
+        },
+        {
+          "word": "exploit",
+          "pos": "v.",
+          "zh": "加以利用；试图操纵套利",
+          "note": "此处并非“剥削工人”，而是指政策制定者企图把历史上观测到的统计关系当杠杆去操控经济"
+        }
+      ],
+      "phrases": [
+        {
+          "en": "adapt to",
+          "zh": "适应；根据……调整自身行为",
+          "note": "高频动词搭配，主语是 behavior，体现市场主体的主动应变"
+        },
+        {
+          "en": "the moment ...",
+          "zh": "一……就……；在……的那一刻",
+          "note": "名词短语直接充当时间连词（相当于 as soon as），语气极富戏剧张力"
+        }
+      ],
+      "grammar": [
+        {
+          "label": "过去分词作后置定语 + the moment 引导时间从句 + 代词回指",
+          "tag": "指代",
+          "focus": "correlations estimated under old rules often collapse the moment officials try to exploit them",
+          "body": "主语 correlations 后紧跟过去分词短语 estimated under old rules 作后置定语（注意 estimated 不是主句谓语，collapse 才是）；句末 the moment 相当于连词，代词 them 明确回指复数主语 correlations。"
+        }
+      ]
+    },
+    "p3s1": {
+      "translation": "就在一年前，英国经济学家查尔斯·古德哈特也在中央银行领域发现了同样的适应性陷阱：任何统计规律一旦被拿来做控制工具，往往就会失效。",
+      "plainExplain": "说白了：1975 年古德哈特在央行实战里撞上了同一堵墙——原本某个货币指标跟通胀贴得很紧，结果央行一宣布要死盯这个指标，商业银行马上换着花样绕开监管，指标瞬间就测不准了。这句把卢卡斯的理论批判跟央行的真实教训无缝接轨。",
+      "readingSteps": [
+        {
+          "role": "时间状语与主句主干",
+          "en": "A year earlier, British economist Charles Goodhart spotted the same adaptive trap in central banking:",
+          "zh": "早一年，英国经济学家查尔斯·古德哈特在央行领域发现了同样的适应性陷阱："
+        },
+        {
+          "role": "冒号解释主干",
+          "en": "any statistical regularity tends to collapse",
+          "zh": "任何统计规律往往都会崩塌"
+        },
+        {
+          "role": "once 省略被动条件从句",
+          "en": "once used for control.",
+          "zh": "一旦被拿来用于控制目的。"
+        }
+      ],
+      "vocab": [
+        {
+          "word": "regularity",
+          "pos": "n.",
+          "zh": "规律性；稳定统计模式",
+          "note": "古德哈特 1975 年原话里的关键词 statistical regularity，指数据里反复出现的稳定关联"
+        },
+        {
+          "word": "spot",
+          "pos": "v.",
+          "zh": "发现；敏锐察觉",
+          "note": "比 notice 更有“在纷繁现象中一眼识破漏洞”的干练语感"
+        }
+      ],
+      "phrases": [
+        {
+          "en": "adaptive trap",
+          "zh": "适应性陷阱",
+          "note": "指政策对象顺着规则钻空子或改行为，反过来把原规律瓦解掉的机制"
+        },
+        {
+          "en": "tend to collapse",
+          "zh": "往往会崩塌/失效",
+          "note": "tend to 保留学术克制，忠实还原古德哈特原话里的 tend to collapse"
+        }
+      ],
+      "grammar": [
+        {
+          "label": "冒号引出定律原意 + once 引导省略主系动词的被动从句",
+          "tag": "省略陷阱",
+          "focus": "any statistical regularity tends to collapse once used for control",
+          "body": "句首 A year earlier 承接 P2S2 的 1976 年，指代 1975 年；冒号后句尾 once used for control 完整形式为 once (it is) used for control，省略了与主语 regularity 一致的 it is，避免把 used 错看成过去时主动动词。"
+        }
+      ]
+    },
+    "p3s2": {
+      "translation": "如今，古德哈特定律被浓缩成一句一针见血的铁律：当一项衡量指标变成考核目标时，它就不再是一项好指标。",
+      "plainExplain": "说白了：这大概是职场、学校和政策分析里最实用的一句话——原本用来体检的体温计，一旦你拿它当 KPI 发奖金，大家就会把体温计泡进热水里，数字好看了，真实病情却看不见了！这句给出广为流传的浓缩格言。",
+      "readingSteps": [
+        {
+          "role": "主句主干",
+          "en": "Today, Goodhart's Law boils down to one sharp rule:",
+          "zh": "如今，古德哈特定律可以归结为一条犀利法则："
+        },
+        {
+          "role": "when 条件从句",
+          "en": "when a measure becomes a target,",
+          "zh": "当一项衡量指标变成考核目标时，"
+        },
+        {
+          "role": "核心结论主干",
+          "en": "it ceases to be a good measure.",
+          "zh": "它就不再是一项好指标。"
+        }
+      ],
+      "vocab": [
+        {
+          "word": "measure",
+          "pos": "n.",
+          "zh": "衡量指标；测度尺度",
+          "note": "熟词僻义注意：此处不是“采取措施”，而是统计与管理中的“衡量标准/指标”"
+        },
+        {
+          "word": "cease",
+          "pos": "v.",
+          "zh": "停止；不再",
+          "note": "比 stop 更正式凝练，cease to be sth. 固定表示“不再是……”"
+        }
+      ],
+      "phrases": [
+        {
+          "en": "boil down to",
+          "zh": "归结为；浓缩成（核心要点）",
+          "note": "极高频口语与书面通用短语，像把汤熬浓一样提炼出最精华的一句"
+        },
+        {
+          "en": "cease to be",
+          "zh": "不再是；失去……属性",
+          "note": "古德哈特定律现代经典表述中的固定动词搭配"
+        }
+      ],
+      "grammar": [
+        {
+          "label": "冒号引出格言 + 代词 it 精确回指 measure",
+          "tag": "指代",
+          "focus": "when a measure becomes a target, it ceases to be a good measure",
+          "body": "冒号前后形成“概括 → 格言”关系；条件从句主语 a measure 被后半句的 it 精确回指，首尾重现 measure 一词形成强烈反讽：同一个指标，只要被绑上考核奖惩，信息含金量立刻归零。"
+        }
+      ]
+    },
+    "p3s3": {
+      "translation": "把学校拨款死死绑在考试分数上，课堂就会狂练应试技巧而非真正思考；只拿表面 GDP 奖励地方官员，空荡荡的水泥高楼就会成片冒出来。",
+      "plainExplain": "说白了：考什么就刷什么题、查什么就凑什么数——拿分数决定经费，老师就会带着学生押题背模板；只看短期 GDP 升迁，盖完没人住的空城也能把账面数字拉得漂漂亮亮。这句连甩两个现实痛点案例，让古德哈特定律彻底落地。",
+      "readingSteps": [
+        {
+          "role": "第一组：祈使条件句 + and 结果句",
+          "en": "Tie school funding strictly to test scores, and classrooms drill exam tricks rather than reasoning;",
+          "zh": "把学校拨款严格绑定在考试分数上，课堂就会猛练应试套路而非推理思考；"
+        },
+        {
+          "role": "第二组：分号后祈使条件句",
+          "en": "reward officials solely for headline GDP,",
+          "zh": "只凭账面 GDP 奖励官员，"
+        },
+        {
+          "role": "and 结果句",
+          "en": "and empty concrete towers multiply.",
+          "zh": "空置的水泥高楼就会成倍冒出来。"
+        }
+      ],
+      "vocab": [
+        {
+          "word": "drill",
+          "pos": "v.",
+          "zh": "反复机械操练；刷题训练",
+          "note": "原意“钻孔/军事操练”，用于课堂时形象表示死记硬背的应试刷题"
+        },
+        {
+          "word": "multiply",
+          "pos": "v.",
+          "zh": "成倍增加；迅速蔓延",
+          "note": "此处作不及物动词，形象形容低效盲目基建像野草一样到处冒头"
+        }
+      ],
+      "phrases": [
+        {
+          "en": "tie A strictly to B",
+          "zh": "把 A 死死绑定在 B 上",
+          "note": "固定动词搭配 tie ... to ...，副词 strictly 强调毫无回旋余地的僵化考核"
+        },
+        {
+          "en": "rather than",
+          "zh": "而不是；而非",
+          "note": "连接对比对象 exam tricks 与 reasoning，强调指标扭曲挤占了真正目标"
+        },
+        {
+          "en": "headline GDP",
+          "zh": "账面/头条 GDP（最显眼的总量数字）",
+          "note": "财经高频修饰词 headline，指新闻头条最爱播报、但可能掩盖质量问题的总体指标"
+        }
+      ],
+      "grammar": [
+        {
+          "label": "两组对称“祈使句 + and + 陈述句”表条件与必然后果",
+          "tag": "平行结构",
+          "focus": "Tie school funding strictly to test scores, and classrooms drill exam tricks rather than reasoning",
+          "body": "本句用分号连接两组完全平行的“动词原形祈使句 + and + 结果句”结构（相当于 If you tie..., classrooms will...），节奏短促犀利，把单一 KPI 如何制造荒诞副作用表现得极具冲击力。"
+        }
+      ]
+    },
+    "p3s4": {
+      "translation": "政策之所以跑偏，并不是因为民众不理性，恰恰是因为民众对摆在他们面前的记分牌做出了理性反应。",
+      "plainExplain": "说白了：每次政策出了乱子，总有人骂下面的人“短视、钻空子”；经济学却一针见血——不是人傻，恰恰是人太聪明了，你立了什么记分牌，大家就会按最划算的方式去拿分！这句把第三段观点收得极狠极透。",
+      "readingSteps": [
+        {
+          "role": "主句主谓",
+          "en": "Policies misfire",
+          "zh": "政策之所以适得其反"
+        },
+        {
+          "role": "否定原因从句",
+          "en": "not because citizens are irrational,",
+          "zh": "并非因为民众不理性，"
+        },
+        {
+          "role": "转折强调真正原因从句",
+          "en": "but precisely because citizens react rationally to the scoreboards placed before them.",
+          "zh": "而恰恰是因为民众对摆在面前的记分牌做出了理性反应。"
+        }
+      ],
+      "vocab": [
+        {
+          "word": "misfire",
+          "pos": "v.",
+          "zh": "走火；适得其反；未达预期",
+          "note": "原指枪械哑火或引擎失火，用于政策评估时比 fail 更形象，强调“反噬/跑偏”"
+        },
+        {
+          "word": "scoreboard",
+          "pos": "n.",
+          "zh": "记分牌；奖惩考核标准",
+          "note": "生动隐喻：指制度实际用来算功劳、发奖励的那套考核指标"
+        }
+      ],
+      "phrases": [
+        {
+          "en": "not because ... but precisely because ...",
+          "zh": "不是因为……而恰恰是因为……",
+          "note": "极强翻转论证结构，先推翻常见归因，再把真正因果点破"
+        },
+        {
+          "en": "react to",
+          "zh": "对……做出反应",
+          "note": "固定动词搭配，呼应前文“激励决定行为”的经济学第一性原理"
+        }
+      ],
+      "grammar": [
+        {
+          "label": "not because ... but because 并列原因翻转 + 过去分词后置定语",
+          "tag": "核心句法",
+          "focus": "not because citizens are irrational, but precisely because citizens react rationally to the scoreboards placed before them",
+          "body": "not because 与 but precisely because 构成强烈因果翻转，精准反驳“政策失败怪人蠢”的成见；句末 placed before them 为过去分词短语后置修饰 scoreboards，其中 them 回指 citizens。"
+        }
+      ]
+    },
+    "p4s1": {
+      "translation": "纵观全部二十四课，经济学思维可以提炼成五个诊断问题，你可以拿它去检验任何一条新闻或个人选择。",
+      "plainExplain": "说白了：学完前面 23 课的几十个概念，别死背定义——其实全都能压成 5 个随身携带的提问，以后看新闻或做人生大决定前，挨个过一遍就不容易被忽悠。这句正式开启全课程收官总清单。",
+      "readingSteps": [
+        {
+          "role": "范围状语",
+          "en": "Across all twenty-four lessons,",
+          "zh": "纵观全部二十四课，"
+        },
+        {
+          "role": "主句主干",
+          "en": "economic thinking distills into five diagnostic questions",
+          "zh": "经济学思维可提炼为五个诊断问题"
+        },
+        {
+          "role": "省 that 定语从句",
+          "en": "you can test against any headline or personal choice.",
+          "zh": "——你可以拿它们来检验任何新闻标题或个人选择。"
+        }
+      ],
+      "vocab": [
+        {
+          "word": "distill",
+          "pos": "v.",
+          "zh": "提炼；浓缩精华",
+          "note": "原意“蒸馏”，distill into 形象表示去掉枝蔓、萃取出最核心的五条准则"
+        },
+        {
+          "word": "diagnostic",
+          "pos": "adj.",
+          "zh": "诊断性的；用来排查病灶的",
+          "note": "借用医学词汇，强调经济学工具像医生问诊清单一样帮人定位问题根源"
+        }
+      ],
+      "phrases": [
+        {
+          "en": "distill into",
+          "zh": "提炼为；浓缩成",
+          "note": "不及物动词短语，此处指庞杂课程最终汇聚为一套精炼清单"
+        },
+        {
+          "en": "test ... against ...",
+          "zh": "把……对照某案例/对象进行检验",
+          "note": "介词 against 表示拿工具去比照现实问题，检查其是否经得起推敲"
+        }
+      ],
+      "grammar": [
+        {
+          "label": "省略关系代词 that/which 的定语从句",
+          "tag": "省略陷阱",
+          "focus": "five diagnostic questions you can test against any headline or personal choice",
+          "body": "名词 five diagnostic questions 后紧跟主谓结构 you can test，中间省略了作 test 宾语的关系代词 that/which；还原后为 test (the questions) against any headline...，阅读时要迅速把 test 的宾语连回前面的 questions。"
+        }
+      ]
+    },
+    "p4s2": {
+      "translation": "第一问：看不见的机会成本和边际权衡是什么？而不要死盯着平均数或者已经花掉收不回来的沉没成本。",
+      "plainExplain": "说白了：这是第 1–2 课的底层尺子——做决定看的是“多做这一步多花多少、多赚多少，以及为此放弃了什么”，千万别被“已经投入那么多舍不得放弃”牵着鼻子走。这句给出五问清单第 1 问。",
+      "readingSteps": [
+        {
+          "role": "序数与祈使主干",
+          "en": "First, ask what the unseen opportunity cost and marginal trade-off are,",
+          "zh": "第一，问清看不见的机会成本和边际权衡是什么，"
+        },
+        {
+          "role": "instead of 否定对比动名词",
+          "en": "instead of staring at averages or sunk costs",
+          "zh": "而不是死盯着平均值或沉没成本"
+        },
+        {
+          "role": "过去分词短语后置定语",
+          "en": "already gone.",
+          "zh": "——那些早已一去不复返的成本。"
+        }
+      ],
+      "vocab": [
+        {
+          "word": "marginal",
+          "pos": "adj.",
+          "zh": "边际的；每多一单位的",
+          "note": "经济学专属核心义：绝不是“边缘无关紧要的”，而是“在当前基础上多加一单位所带来的增量变化”"
+        },
+        {
+          "word": "average",
+          "pos": "n.",
+          "zh": "平均值；平均数",
+          "note": "与 marginal 形成经典对照：决策看边际增量，而不是笼统的平均数"
+        }
+      ],
+      "phrases": [
+        {
+          "en": "marginal trade-off",
+          "zh": "边际权衡；多走一步的得失对比",
+          "note": "综合第 1 课权衡与第 2 课边际思维的核心短语"
+        },
+        {
+          "en": "sunk costs",
+          "zh": "沉没成本",
+          "note": "已经付出且无法追回的金钱或时间，理性决策时应果断止损不纳入未来权衡"
+        },
+        {
+          "en": "instead of",
+          "zh": "而不是；取代",
+          "note": "介词短语后必须接动名词 staring，用来对比正确视角与常见误区"
+        }
+      ],
+      "grammar": [
+        {
+          "label": "what 宾语从句陈述语序 + 后置形容词短语 already gone",
+          "tag": "核心句法",
+          "focus": "ask what the unseen opportunity cost and marginal trade-off are, instead of staring at averages or sunk costs already gone",
+          "body": "what 引导宾语从句用陈述语序，因为主语包含 opportunity cost 和 marginal trade-off 两项，系动词 are 放在从句末尾且用复数；句尾 already gone 后置修饰 sunk costs，相当于 (which are) already gone。"
+        }
+      ]
+    },
+    "p4s3": {
+      "translation": "第二问：谁会对新激励做出反应以及如何反应——就像旧金山房东在租金上限下撤出出租房源、费城顾客在含糖饮料税后跨城购物，以及 2018 年关税最终转嫁到美国消费者价格上一样。",
+      "plainExplain": "说白了：别只听政策发布时的美好愿望，马上追问“各方会怎么拆招？”——限租了房东改卖房，收汽水税了买家开车去城外买，加关税了账单最后落到本国买家头上，这都是前 23 课里真金白银验证过的教训！这句用三个硬核课程案例压实清单第 2 问。",
+      "readingSteps": [
+        {
+          "role": "祈使主干与双疑问从句",
+          "en": "Second, ask who responds to the new incentive and how—",
+          "zh": "第二，问清谁会对新激励做出反应以及如何反应——"
+        },
+        {
+          "role": "类比案例一（第 11 课）",
+          "en": "just as San Francisco landlords pulled rentals under rent caps,",
+          "zh": "正如旧金山房东在房租上限下撤回出租房，"
+        },
+        {
+          "role": "类比案例二（第 12 课）",
+          "en": "Philadelphia shoppers crossed borders after soda taxes,",
+          "zh": "费城购物者在汽水税出台后跨界去城外采买，"
+        },
+        {
+          "role": "类比案例三（第 21 课）",
+          "en": "and 2018 tariffs passed into U.S. consumer prices.",
+          "zh": "而 2018 年的关税转嫁进了美国消费者价格中。"
+        }
+      ],
+      "vocab": [
+        {
+          "word": "rental",
+          "pos": "n.",
+          "zh": "出租房屋；租赁房源",
+          "note": "此处作可数名词复数，指挂牌出租的公寓单位；pull rentals 即“把房源撤出租赁市场”"
+        },
+        {
+          "word": "tariff",
+          "pos": "n.",
+          "zh": "关税",
+          "note": "第 21 课核心词，指国家对进口商品征收的边境税"
+        }
+      ],
+      "phrases": [
+        {
+          "en": "respond to",
+          "zh": "对……做出回应/调整",
+          "note": "动词搭配，经济学第一课核心信条 People respond to incentives 的直接回扣"
+        },
+        {
+          "en": "just as",
+          "zh": "正如……一样",
+          "note": "引出三个并列的真实历史与实证案例，充当破折号后的具体例证"
+        },
+        {
+          "en": "pass into",
+          "zh": "传导进入；转嫁到……中",
+          "note": "对应税收与关税研究中的 pass-through（价格转嫁），指关税成本落到零售价上"
+        }
+      ],
+      "grammar": [
+        {
+          "label": "破折号 + just as 统领三项并行过去时实证分句",
+          "tag": "平行结构",
+          "focus": "just as San Francisco landlords pulled rentals under rent caps, Philadelphia shoppers crossed borders after soda taxes, and 2018 tariffs passed into U.S. consumer prices",
+          "body": "本句虽长达 34 词但结构极清晰：破折号前为简短提问（and how 承前省略 responds to the new incentive），破折号后由 just as 一次性带出三个并列的真实历史过去时分句（pulled / crossed / passed），一口气串联起第 3、11、12 与 21 课。"
+        }
+      ]
+    },
+    "p4s4": {
+      "translation": "第三问：究竟哪一种市场失灵或信息缺口真的出了故障——从工厂排污、公共物品上的搭便车，到阿克洛夫笔下的柠檬市场。",
+      "plainExplain": "说白了：政府干预不是越多越好，也不是越少越好，先诊断市场本身到底坏没坏、坏在哪——是污染没人兜底（外部性）、没人愿掏钱修路灯（公共物品），还是二手车真假难辨（信息不对称）？对症下药才不会乱开方。这句提炼第二阶段（第 7–10 课）精髓。",
+      "readingSteps": [
+        {
+          "role": "祈使主干与宾语从句",
+          "en": "Third, ask which market failure or information gap is truly broken,",
+          "zh": "第三，问清究竟是哪类市场失灵或信息缺口真正出了问题，"
+        },
+        {
+          "role": "from ... to ... 例证跨度前半",
+          "en": "from factory pollution and free riding on public goods",
+          "zh": "从工厂排污与公共物品上的搭便车行为，"
+        },
+        {
+          "role": "from ... to ... 例证跨度后半",
+          "en": "to Akerlof's market for lemons.",
+          "zh": "到阿克洛夫提出的柠檬市场。"
+        }
+      ],
+      "vocab": [
+        {
+          "word": "failure",
+          "pos": "n.",
+          "zh": "失灵；机制失效",
+          "note": "在 market failure 中指“自由市场无法自发实现有效率配置”的特定情形，并非彻底崩溃"
+        },
+        {
+          "word": "lemon",
+          "pos": "n.",
+          "zh": "次品；暗藏毛病的二手车",
+          "note": "美式俚语兼信息经济学典故，特指外观光鲜但内里糟糕的商品"
+        }
+      ],
+      "phrases": [
+        {
+          "en": "market failure",
+          "zh": "市场失灵",
+          "note": "第二阶段总纲词汇，涵盖外部性、公共物品、垄断与信息不对称"
+        },
+        {
+          "en": "free riding",
+          "zh": "搭便车行为",
+          "note": "不付钱却享用非排他性公共物品（如路灯、国防）的经典难题"
+        },
+        {
+          "en": "from A to B",
+          "zh": "从 A 到 B（列举典型谱系）",
+          "note": "介词短语结构，把第 7、8、10 课三大代表机制收拢在同一视域内"
+        }
+      ],
+      "grammar": [
+        {
+          "label": "which 宾语从句单数一致 + from ... to ... 谱系例举",
+          "tag": "核心句法",
+          "focus": "which market failure or information gap is truly broken, from factory pollution and free riding on public goods to Akerlof's market for lemons",
+          "body": "or 连接两个单数名词短语 market failure 与 information gap，故从句谓语按就近原则用单数 is；逗号后 from ... to ... 跨度较长，先定位介词 to 就能清晰切分前后两类市场失灵案例。"
+        }
+      ]
+    },
+    "p5s1": {
+      "translation": "第四问：顺着时间线追踪均衡、反馈闭环与政策时滞会怎样展开，因为通胀预期、银行挤兑、货币政策时滞和财政乘数很少在第一回合就停下来。",
+      "plainExplain": "说白了：宏观经济不是拍一张静态照片，而是一场连环多米诺——央行今天加息要过好几个季度才真正压下物价，谣言一传开银行挤兑会自我实现，所以看宏观新闻千万别只盯第一周的反应。这句打包了第三、四阶段（第 14–21 课）的核心动态逻辑。",
+      "readingSteps": [
+        {
+          "role": "祈使主干与 how 宾语从句",
+          "en": "Fourth, trace how equilibrium, feedback loops, and lags unfold over time,",
+          "zh": "第四，追踪均衡、反馈闭环和时滞如何随时间展开，"
+        },
+        {
+          "role": "原因从句四项并列主语",
+          "en": "because inflation expectations, bank runs, monetary lags, and fiscal multipliers",
+          "zh": "因为通胀预期、银行挤兑、货币时滞与财政乘数"
+        },
+        {
+          "role": "原因从句谓语",
+          "en": "rarely end at round one.",
+          "zh": "很少在第一回合就画上句号。"
+        }
+      ],
+      "vocab": [
+        {
+          "word": "unfold",
+          "pos": "v.",
+          "zh": "逐步展开；陆续显现",
+          "note": "形象描绘动态链条随时间一环接一环推演的过程"
+        },
+        {
+          "word": "lag",
+          "pos": "n.",
+          "zh": "时滞；延迟效应",
+          "note": "宏观政策关键词，指利率或财政动作从出台到真正影响实体经济之间的时间差"
+        }
+      ],
+      "phrases": [
+        {
+          "en": "feedback loops",
+          "zh": "反馈闭环；自我强化或纠偏的循环机制",
+          "note": "如通胀预期推高工资与物价、银行恐慌引发挤兑的循环过程"
+        },
+        {
+          "en": "bank runs",
+          "zh": "银行挤兑",
+          "note": "第 17 课核心风险：储户恐慌同时取现导致流动性枯竭"
+        },
+        {
+          "en": "fiscal multipliers",
+          "zh": "财政乘数",
+          "note": "第 20 课核心词：政府每花 1 元支出最终在全社会滚出的总需求倍数"
+        },
+        {
+          "en": "at round one",
+          "zh": "在第一回合/第一轮（即只看直接表面效应）",
+          "note": "生动借用博弈回合的比喻，提醒读者往前多推演两三步"
+        }
+      ],
+      "grammar": [
+        {
+          "label": "双层多并列主语 + 否定频率副词 rarely 限定",
+          "tag": "限定词避坑",
+          "focus": "because inflation expectations, bank runs, monetary lags, and fiscal multipliers rarely end at round one",
+          "body": "前后两个从句分别包含三项与四项并列宏观术语，谓语 unfold 和 end 均用复数原形；副词 rarely（很少）而非 never，留出严谨分寸，强调宏观传导几乎总是多轮动态过程。"
+        }
+      ]
+    },
+    "p5s2": {
+      "translation": "第五问：在把某一项研究当成放之四海而皆准的铁律之前，先问清楚实证证据——以及它的适用边界——到底证明了什么。",
+      "plainExplain": "说白了：看到热搜写“最新经济学研究证明某某政策绝对有效”，先别急着转发，问一句“它是在哪批人、什么条件下测出来的？换个环境还灵吗？”。这句立起五问清单里最能防忽悠的最后一关。",
+      "readingSteps": [
+        {
+          "role": "祈使主干与 what 从句",
+          "en": "Fifth, ask what empirical evidence—and its boundary—actually shows",
+          "zh": "第五，追问实证证据——及其边界——究竟说明了什么，"
+        },
+        {
+          "role": "before 动名词时间状语",
+          "en": "before treating one study as a universal law.",
+          "zh": "在把单项研究当成普遍法则之前。"
+        }
+      ],
+      "vocab": [
+        {
+          "word": "empirical",
+          "pos": "adj.",
+          "zh": "实证的；基于观察与真实数据的",
+          "note": "与 pure theoretical（纯理论推导）相对，指靠真实世界数据与实验检验得出的证据"
+        },
+        {
+          "word": "universal",
+          "pos": "adj.",
+          "zh": "普遍适用的；放之四海而皆准的",
+          "note": "常与 law 搭配，经济学警示切勿把局部数据过度拔高为普适规律"
+        }
+      ],
+      "phrases": [
+        {
+          "en": "empirical evidence",
+          "zh": "实证证据",
+          "note": "现代经济学判断政策效果的核心依据，区别于纯口号或直觉猜测"
+        },
+        {
+          "en": "treat A as B",
+          "zh": "把 A 当作 B 对待",
+          "note": "固定动词搭配，放在介词 before 后变为动名词 treating"
+        }
+      ],
+      "grammar": [
+        {
+          "label": "双破折号插入补充成分 + 主谓单数一致陷阱",
+          "tag": "限定词避坑",
+          "focus": "what empirical evidence—and its boundary—actually shows",
+          "body": "破折号夹在中间的 and its boundary 属于补充插入语，不改变核心主语 empirical evidence（不可数名词）的语法单数属性，因此后面的谓语动词用第三人称单数 shows，避免误以为复数。"
+        }
+      ]
+    },
+    "p5s3": {
+      "translation": "实验室测试或局部自然实验可以分离出干净的因果关系，但在不同的制度、文化或宏观经济阶段下，它的效果可能会缩小甚至反转。",
+      "plainExplain": "说白了：在某个州、某家工厂做出的实验虽然因果很干净（内部效度高），但照搬到另一个制度完全不同、经济正处衰退或过热的地方，效果可能大打折扣甚至反着来（外部效度边界）。这句直击当代实证经济学最核心的方法论清醒。",
+      "readingSteps": [
+        {
+          "role": "前半主句（肯定优势）",
+          "en": "A lab test or local natural experiment can isolate clean causality,",
+          "zh": "实验室测试或局部自然实验能够分离出干净的因果关系，"
+        },
+        {
+          "role": "yet 转折主句",
+          "en": "yet its effect may shrink or flip",
+          "zh": "然而它的效果可能会缩水或反转"
+        },
+        {
+          "role": "条件介词状语",
+          "en": "under different institutions, cultures, or macroeconomic phases.",
+          "zh": "——在不同的制度、文化或宏观经济阶段之下。"
+        }
+      ],
+      "vocab": [
+        {
+          "word": "isolate",
+          "pos": "v.",
+          "zh": "分离出；排除干扰精确识别",
+          "note": "实证研究高频动词，isolate causality 指剥离混杂因素，确认究竟是 A 导致了 B"
+        },
+        {
+          "word": "causality",
+          "pos": "n.",
+          "zh": "因果关系",
+          "note": "学术核心词，区别于仅仅同时发生的 correlation（相关性）"
+        },
+        {
+          "word": "flip",
+          "pos": "v.",
+          "zh": "翻转；彻底逆转方向",
+          "note": "极其简练的口语化书面动词，形容原本正向的政策效应换了环境可能变成负向"
+        }
+      ],
+      "phrases": [
+        {
+          "en": "natural experiment",
+          "zh": "自然实验",
+          "note": "现代实证经济学王牌方法（如 2021 年诺奖表彰的最低工资跨州对照），利用现实政策边界识别因果"
+        },
+        {
+          "en": "macroeconomic phases",
+          "zh": "宏观经济周期阶段（如繁荣过热 vs 深度衰退）",
+          "note": "例如第 20 课财政乘数在衰退期与充分就业期大小截然不同"
+        }
+      ],
+      "grammar": [
+        {
+          "label": "can vs may 情态动词对称限定 + yet 强转折",
+          "tag": "限定词避坑",
+          "focus": "can isolate clean causality, yet its effect may shrink or flip under different institutions, cultures, or macroeconomic phases",
+          "body": "前半句用 can 客观肯定实验方法的识别力，后半句由 yet 转折并用情态动词 may 保持审慎边界——不是说实验一定失效，而是提示迁移到新制度与宏观周期时必须核验适用条件。"
+        }
+      ]
+    },
+    "p5s4": {
+      "translation": "正如开放获取的 CORE Econ 课程体系所强调的，严肃的经济学是将严密逻辑与历史数据结合起来，而不是替某种意识形态口号辩护。",
+      "plainExplain": "说白了：真经济学既不是无脑吹捧“市场万能”，也不是无脑吹捧“政府包办”，而是拿着逻辑推演和真实历史数据去对账，事实站在哪边就认哪边。这句用权威开源教材 CORE Econ 的治学立场收束实证精神。",
+      "readingSteps": [
+        {
+          "role": "As 非限制性定语从句",
+          "en": "As the open-access CORE Econ curriculum stresses,",
+          "zh": "正如开放获取的 CORE Econ 课程体系所强调的，"
+        },
+        {
+          "role": "主句核心做法",
+          "en": "serious economics pairs formal logic with historical data",
+          "zh": "严肃的经济学把严密逻辑与历史数据结合起来"
+        },
+        {
+          "role": "rather than 否定对比",
+          "en": "rather than defending ideological slogans.",
+          "zh": "而不是去为意识形态口号辩护。"
+        }
+      ],
+      "vocab": [
+        {
+          "word": "curriculum",
+          "pos": "n.",
+          "zh": "课程体系；教学大纲",
+          "note": "CORE Econ 是全球多所顶尖大学采用的开源现代经济学教材项目"
+        },
+        {
+          "word": "ideological",
+          "pos": "adj.",
+          "zh": "意识形态的；先入为主立场的",
+          "note": "形容不看数据、只按固定阵营先站队再找理由的争论方式"
+        }
+      ],
+      "phrases": [
+        {
+          "en": "open-access",
+          "zh": "开放获取的；免费公开的",
+          "note": "学术出版术语，表示读者可免费在线查阅原文与数据"
+        },
+        {
+          "en": "pair A with B",
+          "zh": "将 A 与 B 配对结合",
+          "note": "精准表达“理论逻辑 + 实证数据”双轮驱动，缺一不可"
+        }
+      ],
+      "grammar": [
+        {
+          "label": "As 句首引导引述从句 + 学科名词 economics 作单数主语",
+          "tag": "限定词避坑",
+          "focus": "serious economics pairs formal logic with historical data rather than defending ideological slogans",
+          "body": "句首 As 指代后面整句观点，译为“正如……所强调”；主语 economics 虽以 -s 结尾但表示单数学科名称，故谓语用第三人称单数 pairs；rather than 后的 defending 作为对照动作直接承接整个正面做法。"
+        }
+      ]
+    },
+    "p6s1": {
+      "translation": "经济学无法替你决定社会应该把更快增长置于更低不平等之上，也无法替你决定个人该选一份安稳薪水还是冒一次创意风险。",
+      "plainExplain": "说白了：学到最后一课，最清醒的一件事反而是知道经济学“管不了什么”——是要把蛋糕做大还是分得更均？是求稳还是拼一把创业？这些涉及人生偏好的选择题，经济学给不了唯一标准答案。这句开启收官段，干脆利落地画出学科边界。",
+      "readingSteps": [
+        {
+          "role": "否定主句主谓宾",
+          "en": "Economics cannot tell you",
+          "zh": "经济学无法告诉你"
+        },
+        {
+          "role": "第一个 whether 宾语从句（社会层面）",
+          "en": "whether society should value faster growth over lower inequality,",
+          "zh": "社会是否该把更快增长看得比更低不平等更重，"
+        },
+        {
+          "role": "第二个 whether 宾语从句（个人层面）",
+          "en": "or whether you should pick a safer salary over a creative risk.",
+          "zh": "或者你是否该选更稳妥的薪水而非充满创意的风险。"
+        }
+      ],
+      "vocab": [
+        {
+          "word": "inequality",
+          "pos": "n.",
+          "zh": "不平等；收入分配差距",
+          "note": "公共政策核心议题词，常与 efficiency（效率）或 growth（增长）构成权衡对"
+        },
+        {
+          "word": "value",
+          "pos": "v.",
+          "zh": "看重；赋予更高价值",
+          "note": "value A over B 固定表示“在价值排序上把 A 置于 B 之前”"
+        }
+      ],
+      "phrases": [
+        {
+          "en": "value A over B",
+          "zh": "把 A 看得比 B 更重要",
+          "note": "价值取舍表达，与后半句的 pick A over B 形成工整呼应"
+        },
+        {
+          "en": "pick A over B",
+          "zh": "舍 B 选 A；优先选择 A 而非 B",
+          "note": "比 choose 更口语生动，突出个人职业抉择时的取舍感"
+        }
+      ],
+      "grammar": [
+        {
+          "label": "双 whether 并列宾语从句 + A over B 取舍对称结构",
+          "tag": "平行结构",
+          "focus": "whether society should value faster growth over lower inequality, or whether you should pick a safer salary over a creative risk",
+          "body": "tell you 后用 or 连接两个平行的 whether 宾语从句，分别对应宏观公共选择与微观人生选择；两句内部均采用“动词 + A + over + B”句式，清晰点出无法用纯公式代劳的价值权衡。"
+        }
+      ]
+    },
+    "p6s2": {
+      "translation": "那些价值判断属于选民、家庭和个人，而不属于电子表格。",
+      "plainExplain": "说白了：算盘和表格只能替你把账算明白，最后拍板“我到底更在乎什么”的权利永远在活生生的人手里。这句用极短的 12 词斩钉截铁定调，反衬出前后的节奏张力。",
+      "readingSteps": [
+        {
+          "role": "主句主谓",
+          "en": "Those value judgments belong",
+          "zh": "那些价值判断归属于"
+        },
+        {
+          "role": "肯定归属对象",
+          "en": "to voters, families, and individuals,",
+          "zh": "选民、家庭和个人，"
+        },
+        {
+          "role": "否定对照短语",
+          "en": "not to spreadsheets.",
+          "zh": "而不属于电子表格。"
+        }
+      ],
+      "vocab": [
+        {
+          "word": "spreadsheet",
+          "pos": "n.",
+          "zh": "电子表格（如 Excel，转喻纯数字计算）",
+          "note": "用具体工具转喻“纯量化模型”，让短句格外有画面感"
+        },
+        {
+          "word": "judgment",
+          "pos": "n.",
+          "zh": "判断；价值裁断",
+          "note": "美式拼写为 judgment（英式常见 judgement），value judgment 为伦理与经济学固定搭配"
+        }
+      ],
+      "phrases": [
+        {
+          "en": "value judgments",
+          "zh": "价值判断（规范经济学领域）",
+          "note": "区分于可证伪的“实证事实判断（positive statements）”，回答的是“应该怎样”"
+        },
+        {
+          "en": "belong to ... not to ...",
+          "zh": "属于……而不属于……",
+          "note": "重复介词 to 强化对比边界，短促有力"
+        }
+      ],
+      "grammar": [
+        {
+          "label": "指示代词回指 + 省略谓语的否定对照结构",
+          "tag": "指代",
+          "focus": "Those value judgments belong to voters, families, and individuals, not to spreadsheets",
+          "body": "句首 Those value judgments 直接回指 P6S1 中的两道社会与个人取舍题；逗号后 not to spreadsheets 承前省略了主语与谓语 (they do not belong)，依靠极简句长强化语气冲击力。"
+        }
+      ]
+    },
+    "p6s3": {
+      "translation": "经济学真正交给你的是一张更清晰的权衡地图：隐性成本由谁买单、哪些激励在暗中扭转行为，以及一条诱人的捷径后会跟着怎样的反馈。",
+      "plainExplain": "说白了：经济学不替你做决定，但它帮你把路上的暗礁和收费站全标在地图上——走了这条“捷径”会花掉谁的钱、诱发谁钻空子、三个月后会招来什么连锁反应，让你明明白白做选择。这句完整回应全课程的核心价值。",
+      "readingSteps": [
+        {
+          "role": "What 主语从句",
+          "en": "What economics gives you",
+          "zh": "经济学能给你的"
+        },
+        {
+          "role": "主句系表结构",
+          "en": "is a clearer map of trade-offs:",
+          "zh": "是一张更清晰的权衡地图："
+        },
+        {
+          "role": "冒号后三项并列疑问同位语从句",
+          "en": "who pays hidden costs, which incentives bend behavior, and what feedback follows a tempting shortcut.",
+          "zh": "即谁在承担隐性成本、哪些激励在改变行为，以及诱人捷径之后会跟着什么反馈。"
+        }
+      ],
+      "vocab": [
+        {
+          "word": "bend",
+          "pos": "v.",
+          "zh": "扭转；使转向",
+          "note": "比 change 更有力学画面感，形容激励像磁场一样悄悄把人的选择掰弯"
+        },
+        {
+          "word": "tempting",
+          "pos": "adj.",
+          "zh": "诱人的；看似省事讨巧的",
+          "note": "形容限价、乱印钞、刷单一 KPI 这类表面立竿见影却暗藏反噬的政策捷径"
+        }
+      ],
+      "phrases": [
+        {
+          "en": "map of trade-offs",
+          "zh": "权衡取舍地图",
+          "note": "比喻经济学工具不替人选终点，但把每条路的代价与弯道标得清清楚楚"
+        },
+        {
+          "en": "tempting shortcut",
+          "zh": "诱人的捷径",
+          "note": "精妙概括民粹口号或短视理财方案中“只给甜头不提代价”的陷阱"
+        }
+      ],
+      "grammar": [
+        {
+          "label": "What 主语从句聚焦 + 冒号展开三项平行名词性从句",
+          "tag": "平行结构",
+          "focus": "What economics gives you is a clearer map of trade-offs: who pays hidden costs, which incentives bend behavior, and what feedback follows a tempting shortcut",
+          "body": "句首 What economics gives you 作单数主语从句（谓语用 is），与前两句“经济学不能做什么”形成一抑一扬；冒号后用 who / which / what 引导三组完全对称的陈述语序从句，具象拆解“权衡地图”的三块核心内容。"
+        }
+      ]
+    },
+    "p6s4": {
+      "translation": "带着这五个问题去读明天的新闻、去做你人生的下一个重大决定，你就能在行动之前看清故事里那看不见的另一半。",
+      "plainExplain": "说白了：合上这 24 课后，真正留在脑子里的不是一堆曲线名词，而是动身前多问这五句的习惯——看清台面上之外那一半没被说出来的代价与反馈，就已经比绝大多数人清醒了。这句与第 1 段的“看得见与看不见”首尾呼应，圆满收官。",
+      "readingSteps": [
+        {
+          "role": "祈使条件分句",
+          "en": "Carry those five questions into tomorrow's news and your next major decision,",
+          "zh": "带着这五个问题走进明天的新闻和你下一个重大决定，"
+        },
+        {
+          "role": "and 引出结果主句",
+          "en": "and you will spot the unseen half",
+          "zh": "你就会识破那看不见的另一半"
+        },
+        {
+          "role": "before 动名词时间状语",
+          "en": "before acting.",
+          "zh": "——在采取行动之前。"
+        }
+      ],
+      "vocab": [
+        {
+          "word": "unseen",
+          "pos": "adj.",
+          "zh": "看不见的；隐性的",
+          "note": "精准回扣第 1 段巴斯夏名篇“That Which Is Not Seen”，完成全篇首尾闭环"
+        },
+        {
+          "word": "major",
+          "pos": "adj.",
+          "zh": "重大的；关键性的",
+          "note": "修饰 decision，指求学、换工作、买房、大额投资等牵动长期走势的抉择"
+        }
+      ],
+      "phrases": [
+        {
+          "en": "carry ... into ...",
+          "zh": "把（思维/习惯）带进……场景中运用",
+          "note": "动词搭配，强调用进真实生活而非停留在课堂笔记里"
+        },
+        {
+          "en": "the unseen half",
+          "zh": "看不见的另一半（隐性代价与二阶后果）",
+          "note": "凝练指代新闻与决策中常被忽略的反事实代价与行为反馈"
+        }
+      ],
+      "grammar": [
+        {
+          "label": "“祈使句 + and + will 结果句” + before 动名词省略结构",
+          "tag": "核心句法",
+          "focus": "Carry those five questions into tomorrow's news and your next major decision, and you will spot the unseen half before acting",
+          "body": "本句以祈使句 Carry... 代替 If you carry...，经由 and 衔接将来时主句 you will spot...，语气干脆有力；句末 before acting 省去重复主语 (before you act)，简洁利落地为全套 24 课画下句号。"
+        }
+      ]
+    }
+  },
+  "visuals": [
+    {
+      "id": "econ-news-diagnostic-lab",
+      "title": "五步经济学新闻拆解器：透视“看得见”与“看不见”的后果",
+      "kind": "interactive",
+      "badge": "交互诊断",
+      "anchorPara": "P4",
+      "summary": "先任选一条常见财经/政策新闻，再逐一点开五步经济学诊断问题，对比“新闻头条拍到的表象”与“经济学穿透后的隐性代价、激励适应与实证边界”。",
+      "height": 430,
+      "css": "\n.diag{display:flex;flex-direction:column;gap:10px;padding:10px;color:var(--foreground);font-family:-apple-system,BlinkMacSystemFont,'PingFang SC',sans-serif;}\n.sec-label{font-size:11px;font-weight:700;color:var(--muted-foreground);letter-spacing:.2px;}\n.case-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:6px;}\n.case-btn{min-height:38px;padding:6px 9px;border-radius:9px;border:1px solid var(--border);background:var(--card);color:var(--foreground);font-size:11.5px;font-weight:600;text-align:left;cursor:pointer;line-height:1.35;transition:all .15s;}\n.case-btn.on{background:color-mix(in srgb,var(--primary) 14%,var(--card));border-color:var(--primary);color:var(--primary);}\n.headline-box{padding:9px 11px;border-radius:9px;border:1px solid var(--border);background:var(--secondary);font-size:12px;line-height:1.5;}\n.headline-tag{display:inline-block;padding:1px 6px;border-radius:999px;font-size:10px;font-weight:700;background:color-mix(in srgb,var(--warning) 18%,transparent);color:var(--warning);margin-right:6px;}\n.q-row{display:flex;flex-wrap:wrap;gap:5px;}\n.q-btn{flex:1;min-width:92px;min-height:34px;padding:5px 8px;border-radius:8px;border:1px solid var(--border);background:var(--card);color:var(--muted-foreground);font-size:11px;font-weight:650;cursor:pointer;transition:all .15s;}\n.q-btn.on{background:var(--primary);border-color:var(--primary);color:var(--primary-foreground);}\n.compare{display:grid;grid-template-columns:1fr 1fr;gap:8px;}\n.pane-card{padding:10px;border-radius:10px;border:1px solid var(--border);background:var(--card);display:flex;flex-direction:column;gap:5px;}\n.pane-card.seen{border-top:3px solid var(--warning);}\n.pane-card.unseen{border-top:3px solid var(--success);background:color-mix(in srgb,var(--success) 6%,var(--card));}\n.pane-title{font-size:11.5px;font-weight:700;}\n.pane-card.seen .pane-title{color:var(--warning);}\n.pane-card.unseen .pane-title{color:var(--success);}\n.pane-body{font-size:12px;line-height:1.58;color:var(--foreground);}\n.meta-bar{display:flex;justify-content:space-between;align-items:center;gap:8px;flex-wrap:wrap;padding:7px 10px;border-radius:8px;background:color-mix(in srgb,var(--primary) 8%,transparent);border:1px solid color-mix(in srgb,var(--primary) 26%,var(--border));font-size:11.5px;}\n.next-q{min-height:32px;padding:4px 11px;border-radius:8px;border:1px solid var(--primary);background:var(--primary);color:var(--primary-foreground);font-size:11.5px;font-weight:600;cursor:pointer;}\n.note{margin:0;font-size:10.5px;color:var(--muted-foreground);}\n@media (max-width:440px){.case-grid,.compare{grid-template-columns:1fr;}}\n",
+      "html": "\n<div class=\"diag\">\n  <div class=\"sec-label\">第一步：选一条现实财经／政策新闻（默认：灾后重建拉动 GDP）</div>\n  <div class=\"case-grid\" id=\"caseGrid\" role=\"group\" aria-label=\"选择新闻案例\">\n    <button type=\"button\" data-c=\"storm\" class=\"case-btn on\">① 飓风后修屋顶订单暴涨，GDP 走高</button>\n    <button type=\"button\" data-c=\"rent\" class=\"case-btn\">② 全面收紧房租上限，保护租客钱包</button>\n    <button type=\"button\" data-c=\"kpi\" class=\"case-btn\">③ 拨款与升迁只盯单一分数／账面 GDP</button>\n    <button type=\"button\" data-c=\"tariff\" class=\"case-btn\">④ 对进口商品加征关税，保护本土产业</button>\n  </div>\n\n  <div class=\"headline-box\" id=\"headlineBox\"></div>\n\n  <div class=\"sec-label\">第二步：切换五问诊断清单，逐层透视</div>\n  <div class=\"q-row\" id=\"qRow\" role=\"group\" aria-label=\"选择五步诊断问题\">\n    <button type=\"button\" data-q=\"0\" class=\"q-btn on\">1. 成本与边际</button>\n    <button type=\"button\" data-q=\"1\" class=\"q-btn\">2. 激励与适应</button>\n    <button type=\"button\" data-q=\"2\" class=\"q-btn\">3. 失灵与信息</button>\n    <button type=\"button\" data-q=\"3\" class=\"q-btn\">4. 均衡与时滞</button>\n    <button type=\"button\" data-q=\"4\" class=\"q-btn\">5. 证据与边界</button>\n  </div>\n\n  <div class=\"compare\">\n    <div class=\"pane-card seen\">\n      <div class=\"pane-title\">头条表象（看得见的那一半）</div>\n      <div class=\"pane-body\" id=\"seenText\"></div>\n    </div>\n    <div class=\"pane-card unseen\">\n      <div class=\"pane-title\">经济学透视（看不见与适应性反馈）</div>\n      <div class=\"pane-body\" id=\"unseenText\"></div>\n    </div>\n  </div>\n\n  <div class=\"meta-bar\">\n    <span id=\"courseRef\"></span>\n    <button type=\"button\" id=\"nextQ\" class=\"next-q\">下一问 →</button>\n  </div>\n  <p class=\"note\">说明：案例均对应正文及本课程前 23 课引用的经典文献与真实政策现象（Bastiat 1850、Lucas 1976、Goodhart 1975 及租金/税收/关税研究）。</p>\n</div>\n",
+      "js": "\nconst DATA = {\n  storm: {\n    headline: '<span class=\"headline-tag\">破窗谬误</span>「风暴过后建材与施工订单大增，本季度建筑业拉动 GDP 意外走高！」',\n    steps: [\n      { ref: '对应：第 01–02 课（机会成本与边际）+ Bastiat 1850', seen: '施工队和玻璃匠拿到真实订单，账面交易额（GDP）立刻上升。', unseen: '居民被迫花掉原本用于买鞋、旅游或投资的积蓄；社会总流量没变，却净损了原本完好的屋顶与财富。' },\n      { ref: '对应：第 03 课（激励）+ Lucas 1976', seen: '灾后重建补助帮受灾户迅速修复房屋，看起来人人受惠。', unseen: '若保险或救灾补贴长期不区分高危地带风险，反而可能激励更多人在易受灾海岸线反复建房。' },\n      { ref: '对应：第 07–10 课（市场失灵与保险）', seen: '媒体把所有维修开支一概算成市场繁荣。', unseen: '真正该问的是：私人灾害保险是否存在信息不对称或道德风险，公共防灾堤坝这类公共物品是否投入不足？' },\n      { ref: '对应：第 13、19–20 课（GDP 盲区与动态周期）', seen: '单看当季 GDP 增速曲线，仿佛灾难制造了一波小繁荣。', unseen: 'GDP 只统计当期产出流量而不扣减资产存量折旧；短期建材涨价与劳动力紧张还会挤出其他正常建设。' },\n      { ref: '对应：第 24 课（实证边界与 CORE Econ）', seen: '把某地区灾后建筑业短期反弹当作“灾害利好经济”的普适铁律。', unseen: '实证区分“财富净损”与“局部行业转移”：仅当重建借机把老旧低效基础设施升级成更高生产率资产时，长期才可能产生部分补偿效应。' }\n    ]\n  },\n  rent: {\n    headline: '<span class=\"headline-tag\">卢卡斯批判</span>「市府宣布冻结租金上限，预计每年为租客节省数千万美元房租！」',\n    steps: [\n      { ref: '对应：第 01–02 课（机会成本与边际供给）', seen: '现有租客当月账单立即封顶，眼前省下的美元清晰可见。', unseen: '边际上，愿意新建或出租房屋的房东收益被压低，未拿到低价房源的新来租客被迫承担更高寻房与通勤代价。' },\n      { ref: '对应：第 03、11 课（旧金山房东撤租案例）+ Lucas 1976', seen: '按旧规则下的出租房数量直接乘以限租降幅，推算出巨额租客红利。', unseen: '房东不是台球！旧金山实证显示，租金管制下房东将大量出租房改造转售或转为自住，长期反而收缩了租赁供给。' },\n      { ref: '对应：第 07–10 课（真正病灶在哪）', seen: '把高房租全归咎于房东贪心，试图一纸限价令解决。', unseen: '须诊断根源：究竟是土地规划限制导致住房供给严重短缺，还是局部房东存在垄断或租约信息不透明？' },\n      { ref: '对应：第 04、11 课（短期 vs 长期均衡）', seen: '头几个月老租客实实在在少交了房租，短期效果极抢眼。', unseen: '过几年后，老房东减少维修、新供给变少、非受控房源租金飙升，市场均衡往“短缺+双轨价差”演化。' },\n      { ref: '对应：第 11、24 课（实证边界）', seen: '把一个城市的短期稳租结果推广成全国万能药。', unseen: '不同城市住房供给弹性、旧改规则与定向补贴配套各异；实证只能说明“在何种规则下谁获益、谁买单”，不能忽视长期供给反应。' }\n    ]\n  },\n  kpi: {\n    headline: '<span class=\"headline-tag\">古德哈特定律</span>「学校拨款与官员考核全面挂钩单一量化指标，效率有望立竿见影！」',\n    steps: [\n      { ref: '对应：第 01–02 课（隐性机会成本）', seen: '考核分数与账面 GDP 迅速达标，报表一片飘红。', unseen: '为了冲高单一指标，课堂放弃了难以量化的思辨与实验，地方投资挤占了真正急需的民生维护开支。' },\n      { ref: '对应：第 03 课（激励）+ Goodhart 1975', seen: '假设大家会老老实实提升真实能力来拿高分。', unseen: '指标一旦变考核目标就不再是好指标：学校狂刷应试套路，官员大建无人入住的水泥空楼，这正是面对记分牌的理性反应。' },\n      { ref: '对应：第 10 课（信息不对称）', seen: '上级以为拿到了客观透明的数字化抓手。', unseen: '代理方掌握执行细节，很容易用“做漂亮代理指标”替代“做好真实工作”，导致信息失真加剧。' },\n      { ref: '对应：第 13、24 课（多轮反馈与纠偏）', seen: '第一年报表亮眼，看似制度大获成功。', unseen: '几轮之后，空置债务累积、学生后劲不足等滞后恶果才陆续爆发，逼迫机构频繁更换新 KPI。' },\n      { ref: '对应：第 24 课（制度边界与证据）', seen: '由此得出“一切量化考核都没用”的极端结论。', unseen: '边界在于：量化指标本身有用，但必须多维度交叉检验、保留抽查与定性评估，而非把全部奖惩押在单一数字上。' }\n    ]\n  },\n  tariff: {\n    headline: '<span class=\"headline-tag\">税收与关税转嫁</span>「对进口商品大幅加征关税，让外国出口商为本土就业买单！」',\n    steps: [\n      { ref: '对应：第 01、06 课（比较优势与机会成本）', seen: '受保护的本土工厂拿到订单、宣布新增产线，新闻画面极具感染力。', unseen: '被忽略的代价是下游制造厂与普通家庭被迫为更贵原材料和日用品多掏钱，挤占了其他行业的消费与就业。' },\n      { ref: '对应：第 12、21 课（费城汽水税与 2018 关税转嫁）', seen: '税单写在外国进口货物上，直觉以为外国卖家会降价吞下全部成本。', unseen: '正如费城消费者跨城避税、2018 年美国关税大量转嫁进本国零售价一样，究竟谁掏钱取决于供需弹性与替代空间。' },\n      { ref: '对应：第 07–09 课（市场失灵与垄断）', seen: '宣称关税能一键修复所有产业短板。', unseen: '需辨别真实目标：究竟是在应对特定供应链外部性/安全风险，还是在帮缺乏竞争力的垄断企业挡住竞争？' },\n      { ref: '对应：第 14、21 课（汇率、报复与通胀传导）', seen: '第一轮只看到本土特定行业报价回升与关税财政入账。', unseen: '随后贸易伙伴反制关税、汇率波动与中间品涨价逐层传导，出口部门反而受损，通胀压力抬头。' },\n      { ref: '对应：第 21、24 课（实证证据与价值取舍）', seen: '用单一产业口号替代全面账目核算。', unseen: '实证研究能测算出关税转嫁比例与就业净得失，但“是否愿意为战略安全付出更高的消费成本”仍是需要公开权衡的价值选择。' }\n    ]\n  }\n};\n\nlet curCase = 'storm';\nlet curQ = 0;\n\nconst caseBtns = document.querySelectorAll('#caseGrid button');\nconst qBtns = document.querySelectorAll('#qRow button');\nconst headlineBox = document.getElementById('headlineBox');\nconst seenText = document.getElementById('seenText');\nconst unseenText = document.getElementById('unseenText');\nconst courseRef = document.getElementById('courseRef');\nconst nextQ = document.getElementById('nextQ');\n\nfunction render() {\n  caseBtns.forEach(b => b.classList.toggle('on', b.dataset.c === curCase));\n  qBtns.forEach(b => b.classList.toggle('on', Number(b.dataset.q) === curQ));\n  const item = DATA[curCase];\n  const step = item.steps[curQ];\n  headlineBox.innerHTML = item.headline;\n  seenText.textContent = step.seen;\n  unseenText.textContent = step.unseen;\n  courseRef.textContent = step.ref;\n  nextQ.textContent = curQ < 4 ? '切到第 ' + (curQ + 2) + ' 问 →' : '回到第 1 问 ↺';\n}\n\ncaseBtns.forEach(b => b.addEventListener('click', () => { curCase = b.dataset.c; render(); }));\nqBtns.forEach(b => b.addEventListener('click', () => { curQ = Number(b.dataset.q); render(); }));\nnextQ.addEventListener('click', () => { curQ = (curQ + 1) % 5; render(); });\n\nrender();\n"
+    },
+    {
+      "id": "econ-24-master-blueprint",
+      "title": "经济学 24 课全景总图：两大思维陷阱与五步诊断闭环",
+      "kind": "svg",
+      "badge": "思维总图",
+      "anchorPara": "P2",
+      "summary": "上方对照破窗谬误（Bastiat 1850）与适应性反噬（Lucas 1976 / Goodhart 1975）两大政策盲区；下方将全课程 01–23 课串联为五步诊断清单与清晰的价值边界。",
+      "svg": "<svg viewBox=\"0 0 560 365\" xmlns=\"http://www.w3.org/2000/svg\" font-family=\"-apple-system,BlinkMacSystemFont,'PingFang SC',sans-serif\">\n  <defs>\n    <marker id=\"arr-p\" viewBox=\"0 0 10 10\" refX=\"8\" refY=\"5\" markerWidth=\"6\" markerHeight=\"6\" orient=\"auto-start-reverse\">\n      <path d=\"M 0 1 L 10 5 L 0 9 z\" fill=\"var(--primary)\"/>\n    </marker>\n  </defs>\n\n  <!-- Top Section: Two Classic Policy Traps -->\n  <text x=\"14\" y=\"20\" font-size=\"11.5\" font-weight=\"700\" fill=\"var(--muted-foreground)\">一、为什么政策与新闻常令人误判？两大底层盲区</text>\n\n  <rect x=\"12\" y=\"28\" width=\"262\" height=\"92\" rx=\"10\" fill=\"var(--card)\" stroke=\"var(--warning)\" stroke-opacity=\"0.55\"/>\n  <rect x=\"12\" y=\"28\" width=\"262\" height=\"24\" rx=\"10\" fill=\"var(--warning)\" fill-opacity=\"0.14\"/>\n  <text x=\"24\" y=\"44\" font-size=\"11.5\" font-weight=\"700\" fill=\"var(--warning)\">盲区 A · 破窗谬误（Bastiat 1850）</text>\n  <text x=\"24\" y=\"68\" font-size=\"10.5\" fill=\"var(--foreground)\">看得见：玻璃匠收到 6 法郎，维修订单暴涨</text>\n  <text x=\"24\" y=\"85\" font-size=\"10.5\" fill=\"var(--error)\">看不见：鞋匠丢失同一笔钱，社会净亏一扇窗</text>\n  <text x=\"24\" y=\"105\" font-size=\"10\" fill=\"var(--muted-foreground)\">当代变体：灾后重建神话、显性补贴、关税头条</text>\n\n  <rect x=\"286\" y=\"28\" width=\"262\" height=\"92\" rx=\"10\" fill=\"var(--card)\" stroke=\"var(--error)\" stroke-opacity=\"0.55\"/>\n  <rect x=\"286\" y=\"28\" width=\"262\" height=\"24\" rx=\"10\" fill=\"var(--error)\" fill-opacity=\"0.12\"/>\n  <text x=\"298\" y=\"44\" font-size=\"11.5\" font-weight=\"700\" fill=\"var(--error)\">盲区 B · 政策适应（Lucas / Goodhart）</text>\n  <text x=\"298\" y=\"68\" font-size=\"10.5\" fill=\"var(--foreground)\">人不是台球：规则一改，预期与行为同步调整</text>\n  <text x=\"298\" y=\"85\" font-size=\"10.5\" fill=\"var(--error)\">古德哈特定律：指标一旦变考核目标即刻失真</text>\n  <text x=\"298\" y=\"105\" font-size=\"10\" fill=\"var(--muted-foreground)\">当代变体：唯分数应试刷题、唯 GDP 水泥空城</text>\n\n  <!-- Middle Section: 5-Question Diagnostic Checklist across 24 lessons -->\n  <text x=\"14\" y=\"142\" font-size=\"11.5\" font-weight=\"700\" fill=\"var(--muted-foreground)\">二、全课程 24 课浓缩：五步经济学诊断清单</text>\n\n  <!-- Step 1 -->\n  <rect x=\"12\" y=\"152\" width=\"100\" height=\"148\" rx=\"9\" fill=\"var(--card)\" stroke=\"var(--primary)\" stroke-opacity=\"0.45\"/>\n  <rect x=\"12\" y=\"152\" width=\"100\" height=\"24\" rx=\"9\" fill=\"var(--primary)\" fill-opacity=\"0.14\"/>\n  <text x=\"62\" y=\"168\" text-anchor=\"middle\" font-size=\"11\" font-weight=\"700\" fill=\"var(--primary)\">1. 成本与边际</text>\n  <text x=\"62\" y=\"188\" text-anchor=\"middle\" font-size=\"9.5\" font-weight=\"700\" fill=\"var(--muted-foreground)\">第 01–02 课</text>\n  <text x=\"20\" y=\"209\" font-size=\"10\" fill=\"var(--foreground)\">看不见的</text>\n  <text x=\"20\" y=\"223\" font-size=\"10\" fill=\"var(--foreground)\">机会成本是</text>\n  <text x=\"20\" y=\"237\" font-size=\"10\" fill=\"var(--foreground)\">什么？边际</text>\n  <text x=\"20\" y=\"251\" font-size=\"10\" fill=\"var(--foreground)\">增量划不划</text>\n  <text x=\"20\" y=\"265\" font-size=\"10\" fill=\"var(--foreground)\">算？</text>\n  <text x=\"20\" y=\"287\" font-size=\"9.5\" fill=\"var(--muted-foreground)\">避开沉没成本</text>\n\n  <line x1=\"112\" y1=\"226\" x2=\"120\" y2=\"226\" stroke=\"var(--primary)\" stroke-width=\"1.4\" marker-end=\"url(#arr-p)\"/>\n\n  <!-- Step 2 -->\n  <rect x=\"121\" y=\"152\" width=\"100\" height=\"148\" rx=\"9\" fill=\"var(--card)\" stroke=\"var(--primary)\" stroke-opacity=\"0.45\"/>\n  <rect x=\"121\" y=\"152\" width=\"100\" height=\"24\" rx=\"9\" fill=\"var(--primary)\" fill-opacity=\"0.14\"/>\n  <text x=\"171\" y=\"168\" text-anchor=\"middle\" font-size=\"11\" font-weight=\"700\" fill=\"var(--primary)\">2. 激励与回应</text>\n  <text x=\"171\" y=\"188\" text-anchor=\"middle\" font-size=\"9.5\" font-weight=\"700\" fill=\"var(--muted-foreground)\">第 03/11–12/21</text>\n  <text x=\"129\" y=\"209\" font-size=\"10\" fill=\"var(--foreground)\">谁会改行为？</text>\n  <text x=\"129\" y=\"224\" font-size=\"9.5\" fill=\"var(--muted-foreground)\">• 旧金山房东</text>\n  <text x=\"129\" y=\"239\" font-size=\"9.5\" fill=\"var(--muted-foreground)\">• 费城跨城购</text>\n  <text x=\"129\" y=\"254\" font-size=\"9.5\" fill=\"var(--muted-foreground)\">• 2018 关税</text>\n  <text x=\"137\" y=\"268\" font-size=\"9.5\" fill=\"var(--muted-foreground)\">转嫁物价</text>\n  <text x=\"129\" y=\"287\" font-size=\"9.5\" fill=\"var(--primary)\">人会见招拆招</text>\n\n  <line x1=\"221\" y1=\"226\" x2=\"229\" y2=\"226\" stroke=\"var(--primary)\" stroke-width=\"1.4\" marker-end=\"url(#arr-p)\"/>\n\n  <!-- Step 3 -->\n  <rect x=\"230\" y=\"152\" width=\"100\" height=\"148\" rx=\"9\" fill=\"var(--card)\" stroke=\"var(--primary)\" stroke-opacity=\"0.45\"/>\n  <rect x=\"230\" y=\"152\" width=\"100\" height=\"24\" rx=\"9\" fill=\"var(--primary)\" fill-opacity=\"0.14\"/>\n  <text x=\"280\" y=\"168\" text-anchor=\"middle\" font-size=\"11\" font-weight=\"700\" fill=\"var(--primary)\">3. 失灵与信息</text>\n  <text x=\"280\" y=\"188\" text-anchor=\"middle\" font-size=\"9.5\" font-weight=\"700\" fill=\"var(--muted-foreground)\">第 07–10 课</text>\n  <text x=\"238\" y=\"209\" font-size=\"10\" fill=\"var(--foreground)\">到底坏在哪？</text>\n  <text x=\"238\" y=\"224\" font-size=\"9.5\" fill=\"var(--muted-foreground)\">• 排污外部性</text>\n  <text x=\"238\" y=\"239\" font-size=\"9.5\" fill=\"var(--muted-foreground)\">• 公共搭便车</text>\n  <text x=\"238\" y=\"254\" font-size=\"9.5\" fill=\"var(--muted-foreground)\">• 垄断定价权</text>\n  <text x=\"238\" y=\"269\" font-size=\"9.5\" fill=\"var(--muted-foreground)\">• 柠檬市场</text>\n  <text x=\"238\" y=\"287\" font-size=\"9.5\" fill=\"var(--primary)\">先确诊再开方</text>\n\n  <line x1=\"330\" y1=\"226\" x2=\"338\" y2=\"226\" stroke=\"var(--primary)\" stroke-width=\"1.4\" marker-end=\"url(#arr-p)\"/>\n\n  <!-- Step 4 -->\n  <rect x=\"339\" y=\"152\" width=\"100\" height=\"148\" rx=\"9\" fill=\"var(--card)\" stroke=\"var(--primary)\" stroke-opacity=\"0.45\"/>\n  <rect x=\"339\" y=\"152\" width=\"100\" height=\"24\" rx=\"9\" fill=\"var(--primary)\" fill-opacity=\"0.14\"/>\n  <text x=\"389\" y=\"168\" text-anchor=\"middle\" font-size=\"11\" font-weight=\"700\" fill=\"var(--primary)\">4. 均衡与时滞</text>\n  <text x=\"389\" y=\"188\" text-anchor=\"middle\" font-size=\"9.5\" font-weight=\"700\" fill=\"var(--muted-foreground)\">第 14–21 课</text>\n  <text x=\"347\" y=\"209\" font-size=\"10\" fill=\"var(--foreground)\">第二轮怎样？</text>\n  <text x=\"347\" y=\"224\" font-size=\"9.5\" fill=\"var(--muted-foreground)\">• 通胀预期</text>\n  <text x=\"347\" y=\"239\" font-size=\"9.5\" fill=\"var(--muted-foreground)\">• 银行挤兑</text>\n  <text x=\"347\" y=\"254\" font-size=\"9.5\" fill=\"var(--muted-foreground)\">• 货币时滞</text>\n  <text x=\"347\" y=\"269\" font-size=\"9.5\" fill=\"var(--muted-foreground)\">• 财政乘数</text>\n  <text x=\"347\" y=\"287\" font-size=\"9.5\" fill=\"var(--primary)\">别停在首轮</text>\n\n  <line x1=\"439\" y1=\"226\" x2=\"447\" y2=\"226\" stroke=\"var(--primary)\" stroke-width=\"1.4\" marker-end=\"url(#arr-p)\"/>\n\n  <!-- Step 5 -->\n  <rect x=\"448\" y=\"152\" width=\"100\" height=\"148\" rx=\"9\" fill=\"var(--card)\" stroke=\"var(--success)\" stroke-opacity=\"0.55\"/>\n  <rect x=\"448\" y=\"152\" width=\"100\" height=\"24\" rx=\"9\" fill=\"var(--success)\" fill-opacity=\"0.14\"/>\n  <text x=\"498\" y=\"168\" text-anchor=\"middle\" font-size=\"11\" font-weight=\"700\" fill=\"var(--success)\">5. 证据与边界</text>\n  <text x=\"498\" y=\"188\" text-anchor=\"middle\" font-size=\"9.5\" font-weight=\"700\" fill=\"var(--muted-foreground)\">CORE Econ</text>\n  <text x=\"456\" y=\"209\" font-size=\"10\" fill=\"var(--foreground)\">数据说了啥？</text>\n  <text x=\"456\" y=\"224\" font-size=\"9.5\" fill=\"var(--muted-foreground)\">• 区分实验与</text>\n  <text x=\"464\" y=\"238\" font-size=\"9.5\" fill=\"var(--muted-foreground)\">普适铁律</text>\n  <text x=\"456\" y=\"254\" font-size=\"9.5\" fill=\"var(--muted-foreground)\">• 查制度文化</text>\n  <text x=\"464\" y=\"268\" font-size=\"9.5\" fill=\"var(--muted-foreground)\">与周期阶段</text>\n  <text x=\"456\" y=\"287\" font-size=\"9.5\" fill=\"var(--success)\">逻辑配数据</text>\n\n  <!-- Bottom Boundary Banner -->\n  <rect x=\"12\" y=\"312\" width=\"536\" height=\"42\" rx=\"9\" fill=\"var(--secondary)\" stroke=\"var(--border)\"/>\n  <text x=\"280\" y=\"330\" text-anchor=\"middle\" font-size=\"11.5\" font-weight=\"700\" fill=\"var(--foreground)\">终极边界：经济学画出权衡地图，价值判断属于人而非表格</text>\n  <text x=\"280\" y=\"346\" text-anchor=\"middle\" font-size=\"10.5\" fill=\"var(--muted-foreground)\">要更快增长还是更低不平等、要稳妥薪水还是创意冒险，答案由选民、家庭与你自己决定</text>\n</svg>"
+    }
+  ],
+  "queued": true,
+  "answers": {},
+  "notes": [],
+  "addedAt": "2026-12-21T00:33:36.725977+08:00"
+}

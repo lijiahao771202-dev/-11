@@ -1,0 +1,403 @@
+{
+  "id": "article-game-psychology-009-dictation-01",
+  "title": "第 9 课听写｜信任博弈与互惠心理",
+  "level": "其他",
+  "articleId": "knowledge-game-psychology-009",
+  "modes": [
+    "dictation"
+  ],
+  "requestedAt": "2026-12-19T13:08:18+08:00",
+  "authorship": {
+    "assistant": "Antigravity"
+  },
+  "learnerRationale": "依用户 2026-12-19 明确要求为第 9 课准备 6 道仅听写题。参考 2026-12-18 评估（第 8 课听写首检提示可重点复查单复数、三单/过去式词尾与常用短语边界），选句覆盖 no chance to、zero incentive、while 百分比对照、被动动名词主语、watch cues 与 afford to go first，长度 16–20 词，保留 only / roughly / about / not 等全部限定条件。",
+  "source": {
+    "kind": "article-adaptation",
+    "materialLabel": "The Trust Game: When Do People Risk Going First?",
+    "path": "readings/knowledge-game-psychology-009.json",
+    "page": "P1–P6"
+  },
+  "questions": [
+    {
+      "id": "q1",
+      "english": "Imagine handing part of your money to a stranger with no contract and no chance to meet again.",
+      "chinese": "想象一下，在没有合同也没有再见面机会的情况下，把一部分钱交给一个陌生人。",
+      "dictationChunks": [
+        {
+          "start": 0,
+          "end": 2,
+          "chinese": "想象交出"
+        },
+        {
+          "start": 2,
+          "end": 6,
+          "chinese": "你的一部分钱"
+        },
+        {
+          "start": 6,
+          "end": 9,
+          "chinese": "给一个陌生人"
+        },
+        {
+          "start": 9,
+          "end": 12,
+          "chinese": "在没有合同"
+        },
+        {
+          "start": 12,
+          "end": 18,
+          "chinese": "也没有再见面机会的情况下"
+        }
+      ],
+      "dictationPhonetics": [
+        {
+          "index": 1,
+          "word": "handing",
+          "ipa": "ˈhændɪŋ",
+          "source": "美式英语标准词形音标核对（依据常规词典与屈折变化发音规则；仅作单词参考音标）"
+        }
+      ],
+      "learningFocus": "Imagine + handing 动名词搭配；hand A to B；with no ... and no ... 并列否定。",
+      "adaptationReason": "将三重否定压缩为两项（合同与再见面机会），保留一次性、无保障核心条件，句长更适中。",
+      "hints": [
+        "先抓动词 imagine 后面跟的动名词形式。",
+        "后半句是两个并列的 with no 短语，注意 contract 与 chance to meet again。"
+      ],
+      "vocabulary": [
+        {
+          "term": "handing",
+          "meaning": "递交；转交"
+        },
+        {
+          "term": "contract",
+          "meaning": "合同；契约"
+        }
+      ],
+      "explanation": "imagine 后接动名词 handing；no chance to meet again 中不定式作后置定语。",
+      "source": {
+        "kind": "article-adaptation",
+        "materialLabel": "The Trust Game: When Do People Risk Going First?",
+        "path": "readings/knowledge-game-psychology-009.json",
+        "page": "P1",
+        "sid": "p1s1",
+        "originalEnglish": "Imagine handing a stranger part of your money with no contract, no guarantee, and no chance to meet again."
+      }
+    },
+    {
+      "id": "q2",
+      "english": "Because this game happens only once, a selfish partner has zero incentive to send even one dollar back.",
+      "chinese": "因为这个博弈只发生一次，一个自私的伙伴没有任何动力退回哪怕一美元。",
+      "dictationChunks": [
+        {
+          "start": 0,
+          "end": 6,
+          "chinese": "因为这局只发生一次"
+        },
+        {
+          "start": 6,
+          "end": 9,
+          "chinese": "一个自私的伙伴"
+        },
+        {
+          "start": 9,
+          "end": 12,
+          "chinese": "完全没有动力"
+        },
+        {
+          "start": 12,
+          "end": 18,
+          "chinese": "退回哪怕一美元"
+        }
+      ],
+      "dictationPhonetics": [],
+      "learningFocus": "happens / has 第三人称单数词尾；zero incentive to do；send ... back 短语分隔。",
+      "adaptationReason": "将 anonymous and happens only once 精简聚焦于一次性条件，保留 only / zero / even 的否定强度。",
+      "hints": [
+        "注意原因状语从句里 only once 的限定。",
+        "句末动词短语 send ... back 被金额隔开。"
+      ],
+      "vocabulary": [
+        {
+          "term": "incentive",
+          "meaning": "激励；动力"
+        },
+        {
+          "term": "send ... back",
+          "meaning": "退回；寄回"
+        }
+      ],
+      "explanation": "happens 与 has 为单数谓语；even one dollar 放在 send 和 back 中间加强否定语气。",
+      "source": {
+        "kind": "article-adaptation",
+        "materialLabel": "The Trust Game: When Do People Risk Going First?",
+        "path": "readings/knowledge-game-psychology-009.json",
+        "page": "P2",
+        "sid": "p2s2",
+        "originalEnglish": "Because the interaction is anonymous and happens only once, a selfish Player B has zero incentive to send even a single dollar back."
+      }
+    },
+    {
+      "id": "q3",
+      "english": "Across many studies, senders shared roughly half their money, while receivers returned about thirty-seven percent of the tripled sum.",
+      "chinese": "在许多研究中，发送者平均分享了大约一半的钱，而接收者退回了三倍总金额的大约百分之三十七。",
+      "dictationChunks": [
+        {
+          "start": 0,
+          "end": 3,
+          "chinese": "在许多研究中"
+        },
+        {
+          "start": 3,
+          "end": 5,
+          "chinese": "发送者分享了"
+        },
+        {
+          "start": 5,
+          "end": 9,
+          "chinese": "大约一半的钱"
+        },
+        {
+          "start": 9,
+          "end": 12,
+          "chinese": "而接收者退回了"
+        },
+        {
+          "start": 12,
+          "end": 16,
+          "chinese": "大约百分之三十七"
+        },
+        {
+          "start": 16,
+          "end": 20,
+          "chinese": "那笔三倍总金额的"
+        }
+      ],
+      "dictationPhonetics": [
+        {
+          "index": 2,
+          "word": "studies",
+          "ipa": "ˈstʌdiz",
+          "source": "美式英语标准词形音标核对（依据常规词典与屈折变化发音规则；仅作单词参考音标）"
+        }
+      ],
+      "learningFocus": "studies / senders / receivers 复数词尾；while 对比；roughly / about 与 tripled sum 分母限定。",
+      "adaptationReason": "保留 2011 荟萃分析的核心比例对比（约一半 vs 三倍总额的约 37%），将 stake/pot 简化为更直观的 money/sum。",
+      "hints": [
+        "注意复数词尾：studies、senders、receivers。",
+        "while 前后分别是两种角色的动作，结尾注意 tripled sum。"
+      ],
+      "vocabulary": [
+        {
+          "term": "roughly",
+          "meaning": "大约；粗略地"
+        },
+        {
+          "term": "tripled sum",
+          "meaning": "翻三倍后的总金额"
+        }
+      ],
+      "explanation": "while 连接前后对照；thirty-seven percent 连字符在词格中计为两个词格；分母是 tripled sum。",
+      "source": {
+        "kind": "article-adaptation",
+        "materialLabel": "The Trust Game: When Do People Risk Going First?",
+        "path": "readings/knowledge-game-psychology-009.json",
+        "page": "P3",
+        "sid": "p3s5",
+        "originalEnglish": "Across those studies, senders trusted strangers with roughly fifty percent of their stake on average, while receivers returned about thirty-seven percent of the tripled pot."
+      }
+    },
+    {
+      "id": "q4",
+      "english": "Being cheated by someone you trusted hurts more than suffering the same loss from pure bad luck.",
+      "chinese": "被你信任的人欺骗，比单纯因运气不好而承受同样损失要痛得多。",
+      "dictationChunks": [
+        {
+          "start": 0,
+          "end": 2,
+          "chinese": "被欺骗"
+        },
+        {
+          "start": 2,
+          "end": 6,
+          "chinese": "被你信任的人"
+        },
+        {
+          "start": 6,
+          "end": 9,
+          "chinese": "痛得多"
+        },
+        {
+          "start": 9,
+          "end": 13,
+          "chinese": "相比承受同样损失"
+        },
+        {
+          "start": 13,
+          "end": 17,
+          "chinese": "来自纯粹的坏运气"
+        }
+      ],
+      "dictationPhonetics": [
+        {
+          "index": 5,
+          "word": "trusted",
+          "ipa": "ˈtrʌstɪd",
+          "source": "美式英语标准词形音标核对（依据常规词典与屈折变化发音规则；仅作单词参考音标）"
+        },
+        {
+          "index": 6,
+          "word": "hurts",
+          "ipa": "hɜːrts",
+          "source": "美式英语标准词形音标核对（依据常规词典与屈折变化发音规则；仅作单词参考音标）"
+        }
+      ],
+      "learningFocus": "被动动名词主语 Being cheated 配单数 hurts；trusted 过去式；more than 对称动名词比较。",
+      "adaptationReason": "去掉前半句命名引入，直接提炼“背叛厌恶”的核心机制句，保留比较双方与程度词。",
+      "hints": [
+        "句首是被动动名词结构 Being cheated。",
+        "主语是整件事，所以谓语动词 hurts 加 -s。"
+      ],
+      "vocabulary": [
+        {
+          "term": "cheated",
+          "meaning": "被欺骗"
+        },
+        {
+          "term": "pure bad luck",
+          "meaning": "纯粹的坏运气"
+        }
+      ],
+      "explanation": "someone you trusted 省略了关系代词；hurts 为单数谓语，than 后对称接动名词 suffering。",
+      "source": {
+        "kind": "article-adaptation",
+        "materialLabel": "The Trust Game: When Do People Risk Going First?",
+        "path": "readings/knowledge-game-psychology-009.json",
+        "page": "P4",
+        "sid": "p4s4",
+        "originalEnglish": "Psychologists call this extra hesitation betrayal aversion—being cheated by someone you trusted hurts more than suffering the same loss from pure bad luck."
+      }
+    },
+    {
+      "id": "q5",
+      "english": "People do not trust blindly; they watch cues about whether others reward good faith or exploit it.",
+      "chinese": "人们不会盲目信任；他们会观察线索，看别人是回报善意还是利用善意。",
+      "dictationChunks": [
+        {
+          "start": 0,
+          "end": 5,
+          "chinese": "人们不会盲目信任"
+        },
+        {
+          "start": 5,
+          "end": 8,
+          "chinese": "他们会观察线索"
+        },
+        {
+          "start": 8,
+          "end": 11,
+          "chinese": "关于是否其他人"
+        },
+        {
+          "start": 11,
+          "end": 14,
+          "chinese": "会回报善意"
+        },
+        {
+          "start": 14,
+          "end": 17,
+          "chinese": "还是利用它"
+        }
+      ],
+      "dictationPhonetics": [
+        {
+          "index": 10,
+          "word": "others",
+          "ipa": "ˈʌðərz",
+          "source": "美式英语标准词形音标核对（依据常规词典与屈折变化发音规则；仅作单词参考音标）"
+        }
+      ],
+      "learningFocus": "trust blindly 副词；watch cues；whether ... or ... 宾语从句及代词 it 指代。",
+      "adaptationReason": "保留原句分号对照与 whether ... or ... 结构，把 tends to / the other side 略微简化以控制听写节奏。",
+      "hints": [
+        "前半句是否定：do not trust blindly。",
+        "后半句留意 cues about whether ... or ...。"
+      ],
+      "vocabulary": [
+        {
+          "term": "cues",
+          "meaning": "线索；提示信号"
+        },
+        {
+          "term": "good faith",
+          "meaning": "善意；诚意"
+        }
+      ],
+      "explanation": "watch cues about whether ... 中 whether 引导介词宾语从句，句末 it 指代 good faith。",
+      "source": {
+        "kind": "article-adaptation",
+        "materialLabel": "The Trust Game: When Do People Risk Going First?",
+        "path": "readings/knowledge-game-psychology-009.json",
+        "page": "P5",
+        "sid": "p5s4",
+        "originalEnglish": "People do not trust blindly; they watch cues about whether the other side tends to reward good faith or exploit it."
+      }
+    },
+    {
+      "id": "q6",
+      "english": "Contracts and public reviews lower the fear of betrayal so people can afford to go first.",
+      "chinese": "合同和公开评价降低了对背叛的恐惧，让人们负担得起先迈出第一步的代价。",
+      "dictationChunks": [
+        {
+          "start": 0,
+          "end": 4,
+          "chinese": "合同和公开评价"
+        },
+        {
+          "start": 4,
+          "end": 9,
+          "chinese": "降低了对背叛的恐惧"
+        },
+        {
+          "start": 9,
+          "end": 16,
+          "chinese": "让人们能承担先走一步的代价"
+        }
+      ],
+      "dictationPhonetics": [
+        {
+          "index": 3,
+          "word": "reviews",
+          "ipa": "rɪˈvjuːz",
+          "source": "美式英语标准词形音标核对（依据常规词典与屈折变化发音规则；仅作单词参考音标）"
+        }
+      ],
+      "learningFocus": "reviews 复数与动词 lower；betrayal 拼写；afford to go first 搭配。",
+      "adaptationReason": "精选结尾机制句，保留“制度降低恐惧从而促成先手”的因果链，略去 escrow accounts 降低专词负担。",
+      "hints": [
+        "主语是复数组合 Contracts and public reviews。",
+        "注意结果连词 so 后面的 afford to go first。"
+      ],
+      "vocabulary": [
+        {
+          "term": "betrayal",
+          "meaning": "背叛"
+        },
+        {
+          "term": "afford to",
+          "meaning": "负担得起（代价／风险）"
+        }
+      ],
+      "explanation": "复数主语配动词原形 lower；betrayal 后接 so 引导结果状语从句。",
+      "source": {
+        "kind": "article-adaptation",
+        "materialLabel": "The Trust Game: When Do People Risk Going First?",
+        "path": "readings/knowledge-game-psychology-009.json",
+        "page": "P6",
+        "sid": "p6s4",
+        "originalEnglish": "That is why healthy societies do not rely on goodwill alone: contracts, escrow accounts, and public reviews lower the fear of betrayal so people can afford to go first."
+      }
+    }
+  ],
+  "createdAt": "2026-12-19T13:16:25.819468+08:00",
+  "importedAt": "2026-12-19T13:16:25.819468+08:00"
+}

@@ -1,0 +1,629 @@
+{
+  "id": "article-game-psychology-008-dictation-02",
+  "title": "最后通牒博弈 · 进阶听写（8 句全景）",
+  "level": "其他",
+  "articleId": "knowledge-game-psychology-008",
+  "modes": [
+    "dictation"
+  ],
+  "requestedAt": "2026-12-18T14:06:54+08:00",
+  "authorship": {
+    "assistant": "Antigravity"
+  },
+  "learnerRationale": "2026-12-18 用户明确要求给博弈心理学第 8 课再出 8 道听写题（仅听写，不附送回译）。保留原有 3 句题组 article-game-psychology-008-dictation-01（覆盖 p1s2、p5s3、p6s2）不作修改；本新题组独立编号并精选其余 8 个核心句子（覆盖 P1–P6），结合该篇英文难度 4（偏难）反馈与学习者划线/Anki 线索（fend for themselves、retaliation 等），每句适度精简至 17–22 词并保留关键频率、程度与因果限定，同时核对全句词形音标与中文意群分块。",
+  "source": {
+    "kind": "article-adaptation",
+    "materialLabel": "The Ultimatum Game: Why People Reject Free Money to Punish Unfairness",
+    "path": "readings/knowledge-game-psychology-008.json",
+    "page": "P1–P6"
+  },
+  "questions": [
+    {
+      "id": "q1",
+      "english": "In many studies, proposers most often offer forty to fifty percent, while offers below twenty percent are rejected around half the time.",
+      "chinese": "在许多研究中，提议者最常给出百分之四十到五十，而低于百分之二十的方案大约有一半时间会被拒绝。",
+      "dictationChunks": [
+        {
+          "start": 0,
+          "end": 3,
+          "chinese": "在许多研究中"
+        },
+        {
+          "start": 3,
+          "end": 7,
+          "chinese": "提议者最常给出"
+        },
+        {
+          "start": 7,
+          "end": 11,
+          "chinese": "百分之四十到五十"
+        },
+        {
+          "start": 11,
+          "end": 16,
+          "chinese": "而低于百分之二十的方案"
+        },
+        {
+          "start": 16,
+          "end": 18,
+          "chinese": "会被拒绝"
+        },
+        {
+          "start": 18,
+          "end": 22,
+          "chinese": "大约有一半时间"
+        }
+      ],
+      "dictationPhonetics": [
+        {
+          "index": 2,
+          "word": "studies",
+          "ipa": "ˈstʌdiz",
+          "source": "美式英语标准词形音标核对（依据常规词典与屈折变化发音规则；仅作单词参考音标）"
+        },
+        {
+          "index": 3,
+          "word": "proposers",
+          "ipa": "prəˈpoʊzərz",
+          "source": "美式英语标准词形音标核对（依据常规词典与屈折变化发音规则；仅作单词参考音标）"
+        },
+        {
+          "index": 12,
+          "word": "offers",
+          "ipa": "ˈɔːfərz",
+          "source": "美式英语标准词形音标核对（依据常规词典与屈折变化发音规则；仅作单词参考音标）"
+        }
+      ],
+      "learningFocus": "most often 与 around half the time 的频率限定；while 对比；are rejected 被动语态。",
+      "adaptationReason": "省去具体学者姓名与年份，改用 In many studies 聚焦核心实验比例，保留 most often、below twenty percent 与 around half the time 的精确限定。",
+      "hints": [
+        "前半句交代常见提议比例，注意 most often。",
+        "while 后转入对比，注意被动语态 are rejected 与末尾频率短语。"
+      ],
+      "vocabulary": [
+        {
+          "term": "proposer",
+          "meaning": "提议者；提出分配方案的一方"
+        },
+        {
+          "term": "around half the time",
+          "meaning": "大约有一半时间"
+        }
+      ],
+      "explanation": "while 引导前后比例对照；offers 复数配 are rejected；most often 与 around half the time 均用于保留实验统计的真实边界。",
+      "source": {
+        "kind": "article-adaptation",
+        "materialLabel": "The Ultimatum Game: Why People Reject Free Money to Punish Unfairness",
+        "path": "readings/knowledge-game-psychology-008.json",
+        "page": "P1",
+        "sid": "p1s5",
+        "originalEnglish": "Across hundreds of replications since then, Colin Camerer’s 2003 survey shows that proposers most often offer roughly forty to fifty percent, while offers below twenty percent are rejected around half the time."
+      }
+    },
+    {
+      "id": "q2",
+      "english": "To separate genuine fairness from strategic fear, researchers removed the responder's power to reject in the dictator game.",
+      "chinese": "为了把真正的公平感与策略性担忧区分开来，研究者在独裁者博弈中移除了回应者的拒绝权。",
+      "dictationChunks": [
+        {
+          "start": 0,
+          "end": 2,
+          "chinese": "为了区分"
+        },
+        {
+          "start": 2,
+          "end": 4,
+          "chinese": "真正的公平感"
+        },
+        {
+          "start": 4,
+          "end": 7,
+          "chinese": "与策略性担忧"
+        },
+        {
+          "start": 7,
+          "end": 9,
+          "chinese": "研究者移除了"
+        },
+        {
+          "start": 9,
+          "end": 14,
+          "chinese": "回应者的拒绝权"
+        },
+        {
+          "start": 14,
+          "end": 18,
+          "chinese": "在独裁者博弈中"
+        }
+      ],
+      "dictationPhonetics": [
+        {
+          "index": 1,
+          "word": "separate",
+          "ipa": "ˈsɛpəreɪt",
+          "source": "美式英语标准词形音标核对（依据常规词典与屈折变化发音规则；仅作单词参考音标）"
+        },
+        {
+          "index": 10,
+          "word": "responder's",
+          "ipa": "rɪˈspɑːndərz",
+          "source": "美式英语标准词形音标核对（依据常规词典与屈折变化发音规则；仅作单词参考音标）"
+        }
+      ],
+      "learningFocus": "To separate A from B 目的状语与搭配；所有格 responder's；不定式 power to reject。",
+      "adaptationReason": "将 veto power 与 streamlined variant 简化为更直白的 power to reject 与 in the dictator game，保留对照实验的核心逻辑。",
+      "hints": [
+        "句首是目的不定式 To separate A from B。",
+        "主句宾语含所有格 responder's 与后置不定式 to reject。"
+      ],
+      "vocabulary": [
+        {
+          "term": "separate A from B",
+          "meaning": "把 A 和 B 区分开"
+        },
+        {
+          "term": "dictator game",
+          "meaning": "独裁者博弈"
+        }
+      ],
+      "explanation": "To separate... from... 说明实验设计目的（动词 separate 读 /ˈsɛpəreɪt/）；responder's power to reject 指回应者的否决权。",
+      "source": {
+        "kind": "article-adaptation",
+        "materialLabel": "The Ultimatum Game: Why People Reject Free Money to Punish Unfairness",
+        "path": "readings/knowledge-game-psychology-008.json",
+        "page": "P2",
+        "sid": "p2s2",
+        "originalEnglish": "To separate genuine fairness norms from strategic fear, researchers removed the responder’s veto power in a streamlined variant called the dictator game."
+      }
+    },
+    {
+      "id": "q3",
+      "english": "In later experiments, average offers dropped sharply once the other player could no longer punish a stingy split.",
+      "chinese": "在后来的实验中，一旦另一方不再能惩罚吝啬的分配方案，平均出价便大幅下降。",
+      "dictationChunks": [
+        {
+          "start": 0,
+          "end": 3,
+          "chinese": "在后来的实验中"
+        },
+        {
+          "start": 3,
+          "end": 5,
+          "chinese": "平均出价"
+        },
+        {
+          "start": 5,
+          "end": 7,
+          "chinese": "大幅下降"
+        },
+        {
+          "start": 7,
+          "end": 11,
+          "chinese": "一旦另一方玩家"
+        },
+        {
+          "start": 11,
+          "end": 15,
+          "chinese": "不再能够惩罚"
+        },
+        {
+          "start": 15,
+          "end": 18,
+          "chinese": "吝啬的分配方案"
+        }
+      ],
+      "dictationPhonetics": [
+        {
+          "index": 4,
+          "word": "offers",
+          "ipa": "ˈɔːfərz",
+          "source": "美式英语标准词形音标核对（依据常规词典与屈折变化发音规则；仅作单词参考音标）"
+        }
+      ],
+      "learningFocus": "dropped sharply 程度动词搭配；once 引导条件/时间从句；no longer 否定变化。",
+      "adaptationReason": "去掉 1986/1994 年多位学者姓名，将 retaliate 改为更直观的 punish a stingy split，保留独裁者博弈中平均出价骤降的因果。",
+      "hints": [
+        "主句是 average offers dropped sharply。",
+        "once 引导从句，注意 could no longer punish 的否定结构。"
+      ],
+      "vocabulary": [
+        {
+          "term": "drop sharply",
+          "meaning": "大幅下降"
+        },
+        {
+          "term": "stingy",
+          "meaning": "吝啬的；小气的"
+        }
+      ],
+      "explanation": "once 引出关键条件变化（对方失去惩罚权），could no longer punish 清晰交代出价骤降的原因。",
+      "source": {
+        "kind": "article-adaptation",
+        "materialLabel": "The Ultimatum Game: Why People Reject Free Money to Punish Unfairness",
+        "path": "readings/knowledge-game-psychology-008.json",
+        "page": "P2",
+        "sid": "p2s3",
+        "originalEnglish": "In landmark experiments by Daniel Kahneman, Jack Knetsch, and Richard Thaler in 1986—and later refined by Robert Forsythe and colleagues in 1994—average transfers dropped sharply once the recipient could no longer retaliate."
+      }
+    },
+    {
+      "id": "q4",
+      "english": "Under this view, rejecting an unfair offer is a costly punishment that enforces social norms even at a personal loss.",
+      "chinese": "按照这种观点，拒绝不公平的方案是一种代价高昂的惩罚，哪怕蒙受个人损失也在维护社会规范。",
+      "dictationChunks": [
+        {
+          "start": 0,
+          "end": 3,
+          "chinese": "按照这种观点"
+        },
+        {
+          "start": 3,
+          "end": 7,
+          "chinese": "拒绝不公平的方案"
+        },
+        {
+          "start": 7,
+          "end": 11,
+          "chinese": "是一种代价高昂的惩罚"
+        },
+        {
+          "start": 11,
+          "end": 15,
+          "chinese": "用来维护社会规范的"
+        },
+        {
+          "start": 15,
+          "end": 20,
+          "chinese": "哪怕蒙受个人损失"
+        }
+      ],
+      "dictationPhonetics": [
+        {
+          "index": 14,
+          "word": "norms",
+          "ipa": "nɔːrmz",
+          "source": "美式英语标准词形音标核对（依据常规词典与屈折变化发音规则；仅作单词参考音标）"
+        }
+      ],
+      "learningFocus": "动名词短语作主语；that 定语从句；even at a personal loss 让步短语。",
+      "adaptationReason": "将 a stingy offer 改为 unfair offer，去掉 a form of 使句干更紧凑，完整保留“昂贵惩罚维护社会规范”的机制。",
+      "hints": [
+        "主语是动名词短语 rejecting an unfair offer，动词用单数 is。",
+        "that 定语从句修饰 punishment，句尾用 even at a personal loss 强调代价。"
+      ],
+      "vocabulary": [
+        {
+          "term": "costly punishment",
+          "meaning": "代价高昂的惩罚"
+        },
+        {
+          "term": "social norms",
+          "meaning": "社会规范"
+        }
+      ],
+      "explanation": "rejecting an unfair offer 作主语；enforces 用单数呼应 punishment；even at a personal loss 点明回应者宁愿自己亏钱也要维护公平。",
+      "source": {
+        "kind": "article-adaptation",
+        "materialLabel": "The Ultimatum Game: Why People Reject Free Money to Punish Unfairness",
+        "path": "readings/knowledge-game-psychology-008.json",
+        "page": "P3",
+        "sid": "p3s3",
+        "originalEnglish": "Under this view, rejecting a stingy offer is a form of costly punishment that enforces social norms even at a personal loss."
+      }
+    },
+    {
+      "id": "q5",
+      "english": "The brain reaction was much weaker when the same low offer came from a computer rather than a human partner.",
+      "chinese": "当同样偏低的方案来自电脑而不是人类搭档时，大脑的反应要弱得多。",
+      "dictationChunks": [
+        {
+          "start": 0,
+          "end": 3,
+          "chinese": "大脑的反应"
+        },
+        {
+          "start": 3,
+          "end": 6,
+          "chinese": "要弱得多"
+        },
+        {
+          "start": 6,
+          "end": 11,
+          "chinese": "当同样偏低的方案"
+        },
+        {
+          "start": 11,
+          "end": 15,
+          "chinese": "来自一台电脑"
+        },
+        {
+          "start": 15,
+          "end": 20,
+          "chinese": "而不是人类搭档时"
+        }
+      ],
+      "dictationPhonetics": [
+        {
+          "index": 5,
+          "word": "weaker",
+          "ipa": "ˈwiːkər",
+          "source": "美式英语标准词形音标核对（依据常规词典与屈折变化发音规则；仅作单词参考音标）"
+        }
+      ],
+      "learningFocus": "much + 比较级（much weaker）；rather than 并列对比两个来源。",
+      "adaptationReason": "将 neural flare-up 简化为 brain reaction，把后半句分词结论拆分保留核心实验对照（电脑 vs 人类），聚焦比较级与 rather than。",
+      "hints": [
+        "主句是 The brain reaction was much weaker。",
+        "when 从句里用 rather than 对比两个来源：电脑与人类搭档。"
+      ],
+      "vocabulary": [
+        {
+          "term": "rather than",
+          "meaning": "而不是"
+        },
+        {
+          "term": "reaction",
+          "meaning": "反应"
+        }
+      ],
+      "explanation": "much 修饰比较级 weaker 表示程度差距大；came from A rather than B 清晰呈现 Sanfey 脑成像实验的人机对照。",
+      "source": {
+        "kind": "article-adaptation",
+        "materialLabel": "The Ultimatum Game: Why People Reject Free Money to Punish Unfairness",
+        "path": "readings/knowledge-game-psychology-008.json",
+        "page": "P3",
+        "sid": "p3s5",
+        "originalEnglish": "Crucially, that neural flare-up was far weaker when the exact same stingy split came from a computer rather than a human partner, showing that perceived intent stings far more than an unequal payoff alone."
+      }
+    },
+    {
+      "id": "q6",
+      "english": "In communities where families mostly fend for themselves, proposers offered about a quarter of the money and responders rarely rejected low splits.",
+      "chinese": "在家庭大多自给自足的社区里，提议者大约给出四分之一的钱，而回应者很少拒绝偏低的分配。",
+      "dictationChunks": [
+        {
+          "start": 0,
+          "end": 2,
+          "chinese": "在社区里"
+        },
+        {
+          "start": 2,
+          "end": 5,
+          "chinese": "那里家庭大多"
+        },
+        {
+          "start": 5,
+          "end": 8,
+          "chinese": "自给自足"
+        },
+        {
+          "start": 8,
+          "end": 10,
+          "chinese": "提议者给出了"
+        },
+        {
+          "start": 10,
+          "end": 16,
+          "chinese": "大约四分之一的钱"
+        },
+        {
+          "start": 16,
+          "end": 20,
+          "chinese": "而回应者很少拒绝"
+        },
+        {
+          "start": 20,
+          "end": 22,
+          "chinese": "偏低的分配"
+        }
+      ],
+      "dictationPhonetics": [
+        {
+          "index": 1,
+          "word": "communities",
+          "ipa": "kəˈmjuːnətiz",
+          "source": "美式英语标准词形音标核对（依据常规词典与屈折变化发音规则；仅作单词参考音标）"
+        },
+        {
+          "index": 3,
+          "word": "families",
+          "ipa": "ˈfæməliz",
+          "source": "美式英语标准词形音标核对（依据常规词典与屈折变化发音规则；仅作单词参考音标）"
+        },
+        {
+          "index": 8,
+          "word": "proposers",
+          "ipa": "prəˈpoʊzərz",
+          "source": "美式英语标准词形音标核对（依据常规词典与屈折变化发音规则；仅作单词参考音标）"
+        },
+        {
+          "index": 9,
+          "word": "offered",
+          "ipa": "ˈɔːfərd",
+          "source": "美式英语标准词形音标核对（依据常规词典与屈折变化发音规则；仅作单词参考音标）"
+        },
+        {
+          "index": 17,
+          "word": "responders",
+          "ipa": "rɪˈspɑːndərz",
+          "source": "美式英语标准词形音标核对（依据常规词典与屈折变化发音规则；仅作单词参考音标）"
+        }
+      ],
+      "learningFocus": "where 定语从句；短语 fend for themselves（本文划线点）；about a quarter 与 rarely 限定。",
+      "adaptationReason": "省去专有名词 Machiguenga of Peru 以免生僻地名干扰听写，保留学习者本文关注的 fend for themselves 及比例/频率限定。",
+      "hints": [
+        "句首 In communities 后接 where 定语从句，注意短语 fend for themselves。",
+        "后面由 and 连接两个并列分句，分别说明提议者与回应者的行为。"
+      ],
+      "vocabulary": [
+        {
+          "term": "fend for oneself",
+          "meaning": "自己照顾自己；自给自足"
+        },
+        {
+          "term": "a quarter of",
+          "meaning": "四分之一的"
+        }
+      ],
+      "explanation": "where 引导定语从句修饰 communities；fend for themselves 复现本文高频卡点；mostly、about 与 rarely 均保留跨文化实验的严谨限定。",
+      "source": {
+        "kind": "article-adaptation",
+        "materialLabel": "The Ultimatum Game: Why People Reject Free Money to Punish Unfairness",
+        "path": "readings/knowledge-game-psychology-008.json",
+        "page": "P4",
+        "sid": "p4s4",
+        "originalEnglish": "Among the Machiguenga of Peru, where households largely fend for themselves, proposers offered barely a quarter of the stake and responders almost never rejected low splits."
+      }
+    },
+    {
+      "id": "q7",
+      "english": "Even at very high stakes, proposers still rarely dared to offer tiny amounts because they feared retaliation.",
+      "chinese": "即使在极高的赌注下，提议者仍然很少敢只给出极小金额，因为他们担心遭到报复。",
+      "dictationChunks": [
+        {
+          "start": 0,
+          "end": 5,
+          "chinese": "即使在极高赌注下"
+        },
+        {
+          "start": 5,
+          "end": 8,
+          "chinese": "提议者仍然很少"
+        },
+        {
+          "start": 8,
+          "end": 11,
+          "chinese": "敢于给出"
+        },
+        {
+          "start": 11,
+          "end": 13,
+          "chinese": "极小的金额"
+        },
+        {
+          "start": 13,
+          "end": 17,
+          "chinese": "因为他们担心遭到报复"
+        }
+      ],
+      "dictationPhonetics": [
+        {
+          "index": 4,
+          "word": "stakes",
+          "ipa": "steɪks",
+          "source": "美式英语标准词形音标核对（依据常规词典与屈折变化发音规则；仅作单词参考音标）"
+        },
+        {
+          "index": 5,
+          "word": "proposers",
+          "ipa": "prəˈpoʊzərz",
+          "source": "美式英语标准词形音标核对（依据常规词典与屈折变化发音规则；仅作单词参考音标）"
+        },
+        {
+          "index": 8,
+          "word": "dared",
+          "ipa": "dɛrd",
+          "source": "美式英语标准词形音标核对（依据常规词典与屈折变化发音规则；仅作单词参考音标）"
+        },
+        {
+          "index": 12,
+          "word": "amounts",
+          "ipa": "əˈmaʊnts",
+          "source": "美式英语标准词形音标核对（依据常规词典与屈折变化发音规则；仅作单词参考音标）"
+        }
+      ],
+      "learningFocus": "Even at 让步条件；still rarely 否定频率；dare to do；复现 Anki 词 retaliation。",
+      "adaptationReason": "将 towering stakes 与 mere pennies 调整为更通用的 very high stakes 与 tiny amounts，保留高赌注下依然不敢过度压价的核心机制与 retaliation。",
+      "hints": [
+        "句首是 Even at very high stakes 表示让步。",
+        "主句注意 still rarely dared to offer，原因从句末尾是“报复”一词。"
+      ],
+      "vocabulary": [
+        {
+          "term": "high stakes",
+          "meaning": "高赌注；高利害关系"
+        },
+        {
+          "term": "retaliation",
+          "meaning": "报复；反击"
+        }
+      ],
+      "explanation": "Even at... 引出极端条件；still rarely 强调虽在高赌注下仍有例外但极少发生；feared retaliation 与学习者近期 Anki 词一致。",
+      "source": {
+        "kind": "article-adaptation",
+        "materialLabel": "The Ultimatum Game: Why People Reject Free Money to Punish Unfairness",
+        "path": "readings/knowledge-game-psychology-008.json",
+        "page": "P5",
+        "sid": "p5s4",
+        "originalEnglish": "Yet even at those towering stakes, proposers still rarely dared to offer mere pennies, suggesting that fairness expectations and fear of retaliation continue to anchor bargaining long after the numbers grow serious."
+      }
+    },
+    {
+      "id": "q8",
+      "english": "Lasting deals must clear not only the test of material gain, but also the need for basic respect.",
+      "chinese": "持久的协议不仅必须通过物质利益的考验，还必须满足基本尊重的需求。",
+      "dictationChunks": [
+        {
+          "start": 0,
+          "end": 2,
+          "chinese": "持久的协议"
+        },
+        {
+          "start": 2,
+          "end": 4,
+          "chinese": "必须通过"
+        },
+        {
+          "start": 4,
+          "end": 11,
+          "chinese": "不仅物质利益的考验"
+        },
+        {
+          "start": 11,
+          "end": 13,
+          "chinese": "而且还有"
+        },
+        {
+          "start": 13,
+          "end": 18,
+          "chinese": "对基本尊重的需求"
+        }
+      ],
+      "dictationPhonetics": [
+        {
+          "index": 1,
+          "word": "deals",
+          "ipa": "diːlz",
+          "source": "美式英语标准词形音标核对（依据常规词典与屈折变化发音规则；仅作单词参考音标）"
+        }
+      ],
+      "learningFocus": "not only ... but also ... 并列强调；动词 clear 表示“越过/通过（门槛或考验）”。",
+      "adaptationReason": "省去前半句 equips a strategist with a vital lesson，把 hurdle 与 psychological threshold 调整为更易听辨的 test 与 need，保留全文总结的核心双重门槛。",
+      "hints": [
+        "主语是 Lasting deals，动词是 must clear。",
+        "核心骨架是 not only ... but also ...，前后分别是物质利益和基本尊重。"
+      ],
+      "vocabulary": [
+        {
+          "term": "clear",
+          "meaning": "（此处）通过；越过（门槛/考验）"
+        },
+        {
+          "term": "material gain",
+          "meaning": "物质利益；实际收益"
+        }
+      ],
+      "explanation": "clear 在此是及物动词，意为“越过门槛、通过检验”；not only ... but also ... 并列两个宾语短语，准确收束最后通牒博弈的现实启示。",
+      "source": {
+        "kind": "article-adaptation",
+        "materialLabel": "The Ultimatum Game: Why People Reject Free Money to Punish Unfairness",
+        "path": "readings/knowledge-game-psychology-008.json",
+        "page": "P6",
+        "sid": "p6s4",
+        "originalEnglish": "Understanding the ultimatum game therefore equips a strategist with a vital lesson: sustainable agreements must clear not only the hurdle of material gain, but also the psychological threshold of perceived respect."
+      }
+    }
+  ],
+  "createdAt": "2026-12-18T14:12:57.954684+08:00",
+  "importedAt": "2026-12-18T14:12:57.954684+08:00"
+}

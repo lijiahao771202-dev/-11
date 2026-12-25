@@ -8,9 +8,12 @@
   const cache=new Map(), pending=new Map(), inFlight=new Map(), blocked=new Set(), positions=new Map();
   const phoneticCache=new Map();
   const storageKey='article-practice.dictation.pending.v1';
+  const linkingKey='article-practice.dictation.linking.v1';
+  let showLinking=true;
+  try{const saved=localStorage.getItem(linkingKey);if(saved==='false')showLinking=false;}catch{}
   let session=null, root=null, dictation=null, selected=null, index=0, scopeHistory=false;
   let epoch=0, timer=null, saving=null, busy=false, audioToken=0, audioURL='', loadingAudio=false;
-  let readingPosition=null, activeMode='reading', audio=null, voices=[];
+  let readingPosition=null, activeMode='reading', audio=null, wordAudio=null, wordAudioToken=0, voices=[];
   let saveMessage='', saveError=false;
   let activeSlot=0, composing=false, ghostCandidate=null, ghostTimer=null, ghostSignature='', ghostVisible='';
   function rememberContext(){if(session)try{sessionStorage.setItem('article-practice.context.'+session.id,JSON.stringify({mode:activeMode,history:scopeHistory}));}catch{}}
@@ -108,9 +111,38 @@
     })();
     try{await saving;}finally{saving=null;}
   }
+  function stopWordAudio() {
+    wordAudioToken++;
+    if(wordAudio)wordAudio.pause();
+    dictation?.querySelectorAll('[data-phonetic-slot].is-speaking,[data-phonetic-slot].is-loading').forEach(el=>el.classList.remove('is-speaking','is-loading'));
+  }
   function stopAudio() {
     audioToken++;loadingAudio=false;if(audio)audio.pause();
+    stopWordAudio();
     const play=$('dt-play');if(play){play.textContent='播放本句';play.disabled=false;}
+  }
+  function speakPhoneticWord(button) {
+    if(!selected||activeMode!=='dictation'||!wordAudio)return;
+    const q=selected.questions[index];
+    if(!q||!draft(q).revealed)return;
+    const i=Number(button.dataset.phoneticSlot),match=tokenize(q.english)[i];
+    if(!match)return;
+    const word=match[0];
+    stopAudio();
+    const token=++wordAudioToken;
+    const voice=window.readingListening?.state.voice||'en-US-JennyNeural';
+    const url='/api/pronunciation?'+new URLSearchParams({word,voice});
+    button.classList.add('is-loading');
+    const clear=()=>{if(token===wordAudioToken)button.classList.remove('is-loading','is-speaking');};
+    wordAudio.onplaying=()=>{if(token===wordAudioToken){button.classList.remove('is-loading');button.classList.add('is-speaking');const st=$('dt-audio-status');if(st)st.textContent='';}};
+    wordAudio.onended=clear;
+    wordAudio.onpause=clear;
+    wordAudio.onerror=()=>{clear();if(token===wordAudioToken&&activeMode==='dictation'){const st=$('dt-audio-status');if(st)st.textContent='单词发音暂不可用，请点击音标重试。';}};
+    wordAudio.src=url;
+    wordAudio.playbackRate=Number(window.readingListening?.state.speed)||1;
+    wordAudio.preservesPitch=true;
+    try{const p=wordAudio.play();p?.catch(()=>{clear();if(token===wordAudioToken&&activeMode==='dictation'){const st=$('dt-audio-status');if(st)st.textContent='单词发音暂不可用，请点击音标重试。';}});}
+    catch{clear();}
   }
   async function play() {
     if(!selected||busy||loadingAudio)return;
@@ -194,7 +226,7 @@
       const punctuation=q.english.slice(end,next).trim();
       const mark=checked?(state.feedback.correct[i]?'correct':'different'):'';
       const size=Math.min(24,Math.max(6,(typed[i]||'').length+1,state.revealed?match[0].length+1:0));
-      const review=state.revealed?'<span class="dt-word-review"><span class="dt-word-answer">'+esc(match[0])+'</span><span class="dt-word-phonetic" data-phonetic-slot="'+i+'" lang="en-fonipa">…</span></span>':'';
+      const review=state.revealed?'<span class="dt-word-review"><span class="dt-word-answer">'+esc(match[0])+'</span><span class="dt-phonetic-row"><button type="button" class="dt-word-phonetic" data-phonetic-slot="'+i+'" lang="en-fonipa" aria-label="播放第 '+(i+1)+' 个词发音">…</button><button type="button" class="dt-link-badge" data-link-slot="'+i+'" hidden></button></span><button type="button" class="dt-weak-tag" data-weak-slot="'+i+'" hidden></button></span>':'';
       return '<span class="dt-token"><span class="dt-word-stack"><span class="dt-word-wrap"><input class="dt-word" style="width:'+size+'ch" data-slot="'+i+'" type="text" aria-label="第 '+(i+1)+' 个词" aria-describedby="dt-input-help" autocomplete="off" autocapitalize="off" autocorrect="off" spellcheck="false" maxlength="100" '+(busy?'disabled ':'')+'value="'+esc(typed[i]||'')+'" data-given="'+!!state.wordHints?.includes(i)+'" data-result="'+mark+'"><span class="dt-ghost" aria-hidden="true"></span></span>'+review+'</span><span class="dt-punctuation" aria-hidden="true">'+esc(punctuation)+'</span></span>';
     });
     const chunks=alignedChunks(q,matches.length);
@@ -202,27 +234,28 @@
     const nav=selected.questions.map((item,i)=>'<button type="button" data-dt-question="'+i+'" aria-label="听写第 '+(i+1)+' 句" aria-pressed="'+(i===index)+'">'+(i+1)+'</button>').join('');
     const voice=window.readingListening?.state.voice||'en-US-JennyNeural';
     dictation.querySelector('.dt-content').innerHTML=
-      '<div class="dt-topline"><nav class="dt-nav" aria-label="听写句子">'+nav+'</nav><span>第 '+(index+1)+' / '+selected.questions.length+' 句</span></div>'+
-      '<p class="ap-provenance">基于本文 · AI 改写</p>'+
-      '<div class="dt-player"><button type="button" class="ap-primary" id="dt-play">播放本句</button><button type="button" data-dt-restart aria-keyshortcuts="Space" title="空格：从头重播当前句">从头重播</button><label><input type="checkbox" id="dt-loop"'+(audio.loop?' checked':'')+'> 循环</label>'+
-      '<label class="dt-speed-label">语速 <select id="dt-speed" aria-label="听写语速">'+[0.6,0.75,0.8,0.9,1,1.1,1.2,1.25,1.5].map(v=>'<option value="'+v+'"'+(v===(Number(window.readingListening?.state.speed)||1)?' selected':'')+'>'+v+'×</option>').join('')+'</select></label>'+
-      '<details class="dt-options"><summary>声音</summary><label>AI 发音人 <select id="dt-voice" aria-label="听写发音人">'+(voices.length?voices:[{id:voice,label:'当前发音人'}]).map(v=>'<option value="'+esc(v.id)+'"'+(v.id===voice?' selected':'')+'>'+esc(v.label)+'</option>').join('')+'</select></label></details></div>'+
-      '<p class="dt-audio-status" id="dt-audio-status" role="status">AI 朗读 · 播放的是本练习句</p>'+
-      '<div class="dt-assist-controls"><label class="dt-chinese-toggle"><input type="checkbox" id="dt-chinese"'+(state.showChinese?' checked':'')+(busy?' disabled':'')+'> 中文分块提示</label>'+
-      '<label class="dt-ghost-toggle"><input type="checkbox" id="dt-ghost-enabled"'+(state.ghostEnabled?' checked':'')+(busy?' disabled':'')+'> 幽灵输入</label>'+
-      '<label class="dt-delay-label"'+(!state.ghostEnabled?' hidden':'')+'>出现时机 <select id="dt-ghost-delay" aria-label="幽灵提示等待时间" '+(busy?'disabled':'')+'>'+[[3000,'停顿 3 秒'],[5000,'停顿 5 秒'],[1500,'停顿 1.5 秒'],[0,'仅按 Tab']].map(([value,label])=>'<option value="'+value+'"'+(value===(state.ghostDelay??3000)?' selected':'')+'>'+label+'</option>').join('')+'</select></label>'+
-      '<span class="dt-word-help"><button type="button" data-dt-word-hint '+(busy?'disabled':'')+'>随机提示 '+(state.wordHintCount||2)+' 个词</button><select id="dt-word-hint-count" aria-label="每次提示词数" '+(busy?'disabled':'')+'>'+[1,2,3].map(n=>'<option value="'+n+'"'+(n===(state.wordHintCount||2)?' selected':'')+'>'+n+' 词</option>').join('')+'</select></span>'+
-      '<button type="button" id="dt-accept-ghost" hidden>提示下一字母 · Tab</button></div>'+
-      (state.revealed?'<p class="dt-review-caption">逐词对照 · 单词下方为词典参考音标</p>':'')+
+      '<div class="dt-topline"><nav class="dt-nav" aria-label="听写句子">'+nav+'</nav><div class="dt-meta-right"><p class="ap-provenance">基于本文 · AI 改写</p><span class="dt-counter">第 '+(index+1)+' / '+selected.questions.length+' 句</span></div></div>'+
+      '<div class="dt-control-deck">'+
+        '<div class="dt-player"><button type="button" class="ap-primary" id="dt-play">播放本句</button><button type="button" data-dt-restart aria-keyshortcuts="Space" title="空格：从头重播当前句">从头重播</button><label><input type="checkbox" id="dt-loop"'+(audio.loop?' checked':'')+'> 循环</label>'+
+        '<label class="dt-speed-label">语速 <select id="dt-speed" aria-label="听写语速">'+[0.6,0.75,0.8,0.9,1,1.1,1.2,1.25,1.5].map(v=>'<option value="'+v+'"'+(v===(Number(window.readingListening?.state.speed)||1)?' selected':'')+'>'+v+'×</option>').join('')+'</select></label>'+
+        '<details class="dt-options"><summary>声音</summary><label>AI 发音人 <select id="dt-voice" aria-label="听写发音人">'+(voices.length?voices:[{id:voice,label:'当前发音人'}]).map(v=>'<option value="'+esc(v.id)+'"'+(v.id===voice?' selected':'')+'>'+esc(v.label)+'</option>').join('')+'</select></label></details>'+
+        '<p class="dt-audio-status" id="dt-audio-status" role="status">AI 朗读 · 播放的是本练习句</p></div>'+
+        '<div class="dt-assist-controls"><label class="dt-chinese-toggle"><input type="checkbox" id="dt-chinese"'+(state.showChinese?' checked':'')+(busy?' disabled':'')+'> 中文分块提示</label>'+
+        '<label class="dt-ghost-toggle"><input type="checkbox" id="dt-ghost-enabled"'+(state.ghostEnabled?' checked':'')+(busy?' disabled':'')+'> 幽灵输入</label>'+
+        '<label class="dt-delay-label"'+(!state.ghostEnabled?' hidden':'')+'>出现时机 <select id="dt-ghost-delay" aria-label="幽灵提示等待时间" '+(busy?'disabled':'')+'>'+[[3000,'停顿 3 秒'],[5000,'停顿 5 秒'],[1500,'停顿 1.5 秒'],[0,'仅按 Tab']].map(([value,label])=>'<option value="'+value+'"'+(value===(state.ghostDelay??3000)?' selected':'')+'>'+label+'</option>').join('')+'</select></label>'+
+        '<span class="dt-word-help"><button type="button" data-dt-word-hint '+(busy?'disabled':'')+'>随机提示 '+(state.wordHintCount||2)+' 个词</button><select id="dt-word-hint-count" aria-label="每次提示词数" '+(busy?'disabled':'')+'>'+[1,2,3].map(n=>'<option value="'+n+'"'+(n===(state.wordHintCount||2)?' selected':'')+'>'+n+' 词</option>').join('')+'</select></span>'+
+        '<button type="button" id="dt-accept-ghost" hidden>提示下一字母 · Tab</button></div>'+
+      '</div>'+
+      (state.revealed?'<div class="dt-review-bar"><p class="dt-review-caption">逐词对照 · 点音标可听发音'+(showLinking?' · <span class="dt-legend-mark">‿</span>连读 <span class="dt-legend-mark">⌒</span>叠音 <span class="dt-legend-mark">⌝</span>失爆 <span class="dt-legend-mark">弱</span>弱读（常见规则参考，随语速略有差异）':'')+'</p><label class="dt-linking-toggle"><input type="checkbox" id="dt-show-linking"'+(showLinking?' checked':'')+'> 连读与弱读</label></div><p class="dt-link-detail" id="dt-link-detail" role="status"></p>':'')+
       '<div class="dt-slots" role="group" aria-label="听音逐词填写" lang="en">'+slots+'</div>'+
       (state.showChinese&&!chunks?'<p class="dt-chinese" lang="zh-Hans">'+esc(q.chinese)+'</p>':'')+
-      '<p class="dt-tip" id="dt-input-help">'+inputHelp(state)+'</p>'+
       '<p class="dt-assist-note" id="dt-assist-note" role="status"></p>'+
       '<p class="dt-result" role="status">'+(checked?'与音频一致 '+state.feedback.correctCount+' / '+state.feedback.wordCount+' 词；已忽略大小写和标点。'+assistanceLabel(state.feedback):'')+'</p>'+
       '<div class="dt-actions"><button type="button" class="ap-primary" data-dt-check '+(busy?'disabled':'')+'>检查听写</button><button type="button" data-dt-answer '+(busy?'disabled':'')+'>'+(state.revealed?'收起答案':'查看答案')+'</button><button type="button" data-dt-clear '+(busy?'disabled':'')+'>重新填写</button></div>'+
+      '<p class="dt-tip" id="dt-input-help">'+inputHelp(state)+'</p>'+
       (state.revealed?'<section class="dt-reference"><span>英文参考</span><p lang="en">'+esc(q.english)+'</p></section>':'')+
-      '<details class="dt-source"><summary>练习来源与说明</summary><p>'+esc(selected.source.materialLabel)+' · '+esc(q.source.page)+' · '+esc(q.source.sid)+'</p><p>'+esc(q.learningFocus)+'</p><p>'+esc(q.adaptationReason)+'</p>'+(state.revealed?'<p>'+esc(q.explanation)+'</p>':'')+'</details>'+
-      (state.checkHistory?.length?'<details class="dt-check-history"><summary>历次检查（'+state.checkHistory.length+'）</summary>'+[...state.checkHistory].reverse().map(item=>'<p><time>'+esc(new Date(item.checkedAt).toLocaleString('zh-CN',{timeZone:'Asia/Shanghai',hour12:false}))+'</time> · '+item.correctCount+'/'+item.wordCount+' 词'+esc(assistanceLabel(item))+'</p><p lang="en">'+esc(item.words.join(' '))+'</p>').join('')+'</details>':'');
+      '<div class="dt-footer-details"><details class="dt-source"><summary>练习来源与说明</summary><p>'+esc(selected.source.materialLabel)+' · '+esc(q.source.page)+' · '+esc(q.source.sid)+'</p><p>'+esc(q.learningFocus)+'</p><p>'+esc(q.adaptationReason)+'</p>'+(state.revealed?'<p>'+esc(q.explanation)+'</p>':'')+'</details>'+
+      (state.checkHistory?.length?'<details class="dt-check-history"><summary>历次检查（'+state.checkHistory.length+'）</summary>'+[...state.checkHistory].reverse().map(item=>'<p><time>'+esc(new Date(item.checkedAt).toLocaleString('zh-CN',{timeZone:'Asia/Shanghai',hour12:false}))+'</time> · '+item.correctCount+'/'+item.wordCount+' 词'+esc(assistanceLabel(item))+'</p><p lang="en">'+esc(item.words.join(' '))+'</p>').join('')+'</details>':'')+'</div>';
     setStatus(saveMessage,saveError);syncPlay();refreshHints();syncGhost();
     if(state.revealed)showPhonetics(selected,q,matches);
   }
@@ -244,19 +277,134 @@
     }
     return phoneticCache.get(key);
   }
+  function normalizeIpa(ipa) {
+    if(!ipa)return '';
+    const first=String(ipa).replace(/^[/\[]+|[/\]]+$/g,'').split(/[.,;]/)[0];
+    return first.replace(/ә/g,'ə').replace(/[εє]/g,'ɛ').replace(/ɡ/g,'g').replace(/ɚ/g,'ər').replace(/ɝ/g,'ɜr').replace(/ɫ/g,'l').replace(/ɹ/g,'r').replace(/[ˈˌ':ː͡‿~\s()]/g,'').toLowerCase();
+  }
+  const VOWELS=new Set([...'iɪeɛæaɑɒɔoʊuʌəɜ']);
+  const PLOSIVES=new Set(['p','b','t','d','k','g']);
+  function firstPhone(norm) {
+    if(!norm)return null;
+    if(norm.startsWith('tʃ')||norm.startsWith('dʒ'))return {kind:'c',sound:norm.slice(0,2),affricate:true};
+    const ch=norm[0];
+    return {kind:VOWELS.has(ch)?'v':'c',sound:ch,affricate:false};
+  }
+  function lastPhone(norm,rawWord) {
+    if(!norm)return null;
+    const lower=String(rawWord||'').toLowerCase().replace(/’/g,"'");
+    if(norm.endsWith('tʃ')||norm.endsWith('dʒ'))return {kind:'c',sound:norm.slice(-2),prevVowel:VOWELS.has(norm[norm.length-3]||'')};
+    const ch=norm[norm.length-1];
+    if(VOWELS.has(ch)){
+      const tail2=norm.slice(-2);
+      const rSpelling=/(?:r|re)$/.test(lower);
+      let glide='';
+      if(['eɪ','ei','aɪ','ai','ɔɪ','ɔi'].includes(tail2)||ch==='i'||ch==='ɪ')glide='j';
+      else if(['oʊ','əu','ou','aʊ','au'].includes(tail2)||ch==='u'||ch==='ʊ')glide='w';
+      return {kind:'v',sound:ch,glide,rLink:rSpelling};
+    }
+    return {kind:'c',sound:ch,prevVowel:VOWELS.has(norm[norm.length-2]||'')};
+  }
+  function weakFormFor(word,nextIsVowel,beforePause) {
+    if(beforePause)return null;
+    const w=word.toLowerCase().replace(/’/g,"'");
+    const map={
+      a:{ipa:'ə',note:'不定冠词 a 句中常弱读为 /ə/'},
+      an:{ipa:'ən',note:'不定冠词 an 句中常弱读为 /ən/'},
+      the:nextIsVowel?{ipa:'ði',prefix:'元前',note:'the 位于元音音素前常读 /ði/，并自然带出轻 /j/ 连向后词'}:{ipa:'ðə',note:'the 位于辅音前常弱读为 /ðə/'},
+      to:nextIsVowel?{ipa:'tu',note:'to 位于元音前常读短 /tu/，并轻滑 /w/ 连向后词'}:{ipa:'tə',note:'to 位于辅音前常弱读为 /tə/'},
+      of:{ipa:'əv',note:'介词 of 句中常弱读为 /əv/'},
+      and:{ipa:'ən',note:'连词 and 句中常弱读为 /ən/ 或 /ənd/'},
+      for:{ipa:'fər',note:'介词 for 句中常弱读为 /fər/'},
+      from:{ipa:'frəm',note:'介词 from 句中常弱读为 /frəm/'},
+      at:{ipa:'ət',note:'介词 at 句中常弱读为 /ət/'},
+      as:{ipa:'əz',note:'功能词 as 句中常弱读为 /əz/'},
+      than:{ipa:'ðən',note:'连词 than 句中常弱读为 /ðən/'},
+      or:{ipa:'ər',note:'连词 or 句中常弱读为 /ər/'},
+      but:{ipa:'bət',note:'连词 but 句中常弱读为 /bət/'},
+      can:{ipa:'kən',note:'情态词 can 句中非重读时常弱读为 /kən/'},
+      must:{ipa:'məst',note:'情态词 must 句中常弱读为 /məst/'},
+      would:{ipa:'wəd',note:'情态词 would 句中常弱读为 /wəd/'},
+      your:{ipa:'jər',note:'代词 your 句中常弱读为 /jər/'},
+      you:{ipa:'jə',note:'代词 you 句中常弱读为 /jə/'},
+    };
+    return map[w]||null;
+  }
+  function applyConnectedSpeech(practice,q,matches,resolved) {
+    if(selected!==practice||selected.questions[index]!==q||!draft(q).revealed||activeMode!=='dictation')return;
+    const norms=matches.map((_,i)=>normalizeIpa(resolved[i]?.ipa||''));
+    const weakList=matches.map((match,i)=>{
+      const end=match.index+match[0].length,nextStart=matches[i+1]?.index??q.english.length;
+      const gap=q.english.slice(end,nextStart);
+      const beforePause=i===matches.length-1||/[,.;:!?—–()\[\]"“”]/.test(gap);
+      const nextNorm=i+1<matches.length?norms[i+1]:'';
+      const nextWord=i+1<matches.length?matches[i+1][0].toLowerCase():'';
+      const nextFirst=nextWord==='a'||nextWord==='an'?{kind:'v'}:firstPhone(nextNorm);
+      return weakFormFor(match[0],nextFirst?.kind==='v',beforePause);
+    });
+    const effNorms=norms.map((n,i)=>weakList[i]?weakList[i].ipa:n);
+    matches.forEach((match,i)=>{
+      const weakEl=dictation.querySelector('[data-weak-slot="'+i+'"]');
+      const linkEl=dictation.querySelector('[data-link-slot="'+i+'"]');
+      const weak=weakList[i];
+      if(weakEl){
+        const sameAsDict=weak&&norms[i]&&(norms[i]===weak.ipa||(weak.ipa==='ðə'&&norms[i]==='ðə')||(weak.ipa==='ən'&&norms[i]==='ən'));
+        if(showLinking&&weak&&!sameAsDict){
+          weakEl.hidden=false;
+          weakEl.textContent=(weak.prefix||'弱')+' /'+weak.ipa+'/';
+          weakEl.title=weak.note+'（点按查看）';
+          weakEl.dataset.explain=match[0]+' · '+weak.note;
+        }else{weakEl.hidden=true;weakEl.textContent='';}
+      }
+      if(!linkEl)return;
+      if(!showLinking||i>=matches.length-1||!effNorms[i]||!effNorms[i+1]){linkEl.hidden=true;return;}
+      const end=match.index+match[0].length,nextStart=matches[i+1].index;
+      const gap=q.english.slice(end,nextStart);
+      if(/[,.;:!?—–()\[\]"“”]/.test(gap)){linkEl.hidden=true;return;}
+      const w1=match[0],w2=matches[i+1][0];
+      const lp=lastPhone(effNorms[i],w1),fp=firstPhone(effNorms[i+1]);
+      if(!lp||!fp){linkEl.hidden=true;return;}
+      let sym='',type='',explain='';
+      if(lp.kind==='c'&&fp.kind==='v'){
+        sym='‿';type='cv';
+        const flap=lp.sound==='t'&&(lp.prevVowel||effNorms[i].endsWith('rt'));
+        explain=w1+' ‿ '+w2+' · 辅元连读：前词尾 /'+lp.sound+'/ 自然滑向后词首元音'+(flap?'（美音语速较快时 /t/ 常轻拍接近 /ɾ/）':'');
+      }else if(lp.kind==='v'&&lp.rLink&&fp.kind==='v'){
+        sym='‿';type='r';
+        explain=w1+' ‿ '+w2+' · r 连读：词尾 r 音自然连向后词元音，丝滑过渡';
+      }else if(lp.kind==='v'&&fp.kind==='v'&&lp.glide){
+        sym=lp.glide==='j'?'‿ʲ':'‿ʷ';type='vv';
+        explain=w1+' '+sym+' '+w2+' · 元元连读：两元音间自然带出轻滑音 /'+lp.glide+'/';
+      }else if(lp.kind==='c'&&fp.kind==='c'&&lp.sound===fp.sound){
+        sym='⌒';type='gem';
+        explain=w1+' ⌒ '+w2+' · 同音叠合：相邻相同辅音 /'+lp.sound+'/ 合并只发一次，稍作停顿';
+      }else if(lp.kind==='c'&&fp.kind==='c'&&PLOSIVES.has(lp.sound)&&(PLOSIVES.has(fp.sound)||fp.affricate)&&lp.sound!==fp.sound){
+        sym='⌝';type='plosion';
+        explain=w1+' ⌝ '+w2+' · 失去爆破：前词尾爆破音 /'+lp.sound+'/ 遇 /'+fp.sound+'/ 时只做口型不完全爆破';
+      }
+      if(sym){
+        linkEl.hidden=false;linkEl.textContent=sym;linkEl.dataset.linkType=type;
+        linkEl.title=explain;linkEl.dataset.explain=explain;
+        linkEl.setAttribute('aria-label',explain);
+      }else{linkEl.hidden=true;linkEl.textContent='';}
+    });
+  }
   function showPhonetics(practice,q,matches) {
-    dictation.querySelectorAll('[data-phonetic-slot]').forEach(node=>{
+    const resolved=Array(matches.length).fill(null);
+    const tasks=[...dictation.querySelectorAll('[data-phonetic-slot]')].map(node=>{
       const i=Number(node.dataset.phoneticSlot),word=matches[i][0];
       const supplied=q.dictationPhonetics?.find(item=>item.index===i&&item.word===word);
       const result=supplied?Promise.resolve({ipa:formatPhonetic(supplied.ipa),source:supplied.source}):dictionaryPhonetic(word);
-      result.then(data=>{
+      return result.then(data=>{
+        resolved[i]=data;
         if(!node.isConnected||selected!==practice||selected.questions[index]!==q||!draft(q).revealed||activeMode!=='dictation')return;
         node.textContent=data.ipa||(data.unavailable?'音标暂不可用':'暂无音标');
         node.lang=data.ipa?'en-fonipa':'zh-Hans';
         node.dataset.status=data.ipa?'ready':data.unavailable?'unavailable':'missing';
-        node.title=data.ipa?'词典参考音标 · '+data.source:data.unavailable?'可收起答案后重新打开以重试':'未收录这个词形的音标，不用原形音标代替';
+        node.title=data.ipa?'点击播放发音 · 词典参考音标 · '+data.source:data.unavailable?'点击播放发音 · 音标暂不可用，可收起答案重开重试':'点击播放发音 · 未收录该词形音标，不用原形音标代替';
       });
     });
+    Promise.all(tasks).then(()=>applyConnectedSpeech(practice,q,matches,resolved));
   }
   function assistanceKinds(state={}) {
     const kinds=[];
@@ -445,7 +593,7 @@
     root.innerHTML='<div class="ap-heading"><div><div class="eyebrow">ARTICLE PRACTICE</div><h1 id="ap-title">回译</h1><p class="ap-article-title">'+esc(session.title)+'</p></div><div class="ap-tools"><button type="button" id="ap-history">全部练习记录</button><button type="button" id="ap-refresh">刷新练习</button><button type="button" id="ap-prepare">准备练习</button></div></div><div id="ap-translation"></div><section id="article-dictation" hidden><div class="dt-save-line"><select id="dt-set" aria-label="本文听写题组" hidden></select><span id="dt-save" role="status" aria-live="polite"></span><button type="button" id="dt-retry" hidden>重试保存</button><button type="button" id="dt-recover" hidden>处理草稿冲突</button></div><div class="dt-content"></div></section>';
     document.querySelector('main.layout').append(root);
     $('ap-translation').append($('backtranslation'));
-    dictation=$('article-dictation');audio=new Audio();audio.preload='none';
+    dictation=$('article-dictation');audio=new Audio();audio.preload='none';wordAudio=new Audio();wordAudio.preload='none';
     audio.addEventListener('play',syncPlay);audio.addEventListener('pause',syncPlay);audio.addEventListener('ended',syncPlay);
     audio.addEventListener('error',()=>{if(activeMode==='dictation')$('dt-audio-status').textContent='配音播放失败，请点击从头重播重试。';});
     const dialog=document.createElement('dialog');dialog.id='ap-request-dialog';dialog.className='ap-dialog';
@@ -498,6 +646,7 @@
     });
     dictation.addEventListener('change',event=>{
       if(event.target.id==='dt-chinese'){queue({showChinese:event.target.checked});render();}
+      if(event.target.id==='dt-show-linking'){showLinking=event.target.checked;try{localStorage.setItem(linkingKey,String(showLinking));}catch{}render();}
       if(event.target.id==='dt-ghost-enabled'){
         queue({ghostEnabled:event.target.checked});
         dictation.querySelector('.dt-delay-label').hidden=!event.target.checked;
@@ -527,6 +676,10 @@
       if(event.target.closest('[data-dt-clear]')){queue({resetAttempt:true});activeSlot=0;render();selectWord(0);}
       if(event.target.closest('[data-dt-word-hint]'))giveWordHints();
       if(event.target.closest('#dt-accept-ghost'))ghostAction();
+      const phoneticBtn=event.target.closest('[data-phonetic-slot]');
+      if(phoneticBtn){speakPhoneticWord(phoneticBtn);return;}
+      const linkCue=event.target.closest('[data-link-slot],[data-weak-slot]');
+      if(linkCue&&linkCue.dataset.explain){const detail=$('dt-link-detail');if(detail)detail.textContent=linkCue.dataset.explain;return;}
       const button=event.target.closest('[data-dt-question]');
       if(button&&!busy){stopAudio();index=Number(button.dataset.dtQuestion);activeSlot=0;composing=false;render();}
     });

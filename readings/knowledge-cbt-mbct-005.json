@@ -1,0 +1,1659 @@
+{
+  "id": "knowledge-cbt-mbct-005",
+  "title": "Not Blind Optimism: Collaborative Empiricism and Testing Thoughts as Hypotheses",
+  "level": "CBT 与 MBCT · 第 05 课",
+  "subtitle": "第 5 课 · 破除“盲目乐观”误解：合作经验主义与把想法当假设检验",
+  "knowledgeCourse": "cbt-mbct",
+  "exam": {
+    "type": "other"
+  },
+  "authorship": {
+    "assistant": "Antigravity"
+  },
+  "questions": [],
+  "source": {
+    "kind": "original",
+    "materialLabel": "合作经验主义 · Beck et al. (1979)、Tee & Kazantzis (2011) 理论界定、Kazantzis et al. (2018) 过程荟萃综述与 Judith Beck (2020)",
+    "passageLabel": "第 5 课 · CBT 不是盲目乐观：合作经验主义（Collaborative Empiricism）与把想法当假设检验",
+    "publisher": "参考 Aaron T. Beck et al. (1979), John M. Tee & Nikolaos Kazantzis (2011), Nikolaos Kazantzis et al. (2018), Judith S. Beck (2020)",
+    "library": [
+      {
+        "url": "https://doi.org/10.1111/j.1468-2850.2010.01234.x",
+        "label": "Tee & Kazantzis (2011) · Clinical Psychology: Science and Practice 18(1): 47–61 (Collaborative Empiricism in Cognitive Therapy)"
+      },
+      {
+        "url": "https://doi.org/10.1007/s10608-018-9920-y",
+        "label": "Kazantzis et al. (2018) · Cognitive Therapy and Research 42(4): 349–357 (The Processes of CBT: A Review of Meta-Analyses)"
+      },
+      {
+        "url": "https://www.guilford.com/books/Cognitive-Therapy-of-Depression/Beck-Rush-Shaw-Emery-DeRubeis-Hollon/9781572305823",
+        "label": "Beck, Rush, Shaw & Emery (1979) · Cognitive Therapy of Depression (Guilford Press)"
+      },
+      {
+        "url": "https://www.guilford.com/books/Cognitive-Behavior-Therapy/Judith-Beck/9781462544196",
+        "label": "Judith S. Beck (2020) · Cognitive Behavior Therapy: Basics and Beyond (3rd ed., Guilford Press)"
+      }
+    ],
+    "setNumberNote": "本课破除“CBT 等于强行积极思考”的常见误解，依据 Beck et al. (1979) 与 Tee & Kazantzis (2011) 拆解合作经验主义的“并肩合作＋把想法当可检验假设”双翼，引用 Kazantzis et al. (2018) 如实说明治疗联盟（8 项）与家庭作业（6 项）的强过程支持及合作经验主义仍缺独立荟萃分析的空白，并结合 Judith Beck (2020) 明确当负面想法经核实为真时转向情绪确认与现实问题解决的临床边界。"
+  },
+  "paragraphs": [
+    {
+      "label": "P1",
+      "sentences": [
+        {
+          "sid": "p1s1",
+          "html": "When you are exhausted, anxious, or grieving, few sentences feel more dismissive than “Just think positive!” or “Look on the bright side!”"
+        },
+        {
+          "sid": "p1s2",
+          "html": "Such slogans often sound like painting a smiling face over a cracked wall instead of checking whether the foundation is shifting."
+        },
+        {
+          "sid": "p1s3",
+          "html": "Because cognitive behavior therapy asks people to examine their thoughts, critics sometimes mistake it for forced optimism or polite self-deception."
+        },
+        {
+          "sid": "p1s4",
+          "html": "In reality, Aaron Beck and his colleagues designed the method to do almost the exact opposite: trade blind cheerfulness for honest investigation."
+        }
+      ]
+    },
+    {
+      "label": "P2",
+      "sentences": [
+        {
+          "sid": "p2s1",
+          "html": "At the heart of this approach lies a stance that Aaron Beck and his co-authors named collaborative empiricism in 1979."
+        },
+        {
+          "sid": "p2s2",
+          "html": "Later, researchers John Tee and Nikolaos Kazantzis systematically defined it as a core relational style uniting two equally vital halves."
+        },
+        {
+          "sid": "p2s3",
+          "html": "The first half, collaboration, means therapist and client work side by side as co-investigators rather than as a lecturing authority and a passive patient."
+        },
+        {
+          "sid": "p2s4",
+          "html": "Each partner brings distinct expertise to the table: the client knows the lived reality of daily distress, while the therapist contributes structured methods of inquiry."
+        }
+      ]
+    },
+    {
+      "label": "P3",
+      "sentences": [
+        {
+          "sid": "p3s1",
+          "html": "The second half, empiricism, means treating a distressing thought neither as a proven verdict nor as an automatic lie, but as a testable hypothesis."
+        },
+        {
+          "sid": "p3s2",
+          "html": "Imagine a team lead whose project proposal draws sharp questioning from two senior reviewers during a Monday meeting."
+        },
+        {
+          "sid": "p3s3",
+          "html": "An automatic catastrophic thought rushes straight to a verdict: “I humiliated myself in front of everyone and completely killed this project.”"
+        },
+        {
+          "sid": "p3s4",
+          "html": "Forced optimism swings to the opposite extreme, insisting, “Everyone secretly loved my pitch, and nothing went wrong at all!”"
+        },
+        {
+          "sid": "p3s5",
+          "html": "Collaborative empiricism weighs the actual evidence: “Two reviewers challenged the budget, which genuinely stings, yet they asked for revised numbers next week—so the plan needs tightening, not burial.”"
+        }
+      ]
+    },
+    {
+      "label": "P4",
+      "sentences": [
+        {
+          "sid": "p4s1",
+          "html": "Psychologically, realistic and accurate appraisals consistently outperform cheerful slogans for a straightforward reason."
+        },
+        {
+          "sid": "p4s2",
+          "html": "When you repeat a hollow affirmation that clashes with your lived experience, your brain spots the gap almost immediately and rejects the pep talk."
+        },
+        {
+          "sid": "p4s3",
+          "html": "By contrast, an evidence-tested thought holds steady under pressure because it acknowledges what actually went wrong alongside what still remains workable."
+        },
+        {
+          "sid": "p4s4",
+          "html": "You do not have to pretend that sharp criticism feels pleasant in order to see that a budget revision is still far from career ruin."
+        }
+      ]
+    },
+    {
+      "label": "P5",
+      "sentences": [
+        {
+          "sid": "p5s1",
+          "html": "Empirical research on how CBT works in practice reflects this same commitment to candor."
+        },
+        {
+          "sid": "p5s2",
+          "html": "In a 2018 review of CBT process meta-analyses, Nikolaos Kazantzis and his colleagues mapped which session-level ingredients consistently predict better clinical outcomes."
+        },
+        {
+          "sid": "p5s3",
+          "html": "Across existing studies, the therapeutic alliance (supported by eight meta-analyses) and between-session homework (supported by six meta-analyses) stood out as the strongest process predictors of improvement."
+        },
+        {
+          "sid": "p5s4",
+          "html": "Crucially, however, the authors also flagged an honest research gap: apart from general collaboration, uniquely CBT relational features such as collaborative empiricism and Socratic dialogue still lacked standalone meta-analyses at that time."
+        },
+        {
+          "sid": "p5s5",
+          "html": "Acknowledging that gap does not weaken the framework; rather, it shows how serious clinical science reports both verified strengths and unanswered questions."
+        }
+      ]
+    },
+    {
+      "label": "P6",
+      "sentences": [
+        {
+          "sid": "p6s1",
+          "html": "Just as important is a decisive clinical boundary emphasized by Judith Beck: what happens when you examine the evidence honestly and discover that a distressing thought is factually true?"
+        },
+        {
+          "sid": "p6s2",
+          "html": "Sometimes the pain stems not from a cognitive distortion, but from a hostile workplace, a real financial shortfall, or profound personal grief."
+        },
+        {
+          "sid": "p6s3",
+          "html": "Collaborative empiricism never asks anyone to rationalize mistreatment or talk themselves into accepting an unsafe situation."
+        },
+        {
+          "sid": "p6s4",
+          "html": "When careful testing confirms a genuine problem, CBT pivots from correcting distorted thinking to emotional validation, protective boundaries, practical problem-solving, and professional support whenever needed."
+        }
+      ]
+    }
+  ],
+  "sentenceAnalysis": {
+    "p1s1": {
+      "translation": "当你精疲力竭、焦虑不安或正处于悲痛之中时，很少有话会比“往好处想嘛！”或“看看积极的一面！”更让人觉得敷衍和不被重视。",
+      "plainExplain": "说白了，人最难受的时候最怕听见轻飘飘的“正能量安慰”——不仅帮不上忙，反而像在说“你别矫情了”。这是全篇开场：先戳中大众对心理劝慰最真实的反感，为后面澄清 CBT 不是鸡汤做铺垫。",
+      "readingSteps": [
+        {
+          "role": "时间状语从句",
+          "en": "When you are exhausted, anxious, or grieving,",
+          "zh": "当你精疲力竭、焦虑或悲痛时，"
+        },
+        {
+          "role": "主句主干（否定比较级）",
+          "en": "few sentences feel more dismissive",
+          "zh": "很少有句子会让人觉得更敷衍轻慢"
+        },
+        {
+          "role": "比较对象（引述口号）",
+          "en": "than “Just think positive!” or “Look on the bright side!”",
+          "zh": "比“往好处想！”或“看积极的一面！”更甚。"
+        }
+      ],
+      "vocab": [
+        {
+          "word": "dismissive",
+          "pos": "adj.",
+          "zh": "敷衍的；轻视的；不把……当回事的",
+          "note": "源自 dismiss（打发走、不予理会），精准形容那种“轻描淡写把别人的痛苦打发掉”的语气"
+        },
+        {
+          "word": "grieving",
+          "pos": "adj.",
+          "zh": "沉浸在悲痛中的；哀悼的",
+          "note": "grieve 的现在分词作形容词，与 exhausted、anxious 并列，强调痛苦并非小情绪"
+        }
+      ],
+      "phrases": [
+        {
+          "en": "look on the bright side",
+          "zh": "看到好的一面；往乐观处想",
+          "note": "高频习语，固定搭配介词 on；此处放在引号内作为强行乐观的典型话术"
+        },
+        {
+          "en": "think positive",
+          "zh": "往好处想；保持积极思维",
+          "note": "口语高频表达（省略副词后缀 -ly），在句中代表流于表面的鸡汤式劝慰"
+        }
+      ],
+      "grammar": [
+        {
+          "label": "few + 比较级表达最高级含义",
+          "tag": "语气与否定",
+          "focus": "few sentences feel more dismissive than",
+          "body": "few 表示几乎没有（带否定意味），与比较级 more dismissive than 连用时，实际传达“几乎没有什么话比这两句更让人觉得被敷衍”，比直接写 the most dismissive 更有克制而犀利的说服力；注意不要把 few 误看成 a few（有几句）。"
+        }
+      ]
+    },
+    "p1s2": {
+      "translation": "这类口号听起来往往像是在开裂的墙面上画一张笑脸，而不是去检查地基是不是正在沉降移位。",
+      "plainExplain": "说白了，墙都裂了你不查地基，光在上面画笑脸，既遮不住危险也修不好房子。这句用一个极形象的比喻接住上一句，解释为什么“强行积极”会让人本能反感——因为它粉饰表面、回避真正的问题。",
+      "readingSteps": [
+        {
+          "role": "主句主干",
+          "en": "Such slogans often sound like",
+          "zh": "这类口号听起来常常像是"
+        },
+        {
+          "role": "动名词短语作介词宾语",
+          "en": "painting a smiling face over a cracked wall",
+          "zh": "在开裂的墙上画一张笑脸"
+        },
+        {
+          "role": "替代对比状语（含宾语从句）",
+          "en": "instead of checking whether the foundation is shifting.",
+          "zh": "而不是检查地基是否正在移位。"
+        }
+      ],
+      "vocab": [
+        {
+          "word": "slogan",
+          "pos": "n.",
+          "zh": "口号；标语；空洞套话",
+          "note": "带轻微贬义，暗示这些鼓励话更像千篇一律的标语而非真实理解"
+        },
+        {
+          "word": "foundation",
+          "pos": "n.",
+          "zh": "地基；根本基础",
+          "note": "与 cracked wall 构成建筑隐喻，暗指痛苦背后的深层问题或现实根源"
+        }
+      ],
+      "phrases": [
+        {
+          "en": "paint ... over ...",
+          "zh": "在……表面涂盖／画上……",
+          "note": "介词 over 表示“覆盖在表面”，形象突出“只遮丑、不治本”的意味"
+        },
+        {
+          "en": "instead of",
+          "zh": "而不是；代替",
+          "note": "介词短语，后接动名词 checking，与前面的 painting 形成结构平行对比"
+        }
+      ],
+      "grammar": [
+        {
+          "label": "介词后双动名词平行与 whether 宾语从句",
+          "tag": "并列结构",
+          "focus": "painting a smiling face over a cracked wall instead of checking whether the foundation is shifting",
+          "body": "sound like 与 instead of 都是介词性质结构，因此后面分别接动名词 painting 和 checking 形成工整对照；checking 后接 whether 引导的宾语从句，表示“检查地基是不是正在移位”，不可把 whether 误读为“无论”。"
+        }
+      ]
+    },
+    "p1s3": {
+      "translation": "由于认知行为疗法要求人们审视自己的想法，批评者有时会把它误解为强行乐观或客客气气的自我欺骗。",
+      "plainExplain": "说白了，很多人一听说 CBT 要“检查和调整想法”，就自动脑补成“逼自己硬往好处想”。这句把前面聊的日常反感直接连接到 CBT 身上，点出大众对这门疗法的经典误解从何而来。",
+      "readingSteps": [
+        {
+          "role": "原因状语从句",
+          "en": "Because cognitive behavior therapy asks people to examine their thoughts,",
+          "zh": "因为认知行为疗法让人们审视自己的想法，"
+        },
+        {
+          "role": "主句主干",
+          "en": "critics sometimes mistake it",
+          "zh": "批评者有时会误以为它"
+        },
+        {
+          "role": "介词补足结构",
+          "en": "for forced optimism or polite self-deception.",
+          "zh": "是强行乐观或体面的自我欺骗。"
+        }
+      ],
+      "vocab": [
+        {
+          "word": "examine",
+          "pos": "v.",
+          "zh": "审视；仔细检验",
+          "note": "中性偏科学的动词，指拿出来查验，而不是“否定”或“洗脑”"
+        },
+        {
+          "word": "self-deception",
+          "pos": "n.",
+          "zh": "自我欺骗；自欺欺人",
+          "note": "复合名词，形容明知不对却硬骗自己“一切都很好”"
+        }
+      ],
+      "phrases": [
+        {
+          "en": "cognitive behavior therapy",
+          "zh": "认知行为疗法（CBT）",
+          "note": "本课程核心学科全称，美式拼写用 behavior，英式常见 behaviour"
+        },
+        {
+          "en": "mistake A for B",
+          "zh": "把 A 误认为 B",
+          "note": "固定动词搭配，这里 A 是回指 CBT 的代词 it，B 是 forced optimism or polite self-deception"
+        }
+      ],
+      "grammar": [
+        {
+          "label": "mistake A for B 与代词回指",
+          "tag": "指代",
+          "focus": "critics sometimes mistake it for forced optimism or polite self-deception",
+          "body": "主句核心搭配是 mistake A for B，其中宾语 it 准确回指前面原因从句的主语 cognitive behavior therapy；限定副词 sometimes 保留客观分寸，表明这是部分批评者的常见误读而非所有学界共识。"
+        }
+      ]
+    },
+    "p1s4": {
+      "translation": "事实上，亚伦·贝克和他的同事设计这套方法的初衷几乎恰恰相反：用诚实的调查取证取代盲目的欢欣鼓舞。",
+      "plainExplain": "说白了，CBT 根本不是教你自我催眠“我很开心”，而是把盲目打鸡血换成老老实实地查证据。这句在第一段末尾直接翻案，一锤定音亮出全课核心主旨，自然引出第二段的正式定义。",
+      "readingSteps": [
+        {
+          "role": "语篇转折状语",
+          "en": "In reality,",
+          "zh": "事实上，"
+        },
+        {
+          "role": "主句主干",
+          "en": "Aaron Beck and his colleagues designed the method to do almost the exact opposite:",
+          "zh": "亚伦·贝克及其同事设计这套方法要做的几乎截然相反："
+        },
+        {
+          "role": "冒号后解释（动词原形短语）",
+          "en": "trade blind cheerfulness for honest investigation.",
+          "zh": "用诚实的调查取代盲目的乐观高兴。"
+        }
+      ],
+      "vocab": [
+        {
+          "word": "cheerfulness",
+          "pos": "n.",
+          "zh": "兴高采烈；强颜欢笑的乐观情绪",
+          "note": "加上 blind 修饰后特指脱离现实依据的盲目打鸡血"
+        },
+        {
+          "word": "investigation",
+          "pos": "n.",
+          "zh": "调查；探究查证",
+          "note": "与后文“共同调查者”“检验假设”形成前后词汇呼应"
+        }
+      ],
+      "phrases": [
+        {
+          "en": "in reality",
+          "zh": "事实上；在现实中",
+          "note": "常用转折衔接短语，专门用来推翻前一句的误解或表象"
+        },
+        {
+          "en": "trade A for B",
+          "zh": "用 A 换取 B；弃 A 取 B",
+          "note": "注意方向极易看反：A 是被放弃的旧东西（blind cheerfulness），B 是换来的新东西（honest investigation）"
+        }
+      ],
+      "grammar": [
+        {
+          "label": "冒号解释同位与 trade A for B 方向辨析",
+          "tag": "易错点",
+          "focus": "trade blind cheerfulness for honest investigation",
+          "body": "冒号后的动词原形短语具体解释前文 to do almost the exact opposite 的内容（可视作省去了 to）；阅读时最容易把 trade A for B 的方向搞反——介词 for 后面才是换到手、要保留的新目标，即诚实调查。"
+        }
+      ]
+    },
+    "p2s1": {
+      "translation": "这套方法的核心在于一种立场，亚伦·贝克和他的合著者在 1979 年将其命名为“合作经验主义”。",
+      "plainExplain": "说白了，CBT 这套做法最底层的精髓有个专门名字，叫“合作经验主义”，是贝克团队在 1979 年经典著作里提出来的。这句正式把本课核心概念端上台面，并用倒装句把重点稳稳落在概念名称上。",
+      "readingSteps": [
+        {
+          "role": "地点介词短语前置（倒装引出）",
+          "en": "At the heart of this approach lies a stance",
+          "zh": "这套方法的核心是一种立场"
+        },
+        {
+          "role": "定语从句（修饰 stance）",
+          "en": "that Aaron Beck and his co-authors named collaborative empiricism in 1979.",
+          "zh": "亚伦·贝克及其合著者于 1979 年将其命名为合作经验主义。"
+        }
+      ],
+      "vocab": [
+        {
+          "word": "stance",
+          "pos": "n.",
+          "zh": "立场；基本姿态",
+          "note": "说明合作经验主义不只是一道技巧题，而是贯穿整个咨询的基本站位与态度"
+        },
+        {
+          "word": "co-author",
+          "pos": "n.",
+          "zh": "合著者",
+          "note": "此处指与贝克合著 1979 年《抑郁症的认知疗法》的 Rush、Shaw 与 Emery"
+        }
+      ],
+      "phrases": [
+        {
+          "en": "at the heart of",
+          "zh": "处于……的核心位置",
+          "note": "高频学术引出短语，置于句首常触发主谓全部倒装"
+        },
+        {
+          "en": "collaborative empiricism",
+          "zh": "合作经验主义",
+          "note": "CBT 基石术语：既强调医患平等合作，又强调拿事实证据检验想法"
+        }
+      ],
+      "grammar": [
+        {
+          "label": "表语／地点状语前置引发的全部倒装",
+          "tag": "倒装句",
+          "focus": "At the heart of this approach lies a stance",
+          "body": "为了把长主语 a stance that ... 移到句尾保持头轻脚重，句子把介词短语 At the heart of this approach 提到句首，引发全部倒装；真正的主语是单数名词 a stance，因此谓语用 lies，不可把 approach 当主语；后接 that 定语从句中 named 带双宾语结构（named [stance] collaborative empiricism）。"
+        }
+      ]
+    },
+    "p2s2": {
+      "translation": "后来，研究者约翰·蒂与尼古拉斯·卡赞齐斯系统地将其界定为一种核心关系风格，融合了同等重要的两半要素。",
+      "plainExplain": "说白了，1979 年贝克提出这个词后，到了 2011 年两位学者专门写了理论论文把它讲透：它本质上是一种咨询关系风格，而且由缺一不可的两半组成。这句顺势搭建起接下来两段的“先拆第一半、再拆第二半”的路线图。",
+      "readingSteps": [
+        {
+          "role": "时间状语与主句主干",
+          "en": "Later, researchers John Tee and Nikolaos Kazantzis systematically defined it",
+          "zh": "后来，研究者约翰·蒂和尼古拉斯·卡赞齐斯系统地将其界定"
+        },
+        {
+          "role": "介词补语（定义结果）",
+          "en": "as a core relational style",
+          "zh": "为一种核心关系风格"
+        },
+        {
+          "role": "现在分词作后置定语",
+          "en": "uniting two equally vital halves.",
+          "zh": "它把同样重要的两半合为一体。"
+        }
+      ],
+      "vocab": [
+        {
+          "word": "systematically",
+          "pos": "adv.",
+          "zh": "系统地；有条理地",
+          "note": "强调 Tee & Kazantzis (2011) 做了专门的理论界定，而非随口提及"
+        },
+        {
+          "word": "relational",
+          "pos": "adj.",
+          "zh": "关系层面的；人际互动的",
+          "note": "源自 relation，提醒读者合作经验主义属于“医患怎么相处”的关系构念"
+        }
+      ],
+      "phrases": [
+        {
+          "en": "define ... as ...",
+          "zh": "将……界定为……",
+          "note": "学术写作高频定义结构，it 指代前一句刚提出的 collaborative empiricism"
+        },
+        {
+          "en": "relational style",
+          "zh": "关系风格；互动模式",
+          "note": "临床心理学术语，指治疗师与来访者互动协作的整体方式"
+        }
+      ],
+      "grammar": [
+        {
+          "label": "现在分词短语作后置定语",
+          "tag": "非谓语动词",
+          "focus": "a core relational style uniting two equally vital halves",
+          "body": "uniting two equally vital halves 是现在分词短语紧跟在 style 之后作后置定语，等价于定语从句 that unites two equally vital halves；因为 style 与 unite 是主动关系，所以用 -ing 形式，引出下文分别拆解的 collaboration 与 empiricism。"
+        }
+      ]
+    },
+    "p2s3": {
+      "translation": "第一半“合作”意味着，治疗师与来访者像共同调查者一样并肩工作，而不是居高临下说教的权威面对被动的病人。",
+      "plainExplain": "说白了，在 CBT 里治疗师不是站在讲台上给你上课的老师，你也不是只能乖乖听训的病人，两个人更像一起破案的搭档。这句正式拆解“合作经验主义”的前半个词，打破对心理咨询“单向说教”的刻板印象。",
+      "readingSteps": [
+        {
+          "role": "主语与同位语",
+          "en": "The first half, collaboration,",
+          "zh": "第一半，即合作，"
+        },
+        {
+          "role": "谓语与宾语从句主体",
+          "en": "means therapist and client work side by side as co-investigators",
+          "zh": "意味着治疗师和来访者作为共同调查者并肩工作"
+        },
+        {
+          "role": "对比排除结构",
+          "en": "rather than as a lecturing authority and a passive patient.",
+          "zh": "而不是作为说教的权威与被动的病人。"
+        }
+      ],
+      "vocab": [
+        {
+          "word": "co-investigator",
+          "pos": "n.",
+          "zh": "共同调查者；联合研究者",
+          "note": "前缀 co- 表示“共同”，生动体现双方平起平坐一起查清事实的角色定位"
+        },
+        {
+          "word": "passive",
+          "pos": "adj.",
+          "zh": "被动的；消极接受的",
+          "note": "与主动参与检验的 co-investigators 构成鲜明反义对比"
+        }
+      ],
+      "phrases": [
+        {
+          "en": "side by side",
+          "zh": "并肩地；肩并肩一起",
+          "note": "常见画面感短语，强调平等协作而非面对面审讯或上下级关系"
+        },
+        {
+          "en": "rather than",
+          "zh": "而不是",
+          "note": "连接两个平行的 as 介词短语，清晰划出“应该怎样”与“不是怎样”的边界"
+        }
+      ],
+      "grammar": [
+        {
+          "label": "省 that 宾语从句与 rather than 平行对比",
+          "tag": "省略与平行",
+          "focus": "as co-investigators rather than as a lecturing authority and a passive patient",
+          "body": "means 后省略了宾语从句引导词 that；rather than 连接了两个完全平行的身份介词短语（as co-investigators 与 as a lecturing authority and a passive patient），其中 lecturing 为现在分词作前置定语，意为“爱说教的、长篇大论训话的”。"
+        }
+      ]
+    },
+    "p2s4": {
+      "translation": "双方各自带来独一无二的专业所长：来访者最了解日常痛苦的切身现实，而治疗师则贡献结构化的探究方法。",
+      "plainExplain": "说白了，为什么要平等合作？因为谁都不是全知全能的：只有你最清楚自己的真实日子有多难熬，而治疗师懂的是怎么一步步提问和验证。这句用分工互补解释了上一句“共同调查者”为什么行得通。",
+      "readingSteps": [
+        {
+          "role": "主句主干",
+          "en": "Each partner brings distinct expertise to the table:",
+          "zh": "每位搭档都带来了各自独特的专长："
+        },
+        {
+          "role": "冒号后分句一（来访者专长）",
+          "en": "the client knows the lived reality of daily distress,",
+          "zh": "来访者了解日常痛苦的切身现实，"
+        },
+        {
+          "role": "while 对比分句（治疗师专长）",
+          "en": "while the therapist contributes structured methods of inquiry.",
+          "zh": "而治疗师则贡献结构化的探究方法。"
+        }
+      ],
+      "vocab": [
+        {
+          "word": "expertise",
+          "pos": "n.",
+          "zh": "专业知识；专长（不可数）",
+          "note": "此处把来访者对自身经历的了解也称作 expertise，凸显 CBT 对来访者主体性的尊重"
+        },
+        {
+          "word": "inquiry",
+          "pos": "n.",
+          "zh": "探究；追问调查",
+          "note": "structured methods of inquiry 指苏格拉底式提问、思维记录、行为实验等系统方法"
+        }
+      ],
+      "phrases": [
+        {
+          "en": "bring ... to the table",
+          "zh": "带来……（供合作共享的优势或资源）",
+          "note": "地道隐喻短语，原指谈判或合作桌面上各自摆出的筹码与贡献"
+        },
+        {
+          "en": "lived reality",
+          "zh": "切身现实；亲历的真实生活体验",
+          "note": "心理学与社会学高频搭配，指当事人亲身经历的一手处境，而非纸上谈兵"
+        }
+      ],
+      "grammar": [
+        {
+          "label": "while 引导的对比并列分句",
+          "tag": "对比连词",
+          "focus": "the client knows the lived reality of daily distress, while the therapist contributes structured methods of inquiry",
+          "body": "冒号后的两个分句由对比连词 while（意为“而”，不是“当……时”）串联，左右对称展示来访者与治疗师各自的专长；注意主句主语 Each partner 为单数，因此谓语动词用第三人称单数 brings。"
+        }
+      ]
+    },
+    "p3s1": {
+      "translation": "第二半“经验主义”意味着，既不把令人痛苦的想法当成板上钉钉的判决，也不自动把它当成谎话，而是把它当作一项可检验的假设。",
+      "plainExplain": "说白了，脑子里冒出一个扎心的念头时，既别直接宣判“完了这就是真相”，也别一巴掌拍死说“你纯属胡说”，而是先挂个“待查证假设”的牌子。这句开启第三段，正式拆解第二翼“经验主义”，也是破除盲目乐观的关键一击。",
+      "readingSteps": [
+        {
+          "role": "主语与同位语",
+          "en": "The second half, empiricism,",
+          "zh": "第二半，即经验主义，"
+        },
+        {
+          "role": "谓语与动名词宾语",
+          "en": "means treating a distressing thought",
+          "zh": "意味着把一个令人痛苦的想法"
+        },
+        {
+          "role": "neither ... nor 否定定位",
+          "en": "neither as a proven verdict nor as an automatic lie,",
+          "zh": "既不视作已证实的判决，也不视作自动的谎言，"
+        },
+        {
+          "role": "but 转折确立定位",
+          "en": "but as a testable hypothesis.",
+          "zh": "而是视作一项可检验的假设。"
+        }
+      ],
+      "vocab": [
+        {
+          "word": "verdict",
+          "pos": "n.",
+          "zh": "裁决；最终定论",
+          "note": "法庭用词，形象刻画我们常把脑中一闪而过的念头直接当成“终审判决”"
+        },
+        {
+          "word": "hypothesis",
+          "pos": "n.",
+          "zh": "假设；假说",
+          "note": "复数为 hypotheses；科学方法起点，意味着必须拿证据来检验真假"
+        }
+      ],
+      "phrases": [
+        {
+          "en": "treat ... as ...",
+          "zh": "把……当作／视作……",
+          "note": "核心动词搭配，此处连用三个平行的 as 短语进行三方界定"
+        },
+        {
+          "en": "neither ... nor ..., but ...",
+          "zh": "既不是……也不是……，而是……",
+          "note": "三重对比骨架，精准把 CBT 夹在“盲目信以为真”和“盲目全盘否定”中间的位置立住"
+        },
+        {
+          "en": "testable hypothesis",
+          "zh": "可检验的假设",
+          "note": "合作经验主义最核心的比喻，把内心想法从“事实”降格为“待验命题”"
+        }
+      ],
+      "grammar": [
+        {
+          "label": "means doing 与三重平行介词结构",
+          "tag": "长句骨架",
+          "focus": "treating a distressing thought neither as a proven verdict nor as an automatic lie, but as a testable hypothesis",
+          "body": "mean + doing 表示“意味着做某事”（区别于 mean to do“打算做”）；treating 后接单一宾语 a distressing thought，随后由 neither ... nor ... but 串起三个平行的 as 介词短语，清晰划清灾难化、盲目乐观与经验主义三条路线。"
+        }
+      ]
+    },
+    "p3s2": {
+      "translation": "设想一位团队负责人，他的项目方案在周一例会上遭到了两位资深评审的尖锐质询。",
+      "plainExplain": "说白了，光讲概念太抽象，咱们把镜头拉进周一早上的会议室：你刚讲完方案，两位高管连着挑刺。这句搭出一个真实职场小场景，接下来三句会在同一个事件里对比三种截然不同的大脑反应。",
+      "readingSteps": [
+        {
+          "role": "祈使主句",
+          "en": "Imagine a team lead",
+          "zh": "想象一位团队负责人"
+        },
+        {
+          "role": "whose 所属定语从句",
+          "en": "whose project proposal draws sharp questioning from two senior reviewers",
+          "zh": "他的项目提案引来了两位资深评审的尖锐质询"
+        },
+        {
+          "role": "时间状语",
+          "en": "during a Monday meeting.",
+          "zh": "在一次周一会议期间。"
+        }
+      ],
+      "vocab": [
+        {
+          "word": "proposal",
+          "pos": "n.",
+          "zh": "提案；项目方案",
+          "note": "动词 propose 的名词形式，职场高频词"
+        },
+        {
+          "word": "reviewer",
+          "pos": "n.",
+          "zh": "评审人；审核者",
+          "note": "senior reviewers 指资深评审或高管级把关人，增加了情境压力"
+        }
+      ],
+      "phrases": [
+        {
+          "en": "team lead",
+          "zh": "团队负责人；项目带头人",
+          "note": "职场常用名词搭配，此处 lead 作名词而非动词"
+        },
+        {
+          "en": "draw sharp questioning",
+          "zh": "引来尖锐质询",
+          "note": "draw 在此不译作“画画”，而是“招致、引发（关注/批评/质询）”"
+        }
+      ],
+      "grammar": [
+        {
+          "label": "whose 引导的所属关系定语从句",
+          "tag": "定语从句",
+          "focus": "whose project proposal draws sharp questioning from two senior reviewers",
+          "body": "关系代词 whose 在定语从句中修饰 project proposal，相当于 the team lead's project proposal，用来把“人物”与“他的提案遭遇质疑”紧凑合并进一句话里；from 引出质询的发出者。"
+        }
+      ]
+    },
+    "p3s3": {
+      "translation": "自动冒出的灾难化想法会直接跳向终审定论：“我在所有人面前丢尽了脸，彻底把这个项目搞砸了。”",
+      "plainExplain": "说白了，第一种反应叫“一键判死刑”：刚被挑了几个毛病，脑子就自动扩音成“全场社死、项目完蛋”。这句展示三种反应中的第一极——盲目把自动思维当成最终真相。",
+      "readingSteps": [
+        {
+          "role": "主句主干",
+          "en": "An automatic catastrophic thought rushes straight to a verdict:",
+          "zh": "一个自动的灾难化念头径直冲向判决："
+        },
+        {
+          "role": "直接引语（内心独白）",
+          "en": "“I humiliated myself in front of everyone and completely killed this project.”",
+          "zh": "“我在所有人面前让自己出尽洋相，彻底毁了这个项目。”"
+        }
+      ],
+      "vocab": [
+        {
+          "word": "catastrophic",
+          "pos": "adj.",
+          "zh": "灾难化的；把后果想得极其惨烈的",
+          "note": "源自 catastrophe（大灾难），CBT 中 catastrophizing（灾难化思维）的同源形容词"
+        },
+        {
+          "word": "humiliate",
+          "pos": "v.",
+          "zh": "使蒙羞；使出丑丢脸",
+          "note": "humiliate oneself 指让自己颜面扫地，语气极重，体现情绪被急剧放大"
+        }
+      ],
+      "phrases": [
+        {
+          "en": "rush straight to a verdict",
+          "zh": "径直跳向定论；草率下判决",
+          "note": "呼应 p3s1 的 proven verdict，突出自动思维跳过查证直接宣判的速度"
+        },
+        {
+          "en": "in front of",
+          "zh": "在……面前",
+          "note": "空间短语配合夸张全称词 everyone，是社交焦虑与灾难化独白的典型特征"
+        }
+      ],
+      "grammar": [
+        {
+          "label": "拟人主语与夸张全称表达",
+          "tag": "修辞与语义",
+          "focus": "An automatic catastrophic thought rushes straight to a verdict",
+          "body": "句子把抽象名词 thought 拟人化作主语，配动作动词 rushes straight to（径直冲向），生动体现自动思维“不等你理性思考就抢先定罪”的速度；引号内 everyone 与 completely 则精准暴露了灾难化思维过度概括的语言特征。"
+        }
+      ]
+    },
+    "p3s4": {
+      "translation": "而强行乐观则会摆向另一个极端，硬撑着宣称：“大家心里其实都很喜欢我的提案，根本一点问题都没有！”",
+      "plainExplain": "说白了，第二种反应就是大家最反感的“硬灌毒鸡汤”：明明刚被怼了一顿，还闭着眼睛硬说“大家都暗恋我的方案、完全没错”。这句给出第二极反面样本，方便下一句衬出 CBT 真正的平衡点。",
+      "readingSteps": [
+        {
+          "role": "主句主干",
+          "en": "Forced optimism swings to the opposite extreme,",
+          "zh": "强行乐观摆向相反的极端，"
+        },
+        {
+          "role": "现在分词伴随状语",
+          "en": "insisting,",
+          "zh": "硬是坚持说，"
+        },
+        {
+          "role": "直接引语（空洞自我安慰）",
+          "en": "“Everyone secretly loved my pitch, and nothing went wrong at all!”",
+          "zh": "“大家其实暗地里很喜欢我的推介，而且根本没有任何出错的地方！”"
+        }
+      ],
+      "vocab": [
+        {
+          "word": "pitch",
+          "pos": "n.",
+          "zh": "（向评审或客户的）项目推介；提案陈述",
+          "note": "熟词僻义！商务语境下常指有说服目的的方案汇报，不是“音高”或“球场”"
+        },
+        {
+          "word": "insist",
+          "pos": "v.",
+          "zh": "硬说；执意坚持",
+          "note": "现在分词 insisting 带有一种“不顾事实硬撑”的微妙语气"
+        }
+      ],
+      "phrases": [
+        {
+          "en": "swing to the opposite extreme",
+          "zh": "摆向另一个极端",
+          "note": "形象的钟摆隐喻，说明盲目乐观和灾难化其实是一枚硬币的两面，都脱离现实"
+        },
+        {
+          "en": "go wrong",
+          "zh": "出岔子；出问题",
+          "note": "高频系表搭配，此处用过去式 went wrong 指刚才会议里发生的状况"
+        },
+        {
+          "en": "not ... / nothing ... at all",
+          "zh": "根本不……；一点儿也不……",
+          "note": "at all 用在否定句中专门加强否定语气，这里用来讽刺强行乐观彻底否认现实的荒谬"
+        }
+      ],
+      "grammar": [
+        {
+          "label": "现在分词伴随状语与否定强调 at all",
+          "tag": "分词与否定",
+          "focus": "insisting, “Everyone secretly loved my pitch, and nothing went wrong at all!”",
+          "body": "逗号后的 insisting 作伴随状语，补充说明 Forced optimism 摆向极端时的具体表现；引语后半句中 nothing 本身已含否定，再配合句尾 at all 强化为“根本一点也没出错”，精准刻画强行正能量对客观事实的全盘抹杀。"
+        }
+      ]
+    },
+    "p3s5": {
+      "translation": "合作经验主义则会权衡实际证据：“两位评审质疑了预算，这确实很扎心，但他们约了我下周交修订后的数字——所以这个方案需要收紧打磨，而不是被埋葬。”",
+      "plainExplain": "说白了，这才是真正的 CBT 思维：不回避疼（被挑刺确实难受），但也不瞎判死刑（人家让你下周改完再看，说明项目还活着）。这句用同一个周一会议案例，把“平衡、有据可查”的经验主义评估活生生演了出来。",
+      "readingSteps": [
+        {
+          "role": "主句主干",
+          "en": "Collaborative empiricism weighs the actual evidence:",
+          "zh": "合作经验主义权衡实际证据："
+        },
+        {
+          "role": "引语前半（承认受挫＋定语从句）",
+          "en": "“Two reviewers challenged the budget, which genuinely stings,",
+          "zh": "“两位评审质疑了预算，这确实挺扎心的，"
+        },
+        {
+          "role": "yet 转折补充反面证据",
+          "en": "yet they asked for revised numbers next week",
+          "zh": "不过他们要求下周提交修订后的数字"
+        },
+        {
+          "role": "破折号后推论结论",
+          "en": "—so the plan needs tightening, not burial.”",
+          "zh": "——所以计划需要收紧优化，而不是被埋葬。”"
+        }
+      ],
+      "vocab": [
+        {
+          "word": "sting",
+          "pos": "v.",
+          "zh": "刺痛；让人心里难受扎心",
+          "note": "原指蜂蛰刺痛，此处坦诚承认被质疑带来的情绪刺痛，绝不强装无所谓"
+        },
+        {
+          "word": "burial",
+          "pos": "n.",
+          "zh": "埋葬；彻底判死刑放弃",
+          "note": "呼应 p3s3 的 killed this project，用凝练名词对比“修改打磨”与“直接埋了”"
+        }
+      ],
+      "phrases": [
+        {
+          "en": "weigh the evidence",
+          "zh": "权衡证据",
+          "note": "weigh 引申为像天平一样同时衡量正反两面的事实材料"
+        },
+        {
+          "en": "ask for",
+          "zh": "要求获得；索要",
+          "note": "高频动词短语，这里“要下周交新数字”就是反驳“项目死了”的硬证据"
+        }
+      ],
+      "grammar": [
+        {
+          "label": "非限制性定语从句 which 指代整件事与 need doing",
+          "tag": "指代与被动",
+          "focus": "Two reviewers challenged the budget, which genuinely stings, yet they asked for revised numbers next week—so the plan needs tightening, not burial.",
+          "body": "逗号后的 which 不指代 budget，而是指代前面“两位评审质疑预算”这一整件事，故谓语用单数 stings；句尾 the plan needs tightening 中 need + doing 以主动形式表达被动含义，等价于 needs to be tightened（需要被收紧打磨），与 not burial 形成极利落的收束。"
+        }
+      ]
+    },
+    "p4s1": {
+      "translation": "从心理学角度看，现实且准确的评估之所以始终胜过欢快的口号，背后有一个非常直白的原因。",
+      "plainExplain": "说白了，前一段刚对比完三种想法，这一段马上追问“凭什么实事求是的想法比打鸡血更管用”。这是一句极干脆的承上启下总领句，直接吊出下面三句关于大脑机制的解释。",
+      "readingSteps": [
+        {
+          "role": "视角副词与主语",
+          "en": "Psychologically, realistic and accurate appraisals",
+          "zh": "在心理学上，现实且准确的评估"
+        },
+        {
+          "role": "谓语与宾语",
+          "en": "consistently outperform cheerful slogans",
+          "zh": "始终胜过欢快的口号"
+        },
+        {
+          "role": "原因引出状语",
+          "en": "for a straightforward reason.",
+          "zh": "原因十分直接明了。"
+        }
+      ],
+      "vocab": [
+        {
+          "word": "appraisal",
+          "pos": "n.",
+          "zh": "评估；认知评价",
+          "note": "心理学核心词，指大脑对一件事的意义、威胁与可控性做出的判断"
+        },
+        {
+          "word": "outperform",
+          "pos": "v.",
+          "zh": "表现优于；胜过",
+          "note": "构词：out-（超过）+ perform（表现），常用于对比两种策略或模型的实际效果"
+        }
+      ],
+      "phrases": [
+        {
+          "en": "for a straightforward reason",
+          "zh": "出于一个直白的原因",
+          "note": "语篇过渡短语，专门提示读者：下一句就会立刻揭示背后的核心机制"
+        }
+      ],
+      "grammar": [
+        {
+          "label": "评注性副词置于句首修饰全句",
+          "tag": "语篇衔接",
+          "focus": "Psychologically, realistic and accurate appraisals consistently outperform cheerful slogans",
+          "body": "句首副词 Psychologically 加逗号独立修饰整个句子，用来限定接下来讨论的是心理运作机制（而非道德说教）；主语由 realistic and accurate 两个形容词共同修饰 appraisals，精准点出 CBT 追求的目标不是“更甜”，而是“更贴合现实”。"
+        }
+      ]
+    },
+    "p4s2": {
+      "translation": "当你反复念叨一句与亲身经历相冲突的空洞自我肯定时，你的大脑几乎瞬间就会察觉其中的落差，并把这番打气话拒之门外。",
+      "plainExplain": "说白了，大脑可精明了，糊弄不住——你心里明明刚被批评得难受，嘴上却硬背“我最棒没人挑我刺”，大脑立马亮红灯：“拉倒吧，演给谁看呢！”这句正面解释了盲目乐观为什么在压力下会失灵。",
+      "readingSteps": [
+        {
+          "role": "时间状语从句（含定语从句）",
+          "en": "When you repeat a hollow affirmation that clashes with your lived experience,",
+          "zh": "当你重复一句与自身亲历相冲突的空洞肯定时，"
+        },
+        {
+          "role": "主句第一动作",
+          "en": "your brain spots the gap almost immediately",
+          "zh": "你的大脑几乎立刻就会识破那道落差"
+        },
+        {
+          "role": "并列第二动作",
+          "en": "and rejects the pep talk.",
+          "zh": "并排斥这番自我打气。"
+        }
+      ],
+      "vocab": [
+        {
+          "word": "hollow",
+          "pos": "adj.",
+          "zh": "空洞的；没有事实支撑的",
+          "note": "原意“中空的”，形容缺乏证据内核、一戳就破的口号式安慰"
+        },
+        {
+          "word": "affirmation",
+          "pos": "n.",
+          "zh": "自我肯定语；积极断言",
+          "note": "特指流行的“每天对着镜子说我很完美”这类口头自我鼓励句"
+        }
+      ],
+      "phrases": [
+        {
+          "en": "clash with",
+          "zh": "与……相冲突；与……格格不入",
+          "note": "比 disagree with 更有撞击感，体现口号和亲身感受之间的硬性矛盾"
+        },
+        {
+          "en": "pep talk",
+          "zh": "打气讲话；鸡血式的鼓舞",
+          "note": "地道美式名词短语，常指赛前或压力前的鼓劲话，这里指自己给自己灌的鸡血"
+        }
+      ],
+      "grammar": [
+        {
+          "label": "时间从句嵌套定语从句与双谓语并列",
+          "tag": "从句嵌套",
+          "focus": "repeat a hollow affirmation that clashes with your lived experience",
+          "body": "When 时间从句内部嵌套了 that clashes with your lived experience 定语从句，专门限定“并非所有肯定都失效，而是与亲历冲突的空洞肯定会失效”；主句 your brain 发出 spots 和 rejects 两个先后连贯动作，the gap 指“口号与真实体验之间的落差”。"
+        }
+      ]
+    },
+    "p4s3": {
+      "translation": "相比之下，经受过证据检验的想法在压力下更能站得住脚，因为它既承认确实出了岔子的地方，也一并纳入了仍然行得通的部分。",
+      "plainExplain": "说白了，经查证后的平衡想法就像“两手都站稳了”：它不撒谎、承认哪块确实没做好，同时把还有救的地方也摆在眼前，所以压力一来你不会觉得自己在骗自己，心态反而更稳。这句与上一句构成强对比，完成核心心理机制的闭环。",
+      "readingSteps": [
+        {
+          "role": "对比衔接与主句主干",
+          "en": "By contrast, an evidence-tested thought holds steady under pressure",
+          "zh": "相比之下，经过证据检验的想法在压力下能站稳脚跟"
+        },
+        {
+          "role": "原因状语从句（含双 what 从句）",
+          "en": "because it acknowledges what actually went wrong alongside what still remains workable.",
+          "zh": "因为它既承认真正出错的地方，也并列看到依然可行的部分。"
+        }
+      ],
+      "vocab": [
+        {
+          "word": "acknowledge",
+          "pos": "v.",
+          "zh": "坦承；正视承认",
+          "note": "比 admit 更偏理性客观，指不回避事实中的糟糕部分"
+        },
+        {
+          "word": "workable",
+          "pos": "adj.",
+          "zh": "行得通的；可操作的",
+          "note": "work + -able，不是“完美的”，而是“还能推进、能修补着干的”"
+        }
+      ],
+      "phrases": [
+        {
+          "en": "by contrast",
+          "zh": "相比之下；与之相反",
+          "note": "标准对比连接语，将“空洞肯定”切换到“经证据检验的想法”"
+        },
+        {
+          "en": "hold steady",
+          "zh": "保持稳固；站得住脚",
+          "note": "hold 作连系动词接形容词 steady，形容信念在焦虑冲击下不易崩塌"
+        },
+        {
+          "en": "under pressure",
+          "zh": "在压力之下",
+          "note": "高频介词短语，检验一个想法到底管不管用，关键看压力来袭时它扛不扛得住"
+        }
+      ],
+      "grammar": [
+        {
+          "label": "双 what 名词性从句由 alongside 并列",
+          "tag": "名词性从句",
+          "focus": "acknowledges what actually went wrong alongside what still remains workable",
+          "body": "动词 acknowledges 的核心内容由介词 alongside（与……并排）把两个 what 引导的名词性从句并置在一起：前者是“确实出错的那部分”，后者是“依然行得通的那部分”；主语修饰语 evidence-tested 是“名词＋过去分词”合成形容词，表被动“经过证据检验的”。"
+        }
+      ]
+    },
+    "p4s4": {
+      "translation": "你不必假装尖锐的批评听起来很舒服，也能看清“修改预算”离“毁掉职业生涯”还差得远。",
+      "plainExplain": "说白了，CBT 从不逼你笑着挨批——你可以坦荡承认“被怼真不好受”，同时清醒知道“改个预算不至于饭碗不保”。这句把前面抽象的心理机制重新拉回周一会议例子，给第四段画上接地气的句号。",
+      "readingSteps": [
+        {
+          "role": "主句否定谓语与宾语从句",
+          "en": "You do not have to pretend that sharp criticism feels pleasant",
+          "zh": "你不必假装尖锐批评让人感觉愉快"
+        },
+        {
+          "role": "目的状语结构",
+          "en": "in order to see",
+          "zh": "才能看清"
+        },
+        {
+          "role": "see 的 that 宾语从句",
+          "en": "that a budget revision is still far from career ruin.",
+          "zh": "预算修改离职业生涯毁灭还远着呢。"
+        }
+      ],
+      "vocab": [
+        {
+          "word": "revision",
+          "pos": "n.",
+          "zh": "修改；修订版本",
+          "note": "动词 revise 的名词形式，对应 p3s5 中的 revised numbers"
+        },
+        {
+          "word": "ruin",
+          "pos": "n.",
+          "zh": "毁灭；彻底完蛋",
+          "note": "career ruin 指职业生涯彻底毁掉，准确浓缩了灾难化思维最担心的极端后果"
+        }
+      ],
+      "phrases": [
+        {
+          "en": "in order to",
+          "zh": "为了；以便",
+          "note": "配合前面的 do not have to，整体构成“不必为了做 B 而先去做 A”的解绑逻辑"
+        },
+        {
+          "en": "far from",
+          "zh": "远非；离……还差得远",
+          "note": "否定色彩极强的介词短语，用来拉开“小幅返工”与“人生完蛋”的真实距离"
+        }
+      ],
+      "grammar": [
+        {
+          "label": "do not have to ... in order to ... 与双 that 宾语从句",
+          "tag": "逻辑边界",
+          "focus": "You do not have to pretend that sharp criticism feels pleasant in order to see that a budget revision is still far from career ruin",
+          "body": "全句骨架是“不必 A 也能 B”（You do not have to A in order to B），注意不要把 do not have to 错译成“禁止”，它意为“不需要”；句中先后出现两个 that 引导的宾语从句，分别作 pretend 和 see 的宾语，彻底把“情绪好不好受”与“事实有多严重”拆开。"
+        }
+      ]
+    },
+    "p5s1": {
+      "translation": "关于 CBT 在实践中如何起效的实证研究，同样体现了这种追求坦诚的精神。",
+      "plainExplain": "说白了，不仅做咨询时讲实话，研究 CBT 疗效的科学家自己也讲实话——有证据就报有证据，缺研究也照直说。这句充当第五段的过渡桥，把话题从“临床理念”自然切换到“循证研究数据”。",
+      "readingSteps": [
+        {
+          "role": "主语与后置定语",
+          "en": "Empirical research on how CBT works in practice",
+          "zh": "关于 CBT 在实践中如何起效的实证研究"
+        },
+        {
+          "role": "谓语与宾语",
+          "en": "reflects this same commitment to candor.",
+          "zh": "体现了同样对坦诚的坚持。"
+        }
+      ],
+      "vocab": [
+        {
+          "word": "empirical",
+          "pos": "adj.",
+          "zh": "实证的；基于观察与实验数据的",
+          "note": "与前文 empiricism 同源，这里指用临床试验和统计数据说话的科学研究"
+        },
+        {
+          "word": "candor",
+          "pos": "n.",
+          "zh": "坦诚；直言不讳",
+          "note": "美式拼写 candor（英式 candour），精准呼应科学界如实报告研究空白的态度"
+        }
+      ],
+      "phrases": [
+        {
+          "en": "in practice",
+          "zh": "在实践中；在实际操作里",
+          "note": "常与 in theory（在理论上）相对，指真实诊室中的实际疗效机制"
+        },
+        {
+          "en": "commitment to",
+          "zh": "对……的坚持／承诺",
+          "note": "固定介词搭配 to，后接名词或动名词，this same 回指前文“实事求是”的精神"
+        }
+      ],
+      "grammar": [
+        {
+          "label": "介词 on 后接 how 宾语从句作后置定语",
+          "tag": "主语识别",
+          "focus": "Empirical research on how CBT works in practice reflects",
+          "body": "本句真正的主语中心词是不可数单数名词 Empirical research，其后 on how CBT works in practice 整体是介词短语作后置定语，说明研究主题；因为中心词是单数 research，所以谓语动词用第三人称单数 reflects，不要被紧邻的 practice 干扰。"
+        }
+      ]
+    },
+    "p5s2": {
+      "translation": "在 2018 年一项关于 CBT 过程荟萃分析的综述中，尼古拉斯·卡赞齐斯及其同事梳理了哪些会谈层面的要素能够稳定预测更好的临床疗效。",
+      "plainExplain": "说白了，2018 年学者们把前人做过的大量“荟萃分析”再汇总梳理了一遍，想摸清：在一次次心理咨询里，究竟是哪些具体环节最能帮来访者真正好转？这句交代关键文献来源和研究问题，为下一句报具体数字铺路。",
+      "readingSteps": [
+        {
+          "role": "文献背景状语",
+          "en": "In a 2018 review of CBT process meta-analyses,",
+          "zh": "在 2018 年一项 CBT 过程荟萃分析综述中，"
+        },
+        {
+          "role": "主句主谓",
+          "en": "Nikolaos Kazantzis and his colleagues mapped",
+          "zh": "尼古拉斯·卡赞齐斯及其同事梳理绘制出"
+        },
+        {
+          "role": "which 宾语从句",
+          "en": "which session-level ingredients consistently predict better clinical outcomes.",
+          "zh": "哪些会谈层面的要素能够稳定预测更好的临床结果。"
+        }
+      ],
+      "vocab": [
+        {
+          "word": "meta-analysis",
+          "pos": "n.",
+          "zh": "荟萃分析；元分析（复数 meta-analyses）",
+          "note": "把多项独立研究的数据合并统计的高级别证据方法；此处 review of meta-analyses 是“综述里的综述”"
+        },
+        {
+          "word": "map",
+          "pos": "v.",
+          "zh": "梳理清晰；系统勾勒出全貌",
+          "note": "熟词僻义作动词，指像画地图一样把错综复杂的临床证据分布理清楚"
+        }
+      ],
+      "phrases": [
+        {
+          "en": "process meta-analyses",
+          "zh": "过程荟萃分析",
+          "note": "区别于只问“整体有效吗”的结果研究，process 研究专门追问“靠什么起效”"
+        },
+        {
+          "en": "clinical outcomes",
+          "zh": "临床疗效；治疗结果",
+          "note": "循证医学与临床心理学高频术语，指症状减轻、功能改善等可测量结果"
+        }
+      ],
+      "grammar": [
+        {
+          "label": "which 引导的宾语从句与复合形容词",
+          "tag": "学术句式",
+          "focus": "mapped which session-level ingredients consistently predict better clinical outcomes",
+          "body": "动词 mapped 后接 which 引导的疑问式宾语从句，which 在从句中限定修饰复数名词 ingredients（要素、成分），因此从句谓语用原形 predict；session-level 为连字符复合形容词，精确界定这些要素发生在咨询会谈与课间练习层面。"
+        }
+      ]
+    },
+    "p5s3": {
+      "translation": "纵观现有研究，治疗联盟（获得 8 项荟萃分析支持）以及会谈之间的家庭作业（获得 6 项荟萃分析支持）作为预测症状改善最强的过程因素脱颖而出。",
+      "plainExplain": "说白了，汇总数据给出的两张硬核王牌非常实在：第一是来访者和治疗师的信任合作关系（8 项荟萃分析背书），第二是下课后把方法带回日常生活练一练（6 项荟萃分析背书）。这句先呈现目前证据最扎实的强项。",
+      "readingSteps": [
+        {
+          "role": "范围状语",
+          "en": "Across existing studies,",
+          "zh": "纵观现有研究，"
+        },
+        {
+          "role": "并列主语（含括号证据注记）",
+          "en": "the therapeutic alliance (supported by eight meta-analyses) and between-session homework (supported by six meta-analyses)",
+          "zh": "治疗联盟（有 8 项荟萃分析支持）与会谈间家庭作业（有 6 项荟萃分析支持）"
+        },
+        {
+          "role": "主句谓语与角色补语",
+          "en": "stood out as the strongest process predictors of improvement.",
+          "zh": "作为预测改善最强的过程指标脱颖而出。"
+        }
+      ],
+      "vocab": [
+        {
+          "word": "alliance",
+          "pos": "n.",
+          "zh": "联盟；互信同盟关系",
+          "note": "therapeutic alliance 包含目标一致、任务共识与情感信任，是跨疗法都重要的基础"
+        },
+        {
+          "word": "predictor",
+          "pos": "n.",
+          "zh": "预测因子；预测指标",
+          "note": "统计严谨措辞：predict 强调稳健相关与预测力，不随意夸大成单一绝对因果"
+        }
+      ],
+      "phrases": [
+        {
+          "en": "therapeutic alliance",
+          "zh": "治疗联盟",
+          "note": "心理治疗过程研究核心概念，衡量来访者与治疗师之间的合作信任质量"
+        },
+        {
+          "en": "stand out as",
+          "zh": "作为……而脱颖而出；显得尤为突出",
+          "note": "动词短语 stand out（突出）搭配介词 as（作为……角色），此处用过去式 stood out"
+        },
+        {
+          "en": "between-session homework",
+          "zh": "会谈间家庭作业；课后实践练习",
+          "note": "CBT 标志性做法，比如日常记录想法或做小步行为实验，不是学校抄写作业"
+        }
+      ],
+      "grammar": [
+        {
+          "label": "括号插入过去分词短语隔开长并列主语",
+          "tag": "长主语拆解",
+          "focus": "the therapeutic alliance (supported by eight meta-analyses) and between-session homework (supported by six meta-analyses) stood out as",
+          "body": "本句主语很长，读时可先跳过两处括号里的被动补充信息（supported by ...），立刻看清主干：the therapeutic alliance and between-session homework stood out as the strongest process predictors；括号内容则精准给出 Kazantzis et al. (2018) 报告的支持数量。"
+        }
+      ]
+    },
+    "p5s4": {
+      "translation": "然而至关重要的一点是，作者们也坦诚标出了一处研究空白：除了广义的合作之外，像合作经验主义和苏格拉底式对话这类 CBT 独有的关系特征，在当时仍缺乏独立的荟萃分析支持。",
+      "plainExplain": "说白了，科学家没有把话说满——虽然大家临床上都很看重“合作经验主义”和“苏格拉底式提问”，但截至 2018 年那篇综述，专门针对它们单独做的荟萃分析其实还没有补齐。这句给出关键转折，帮读者看清“临床共识”和“独立荟萃证据”的区别。",
+      "readingSteps": [
+        {
+          "role": "转折强调与主句主干",
+          "en": "Crucially, however, the authors also flagged an honest research gap:",
+          "zh": "然而关键的是，作者们也标出了一处诚实的研究空白："
+        },
+        {
+          "role": "排除范围状语",
+          "en": "apart from general collaboration,",
+          "zh": "除了广义的合作之外，"
+        },
+        {
+          "role": "冒号后主语与举例",
+          "en": "uniquely CBT relational features such as collaborative empiricism and Socratic dialogue",
+          "zh": "像合作经验主义和苏格拉底式对话这样 CBT 独有的关系特征"
+        },
+        {
+          "role": "谓语、宾语与时间限定",
+          "en": "still lacked standalone meta-analyses at that time.",
+          "zh": "在当时仍缺乏独立的荟萃分析。"
+        }
+      ],
+      "vocab": [
+        {
+          "word": "flag",
+          "pos": "v.",
+          "zh": "标出提醒；醒目指出",
+          "note": "熟词僻义作动词，像插小旗子一样明确标出需要学界注意的缺口"
+        },
+        {
+          "word": "standalone",
+          "pos": "adj.",
+          "zh": "独立的；专门单独开展的",
+          "note": "区别于混在“广义联盟/合作”里的合并统计，指专门单独针对某构念的荟萃分析"
+        }
+      ],
+      "phrases": [
+        {
+          "en": "apart from",
+          "zh": "除了……之外（此处表排除：除广义合作以外）",
+          "note": "高频介词短语，既可表“除……之外（还）”，也可像本句这样表“除……以外（其余都缺）”"
+        },
+        {
+          "en": "Socratic dialogue",
+          "zh": "苏格拉底式对话；引导式提问",
+          "note": "CBT 经典技术：不直接替来访者下结论，而是通过开放追问帮对方自己发现证据"
+        },
+        {
+          "en": "at that time",
+          "zh": "在当时（指 2018 年综述发表时）",
+          "note": "严谨的学术时间限定词，避免把 2018 年的文献缺口夸大成“永远没研究”"
+        }
+      ],
+      "grammar": [
+        {
+          "label": "apart from 边界限定与时间副词严谨收束",
+          "tag": "限定词避坑",
+          "focus": "apart from general collaboration, uniquely CBT relational features such as collaborative empiricism and Socratic dialogue still lacked standalone meta-analyses at that time",
+          "body": "冒号后先用 apart from general collaboration 划出例外，避免误以为“所有合作都没有证据”；主语中心词是 features，such as 后仅作举例不改变主干；句末 at that time 是极关键的时间边界限定，忠实体现 2018 年综述的客观结论。"
+        }
+      ]
+    },
+    "p5s5": {
+      "translation": "承认这一研究空白并不会削弱该理论框架；恰恰相反，它展示了严肃的临床科学如何同时报告经证实的优势与尚未解答的问题。",
+      "plainExplain": "说白了，老实说出“哪块证据还没补齐”并不是自拆台脚，反而是靠谱科学和吹牛伪科学的最大区别。这句稳稳接住上一句的研究空白，把第五段的循证讨论升华回全课“诚实求证”的主线。",
+      "readingSteps": [
+        {
+          "role": "动名词主语分句",
+          "en": "Acknowledging that gap does not weaken the framework;",
+          "zh": "承认这一空白并不会削弱该框架；"
+        },
+        {
+          "role": "分号后转折副词与主干",
+          "en": "rather, it shows",
+          "zh": "相反，它表明了"
+        },
+        {
+          "role": "how 引导的宾语从句",
+          "en": "how serious clinical science reports both verified strengths and unanswered questions.",
+          "zh": "严肃的临床科学如何同时报告经证实的优势与尚未解答的问题。"
+        }
+      ],
+      "vocab": [
+        {
+          "word": "framework",
+          "pos": "n.",
+          "zh": "理论框架；体系架构",
+          "note": "此处指 CBT 的合作经验主义理论与临床实践框架"
+        },
+        {
+          "word": "verified",
+          "pos": "adj.",
+          "zh": "经核实的；经实证检验的",
+          "note": "过去分词作前置定语，与 unanswered 构成工整反义对称"
+        }
+      ],
+      "phrases": [
+        {
+          "en": "clinical science",
+          "zh": "临床科学",
+          "note": "强调心理治疗不是玄学或个人崇拜，而是需要持续检验与纠错的实证学科"
+        },
+        {
+          "en": "both ... and ...",
+          "zh": "既……又……；同时涵盖两面",
+          "note": "与前文“诚实面对失败与可行之处”的精神一脉相承"
+        }
+      ],
+      "grammar": [
+        {
+          "label": "动名词短语作主语与分号＋rather 转折",
+          "tag": "句型结构",
+          "focus": "Acknowledging that gap does not weaken the framework; rather, it shows",
+          "body": "前半分句用动名词短语 Acknowledging that gap 作单数主语（配 does not weaken），后半分句用分号加副词 rather（恰恰相反）纠偏，其中代词 it 完整回指前面“承认该空白”这件事，而非仅仅指代 gap。"
+        }
+      ]
+    },
+    "p6s1": {
+      "translation": "同样重要的是朱迪思·贝克所强调的一条决定性临床边界：当你诚实检视证据后，发现那个令人痛苦的想法竟然完全符合事实时，该怎么办？",
+      "plainExplain": "说白了，前五段都在讲怎么纠正想歪了的念头，但第六段必须回答最尖锐的灵魂拷问：要是反复查证完，发现“事情真的就这么糟”呢？这句用倒装把“临床边界”顶到句首，直接切入全课最关键的防误用底线。",
+      "readingSteps": [
+        {
+          "role": "表语前置全部倒装",
+          "en": "Just as important is a decisive clinical boundary emphasized by Judith Beck:",
+          "zh": "同样重要的是一条由朱迪思·贝克强调的决定性临床边界："
+        },
+        {
+          "role": "冒号后核心追问",
+          "en": "what happens when you examine the evidence honestly",
+          "zh": "当你诚实检视证据时，会发生什么"
+        },
+        {
+          "role": "并列发现与宾语从句",
+          "en": "and discover that a distressing thought is factually true?",
+          "zh": "并发现一个令人痛苦的想法在事实上就是真的？"
+        }
+      ],
+      "vocab": [
+        {
+          "word": "decisive",
+          "pos": "adj.",
+          "zh": "决定性的；关键分水岭般的",
+          "note": "表明这条边界是区分专业 CBT 与有害鸡汤的生死线"
+        },
+        {
+          "word": "factually",
+          "pos": "adv.",
+          "zh": "在事实上；确凿无误地",
+          "note": "factually true 指“经客观核实为真”，与主观情绪推理截然不同"
+        }
+      ],
+      "phrases": [
+        {
+          "en": "just as important",
+          "zh": "同样重要的是",
+          "note": "置于句首引出全句全部倒装，用来标示与前文同等重量的转折要点"
+        },
+        {
+          "en": "clinical boundary",
+          "zh": "临床边界；适用限度",
+          "note": "强调任何心理工具都有边界，清楚什么时候不该套用“纠偏”同样关键"
+        },
+        {
+          "en": "examine the evidence",
+          "zh": "检视证据；核查事实",
+          "note": "CBT 思维记录与合作经验主义的标志性动作"
+        }
+      ],
+      "grammar": [
+        {
+          "label": "表语前置倒装与过去分词后置定语",
+          "tag": "倒装句",
+          "focus": "Just as important is a decisive clinical boundary emphasized by Judith Beck",
+          "body": "正常语序应为 A decisive clinical boundary emphasized by Judith Beck is just as important；把表语 Just as important 提前后形成全部倒装，把长主语和冒号后的设问无缝接在一起，其中 emphasized by Judith Beck 为过去分词短语作后置定语修饰 boundary。"
+        }
+      ]
+    },
+    "p6s2": {
+      "translation": "有时候，痛苦并非源于认知扭曲，而是源于充满敌意的职场环境、实打实的财务缺口，或是深沉的个人丧亲与悲痛。",
+      "plainExplain": "说白了，不是所有难受都是“你想多了”——老板真在霸凌你、账上真缺钱、或者刚失去至亲，这些痛苦都是货真价实的现实打击。这句举出三个具体例子，把“认知偏差”和“真实困境”彻底划清界限。",
+      "readingSteps": [
+        {
+          "role": "时间频度与主干（否定源头）",
+          "en": "Sometimes the pain stems not from a cognitive distortion,",
+          "zh": "有时候，痛苦并非源于认知扭曲，"
+        },
+        {
+          "role": "but from 真实源头三项并列",
+          "en": "but from a hostile workplace, a real financial shortfall, or profound personal grief.",
+          "zh": "而是源于充满敌意的职场、真实的财务缺口，或深沉的个人悲痛。"
+        }
+      ],
+      "vocab": [
+        {
+          "word": "hostile",
+          "pos": "adj.",
+          "zh": "充满敌意的；恶劣不友善的",
+          "note": "hostile workplace 是职场高频词，指存在排挤、羞辱或不当对待的工作环境"
+        },
+        {
+          "word": "shortfall",
+          "pos": "n.",
+          "zh": "缺口；不足额",
+          "note": "financial shortfall 指真实的资金短缺或入不敷出，不是凭空焦虑"
+        }
+      ],
+      "phrases": [
+        {
+          "en": "stem from",
+          "zh": "源于；起因于",
+          "note": "动词短语，此处拆分套进 not from A, but from B 的对比框架中"
+        },
+        {
+          "en": "not from A, but from B",
+          "zh": "不是来自 A，而是来自 B",
+          "note": "清晰的纠偏对比结构，把痛苦根源从内部扭曲拨正到外部现实"
+        },
+        {
+          "en": "cognitive distortion",
+          "zh": "认知扭曲；思维偏差",
+          "note": "CBT 核心术语，指偏离事实的习惯性负向加工（后续课程将系统拆解）"
+        }
+      ],
+      "grammar": [
+        {
+          "label": "stem not from A, but from B 并列排比",
+          "tag": "对比结构",
+          "focus": "stems not from a cognitive distortion, but from a hostile workplace, a real financial shortfall, or profound personal grief",
+          "body": "单一动词 stems 通过 not from ... but from ... 连接两组介词短语，清晰排除错误归因并列出三类不可用“想开点”敷衍的真实困境；注意句首限定词 Sometimes 保持准确分寸，说明并非所有痛苦皆属外部困境，需靠前文证据核查来分辨。"
+        }
+      ]
+    },
+    "p6s3": {
+      "translation": "合作经验主义绝不会要求任何人把恶劣对待合理化，或说服自己去忍受一个不安全的处境。",
+      "plainExplain": "说白了，如果有人打着 CBT 的旗号劝你“受欺负了要反思自己心态”，那是彻头彻尾的冒牌货——合作经验主义绝不替伤害洗白。这句划出一条不容妥协的伦理红线，直接守护学习者的现实安全感。",
+      "readingSteps": [
+        {
+          "role": "主句否定主干",
+          "en": "Collaborative empiricism never asks anyone",
+          "zh": "合作经验主义从不要求任何人"
+        },
+        {
+          "role": "不定式宾补一",
+          "en": "to rationalize mistreatment",
+          "zh": "去将不当对待合理化"
+        },
+        {
+          "role": "并列不定式宾补二",
+          "en": "or talk themselves into accepting an unsafe situation.",
+          "zh": "或者劝服自己接受不安全的处境。"
+        }
+      ],
+      "vocab": [
+        {
+          "word": "rationalize",
+          "pos": "v.",
+          "zh": "为……找合理化借口；强行替……开脱",
+          "note": "心理学带贬义的常用动词，指明明不合理却编造理由说服自己“也没那么糟”"
+        },
+        {
+          "word": "mistreatment",
+          "pos": "n.",
+          "zh": "虐待；恶劣对待；不当欺压",
+          "note": "构词：mis-（错误、不当）+ treatment（对待），涵盖职场霸凌、情感操控等伤害"
+        }
+      ],
+      "phrases": [
+        {
+          "en": "talk oneself into doing",
+          "zh": "说服自己去做某事（常指勉强违心）",
+          "note": "地道动词短语，反义为 talk oneself out of doing（打消自己做某事的念头）"
+        },
+        {
+          "en": "ask someone to do",
+          "zh": "要求某人做某事",
+          "note": "此处两个不定式 rationalize 与 (to) talk 共用前面的 to，受 never 统一否定"
+        }
+      ],
+      "grammar": [
+        {
+          "label": "never 统领双不定式并列与单数 themselves 回指",
+          "tag": "省略与指代",
+          "focus": "never asks anyone to rationalize mistreatment or talk themselves into accepting an unsafe situation",
+          "body": "or 连接的 talk 承前省略了不定式符号 to，与 rationalize 并列同受 never asks anyone 否定，意为“既不要求 A，也不要求 B”；反身代词 themselves 在现代英语中自然回指不限性别的泛指单数代词 anyone，into 为介词故后接动名词 accepting。"
+        }
+      ]
+    },
+    "p6s4": {
+      "translation": "当审慎的检验确认了确实存在真实问题时，CBT 会从纠正扭曲思维转向情绪确认、建立保护性边界、务实的问题解决，以及在需要时寻求专业支持。",
+      "plainExplain": "说白了，查清真有问题后，CBT 立刻换挡：不再跟你抠“是不是想歪了”，而是先接住你的委屈难受，再帮你立底线、找现实解法，扛不住时及时找专业人士兜底。这句用完整落地方案收束全篇，让整课既有深度又有温度。",
+      "readingSteps": [
+        {
+          "role": "时间条件状语从句",
+          "en": "When careful testing confirms a genuine problem,",
+          "zh": "当审慎检验确认存在真实问题时，"
+        },
+        {
+          "role": "主句谓语与转向起点（from）",
+          "en": "CBT pivots from correcting distorted thinking",
+          "zh": "CBT 会从纠正扭曲思维转向"
+        },
+        {
+          "role": "转向目标（to 后四项并列）",
+          "en": "to emotional validation, protective boundaries, practical problem-solving, and professional support whenever needed.",
+          "zh": "情绪确认、保护性边界、务实的问题解决，以及在任何需要时的专业支持。"
+        }
+      ],
+      "vocab": [
+        {
+          "word": "pivot",
+          "pos": "v.",
+          "zh": "（战略或方向上）灵活转向；切换重心",
+          "note": "比 change 更精准，形象说明 CBT 根据证据结果及时切换干预轨道"
+        },
+        {
+          "word": "validation",
+          "pos": "n.",
+          "zh": "确认；接纳理解（情绪的合理性）",
+          "note": "emotional validation 指明确承认“在那种处境下你感到难过、愤怒完全合情合理”"
+        }
+      ],
+      "phrases": [
+        {
+          "en": "pivot from A to B",
+          "zh": "从 A 转向 B；将重心从 A 切换至 B",
+          "note": "长距离 from ... to ... 结构！先找准介词 from 和 to，就能一眼切清“放弃的做法”和“转向的新动作”"
+        },
+        {
+          "en": "emotional validation",
+          "zh": "情绪确认；情绪接纳",
+          "note": "临床心理高频术语，不等于纵容伤害，而是先认可痛苦情绪本身的真实与合理"
+        },
+        {
+          "en": "protective boundaries",
+          "zh": "保护性边界",
+          "note": "指在面对消耗或伤害时设立清晰底线，保护自身精力与安全"
+        }
+      ],
+      "grammar": [
+        {
+          "label": "长距离 pivot from doing ... to + 四项名词并列与省略状语",
+          "tag": "重点复现",
+          "focus": "pivots from correcting distorted thinking to emotional validation, protective boundaries, practical problem-solving, and professional support whenever needed",
+          "body": "本句重点留意长距离 from ... to ... 切分：介词 from 后接动名词短语 correcting distorted thinking（旧轨道），介词 to 后一口气并列四个名词短语构成新轨道；句尾 whenever needed 是状语从句的经典省略，完整形式为 whenever it is needed（每当需要专业支持时）。"
+        }
+      ]
+    }
+  },
+  "visuals": [
+    {
+      "id": "cbt-005-hypothesis-bench",
+      "title": "想法检验实验台：对比灾难化、盲目乐观与合作经验主义评估",
+      "kind": "interactive",
+      "badge": "假设检验台",
+      "anchorPara": "P3",
+      "summary": "先选 1 个具体场景（含第 ③ 个“负面想法经核实为真”的边界场景），再切换三种思维立场，对比内部独白、支持/忽略证据、压力下可信度与下一步行动。",
+      "height": 440,
+      "html": "<div class=\"ce-bench\">\n  <div class=\"ce-head\">\n    <div class=\"ce-step\">1. 选择具体场景（含第 ③ 个真实困境边界）</div>\n    <div class=\"ce-scenarios\" role=\"tablist\" aria-label=\"场景选择\">\n      <button type=\"button\" class=\"ce-sc-btn active\" data-sc=\"0\">① 方案预算遭高管质询</button>\n      <button type=\"button\" class=\"ce-sc-btn\" data-sc=\"1\">② 好友已读两天未回</button>\n      <button type=\"button\" class=\"ce-sc-btn\" data-sc=\"2\">③ 公司拖欠与裁员隐患【真】</button>\n    </div>\n    <div class=\"ce-fact-bar\" id=\"ce-fact\"></div>\n  </div>\n  <div class=\"ce-step\">2. 切换三种回应立场，看大脑如何反应</div>\n  <div class=\"ce-modes\" role=\"tablist\" aria-label=\"思维立场选择\">\n    <button type=\"button\" class=\"ce-mode-btn\" data-mode=\"cat\">自动灾难化</button>\n    <button type=\"button\" class=\"ce-mode-btn\" data-mode=\"pos\">盲目正能量</button>\n    <button type=\"button\" class=\"ce-mode-btn active\" data-mode=\"emp\">合作经验主义</button>\n  </div>\n  <div class=\"ce-card\" id=\"ce-card\">\n    <div class=\"ce-quote-wrap\" id=\"ce-quote-wrap\">\n      <div class=\"ce-tag\" id=\"ce-tag\"></div>\n      <div class=\"ce-quote\" id=\"ce-quote\"></div>\n    </div>\n    <div class=\"ce-grid\">\n      <div class=\"ce-box\">\n        <div class=\"ce-box-t\">看得见的依据</div>\n        <div class=\"ce-box-b\" id=\"ce-for\"></div>\n      </div>\n      <div class=\"ce-box\">\n        <div class=\"ce-box-t\">忽略的证据 / 现实边界</div>\n        <div class=\"ce-box-b\" id=\"ce-against\"></div>\n      </div>\n    </div>\n    <div class=\"ce-meter-row\">\n      <div class=\"ce-meter-top\">\n        <span>大脑压力下的可信度（教学示意）</span>\n        <strong id=\"ce-score-lbl\"></strong>\n      </div>\n      <div class=\"ce-track\"><div class=\"ce-fill\" id=\"ce-fill\"></div></div>\n      <div class=\"ce-meter-note\" id=\"ce-cred\"></div>\n    </div>\n    <div class=\"ce-action\">\n      <div class=\"ce-action-t\">下一步行动与干预方向</div>\n      <div class=\"ce-action-b\" id=\"ce-act\"></div>\n    </div>\n  </div>\n  <div class=\"ce-foot\">教学说明：以上 3 组情境与“可信度”进度条均为课程教学演示，用于对比灾难化、盲目乐观与合作经验主义（及真实困境边界），并非临床量表数据，也不替代专业心理评估或治疗。</div>\n</div>",
+      "css": ".ce-bench{font-family:inherit;color:var(--foreground);background:var(--card);border:1px solid var(--border);border-radius:12px;padding:13px;display:flex;flex-direction:column;gap:10px}\n.ce-step{font-size:12px;font-weight:700;color:var(--muted-foreground)}\n.ce-scenarios,.ce-modes{display:grid;grid-template-columns:repeat(3,1fr);gap:7px}\n.ce-sc-btn,.ce-mode-btn{min-height:36px;padding:6px 8px;border-radius:8px;border:1px solid var(--border);background:var(--secondary);color:var(--foreground);font-size:12px;font-weight:600;line-height:1.3;cursor:pointer;transition:background .18s ease,border-color .18s ease,color .18s ease}\n.ce-sc-btn.active{background:var(--primary);color:var(--primary-foreground);border-color:var(--primary)}\n.ce-mode-btn.active[data-mode=\"cat\"]{background:var(--error);color:var(--primary-foreground);border-color:var(--error)}\n.ce-mode-btn.active[data-mode=\"pos\"]{background:var(--warning);color:var(--primary-foreground);border-color:var(--warning)}\n.ce-mode-btn.active[data-mode=\"emp\"]{background:var(--success);color:var(--primary-foreground);border-color:var(--success)}\n.ce-fact-bar{margin-top:7px;font-size:12px;line-height:1.5;padding:8px 10px;border-radius:8px;background:var(--secondary);border-left:3px solid var(--primary);color:var(--foreground)}\n.ce-card{display:flex;flex-direction:column;gap:9px;border:1px solid var(--border);border-radius:10px;padding:11px;background:color-mix(in srgb,var(--secondary) 45%,var(--card))}\n.ce-quote-wrap{padding:9px 11px;border-radius:8px;border-left:3.5px solid var(--primary);background:color-mix(in srgb,var(--primary) 10%,transparent)}\n.ce-quote-wrap.is-cat{border-left-color:var(--error);background:color-mix(in srgb,var(--error) 11%,transparent)}\n.ce-quote-wrap.is-pos{border-left-color:var(--warning);background:color-mix(in srgb,var(--warning) 12%,transparent)}\n.ce-quote-wrap.is-emp{border-left-color:var(--success);background:color-mix(in srgb,var(--success) 11%,transparent)}\n.ce-tag{font-size:11px;font-weight:700;color:var(--muted-foreground);margin-bottom:4px}\n.ce-quote{font-size:13px;font-weight:600;line-height:1.5;color:var(--foreground)}\n.ce-grid{display:grid;grid-template-columns:1fr 1fr;gap:8px}\n.ce-box{background:var(--card);border:1px solid var(--border);border-radius:8px;padding:8px 10px}\n.ce-box-t{font-size:11.5px;font-weight:700;color:var(--muted-foreground);margin-bottom:4px}\n.ce-box-b{font-size:12px;line-height:1.5;color:var(--foreground)}\n.ce-meter-row{background:var(--card);border:1px solid var(--border);border-radius:8px;padding:8px 10px}\n.ce-meter-top{display:flex;justify-content:space-between;align-items:center;font-size:11.5px;color:var(--muted-foreground);margin-bottom:5px}\n.ce-meter-top strong{color:var(--foreground);font-size:12px}\n.ce-track{height:10px;border-radius:999px;background:color-mix(in srgb,var(--border) 70%,transparent);overflow:hidden}\n.ce-fill{height:100%;border-radius:999px;transition:width .25s ease,background .2s ease}\n.ce-meter-note{margin-top:5px;font-size:11.5px;line-height:1.48;color:var(--muted-foreground)}\n.ce-action{padding:8px 10px;border-radius:8px;background:color-mix(in srgb,var(--primary) 9%,var(--card));border:1px solid color-mix(in srgb,var(--primary) 30%,var(--border))}\n.ce-action-t{font-size:11.5px;font-weight:700;color:var(--primary);margin-bottom:3px}\n.ce-action-b{font-size:12px;line-height:1.5;color:var(--foreground)}\n.ce-foot{font-size:11px;line-height:1.45;color:var(--muted-foreground)}\n@media(max-width:480px){.ce-scenarios,.ce-modes,.ce-grid{grid-template-columns:1fr}}",
+      "js": "const DATA = [\n  {\n    fact: \"客观事实：周一评审会上，两位高管连续质疑你的项目预算偏高，但会后发邮件要求下周提交修订版成本表。\",\n    modes: {\n      cat: {\n        tag: \"自动灾难化 · 把局部挑刺当终审判决\",\n        quote: \"“我在所有人面前丢尽了脸，彻底把这个项目搞砸了，领导肯定觉得我完全不称职。”\",\n        evFor: \"两位资深评审确实当众指出了预算漏洞，现场气氛一度紧张。\",\n        evAgainst: \"忽略了关键反证：他们约了“下周交修订数字”，并未否决立项，也没有评价你的整体人品或能力。\",\n        pct: 28,\n        scoreLbl: \"情绪冲击高 · 现实准确度低\",\n        color: \"var(--error)\",\n        cred: \"情绪上头时极易信以为真，但只截取了最糟画面，放大羞耻与回避冲动。\",\n        act: \"容易陷入反复自责、拖延改表甚至躲避沟通，反而把原本可修补的方案拖死。\"\n      },\n      pos: {\n        tag: \"盲目正能量 · 刷笑脸遮掩墙体裂痕\",\n        quote: \"“大家心里其实超喜欢我的方案！被提问说明受重视，根本一点问题都没有！”\",\n        evFor: \"项目确实还在推进流程里，没有当场被毙掉。\",\n        evAgainst: \"强行抹平了预算超标这个硬伤，也否认了当场被质疑确实让人难受的真实情绪。\",\n        pct: 18,\n        scoreLbl: \"大脑可信度极低（易被识破）\",\n        color: \"var(--warning)\",\n        cred: \"空洞自夸与亲身受挫冲突，大脑瞬间识破你在硬哄自己，压力一来立刻崩盘。\",\n        act: \"既可能因为轻视问题而交不出扎实的修订方案，又会在独处时反噬出更深的烦躁。\"\n      },\n      emp: {\n        tag: \"合作经验主义 · 把想法当假设，双面核验\",\n        quote: \"“预算确实挨了尖锐质疑，这挺扎心的；不过他们要我下周交修订数字，说明方案需要收紧打磨，而不是被埋葬。”\",\n        evFor: \"直面两项事实：① 预算模块确实存在说服力不足；② 心里觉得难受完全正常。\",\n        evAgainst: \"同时纳入可行依据：评审给出了明确返工窗口，修预算离“职业生涯完蛋”还差得远。\",\n        pct: 90,\n        scoreLbl: \"压力下最稳固 · 高现实匹配\",\n        color: \"var(--success)\",\n        cred: \"不粉饰疼，也不瞎判死刑；因为经得起事实反驳，大脑在焦虑时仍能信服并站稳。\",\n        act: \"给情绪留 10 分钟缓一缓，然后列出评审关心的 3 项成本假设，针对性准备下周数据。\"\n      }\n    }\n  },\n  {\n    fact: \"客观事实：你周五晚上发给好友一条长消息吐露近况，对方显示“已读”，但直到周日下午仍未回复。\",\n    modes: {\n      cat: {\n        tag: \"自动灾难化 · 读心术直判关系破裂\",\n        quote: \"“他肯定嫌我太烦、讨厌我了，我又把一段好关系亲手毁掉了。”\",\n        evFor: \"对方确实看到了消息，且将近两天没有回音，和以往几小时内回复不同。\",\n        evAgainst: \"缺少任何表达不满的证据；周末忙碌、想认真回却被琐事打断、或对方自己状态低落都同样可能。\",\n        pct: 25,\n        scoreLbl: \"把猜测当铁证 · 易引发内耗\",\n        color: \"var(--error)\",\n        cred: \"把“未回复”这一中性事实直接等同于“被讨厌”，跳过了所有其他合理假设。\",\n        act: \"可能反复刷屏焦虑、冲动发试探/赌气话，或从此冷处理疏远对方。\"\n      },\n      pos: {\n        tag: \"盲目正能量 · 强行否认在意与失落\",\n        quote: \"“完全没关系！我根本不在乎别人回不回，我们关系永远完美无瑕！”\",\n        evFor: \"确实还没有任何明确迹象显示关系出了严重裂痕。\",\n        evAgainst: \"压抑了“期待回应却落空”的真实失落感，也关闭了温和核实的可能性。\",\n        pct: 22,\n        scoreLbl: \"表面洒脱 · 内心并不买账\",\n        color: \"var(--warning)\",\n        cred: \"嘴上喊“我完全不在乎”，身体却还在不断看手机；自我欺骗挡不住闷闷的委屈。\",\n        act: \"压久了容易在别的小事上突然爆发，或错失正常沟通确认的时机。\"\n      },\n      emp: {\n        tag: \"合作经验主义 · 列出备选假设再轻步验证\",\n        quote: \"“两天没回让我有点失落，但‘他讨厌我’只是猜测之一；他也可能周末加班、手机没空细回，先别急着定案。”\",\n        evFor: \"承认等待中的失落与不安是真实感受，不硬装无所谓。\",\n        evAgainst: \"把“被嫌弃”降格为 3–4 个待验假设之一，对照过去一年的相处证据再判断。\",\n        pct: 88,\n        scoreLbl: \"留有余地 · 情绪与事实兼顾\",\n        color: \"var(--success)\",\n        cred: \"既照顾了真实情绪，又拒绝替对方大脑写剧本，给行动留出了清醒空间。\",\n        act: \"先过好自己的周末；若周一仍在意，发一句轻松无压力的跟进（行为实验验证），而不是冷战。\"\n      }\n    }\n  },\n  {\n    fact: \"客观事实【真实困境边界】：公司已连续两个月缓发绩效，核心客户流失，且 HR 私下透露下季度可能裁员——你的担忧经核实为真。\",\n    modes: {\n      cat: {\n        tag: \"自动灾难化 · 从真实风险滑向全盘绝望\",\n        quote: \"“公司完蛋了，我也彻底完了，接下来肯定找不到工作、整个人生都要崩塌。”\",\n        evFor: \"公司经营恶化、欠薪与裁员风险都是经核实的真实外部危机。\",\n        evAgainst: \"把“这家公司出问题”滑坡等同于“我毫无出路”，把现实威胁夸大成无解宿命。\",\n        pct: 32,\n        scoreLbl: \"看对了风险 · 却瘫痪了行动力\",\n        color: \"var(--error)\",\n        cred: \"前一半是真话，后一半是绝望预言；恐慌会消耗掉当下最宝贵的止损与求职精力。\",\n        act: \"陷入失眠与无力感，迟迟不敢盘点积蓄、投递简历或核查劳动权益。\"\n      },\n      pos: {\n        tag: \"盲目正能量 · 危险的自我洗脑与合理化\",\n        quote: \"“要有感恩之心！困难只是考验，咬牙熬一熬公司很快会好起来的，别瞎折腾！”\",\n        evFor: \"短期内不用面对跳槽的麻烦，仿佛换来一点虚幻的安心。\",\n        evAgainst: \"这是合作经验主义坚决反对的误用：无视拖欠与裁员实证，等于拿“正能量”为损害自身利益的处境洗白！\",\n        pct: 12,\n        scoreLbl: \"最危险 · 掩盖真实风险\",\n        color: \"var(--warning)\",\n        cred: \"大脑深处明明警铃大作，硬灌鸡汤只会延误止损时机、加重后续创伤。\",\n        act: \"错失提前储备现金、更新履历和保存欠薪证据的黄金窗口。\"\n      },\n      emp: {\n        tag: \"合作经验主义【边界切换】· 核实为真 → 不洗脑，转向问题解决\",\n        quote: \"“证据已经说明风险是真的，我感到焦虑和愤怒完全合情合理——现在不是‘改想法’的时候，而是保护自己、立刻启动现实方案。”\",\n        evFor: \"如实确认：拖欠绩效、客户流失与裁员风声构成真实外部困境，绝非认知扭曲。\",\n        evAgainst: \"明确边界（Judith Beck, 2020）：当负面想法符合事实，CBT 绝不要求合理化委屈，而是果断切轨。\",\n        pct: 95,\n        scoreLbl: \"直面真相 · 转向情绪接纳与务实应对\",\n        color: \"var(--success)\",\n        cred: \"百分之百尊重现实与感受，把心理能量从“自责或强颜欢笑”解放出来投入保护自己。\",\n        act: \"① 情绪确认：允许自己难受；② 划定底线：留存考勤/薪资证据、核算应急现金；③ 问题解决：更新简历、联系业内人脉，压力过载时及时寻求专业与法律支持。\"\n      }\n    }\n  }\n];\n\nlet scIdx = 0;\nlet modeKey = \"emp\";\n\nconst scBtns = Array.from(document.querySelectorAll(\".ce-sc-btn\"));\nconst modeBtns = Array.from(document.querySelectorAll(\".ce-mode-btn\"));\nconst factEl = document.getElementById(\"ce-fact\");\nconst quoteWrap = document.getElementById(\"ce-quote-wrap\");\nconst tagEl = document.getElementById(\"ce-tag\");\nconst quoteEl = document.getElementById(\"ce-quote\");\nconst forEl = document.getElementById(\"ce-for\");\nconst againstEl = document.getElementById(\"ce-against\");\nconst scoreLblEl = document.getElementById(\"ce-score-lbl\");\nconst fillEl = document.getElementById(\"ce-fill\");\nconst credEl = document.getElementById(\"ce-cred\");\nconst actEl = document.getElementById(\"ce-act\");\n\nfunction render() {\n  const sc = DATA[scIdx];\n  const m = sc.modes[modeKey];\n  scBtns.forEach((b, i) => b.classList.toggle(\"active\", i === scIdx));\n  modeBtns.forEach((b) => b.classList.toggle(\"active\", b.dataset.mode === modeKey));\n  factEl.textContent = sc.fact;\n  quoteWrap.className = \"ce-quote-wrap is-\" + modeKey;\n  tagEl.textContent = m.tag;\n  quoteEl.textContent = m.quote;\n  forEl.textContent = m.evFor;\n  againstEl.textContent = m.evAgainst;\n  scoreLblEl.textContent = m.scoreLbl;\n  fillEl.style.width = m.pct + \"%\";\n  fillEl.style.background = m.color;\n  credEl.textContent = m.cred;\n  actEl.textContent = m.act;\n}\n\nscBtns.forEach((b, i) => {\n  b.addEventListener(\"click\", () => {\n    scIdx = i;\n    render();\n  });\n});\n\nmodeBtns.forEach((b) => {\n  b.addEventListener(\"click\", () => {\n    modeKey = b.dataset.mode;\n    render();\n  });\n});\n\nrender();"
+    },
+    {
+      "id": "cbt-005-three-stances",
+      "title": "合作经验主义的双翼结构与三种回应立场对照",
+      "kind": "svg",
+      "badge": "立场对比",
+      "anchorPara": "P2",
+      "summary": "上层拆解合作经验主义的“合作＋经验主义”双翼，中层横向对照三种面对负面想法的立场，底层标注 Kazantzis et al. (2018) 对强证据与研究空白的如实报告。",
+      "svg": "<svg viewBox=\"0 0 560 355\" xmlns=\"http://www.w3.org/2000/svg\" style=\"width:100%;height:auto;font-family:system-ui,-apple-system,sans-serif\"><rect x=\"6\" y=\"6\" width=\"548\" height=\"343\" rx=\"14\" fill=\"var(--card)\" stroke=\"var(--border)\" stroke-width=\"1.2\"/><text x=\"280\" y=\"29\" text-anchor=\"middle\" font-size=\"14\" font-weight=\"700\" fill=\"var(--foreground)\">合作经验主义（Collaborative Empiricism）双翼与立场对照</text><rect x=\"20\" y=\"42\" width=\"244\" height=\"76\" rx=\"10\" fill=\"var(--primary)\" fill-opacity=\"0.10\" stroke=\"var(--primary)\" stroke-opacity=\"0.6\" stroke-width=\"1.2\"/><text x=\"142\" y=\"61\" text-anchor=\"middle\" font-size=\"12.5\" font-weight=\"700\" fill=\"var(--primary)\">左翼 · 合作（Collaborative）</text><text x=\"142\" y=\"79\" text-anchor=\"middle\" font-size=\"11\" font-weight=\"600\" fill=\"var(--foreground)\">并肩工作的共同科学家（Co-investigators）</text><text x=\"142\" y=\"95\" text-anchor=\"middle\" font-size=\"10.2\" fill=\"var(--muted-foreground)\">来访者懂切身生活 · 治疗师供结构化探索</text><text x=\"142\" y=\"109\" text-anchor=\"middle\" font-size=\"10.2\" fill=\"var(--muted-foreground)\">拒绝权威说教，平等共享专业与一手体验</text><circle cx=\"280\" cy=\"80\" r=\"12\" fill=\"var(--secondary)\" stroke=\"var(--primary)\" stroke-width=\"1.3\"/><text x=\"280\" y=\"84.5\" text-anchor=\"middle\" font-size=\"14\" font-weight=\"700\" fill=\"var(--primary)\">+</text><rect x=\"296\" y=\"42\" width=\"244\" height=\"76\" rx=\"10\" fill=\"var(--success)\" fill-opacity=\"0.10\" stroke=\"var(--success)\" stroke-opacity=\"0.6\" stroke-width=\"1.2\"/><text x=\"418\" y=\"61\" text-anchor=\"middle\" font-size=\"12.5\" font-weight=\"700\" fill=\"var(--success)\">右翼 · 经验主义（Empiricism）</text><text x=\"418\" y=\"79\" text-anchor=\"middle\" font-size=\"11\" font-weight=\"600\" fill=\"var(--foreground)\">把想法当可检验假设（Testable Hypothesis）</text><text x=\"418\" y=\"95\" text-anchor=\"middle\" font-size=\"10.2\" fill=\"var(--muted-foreground)\">既不当成铁板判决，也不自动斥为谎言</text><text x=\"418\" y=\"109\" text-anchor=\"middle\" font-size=\"10.2\" fill=\"var(--muted-foreground)\">用事实双面核验；若为真则转向问题解决</text><line x1=\"20\" y1=\"130\" x2=\"188\" y2=\"130\" stroke=\"var(--border)\" stroke-width=\"1\"/><text x=\"280\" y=\"134\" text-anchor=\"middle\" font-size=\"11\" font-weight=\"700\" fill=\"var(--muted-foreground)\">面对痛苦想法的三种立场对比</text><line x1=\"372\" y1=\"130\" x2=\"540\" y2=\"130\" stroke=\"var(--border)\" stroke-width=\"1\"/><rect x=\"20\" y=\"144\" width=\"166\" height=\"128\" rx=\"10\" fill=\"var(--error)\" fill-opacity=\"0.08\" stroke=\"var(--error)\" stroke-opacity=\"0.45\" stroke-width=\"1.1\"/><rect x=\"20\" y=\"144\" width=\"166\" height=\"26\" rx=\"10\" fill=\"var(--error)\" fill-opacity=\"0.14\"/><text x=\"103\" y=\"161\" text-anchor=\"middle\" font-size=\"11.5\" font-weight=\"700\" fill=\"var(--error)\">① 盲目信以为真</text><text x=\"103\" y=\"186\" text-anchor=\"middle\" font-size=\"10.5\" font-weight=\"600\" fill=\"var(--foreground)\">把想法当成既成判决</text><text x=\"103\" y=\"206\" text-anchor=\"middle\" font-size=\"10.2\" fill=\"var(--muted-foreground)\">只盯最糟细节，放大失败</text><text x=\"103\" y=\"226\" text-anchor=\"middle\" font-size=\"10.2\" fill=\"var(--muted-foreground)\">情绪急剧崩塌、羞耻回避</text><line x1=\"34\" y1=\"240\" x2=\"172\" y2=\"240\" stroke=\"var(--border)\" stroke-width=\"0.9\"/><text x=\"103\" y=\"258\" text-anchor=\"middle\" font-size=\"10.2\" fill=\"var(--error)\">真实困境：易陷绝望瘫痪</text><rect x=\"197\" y=\"144\" width=\"166\" height=\"128\" rx=\"10\" fill=\"var(--warning)\" fill-opacity=\"0.09\" stroke=\"var(--warning)\" stroke-opacity=\"0.48\" stroke-width=\"1.1\"/><rect x=\"197\" y=\"144\" width=\"166\" height=\"26\" rx=\"10\" fill=\"var(--warning)\" fill-opacity=\"0.16\"/><text x=\"280\" y=\"161\" text-anchor=\"middle\" font-size=\"11.5\" font-weight=\"700\" fill=\"var(--warning)\">② 毒鸡汤积极思考</text><text x=\"280\" y=\"186\" text-anchor=\"middle\" font-size=\"10.5\" font-weight=\"600\" fill=\"var(--foreground)\">把想法当必须压制的错念</text><text x=\"280\" y=\"206\" text-anchor=\"middle\" font-size=\"10.2\" fill=\"var(--muted-foreground)\">无视裂痕，硬刷“正能量”</text><text x=\"280\" y=\"226\" text-anchor=\"middle\" font-size=\"10.2\" fill=\"var(--muted-foreground)\">大脑识破空话、倍感敷衍</text><line x1=\"211\" y1=\"240\" x2=\"349\" y2=\"240\" stroke=\"var(--border)\" stroke-width=\"0.9\"/><text x=\"280\" y=\"258\" text-anchor=\"middle\" font-size=\"10.2\" fill=\"var(--warning)\">真实困境：易合理化伤害</text><rect x=\"374\" y=\"144\" width=\"166\" height=\"128\" rx=\"10\" fill=\"var(--success)\" fill-opacity=\"0.10\" stroke=\"var(--success)\" stroke-opacity=\"0.7\" stroke-width=\"1.5\"/><rect x=\"374\" y=\"144\" width=\"166\" height=\"26\" rx=\"10\" fill=\"var(--success)\" fill-opacity=\"0.18\"/><text x=\"457\" y=\"161\" text-anchor=\"middle\" font-size=\"11.5\" font-weight=\"700\" fill=\"var(--success)\">③ 经验主义平衡评估</text><text x=\"457\" y=\"186\" text-anchor=\"middle\" font-size=\"10.5\" font-weight=\"600\" fill=\"var(--foreground)\">把想法当成待核验的假设</text><text x=\"457\" y=\"206\" text-anchor=\"middle\" font-size=\"10.2\" fill=\"var(--muted-foreground)\">兼顾受挫事实与可改空间</text><text x=\"457\" y=\"226\" text-anchor=\"middle\" font-size=\"10.2\" fill=\"var(--muted-foreground)\">压力下站得稳、行动有抓手</text><line x1=\"388\" y1=\"240\" x2=\"526\" y2=\"240\" stroke=\"var(--border)\" stroke-width=\"0.9\"/><text x=\"457\" y=\"258\" text-anchor=\"middle\" font-size=\"10.2\" font-weight=\"700\" fill=\"var(--success)\">真实困境：接纳＋解决问题</text><rect x=\"20\" y=\"282\" width=\"520\" height=\"57\" rx=\"10\" fill=\"var(--secondary)\" stroke=\"var(--border)\" stroke-width=\"1\"/><text x=\"32\" y=\"299\" font-size=\"10.5\" font-weight=\"700\" fill=\"var(--foreground)\">透明证据提示 · Kazantzis et al. (2018) 过程荟萃分析综述（Cognitive Therapy and Research, 42: 349–357）</text><text x=\"32\" y=\"315\" font-size=\"10.2\" fill=\"var(--foreground)\">• 强实证支持：治疗联盟（8 项荟萃分析）与会谈间家庭作业（6 项荟萃分析）是最稳健的过程预测因子。</text><text x=\"32\" y=\"330\" font-size=\"10.2\" fill=\"var(--muted-foreground)\">• 如实标注空白：除广义合作外，合作经验主义与苏格拉底式对话当时仍缺独立荟萃分析——优势与空白并陈。</text></svg>"
+    }
+  ],
+  "queued": true,
+  "answers": {},
+  "notes": [],
+  "addedAt": "2026-12-23T20:46:45.834516+08:00"
+}

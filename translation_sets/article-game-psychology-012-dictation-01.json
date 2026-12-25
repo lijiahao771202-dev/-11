@@ -1,0 +1,395 @@
+{
+  "id": "article-game-psychology-012-dictation-01",
+  "title": "第 12 课听写｜过度自信与冷热共情落差",
+  "level": "其他",
+  "articleId": "knowledge-game-psychology-012",
+  "modes": [
+    "dictation"
+  ],
+  "requestedAt": "2026-12-19T13:08:18+08:00",
+  "authorship": {
+    "assistant": "Antigravity"
+  },
+  "learnerRationale": "依用户 2026-12-19 明确要求为第 12 课准备 6 道仅听写题。覆盖时间转折、中位数定义反差、过度精确、冷热预测偏差、饥饿实验比例限定与 neither 单数一致，词数 15–20 词；注意复数/三单词尾与专业词拼写。",
+  "source": {
+    "kind": "article-adaptation",
+    "materialLabel": "Overconfidence and the Empathy Gap: Why Calm Plans Collapse in the Heat of the Moment",
+    "path": "readings/knowledge-game-psychology-012.json",
+    "page": "P1–P6"
+  },
+  "questions": [
+    {
+      "id": "q1",
+      "english": "By Tuesday afternoon, once voices rise and pride gets bruised, those cool promises often vanish in seconds.",
+      "chinese": "到了周二下午，一旦声音提高、自尊受挫，那些冷静的承诺往往几秒钟就消失了。",
+      "dictationChunks": [
+        {
+          "start": 0,
+          "end": 3,
+          "chinese": "到了周二下午"
+        },
+        {
+          "start": 3,
+          "end": 10,
+          "chinese": "一旦声音提高且自尊受挫"
+        },
+        {
+          "start": 10,
+          "end": 13,
+          "chinese": "那些冷静的承诺"
+        },
+        {
+          "start": 13,
+          "end": 17,
+          "chinese": "往往在几秒内消失"
+        }
+      ],
+      "dictationPhonetics": [
+        {
+          "index": 4,
+          "word": "voices",
+          "ipa": "ˈvɔɪsɪz",
+          "source": "美式英语标准词形音标核对（依据常规词典与屈折变化发音规则；仅作单词参考音标）"
+        },
+        {
+          "index": 8,
+          "word": "gets",
+          "ipa": "ɡɛts",
+          "source": "美式英语标准词形音标核对（依据常规词典与屈折变化发音规则；仅作单词参考音标）"
+        },
+        {
+          "index": 9,
+          "word": "bruised",
+          "ipa": "bruːzd",
+          "source": "美式英语标准词形音标核对（依据常规词典与屈折变化发音规则；仅作单词参考音标）"
+        },
+        {
+          "index": 12,
+          "word": "promises",
+          "ipa": "ˈprɑːmɪsɪz",
+          "source": "美式英语标准词形音标核对（依据常规词典与屈折变化发音规则；仅作单词参考音标）"
+        },
+        {
+          "index": 16,
+          "word": "seconds",
+          "ipa": "ˈsɛkəndz",
+          "source": "美式英语标准词形音标核对（依据常规词典与屈折变化发音规则；仅作单词参考音标）"
+        }
+      ],
+      "learningFocus": "voices / promises / seconds 复数词尾；gets bruised 被动变化；vanish 拼写与 often 限定。",
+      "adaptationReason": "仅去掉句首 Yet，保留生动的时间场景与状态变化动词。",
+      "hints": [
+        "注意三个复数词尾：voices、promises、seconds。",
+        "注意被动变化短语 gets bruised。"
+      ],
+      "vocabulary": [
+        {
+          "term": "bruised",
+          "meaning": "挫伤的"
+        },
+        {
+          "term": "vanish",
+          "meaning": "瞬间消失"
+        }
+      ],
+      "explanation": "once 引导时间条件从句，often 保留频率边界而非绝对化。",
+      "source": {
+        "kind": "article-adaptation",
+        "materialLabel": "Overconfidence and the Empathy Gap: Why Calm Plans Collapse in the Heat of the Moment",
+        "path": "readings/knowledge-game-psychology-012.json",
+        "page": "P1",
+        "sid": "p1s3",
+        "originalEnglish": "Yet by Tuesday afternoon, once voices rise and pride gets bruised, those cool promises often vanish in seconds."
+      }
+    },
+    {
+      "id": "q2",
+      "english": "Only half of any group can sit above the median, yet intuition pushes most of us into the top half.",
+      "chinese": "任何群体里只有一半人能排在中位数之上，但直觉却把我们大多数人推向上半区。",
+      "dictationChunks": [
+        {
+          "start": 0,
+          "end": 5,
+          "chinese": "任何群体只有一半"
+        },
+        {
+          "start": 5,
+          "end": 10,
+          "chinese": "能排在中位数之上"
+        },
+        {
+          "start": 10,
+          "end": 12,
+          "chinese": "然而直觉"
+        },
+        {
+          "start": 12,
+          "end": 20,
+          "chinese": "把我们大多数人推向上半区"
+        }
+      ],
+      "dictationPhonetics": [],
+      "learningFocus": "Only 限定；median / intuition 拼写；pushes 三单；push A into B。",
+      "adaptationReason": "略去 By definition 与 routinely 聚焦核心数学 vs 直觉对比，保持 20 词清晰结构。",
+      "hints": [
+        "注意 median（中位数）和 intuition（直觉）。",
+        "抽象主语 intuition 后配单数动词 pushes。"
+      ],
+      "vocabulary": [
+        {
+          "term": "median",
+          "meaning": "中位数"
+        },
+        {
+          "term": "top half",
+          "meaning": "上半区；前 50%"
+        }
+      ],
+      "explanation": "yet 连接客观定义与主观错觉，most of us 为 pushes 的宾语。",
+      "source": {
+        "kind": "article-adaptation",
+        "materialLabel": "Overconfidence and the Empathy Gap: Why Calm Plans Collapse in the Heat of the Moment",
+        "path": "readings/knowledge-game-psychology-012.json",
+        "page": "P2",
+        "sid": "p2s4",
+        "originalEnglish": "By definition, only half of any group can sit above the median, yet human intuition routinely pushes most of us into the top half."
+      }
+    },
+    {
+      "id": "q3",
+      "english": "Overprecision means feeling far too certain about your guess, leaving almost no margin for surprise.",
+      "chinese": "过度精确是指对自己的猜测过于笃定，几乎不给意外留任何余地。",
+      "dictationChunks": [
+        {
+          "start": 0,
+          "end": 2,
+          "chinese": "过度精确是指"
+        },
+        {
+          "start": 2,
+          "end": 9,
+          "chinese": "对你的猜测过于笃定"
+        },
+        {
+          "start": 9,
+          "end": 15,
+          "chinese": "几乎不留意外的余地"
+        }
+      ],
+      "dictationPhonetics": [
+        {
+          "index": 0,
+          "word": "Overprecision",
+          "ipa": "ˌoʊvərprɪˈsɪʒən",
+          "source": "美式英语标准词形音标核对（依据常规词典与屈折变化发音规则；仅作单词参考音标）"
+        }
+      ],
+      "learningFocus": "Overprecision / margin / surprise 拼写；means feeling；leaving 分词结果状语。",
+      "adaptationReason": "略去插入语与 that 从句，改用 certain about your guess，聚焦术语定义与结果后果。",
+      "hints": [
+        "开头长词拆成 over + precision。",
+        "结尾分词短语是 leaving almost no margin for surprise。"
+      ],
+      "vocabulary": [
+        {
+          "term": "overprecision",
+          "meaning": "过度精确"
+        },
+        {
+          "term": "margin",
+          "meaning": "余地；缓冲空间"
+        }
+      ],
+      "explanation": "means 后接动名词 feeling；almost no margin 保留“几乎没有”的准确程度。",
+      "source": {
+        "kind": "article-adaptation",
+        "materialLabel": "Overconfidence and the Empathy Gap: Why Calm Plans Collapse in the Heat of the Moment",
+        "path": "readings/knowledge-game-psychology-012.json",
+        "page": "P3",
+        "sid": "p3s4",
+        "originalEnglish": "Overprecision, perhaps the most stubborn of the three, means feeling far too certain that your guess is right, leaving almost no margin for surprise."
+      }
+    },
+    {
+      "id": "q4",
+      "english": "In a calm state, we underestimate how powerfully anger or fear will hijack our judgment later.",
+      "chinese": "在冷静状态下，我们会低估愤怒或恐惧待会儿会如何强力劫持我们的判断。",
+      "dictationChunks": [
+        {
+          "start": 0,
+          "end": 4,
+          "chinese": "在冷静状态下"
+        },
+        {
+          "start": 4,
+          "end": 6,
+          "chinese": "我们低估了"
+        },
+        {
+          "start": 6,
+          "end": 11,
+          "chinese": "愤怒或恐惧多强力地"
+        },
+        {
+          "start": 11,
+          "end": 16,
+          "chinese": "将劫持我们以后的判断"
+        }
+      ],
+      "dictationPhonetics": [
+        {
+          "index": 7,
+          "word": "powerfully",
+          "ipa": "ˈpaʊərfəli",
+          "source": "美式英语标准词形音标核对（依据常规词典与屈折变化发音规则；仅作单词参考音标）"
+        }
+      ],
+      "learningFocus": "underestimate / powerfully / hijack / judgment 拼写；how 宾语从句。",
+      "adaptationReason": "将并列情绪简化为 anger or fear、去掉引号，核心机制与时态完全不变。",
+      "hints": [
+        "注意复合动词 underestimate 和 hijack。",
+        "judgment 注意 d 后面没有 e（美式拼写）。"
+      ],
+      "vocabulary": [
+        {
+          "term": "underestimate",
+          "meaning": "低估"
+        },
+        {
+          "term": "hijack",
+          "meaning": "劫持；夺走控制权"
+        }
+      ],
+      "explanation": "how powerfully 引导 underestimate 的宾语从句，从句用 will hijack 表未来热状态。",
+      "source": {
+        "kind": "article-adaptation",
+        "materialLabel": "Overconfidence and the Empathy Gap: Why Calm Plans Collapse in the Heat of the Moment",
+        "path": "readings/knowledge-game-psychology-012.json",
+        "page": "P4",
+        "sid": "p4s3",
+        "originalEnglish": "In a calm, “cold” state, we underestimate how powerfully anger, hunger, fear, or excitement will hijack our judgment in a “hot” state."
+      }
+    },
+    {
+      "id": "q5",
+      "english": "Even for a future full state, hungry workers still picked unhealthy snacks more than half the time.",
+      "chinese": "哪怕面对一个未来吃饱的状态，当下饿着的员工仍有超过一半时间选了不健康零食。",
+      "dictationChunks": [
+        {
+          "start": 0,
+          "end": 6,
+          "chinese": "哪怕针对未来吃饱的状态"
+        },
+        {
+          "start": 6,
+          "end": 8,
+          "chinese": "饿着的员工"
+        },
+        {
+          "start": 8,
+          "end": 12,
+          "chinese": "仍选了不健康零食"
+        },
+        {
+          "start": 12,
+          "end": 17,
+          "chinese": "超过一半的时间"
+        }
+      ],
+      "dictationPhonetics": [
+        {
+          "index": 7,
+          "word": "workers",
+          "ipa": "ˈwɜːrkərz",
+          "source": "美式英语标准词形音标核对（依据常规词典与屈折变化发音规则；仅作单词参考音标）"
+        },
+        {
+          "index": 11,
+          "word": "snacks",
+          "ipa": "snæks",
+          "source": "美式英语标准词形音标核对（依据常规词典与屈折变化发音规则；仅作单词参考音标）"
+        }
+      ],
+      "learningFocus": "workers / snacks 复数；picked 过去式；more than half the time 比例表达。",
+      "adaptationReason": "将具体百分比 56% 改述为等价定性比例 more than half the time，保留 Even 强调与未来吃饱的前提。",
+      "hints": [
+        "注意复数词尾 workers 与 snacks。",
+        "末尾比例短语是 more than half the time。"
+      ],
+      "vocabulary": [
+        {
+          "term": "unhealthy snacks",
+          "meaning": "不健康零食"
+        },
+        {
+          "term": "half the time",
+          "meaning": "一半时间／概率"
+        }
+      ],
+      "explanation": "Even for 强调在“预期吃饱”这一更苛刻条件下偏差依然超过半数。",
+      "source": {
+        "kind": "article-adaptation",
+        "materialLabel": "Overconfidence and the Empathy Gap: Why Calm Plans Collapse in the Heat of the Moment",
+        "path": "readings/knowledge-game-psychology-012.json",
+        "page": "P5",
+        "sid": "p5s4",
+        "originalEnglish": "Even for a future time when they expected to be full, hungry choosers still picked unhealthy snacks 56 percent of the time, versus 26 percent for satiated peers."
+      }
+    },
+    {
+      "id": "q6",
+      "english": "Neither bias is cured by willpower alone; knowing the theory does not automatically cool your temper.",
+      "chinese": "这两个偏差都不是单靠意志力能治好的；懂理论并不会自动给你的脾气降温。",
+      "dictationChunks": [
+        {
+          "start": 0,
+          "end": 4,
+          "chinese": "两个偏差都无法治愈"
+        },
+        {
+          "start": 4,
+          "end": 7,
+          "chinese": "单靠意志力"
+        },
+        {
+          "start": 7,
+          "end": 10,
+          "chinese": "懂这个理论"
+        },
+        {
+          "start": 10,
+          "end": 16,
+          "chinese": "不会自动给你的脾气降温"
+        }
+      ],
+      "dictationPhonetics": [],
+      "learningFocus": "Neither 单数一致配 is cured；willpower / automatically / temper 拼写；分号衔接。",
+      "adaptationReason": "保留原句严谨的双重否定与行动警示，略去 on Sunday / on Tuesday 以集中训练抽象表达。",
+      "hints": [
+        "注意 neither bias 是单数，配 is cured。",
+        "后半句留意副词 automatically 的拼写。"
+      ],
+      "vocabulary": [
+        {
+          "term": "willpower",
+          "meaning": "意志力"
+        },
+        {
+          "term": "temper",
+          "meaning": "脾气；怒气"
+        }
+      ],
+      "explanation": "分号后 knowing the theory 为动名词主语，配助动词 does not；cool your temper 呼应冷热主题。",
+      "source": {
+        "kind": "article-adaptation",
+        "materialLabel": "Overconfidence and the Empathy Gap: Why Calm Plans Collapse in the Heat of the Moment",
+        "path": "readings/knowledge-game-psychology-012.json",
+        "page": "P6",
+        "sid": "p6s3",
+        "originalEnglish": "Remember that neither bias is cured by willpower alone—knowing the theory on Sunday does not automatically cool your temper on Tuesday."
+      }
+    }
+  ],
+  "createdAt": "2026-12-19T13:16:25.932543+08:00",
+  "importedAt": "2026-12-19T13:16:25.932543+08:00"
+}

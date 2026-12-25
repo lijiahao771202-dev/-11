@@ -1,0 +1,1541 @@
+{
+  "id": "knowledge-economics-015",
+  "title": "The Three Faces of Unemployment: Why Empty Jobs and Jobless Workers Exist Side by Side",
+  "level": "经济学 · 第 15 课",
+  "subtitle": "宏观经济 · 摩擦性、结构性与周期性失业及疤痕效应",
+  "knowledgeCourse": "economics",
+  "exam": {
+    "type": "other"
+  },
+  "authorship": {
+    "assistant": "Antigravity"
+  },
+  "source": {
+    "kind": "original",
+    "materialLabel": "劳动与宏观经济学 · 搜索匹配理论、结构性冲击、失业疤痕效应与统计盲区",
+    "passageLabel": "第 15 课 · 失业的三种面孔：为什么总有一部分人暂时找不到工作？",
+    "publisher": "参考 Peter Diamond, Dale Mortensen & Christopher Pissarides (2010 诺贝尔经济学奖)、David Autor, David Dorn & Gordon Hanson (2013 AER)、Kory Kroft, Fabian Lange & Matthew Notowidigdo (2013 QJE) 与 CORE Econ",
+    "library": [
+      {
+        "url": "https://www.nobelprize.org/prizes/economic-sciences/2010/popular-information/",
+        "label": "The Nobel Prize in Economic Sciences 2010 · Markets with Search Frictions (Diamond, Mortensen & Pissarides)"
+      },
+      {
+        "url": "https://doi.org/10.1257/aer.103.6.2121",
+        "label": "David H. Autor, David Dorn & Gordon H. Hanson (2013) · The China Syndrome: Local Labor Market Effects of Import Competition in the United States, American Economic Review 103(6): 2121–2168"
+      },
+      {
+        "url": "https://doi.org/10.1093/qje/qjt015",
+        "label": "Kory Kroft, Fabian Lange & Matthew J. Notowidigdo (2013) · Duration Dependence and Labor Market Conditions: Evidence from a Field Experiment, Quarterly Journal of Economics 128(3): 1123–1167"
+      },
+      {
+        "url": "https://www.core-econ.org/",
+        "label": "CORE Econ · The Economy 2.0: Macroeconomics (Unemployment and the Labor Market)"
+      }
+    ],
+    "setNumberNote": "本课从繁荣期“招工启事与失业者并存”的反差切入，系统区分摩擦性（DMP 2010 诺奖搜索匹配理论与贝弗里奇曲线）、结构性（Autor, Dorn & Hanson 2013 AER 地区制造冲击十年追踪）与周期性失业（Kroft, Lange & Notowidigdo 2013 QJE 超 12,000 份虚构简历疤痕效应实验），并拆解官方头条失业率的统计盲区与政策对症边界。"
+  },
+  "paragraphs": [
+    {
+      "label": "P1",
+      "sentences": [
+        {
+          "sid": "p1s1",
+          "html": "Walk down almost any city street during an economic boom, and you will spot Help Wanted signs while millions nationwide still hunt for work."
+        },
+        {
+          "sid": "p1s2",
+          "html": "At first glance, that mismatch feels absurd: if firms need hands and workers need paychecks, why does unemployment never hit zero?"
+        },
+        {
+          "sid": "p1s3",
+          "html": "Unlike sacks of rice traded on an exchange, workers and jobs differ sharply in skills, location, schedules, and ambitions."
+        },
+        {
+          "sid": "p1s4",
+          "html": "Economists therefore split unemployment into three distinct faces—frictional, structural, and cyclical—because each stems from a different bottleneck and needs a different remedy."
+        }
+      ]
+    },
+    {
+      "label": "P2",
+      "sentences": [
+        {
+          "sid": "p2s1",
+          "html": "The first face, frictional unemployment, happens simply because finding a solid match takes real time, much like picking a compatible roommate or business partner."
+        },
+        {
+          "sid": "p2s2",
+          "html": "Peter Diamond, Dale Mortensen, and Christopher Pissarides won the 2010 Nobel Prize for modeling these search frictions, explaining why vacancies and job seekers inevitably coexist."
+        },
+        {
+          "sid": "p2s3",
+          "html": "Their framework underpins the Beveridge Curve, which traces the tug-of-war between open vacancies and unemployment across economic cycles."
+        },
+        {
+          "sid": "p2s4",
+          "html": "Brief frictional spells are often healthy: giving graduates or laid-off engineers weeks to interview prevents them from settling into mismatched roles."
+        }
+      ]
+    },
+    {
+      "label": "P3",
+      "sentences": [
+        {
+          "sid": "p3s1",
+          "html": "Structural unemployment is far harsher, striking when entire industries shrink or technologies shift so fast that workers' hard-won skills no longer fit new openings."
+        },
+        {
+          "sid": "p3s2",
+          "html": "Older models assumed displaced factory workers would smoothly retrain or relocate to booming cities, yet real-world data tell a bleaker story."
+        },
+        {
+          "sid": "p3s3",
+          "html": "In a 2013 American Economic Review study, David Autor, David Dorn, and Gordon Hanson tracked US commuting zones exposed to surging manufacturing import competition."
+        },
+        {
+          "sid": "p3s4",
+          "html": "Even a decade later, those regions still showed lower employment, weaker wages, and rising disability claims, because family ties, housing costs, and retraining hurdles anchor people in place."
+        }
+      ]
+    },
+    {
+      "label": "P4",
+      "sentences": [
+        {
+          "sid": "p4s1",
+          "html": "The third face, cyclical unemployment, surges during broad downturns when nervous households cut spending and firms freeze hiring across almost every industry at once."
+        },
+        {
+          "sid": "p4s2",
+          "html": "Even more troubling, a temporary cyclical layoff can harden into lasting career damage if a slump drags on."
+        },
+        {
+          "sid": "p4s3",
+          "html": "In a 2013 Quarterly Journal of Economics field experiment, Kory Kroft, Fabian Lange, and Matthew Notowidigdo sent over 12,000 fictitious resumes to real US job ads."
+        },
+        {
+          "sid": "p4s4",
+          "html": "Callback rates plunged steeply over the first six to eight months of unemployment—especially in tight labor markets where recruiters read long resume gaps as a red flag."
+        }
+      ]
+    },
+    {
+      "label": "P5",
+      "sentences": [
+        {
+          "sid": "p5s1",
+          "html": "Worse yet, the headline unemployment rate announced each month hides a large shadow group of struggling workers."
+        },
+        {
+          "sid": "p5s2",
+          "html": "Official surveys count only people who actively looked for work in recent weeks, so discouraged workers who give up searching vanish from the tally."
+        },
+        {
+          "sid": "p5s3",
+          "html": "The same headline figure labels someone working eight hours a week while desperate for full-time shifts as employed, masking involuntary part-time work."
+        },
+        {
+          "sid": "p5s4",
+          "html": "Thus an unemployment rate can fall for the worst reason—not because hiring accelerated, but because frustrated seekers dropped out of the labor force."
+        }
+      ]
+    },
+    {
+      "label": "P6",
+      "sentences": [
+        {
+          "sid": "p6s1",
+          "html": "Confusing these three faces invites costly policy blunders: interest-rate cuts can revive cyclical hiring, yet cheap credit alone cannot turn a displaced miner into a nurse overnight."
+        },
+        {
+          "sid": "p6s2",
+          "html": "Structural gaps demand targeted retraining, portable benefits, and lower housing barriers in thriving hubs, while frictional search benefits from transparent job boards."
+        },
+        {
+          "sid": "p6s3",
+          "html": "Still, economists debate where one label ends and another begins, because deep recessions often speed up automation and blur cyclical slumps into structural loss."
+        },
+        {
+          "sid": "p6s4",
+          "html": "Understanding unemployment therefore means looking past one percentage to ask how long people stay jobless, why matches stall, and who has already quit looking."
+        }
+      ]
+    }
+  ],
+  "questions": [],
+  "sentenceAnalysis": {
+    "p1s1": {
+      "translation": "在经济繁荣期随便走在哪条城市街道上，你都会看到店门口贴着“诚聘员工”的告示，而与此同时全国仍有数百万人在苦苦找工作。",
+      "plainExplain": "说白了，明明经济好得不行、大街上到处都在喊缺人，可新闻里还是有几百万人待业——一边有人没活干、一边有活没人干，同时摆在眼前。文章直接拿这个街角随处可见的怪现象开场，把读者拉进思考。",
+      "readingSteps": [
+        {
+          "role": "祈使条件分句",
+          "en": "Walk down almost any city street during an economic boom,",
+          "zh": "在经济繁荣期间随便沿着哪条城市街道走走，"
+        },
+        {
+          "role": "and 引出结果主句",
+          "en": "and you will spot Help Wanted signs",
+          "zh": "你就会看到“招聘启事”的牌子，"
+        },
+        {
+          "role": "while 对比伴随从句",
+          "en": "while millions nationwide still hunt for work.",
+          "zh": "而与此同时全国仍有数百万人正在四处找工作。"
+        }
+      ],
+      "vocab": [
+        {
+          "word": "boom",
+          "pos": "n.",
+          "zh": "经济繁荣期；景气高涨",
+          "note": "与 bust（崩盘）相对，economic boom 指产出与消费旺盛的好光景"
+        },
+        {
+          "word": "spot",
+          "pos": "v.",
+          "zh": "一眼注意到；瞥见",
+          "note": "比 see 更有画面感，强调在街边橱窗里随处就能撞见"
+        }
+      ],
+      "phrases": [
+        {
+          "en": "Help Wanted",
+          "zh": "诚聘员工；招工启事",
+          "note": "英语国家商铺橱窗最经典的招人标牌用语"
+        },
+        {
+          "en": "hunt for work",
+          "zh": "四处找工作；求职",
+          "note": "hunt for 比 look for 更突出求职者主动搜寻与奔波的过程"
+        }
+      ],
+      "grammar": [
+        {
+          "label": "祈使句 + and + 陈述句（隐性条件句）",
+          "tag": "结构拆解",
+          "focus": "Walk down almost any city street during an economic boom, and you will spot Help Wanted signs",
+          "body": "这是英语极地道的“祈使句 + and + 将来时”结构，逻辑上等价于 If you walk down..., you will spot...；句尾 while 不表示时间“当……时”，而是强烈的对比“然而与此同时”，突出招工与失业并存的张力。"
+        }
+      ]
+    },
+    "p1s2": {
+      "translation": "乍一看，这种错位显得很荒唐：既然企业缺人手、工人要工资，为什么失业率永远降不到零？",
+      "plainExplain": "说白了，按朴素直觉，有人要招工、有人想上班，双方一拍即合不就把失业清零了吗？为什么连最红火的年份也有人失业？这句把上一句的现象拧成一个尖锐的直觉拷问。",
+      "readingSteps": [
+        {
+          "role": "视角状语",
+          "en": "At first glance,",
+          "zh": "乍一看，"
+        },
+        {
+          "role": "主句主干",
+          "en": "that mismatch feels absurd:",
+          "zh": "那种错位显得很荒唐："
+        },
+        {
+          "role": "冒号后 if 前提从句",
+          "en": "if firms need hands and workers need paychecks,",
+          "zh": "既然企业需要人手、工人需要薪水，"
+        },
+        {
+          "role": "核心疑问句",
+          "en": "why does unemployment never hit zero?",
+          "zh": "为什么失业率从来降不到零呢？"
+        }
+      ],
+      "vocab": [
+        {
+          "word": "mismatch",
+          "pos": "n.",
+          "zh": "错配；不匹配",
+          "note": "mis-（错误）+ match（匹配），劳动经济学最核心的关键词之一"
+        },
+        {
+          "word": "hand",
+          "pos": "n.",
+          "zh": "人手；干活的工人",
+          "note": "熟词僻义（借代用法）：用“手”代指劳动力，类似中文说“店里缺人手”"
+        }
+      ],
+      "phrases": [
+        {
+          "en": "at first glance",
+          "zh": "乍一看；初看之下",
+          "note": "高频转折预告短语，暗示“表面看着奇怪，深挖下去其实另有隐情”"
+        },
+        {
+          "en": "hit zero",
+          "zh": "跌至零；降到零",
+          "note": "hit 常用于数据达到某个临界点，如 hit a record high / hit zero"
+        }
+      ],
+      "grammar": [
+        {
+          "label": "冒号展开悖论 + if 既成事实前提",
+          "tag": "结构拆解",
+          "focus": "if firms need hands and workers need paychecks, why does unemployment never hit zero",
+          "body": "冒号后直接把 absurd 的原因拆开：这里的 if 并非虚拟假设，而是承接现实条件（相当于“既然双方各有所需”），反衬后半句 why... never hit zero 的反直觉悖论，为下句揭晓答案蓄势。"
+        }
+      ]
+    },
+    "p1s3": {
+      "translation": "与交易所里买卖的一袋袋大米不同，求职者与工作岗位在技能、地点、时间安排和职业志向上存在巨大差异。",
+      "plainExplain": "说白了，大米都是一样的，哪家给钱就卖给哪家，瞬间就能成交；但人不是大米，程序员干不了外科医生的活，上海的岗位也没法让武汉的奶爸明早就去上班。这句用极传神的比喻一针见血点破了劳动力市场的特殊性。",
+      "readingSteps": [
+        {
+          "role": "对比介词短语（含过去分词定语）",
+          "en": "Unlike sacks of rice traded on an exchange,",
+          "zh": "不像交易所里买卖的一袋袋大米，"
+        },
+        {
+          "role": "主句主干",
+          "en": "workers and jobs differ sharply",
+          "zh": "求职者和岗位差异极大"
+        },
+        {
+          "role": "范围介词短语",
+          "en": "in skills, location, schedules, and ambitions.",
+          "zh": "在技能、地点、排班和志向方面。"
+        }
+      ],
+      "vocab": [
+        {
+          "word": "sack",
+          "pos": "n.",
+          "zh": "大麻袋；整袋（谷物）",
+          "note": "用来形象化大宗同质商品（standardized commodity）"
+        },
+        {
+          "word": "exchange",
+          "pos": "n.",
+          "zh": "交易所",
+          "note": "这里不是“交换”，an exchange 指期货/大宗商品或股票交易市场"
+        }
+      ],
+      "phrases": [
+        {
+          "en": "differ sharply in",
+          "zh": "在……方面存在悬殊差异",
+          "note": "differ in + 维度名词，加上副词 sharply 强调人与岗位的高度异质性"
+        }
+      ],
+      "grammar": [
+        {
+          "label": "Unlike 介词对比 + 过去分词后置定语",
+          "tag": "结构拆解",
+          "focus": "Unlike sacks of rice traded on an exchange, workers and jobs differ sharply",
+          "body": "Unlike 是介词，必须接名词短语（sacks of rice）作主语对比；traded on an exchange 是过去分词短语后置修饰 sacks of rice，强调大米是标准化、可瞬间撮合的商品，反衬劳动力市场天然存在匹配障碍。"
+        }
+      ]
+    },
+    "p1s4": {
+      "translation": "因此，经济学家将失业划分为三种截然不同的面孔——摩擦性、结构性与周期性——因为每一种都源于不同的瓶颈，需要不同的解药。",
+      "plainExplain": "说白了，把所有没工作的人全混在一个“失业率”里根本没法对症下药，就像感冒、骨折和心梗都叫“生病”但吃法完全不同。这句正式搭出全篇的三分框架，预告接下来三段各自深挖哪一种失业。",
+      "readingSteps": [
+        {
+          "role": "主句主干（含双破折号同位语）",
+          "en": "Economists therefore split unemployment into three distinct faces—frictional, structural, and cyclical—",
+          "zh": "经济学家因此把失业分成三张截然不同的面孔——摩擦性、结构性和周期性——"
+        },
+        {
+          "role": "because 原因从句",
+          "en": "because each stems from a different bottleneck and needs a different remedy.",
+          "zh": "因为每一种都源自不同的瓶颈，也需要不同的对策。"
+        }
+      ],
+      "vocab": [
+        {
+          "word": "frictional",
+          "pos": "adj.",
+          "zh": "摩擦性的",
+          "note": "对应换工作或找匹配过程中的正常“找寻时间摩擦”"
+        },
+        {
+          "word": "bottleneck",
+          "pos": "n.",
+          "zh": "瓶颈；卡壳处",
+          "note": "bottle + neck，原指窄瓶口，此处精妙指代阻碍人与岗位撮合的真正症结"
+        },
+        {
+          "word": "remedy",
+          "pos": "n.",
+          "zh": "解药；补救对策",
+          "note": "Anki 近期活跃词复现！医学义是“药方”，政策语境中指针对特定问题的治理方案"
+        }
+      ],
+      "phrases": [
+        {
+          "en": "split A into B",
+          "zh": "把 A 划分为 B",
+          "note": "清晰引出分类框架的常用动词搭配"
+        },
+        {
+          "en": "stem from",
+          "zh": "源于；由……造成",
+          "note": "学术高频动词短语，与 arise from / result from 近义，后接根源名词"
+        }
+      ],
+      "grammar": [
+        {
+          "label": "双破折号列举同位语 + each 作单数主语",
+          "tag": "重点复现",
+          "focus": "because each stems from a different bottleneck and needs a different remedy",
+          "body": "双破折号中间的三个形容词具体点名 three distinct faces；原因从句中代词 each 指代“三类失业中的每一种”，作单数主语，因此后面的两个并列动词 stems 和 needs 均须使用第三人称单数。"
+        }
+      ]
+    },
+    "p2s1": {
+      "translation": "第一种面孔是摩擦性失业，它的产生单纯是因为找到靠谱的匹配需要实实在在的时间，就像挑选合拍的室友或商业伙伴一样。",
+      "plainExplain": "说白了，摩擦性失业就是“换跑道、挑合适岗位”中间自然空出来的那几周——就算你挑合租室友也不可能看见第一个人就签合同，找工作投简历、面试、谈薪资一样要花时间。这句用最日常的类比讲清第一类失业。",
+      "readingSteps": [
+        {
+          "role": "主句主语（含同位语）",
+          "en": "The first face, frictional unemployment,",
+          "zh": "第一种面孔，即摩擦性失业，"
+        },
+        {
+          "role": "主句谓语 + because 原因从句",
+          "en": "happens simply because finding a solid match takes real time,",
+          "zh": "发生仅仅是因为找到靠谱的匹配需要实实在在的时间，"
+        },
+        {
+          "role": "类比介词短语",
+          "en": "much like picking a compatible roommate or business partner.",
+          "zh": "很像挑选合拍的室友或商业伙伴。"
+        }
+      ],
+      "vocab": [
+        {
+          "word": "compatible",
+          "pos": "adj.",
+          "zh": "合拍的；兼容匹配的",
+          "note": "既可指软件硬件兼容，也常形容伴侣、室友或人与岗位脾气能力对路"
+        },
+        {
+          "word": "solid",
+          "pos": "adj.",
+          "zh": "扎实靠谱的；稳妥的",
+          "note": "熟词僻义：不是“固体的”，a solid match 指真正合适、经得起检验的岗位匹配"
+        }
+      ],
+      "phrases": [
+        {
+          "en": "much like",
+          "zh": "很像；颇似",
+          "note": "程度副词 much 修饰介词 like，引出贴近日常的类比，后接动名词 picking"
+        },
+        {
+          "en": "take real time",
+          "zh": "需要实实在在的时间",
+          "note": "real 在此处表“不可忽视的、实打实的”，强调搜寻时间不是微不足道的零头"
+        }
+      ],
+      "grammar": [
+        {
+          "label": "动名词作从句主语 + much like 动名词类比",
+          "tag": "结构拆解",
+          "focus": "because finding a solid match takes real time, much like picking a compatible roommate or business partner",
+          "body": "because 引导的原因从句里，动名词短语 finding a solid match 作单数主语，所以谓语用 takes；句末 much like 为介词短语，后面必须接动名词 picking 而非动词原形 pick，与前面的 finding 形成工整呼应。"
+        }
+      ]
+    },
+    "p2s2": {
+      "translation": "彼得·戴蒙德、戴尔·莫滕森和克里斯托弗·皮萨里德斯因构建这些搜寻摩擦模型而荣获 2010 年诺贝尔经济学奖，解释了职位空缺与求职者为何必然并存。",
+      "plainExplain": "说白了，以前老教材以为劳动力市场像菜市场一样瞬间成交，这三位诺奖得主用严谨数学证明：只要找工作和招人都费工夫，空岗位和求职者同时存在才是常态。这句为摩擦性失业补上重量级诺奖学术支柱。",
+      "readingSteps": [
+        {
+          "role": "并列主语 + 主句谓语",
+          "en": "Peter Diamond, Dale Mortensen, and Christopher Pissarides won the 2010 Nobel Prize",
+          "zh": "戴蒙德、莫滕森和皮萨里德斯赢得了 2010 年诺贝尔奖"
+        },
+        {
+          "role": "获奖原因介词短语",
+          "en": "for modeling these search frictions,",
+          "zh": "因对这些搜寻摩擦建立模型，"
+        },
+        {
+          "role": "现在分词补充说明",
+          "en": "explaining why vacancies and job seekers inevitably coexist.",
+          "zh": "从而解释了为什么职位空缺与求职者必然并存。"
+        }
+      ],
+      "vocab": [
+        {
+          "word": "model",
+          "pos": "v.",
+          "zh": "建模；用模型刻画",
+          "note": "熟词作动词，科研与经济学里高频表示“把现实机制抽象成数学或逻辑模型”"
+        },
+        {
+          "word": "vacancy",
+          "pos": "n.",
+          "zh": "空缺职位；招人名额",
+          "note": "vacant（空着的）的名词形式，复数 vacancies 指企业挂出但尚未招满的岗位"
+        },
+        {
+          "word": "coexist",
+          "pos": "v.",
+          "zh": "并存；同时存在",
+          "note": "co-（共同）+ exist（存在），直接回答第一段“招工和失业怎会同时出现”"
+        }
+      ],
+      "phrases": [
+        {
+          "en": "search frictions",
+          "zh": "搜寻摩擦",
+          "note": "2010 年诺奖核心术语，指找人、看简历、面试、谈条件耗费的时间与信息阻力"
+        },
+        {
+          "en": "job seekers",
+          "zh": "求职者",
+          "note": "劳动统计与新闻最标准的表达，对应招聘方的 vacancies"
+        }
+      ],
+      "grammar": [
+        {
+          "label": "win ... for doing 原因搭配 + 现在分词解释成果",
+          "tag": "结构拆解",
+          "focus": "for modeling these search frictions, explaining why vacancies and job seekers inevitably coexist",
+          "body": "介词 for 后接动名词 modeling 交代获奖理由；逗号后的 explaining... 作结果/补充状语，说明这套模型的理论贡献，其中 why 引导宾语从句使用陈述语序，切记不可把动词提前成 why do vacancies coexist。"
+        }
+      ]
+    },
+    "p2s3": {
+      "translation": "他们的框架支撑起了贝弗里奇曲线，这条曲线刻画了经济周期中职位空缺与失业率之间的拉锯关系。",
+      "plainExplain": "说白了，经济学家画过一张很有名的“贝弗里奇曲线”：经济好时空岗位多、失业少，经济差时空岗位少、失业多，两者像拔河一样此消彼长——而上面三位诺奖得主的模型正好解释了这条曲线背后的底层齿轮。这句顺势引入核心宏观图表工具。",
+      "readingSteps": [
+        {
+          "role": "主句主干",
+          "en": "Their framework underpins the Beveridge Curve,",
+          "zh": "他们的框架支撑起了贝弗里奇曲线，"
+        },
+        {
+          "role": "which 非限制性定语从句",
+          "en": "which traces the tug-of-war between open vacancies and unemployment",
+          "zh": "该曲线追踪了空缺职位与失业率之间的拉锯关系"
+        },
+        {
+          "role": "范围状语",
+          "en": "across economic cycles.",
+          "zh": "贯穿整个经济周期。"
+        }
+      ],
+      "vocab": [
+        {
+          "word": "underpin",
+          "pos": "v.",
+          "zh": "支撑；构成……的理论基石",
+          "note": "under-（在下面）+ pin（钉住/撑柱），学术高分动词，意为给既有经验曲线提供理论底座"
+        },
+        {
+          "word": "trace",
+          "pos": "v.",
+          "zh": "描绘轨迹；追踪刻画",
+          "note": "非常适合描述曲线如何记录两个变量的联动走势"
+        }
+      ],
+      "phrases": [
+        {
+          "en": "tug-of-war",
+          "zh": "拔河；此消彼长的拉锯",
+          "note": "生动借用“拔河比赛”比喻职位空缺率与失业率之间反向拉扯的关系"
+        },
+        {
+          "en": "economic cycles",
+          "zh": "经济周期（繁荣与衰退的交替）",
+          "note": "宏观核心短语，同 business cycles"
+        }
+      ],
+      "grammar": [
+        {
+          "label": "which 引导非限制性定语从句（解释专有术语）",
+          "tag": "指代",
+          "focus": "which traces the tug-of-war between open vacancies and unemployment across economic cycles",
+          "body": "逗号后的 which 明确指代紧邻的专有名词 the Beveridge Curve，作从句单数主语（谓语用 traces），顺畅给读者科普这个陌生术语到底画的是哪两个变量的关系，不必另起生硬定义句。"
+        }
+      ]
+    },
+    "p2s4": {
+      "translation": "短暂的摩擦性失业期往往是有益的：让毕业生或被裁工程师花上几周去面试，可以避免他们草草落入不对口的岗位。",
+      "plainExplain": "说白了，不是所有失业都是坏事——刚毕业或刚被裁时多花三四周好好面试，能让你找到真正发挥特长的工作，比为了明天不空窗随便凑合一个讨厌的岗位强得多。这句打破“失业一律越少越好”的刻板印象。",
+      "readingSteps": [
+        {
+          "role": "主句主干",
+          "en": "Brief frictional spells are often healthy:",
+          "zh": "短暂的摩擦期往往是健康的："
+        },
+        {
+          "role": "冒号后动名词主语",
+          "en": "giving graduates or laid-off engineers weeks to interview",
+          "zh": "给毕业生或被裁工程师几周时间去面试"
+        },
+        {
+          "role": "谓语与阻止结果",
+          "en": "prevents them from settling into mismatched roles.",
+          "zh": "能防止他们凑合落入不匹配的岗位。"
+        }
+      ],
+      "vocab": [
+        {
+          "word": "spell",
+          "pos": "n.",
+          "zh": "一段时间；一阵（失业期）",
+          "note": "熟词僻义！不是“拼写”或“魔咒”，a spell of unemployment 是劳动经济学里表示“一段失业期”的标准词"
+        },
+        {
+          "word": "laid-off",
+          "pos": "adj.",
+          "zh": "被裁员的；下岗的",
+          "note": "动词短语 lay off 转化来的复合形容词，专指非本人过错、因企业缩编失去工作"
+        }
+      ],
+      "phrases": [
+        {
+          "en": "prevent sb. from doing",
+          "zh": "防止某人做某事",
+          "note": "高频句型，from 后必须接动名词 settling"
+        },
+        {
+          "en": "settle into",
+          "zh": "安顿下来进入；勉强落入（某种状态/岗位）",
+          "note": "本句语境里带有一点“将就定型、日后难以脱身”的意味"
+        }
+      ],
+      "grammar": [
+        {
+          "label": "动名词短语作主语 + 双宾语结构 give sb. sth.",
+          "tag": "重点复现",
+          "focus": "giving graduates or laid-off engineers weeks to interview prevents them from settling into mismatched roles",
+          "body": "冒号后整句的主语是动名词短语 giving... to interview（内含双宾语结构：间接宾语 graduates or laid-off engineers，直接宾语 weeks to interview），整体作单数主语，因此谓语 prevents 用单数，代词 them 回指毕业生或工程师。"
+        }
+      ]
+    },
+    "p3s1": {
+      "translation": "结构性失业则残酷得多，它发生在整个行业萎缩或技术迭代快到让工人苦学多年的技能不再适配新岗位之时。",
+      "plainExplain": "说白了，摩擦性失业只是“找得慢”，而结构性失业是“你最拿手的本事突然没人要了”——比如老厂关门、机器替代人工，你想找同类的活压根没地方找。这句顺势切入第二类更沉重的失业。",
+      "readingSteps": [
+        {
+          "role": "主句主干",
+          "en": "Structural unemployment is far harsher,",
+          "zh": "结构性失业要残酷得多，"
+        },
+        {
+          "role": "现在分词伴随 + when 时间从句",
+          "en": "striking when entire industries shrink or technologies shift so fast",
+          "zh": "往往袭来于整个行业萎缩或技术变化如此之快的时候，"
+        },
+        {
+          "role": "so... that 结果从句",
+          "en": "that workers' hard-won skills no longer fit new openings.",
+          "zh": "以至于工人来之不易的技能不再适配新的空缺岗位。"
+        }
+      ],
+      "vocab": [
+        {
+          "word": "harsh",
+          "pos": "adj.",
+          "zh": "严酷的；无情的",
+          "note": "比较级 harsher 配副词 far，瞬间拉开结构性失业与短暂摩擦性失业的严重程度"
+        },
+        {
+          "word": "hard-won",
+          "pos": "adj.",
+          "zh": "来之不易的；辛苦攒下的",
+          "note": "复合形容词，点出工人的手艺是多年打拼积累的，突然作废代价极高"
+        },
+        {
+          "word": "opening",
+          "pos": "n.",
+          "zh": "职位空缺",
+          "note": "熟词僻义：job opening / new openings 在职场英语中直接指“开放招聘的岗位”"
+        }
+      ],
+      "phrases": [
+        {
+          "en": "no longer",
+          "zh": "不再",
+          "note": "否定副词短语，放在实义动词 fit 之前，精准体现技能过时的断裂感"
+        },
+        {
+          "en": "so fast that",
+          "zh": "如此之快以至于……",
+          "note": "结果状语从句框架，交代技术演进速度超过人力转型的速度"
+        }
+      ],
+      "grammar": [
+        {
+          "label": "现在分词 striking 引出 when 从句嵌套 so... that",
+          "tag": "结构拆解",
+          "focus": "striking when entire industries shrink or technologies shift so fast that workers' hard-won skills no longer fit new openings",
+          "body": "逗号后现在分词 striking 修饰主语 Structural unemployment，交代这种失业何时会爆发；when 内部并列了两个原因（industries shrink 与 technologies shift），后半截顺势挂出 so fast that 结果从句，结构清晰层层递进。"
+        }
+      ]
+    },
+    "p3s2": {
+      "translation": "旧模型曾假设失业的工厂工人会顺利完成再培训，或搬去蓬勃发展的大城市，但真实世界的数据却讲出了一个冷峻得多的故事。",
+      "plainExplain": "说白了，老派经济学家在黑板上画图很轻松：“制造业没了？工人去学编程、搬去大城市不就行了！”可现实根本不是按个按钮就能瞬间转行搬家。这句先立起“理想假设”，再用 yet 急转引出重磅实证打脸。",
+      "readingSteps": [
+        {
+          "role": "前半主句（旧假设）",
+          "en": "Older models assumed displaced factory workers would smoothly retrain or relocate to booming cities,",
+          "zh": "旧模型假设失业的工厂工人会顺利再培训或搬到繁荣城市，"
+        },
+        {
+          "role": "yet 转折主句（现实打脸）",
+          "en": "yet real-world data tell a bleaker story.",
+          "zh": "然而真实世界的数据讲出了一个冷峻得多的故事。"
+        }
+      ],
+      "vocab": [
+        {
+          "word": "displaced",
+          "pos": "adj.",
+          "zh": "被迫失业的；被挤出原岗位的",
+          "note": "劳动经济学标准词，特指因产业外迁、进口竞争或自动化而丢掉饭碗的工人"
+        },
+        {
+          "word": "relocate",
+          "pos": "v.",
+          "zh": "迁居；异地搬迁",
+          "note": "re-（重新）+ locate（安家/定位），指跨地区寻找工作"
+        },
+        {
+          "word": "bleak",
+          "pos": "adj.",
+          "zh": "黯淡的；冷峻严峻的",
+          "note": "比较级 bleaker，与前面理想化的 smoothly（顺利地）形成鲜明落差"
+        }
+      ],
+      "phrases": [
+        {
+          "en": "tell a ... story",
+          "zh": "揭示出某种截然不同的现实/图景",
+          "note": "英文学术和新闻里常用“数据讲故事”来引出颠覆直觉的实证发现"
+        }
+      ],
+      "grammar": [
+        {
+          "label": "宾语从句省 that + 过去将来时与复数名词 data",
+          "tag": "省略陷阱",
+          "focus": "Older models assumed displaced factory workers would smoothly retrain or relocate to booming cities, yet real-world data tell a bleaker story",
+          "body": "assumed 后省略了宾语从句引导词 that，用 would 表示站在当时假设视角下的“以为将来会……”；后半句按严谨学术体例将 data 视作 datum 的复数，因此谓语动词用复数 tell 而非 tells。"
+        }
+      ]
+    },
+    "p3s3": {
+      "translation": "在 2013 年发表于《美国经济评论》的一项研究中，大卫·奥托、大卫·多恩和戈登·汉森追踪了受到制造业进口竞争猛烈冲击的美国通勤区。",
+      "plainExplain": "说白了，三位顶尖劳动经济学家在顶级期刊发了一篇轰动学界的论文，把全美按通勤圈切开，长期盯紧那些原本靠制造业吃饭、后来遭遇外部进口冲击的地区。这句亮出真实论文出处与实证样本。",
+      "readingSteps": [
+        {
+          "role": "文献来源状语",
+          "en": "In a 2013 American Economic Review study,",
+          "zh": "在 2013 年《美国经济评论》的一项研究中，"
+        },
+        {
+          "role": "主句主干",
+          "en": "David Autor, David Dorn, and Gordon Hanson tracked US commuting zones",
+          "zh": "大卫·奥托、大卫·多恩与戈登·汉森追踪了美国通勤区"
+        },
+        {
+          "role": "过去分词后置定语",
+          "en": "exposed to surging manufacturing import competition.",
+          "zh": "那些暴露在激增的制造业进口竞争之下的地区。"
+        }
+      ],
+      "vocab": [
+        {
+          "word": "surge",
+          "pos": "v.",
+          "zh": "激增；汹涌上涨",
+          "note": "现在分词 surging 作定语，精准形容贸易开放后进口竞争短时间内大幅抬升"
+        },
+        {
+          "word": "expose",
+          "pos": "v.",
+          "zh": "使暴露于；使首当其冲面对",
+          "note": "实证经济学里常用 exposed to a shock 描述最直接承受外部冲击的样本组"
+        }
+      ],
+      "phrases": [
+        {
+          "en": "commuting zones",
+          "zh": "通勤区（本地劳动力市场单元）",
+          "note": "比行政县界更科学的地理划分，把人们日常上班通勤连成一片的区域划为一个就业市场"
+        },
+        {
+          "en": "exposed to",
+          "zh": "暴露于……之中；首当其冲受……影响",
+          "note": "过去分词短语后置修饰 US commuting zones"
+        }
+      ],
+      "grammar": [
+        {
+          "label": "过去分词短语作后置定语（精准界定研究对象）",
+          "tag": "结构拆解",
+          "focus": "US commuting zones exposed to surging manufacturing import competition",
+          "body": "exposed to... 紧跟在 US commuting zones 后作后置定语（等价于 that were exposed to...），一口气交代清楚这批地区并不是随机抽选的，而是专门锁定受制造业进口冲击最深的本地就业市场。"
+        }
+      ]
+    },
+    "p3s4": {
+      "translation": "即便过了整整十年，这些地区依然表现为就业率偏低、工资疲软且残障补助申领人数上升，因为家庭羁绊、住房成本和再培训门槛把人们牢牢钉在了原地。",
+      "plainExplain": "说白了，现实狠狠打破了“自动恢复”的神话：十年过去了，很多受冲击的工业小镇还是没缓过劲来——老人孩子都在本地、大城市房租又太贵、人到中年重学技能门槛高，大家根本没法说搬就搬。这句用十年实证数据讲清结构性失业为何顽固难解。",
+      "readingSteps": [
+        {
+          "role": "时间强调状语",
+          "en": "Even a decade later,",
+          "zh": "哪怕整整十年之后，"
+        },
+        {
+          "role": "主句主干（三项并列恶果）",
+          "en": "those regions still showed lower employment, weaker wages, and rising disability claims,",
+          "zh": "那些地区仍表现出更低的就业率、更疲软的工资和上升的残障补助申领，"
+        },
+        {
+          "role": "because 原因从句",
+          "en": "because family ties, housing costs, and retraining hurdles anchor people in place.",
+          "zh": "因为家庭羁绊、住房成本与再培训障碍把人们牢牢固定在原地。"
+        }
+      ],
+      "vocab": [
+        {
+          "word": "hurdle",
+          "pos": "n.",
+          "zh": "障碍；门槛（原指跨栏）",
+          "note": "比 problem 更形象，retraining hurdles 指转行学习面临的学费、时间与年龄门槛"
+        },
+        {
+          "word": "anchor",
+          "pos": "v.",
+          "zh": "把……牢牢锚定；拴在原地",
+          "note": "熟词作动词，第 14 课学过 unanchored（脱锚），这里反过来用动词表示现实牵挂把工人拴在旧城镇"
+        }
+      ],
+      "phrases": [
+        {
+          "en": "disability claims",
+          "zh": "残障补助申领",
+          "note": "Autor 等人论文里的关键指标：许多长期失业的蓝领工人最终退出就业市场转而申领社会残障救济"
+        },
+        {
+          "en": "family ties",
+          "zh": "家庭纽带；亲情牵绊",
+          "note": "tie 作名词常表“纽带、羁绊”，多用复数"
+        },
+        {
+          "en": "in place",
+          "zh": "留在原地；固定不动",
+          "note": "anchor people in place 形象写出“想走却走不了”的地理粘性"
+        }
+      ],
+      "grammar": [
+        {
+          "label": "前后三重名词并列呼应 + Even 强化时间跨度",
+          "tag": "重点复现",
+          "focus": "because family ties, housing costs, and retraining hurdles anchor people in place",
+          "body": "句首 Even a decade later 强力凸显冲击的持久性；主句三个并列宾语（低就业、弱工资、高救济）与原因从句三个并列主语（亲情、房价、培训门槛）工整对称，三项复数主语合用原形谓语动词 anchor。"
+        }
+      ]
+    },
+    "p4s1": {
+      "translation": "第三种面孔是周期性失业，它在全面经济下行期间猛增——此时紧张的家庭纷纷削减开支，企业则几乎在所有行业同时冻结招聘。",
+      "plainExplain": "说白了，周期性失业不是你技能过时，也不是找工作慢，而是大环境突然变冷：大家怕丢饭碗都不敢花钱，商家东西卖不出去就一齐关紧招聘大门。这句清晰交代了第三类失业的全经济联动特征。",
+      "readingSteps": [
+        {
+          "role": "主句主干（含同位语）",
+          "en": "The third face, cyclical unemployment, surges during broad downturns",
+          "zh": "第三种面孔，即周期性失业，在全面衰退期间猛增"
+        },
+        {
+          "role": "when 从句分句 1",
+          "en": "when nervous households cut spending",
+          "zh": "此时焦虑的家庭削减开支"
+        },
+        {
+          "role": "when 从句分句 2",
+          "en": "and firms freeze hiring across almost every industry at once.",
+          "zh": "而企业几乎在所有行业同时冻结招聘。"
+        }
+      ],
+      "vocab": [
+        {
+          "word": "cyclical",
+          "pos": "adj.",
+          "zh": "周期性的",
+          "note": "源自 cycle（周期），指随经济繁荣和衰退上下起伏的失业"
+        },
+        {
+          "word": "downturn",
+          "pos": "n.",
+          "zh": "经济下行；低迷期",
+          "note": "down + turn，比 recession 涵盖略宽，指经济景气拐头向下的阶段"
+        },
+        {
+          "word": "freeze",
+          "pos": "v.",
+          "zh": "冻结（招聘/薪资）",
+          "note": "freeze hiring / hiring freeze 是职场与财经高频词，指暂停招新人"
+        }
+      ],
+      "phrases": [
+        {
+          "en": "cut spending",
+          "zh": "削减开支",
+          "note": "宏观需求塌方的直接起点，家庭消费收缩会迅速传导至企业订单"
+        },
+        {
+          "en": "at once",
+          "zh": "同时；一下子",
+          "note": "此处不是“立刻”，而是强调“几乎所有行业一起踩刹车”，区别于局部行业萎缩的结构性失业"
+        }
+      ],
+      "grammar": [
+        {
+          "label": "when 定语从句修饰 downturns + 双主谓同步联动",
+          "tag": "限定词避坑",
+          "focus": "when nervous households cut spending and firms freeze hiring across almost every industry at once",
+          "body": "关系副词 when 修饰 broad downturns，内部用 and 连接家庭（cut spending）与企业（freeze hiring）两方动作；注意 almost every industry 留有严谨分寸（并非 100% 绝对无一幸免），凸显宏观周期的普遍波及面。"
+        }
+      ]
+    },
+    "p4s2": {
+      "translation": "更令人担忧的是，如果经济低迷持续拖延，一次原本暂时的周期性裁员可能会硬化成持久的职业生涯创伤。",
+      "plainExplain": "说白了，你以为熬过衰退就能无缝回岗？其实失业拖得越久越危险，原本只是倒霉遇上大环境不好，拖着拖着就变成简历上的“污点”和技能退化，一辈子都难追回原轨迹。这句顺势引出劳动经济学里大名鼎鼎的“疤痕效应”。",
+      "readingSteps": [
+        {
+          "role": "递进评注短语",
+          "en": "Even more troubling,",
+          "zh": "更令人不安的是，"
+        },
+        {
+          "role": "主句主干",
+          "en": "a temporary cyclical layoff can harden into lasting career damage",
+          "zh": "一次暂时的周期性裁员可能会硬化成持久的职业创伤"
+        },
+        {
+          "role": "if 条件状语从句",
+          "en": "if a slump drags on.",
+          "zh": "如果经济低迷一直拖下去。"
+        }
+      ],
+      "vocab": [
+        {
+          "word": "harden",
+          "pos": "v.",
+          "zh": "硬化；固化成难以逆转的状态",
+          "note": "极富画面感的动词，如同泥土干透变硬，用来描绘短期失业凝结成长期疤痕"
+        },
+        {
+          "word": "slump",
+          "pos": "n.",
+          "zh": "低迷；萧条滑坡",
+          "note": "与 downturn 近义，形象描绘经济活力塌下去的疲软状态"
+        }
+      ],
+      "phrases": [
+        {
+          "en": "harden into",
+          "zh": "固化为；恶化定型为",
+          "note": "动词搭配，把 temporary（暂时的）和 lasting（持久的）这一对反义词无缝衔接"
+        },
+        {
+          "en": "drag on",
+          "zh": "拖延下去；久拖不决",
+          "note": "动词短语，带有“漫长难熬、越拖越糟”的负面色彩"
+        }
+      ],
+      "grammar": [
+        {
+          "label": "形容词短语作评注状语 + 情态动词 can 表达真实风险",
+          "tag": "限定词避坑",
+          "focus": "a temporary cyclical layoff can harden into lasting career damage if a slump drags on",
+          "body": "句首 Even more troubling 相当于 What is even more troubling；主句用情态动词 can（而非 will）审慎说明“有很大可能发生”而非必然宿命，并用 if 从句锁死触发前提——关键在于衰退拖得够久。"
+        }
+      ]
+    },
+    "p4s3": {
+      "translation": "在 2013 年发表于《经济学季刊》的一项实地实验中，科里·克罗夫特、法比安·兰格与马修·诺托维迪格多向真实的美国招聘广告投递了超过 12,000 份虚构简历。",
+      "plainExplain": "说白了，为了验证“失业久了是不是真会被 HR 嫌弃”，三位学者直接搞了场大规模真实路测：编了一万两千多份水平相当、只改了失业月数的假简历，真投给全美各地正在招人的公司看回复率！这句介绍了极巧妙的因果识别实验设计。",
+      "readingSteps": [
+        {
+          "role": "研究出处状语",
+          "en": "In a 2013 Quarterly Journal of Economics field experiment,",
+          "zh": "在 2013 年《经济学季刊》的一项实地实验中，"
+        },
+        {
+          "role": "主句主干",
+          "en": "Kory Kroft, Fabian Lange, and Matthew Notowidigdo sent over 12,000 fictitious resumes",
+          "zh": "克罗夫特、兰格和诺托维迪格多投出了超过 12,000 份虚构简历"
+        },
+        {
+          "role": "方向介词短语",
+          "en": "to real US job ads.",
+          "zh": "给真实的美国招聘启事。"
+        }
+      ],
+      "vocab": [
+        {
+          "word": "fictitious",
+          "pos": "adj.",
+          "zh": "虚构的；模拟编造的",
+          "note": "与 fiction 同源，审计实验（audit study）里用虚构但高度逼真的简历来排除其他干扰因素"
+        },
+        {
+          "word": "resume",
+          "pos": "n.",
+          "zh": "个人简历",
+          "note": "美式英语高频词（英式常用 CV），注意与动词 resume（重新开始）词形相同但读音不同"
+        }
+      ],
+      "phrases": [
+        {
+          "en": "field experiment",
+          "zh": "实地实验；田野实验",
+          "note": "社会科学核心研究方法：不在实验室里问假设题，而是放进真实市场测真实反应"
+        },
+        {
+          "en": "job ads",
+          "zh": "招聘广告；岗位启事",
+          "note": "ads 是 advertisements 的简称，地道简洁"
+        }
+      ],
+      "grammar": [
+        {
+          "label": "长状语前置 + send sth. to sth. 清晰呈现实验设计",
+          "tag": "结构拆解",
+          "focus": "sent over 12,000 fictitious resumes to real US job ads",
+          "body": "句首介词短语点明顶级期刊与实验方法，随后主谓宾一口气落地：注意 fictitious resumes 与 real US job ads 形成精妙对比——简历是精心控制变量的虚拟样本，但招聘方和面试邀请是百分百真实的。"
+        }
+      ]
+    },
+    "p4s4": {
+      "translation": "在失业的前六到八个月里，雇主的面试回调率陡峭跳水——尤其是在劳动力紧俏的市场中，招聘官更容易把长长的简历空窗视为危险信号。",
+      "plainExplain": "说白了，实验结果扎心又反直觉：失业头半年多里，你收到面试通知的概率掉得最狠；而且越是大家都能轻松找到工作的好行情，HR 看到你空窗大半年越会犯嘀咕“这人是不是有问题”！这句亮出震撼的实证结论。",
+      "readingSteps": [
+        {
+          "role": "主句主干",
+          "en": "Callback rates plunged steeply over the first six to eight months of unemployment",
+          "zh": "面试回调率在失业的前六到八个月里陡峭暴跌"
+        },
+        {
+          "role": "破折号递进场景",
+          "en": "—especially in tight labor markets",
+          "zh": "——尤其是在紧俏的劳动力市场中"
+        },
+        {
+          "role": "where 定语从句",
+          "en": "where recruiters read long resume gaps as a red flag.",
+          "zh": "在那里招聘官把漫长的简历空窗解读为危险红旗。"
+        }
+      ],
+      "vocab": [
+        {
+          "word": "plunge",
+          "pos": "v.",
+          "zh": "骤降；陡峭跳水",
+          "note": "比 drop 更具陡峭感，准确对应论文中前 6–8 个月回调率大幅下滑的曲线斜率"
+        },
+        {
+          "word": "tight",
+          "pos": "adj.",
+          "zh": "紧俏的；供不应求的（劳动力市场）",
+          "note": "经济学核心熟词僻义：tight labor market 指岗位多、人难招、本来很好找工作的繁荣市场"
+        },
+        {
+          "word": "recruiter",
+          "pos": "n.",
+          "zh": "招聘官；猎头；人事",
+          "note": "动词 recruit（招募）派生的人称名词"
+        }
+      ],
+      "phrases": [
+        {
+          "en": "callback rates",
+          "zh": "面试回调率；回复邀请率",
+          "note": "简历审计实验用来衡量雇主筛选偏好的核心观测指标"
+        },
+        {
+          "en": "read A as B",
+          "zh": "把 A 解读为 B",
+          "note": "熟词僻义：这里的 read 不是“朗读”，而是“把某现象看作某种信号”"
+        },
+        {
+          "en": "a red flag",
+          "zh": "危险信号；警报红旗",
+          "note": "职场和日常英语极高频习语，指让人瞬间警觉的负面异常线索"
+        }
+      ],
+      "grammar": [
+        {
+          "label": "where 引导抽象地点定语从句（修饰市场环境）",
+          "tag": "重点复现",
+          "focus": "in tight labor markets where recruiters read long resume gaps as a red flag",
+          "body": "关系副词 where 不仅修饰物理地点，更常修饰 market / situation / case 等抽象场景；此处 where 相当于 in which，在从句中作地点状语，精准解释为何“好行情反而更嫌弃空窗简历”的信号筛选心理。"
+        }
+      ]
+    },
+    "p5s1": {
+      "translation": "更糟的是，每个月公布的头条失业率掩盖了庞大的一群处于阴影中、苦苦挣扎的劳动者。",
+      "plainExplain": "说白了，你以为看懂三种失业就能靠新闻里的那个失业率数字摸清底细？其实官方大字标题报出来的百分比，底下还藏着一大群没被算进去的难兄难弟。这句把话题切向失业统计的现实盲区。",
+      "readingSteps": [
+        {
+          "role": "递进过渡",
+          "en": "Worse yet,",
+          "zh": "更糟糕的是，"
+        },
+        {
+          "role": "主语（含过去分词后置定语）",
+          "en": "the headline unemployment rate announced each month",
+          "zh": "每个月公布的头条失业率"
+        },
+        {
+          "role": "谓语与宾语",
+          "en": "hides a large shadow group of struggling workers.",
+          "zh": "掩盖了一大批处于阴影中的挣扎劳动者。"
+        }
+      ],
+      "vocab": [
+        {
+          "word": "headline",
+          "pos": "adj.",
+          "zh": "头条的；官方主打公布的",
+          "note": "财经高频定语，headline rate 指新闻标题里最常引用的基础统计口径（如美国 U-3）"
+        },
+        {
+          "word": "shadow",
+          "pos": "adj.",
+          "zh": "隐性的；藏在统计表阴影里的",
+          "note": "名词作定语修饰 group，形象点出这批人真实存在却在主指标里“隐身”"
+        }
+      ],
+      "phrases": [
+        {
+          "en": "worse yet",
+          "zh": "更糟的是",
+          "note": "同 worse still，顺滑推进到更深一层的统计隐患"
+        },
+        {
+          "en": "headline unemployment rate",
+          "zh": "官方头条失业率",
+          "note": "宏观报道常用短语，用来与包含兼职/退出者的广义失业指标作区分"
+        }
+      ],
+      "grammar": [
+        {
+          "label": "过去分词短语作后置定语（压缩定语从句）",
+          "tag": "结构拆解",
+          "focus": "the headline unemployment rate announced each month hides a large shadow group",
+          "body": "announced each month 是过去分词短语作后置定语，修饰单数主语 the headline unemployment rate（相当于 which is announced each month），不要误把 announced 当成主句过去式谓语——真正的主句谓语是后面的 hides。"
+        }
+      ]
+    },
+    "p5s2": {
+      "translation": "官方调查只把最近几周仍在积极找工作的人算作失业者，因此那些心灰意冷、放弃求职的“沮丧劳动者”就直接从统计数字里消失了。",
+      "plainExplain": "说白了，统计局有个硬门槛：你必须最近几周真投了简历、跑了面试才算“失业”；要是你找了一年实在绝望干脆躺平不找了，统计表反而把你踢出失业名单！这句揭示了第一个大盲区。",
+      "readingSteps": [
+        {
+          "role": "前分句（含 who 定语从句）",
+          "en": "Official surveys count only people who actively looked for work in recent weeks,",
+          "zh": "官方调查只计入最近几周积极找工作的人，"
+        },
+        {
+          "role": "so 结果分句（含 who 定语从句）",
+          "en": "so discouraged workers who give up searching vanish from the tally.",
+          "zh": "因此那些放弃搜寻的沮丧劳动者就从统计总数中消失了。"
+        }
+      ],
+      "vocab": [
+        {
+          "word": "discouraged",
+          "pos": "adj.",
+          "zh": "沮丧灰心的；放弃求职的",
+          "note": "discouraged workers 是国际通用劳动统计专有名词，指想工作但因觉得找不到而停止求职的人"
+        },
+        {
+          "word": "tally",
+          "pos": "n.",
+          "zh": "统计总数；账目计数",
+          "note": "地道简洁名词，指官方最终汇总出来的失业人数与比率"
+        }
+      ],
+      "phrases": [
+        {
+          "en": "give up doing sth.",
+          "zh": "放弃做某事",
+          "note": "give up 后必须接动名词 searching，不可接 to search"
+        },
+        {
+          "en": "vanish from",
+          "zh": "从……中凭空消失",
+          "note": "生动传达一种荒诞的统计效果：人还在受苦，账面上却看不见了"
+        }
+      ],
+      "grammar": [
+        {
+          "label": "双 who 限定性定语从句 + only 严格边界",
+          "tag": "限定词避坑",
+          "focus": "count only people who actively looked for work in recent weeks, so discouraged workers who give up searching vanish from the tally",
+          "body": "前半句用 only 严格卡死官方统计资格（必须 actively looked），再用 so 顺推必然漏洞：两处 who 从句精准定义两组人群的状态差异，揭示“放弃搜寻反而退出失业统计”的规则反差。"
+        }
+      ]
+    },
+    "p5s3": {
+      "translation": "同一个头条数字还会把每周只干八小时、却渴望全职班次的人贴上“已就业”的标签，从而掩盖了普遍存在的非自愿兼职现象。",
+      "plainExplain": "说白了，就算你急需一份全职工作养家，可只要这周好不容易接了八小时零活，统计上你也和年薪百万的全职高管一样算“已就业”。这句揭露官方失业率的第二个隐形盲区——开工严重不足。",
+      "readingSteps": [
+        {
+          "role": "主句主干（label A as B）",
+          "en": "The same headline figure labels someone",
+          "zh": "同一个头条数字把某人贴上标签"
+        },
+        {
+          "role": "现在分词后置定语 + while 对比",
+          "en": "working eight hours a week while desperate for full-time shifts",
+          "zh": "一个每周只干八小时却极度渴望全职班次的人"
+        },
+        {
+          "role": "as 补语 + 现在分词结果状语",
+          "en": "as employed, masking involuntary part-time work.",
+          "zh": "归类为“已就业”，从而掩盖了非自愿兼职。"
+        }
+      ],
+      "vocab": [
+        {
+          "word": "shift",
+          "pos": "n.",
+          "zh": "班次；工作排班",
+          "note": "熟词僻义：除了“转变”，full-time shifts 在职场里指全职排班工时"
+        },
+        {
+          "word": "involuntary",
+          "pos": "adj.",
+          "zh": "非自愿的；被迫的",
+          "note": "in-（否定）+ voluntary（自愿的），区分主动想兼职带娃的人与被迫只能打零工的人"
+        }
+      ],
+      "phrases": [
+        {
+          "en": "label A as B",
+          "zh": "把 A 贴上 B 的标签；将 A 归类为 B",
+          "note": "因为中间插入了很长的后置定语修饰 someone，阅读时要跨过修饰语抓住远处的 as employed"
+        },
+        {
+          "en": "desperate for",
+          "zh": "极度渴望；急切盼望",
+          "note": "形容词短语，while desperate for 省去了 who is，凸显求职者的迫切处境"
+        }
+      ],
+      "grammar": [
+        {
+          "label": "远距离 label A as B 框架 + 省主系 while 状语",
+          "tag": "省略陷阱",
+          "focus": "labels someone working eight hours a week while desperate for full-time shifts as employed",
+          "body": "这是长句阅读经典骨架：主干是 The same headline figure labels someone as employed，中间插进现在分词 working... 作后置定语，且 while desperate for... 是 while (he/she is) desperate for... 的省略；认准远处的 as employed 就不会被夹心结构绕晕。"
+        }
+      ]
+    },
+    "p5s4": {
+      "translation": "因此，失业率有时会出于最糟糕的原因而下降——并非因为企业招聘提速了，而是因为受挫的求职者干脆退出了劳动力大军。",
+      "plainExplain": "说白了，以后看到新闻播报“本月失业率下降 0.2 个百分点”，先别急着鼓掌——如果同时伴随着大批心灰意冷的人彻底退出找工作，那这个“好看”的下降反而是就业恶化的假象！这句把第五段的统计真相拧成一条实战避坑金句。",
+      "readingSteps": [
+        {
+          "role": "因果主句主干",
+          "en": "Thus an unemployment rate can fall for the worst reason",
+          "zh": "因此，失业率可能会出于最糟糕的原因而下降"
+        },
+        {
+          "role": "破折号后 not because... but because...",
+          "en": "—not because hiring accelerated, but because frustrated seekers dropped out of the labor force.",
+          "zh": "——不是因为招聘加快了，而是因为受挫的求职者退出了劳动力市场。"
+        }
+      ],
+      "vocab": [
+        {
+          "word": "accelerate",
+          "pos": "v.",
+          "zh": "加速；提速",
+          "note": "hiring accelerated 指企业招人节奏明显变快"
+        },
+        {
+          "word": "frustrated",
+          "pos": "adj.",
+          "zh": "受挫的；灰心无奈的",
+          "note": "过去分词作形容词，修饰求职者屡屡碰壁后的无力感"
+        }
+      ],
+      "phrases": [
+        {
+          "en": "drop out of",
+          "zh": "退出；脱离",
+          "note": "高频三词动词短语，常用于退学或退出劳动力市场"
+        },
+        {
+          "en": "the labor force",
+          "zh": "劳动力大军（就业者 + 积极求职者）",
+          "note": "宏观统计核心概念：退出 labor force 会直接把人从失业率的分子和分母里同时剔除"
+        }
+      ],
+      "grammar": [
+        {
+          "label": "not because... but because... 破折号精准纠偏",
+          "tag": "重点复现",
+          "focus": "not because hiring accelerated, but because frustrated seekers dropped out of the labor force",
+          "body": "破折号后用对称的 not because... but because... 结构解释 the worst reason，先排除大众直觉以为的好原因（招聘加速），再点出真正糟糕的统计真相（人退场了），同时用情态动词 can 强调这是“可能出现但必须核查”的情形。"
+        }
+      ]
+    },
+    "p6s1": {
+      "translation": "混淆这三种面孔会招致代价高昂的政策失误：降息可以唤醒周期性招聘，但单靠廉价信贷无法一夜之间把下岗矿工变成护士。",
+      "plainExplain": "说白了，开错药方最烧钱：衰退时降息放水能救急，但如果根本问题是煤矿关停、医院缺护士，印再多钱也没法让老矿工明天直接进手术室打针。这句收尾段开篇就把三种分类直接转化为政策辨别力。",
+      "readingSteps": [
+        {
+          "role": "动名词主语 + 谓语",
+          "en": "Confusing these three faces invites costly policy blunders:",
+          "zh": "混淆这三种面孔会招致代价高昂的政策失误："
+        },
+        {
+          "role": "冒号后前半对照",
+          "en": "interest-rate cuts can revive cyclical hiring,",
+          "zh": "降息可以重振周期性招聘，"
+        },
+        {
+          "role": "yet 后半对照",
+          "en": "yet cheap credit alone cannot turn a displaced miner into a nurse overnight.",
+          "zh": "但单靠廉价信贷无法一夜之间把失业矿工变成护士。"
+        }
+      ],
+      "vocab": [
+        {
+          "word": "blunder",
+          "pos": "n.",
+          "zh": "愚蠢的大错；重大失误",
+          "note": "比 mistake 语气更重，特指方向性判断错误带来的昂贵政策翻车"
+        },
+        {
+          "word": "revive",
+          "pos": "v.",
+          "zh": "重振；让……恢复生机",
+          "note": "re-（重新）+ viv（生命），指用货币刺激把冻住的招聘重新拉活"
+        }
+      ],
+      "phrases": [
+        {
+          "en": "interest-rate cuts",
+          "zh": "降息（下调利率）",
+          "note": "央行应对周期性衰退最常用的货币工具"
+        },
+        {
+          "en": "cheap credit alone",
+          "zh": "单靠廉价信贷本身",
+          "note": "alone 紧贴名词后作后置限定，强调“只靠放水远远不够”"
+        },
+        {
+          "en": "turn A into B overnight",
+          "zh": "一夜之间把 A 变成 B",
+          "note": "生动的具象反例，比空谈“供给侧瓶颈”好懂十倍"
+        }
+      ],
+      "grammar": [
+        {
+          "label": "动名词作主语 + alone 后置限定与双向工具对照",
+          "tag": "限定词避坑",
+          "focus": "yet cheap credit alone cannot turn a displaced miner into a nurse overnight",
+          "body": "句首 Confusing these three faces 整体作单数主语（谓语用 invites）；冒号后以 can revive 与 cannot turn 划清货币政策的能力边界，副词 alone 紧跟 cheap credit 之后表示“仅仅依靠”，切勿误译为“孤独的信贷”。"
+        }
+      ]
+    },
+    "p6s2": {
+      "translation": "结构性缺口需要精准再培训、可跨区携带的社会福利以及降低繁荣枢纽城市的居住门槛，而摩擦性搜寻则受益于信息透明的招聘平台。",
+      "plainExplain": "说白了，对症下药要分头来：解决结构性失业得帮工人学新本事、别让医保社保绑死在老家、让大城市租得起房；而优化摩擦性失业只需要把招聘信息做得更透明高效就行。这句把另外两类失业的真实解药落到实处。",
+      "readingSteps": [
+        {
+          "role": "主句第一分句（结构性对策）",
+          "en": "Structural gaps demand targeted retraining, portable benefits, and lower housing barriers in thriving hubs,",
+          "zh": "结构性缺口需要定向再培训、可携带福利以及繁荣枢纽城市里更低的住房门槛，"
+        },
+        {
+          "role": "while 对比分句（摩擦性对策）",
+          "en": "while frictional search benefits from transparent job boards.",
+          "zh": "而摩擦性搜寻则受益于透明的招聘信息平台。"
+        }
+      ],
+      "vocab": [
+        {
+          "word": "portable",
+          "pos": "adj.",
+          "zh": "可跨地区/跨雇主携带的",
+          "note": "原指“便携的”，在劳动政策里 portable benefits 指换工作或搬城市时不会清零的医保与养老权益"
+        },
+        {
+          "word": "hub",
+          "pos": "n.",
+          "zh": "中心枢纽；经济重镇",
+          "note": "thriving hubs 指就业机会密集、蓬勃发展的核心都市圈"
+        }
+      ],
+      "phrases": [
+        {
+          "en": "housing barriers",
+          "zh": "住房壁垒（高房价/租房门槛）",
+          "note": "呼应第三段 Autor 等人提到的高房租阻碍工人向繁荣城市流动"
+        },
+        {
+          "en": "benefit from",
+          "zh": "从……中受益",
+          "note": "注意前文 benefits 是名词“福利”，这里 benefits 是第三人称单数动词“受益于”，一词两用极值得辨析"
+        }
+      ],
+      "grammar": [
+        {
+          "label": "while 对比两类政策 + benefit 名词与动词同句异用",
+          "tag": "重点复现",
+          "focus": "portable benefits, and lower housing barriers in thriving hubs, while frictional search benefits from transparent job boards",
+          "body": "本句巧妙出现两次 benefits：前一个在 portable benefits 中是复数名词（医保养老等“福利”），后一个在 frictional search benefits from 中是单数动词（“受益于”）；抓准位置与介词 from 就能瞬间避免看串词性。"
+        }
+      ]
+    },
+    "p6s3": {
+      "translation": "尽管如此，经济学家们仍在争论一种标签究竟在哪里结束、另一种又从哪里开始，因为深度衰退往往会加速自动化，从而把周期性滑坡模糊成结构性流失。",
+      "plainExplain": "说白了，现实世界没有实验室那么干净的分割线：大衰退一来，老板顺手把裁掉的岗位换成了自动化机器，等经济回暖后那些岗位再也回不来了——原本的周期性失业就这样悄无声息变成了结构性失业。这句交代了学界诚实的分类边界。",
+      "readingSteps": [
+        {
+          "role": "转折主句主干",
+          "en": "Still, economists debate",
+          "zh": "即便如此，经济学家仍在争论"
+        },
+        {
+          "role": "where 宾语从句",
+          "en": "where one label ends and another begins,",
+          "zh": "一种分类标签到哪里结束、另一种又从哪里开始，"
+        },
+        {
+          "role": "because 原因从句",
+          "en": "because deep recessions often speed up automation and blur cyclical slumps into structural loss.",
+          "zh": "因为深度衰退常常加速自动化，并把周期性滑坡模糊转化为结构性流失。"
+        }
+      ],
+      "vocab": [
+        {
+          "word": "automation",
+          "pos": "n.",
+          "zh": "自动化（机器/软件替代人工）",
+          "note": "衰退期企业为压缩成本常集中上线自动化设备，导致“无就业复苏”"
+        },
+        {
+          "word": "blur",
+          "pos": "v.",
+          "zh": "使界限模糊；混融演变",
+          "note": "blur A into B 生动描绘两种失业的边界在危机中被揉成一团"
+        }
+      ],
+      "phrases": [
+        {
+          "en": "speed up",
+          "zh": "加速；加快进程",
+          "note": "常用动词短语，此处指深度衰退反而倒逼企业更快部署机器替代人工"
+        },
+        {
+          "en": "one ... another ...",
+          "zh": "一个……另一个……",
+          "note": "简洁指代三类失业之间的相邻界限"
+        }
+      ],
+      "grammar": [
+        {
+          "label": "where 宾语从句 + 双动词并列揭示类别转化",
+          "tag": "结构拆解",
+          "focus": "because deep recessions often speed up automation and blur cyclical slumps into structural loss",
+          "body": "debate 后接由 where 引导的并列陈述语序宾语从句（one label ends and another begins）；原因从句主语 deep recessions 带两个并列动词 speed up 与 blur，用频度副词 often 严谨限定这是一种常见机制而非必然铁律。"
+        }
+      ]
+    },
+    "p6s4": {
+      "translation": "因此，读懂失业意味着要越过单一百分比，去追问人们到底失业了多久、撮合卡在了哪里，以及有哪些人其实早已放弃了寻找。",
+      "plainExplain": "说白了，下次再看宏观就业报告，别只瞄一眼“失业率 4.2%”就关页面，顺手多查这三问：失业时长在拉长吗？招人难还是找工难？劳动参与率是不是在悄悄掉？这句把全篇浓缩为一套可落地的观察清单。",
+      "readingSteps": [
+        {
+          "role": "动名词主语 + 谓语",
+          "en": "Understanding unemployment therefore means looking past one percentage",
+          "zh": "因此，理解失业意味着要越过单一百分比"
+        },
+        {
+          "role": "目的不定式",
+          "en": "to ask",
+          "zh": "去追问"
+        },
+        {
+          "role": "并列宾语从句 1",
+          "en": "how long people stay jobless,",
+          "zh": "人们保持失业状态有多久，"
+        },
+        {
+          "role": "并列宾语从句 2",
+          "en": "why matches stall,",
+          "zh": "为什么匹配会卡壳，"
+        },
+        {
+          "role": "并列宾语从句 3",
+          "en": "and who has already quit looking.",
+          "zh": "以及哪些人已经放弃了寻找。"
+        }
+      ],
+      "vocab": [
+        {
+          "word": "stall",
+          "pos": "v.",
+          "zh": "熄火；停滞卡壳",
+          "note": "原指发动机突然熄火或飞机失速，形容劳动力市场撮合受阻非常精准"
+        }
+      ],
+      "phrases": [
+        {
+          "en": "look past",
+          "zh": "越过表象往深处看",
+          "note": "与第 14 课结尾遥相呼应，提醒读者不要被单一宏观头条数字蒙蔽"
+        },
+        {
+          "en": "quit looking",
+          "zh": "放弃寻找；停止求职",
+          "note": "quit 后必须接动名词 looking，直接呼应第五段“沮丧退出者”盲区"
+        }
+      ],
+      "grammar": [
+        {
+          "label": "三组特殊疑问词引导并列宾语从句（全文总收束）",
+          "tag": "重点复现",
+          "focus": "to ask how long people stay jobless, why matches stall, and who has already quit looking",
+          "body": "ask 后一口气并列三个陈述语序的名词性从句（how long... / why... / who...），分别精准回扣全文三大核心证据：Kroft 疤痕时长、DMP/Autor 匹配与结构卡点，以及官方统计漏掉的退出人群。"
+        }
+      ]
+    }
+  },
+  "visuals": [
+    {
+      "id": "beveridge-scarring-sim",
+      "title": "贝弗里奇曲线与失业“疤痕效应”探索器",
+      "kind": "interactive",
+      "badge": "双模式交互实验",
+      "anchorPara": "P4",
+      "summary": "上方可切换两个实验台：① 点击对比繁荣、衰退与结构性错配三种情景下贝弗里奇曲线如何移动；② 拖动失业空窗月数、切换紧俏/低迷市场，体验 Kroft 等人（2013）实验揭示的简历回调断崖规律。",
+      "height": 450,
+      "css": "\n.unemp-sim{display:flex;flex-direction:column;gap:10px;padding:10px;color:var(--foreground);font-family:-apple-system,BlinkMacSystemFont,'PingFang SC',sans-serif;}\n.tabs{display:grid;grid-template-columns:1fr 1fr;gap:6px;}\n.tabs button{padding:7px 10px;border-radius:9px;border:1px solid var(--border);background:var(--card);color:var(--muted-foreground);font-size:12px;font-weight:700;cursor:pointer;min-height:36px;transition:all .15s;}\n.tabs button.on{background:var(--primary);border-color:var(--primary);color:var(--primary-foreground);}\n.panel{display:flex;flex-direction:column;gap:9px;}\n.panel.hide{display:none;}\n.scen-btns{display:flex;flex-wrap:wrap;gap:6px;}\n.scen-btns button{flex:1;min-width:110px;padding:6px 8px;border-radius:8px;border:1px solid var(--border);background:var(--card);color:var(--foreground);font-size:11.5px;font-weight:600;cursor:pointer;min-height:34px;}\n.scen-btns button.on{background:color-mix(in srgb,var(--primary) 16%,var(--card));border-color:var(--primary);color:var(--primary);}\n.chart-wrap{padding:10px;border-radius:10px;background:var(--card);border:1px solid var(--border);}\n.chart-wrap svg{width:100%;height:auto;display:block;}\n.mix-row{display:flex;flex-direction:column;gap:5px;padding:9px 10px;border-radius:10px;background:var(--card);border:1px solid var(--border);}\n.mix-head{display:flex;justify-content:space-between;font-size:11.5px;color:var(--muted-foreground);}\n.mix-head strong{color:var(--foreground);}\n.stack{height:14px;border-radius:999px;overflow:hidden;display:flex;background:var(--secondary);border:1px solid var(--border);}\n.seg-f{background:var(--primary);transition:width .25s;}\n.seg-s{background:var(--warning);transition:width .25s;}\n.seg-c{background:var(--error);transition:width .25s;}\n.legend{display:flex;flex-wrap:wrap;gap:10px;font-size:11px;color:var(--muted-foreground);}\n.legend span{display:inline-flex;align-items:center;gap:4px;}\n.sw{width:9px;height:9px;border-radius:3px;display:inline-block;}\n.ctrl-box{padding:10px;border-radius:10px;background:var(--card);border:1px solid var(--border);display:flex;flex-direction:column;gap:8px;}\n.slider-head{display:flex;justify-content:space-between;font-size:12px;color:var(--muted-foreground);}\n.slider-head strong{color:var(--foreground);font-variant-numeric:tabular-nums;}\n.ctrl-box input[type=\"range\"]{width:100%;accent-color:var(--primary);cursor:pointer;min-height:28px;}\n.mkt-row{display:flex;gap:6px;flex-wrap:wrap;}\n.mkt-row button{flex:1;padding:6px 9px;border-radius:8px;border:1px solid var(--border);background:var(--secondary);color:var(--foreground);font-size:11.5px;font-weight:600;cursor:pointer;min-height:34px;}\n.mkt-row button.on{background:color-mix(in srgb,var(--error) 15%,var(--card));border-color:var(--error);color:var(--error);}\n.mkt-row button.on.slack{background:color-mix(in srgb,var(--warning) 16%,var(--card));border-color:var(--warning);color:var(--warning);}\n.stats2{display:grid;grid-template-columns:1fr 1fr;gap:6px;}\n.st{padding:8px;border-radius:8px;background:var(--secondary);border:1px solid var(--border);text-align:center;}\n.st small{display:block;font-size:10.5px;color:var(--muted-foreground);margin-bottom:2px;}\n.st strong{font-size:14px;color:var(--foreground);font-variant-numeric:tabular-nums;}\n.note-box{padding:9px 11px;border-radius:9px;border-left:3px solid var(--primary);background:color-mix(in srgb,var(--primary) 9%,transparent);font-size:12px;line-height:1.56;}\n.note-box.warn{border-left-color:var(--warning);background:color-mix(in srgb,var(--warning) 10%,transparent);}\n.note-box.err{border-left-color:var(--error);background:color-mix(in srgb,var(--error) 10%,transparent);}\n.foot{margin:0;font-size:10.5px;color:var(--muted-foreground);line-height:1.48;}\n",
+      "html": "\n<div class=\"unemp-sim\">\n  <div class=\"tabs\" id=\"tabBtns\" role=\"tablist\">\n    <button type=\"button\" data-tab=\"beveridge\" class=\"on\">1. 贝弗里奇曲线与三类失业</button>\n    <button type=\"button\" data-tab=\"scarring\">2. 简历空窗期与“疤痕效应”</button>\n  </div>\n\n  <!-- Tab 1: Beveridge Curve -->\n  <div class=\"panel\" id=\"panel-beveridge\">\n    <div class=\"scen-btns\" id=\"scenBtns\">\n      <button type=\"button\" data-sc=\"boom\" class=\"on\">扩张期（岗位紧俏）</button>\n      <button type=\"button\" data-sc=\"recession\">周期性衰退（沿曲线下滑）</button>\n      <button type=\"button\" data-sc=\"mismatch\">结构性错配（曲线外移）</button>\n    </div>\n\n    <div class=\"chart-wrap\">\n      <svg viewBox=\"0 0 420 185\" xmlns=\"http://www.w3.org/2000/svg\">\n        <line x1=\"46\" y1=\"156\" x2=\"395\" y2=\"156\" stroke=\"var(--border)\" stroke-width=\"1.4\"/>\n        <line x1=\"46\" y1=\"20\" x2=\"46\" y2=\"156\" stroke=\"var(--border)\" stroke-width=\"1.4\"/>\n        <text x=\"220\" y=\"177\" text-anchor=\"middle\" font-size=\"11\" fill=\"var(--muted-foreground)\">失业率 Unemployment Rate →</text>\n        <text x=\"16\" y=\"90\" text-anchor=\"middle\" font-size=\"11\" fill=\"var(--muted-foreground)\" transform=\"rotate(-90 16 90)\">职位空缺率 Vacancy Rate →</text>\n\n        <!-- Base Beveridge curve -->\n        <path d=\"M 78 32 Q 130 112 318 140\" fill=\"none\" stroke=\"var(--primary)\" stroke-width=\"2.4\" stroke-opacity=\"0.8\"/>\n        <text x=\"275\" y=\"128\" font-size=\"10\" fill=\"var(--primary)\">基准贝弗里奇曲线</text>\n\n        <!-- Shifted structural mismatch curve -->\n        <path id=\"shiftCurve\" d=\"M 145 28 Q 202 104 378 130\" fill=\"none\" stroke=\"var(--warning)\" stroke-width=\"2.2\" stroke-dasharray=\"5 3\" stroke-opacity=\"0.35\"/>\n        <text id=\"shiftLabel\" x=\"308\" y=\"64\" font-size=\"10\" fill=\"var(--warning)\" opacity=\"0.45\">错配外移曲线</text>\n\n        <!-- Active dot -->\n        <circle id=\"activeHalo\" cx=\"116\" cy=\"58\" r=\"13\" fill=\"var(--primary)\" fill-opacity=\"0.18\"/>\n        <circle id=\"activeDot\" cx=\"116\" cy=\"58\" r=\"6\" fill=\"var(--primary)\"/>\n        <text id=\"dotTag\" x=\"132\" y=\"54\" font-size=\"11\" font-weight=\"700\" fill=\"var(--foreground)\">高空缺 + 低失业</text>\n      </svg>\n    </div>\n\n    <div class=\"mix-row\">\n      <div class=\"mix-head\"><span>示意失业构成拆解</span><strong id=\"totalRate\">总失业率示意：4.0%</strong></div>\n      <div class=\"stack\">\n        <div id=\"segF\" class=\"seg-f\" style=\"width:62%\"></div>\n        <div id=\"segS\" class=\"seg-s\" style=\"width:30%\"></div>\n        <div id=\"segC\" class=\"seg-c\" style=\"width:8%\"></div>\n      </div>\n      <div class=\"legend\">\n        <span><i class=\"sw\" style=\"background:var(--primary)\"></i><b id=\"lblF\">摩擦性 2.5%</b></span>\n        <span><i class=\"sw\" style=\"background:var(--warning)\"></i><b id=\"lblS\">结构性 1.2%</b></span>\n        <span><i class=\"sw\" style=\"background:var(--error)\"></i><b id=\"lblC\">周期性 0.3%</b></span>\n      </div>\n    </div>\n\n    <div class=\"note-box\" id=\"bevNote\"></div>\n  </div>\n\n  <!-- Tab 2: Scarring Duration Dependence -->\n  <div class=\"panel hide\" id=\"panel-scarring\">\n    <div class=\"ctrl-box\">\n      <div class=\"slider-head\">\n        <span>拖动模拟简历上的失业空窗时长</span>\n        <strong id=\"durVal\">6 个月</strong>\n      </div>\n      <input id=\"durSlider\" type=\"range\" min=\"1\" max=\"12\" step=\"1\" value=\"6\" />\n      <div class=\"mkt-row\" id=\"mktBtns\">\n        <button type=\"button\" data-mkt=\"tight\" class=\"on\">紧俏市场（Tight：到处都在招人）</button>\n        <button type=\"button\" data-mkt=\"slack\" class=\"slack\">低迷市场（Slack：整体衰退裁员）</button>\n      </div>\n    </div>\n\n    <div class=\"chart-wrap\">\n      <svg viewBox=\"0 0 420 160\" xmlns=\"http://www.w3.org/2000/svg\">\n        <line x1=\"46\" y1=\"132\" x2=\"395\" y2=\"132\" stroke=\"var(--border)\" stroke-width=\"1.3\"/>\n        <line x1=\"46\" y1=\"18\" x2=\"46\" y2=\"132\" stroke=\"var(--border)\" stroke-width=\"1.3\"/>\n        <text x=\"220\" y=\"152\" text-anchor=\"middle\" font-size=\"10.5\" fill=\"var(--muted-foreground)\">失业空窗期（月）：1 → 6–8 个月陡降 → 12 个月</text>\n        <text x=\"16\" y=\"76\" text-anchor=\"middle\" font-size=\"10.5\" fill=\"var(--muted-foreground)\" transform=\"rotate(-90 16 76)\">相对面试回调指数</text>\n\n        <!-- Stylized curves illustrating Kroft et al. 2013 directional pattern -->\n        <path d=\"M 60 32 C 120 45, 195 88, 268 106 L 380 112\" fill=\"none\" stroke=\"var(--error)\" stroke-width=\"2.4\"/>\n        <text x=\"292\" y=\"101\" font-size=\"10\" fill=\"var(--error)\">紧俏市场（空窗惩罚更狠）</text>\n\n        <path d=\"M 60 44 C 125 54, 200 74, 268 83 L 380 88\" fill=\"none\" stroke=\"var(--warning)\" stroke-width=\"2\" stroke-dasharray=\"5 3\"/>\n        <text x=\"286\" y=\"75\" font-size=\"10\" fill=\"var(--warning)\">低迷市场（惩罚相对缓和）</text>\n\n        <line id=\"scarGuide\" x1=\"205\" y1=\"20\" x2=\"205\" y2=\"132\" stroke=\"var(--muted-foreground)\" stroke-dasharray=\"3 3\"/>\n        <circle id=\"scarDot\" cx=\"205\" cy=\"91\" r=\"6\" fill=\"var(--error)\"/>\n      </svg>\n    </div>\n\n    <div class=\"stats2\">\n      <div class=\"st\"><small>相对第 1 个月的回调留存</small><strong id=\"cbRetention\">58%</strong></div>\n      <div class=\"st\"><small>招聘官潜台词解读</small><strong id=\"hrSignal\">明显警惕信号</strong></div>\n    </div>\n\n    <div class=\"note-box err\" id=\"scarNote\"></div>\n  </div>\n\n  <p class=\"foot\">说明：图示数值为教学示意曲线，用于呈现 Diamond-Mortensen-Pissarides (2010) 贝弗里奇曲线方向及 Kroft, Lange &amp; Notowidigdo (2013 QJE，12,000+ 份虚构简历实验) 的核心发现——前 6–8 个月回调率陡降，且紧俏市场对空窗期惩罚更重。</p>\n</div>\n",
+      "js": "\nconst tabBtns = document.querySelectorAll('#tabBtns button');\nconst pBev = document.getElementById('panel-beveridge');\nconst pScar = document.getElementById('panel-scarring');\n\ntabBtns.forEach(btn => {\n  btn.addEventListener('click', () => {\n    tabBtns.forEach(b => b.classList.toggle('on', b === btn));\n    const isBev = btn.dataset.tab === 'beveridge';\n    pBev.classList.toggle('hide', !isBev);\n    pScar.classList.toggle('hide', isBev);\n  });\n});\n\n// Tab 1: Beveridge Curve scenarios\nconst scenData = {\n  boom: {\n    cx: 112, cy: 58, color: 'var(--primary)', tag: '高空缺 + 低失业',\n    shiftOp: 0.3, total: '4.0%', f: 2.5, s: 1.2, c: 0.3,\n    cls: 'note-box',\n    text: '<strong>扩张期（摩擦性为主）：</strong>职位空缺多、失业率低，但失业率绝不会归零——求职者与企业需要时间互相筛选匹配（DMP 2010 搜索匹配理论）。短期摩擦往往能让人才去到更对口的岗位。'\n  },\n  recession: {\n    cx: 288, cy: 135, color: 'var(--error)', tag: '低空缺 + 高失业',\n    shiftOp: 0.3, total: '8.5%', f: 2.0, s: 1.5, c: 5.0,\n    cls: 'note-box err',\n    text: '<strong>周期性衰退（沿曲线向右下滑动）：</strong>总需求塌方，各行各业同时冻结招聘。此时降息、财政支持等宏观需求工具最管用——而且必须动作够快，防止短期失业拖成永久疤痕！'\n  },\n  mismatch: {\n    cx: 245, cy: 74, color: 'var(--warning)', tag: '高空缺与高失业并存！',\n    shiftOp: 0.95, total: '7.4%', f: 2.4, s: 4.2, c: 0.8,\n    cls: 'note-box warn',\n    text: '<strong>结构性错配（整条曲线向外漂移）：</strong>企业喊着招不到人，被淘汰行业的工人却长期找不到工作（如 Autor, Dorn & Hanson 2013 追踪的受进口冲击地区）。单靠降息没法把老矿工一夜变成护士，必须靠技能再培训与降低迁徙成本。'\n  }\n};\n\nconst scenBtns = document.querySelectorAll('#scenBtns button');\nconst activeDot = document.getElementById('activeDot');\nconst activeHalo = document.getElementById('activeHalo');\nconst dotTag = document.getElementById('dotTag');\nconst shiftCurve = document.getElementById('shiftCurve');\nconst shiftLabel = document.getElementById('shiftLabel');\nconst totalRate = document.getElementById('totalRate');\nconst segF = document.getElementById('segF');\nconst segS = document.getElementById('segS');\nconst segC = document.getElementById('segC');\nconst lblF = document.getElementById('lblF');\nconst lblS = document.getElementById('lblS');\nconst lblC = document.getElementById('lblC');\nconst bevNote = document.getElementById('bevNote');\n\nfunction renderBev(key) {\n  const d = scenData[key];\n  activeDot.setAttribute('cx', d.cx);\n  activeDot.setAttribute('cy', d.cy);\n  activeDot.setAttribute('fill', d.color);\n  activeHalo.setAttribute('cx', d.cx);\n  activeHalo.setAttribute('cy', d.cy);\n  activeHalo.setAttribute('fill', d.color);\n  dotTag.setAttribute('x', d.cx > 250 ? d.cx - 108 : d.cx + 14);\n  dotTag.setAttribute('y', d.cy - 10);\n  dotTag.textContent = d.tag;\n  shiftCurve.setAttribute('stroke-opacity', String(d.shiftOp));\n  shiftLabel.setAttribute('opacity', String(d.shiftOp));\n\n  const sum = d.f + d.s + d.c;\n  totalRate.textContent = '总失业率示意：' + d.total;\n  segF.style.width = (d.f / sum * 100).toFixed(1) + '%';\n  segS.style.width = (d.s / sum * 100).toFixed(1) + '%';\n  segC.style.width = (d.c / sum * 100).toFixed(1) + '%';\n  lblF.textContent = '摩擦性 ' + d.f.toFixed(1) + '%';\n  lblS.textContent = '结构性 ' + d.s.toFixed(1) + '%';\n  lblC.textContent = '周期性 ' + d.c.toFixed(1) + '%';\n  bevNote.className = d.cls;\n  bevNote.innerHTML = d.text;\n}\n\nscenBtns.forEach(btn => {\n  btn.addEventListener('click', () => {\n    scenBtns.forEach(b => b.classList.toggle('on', b === btn));\n    renderBev(btn.dataset.sc);\n  });\n});\nrenderBev('boom');\n\n// Tab 2: Scarring simulator\nconst durSlider = document.getElementById('durSlider');\nconst durVal = document.getElementById('durVal');\nconst mktBtns = document.querySelectorAll('#mktBtns button');\nconst scarGuide = document.getElementById('scarGuide');\nconst scarDot = document.getElementById('scarDot');\nconst cbRetention = document.getElementById('cbRetention');\nconst hrSignal = document.getElementById('hrSignal');\nconst scarNote = document.getElementById('scarNote');\n\nlet mkt = 'tight';\n// Stylized relative retention curves (month 1..12) matching Kroft et al. 2013 pattern (steep drop 1->8, flattens after)\nconst tightRet = [100, 91, 82, 73, 66, 59, 54, 50, 48, 47, 46, 45];\nconst slackRet = [100, 95, 90, 85, 81, 77, 74, 72, 70, 69, 68, 68];\n\nfunction renderScar() {\n  const m = parseInt(durSlider.value, 10);\n  durVal.textContent = m + ' 个月';\n  const ret = (mkt === 'tight' ? tightRet : slackRet)[m - 1];\n  const x = 60 + (m - 1) * (320 / 11);\n  const y = 32 + (100 - ret) * 1.45;\n\n  scarGuide.setAttribute('x1', x.toFixed(1));\n  scarGuide.setAttribute('x2', x.toFixed(1));\n  scarDot.setAttribute('cx', x.toFixed(1));\n  scarDot.setAttribute('cy', Math.min(122, y).toFixed(1));\n  scarDot.setAttribute('fill', mkt === 'tight' ? 'var(--error)' : 'var(--warning)');\n\n  cbRetention.textContent = ret + '%';\n  cbRetention.style.color = ret < 65 ? 'var(--error)' : ret < 82 ? 'var(--warning)' : 'var(--success)';\n\n  if (m <= 2) {\n    hrSignal.textContent = '正常求职换挡';\n  } else if (m <= 6) {\n    hrSignal.textContent = mkt === 'tight' ? '招聘官开始起疑' : '尚可用大环境解释';\n  } else {\n    hrSignal.textContent = mkt === 'tight' ? '强烈红旗警告！' : '长期技能生疏担忧';\n  }\n\n  if (mkt === 'tight') {\n    scarNote.className = 'note-box err';\n    scarNote.innerHTML = '<strong>紧俏市场里的反直觉惩罚：</strong>满大街都在招人，简历却空了 <strong>' + m + ' 个月</strong>，HR 更容易怀疑“是不是能力有问题”。Kroft 等人（2013）的 12,000+ 份实证简历实验表明，前 6–8 个月回调率下跌最陡，之后趋于平缓。';\n  } else {\n    scarNote.className = 'note-box warn';\n    scarNote.innerHTML = '<strong>低迷市场里的信号稀释：</strong>经济整体衰退、到处在裁员时，HR 明白空窗 <strong>' + m + ' 个月</strong>多半是遇上了坏行情，对个人能力的负面推断相对温和——但拖久了依然会演变成难以磨平的“疤痕”。';\n  }\n}\n\nmktBtns.forEach(btn => {\n  btn.addEventListener('click', () => {\n    mkt = btn.dataset.mkt;\n    mktBtns.forEach(b => b.classList.toggle('on', b === btn));\n    renderScar();\n  });\n});\ndurSlider.addEventListener('input', renderScar);\nrenderScar();\n"
+    },
+    {
+      "id": "three-faces-unemployment-svg",
+      "title": "失业的三种面孔与官方失业率的“水下冰山”",
+      "kind": "svg",
+      "badge": "结构与盲区图谱",
+      "anchorPara": "P5",
+      "summary": "上半部分并列对照摩擦性、结构性与周期性失业的成因、代表文献与对症政策；下半部分拆解官方头条失业率水面之下容易漏掉的两类人群。",
+      "svg": "<svg viewBox=\"0 0 560 350\" xmlns=\"http://www.w3.org/2000/svg\" font-family=\"-apple-system,BlinkMacSystemFont,'PingFang SC',sans-serif\">\n  <text x=\"280\" y=\"22\" text-anchor=\"middle\" font-size=\"14\" font-weight=\"700\" fill=\"var(--foreground)\">失业的三种面孔与官方失业率的“水下盲区”</text>\n\n  <!-- Three cards for the 3 faces -->\n  <!-- Card 1: Frictional -->\n  <rect x=\"14\" y=\"36\" width=\"170\" height=\"158\" rx=\"10\" fill=\"var(--primary)\" fill-opacity=\"0.09\" stroke=\"var(--primary)\" stroke-opacity=\"0.48\"/>\n  <rect x=\"24\" y=\"46\" width=\"150\" height=\"22\" rx=\"6\" fill=\"var(--primary)\" fill-opacity=\"0.18\"/>\n  <text x=\"99\" y=\"61\" text-anchor=\"middle\" font-size=\"11.5\" font-weight=\"700\" fill=\"var(--primary)\">1. 摩擦性 Frictional</text>\n  <text x=\"24\" y=\"84\" font-size=\"10.5\" font-weight=\"700\" fill=\"var(--foreground)\">成因：搜寻与双向匹配耗时</text>\n  <text x=\"24\" y=\"102\" font-size=\"10.2\" fill=\"var(--muted-foreground)\">• 岗位与求职者并非标准化大米</text>\n  <text x=\"24\" y=\"118\" font-size=\"10.2\" fill=\"var(--muted-foreground)\">• 短期空窗有助于找到更好匹配</text>\n  <line x1=\"24\" y1=\"130\" x2=\"174\" y2=\"130\" stroke=\"var(--border)\" stroke-dasharray=\"2 2\"/>\n  <text x=\"24\" y=\"146\" font-size=\"10\" font-weight=\"600\" fill=\"var(--primary)\">框架：DMP 2010 诺奖理论</text>\n  <text x=\"24\" y=\"162\" font-size=\"10\" fill=\"var(--muted-foreground)\">对策：透明招聘信息、短期失业险</text>\n  <text x=\"24\" y=\"178\" font-size=\"10\" fill=\"var(--muted-foreground)\">特征：繁荣期也永远不会归零</text>\n\n  <!-- Card 2: Structural -->\n  <rect x=\"195\" y=\"36\" width=\"170\" height=\"158\" rx=\"10\" fill=\"var(--warning)\" fill-opacity=\"0.11\" stroke=\"var(--warning)\" stroke-opacity=\"0.52\"/>\n  <rect x=\"205\" y=\"46\" width=\"150\" height=\"22\" rx=\"6\" fill=\"var(--warning)\" fill-opacity=\"0.22\"/>\n  <text x=\"280\" y=\"61\" text-anchor=\"middle\" font-size=\"11.5\" font-weight=\"700\" fill=\"var(--warning)\">2. 结构性 Structural</text>\n  <text x=\"205\" y=\"84\" font-size=\"10.5\" font-weight=\"700\" fill=\"var(--foreground)\">成因：技能、行业或地域错配</text>\n  <text x=\"205\" y=\"102\" font-size=\"10.2\" fill=\"var(--muted-foreground)\">• 产业萎缩、贸易或技术洗牌</text>\n  <text x=\"205\" y=\"118\" font-size=\"10.2\" fill=\"var(--muted-foreground)\">• 家庭/房价/转行壁垒把人困住</text>\n  <line x1=\"205\" y1=\"130\" x2=\"355\" y2=\"130\" stroke=\"var(--border)\" stroke-dasharray=\"2 2\"/>\n  <text x=\"205\" y=\"146\" font-size=\"10\" font-weight=\"600\" fill=\"var(--warning)\">实证：Autor et al. 2013 AER</text>\n  <text x=\"205\" y=\"162\" font-size=\"10\" fill=\"var(--muted-foreground)\">冲击区十年后就业与工资仍低迷</text>\n  <text x=\"205\" y=\"178\" font-size=\"9.6\" fill=\"var(--muted-foreground)\">对策：再培训、降房价与迁徙门槛</text>\n\n  <!-- Card 3: Cyclical -->\n  <rect x=\"376\" y=\"36\" width=\"170\" height=\"158\" rx=\"10\" fill=\"var(--error)\" fill-opacity=\"0.1\" stroke=\"var(--error)\" stroke-opacity=\"0.5\"/>\n  <rect x=\"386\" y=\"46\" width=\"150\" height=\"22\" rx=\"6\" fill=\"var(--error)\" fill-opacity=\"0.2\"/>\n  <text x=\"461\" y=\"61\" text-anchor=\"middle\" font-size=\"11.5\" font-weight=\"700\" fill=\"var(--error)\">3. 周期性 Cyclical</text>\n  <text x=\"386\" y=\"84\" font-size=\"10.5\" font-weight=\"700\" fill=\"var(--foreground)\">成因：经济衰退导致总需求不足</text>\n  <text x=\"386\" y=\"102\" font-size=\"10.2\" fill=\"var(--muted-foreground)\">• 家庭缩减开支→企业普遍冻招</text>\n  <text x=\"386\" y=\"118\" font-size=\"10.2\" fill=\"var(--muted-foreground)\">• 拖久了会硬化成长期“疤痕”</text>\n  <line x1=\"386\" y1=\"130\" x2=\"536\" y2=\"130\" stroke=\"var(--border)\" stroke-dasharray=\"2 2\"/>\n  <text x=\"386\" y=\"146\" font-size=\"10\" font-weight=\"600\" fill=\"var(--error)\">实验：Kroft et al. 2013 QJE</text>\n  <text x=\"386\" y=\"162\" font-size=\"10\" fill=\"var(--muted-foreground)\">前 6–8 个月简历回调率断崖下跌</text>\n  <text x=\"386\" y=\"178\" font-size=\"10\" fill=\"var(--muted-foreground)\">对策：降息/财政稳需求、防长期化</text>\n\n  <!-- Bottom panel: Official headline rate iceberg -->\n  <rect x=\"14\" y=\"210\" width=\"532\" height=\"126\" rx=\"10\" fill=\"var(--card)\" stroke=\"var(--border)\"/>\n  <text x=\"280\" y=\"230\" text-anchor=\"middle\" font-size=\"12\" font-weight=\"700\" fill=\"var(--foreground)\">为什么官方“头条失业率”经常低估真实就业压力？</text>\n\n  <!-- Above waterline -->\n  <rect x=\"28\" y=\"242\" width=\"196\" height=\"34\" rx=\"8\" fill=\"var(--success)\" fill-opacity=\"0.14\" stroke=\"var(--success)\" stroke-opacity=\"0.45\"/>\n  <text x=\"126\" y=\"257\" text-anchor=\"middle\" font-size=\"11\" font-weight=\"700\" fill=\"var(--success)\">水面之上：被计入官方失业率</text>\n  <text x=\"126\" y=\"271\" text-anchor=\"middle\" font-size=\"9.8\" fill=\"var(--muted-foreground)\">无工作 + 近几周仍在积极投递求职</text>\n\n  <line x1=\"28\" y1=\"283\" x2=\"532\" y2=\"283\" stroke=\"var(--primary)\" stroke-width=\"1.3\" stroke-dasharray=\"5 3\"/>\n  <text x=\"395\" y=\"264\" text-anchor=\"middle\" font-size=\"10.5\" font-weight=\"600\" fill=\"var(--primary)\">官方统计口径分界线（易漏掉“退场者”与“开工不足者”）</text>\n\n  <!-- Below waterline -->\n  <rect x=\"28\" y=\"291\" width=\"244\" height=\"36\" rx=\"8\" fill=\"var(--error)\" fill-opacity=\"0.11\" stroke=\"var(--error)\" stroke-opacity=\"0.45\"/>\n  <text x=\"150\" y=\"306\" text-anchor=\"middle\" font-size=\"11\" font-weight=\"700\" fill=\"var(--error)\">水下盲区 A：沮丧退出者 Discouraged</text>\n  <text x=\"150\" y=\"320\" text-anchor=\"middle\" font-size=\"9.8\" fill=\"var(--muted-foreground)\">放弃求职→踢出劳动力分母，失业率反降！</text>\n\n  <rect x=\"288\" y=\"291\" width=\"244\" height=\"36\" rx=\"8\" fill=\"var(--warning)\" fill-opacity=\"0.13\" stroke=\"var(--warning)\" stroke-opacity=\"0.48\"/>\n  <text x=\"410\" y=\"306\" text-anchor=\"middle\" font-size=\"11\" font-weight=\"700\" fill=\"var(--warning)\">水下盲区 B：非自愿兼职者</text>\n  <text x=\"410\" y=\"320\" text-anchor=\"middle\" font-size=\"9.8\" fill=\"var(--muted-foreground)\">渴望全职却每周仅干 8 小时→统计仍算“就业”</text>\n</svg>"
+    }
+  ],
+  "queued": true,
+  "answers": {},
+  "notes": [],
+  "addedAt": "2026-12-21T00:33:36.026081+08:00"
+}

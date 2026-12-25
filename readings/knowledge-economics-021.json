@@ -1,0 +1,1512 @@
+{
+  "id": "knowledge-economics-021",
+  "title": "Exchange Rates, Trade Surpluses, and Tariffs: Who Really Pays at the Border?",
+  "level": "经济学 · 第 21 课",
+  "subtitle": "开放宏观 · 关税归宿、汇率驱动力与蒙代尔不可能三角",
+  "knowledgeCourse": "economics",
+  "exam": {
+    "type": "other"
+  },
+  "authorship": {
+    "assistant": "Antigravity"
+  },
+  "source": {
+    "kind": "original",
+    "materialLabel": "国际经济学 · 关税归宿、汇率机制与不可能三角",
+    "passageLabel": "第 21 课｜汇率、贸易顺差与关税：谁在为一国加征的关税买单？",
+    "publisher": "参考 Amiti, Redding & Weinstein (2019 JEP)、Fajgelbaum, Goldberg, Kennedy & Khandelwal (2020 QJE)、Mundell–Fleming 三元悖论框架与 1992 年黑色星期三历史记录",
+    "library": [
+      {
+        "url": "https://doi.org/10.1257/jep.33.4.187",
+        "label": "Amiti, Redding & Weinstein (2019) · Journal of Economic Perspectives 33(4): 187–210 (The Impact of the 2018 Tariffs on Prices and Welfare)"
+      },
+      {
+        "url": "https://doi.org/10.1093/qje/qjz036",
+        "label": "Fajgelbaum, Goldberg, Kennedy & Khandelwal (2020) · Quarterly Journal of Economics 135(1): 1–55 (The Return to Protectionism)"
+      }
+    ],
+    "setNumberNote": "本课以 2018–2019 年美国关税实证（Amiti et al., 2019; Fajgelbaum et al., 2020）揭示近 100% 的税负传导与 $510 亿买家成本/$72 亿净国民收入损失，辨析贸易逆差与储蓄投资缺口的关系，对照购买力平价（巨无霸指数）与 2022–2024 美日利差驱动的日元走弱，并以 1992 年 9 月 16 日英国“黑色星期三”实证蒙代尔—弗莱明不可能三角。"
+  },
+  "paragraphs": [
+    {
+      "label": "P1",
+      "sentences": [
+        {
+          "sid": "p1s1",
+          "html": "Politicians love pitching tariffs as a painless fee paid by foreign rivals at the border."
+        },
+        {
+          "sid": "p1s2",
+          "html": "Yet when the United States rolled out sweeping tariffs across steel, washing machines, and hundreds of billions of dollars in imports in 2018 and 2019, customs records told a starkly different story."
+        },
+        {
+          "sid": "p1s3",
+          "html": "Mary Amiti, Stephen Redding, and David Weinstein (2019), alongside Pablo Fajgelbaum and his coauthors (2020), tracked monthly product-level prices arriving at U.S. ports."
+        },
+        {
+          "sid": "p1s4",
+          "html": "Foreign exporters barely cut their pre-tariff prices at all, meaning pass-through into U.S. import prices landed close to 100%."
+        }
+      ]
+    },
+    {
+      "label": "P2",
+      "sentences": [
+        {
+          "sid": "p2s1",
+          "html": "According to Fajgelbaum and his colleagues (2020), those higher duty-inclusive prices cost American consumers and importing firms roughly $51 billion a year."
+        },
+        {
+          "sid": "p2s2",
+          "html": "Even after adding back tariff revenue collected by the Treasury and extra gains for protected domestic producers, the U.S. economy suffered a net real-income loss of about $7.2 billion."
+        },
+        {
+          "sid": "p2s3",
+          "html": "Nor do tariffs easily erase an overall trade deficit, because a country's aggregate trade balance mirrors the gap between national savings and domestic investment."
+        },
+        {
+          "sid": "p2s4",
+          "html": "Slapping duties on one trading partner often merely reroutes supply chains through third countries while raising component costs for local factories."
+        }
+      ]
+    },
+    {
+      "label": "P3",
+      "sentences": [
+        {
+          "sid": "p3s1",
+          "html": "Exchange rates complicate trade math even further because currency swings can quietly offset—or magnify—a tariff overnight."
+        },
+        {
+          "sid": "p3s2",
+          "html": "Over the long run, economists anchor exchange rates to Purchasing Power Parity (PPP), the benchmark holding that identical baskets of goods should cost roughly the same once converted into one currency."
+        },
+        {
+          "sid": "p3s3",
+          "html": "The Economist's famous Big Mac Index captures that logic playfully by comparing the local price of the exact same burger across dozens of countries."
+        },
+        {
+          "sid": "p3s4",
+          "html": "In reality, however, currencies drift far away from PPP for years at a stretch because cross-border money moves vastly faster than shipping containers."
+        }
+      ]
+    },
+    {
+      "label": "P4",
+      "sentences": [
+        {
+          "sid": "p4s1",
+          "html": "Over months and quarters, exchange rates respond primarily to interest-rate differentials and shifting investor expectations."
+        },
+        {
+          "sid": "p4s2",
+          "html": "When one central bank lifts interest rates sharply while another keeps borrowing ultra-cheap, global funds flood into the higher-yielding currency in pursuit of fatter returns."
+        },
+        {
+          "sid": "p4s3",
+          "html": "Between 2022 and 2024, as U.S. rates jumped while Japan kept policy rates ultra-low, the Japanese yen weakened sharply against the dollar."
+        },
+        {
+          "sid": "p4s4",
+          "html": "A cheaper yen automatically cushioned Japanese export prices in overseas markets, yet it simultaneously forced Japanese households to pay more for imported fuel and food."
+        }
+      ]
+    },
+    {
+      "label": "P5",
+      "sentences": [
+        {
+          "sid": "p5s1",
+          "html": "Governments sometimes try to eliminate currency swings by pegging their exchange rate—only to collide with macroeconomics' strictest trade-off."
+        },
+        {
+          "sid": "p5s2",
+          "html": "On September 16, 1992, a day remembered as Black Wednesday, Britain struggled to keep the pound pegged inside Europe's Exchange Rate Mechanism while global capital flowed freely across borders."
+        },
+        {
+          "sid": "p5s3",
+          "html": "Because Germany was raising interest rates, London had to defend punishingly high borrowing costs even though Britain was mired in a painful domestic recession."
+        },
+        {
+          "sid": "p5s4",
+          "html": "Currency traders led by George Soros bet billions that Britain would blink first, breaking the peg within hours as the Bank of England burned through foreign reserves."
+        },
+        {
+          "sid": "p5s5",
+          "html": "That rout delivered a vivid real-world proof of the Mundell–Fleming trilemma: a nation can keep at most two of a fixed exchange rate, free capital mobility, and an independent monetary policy."
+        }
+      ]
+    },
+    {
+      "label": "P6",
+      "sentences": [
+        {
+          "sid": "p6s1",
+          "html": "Taken together, tariffs and currency crises reveal why international trade policy seldom creates painless winners."
+        },
+        {
+          "sid": "p6s2",
+          "html": "Border duties may shelter targeted industries or address strategic security risks, yet domestic buyers and downstream manufacturers usually shoulder most of the immediate bill."
+        },
+        {
+          "sid": "p6s3",
+          "html": "Floating exchange rates act as flexible shock absorbers, whereas rigid pegs invite speculative attacks whenever domestic needs clash with foreign interest rates."
+        },
+        {
+          "sid": "p6s4",
+          "html": "Making sense of global trade headlines therefore means asking three concrete questions: who actually pays the border tax, where global capital is chasing yields, and which corner of the trilemma policymakers are willing to give up."
+        }
+      ]
+    }
+  ],
+  "questions": [],
+  "sentenceAnalysis": {
+    "p1s1": {
+      "translation": "政客们总爱把关税吹捧成一笔由外国竞争对手在边境缴纳的无痛费用。",
+      "plainExplain": "说白了：政客拉选票时最爱说“加关税是收外国人的钱，本国老百姓不吃亏”。这句一针见血点破最流行的政治话术，为下一句用海关实测数据打脸做好铺垫。",
+      "readingSteps": [
+        {
+          "role": "主句主干",
+          "en": "Politicians love pitching tariffs as a painless fee",
+          "zh": "政客们喜欢把关税推销成一笔无痛的费用"
+        },
+        {
+          "role": "过去分词后置定语",
+          "en": "paid by foreign rivals at the border.",
+          "zh": "由外国竞争对手在边境支付的。"
+        }
+      ],
+      "vocab": [
+        {
+          "word": "pitch",
+          "pos": "v.",
+          "zh": "推销；极力宣扬（观点或方案）",
+          "note": "商业和政经高频词，pitch A as B 带有“特意包装成好听模样来兜售”的意味"
+        },
+        {
+          "word": "painless",
+          "pos": "adj.",
+          "zh": "无痛的；不用付出代价的",
+          "note": "形容听起来毫无副作用的承诺，暗示实际上并非如此"
+        }
+      ],
+      "phrases": [
+        {
+          "en": "pitch A as B",
+          "zh": "把 A 包装/宣扬成 B",
+          "note": "常用动词搭配，比 describe 更具说服与营销色彩"
+        },
+        {
+          "en": "at the border",
+          "zh": "在边境（通关时）",
+          "note": "指货物跨越海关入境征收关税的环节"
+        }
+      ],
+      "grammar": [
+        {
+          "label": "动名词作宾语 + 过去分词短语作后置定语",
+          "tag": "非谓语动词",
+          "focus": "pitching tariffs as a painless fee paid by foreign rivals at the border",
+          "body": "动词 love 后接动名词 pitching 作宾语，表示一贯习惯；paid by foreign rivals... 是过去分词短语作后置定语修饰 a painless fee，等价于 that is paid by...，简练点明“被宣称由外国人买单”。"
+        }
+      ]
+    },
+    "p1s2": {
+      "translation": "然而，当美国在 2018 和 2019 年对钢铁、洗衣机以及数千亿美元进口商品推出大范围关税时，海关记录却讲述了截然不同的故事。",
+      "plainExplain": "说白了：口号喊得再响，海关报关单上的真实进货价不会撒谎。2018—2019 年美国大规模加征关税，正好成了检验“到底谁掏钱”的超大现实考场。",
+      "readingSteps": [
+        {
+          "role": "转折与时间状语从句",
+          "en": "Yet when the United States rolled out sweeping tariffs across steel, washing machines, and hundreds of billions of dollars in imports in 2018 and 2019,",
+          "zh": "然而当美国在 2018 和 2019 年对钢铁、洗衣机和数千亿美元进口商品全面推出关税时，"
+        },
+        {
+          "role": "主句主干",
+          "en": "customs records told a starkly different story.",
+          "zh": "海关记录却讲出了一个截然不同的故事。"
+        }
+      ],
+      "vocab": [
+        {
+          "word": "sweeping",
+          "pos": "adj.",
+          "zh": "大范围的；全面席卷的",
+          "note": "sweeping tariffs / reforms 形容覆盖面极广、力度极大的政策"
+        },
+        {
+          "word": "starkly",
+          "pos": "adv.",
+          "zh": "截然；鲜明刺眼地",
+          "note": "常修饰 different / contrasting，强调事实与宣称之间落差巨大"
+        }
+      ],
+      "phrases": [
+        {
+          "en": "roll out",
+          "zh": "正式推出；铺开实施",
+          "note": "政策和产品发布高频动词短语，此处指分批落地关税清单"
+        },
+        {
+          "en": "tell a different story",
+          "zh": "呈现出截然不同的真相",
+          "note": "英文数据新闻经典表达，以无生命的 records 作拟人主语"
+        }
+      ],
+      "grammar": [
+        {
+          "label": "Yet 句首强转折 + 长并列介词宾语",
+          "tag": "结构拆解",
+          "focus": "rolled out sweeping tariffs across steel, washing machines, and hundreds of billions of dollars in imports",
+          "body": "when 引导的从句跨度较长，但骨架非常清楚：主语 the United States，谓语 rolled out，宾语 sweeping tariffs，后面的 across 连接三个并列征税对象，读时先抓主谓宾再扫并列项即可不迷路。"
+        }
+      ]
+    },
+    "p1s3": {
+      "translation": "玛丽·阿米蒂、斯蒂芬·雷丁和大卫·温斯坦（2019），以及巴勃罗·法伊格尔鲍姆和他的合作者（2020），追踪了抵达美国港口的月度细分商品价格。",
+      "plainExplain": "说白了：两组顶尖贸易经济学家分别把美国海关每个月、每一种具体商品的进港价格明细扒了个底朝天，就是要看加税前后离岸价到底跌没跌。这句正式引入两篇权威顶刊实证。",
+      "readingSteps": [
+        {
+          "role": "主语与伴随并列学者",
+          "en": "Mary Amiti, Stephen Redding, and David Weinstein (2019), alongside Pablo Fajgelbaum and his coauthors (2020),",
+          "zh": "阿米蒂等三位学者（2019）以及法伊格尔鲍姆及其合作者（2020），"
+        },
+        {
+          "role": "谓语与宾语",
+          "en": "tracked monthly product-level prices",
+          "zh": "追踪了按月统计的细分商品价格"
+        },
+        {
+          "role": "现在分词后置定语",
+          "en": "arriving at U.S. ports.",
+          "zh": "即抵达美国各港口的货物价格。"
+        }
+      ],
+      "vocab": [
+        {
+          "word": "coauthor",
+          "pos": "n.",
+          "zh": "合著者；合作作者",
+          "note": "学术写作中简洁指代论文其余几位合作学者"
+        },
+        {
+          "word": "product-level",
+          "pos": "adj.",
+          "zh": "单品层面的；细分商品级别的",
+          "note": "强调数据细到具体海关编码商品，而不是笼统的宏观大盘"
+        }
+      ],
+      "phrases": [
+        {
+          "en": "alongside ...",
+          "zh": "与……一道；同……并列",
+          "note": "介词短语插在主语后，自然串联两篇相互印证的独立研究"
+        },
+        {
+          "en": "arrive at U.S. ports",
+          "zh": "抵达美国港口",
+          "note": "对应海关报关的到岸/离岸价格记录节点"
+        }
+      ],
+      "grammar": [
+        {
+          "label": "alongside 插入语 + 现在分词作后置定语",
+          "tag": "非谓语动词",
+          "focus": "tracked monthly product-level prices arriving at U.S. ports",
+          "body": "主语中 alongside... 用双逗号插入补充另一组研究团队，不影响主语与谓语 tracked 的主干连贯；句尾 arriving at U.S. ports 作后置定语修饰 prices（转喻抵达港口的商品报价）。"
+        }
+      ]
+    },
+    "p1s4": {
+      "translation": "外国出口商几乎完全没有下调税前出厂价，这意味着关税向美国进口含税价的传导率接近 100%。",
+      "plainExplain": "说白了：如果外国人真替你买单，加 20% 关税他们就得主动降价 20%；可现实是人家压根没降价，20% 关税几乎原封不动加到了美国进口商的账单上！这句抛出了第一记震撼实证结论。",
+      "readingSteps": [
+        {
+          "role": "主句主干",
+          "en": "Foreign exporters barely cut their pre-tariff prices at all,",
+          "zh": "外国出口商几乎完全没有削减他们的税前价格，"
+        },
+        {
+          "role": "现在分词结果状语（含省略 that 从句）",
+          "en": "meaning pass-through into U.S. import prices landed close to 100%.",
+          "zh": "这意味着向美国进口价格的传导率落在了接近 100% 的位置。"
+        }
+      ],
+      "vocab": [
+        {
+          "word": "pass-through",
+          "pos": "n.",
+          "zh": "（税负或成本的）传导率；转嫁程度",
+          "note": "经济学高频复合名词！100% pass-through 意味着税负全部转嫁给了买家"
+        },
+        {
+          "word": "pre-tariff",
+          "pos": "adj.",
+          "zh": "关税前的；不含关税的",
+          "note": "前缀 pre- 表示“在……之前”，对应海关加税前的出口商原始报价"
+        }
+      ],
+      "phrases": [
+        {
+          "en": "barely ... at all",
+          "zh": "几乎根本没有……",
+          "note": "barely 本身表否定，搭配句尾 at all 强化“降幅微乎其微”的语气"
+        },
+        {
+          "en": "land close to 100%",
+          "zh": "最终落在接近 100% 的水平",
+          "note": "land 在数据描写中常表“实测数值最终落在某区间”"
+        }
+      ],
+      "grammar": [
+        {
+          "label": "meaning 引导现在分词结果状语 + 省略 that 宾语从句",
+          "tag": "省略陷阱",
+          "focus": "meaning pass-through into U.S. import prices landed close to 100%",
+          "body": "逗号后的 meaning 总结前面事实所蕴含的经济学后果，其后省略了宾语从句引导词 that；从句主语是 pass-through（into U.S. import prices 为后置定语），谓语是 landed，别把 prices 当成主语。"
+        }
+      ]
+    },
+    "p2s1": {
+      "translation": "根据法伊格尔鲍姆及其同事（2020）的测算，这些更高的含税进口价格让美国消费者和进口企业每年多掏了大约 510 亿美元。",
+      "plainExplain": "说白了：既然外国卖家没降价，这笔账就落到了买货的美国企业和普通消费者头上——算下来一年直接多掏了大约 510 亿美元的真金白银。这句给出 QJE 论文的第一组硬核账单数字。",
+      "readingSteps": [
+        {
+          "role": "消息来源状语",
+          "en": "According to Fajgelbaum and his colleagues (2020),",
+          "zh": "据法伊格尔鲍姆及其同事（2020）研究，"
+        },
+        {
+          "role": "主语",
+          "en": "those higher duty-inclusive prices",
+          "zh": "那些更高的含税价格"
+        },
+        {
+          "role": "谓语与双宾语",
+          "en": "cost American consumers and importing firms roughly $51 billion a year.",
+          "zh": "让美国消费者和进口企业每年花费大约 510 亿美元。"
+        }
+      ],
+      "vocab": [
+        {
+          "word": "duty-inclusive",
+          "pos": "adj.",
+          "zh": "含关税的",
+          "note": "duty 在贸易英语里常作 tariff 的同义词（进口关税），inclusive 表“包含在内”"
+        },
+        {
+          "word": "colleague",
+          "pos": "n.",
+          "zh": "同事；合作学者",
+          "note": "与前文 coauthors 替换使用，避免用词重复"
+        }
+      ],
+      "phrases": [
+        {
+          "en": "cost sb. $51 billion a year",
+          "zh": "让某人每年损失/多付出 510 亿美元",
+          "note": "动词 cost 过去式同原形，接“承担方 + 金额”双宾语"
+        },
+        {
+          "en": "importing firms",
+          "zh": "进口企业",
+          "note": "点明不只是终端消费者吃亏，需要进口零件和原材料的美国工厂也在买单"
+        }
+      ],
+      "grammar": [
+        {
+          "label": "cost 双宾语结构与过去时识别",
+          "tag": "易错结构",
+          "focus": "those higher duty-inclusive prices cost American consumers and importing firms roughly $51 billion a year",
+          "body": "主语是复数 prices，动词 cost 既可看作过去时（对应 2018–2019 实证事件）也是不规则变化（原形/过去式/过去分词均为 cost），其后依次接承受者与损失金额两个宾语。"
+        }
+      ]
+    },
+    "p2s2": {
+      "translation": "即便把美国财政部收上来的关税收入以及受保护本土生产商多赚的利润加回来，美国经济整体仍承受了约 72 亿美元的净实际收入损失。",
+      "plainExplain": "说白了：有人会反驳“那关税不是进自己国库、而且本土钢厂多赚钱了吗？”作者马上算总账：哪怕把财政部收的税和本土钢厂多赚的钱全扣掉，美国全国上下加总依然净亏了约 72 亿美元！这就是经济学里的效率损失。",
+      "readingSteps": [
+        {
+          "role": "让步介词短语（含动名词与后置定语）",
+          "en": "Even after adding back tariff revenue collected by the Treasury and extra gains for protected domestic producers,",
+          "zh": "即便把财政部征收的关税收入以及受保护本土生产商的额外收益加回后，"
+        },
+        {
+          "role": "主句主干",
+          "en": "the U.S. economy suffered a net real-income loss of about $7.2 billion.",
+          "zh": "美国经济仍遭受了约 72 亿美元的净实际收入损失。"
+        }
+      ],
+      "vocab": [
+        {
+          "word": "revenue",
+          "pos": "n.",
+          "zh": "财政收入；税收所得",
+          "note": "tariff revenue 即政府通过加税拿进国库的钱"
+        },
+        {
+          "word": "net",
+          "pos": "adj.",
+          "zh": "净的；扣除抵消后的",
+          "note": "net loss 指把赚的与亏的正负相抵后最终剩下的净亏空"
+        }
+      ],
+      "phrases": [
+        {
+          "en": "add back",
+          "zh": "加回；重新计入（总账）",
+          "note": "会计与福利经济学常用短语，把内部转移项加回以算清社会总净值"
+        },
+        {
+          "en": "real-income loss",
+          "zh": "实际收入损失",
+          "note": "real 强调扣除物价变化后的真实购买力缩水"
+        }
+      ],
+      "grammar": [
+        {
+          "label": "Even after 动名词让步状语 + 过去分词后置定语",
+          "tag": "结构拆解",
+          "focus": "Even after adding back tariff revenue collected by the Treasury and extra gains for protected domestic producers",
+          "body": "Even after 后接动名词 adding back，其宾语由 and 连接两大块（tariff revenue 和 extra gains）；其中 collected by the Treasury 修饰 revenue，精准呈现“先把所有好处全算上，依然净亏”的严谨核算逻辑。"
+        }
+      ]
+    },
+    "p2s3": {
+      "translation": "关税也很难轻易抹平一国的整体贸易逆差，因为一个国家的总贸易差额反映的是国民储蓄与国内投资之间的缺口。",
+      "plainExplain": "说白了：很多人以为加关税就能消灭贸易逆差，但这忽略了一个宏观铁律：一个国家整体买得比卖得多，根本原因是国内花钱和投资超过了国内储蓄，得靠借外资补缺口，光靠卡边境关税治标不治本。",
+      "readingSteps": [
+        {
+          "role": "Nor 倒装主句",
+          "en": "Nor do tariffs easily erase an overall trade deficit,",
+          "zh": "关税也不能轻易抹平整体贸易逆差，"
+        },
+        {
+          "role": "原因状语从句",
+          "en": "because a country's aggregate trade balance mirrors the gap between national savings and domestic investment.",
+          "zh": "因为一国的总贸易差额反映的是国民储蓄与国内投资之间的缺口。"
+        }
+      ],
+      "vocab": [
+        {
+          "word": "mirror",
+          "pos": "v.",
+          "zh": "反映；如实映照",
+          "note": "动词用法极为凝练，表明两个宏观指标背后由同一国民核算恒等式绑定"
+        },
+        {
+          "word": "aggregate",
+          "pos": "adj.",
+          "zh": "总体的；加总的",
+          "note": "宏观必识词！aggregate trade balance 指对全世界所有国家加总后的总顺逆差"
+        }
+      ],
+      "phrases": [
+        {
+          "en": "trade deficit",
+          "zh": "贸易逆差（进口大于出口）",
+          "note": "与 trade surplus（贸易顺差）相对"
+        },
+        {
+          "en": "the gap between A and B",
+          "zh": "A 与 B 之间的缺口/差额",
+          "note": "对应宏观国民账户恒等式：净出口 (X − M) = 储蓄 (S) − 投资 (I)"
+        }
+      ],
+      "grammar": [
+        {
+          "label": "否定词 Nor 置于句首引发部分倒装",
+          "tag": "倒装结构",
+          "focus": "Nor do tariffs easily erase an overall trade deficit",
+          "body": "承接上句的负面结果，句首用 Nor 表示“也不……”，必须触发部分倒装：把助动词 do 提到复数主语 tariffs 前面（正常语序为 tariffs do not easily erase...），既连贯又有论述力度。"
+        }
+      ]
+    },
+    "p2s4": {
+      "translation": "对某一个贸易伙伴猛加关税，往往只是把供应链绕道转移到第三国，同时还推高了本国工厂的零部件成本。",
+      "plainExplain": "说白了：你只卡住 A 国的货，跨国公司转头把半成品拉到 B 国或 C 国换个壳再出口，总逆差没掉多少，反倒让需要进口螺丝和钢材的本国制造厂成本飙升。这句补全了关税的供应链副作用。",
+      "readingSteps": [
+        {
+          "role": "动名词短语作主语",
+          "en": "Slapping duties on one trading partner",
+          "zh": "对单一贸易伙伴猛加关税"
+        },
+        {
+          "role": "谓语与宾语",
+          "en": "often merely reroutes supply chains through third countries",
+          "zh": "往往只是把供应链改道经由第三国"
+        },
+        {
+          "role": "while 伴随/对比分词结构",
+          "en": "while raising component costs for local factories.",
+          "zh": "同时推高了本土工厂的零部件成本。"
+        }
+      ],
+      "vocab": [
+        {
+          "word": "slap",
+          "pos": "v.",
+          "zh": "猛地加征；强硬拍上（关税/罚款）",
+          "note": "新闻英语极爱用 slap tariffs/duties on... 表达骤然强硬征税"
+        },
+        {
+          "word": "reroute",
+          "pos": "v.",
+          "zh": "改道；重新规划路线",
+          "note": "前缀 re-（重新）+ route（路线），精准描绘贸易转移绕道第三国"
+        }
+      ],
+      "phrases": [
+        {
+          "en": "supply chains",
+          "zh": "供应链",
+          "note": "现代制造高度全球化，一件成品往往跨过多国组装"
+        },
+        {
+          "en": "third countries",
+          "zh": "第三国（中转或替代供应国）",
+          "note": "国际贸易术语，指双边关税冲突双方之外的其他国家"
+        }
+      ],
+      "grammar": [
+        {
+          "label": "动名词短语作主语（单数谓语）+ while 省略主谓",
+          "tag": "主谓一致",
+          "focus": "Slapping duties on one trading partner often merely reroutes supply chains through third countries while raising component costs for local factories",
+          "body": "主语是单个动作概念 Slapping duties...（不是复数 duties），因此谓语必须用第三人称单数 reroutes；句末 while raising... 省略了与主句一致的逻辑主语，突出“没挡住总进口、反倒涨了本土厂成本”的双重尴尬。"
+        }
+      ]
+    },
+    "p3s1": {
+      "translation": "汇率让贸易账变得更加复杂，因为货币波动可能在一夜之间悄悄抵消——甚至放大——一道关税的效果。",
+      "plainExplain": "说白了：关税税率写在法律条文里不动，但汇率每分每秒都在跳。要是对方货币刚好贬值 10%，你加的 10% 关税几乎瞬间被冲抵掉一半甚至大半！这句自然把主线从关税切入汇率。",
+      "readingSteps": [
+        {
+          "role": "主句主干",
+          "en": "Exchange rates complicate trade math even further",
+          "zh": "汇率让贸易账变得更加复杂"
+        },
+        {
+          "role": "原因状语从句",
+          "en": "because currency swings can quietly offset—or magnify—a tariff overnight.",
+          "zh": "因为货币波动可能在一夜之间悄悄抵消或放大一道关税。"
+        }
+      ],
+      "vocab": [
+        {
+          "word": "offset",
+          "pos": "v.",
+          "zh": "抵消；冲抵",
+          "note": "财经与宏观核心动词，指一正一负两种变动互相中和"
+        },
+        {
+          "word": "magnify",
+          "pos": "v.",
+          "zh": "放大；加剧",
+          "note": "与 offset 形成方向对比，取决于汇率朝哪边走"
+        }
+      ],
+      "phrases": [
+        {
+          "en": "currency swings",
+          "zh": "汇率大幅波动",
+          "note": "swing 强调来回大幅摆动，比 change 更具动态画面"
+        },
+        {
+          "en": "even further",
+          "zh": "更进一步地",
+          "note": "even 修饰比较级 further，承接前两段已有的复杂现实"
+        }
+      ],
+      "grammar": [
+        {
+          "label": "双破折号并列动词对比 + 副词 overnight 强化速度",
+          "tag": "篇章衔接",
+          "focus": "currency swings can quietly offset—or magnify—a tariff overnight",
+          "body": "情态动词 can 后同时管辖 offset 和双破折号突出显示的 or magnify，共用宾语 a tariff；句末 overnight 并非字面“仅限一宿”，而是夸张强调外汇市场反应之快远超贸易立法。"
+        }
+      ]
+    },
+    "p3s2": {
+      "translation": "从长期来看，经济学家用购买力平价（PPP）来锚定汇率——这一基准认为，同一篮子相同商品在换算成同一种货币后，价格应当大致相等。",
+      "plainExplain": "说白了：长期看汇率有个“重力锚”叫购买力平价：同样一筐日用品，在中国卖 70 块人民币、在美国卖 10 美元，那长期合理汇率就该差不多是 1 美元换 7 块人民币。这句讲清汇率的长期理论基准。",
+      "readingSteps": [
+        {
+          "role": "时间范围状语",
+          "en": "Over the long run,",
+          "zh": "从长期来看，"
+        },
+        {
+          "role": "主句主干",
+          "en": "economists anchor exchange rates to Purchasing Power Parity (PPP),",
+          "zh": "经济学家将汇率锚定在购买力平价（PPP）上，"
+        },
+        {
+          "role": "同位语（含现在分词与 that 从句）",
+          "en": "the benchmark holding that identical baskets of goods should cost roughly the same once converted into one currency.",
+          "zh": "即这一基准认为：同一篮子商品折算成同种货币后售价应大致相同。"
+        }
+      ],
+      "vocab": [
+        {
+          "word": "anchor",
+          "pos": "v.",
+          "zh": "把……锚定于；以……为基准",
+          "note": "anchor A to B 形象表达长期均值回归的引力中心"
+        },
+        {
+          "word": "benchmark",
+          "pos": "n.",
+          "zh": "基准；参照标尺",
+          "note": "同位语，用来给 PPP 下清晰定义"
+        }
+      ],
+      "phrases": [
+        {
+          "en": "over the long run",
+          "zh": "从长期来看",
+          "note": "经济学高频时间界定短语，与 in the short run（短期）严格区分"
+        },
+        {
+          "en": "Purchasing Power Parity",
+          "zh": "购买力平价（PPP）",
+          "note": "parity 意为“平价/对等”，指不同货币购买相同商品的能力应当拉平"
+        }
+      ],
+      "grammar": [
+        {
+          "label": "名词同位语 + holding that 观点从句 + once 省略被动",
+          "tag": "省略陷阱",
+          "focus": "the benchmark holding that identical baskets of goods should cost roughly the same once converted into one currency",
+          "body": "the benchmark 作 PPP 的同位语，现在分词 holding（意为“主张/认为”）后接 that 同位/宾语从句；句尾 once converted... 省略了主语和系动词（完整为 once they are converted），逻辑主语是 identical baskets of goods。"
+        }
+      ]
+    },
+    "p3s3": {
+      "translation": "《经济学人》著名的“巨无霸指数”用一种诙谐的方式抓住了这一逻辑：它对比了同款汉堡在数十个国家的当地售价。",
+      "plainExplain": "说白了：一篮子商品算起来太麻烦，《经济学人》干脆拿全球配方几乎一模一样的麦当劳巨无霸当标尺——如果一个国家巨无霸折成美元特别便宜，按 PPP 逻辑它的货币就可能被低估了。这句用最出圈的案例让 PPP 秒懂。",
+      "readingSteps": [
+        {
+          "role": "主句主干",
+          "en": "The Economist's famous Big Mac Index captures that logic playfully",
+          "zh": "《经济学人》著名的巨无霸指数诙谐地抓住了这一逻辑"
+        },
+        {
+          "role": "by + 动名词方式状语",
+          "en": "by comparing the local price of the exact same burger across dozens of countries.",
+          "zh": "做法是对比同一款汉堡在数十个国家的当地售价。"
+        }
+      ],
+      "vocab": [
+        {
+          "word": "playfully",
+          "pos": "adv.",
+          "zh": "诙谐地；妙趣横生地",
+          "note": "准确传达巨无霸指数原本带点幽默科普性质、并非严谨官方汇率模型"
+        },
+        {
+          "word": "capture",
+          "pos": "v.",
+          "zh": "精准捕捉；生动体现",
+          "note": "抽象宾语搭配：capture that logic / intuition（抓住背后直觉）"
+        }
+      ],
+      "phrases": [
+        {
+          "en": "Big Mac Index",
+          "zh": "巨无霸指数",
+          "note": "《经济学人》1986 年首创的趣味汇率参照工具，把 PPP 具象化为单个汉堡"
+        },
+        {
+          "en": "dozens of",
+          "zh": "数十个；几十个",
+          "note": "常用约数短语，注意 dozen 后加 s 再接 of"
+        }
+      ],
+      "grammar": [
+        {
+          "label": "指示代词回指 + by comparing 方式状语",
+          "tag": "指代",
+          "focus": "captures that logic playfully by comparing the local price of the exact same burger across dozens of countries",
+          "body": "that logic 直接回指上句购买力平价的核心主张；by comparing... 说明巨无霸指数的操作方式，其中 the exact same 为地道口语/新闻强调表达，突出汉堡标准化程度高、便于跨国直接比价。"
+        }
+      ]
+    },
+    "p3s4": {
+      "translation": "然而在现实中，汇率常常会一连数年大幅偏离购买力平价，因为跨境资金的流动速度远远快过漂洋过海的集装箱。",
+      "plainExplain": "说白了：巨无霸在东京便宜，你总不能把汉堡空运到纽约套利吧！现实中外汇市场每天交易数万亿美元，90% 以上是热钱和金融投资，而不是买汉堡和拉货柜，所以短期内汇率可以偏离 PPP 好几年。",
+      "readingSteps": [
+        {
+          "role": "转折主句",
+          "en": "In reality, however, currencies drift far away from PPP for years at a stretch",
+          "zh": "然而在现实中，汇率会一连数年远远偏离购买力平价"
+        },
+        {
+          "role": "原因状语从句",
+          "en": "because cross-border money moves vastly faster than shipping containers.",
+          "zh": "因为跨境资金的移动速度比货运集装箱快得多。"
+        }
+      ],
+      "vocab": [
+        {
+          "word": "drift",
+          "pos": "v.",
+          "zh": "偏离；漂移",
+          "note": "drift far away from... 形象表达市场汇率与长期理论锚逐渐脱节"
+        },
+        {
+          "word": "vastly",
+          "pos": "adv.",
+          "zh": "极大地；远远地",
+          "note": "用来强化比较级 faster，比 much 更具书面张力"
+        }
+      ],
+      "phrases": [
+        {
+          "en": "for years at a stretch",
+          "zh": "连续好几年；一连数年",
+          "note": "at a stretch 表示“不间断地连续一段时期”"
+        },
+        {
+          "en": "cross-border money",
+          "zh": "跨境资金（国际资本流动）",
+          "note": "与 shipping containers（实体商品贸易）形成金融流 vs 货物流的鲜明对比"
+        }
+      ],
+      "grammar": [
+        {
+          "label": "however 句中转折 + 比较级隐喻因果",
+          "tag": "篇章衔接",
+          "focus": "currencies drift far away from PPP for years at a stretch because cross-border money moves vastly faster than shipping containers",
+          "body": "主句与原因从句构成“现象 + 机制”闭环；than 后只保留名词 shipping containers，承前省略了动词 move（完整为 faster than shipping containers move），精准引出下一段对资本流动与利差的剖析。"
+        }
+      ]
+    },
+    "p4s1": {
+      "translation": "在以月和季度计的短期内，汇率主要对各国利差以及投资者预期的变化作出反应。",
+      "plainExplain": "说白了：既然短期内是热钱主导汇率，那热钱最看重什么？答案就俩字：利息（利差）和预期！哪国给的利息更高、前景更稳，钱就往哪国冲。这句点明短期汇率的第一推动力。",
+      "readingSteps": [
+        {
+          "role": "时间范围状语",
+          "en": "Over months and quarters,",
+          "zh": "在数月和数个季度内，"
+        },
+        {
+          "role": "主句主干",
+          "en": "exchange rates respond primarily to interest-rate differentials and shifting investor expectations.",
+          "zh": "汇率主要对利差和不断变化的投资者预期作出反应。"
+        }
+      ],
+      "vocab": [
+        {
+          "word": "differential",
+          "pos": "n.",
+          "zh": "差额；差距",
+          "note": "interest-rate differential 是国际金融标准术语，指两国利率之间的落差"
+        },
+        {
+          "word": "primarily",
+          "pos": "adv.",
+          "zh": "主要地；首要地",
+          "note": "精确限定词，表明利差是主因但并非唯一因素"
+        }
+      ],
+      "phrases": [
+        {
+          "en": "respond to",
+          "zh": "对……作出反应",
+          "note": "经济学高频动词短语，注意 respond 为不及物动词，必须配介词 to"
+        },
+        {
+          "en": "interest-rate differentials",
+          "zh": "（两国间的）利率差/利差",
+          "note": "驱动短期套息交易与汇率涨跌的关键变量"
+        }
+      ],
+      "grammar": [
+        {
+          "label": "时间尺度对照 + 并列介词宾语",
+          "tag": "结构拆解",
+          "focus": "Over months and quarters, exchange rates respond primarily to interest-rate differentials and shifting investor expectations",
+          "body": "句首 Over months and quarters 与上段 Over the long run 形成严格的时间尺度对照；介词 to 后并列两个名词短语，其中现在分词 shifting 作前置定语修饰 investor expectations，突出市场预期变动不居。"
+        }
+      ]
+    },
+    "p4s2": {
+      "translation": "当一家央行大幅加息而另一家仍把借贷成本维持在极低水平时，全球资金就会涌向收益更高的货币，以追逐更丰厚的回报。",
+      "plainExplain": "说白了：水往低处流，钱往高息处流！如果美元存款利息涨到 5%，另一种货币利息几乎是 0%，国际大资金就会抛掉低息货币、疯狂换美元存着吃息，硬生生把美元买涨、把低息货币砸跌。",
+      "readingSteps": [
+        {
+          "role": "时间对比状语从句",
+          "en": "When one central bank lifts interest rates sharply while another keeps borrowing ultra-cheap,",
+          "zh": "当一家央行大幅加息而另一家把借贷保持在超低水平时，"
+        },
+        {
+          "role": "主句主干",
+          "en": "global funds flood into the higher-yielding currency",
+          "zh": "全球资金就会涌入收益更高的货币"
+        },
+        {
+          "role": "目的介词短语",
+          "en": "in pursuit of fatter returns.",
+          "zh": "以追逐更丰厚的回报。"
+        }
+      ],
+      "vocab": [
+        {
+          "word": "higher-yielding",
+          "pos": "adj.",
+          "zh": "收益率更高的",
+          "note": "yield 在金融里专指债券或存款的收益率，与 higher 合成前置定语"
+        },
+        {
+          "word": "flood",
+          "pos": "v.",
+          "zh": "大量涌入；潮水般流入",
+          "note": "动词用法生动刻画全球热钱跨国大迁移的体量"
+        }
+      ],
+      "phrases": [
+        {
+          "en": "in pursuit of",
+          "zh": "为了追逐；追求……",
+          "note": "正式介词短语，等同于 in search of，后接名词短语"
+        },
+        {
+          "en": "fatter returns",
+          "zh": "更丰厚的回报",
+          "note": "fat 在金融报道中常形象指“丰厚诱人的利润或利差回报”"
+        }
+      ],
+      "grammar": [
+        {
+          "label": "one ... while another ... 对比从句 + keep 复合宾语",
+          "tag": "从句嵌套",
+          "focus": "When one central bank lifts interest rates sharply while another keeps borrowing ultra-cheap",
+          "body": "When 时间从句内部又嵌套了对比连词 while，通过 one central bank 与 another（省略 central bank）形成工整对照；keeps borrowing ultra-cheap 为 keep + 宾语 + 形容词宾补结构，准确表达维持超低利率。"
+        }
+      ]
+    },
+    "p4s3": {
+      "translation": "2022 至 2024 年间，随着美国利率飙升而日本将政策利率维持在极低水平，日元兑美元汇率大幅走弱。",
+      "plainExplain": "说白了：最鲜活的例子就在眼前——2022 到 2024 年美联储为了压通胀猛加息，日本央行却按兵不动，美日利差越拉越大，日元一路跌到几十年低位，去日本旅游买东西都变便宜了！",
+      "readingSteps": [
+        {
+          "role": "时间状语",
+          "en": "Between 2022 and 2024,",
+          "zh": "2022 年至 2024 年间，"
+        },
+        {
+          "role": "as 引导伴随原因从句",
+          "en": "as U.S. rates jumped while Japan kept policy rates ultra-low,",
+          "zh": "随着美国利率骤升而日本将政策利率维持在超低位，"
+        },
+        {
+          "role": "主句主干",
+          "en": "the Japanese yen weakened sharply against the dollar.",
+          "zh": "日元兑美元大幅走弱。"
+        }
+      ],
+      "vocab": [
+        {
+          "word": "weaken",
+          "pos": "v.",
+          "zh": "走弱；贬值",
+          "note": "外汇新闻最常用中性动词：weaken / depreciate（贬值）vs strengthen / appreciate（升值）"
+        },
+        {
+          "word": "ultra-low",
+          "pos": "adj.",
+          "zh": "超低的；极低的",
+          "note": "前缀 ultra- 表“极端、超出常规”，贴合日本多年负利率与零利率政策"
+        }
+      ],
+      "phrases": [
+        {
+          "en": "policy rates",
+          "zh": "政策利率（央行基准利率）",
+          "note": "指美联储联邦基金利率或日本央行设定调控的基准利率"
+        },
+        {
+          "en": "weaken against the dollar",
+          "zh": "兑美元贬值/走弱",
+          "note": "外汇必背介词搭配：一种货币兑另一种货币涨跌固定用 against"
+        }
+      ],
+      "grammar": [
+        {
+          "label": "as 从句内嵌 while 对比 + 外汇固定介词 against",
+          "tag": "搭配边界",
+          "focus": "as U.S. rates jumped while Japan kept policy rates ultra-low, the Japanese yen weakened sharply against the dollar",
+          "body": "as 同时兼具“随着”与“由于”两层含义，清晰交代时间同步与因果触发；注意汇率表达中“某货币兑美元贬值”必须用 against the dollar，不可用 to 或 with。"
+        }
+      ]
+    },
+    "p4s4": {
+      "translation": "更便宜的日元自动缓冲了日本出口商品在海外市场的价格压力，但同时也迫使日本家庭为进口燃料和食品支付更高的账单。",
+      "plainExplain": "说白了：本币贬值永远是一把双刃剑——丰田、索尼出口到美国卖美元，换回日元赚翻了，哪怕遇到关税也有了缓冲垫；但日本普通老百姓加油、买进口粮食全贵了，生活成本直线上涨。",
+      "readingSteps": [
+        {
+          "role": "分句一（出口端影响）",
+          "en": "A cheaper yen automatically cushioned Japanese export prices in overseas markets,",
+          "zh": "更便宜的日元自动缓冲了日本出口商品在海外市场的价格，"
+        },
+        {
+          "role": "yet 转折分句（民生端代价）",
+          "en": "yet it simultaneously forced Japanese households to pay more for imported fuel and food.",
+          "zh": "但它同时也迫使日本家庭为进口燃料和食品支付更高费用。"
+        }
+      ],
+      "vocab": [
+        {
+          "word": "cushion",
+          "pos": "v.",
+          "zh": "缓冲；减轻冲击",
+          "note": "熟词僻义！名词是“靠垫”，作动词在经济报道里指“像气垫一样卸掉外部涨价或关税冲击”"
+        },
+        {
+          "word": "simultaneously",
+          "pos": "adv.",
+          "zh": "同时地；同步地",
+          "note": "强调好处与代价是一枚硬币的两面，无法单挑好处不要代价"
+        }
+      ],
+      "phrases": [
+        {
+          "en": "force sb. to do sth.",
+          "zh": "迫使某人不得不做某事",
+          "note": "精准点出进口通胀对普通家庭的被动挤压"
+        },
+        {
+          "en": "pay more for",
+          "zh": "为……付出更高价格",
+          "note": "与前文出口端价格下降构成精准的国内外损益对照"
+        }
+      ],
+      "grammar": [
+        {
+          "label": "yet 并列转折句 + 单数代词 it 回指",
+          "tag": "指代",
+          "focus": "A cheaper yen automatically cushioned Japanese export prices in overseas markets, yet it simultaneously forced Japanese households to pay more for imported fuel and food",
+          "body": "后半句的 it 精准回指主语 A cheaper yen（日元贬值这一状态），用转折连词 yet 串联“利好出口商”与“挤压本国消费者”两组直接利益分配后果，展现经济学分析的双面平衡感。"
+        }
+      ]
+    },
+    "p5s1": {
+      "translation": "各国政府有时试图通过盯住汇率来消除货币波动——结果却一头撞上了宏观经济学最严苛的铁律。",
+      "plainExplain": "说白了：既然汇率乱晃这么烦人，那政府干脆出台硬规定把汇率“焊死”不就行了吗？听起来很省心，但下面这个真实历史名场面告诉你，想既焊死汇率又随心所欲，根本行不通！",
+      "readingSteps": [
+        {
+          "role": "主句主干",
+          "en": "Governments sometimes try to eliminate currency swings by pegging their exchange rate—",
+          "zh": "各国政府有时试图通过钉住汇率来消除货币波动——"
+        },
+        {
+          "role": "破折号结果不定式",
+          "en": "only to collide with macroeconomics' strictest trade-off.",
+          "zh": "结果却撞上了宏观经济学最严苛的权衡铁律。"
+        }
+      ],
+      "vocab": [
+        {
+          "word": "peg",
+          "pos": "v.",
+          "zh": "（把汇率）钉住；挂钩固定",
+          "note": "国际金融高频词：peg a currency 即将本币汇率锁定在另一货币或区间内"
+        },
+        {
+          "word": "collide",
+          "pos": "v.",
+          "zh": "迎头相撞；激烈冲突",
+          "note": "collide with 比 face 更具撞墙般的剧烈冲击感"
+        }
+      ],
+      "phrases": [
+        {
+          "en": "only to do",
+          "zh": "结果反而……；不料却……",
+          "note": "不定式作结果状语的经典转折结构，表示出乎意料且往往不如人意的结局"
+        },
+        {
+          "en": "strictest trade-off",
+          "zh": "最严苛的权衡取舍",
+          "note": "直接为本段后文登场的“蒙代尔—弗莱明不可能三角”做悬念铺垫"
+        }
+      ],
+      "grammar": [
+        {
+          "label": "only to do 不定式表意外消极结果",
+          "tag": "非谓语动词",
+          "focus": "only to collide with macroeconomics' strictest trade-off",
+          "body": "破折号后的 only to collide 是极具表现力的结果状语，强调主观愿望（消除波动）与客观结局（撞上铁律）之间的强烈反差；注意这里 only to 后必须接动词原形。"
+        }
+      ]
+    },
+    "p5s2": {
+      "translation": "1992 年 9 月 16 日——后来被称为“黑色星期三”的那一天——英国拼尽全力想把英镑钉在欧洲汇率机制之内，与此同时全球资本却在跨境自由流动。",
+      "plainExplain": "说白了：时间拨回 1992 年 9 月 16 日，英国一边承诺把英镑和德国马克死死绑在一起，一边又允许全球热钱在伦敦金融城自由进出。这句把历史大戏的舞台和两大冲突条件摆上桌面。",
+      "readingSteps": [
+        {
+          "role": "时间状语与同位语",
+          "en": "On September 16, 1992, a day remembered as Black Wednesday,",
+          "zh": "1992 年 9 月 16 日，后来被称为“黑色星期三”的那一天，"
+        },
+        {
+          "role": "主句主干",
+          "en": "Britain struggled to keep the pound pegged inside Europe's Exchange Rate Mechanism",
+          "zh": "英国苦苦挣扎着要把英镑钉在欧洲汇率机制内"
+        },
+        {
+          "role": "while 伴随背景从句",
+          "en": "while global capital flowed freely across borders.",
+          "zh": "而全球资本同时正跨境自由流动。"
+        }
+      ],
+      "vocab": [
+        {
+          "word": "mechanism",
+          "pos": "n.",
+          "zh": "机制；制度安排",
+          "note": "Exchange Rate Mechanism（ERM）是欧元诞生前欧洲各国互相锁定汇率波动范围的体系"
+        },
+        {
+          "word": "struggle",
+          "pos": "v.",
+          "zh": "苦苦支撑；艰难维持",
+          "note": "struggle to do 提前透出英国央行已处于摇摇欲坠的被动防守状态"
+        }
+      ],
+      "phrases": [
+        {
+          "en": "Black Wednesday",
+          "zh": "黑色星期三（1992 年 9 月 16 日）",
+          "note": "现代金融史经典事件，英国被迫退出欧洲汇率机制并让英镑自由浮动"
+        },
+        {
+          "en": "keep the pound pegged",
+          "zh": "把英镑维持在固定汇率上",
+          "note": "keep + 宾语 + 过去分词宾补，表示维持某种被动锁定状态"
+        }
+      ],
+      "grammar": [
+        {
+          "label": "时间同位语 + keep 过去分词宾补 + while 背景从句",
+          "tag": "非谓语动词",
+          "focus": "a day remembered as Black Wednesday, Britain struggled to keep the pound pegged inside Europe's Exchange Rate Mechanism",
+          "body": "a day remembered as Black Wednesday 是日期的同位语（内含过去分词短语后置修饰 day）；keep the pound pegged 用过去分词 pegged 作宾补（英镑“被钉住”），切勿误用 pegging。"
+        }
+      ]
+    },
+    "p5s3": {
+      "translation": "由于德国当时正在加息，尽管英国正深陷痛苦的国内衰退，伦敦政府也不得不硬着头皮维持惩罚性的高借贷利率。",
+      "plainExplain": "说白了：矛盾彻底爆发了！德国统一后怕通胀在疯狂加息，如果英国不跟着把利率拉得同样高，热钱就会抛英镑买马克，固定汇率立崩；可英国自己当时经济衰退、失业飙升，最需要的是降息救命！",
+      "readingSteps": [
+        {
+          "role": "原因状语从句",
+          "en": "Because Germany was raising interest rates,",
+          "zh": "由于德国当时正在提高利率，"
+        },
+        {
+          "role": "主句主干",
+          "en": "London had to defend punishingly high borrowing costs",
+          "zh": "伦敦不得不死守惩罚性的高借贷成本"
+        },
+        {
+          "role": "even though 让步状语从句",
+          "en": "even though Britain was mired in a painful domestic recession.",
+          "zh": "尽管英国当时正深陷痛苦的国内衰退。"
+        }
+      ],
+      "vocab": [
+        {
+          "word": "punishingly",
+          "pos": "adv.",
+          "zh": "惩罚性地；令人难以承受地",
+          "note": "修饰 high，生动体现超高利率对英国房贷族与企业的重创"
+        },
+        {
+          "word": "mire",
+          "pos": "v.",
+          "zh": "使陷入泥潭",
+          "note": "be mired in recession / debt 是财经评论高频搭配，比 be in 更有深陷困境之感"
+        }
+      ],
+      "phrases": [
+        {
+          "en": "be mired in",
+          "zh": "深陷于（衰退/债务/危机）泥潭",
+          "note": "固定被动短语，后常接负面局势名词"
+        },
+        {
+          "en": "even though",
+          "zh": "尽管；虽然",
+          "note": "引导强对比让步从句，凸显“外部汇率承诺”与“内部救市需求”的正面撕裂"
+        }
+      ],
+      "grammar": [
+        {
+          "label": "前因后让步的双向复合句结构",
+          "tag": "从句嵌套",
+          "focus": "Because Germany was raising interest rates, London had to defend punishingly high borrowing costs even though Britain was mired in a painful domestic recession",
+          "body": "主句被夹在句首 Because 原因从句和句尾 even though 让步从句之间，精准还原政策制定者“前有德国加息逼宫、后有国内衰退拉扯”的两难夹击；其中 London 为首都转喻“英国政府/政策当局”。"
+        }
+      ]
+    },
+    "p5s4": {
+      "translation": "以乔治·索罗斯为首的外汇交易员押下数十亿美元赌英国会先撑不住眨眼，随着英国央行耗尽外汇储备，固定汇率在短短几小时内便告击穿。",
+      "plainExplain": "说白了：全世界的投机基金都看穿了英国政府的底牌——你为了面子死扛高利率，国内经济根本扛不住！索罗斯带头疯狂借英镑抛售做空，英国央行一天砸光几十亿外汇储备还是没顶住，几小时后宣布投降脱钩。",
+      "readingSteps": [
+        {
+          "role": "主语（含过去分词后置定语）",
+          "en": "Currency traders led by George Soros",
+          "zh": "由乔治·索罗斯领衔的外汇交易员"
+        },
+        {
+          "role": "谓语与宾语从句",
+          "en": "bet billions that Britain would blink first,",
+          "zh": "下注数十亿美元赌英国会先退缩，"
+        },
+        {
+          "role": "现在分词结果状语 + as 从句",
+          "en": "breaking the peg within hours as the Bank of England burned through foreign reserves.",
+          "zh": "在英国央行迅速消耗外汇储备的同时，短短几小时内就击穿了固定汇率。"
+        }
+      ],
+      "vocab": [
+        {
+          "word": "blink",
+          "pos": "v.",
+          "zh": "眨眼；在僵持对峙中先退缩",
+          "note": "博弈与政经经典隐喻：blink first 指在胆小鬼博弈中先扛不住认输的一方"
+        },
+        {
+          "word": "reserve",
+          "pos": "n.",
+          "zh": "（外汇）储备",
+          "note": "foreign reserves 即央行手里用来干预汇市的外币和黄金弹药"
+        }
+      ],
+      "phrases": [
+        {
+          "en": "blink first",
+          "zh": "率先退让；先撑不住认输",
+          "note": "极其地道的博弈论和财经新闻表达"
+        },
+        {
+          "en": "burn through",
+          "zh": "飞快耗尽；烧光（资金/储备）",
+          "note": "动词短语形象刻画央行护盘时外汇储备以小时计疯狂失血"
+        }
+      ],
+      "grammar": [
+        {
+          "label": "过去分词后置定语 + 现在分词结果状语 + as 同步从句",
+          "tag": "非谓语动词",
+          "focus": "Currency traders led by George Soros bet billions that Britain would blink first, breaking the peg within hours",
+          "body": "led by George Soros 作主语后置定语；bet 过去式同原形，后接 billions 与 that 宾语从句（注意过去将来时 would blink）；逗号后的 breaking the peg... 作结果状语，一口气收束整场汇市闪电战。"
+        }
+      ]
+    },
+    "p5s5": {
+      "translation": "这场溃败为“蒙代尔—弗莱明不可能三角”提供了活生生的现实铁证：一个国家在固定汇率、资本自由流动和独立货币政策这三者中，最多只能同时保住两项。",
+      "plainExplain": "说白了：这就是国际金融最硬核的底层定律“不可能三角”——想汇率固定、想热钱自由进出、又想自己决定加息降息，三件好事绝不可能同时拥有！英国当年想全都要，结果被市场用几个小时教了做人。",
+      "readingSteps": [
+        {
+          "role": "冒号前主句",
+          "en": "That rout delivered a vivid real-world proof of the Mundell–Fleming trilemma:",
+          "zh": "那场溃败为蒙代尔—弗莱明三元悖论交出了一份鲜活的现实证明："
+        },
+        {
+          "role": "冒号后定律陈述",
+          "en": "a nation can keep at most two of a fixed exchange rate, free capital mobility, and an independent monetary policy.",
+          "zh": "一国在固定汇率、资本自由流动和独立货币政策中最多只能保住两项。"
+        }
+      ],
+      "vocab": [
+        {
+          "word": "rout",
+          "pos": "n.",
+          "zh": "彻底溃败；一败涂地",
+          "note": "金融新闻高频词，常形容市场闪崩或央行护盘惨败"
+        },
+        {
+          "word": "trilemma",
+          "pos": "n.",
+          "zh": "三元悖论；三难选择",
+          "note": "由 dilemma（二难）衍生而来，前缀 tri- 表示“三”"
+        }
+      ],
+      "phrases": [
+        {
+          "en": "Mundell–Fleming trilemma",
+          "zh": "蒙代尔—弗莱明不可能三角",
+          "note": "开放宏观核心铁律，解释全球所有国家的汇率制度选择"
+        },
+        {
+          "en": "at most two of",
+          "zh": "在……中最多只能占两项",
+          "note": "数学级精确限定词，绝不能漏看 at most"
+        },
+        {
+          "en": "free capital mobility",
+          "zh": "资本自由流动",
+          "note": "指资金跨国买卖投资不受严厉外汇管制"
+        }
+      ],
+      "grammar": [
+        {
+          "label": "冒号同位定义 + at most 精准数量限定",
+          "tag": "限定词避坑",
+          "focus": "a nation can keep at most two of a fixed exchange rate, free capital mobility, and an independent monetary policy",
+          "body": "冒号后用独立完整句直接定义 trilemma 的内容；核心短语 at most two of 后并列三项宏观政策目标，读的时候务必注意是“三选二（最多两项）”，而不是只能选一项。"
+        }
+      ]
+    },
+    "p6s1": {
+      "translation": "合在一起看，关税实证与货币危机揭示了国际贸易政策为何极少能造就毫无代价的赢家。",
+      "plainExplain": "说白了：把前半篇的关税账单和后半篇的汇率风波合起来一盘点，你会发现全球经贸里根本没有“只占便宜不吃亏”的魔法按钮。这句作为收尾段总起句，收拢全篇两大主题。",
+      "readingSteps": [
+        {
+          "role": "过去分词独立评价状语",
+          "en": "Taken together,",
+          "zh": "综合来看，"
+        },
+        {
+          "role": "主句主干",
+          "en": "tariffs and currency crises reveal",
+          "zh": "关税与货币危机共同揭示了"
+        },
+        {
+          "role": "why 宾语从句",
+          "en": "why international trade policy seldom creates painless winners.",
+          "zh": "为什么国际贸易政策很少能造就无痛的赢家。"
+        }
+      ],
+      "vocab": [
+        {
+          "word": "seldom",
+          "pos": "adv.",
+          "zh": "很少；难得",
+          "note": "审慎限定副词，比 never 更符合现实世界可能存在极少数特例的事实"
+        },
+        {
+          "word": "crisis",
+          "pos": "n.",
+          "zh": "危机（复数 crises）",
+          "note": "注意复数不规则拼写 crises，读音尾音也变为 /siːz/"
+        }
+      ],
+      "phrases": [
+        {
+          "en": "taken together",
+          "zh": "合起来看；综合而言",
+          "note": "极佳的英文收尾衔接短语，用于把前文两条线索收拢为一"
+        },
+        {
+          "en": "painless winners",
+          "zh": "不用付出代价的赢家",
+          "note": "首尾呼应第一句的 painless fee"
+        }
+      ],
+      "grammar": [
+        {
+          "label": "固定过去分词短语作评注状语 + why 宾语从句",
+          "tag": "非谓语动词",
+          "focus": "Taken together, tariffs and currency crises reveal why international trade policy seldom creates painless winners",
+          "body": "句首 Taken together 逻辑上与复数主语 tariffs and currency crises 构成被动关系（被放在一起看）；reveal 后接 why 引导的陈述语序宾语从句，自然完成全篇收束过渡。"
+        }
+      ]
+    },
+    "p6s2": {
+      "translation": "边境关税或许能够保护特定行业或应对战略安全风险，但本国买家和下游制造商通常要扛下大部分眼前的账单。",
+      "plainExplain": "说白了：经济学并不否认某些国家出于安全或产业扶持考量有理由设关税，但咱得把账算明——保护特定行业的代价，绝大多数时候都是由本国老百姓和要买原料的下游工厂当场买单的。",
+      "readingSteps": [
+        {
+          "role": "分句一（合理考量边界）",
+          "en": "Border duties may shelter targeted industries or address strategic security risks,",
+          "zh": "边境关税或许能庇护特定目标行业或应对战略安全风险，"
+        },
+        {
+          "role": "yet 转折分句（现实成本归宿）",
+          "en": "yet domestic buyers and downstream manufacturers usually shoulder most of the immediate bill.",
+          "zh": "但国内买家和下游制造商通常扛下大部分眼前账单。"
+        }
+      ],
+      "vocab": [
+        {
+          "word": "shelter",
+          "pos": "v.",
+          "zh": "庇护；保护（免受外部竞争）",
+          "note": "中性精准的政策动词，shelter targeted industries 即给特定行业挡风遮雨"
+        },
+        {
+          "word": "downstream",
+          "pos": "adj.",
+          "zh": "下游的",
+          "note": "产业链术语：钢厂是上游，买钢材造汽车和家电的厂是下游（downstream）"
+        }
+      ],
+      "phrases": [
+        {
+          "en": "shoulder the bill",
+          "zh": "承担账单；扛下费用",
+          "note": "动词 shoulder 形象表达“用肩膀扛起沉重成本”"
+        },
+        {
+          "en": "address strategic security risks",
+          "zh": "应对战略安全风险",
+          "note": "客观承认非纯经济目标的现实边界，避免一刀切"
+        }
+      ],
+      "grammar": [
+        {
+          "label": "may 让步承认 + yet 现实转折与限定词边界",
+          "tag": "限定词避坑",
+          "focus": "Border duties may shelter targeted industries or address strategic security risks, yet domestic buyers and downstream manufacturers usually shoulder most of the immediate bill",
+          "body": "前半句用情态动词 may 客观保留政策目标空间，后半句用 yet 转入经济实证规律，同时用 usually、most of、immediate 三个限定词严守论证严谨度，避免把实证规律夸大为 100% 绝对铁律。"
+        }
+      ]
+    },
+    "p6s3": {
+      "translation": "浮动汇率充当着灵活的减震器，而僵化的固定汇率只要遇到国内需求与外国利率打架，就会招来投机攻击。",
+      "plainExplain": "说白了：允许汇率随市场浮动，虽然看着上下晃，其实像汽车减震器一样帮经济卸掉了外部冲击；反倒是强行焊死的固定汇率，平时看着四平八稳，一旦国内外利率顶牛，就会变成对冲基金最爱咬的肥肉。",
+      "readingSteps": [
+        {
+          "role": "分句一（浮动汇率角色）",
+          "en": "Floating exchange rates act as flexible shock absorbers,",
+          "zh": "浮动汇率充当灵活的减震器，"
+        },
+        {
+          "role": "whereas 对比分句",
+          "en": "whereas rigid pegs invite speculative attacks",
+          "zh": "而僵化的固定汇率会招致投机攻击"
+        },
+        {
+          "role": "whenever 条件时间从句",
+          "en": "whenever domestic needs clash with foreign interest rates.",
+          "zh": "每当国内需求与外国利率发生冲突时。"
+        }
+      ],
+      "vocab": [
+        {
+          "word": "rigid",
+          "pos": "adj.",
+          "zh": "僵化的；缺乏弹性的",
+          "note": "与前半句 flexible（灵活的）形成精准反义对照"
+        },
+        {
+          "word": "speculative",
+          "pos": "adj.",
+          "zh": "投机性的",
+          "note": "speculative attack 是金融危机的专用术语，指做空资金集中冲击固定汇率"
+        }
+      ],
+      "phrases": [
+        {
+          "en": "shock absorber",
+          "zh": "减震器；缓冲器",
+          "note": "宏观经济学最经典的汇率比喻，把汇率浮动比作汽车避震系统"
+        },
+        {
+          "en": "clash with",
+          "zh": "与……发生正面冲突",
+          "note": "生动对应 1992 年英国衰退降息需求与德国加息的迎头相撞"
+        }
+      ],
+      "grammar": [
+        {
+          "label": "whereas 工整对比 + whenever 普遍条件从句",
+          "tag": "从句拆解",
+          "focus": "whereas rigid pegs invite speculative attacks whenever domestic needs clash with foreign interest rates",
+          "body": "连词 whereas 把“浮动汇率 vs 僵化固定汇率”左右对置；动词 invite（本意“邀请”）在此带修辞色彩，意为“自找/招来攻击”；whenever 精确点明危机爆发的触发开关而非随时爆发。"
+        }
+      ]
+    },
+    "p6s4": {
+      "translation": "因此，读懂全球贸易新闻意味着要追问三个具体问题：到底是谁在为边境税买单、全球资本正在哪里追逐高息，以及政策制定者愿意放弃不可能三角中的哪一角。",
+      "plainExplain": "说白了：以后刷到加关税、汇率暴跌或央行护盘的财经新闻，别跟着情绪走，直接掏出这把三连问尺子一量——谁涨价买单、热钱流向哪儿、央行放弃了哪一角——全局瞬间清清楚楚！",
+      "readingSteps": [
+        {
+          "role": "动名词作主语与谓语",
+          "en": "Making sense of global trade headlines therefore means asking three concrete questions:",
+          "zh": "因此读懂全球贸易新闻意味着追问三个具体问题："
+        },
+        {
+          "role": "问题一与问题二",
+          "en": "who actually pays the border tax, where global capital is chasing yields,",
+          "zh": "到底是谁在支付边境税、全球资本正在哪里追逐收益，"
+        },
+        {
+          "role": "问题三（收束全篇）",
+          "en": "and which corner of the trilemma policymakers are willing to give up.",
+          "zh": "以及政策制定者愿意放弃三元悖论中的哪一角。"
+        }
+      ],
+      "vocab": [
+        {
+          "word": "yield",
+          "pos": "n.",
+          "zh": "收益率；利息回报",
+          "note": "金融高频名词，chase yields 指国际资金满世界找高利率资产"
+        },
+        {
+          "word": "concrete",
+          "pos": "adj.",
+          "zh": "具体的；可落地的",
+          "note": "与空泛口号相对，强调实操分析工具"
+        }
+      ],
+      "phrases": [
+        {
+          "en": "make sense of",
+          "zh": "弄懂；理清……的门道",
+          "note": "动名词化为 Making sense of 作整句主语"
+        },
+        {
+          "en": "mean doing sth.",
+          "zh": "意味着做某事",
+          "note": "区分 mean doing（意味着）与 mean to do（打算做）"
+        },
+        {
+          "en": "give up",
+          "zh": "放弃；舍弃",
+          "note": "直接对应三元悖论里必须忍痛割爱的那一角"
+        }
+      ],
+      "grammar": [
+        {
+          "label": "动名词作主语和宾语 + 冒号后三组并列疑问从句",
+          "tag": "从句并列",
+          "focus": "who actually pays the border tax, where global capital is chasing yields, and which corner of the trilemma policymakers are willing to give up",
+          "body": "主干为 Making sense... means asking three concrete questions，冒号后由 who / where / which 引导三个并列陈述语序疑问从句，其中第三个从句把 give up 的宾语 which corner of the trilemma 提前引导从句，结构紧凑有力。"
+        }
+      ]
+    }
+  },
+  "visuals": [
+    {
+      "id": "trilemma-tariff-explorer",
+      "title": "不可能三角决策器：为什么英国在 1992 年黑色星期三扛不住？",
+      "kind": "interactive",
+      "badge": "三元悖论交互",
+      "anchorPara": "P5",
+      "summary": "自由点击「固定汇率 / 资本自由流动 / 独立货币政策」三项卡片，或切换 4 个真实制度预设，直观体验“最多三选二”的铁律与 1992 年英镑崩盘逻辑。",
+      "height": 420,
+      "css": ".tri-app{display:flex;flex-direction:column;gap:10px;padding:10px;color:var(--foreground);font-family:-apple-system,BlinkMacSystemFont,'PingFang SC',sans-serif;}\n.tri-presets{display:flex;flex-wrap:wrap;gap:6px;}\n.tri-presets button{flex:1;min-width:108px;min-height:34px;padding:6px 8px;border-radius:8px;border:1px solid var(--border);background:var(--card);color:var(--muted-foreground);font-size:11.5px;font-weight:650;cursor:pointer;transition:all .15s;}\n.tri-presets button.on{background:var(--primary);border-color:var(--primary);color:var(--primary-foreground);}\n.tri-board{padding:10px;border-radius:10px;border:1px solid var(--border);background:var(--card);display:flex;flex-direction:column;gap:8px;}\n.tri-head{display:flex;justify-content:space-between;align-items:center;font-size:11px;color:var(--muted-foreground);}\n.tri-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:7px;}\n.corner{padding:9px 7px;border-radius:9px;border:1.5px solid var(--border);background:var(--secondary);color:var(--foreground);text-align:center;cursor:pointer;min-height:70px;display:flex;flex-direction:column;justify-content:center;gap:3px;transition:all .16s;}\n.corner strong{font-size:12px;}\n.corner small{font-size:10px;color:var(--muted-foreground);}\n.corner.pick{border-color:var(--success);background:color-mix(in srgb,var(--success) 13%,var(--card));}\n.corner.pick strong{color:var(--success);}\n.corner.clash{border-color:var(--error);background:color-mix(in srgb,var(--error) 14%,var(--card));}\n.corner.clash strong{color:var(--error);}\n.tri-status{padding:9px 11px;border-radius:9px;border-left:3px solid var(--primary);background:color-mix(in srgb,var(--primary) 9%,transparent);font-size:11.5px;line-height:1.58;}\n.tri-status.ok{border-left-color:var(--success);background:color-mix(in srgb,var(--success) 10%,transparent);}\n.tri-status.boom{border-left-color:var(--error);background:color-mix(in srgb,var(--error) 10%,transparent);}\n.tri-status.warn{border-left-color:var(--warning);background:color-mix(in srgb,var(--warning) 11%,transparent);}\n.tri-cases{display:grid;grid-template-columns:1fr 1fr;gap:6px;}\n.tri-mini{padding:8px;border-radius:8px;border:1px solid var(--border);background:color-mix(in srgb,var(--secondary) 55%,var(--card));font-size:10.5px;line-height:1.45;}\n.tri-mini strong{display:block;font-size:11px;margin-bottom:2px;color:var(--foreground);}\n.tri-note{margin:0;font-size:10.5px;color:var(--muted-foreground);line-height:1.45;}",
+      "html": "<div class=\"tri-app\">\n  <div class=\"tri-presets\" id=\"presetBtns\" role=\"group\" aria-label=\"切换现实汇率制度案例\">\n    <button type=\"button\" data-p=\"bw\" class=\"on\">1992 黑色星期三（三选三崩盘）</button>\n    <button type=\"button\" data-p=\"float\">美/日浮动汇率（2022–2024）</button>\n    <button type=\"button\" data-p=\"peg\">联系汇率制（放弃独立利率）</button>\n    <button type=\"button\" data-p=\"ctrl\">汇率稳定 + 资本管制</button>\n  </div>\n  <div class=\"tri-board\">\n    <div class=\"tri-head\">\n      <span>点击下方三项政策目标，亲手测试「蒙代尔—弗莱明不可能三角」</span>\n      <span id=\"countTag\">已选 3 / 3（冲突！）</span>\n    </div>\n    <div class=\"tri-grid\">\n      <button type=\"button\" class=\"corner\" data-k=\"fixed\">\n        <strong>① 固定汇率</strong>\n        <small>把本币汇率钉在目标区间</small>\n      </button>\n      <button type=\"button\" class=\"corner\" data-k=\"capital\">\n        <strong>② 资本自由流动</strong>\n        <small>热钱与投资跨境自由进出</small>\n      </button>\n      <button type=\"button\" class=\"corner\" data-k=\"monetary\">\n        <strong>③ 独立货币政策</strong>\n        <small>按本国冷暖自主加息/降息</small>\n      </button>\n    </div>\n  </div>\n  <div class=\"tri-status\" id=\"statusBox\"></div>\n  <div class=\"tri-cases\">\n    <div class=\"tri-mini\">\n      <strong>2018–2019 美国关税实证</strong>\n      外国出口商几乎未降税前价，美国进口价传导近 100%，买家/进口商年付约 $510 亿，全国净实际收入损失约 $72 亿（Fajgelbaum et al., 2020）。\n    </div>\n    <div class=\"tri-mini\">\n      <strong>2022–2024 美日利差案例</strong>\n      美日均采取浮动汇率 + 资本自由流动：美联储加息、日本低利率 → 资金涌向美元，日元大幅走弱，缓冲出口价却推高日本进口民生账单。\n    </div>\n  </div>\n  <p class=\"tri-note\">提示：点击任意政策卡片可手动增减选择，观察“三选二”可行组合与“强行三选三”为何必然触发投机冲击。</p>\n</div>",
+      "js": "const picked = new Set(['fixed', 'capital', 'monetary']);\nconst corners = document.querySelectorAll('.corner');\nconst presetBtns = document.querySelectorAll('#presetBtns button');\nconst countTag = document.getElementById('countTag');\nconst statusBox = document.getElementById('statusBox');\n\nconst presets = {\n  bw: ['fixed', 'capital', 'monetary'],\n  float: ['capital', 'monetary'],\n  peg: ['fixed', 'capital'],\n  ctrl: ['fixed', 'monetary'],\n};\n\nfunction render() {\n  const n = picked.size;\n  const isClash = n === 3;\n  countTag.textContent = isClash ? '已选 3 / 3（触发冲突！）' : `已选 ${n} / 3`;\n  countTag.style.color = isClash ? 'var(--error)' : n === 2 ? 'var(--success)' : 'var(--warning)';\n\n  corners.forEach(btn => {\n    const on = picked.has(btn.dataset.k);\n    btn.classList.toggle('pick', on && !isClash);\n    btn.classList.toggle('clash', on && isClash);\n    btn.setAttribute('aria-pressed', String(on));\n  });\n\n  presetBtns.forEach(b => {\n    const arr = presets[b.dataset.p];\n    const match = arr.length === picked.size && arr.every(k => picked.has(k));\n    b.classList.toggle('on', match);\n  });\n\n  if (isClash) {\n    statusBox.className = 'tri-status boom';\n    statusBox.innerHTML = '<strong>不可能三角正面崩盘（1992 年 9 月 16 日 · 英国黑色星期三）：</strong>英国想在资本自由进出的前提下既把英镑钉死在欧洲汇率机制里，又因国内衰退承受不了德国的高利率。索罗斯等交易员看穿底牌大举做空，英国央行耗尽外汇储备，固定汇率数小时内被击穿！';\n  } else if (picked.has('capital') && picked.has('monetary')) {\n    statusBox.className = 'tri-status ok';\n    statusBox.innerHTML = '<strong>可行组合 A · 浮动汇率制（放弃固定汇率）：</strong>央行可按本国通胀/就业自主加息降息，资本自由流动，汇率则充当减震器自由波动。代价是利差拉大时汇率剧烈摆动（如 2022–2024 年日元大幅贬值）。';\n  } else if (picked.has('fixed') && picked.has('capital')) {\n    statusBox.className = 'tri-status ok';\n    statusBox.innerHTML = '<strong>可行组合 B · 严格钉住/货币局（放弃独立货币政策）：</strong>汇率稳如磐石且资金自由进出，但本国利率必须紧跟锚定货币央行同步升降，即使本国周期不同步也无法独自降息。';\n  } else if (picked.has('fixed') && picked.has('monetary')) {\n    statusBox.className = 'tri-status ok';\n    statusBox.innerHTML = '<strong>可行组合 C · 汇率稳定 + 独立央行（放弃资本完全自由流动）：</strong>通过对跨境短期热钱实施资本管制，政府可以同时维持较稳的汇率与自主利率政策，但会牺牲部分跨境资本配置效率。';\n  } else {\n    statusBox.className = 'tri-status warn';\n    statusBox.innerHTML = '<strong>还可以再选一项：</strong>蒙代尔—弗莱明不可能三角允许一个国家在三个目标中最多同时保住 <strong>2 项</strong>；试着再点选一项看看现实制度组合，或者点满 3 项触发 1992 危机。';\n  }\n}\n\ncorners.forEach(btn => btn.addEventListener('click', () => {\n  const k = btn.dataset.k;\n  if (picked.has(k)) picked.delete(k); else picked.add(k);\n  render();\n}));\n\npresetBtns.forEach(b => b.addEventListener('click', () => {\n  picked.clear();\n  presets[b.dataset.p].forEach(k => picked.add(k));\n  render();\n}));\n\nrender();"
+    },
+    {
+      "id": "tariff-exchange-svg",
+      "title": "关税买单真相与汇率长短期传导全景",
+      "kind": "svg",
+      "badge": "实证图解",
+      "anchorPara": "P2",
+      "summary": "上半区还原 2018–2019 美国关税近 100% 传导与全国总账实证数据；下半区对照购买力平价长期锚（巨无霸指数）与 2022–2024 美日利差短期引擎。",
+      "svg": "<svg viewBox=\"0 0 560 330\" xmlns=\"http://www.w3.org/2000/svg\" font-family=\"-apple-system,BlinkMacSystemFont,'PingFang SC',sans-serif\">\n  <defs>\n    <marker id=\"arr-e\" viewBox=\"0 0 10 10\" refX=\"8\" refY=\"5\" markerWidth=\"6\" markerHeight=\"6\" orient=\"auto-start-reverse\">\n      <path d=\"M 0 1 L 10 5 L 0 9 z\" fill=\"var(--error)\"/>\n    </marker>\n    <marker id=\"arr-p\" viewBox=\"0 0 10 10\" refX=\"8\" refY=\"5\" markerWidth=\"6\" markerHeight=\"6\" orient=\"auto-start-reverse\">\n      <path d=\"M 0 1 L 10 5 L 0 9 z\" fill=\"var(--primary)\"/>\n    </marker>\n  </defs>\n\n  <rect x=\"12\" y=\"10\" width=\"536\" height=\"148\" rx=\"10\" fill=\"var(--card)\" stroke=\"var(--error)\" stroke-opacity=\"0.45\"/>\n  <rect x=\"22\" y=\"20\" width=\"516\" height=\"24\" rx=\"6\" fill=\"var(--error)\" fill-opacity=\"0.12\"/>\n  <text x=\"280\" y=\"36\" text-anchor=\"middle\" font-size=\"12\" font-weight=\"700\" fill=\"var(--error)\">一、谁真为 2018–2019 美国关税买单？（Amiti et al., 2019; Fajgelbaum et al., 2020）</text>\n\n  <rect x=\"24\" y=\"56\" width=\"150\" height=\"58\" rx=\"8\" fill=\"var(--secondary)\" stroke=\"var(--border)\"/>\n  <text x=\"99\" y=\"74\" text-anchor=\"middle\" font-size=\"11\" font-weight=\"700\" fill=\"var(--foreground)\">外国出口商报价</text>\n  <text x=\"99\" y=\"91\" text-anchor=\"middle\" font-size=\"10.5\" fill=\"var(--muted-foreground)\">税前价几乎未降</text>\n  <text x=\"99\" y=\"106\" text-anchor=\"middle\" font-size=\"10.5\" font-weight=\"700\" fill=\"var(--error)\">向美传导率 ≈ 100%</text>\n\n  <line x1=\"176\" y1=\"85\" x2=\"202\" y2=\"85\" stroke=\"var(--error)\" stroke-width=\"1.6\" marker-end=\"url(#arr-e)\"/>\n\n  <rect x=\"205\" y=\"56\" width=\"154\" height=\"58\" rx=\"8\" fill=\"var(--error)\" fill-opacity=\"0.09\" stroke=\"var(--error)\" stroke-opacity=\"0.45\"/>\n  <text x=\"282\" y=\"74\" text-anchor=\"middle\" font-size=\"11\" font-weight=\"700\" fill=\"var(--error)\">美买家与进口企业</text>\n  <text x=\"282\" y=\"92\" text-anchor=\"middle\" font-size=\"13\" font-weight=\"800\" fill=\"var(--error)\">约 $510 亿 / 年</text>\n  <text x=\"282\" y=\"107\" text-anchor=\"middle\" font-size=\"10\" fill=\"var(--muted-foreground)\">直接多掏的含税进口账单</text>\n\n  <line x1=\"361\" y1=\"85\" x2=\"387\" y2=\"85\" stroke=\"var(--error)\" stroke-width=\"1.6\" marker-end=\"url(#arr-e)\"/>\n\n  <rect x=\"390\" y=\"56\" width=\"148\" height=\"58\" rx=\"8\" fill=\"var(--warning)\" fill-opacity=\"0.11\" stroke=\"var(--warning)\" stroke-opacity=\"0.5\"/>\n  <text x=\"464\" y=\"74\" text-anchor=\"middle\" font-size=\"11\" font-weight=\"700\" fill=\"var(--foreground)\">全国总账净结果</text>\n  <text x=\"464\" y=\"92\" text-anchor=\"middle\" font-size=\"12.5\" font-weight=\"800\" fill=\"var(--warning)\">净损约 $72 亿</text>\n  <text x=\"464\" y=\"107\" text-anchor=\"middle\" font-size=\"10\" fill=\"var(--muted-foreground)\">已加回关税与受保护收益</text>\n\n  <text x=\"280\" y=\"140\" text-anchor=\"middle\" font-size=\"10.5\" fill=\"var(--muted-foreground)\">且总贸易逆差由“国民储蓄 − 国内投资”决定，单一双边关税往往只令供应链改道第三国并推高本土零件成本</text>\n\n  <rect x=\"12\" y=\"172\" width=\"536\" height=\"146\" rx=\"10\" fill=\"var(--card)\" stroke=\"var(--primary)\" stroke-opacity=\"0.45\"/>\n  <rect x=\"22\" y=\"182\" width=\"516\" height=\"24\" rx=\"6\" fill=\"var(--primary)\" fill-opacity=\"0.12\"/>\n  <text x=\"280\" y=\"198\" text-anchor=\"middle\" font-size=\"12\" font-weight=\"700\" fill=\"var(--primary)\">二、汇率决定机制：长期“汉堡锚” vs 短期“热钱利差引擎”</text>\n\n  <rect x=\"24\" y=\"218\" width=\"246\" height=\"86\" rx=\"8\" fill=\"var(--secondary)\" stroke=\"var(--border)\"/>\n  <text x=\"36\" y=\"237\" font-size=\"11.5\" font-weight=\"700\" fill=\"var(--foreground)\">长期锚：购买力平价（PPP）</text>\n  <text x=\"36\" y=\"256\" font-size=\"10.5\" fill=\"var(--muted-foreground)\">• 相同一篮子商品折算同币后应同价</text>\n  <text x=\"36\" y=\"273\" font-size=\"10.5\" fill=\"var(--muted-foreground)\">• 《经济学人》巨无霸指数直观对照</text>\n  <text x=\"36\" y=\"290\" font-size=\"10.5\" fill=\"var(--warning)\">• 局限：实体货运慢，汇率可偏离多年</text>\n\n  <line x1=\"273\" y1=\"261\" x2=\"291\" y2=\"261\" stroke=\"var(--primary)\" stroke-width=\"1.6\" marker-end=\"url(#arr-p)\"/>\n\n  <rect x=\"294\" y=\"218\" width=\"242\" height=\"86\" rx=\"8\" fill=\"var(--primary)\" fill-opacity=\"0.08\" stroke=\"var(--primary)\" stroke-opacity=\"0.4\"/>\n  <text x=\"306\" y=\"237\" font-size=\"11.5\" font-weight=\"700\" fill=\"var(--primary)\">短期主导：利差与资本流动</text>\n  <text x=\"306\" y=\"256\" font-size=\"10.5\" fill=\"var(--foreground)\">• 2022–2024 美国猛加息 vs 日本超低利率</text>\n  <text x=\"306\" y=\"273\" font-size=\"10.5\" fill=\"var(--success)\">• 资金涌向美元 → 日元贬值缓冲出口价</text>\n  <text x=\"306\" y=\"290\" font-size=\"10.5\" fill=\"var(--error)\">• 代价：日本家庭进口能源/食品账单大涨</text>\n</svg>"
+    }
+  ],
+  "queued": true,
+  "answers": {},
+  "notes": [],
+  "addedAt": "2026-12-21T00:33:36.493312+08:00"
+}

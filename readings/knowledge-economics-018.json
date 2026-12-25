@@ -1,0 +1,1488 @@
+{
+  "id": "knowledge-economics-018",
+  "title": "Central Banks and Interest Rates: How Policy Signals Steer an Economy",
+  "level": "经济学 · 第 18 课",
+  "subtitle": "货币政策 · 利率传导、泰勒规则、前瞻指引与政策时滞",
+  "knowledgeCourse": "economics",
+  "exam": {
+    "type": "other"
+  },
+  "authorship": {
+    "assistant": "Antigravity"
+  },
+  "source": {
+    "kind": "original",
+    "materialLabel": "宏观经济学 · 货币政策传导机制、泰勒规则、非常规工具与时滞边界",
+    "passageLabel": "第 18 课 · 央行与利率工具：加息和降息怎样给经济降温或踩油门？",
+    "publisher": "参考 John B. Taylor (1993 Carnegie-Rochester Conference Series on Public Policy)、Mario Draghi (2012 欧洲央行“不惜一切代价”演讲)、Milton Friedman (1961 JPE) 及 2022–2023 年美国加息周期宏观数据观察",
+    "library": [
+      {
+        "url": "https://doi.org/10.1016/0167-2231(93)90009-L",
+        "label": "John B. Taylor (1993) · Carnegie-Rochester Conference Series on Public Policy 39: 195–214: Discretion versus Policy Rules in Practice"
+      },
+      {
+        "url": "https://www.ecb.europa.eu/press/key/date/2012/html/sp120726.en.html",
+        "label": "Mario Draghi (2012) · European Central Bank Speech: 'Whatever it takes' (London, 26 July 2012)"
+      },
+      {
+        "url": "https://doi.org/10.1086/258537",
+        "label": "Milton Friedman (1961) · Journal of Political Economy 69(5): 447–466: The Lag in Effect of Monetary Policy"
+      }
+    ],
+    "setNumberNote": "本课以 2012 年 7 月欧洲央行行长德拉吉“不惜一切代价”一语扭转欧债收益率的真实历史切入，拆解央行短期政策利率通过房贷企业融资、资产价格与汇率三大渠道向实体经济传导的具体路径；随后详解 John Taylor (1993) 泰勒规则与泰勒原则（名义利率加幅须超过通胀升幅）、零利率下限时的前瞻指引与量化宽松（QE），并结合 2022–2023 年美国加息周期与 Milton Friedman (1961) 的政策时滞研究剖析利率无法直接修复供给冲击的边界。"
+  },
+  "paragraphs": [
+    {
+      "label": "P1",
+      "sentences": [
+        {
+          "sid": "p1s1",
+          "html": "In July 2012, as the Eurozone debt crisis threatened to tear Europe's currency apart, panicked investors pushed Italian and Spanish government borrowing costs to alarming highs."
+        },
+        {
+          "sid": "p1s2",
+          "html": "Standing on a London stage, European Central Bank President Mario Draghi pledged to do \"whatever it takes\" to preserve the euro—and added, \"believe me, it will be enough.\""
+        },
+        {
+          "sid": "p1s3",
+          "html": "Bond yields tumbled almost immediately, even though the central bank did not spend a single euro that afternoon."
+        },
+        {
+          "sid": "p1s4",
+          "html": "That dramatic turnaround exposes a vital secret of central banking: steering a modern economy depends as much on credible expectations about interest rates as on raw financial firepower."
+        }
+      ]
+    },
+    {
+      "label": "P2",
+      "sentences": [
+        {
+          "sid": "p2s1",
+          "html": "In ordinary times, a central bank taps the brakes or hits the gas by steering one short-term policy rate, such as the Federal Reserve's interest on reserve balances."
+        },
+        {
+          "sid": "p2s2",
+          "html": "That single lever ripples through the real economy along three distinct channels."
+        },
+        {
+          "sid": "p2s3",
+          "html": "First, higher policy rates lift mortgage and corporate borrowing costs, persuading families to delay home purchases and firms to shelve new factories."
+        },
+        {
+          "sid": "p2s4",
+          "html": "Second, pricier credit weighs on stock and housing valuations, while higher domestic yields attract foreign capital and strengthen the currency—making exports costlier abroad and imports cheaper at home."
+        }
+      ]
+    },
+    {
+      "label": "P3",
+      "sentences": [
+        {
+          "sid": "p3s1",
+          "html": "Setting that policy rate well demands more than gut instinct."
+        },
+        {
+          "sid": "p3s2",
+          "html": "In a classic 1993 paper, Stanford economist John Taylor linked the policy rate to two gauges: how far inflation runs above target and how far output sits from full capacity."
+        },
+        {
+          "sid": "p3s3",
+          "html": "His Taylor Rule hinges on the Taylor Principle: when inflation climbs by one percentage point, policymakers must raise nominal rates by more than one full point."
+        },
+        {
+          "sid": "p3s4",
+          "html": "Otherwise, the inflation-adjusted real interest rate actually drops, accidentally pouring fuel on an overheating economy instead of cooling demand down."
+        }
+      ]
+    },
+    {
+      "label": "P4",
+      "sentences": [
+        {
+          "sid": "p4s1",
+          "html": "What happens during a severe downturn when short-term rates are already slashed to zero, a trap economists call the zero lower bound?"
+        },
+        {
+          "sid": "p4s2",
+          "html": "With conventional rate cuts spent, central banks reach for two unconventional tools aimed directly at long-term borrowing costs."
+        },
+        {
+          "sid": "p4s3",
+          "html": "Through forward guidance—like Draghi's 2012 pledge or commitments to keep rates low for years—officials guide market expectations about the future path of policy."
+        },
+        {
+          "sid": "p4s4",
+          "html": "Through quantitative easing, they buy long-term government and mortgage bonds to pull long-term yields down, though critics warn heavy purchases can inflate asset prices and widen wealth gaps."
+        }
+      ]
+    },
+    {
+      "label": "P5",
+      "sentences": [
+        {
+          "sid": "p5s1",
+          "html": "Even with both toolkits ready, guiding an economy never works like adjusting an instant thermostat."
+        },
+        {
+          "sid": "p5s2",
+          "html": "During the aggressive 2022–2023 U.S. hiking cycle, U.S. home sales froze within months as mortgage rates jumped, yet everyday services inflation cooled far more slowly."
+        },
+        {
+          "sid": "p5s3",
+          "html": "Decades earlier, Milton Friedman famously demonstrated in a 1961 study that monetary policy acts with \"long and variable lags.\""
+        },
+        {
+          "sid": "p5s4",
+          "html": "Because today's rate hike may take a year or longer to deliver its full bite, a central bank that keeps tightening until prices look completely tame risks triggering an avoidable recession."
+        }
+      ]
+    },
+    {
+      "label": "P6",
+      "sentences": [
+        {
+          "sid": "p6s1",
+          "html": "Just as important is recognizing what interest rates cannot fix at all."
+        },
+        {
+          "sid": "p6s2",
+          "html": "Higher borrowing costs cool aggregate demand by nudging households and businesses to spend less, yet they cannot drill extra oil wells, clear jammed ports, or regrow drought-hit crops."
+        },
+        {
+          "sid": "p6s3",
+          "html": "When inflation stems from a supply shock rather than runaway spending, officials face a harsh dilemma: let high inflation expectations take root, or crush demand at the cost of lost jobs."
+        },
+        {
+          "sid": "p6s4",
+          "html": "Interest-rate policy is therefore a potent rudder for total demand, not a universal wrench for every economic breakdown."
+        }
+      ]
+    }
+  ],
+  "questions": [],
+  "sentenceAnalysis": {
+    "p1s1": {
+      "translation": "2012 年 7 月，当欧债危机大有撕裂欧洲统一货币之势时，恐慌的投资者将意大利和西班牙政府的借债成本推到了令人警觉的高位。",
+      "plainExplain": "说白了：2012 年夏天市场都在疯传欧元区快散伙了，债主们怕意大利、西班牙还不上国债，拼命要求更高的利息，逼得两国几乎借不起钱。这句用极强的历史危急感开篇，给下一句德拉吉“一句话定乾坤”做好铺垫。",
+      "readingSteps": [
+        {
+          "role": "时间状语",
+          "en": "In July 2012,",
+          "zh": "2012 年 7 月，"
+        },
+        {
+          "role": "as 时间背景从句",
+          "en": "as the Eurozone debt crisis threatened to tear Europe's currency apart,",
+          "zh": "正当欧债危机威胁要撕裂欧洲统一货币之际，"
+        },
+        {
+          "role": "主句主干",
+          "en": "panicked investors pushed Italian and Spanish government borrowing costs to alarming highs.",
+          "zh": "恐慌的投资者把意大利和西班牙政府的借债成本推至令人警觉的高位。"
+        }
+      ],
+      "vocab": [
+        {
+          "word": "alarming",
+          "pos": "adj.",
+          "zh": "令人警觉的；危急的",
+          "note": "比 high 更有紧迫感，alarming highs 指逼近债务违约失控线的极高利率"
+        },
+        {
+          "word": "panicked",
+          "pos": "adj.",
+          "zh": "陷入恐慌的",
+          "note": "注意拼写：panic 变过去分词/形容词时要加 k（panicked），防止拼错"
+        }
+      ],
+      "phrases": [
+        {
+          "en": "tear ... apart",
+          "zh": "将……撕裂；使……分崩离析",
+          "note": "动词短语，宾语 Europe's currency 插在 tear 和副词 apart 中间"
+        },
+        {
+          "en": "borrowing costs",
+          "zh": "借债成本（即国债收益率/利率）",
+          "note": "政府发债时需支付的利息越高，说明市场越担心它违约"
+        }
+      ],
+      "grammar": [
+        {
+          "label": "as 引导动态时间背景从句 + push A to B 结构",
+          "tag": "重点复现",
+          "focus": "as the Eurozone debt crisis threatened to tear Europe's currency apart, panicked investors pushed Italian and Spanish government borrowing costs to alarming highs",
+          "body": "连词 as 强调危机加剧与收益率飙升同步发生；threaten to do 意为“大有造成某糟糕后果之势”；主句采用 push + 宾语 + to + 终点，注意复数 highs 作名词使用，表示“历史高位水平”。"
+        }
+      ]
+    },
+    "p1s2": {
+      "translation": "站在伦敦的演讲台上，欧洲央行行长马里奥·德拉吉郑重承诺将“不惜一切代价”保卫欧元——并补充道：“请相信我，这绝对足够。”",
+      "plainExplain": "说白了：就在欧元区眼看要撑不住的关口，欧央行一把手德拉吉站上台，放出一句金融史上最著名的狠话——“不惜一切代价保欧元，信我，管够”。这句把真实历史原话直接摆在眼前，极具戏剧张力。",
+      "readingSteps": [
+        {
+          "role": "现在分词伴随状语",
+          "en": "Standing on a London stage,",
+          "zh": "站在伦敦的一方演讲台上，"
+        },
+        {
+          "role": "主句第一谓语",
+          "en": "European Central Bank President Mario Draghi pledged to do \"whatever it takes\" to preserve the euro—",
+          "zh": "欧洲央行行长马里奥·德拉吉承诺将“不惜一切代价”维护欧元——"
+        },
+        {
+          "role": "破折号后并列第二谓语",
+          "en": "and added, \"believe me, it will be enough.\"",
+          "zh": "并补充道：“相信我，这一定足够。”"
+        }
+      ],
+      "vocab": [
+        {
+          "word": "pledge",
+          "pos": "v.",
+          "zh": "郑重承诺；立誓保证",
+          "note": "语气比 promise 更庄重，多用于央行行长或政策制定者的正式表态"
+        },
+        {
+          "word": "preserve",
+          "pos": "v.",
+          "zh": "维护；保全（免于解体）",
+          "note": "呼应前句的 tear ... apart，强调守住欧元区不被危机拆散"
+        }
+      ],
+      "phrases": [
+        {
+          "en": "whatever it takes",
+          "zh": "不惜一切代价；无论需要动用多大力量",
+          "note": "德拉吉 2012 年 7 月 26 日著名演说原话，从此成为央行强力稳预期的代名词"
+        }
+      ],
+      "grammar": [
+        {
+          "label": "现在分词作伴随状语 + 破折号连接并列谓语",
+          "tag": "重点复现",
+          "focus": "Standing on a London stage, European Central Bank President Mario Draghi pledged to do \"whatever it takes\" to preserve the euro—and added",
+          "body": "句首 Standing ... 的逻辑主语与主句主语 Mario Draghi 一致；pledged 与破折号后的 added 是并列谓语；不定式 to preserve the euro 作目的状语，引语中 whatever it takes 为名词性从句作 do 的宾语。"
+        }
+      ]
+    },
+    "p1s3": {
+      "translation": "尽管欧洲央行当天下午一欧元都没花，国债收益率却几乎瞬间大幅回落。",
+      "plainExplain": "说白了：最神奇的一幕出现了——德拉吉光凭嘴上这句承诺，当天兜里一分钱都没掏出去，市场上的意大利、西班牙国债利率居然立刻暴跌企稳！这句把前两句的反差推到顶点。",
+      "readingSteps": [
+        {
+          "role": "主句主干",
+          "en": "Bond yields tumbled almost immediately,",
+          "zh": "债券收益率几乎立刻大幅回落，"
+        },
+        {
+          "role": "even though 让步状语从句",
+          "en": "even though the central bank did not spend a single euro that afternoon.",
+          "zh": "尽管央行那天下午连一欧元都没有花。"
+        }
+      ],
+      "vocab": [
+        {
+          "word": "yield",
+          "pos": "n.",
+          "zh": "（债券）收益率",
+          "note": "熟词僻义：不是“农作物产量”或“让路”，债券收益率下跌意味着政府借债变便宜、恐慌消退"
+        },
+        {
+          "word": "tumble",
+          "pos": "v.",
+          "zh": "暴跌；迅速回落",
+          "note": "原指翻滚摔落，在金融语境中生动描绘利率或价格快速下挫"
+        }
+      ],
+      "phrases": [
+        {
+          "en": "not ... a single",
+          "zh": "连一个……也没有；一分钱都没",
+          "note": "用 single 强化否定语气，突出“零实际支出却立竿见影”的震撼效果"
+        },
+        {
+          "en": "almost immediately",
+          "zh": "几乎立刻；旋即",
+          "note": "强调金融市场对权威政策信号的定价反应几乎在几分钟到数小时内完成"
+        }
+      ],
+      "grammar": [
+        {
+          "label": "even though 引导强反差让步从句与否定强调",
+          "tag": "限定词避坑",
+          "focus": "Bond yields tumbled almost immediately, even though the central bank did not spend a single euro that afternoon",
+          "body": "even though 引导完整从句，与主句收益率暴跌形成尖锐对照；注意主句里的 tumbled 对政府而言反而是好消息（借债利率回落），不要受“下跌”二字的日常消极印象误导。"
+        }
+      ]
+    },
+    "p1s4": {
+      "translation": "这场戏剧性的逆转揭示了央行运作的一条核心秘诀：驾驭现代经济，既依靠真金白银的金融火力，也同样依赖于围绕利率建立起的可信预期。",
+      "plainExplain": "说白了：央行手里的枪固然厉害，但让市场“相信你真的会开枪、而且子弹管够”的信誉同样占了一半威力！这句从德拉吉案例自然提炼出全篇总纲，引出接下来对常规与非常规利率工具的拆解。",
+      "readingSteps": [
+        {
+          "role": "主句主干",
+          "en": "That dramatic turnaround exposes a vital secret of central banking:",
+          "zh": "这场戏剧性逆转揭示了央行运作的关键秘诀："
+        },
+        {
+          "role": "动名词作主语",
+          "en": "steering a modern economy depends as much on credible expectations about interest rates",
+          "zh": "驾驭现代经济既同样依赖于关于利率的可信预期，"
+        },
+        {
+          "role": "as ... as 同等比较后半段",
+          "en": "as on raw financial firepower.",
+          "zh": "也同样依赖于实打实的金融火力。"
+        }
+      ],
+      "vocab": [
+        {
+          "word": "turnaround",
+          "pos": "n.",
+          "zh": "大逆转；局势彻底扭转",
+          "note": "由动词短语 turn around 合成的名词，回指上句恐慌瞬间平息的戏剧变化"
+        },
+        {
+          "word": "steer",
+          "pos": "v.",
+          "zh": "掌舵；引导调控",
+          "note": "全篇贯穿的核心航海比喻（与末段 rudder“船舵”遥相呼应），比 control 更贴合宏观政策的不确定性"
+        }
+      ],
+      "phrases": [
+        {
+          "en": "as much on A as on B",
+          "zh": "在 A 方面的依赖程度不亚于 B；既靠 A 也同样靠 B",
+          "note": "同等比较结构，注意前后两个介词 on 平行对称，强调“可信预期”与“真实资金”同等关键"
+        },
+        {
+          "en": "financial firepower",
+          "zh": "金融火力（央行印钞购债、提供流动性的硬实力）",
+          "note": "形象比喻央行庞大的资产负债表干预能力"
+        }
+      ],
+      "grammar": [
+        {
+          "label": "动名词短语作主语 + depend as much on A as on B 平行比较",
+          "tag": "重点复现",
+          "focus": "steering a modern economy depends as much on credible expectations about interest rates as on raw financial firepower",
+          "body": "冒号后以动名词短语 steering a modern economy 作单数主语，因此谓语用单数 depends；核心框架为 depend as much on A as on B，先找到第二个 as on 就能迅速理清拿来并重对比的两端内容。"
+        }
+      ]
+    },
+    "p2s1": {
+      "translation": "在寻常时期，中央银行通过调控某一个短期政策利率（例如美联储向银行准备金余额支付的利率）来轻踩刹车或踩下油门。",
+      "plainExplain": "说白了：央行平时并不是跑去规定每家银行的房贷利率具体写多少，而是只管好最上游的那一个“总闸门”——短期政策利率（比如美联储给银行存款准备金定的利率），靠它来决定整个经济加速还是减速。这句正式进入常规利率机制。",
+      "readingSteps": [
+        {
+          "role": "时间条件状语",
+          "en": "In ordinary times,",
+          "zh": "在寻常时期，"
+        },
+        {
+          "role": "主句主干",
+          "en": "a central bank taps the brakes or hits the gas",
+          "zh": "央行会轻踩刹车或踩下油门，"
+        },
+        {
+          "role": "方式状语（by + 动名词）",
+          "en": "by steering one short-term policy rate,",
+          "zh": "方式是调控单一的短期政策利率，"
+        },
+        {
+          "role": "such as 举例同位语",
+          "en": "such as the Federal Reserve's interest on reserve balances.",
+          "zh": "例如美联储向银行准备金余额支付的利率。"
+        }
+      ],
+      "vocab": [
+        {
+          "word": "balance",
+          "pos": "n.",
+          "zh": "账户余额",
+          "note": "熟词僻义：不是“平衡”，reserve balances 指商业银行存放在美联储账户里的准备金余额"
+        }
+      ],
+      "phrases": [
+        {
+          "en": "tap the brakes",
+          "zh": "轻踩刹车（给过热经济降温）",
+          "note": "宏观财经常用驾驶比喻，指加息收紧信贷，与下文 slam the brakes（急刹）区分力度"
+        },
+        {
+          "en": "hit the gas",
+          "zh": "踩油门（降息刺激经济）",
+          "note": "美式英语中 gas 指汽车油门踏板，对应降息鼓励借贷和消费"
+        },
+        {
+          "en": "policy rate",
+          "zh": "政策利率（央行直接设定的基准利率）",
+          "note": "央行货币政策最核心的常规操作杠杆"
+        }
+      ],
+      "grammar": [
+        {
+          "label": "by doing 方式状语 + such as 精准举证结构",
+          "tag": "重点复现",
+          "focus": "taps the brakes or hits the gas by steering one short-term policy rate, such as the Federal Reserve's interest on reserve balances",
+          "body": "主句用 or 连接两个生动隐喻谓语 taps ... or hits ...，随后用 by steering ... 点明背后的真实操作手段；逗号后 such as 引出美联储当下最核心的实际利率工具（IORB），让抽象概念立刻落地。"
+        }
+      ]
+    },
+    "p2s2": {
+      "translation": "这根单一杠杆沿着三条清晰的渠道，将涟漪层层传导到实体经济之中。",
+      "plainExplain": "说白了：央行只是拧动了一个小小的短期利率开关，为什么菜市场、售楼处和外贸工厂全都会跟着变？因为这股波纹会顺着三条非常具体的传导管道扩散开来。这句充当路标，引出下面两句的“三通道拆解”。",
+      "readingSteps": [
+        {
+          "role": "主句主干",
+          "en": "That single lever ripples through the real economy",
+          "zh": "那根单一的杠杆将波动层层传遍实体经济，"
+        },
+        {
+          "role": "路径介词短语",
+          "en": "along three distinct channels.",
+          "zh": "沿着三条泾渭分明的传导渠道。"
+        }
+      ],
+      "vocab": [
+        {
+          "word": "lever",
+          "pos": "n.",
+          "zh": "杠杆；操纵杆",
+          "note": "回指上句的短期政策利率，形象比喻央行借小力撬动庞大经济体"
+        },
+        {
+          "word": "ripple",
+          "pos": "v.",
+          "zh": "如涟漪般扩散；层层波及",
+          "note": "动词用法，精准刻画利率变动由金融市场一圈圈传向家庭和企业的传导过程"
+        }
+      ],
+      "phrases": [
+        {
+          "en": "real economy",
+          "zh": "实体经济（生产商品与服务的部门）",
+          "note": "经济学核心短语，与纯粹的金融交易市场相对，指真实就业、买房、建厂与消费"
+        },
+        {
+          "en": "distinct channels",
+          "zh": "三条彼此独立的传导渠道",
+          "note": "distinct 强调各自作用路径清晰、不混为一谈"
+        }
+      ],
+      "grammar": [
+        {
+          "label": "不及物动词 ripple 配双介词短语描绘动态路径",
+          "tag": "指代",
+          "focus": "That single lever ripples through the real economy along three distinct channels",
+          "body": "主语 That single lever 精准回指上句的 one short-term policy rate；动词 ripples through 表示“穿透扩散至整个实体经济”，along three distinct channels 说明扩散依赖的具体机制，为后两句建立框架。"
+        }
+      ]
+    },
+    "p2s3": {
+      "translation": "首先，更高的政策利率会推高房贷和企业融资成本，促使家庭推迟买房、企业搁置新建工厂。",
+      "plainExplain": "说白了：第一条通道最直接——央行一加息，你去贷房贷月供立马变贵，工厂老板借钱买设备利息也飙升，大家算完账自然决定“房子先缓缓再买、新厂房明年再盖”。这句讲透最直观的借贷成本通道。",
+      "readingSteps": [
+        {
+          "role": "序数主句主干",
+          "en": "First, higher policy rates lift mortgage and corporate borrowing costs,",
+          "zh": "首先，更高的政策利率推高了房贷和企业借贷成本，"
+        },
+        {
+          "role": "现在分词结果状语（含并列双对象）",
+          "en": "persuading families to delay home purchases and firms to shelve new factories.",
+          "zh": "促使家庭推迟买房，并促使企业搁置新建工厂。"
+        }
+      ],
+      "vocab": [
+        {
+          "word": "corporate",
+          "pos": "adj.",
+          "zh": "企业的；公司的",
+          "note": "与 mortgage（居民房贷）对照，覆盖居民与企业两大借贷主体"
+        },
+        {
+          "word": "shelve",
+          "pos": "v.",
+          "zh": "搁置；暂时束之高阁",
+          "note": "熟词僻义：由名词 shelf（架子）转化来的动词，指因成本太高而暂缓投资计划"
+        }
+      ],
+      "phrases": [
+        {
+          "en": "persuade A to do ... and B to do ...",
+          "zh": "促使 A 去做……并且促使 B 去做……",
+          "note": "此处并非真的口头劝说，而是用拟人手法说明高利率通过价格激励改变决策"
+        },
+        {
+          "en": "home purchases",
+          "zh": "购房；买房支出",
+          "note": "房地产高度依赖长期贷款，对利率变动反应往往最快"
+        }
+      ],
+      "grammar": [
+        {
+          "label": "现在分词作结果状语 + 并列省略动词结构",
+          "tag": "省略陷阱",
+          "focus": "persuading families to delay home purchases and firms to shelve new factories",
+          "body": "逗号后的 persuading 对前句利率上升作自然结果补充；注意 and 后面的 firms to shelve ... 共用了前面的 persuading（完整为 and persuading firms to shelve ...），读长并列时务必把 firms 归回 persuading 的宾语位置。"
+        }
+      ]
+    },
+    "p2s4": {
+      "translation": "其次，更昂贵的信贷会压低股票和房产估值，同时更高的本国收益率会吸引外资流入并推升本币汇率——从而让出口商品在海外更贵、进口商品在国内更便宜。",
+      "plainExplain": "说白了：另外两条通道同样给力——一方面，加息让股票、房子贬值，大家觉得自己身家缩水就不爱乱花钱了；另一方面，本国利息高会吸引国外热钱涌入，把本币炒贵，结果卖到国外变难、买进口货变便宜，国内通胀和过热需求自然就降下来了。",
+      "readingSteps": [
+        {
+          "role": "第二通道分句（资产价格）",
+          "en": "Second, pricier credit weighs on stock and housing valuations,",
+          "zh": "其次，更昂贵的信贷会压低股市和楼市估值，"
+        },
+        {
+          "role": "while 并列第三通道分句（汇率）",
+          "en": "while higher domestic yields attract foreign capital and strengthen the currency—",
+          "zh": "与此同时，更高的国内收益率吸引外资并推强本币汇率——"
+        },
+        {
+          "role": "破折号后现在分词结果状语",
+          "en": "making exports costlier abroad and imports cheaper at home.",
+          "zh": "使出口商品在海外更贵，而进口商品在国内更便宜。"
+        }
+      ],
+      "vocab": [
+        {
+          "word": "valuation",
+          "pos": "n.",
+          "zh": "估值；资产定价水平",
+          "note": "利率上升会提高未来现金流的折现率，从而给股票和房地产估值施压"
+        },
+        {
+          "word": "domestic",
+          "pos": "adj.",
+          "zh": "国内的；本国的",
+          "note": "与后面的 foreign（海外的）形成清晰的跨境资本流向对照"
+        }
+      ],
+      "phrases": [
+        {
+          "en": "weigh on",
+          "zh": "对……构成下行压力；压低……",
+          "note": "财经媒体极高频动词短语，不要直译成“称重”，意为“拖累/压制价格或情绪”"
+        },
+        {
+          "en": "strengthen the currency",
+          "zh": "推强本币汇率；使本币升值",
+          "note": "外资兑换本币买高息国债推高汇率，进而通过进出口通道给国内物价降温"
+        }
+      ],
+      "grammar": [
+        {
+          "label": "while 并列对比 + 破折号现在分词复合宾补对称结构",
+          "tag": "重点复现",
+          "focus": "making exports costlier abroad and imports cheaper at home",
+          "body": "连词 while 在此连接“资产价格通道”与“汇率通道”两项并列效应；破折号后 making 引导结果状语，采用对称双宾补结构 make + exports + costlier 与 (make) + imports + cheaper，紧凑概括汇率升值的双向贸易影响。"
+        }
+      ]
+    },
+    "p3s1": {
+      "translation": "要把这个政策利率定得恰到好处，光靠拍脑袋的直觉远远不够。",
+      "plainExplain": "说白了：搞明白了利率怎么起作用，紧接着就得问——央行到底该加多少、降多少？总不能行长早上醒来凭感觉瞎猜吧！这句干净利落地过渡到第三段的“泰勒规则”。",
+      "readingSteps": [
+        {
+          "role": "动名词短语作主语",
+          "en": "Setting that policy rate well",
+          "zh": "把那项政策利率设定好"
+        },
+        {
+          "role": "主句谓语与宾语",
+          "en": "demands more than gut instinct.",
+          "zh": "需要的远不止直觉判断。"
+        }
+      ],
+      "vocab": [
+        {
+          "word": "instinct",
+          "pos": "n.",
+          "zh": "直觉；本能判断",
+          "note": "与下句系统性的规则（rule）和客观指标（gauges）形成鲜明对比"
+        }
+      ],
+      "phrases": [
+        {
+          "en": "more than",
+          "zh": "远不止；不仅仅是",
+          "note": "表示单靠后面的因素远远不够"
+        },
+        {
+          "en": "gut instinct",
+          "zh": "拍脑袋的直觉；凭感觉（gut 原指肠道/内心直觉）",
+          "note": "极为地道的新闻与经济学表达，相当于中文里“凭经验拍脑袋”"
+        }
+      ],
+      "grammar": [
+        {
+          "label": "动名词短语作单数主语 + 副词 well 后置修饰",
+          "tag": "重点复现",
+          "focus": "Setting that policy rate well demands more than gut instinct",
+          "body": "整句核心是动名词短语 Setting that policy rate well 充当主语，因此谓语动词必须用第三人称单数 demands；副词 well 修饰动作 Setting，意为“设定得精准得当”。"
+        }
+      ]
+    },
+    "p3s2": {
+      "translation": "在 1993 年一篇经典论文中，斯坦福经济学家约翰·泰勒把政策利率与两项标尺挂钩：通胀高出目标多少，以及实际产出偏离充分产能多远。",
+      "plainExplain": "说白了：泰勒就像给央行仪表盘装了两块最核心的指针——一块看“物价涨得比目标高了多少”，另一块看“经济是热到爆棚还是冷到机器闲置”，然后按这两个读数算出合理的利率水平。这句引出著名的泰勒规则。",
+      "readingSteps": [
+        {
+          "role": "文献出处状语",
+          "en": "In a classic 1993 paper,",
+          "zh": "在 1993 年一篇经典论文中，"
+        },
+        {
+          "role": "主句主干",
+          "en": "Stanford economist John Taylor linked the policy rate to two gauges:",
+          "zh": "斯坦福经济学家约翰·泰勒将政策利率与两块标尺联系起来："
+        },
+        {
+          "role": "冒号后并列 how far 宾语/同位语从句",
+          "en": "how far inflation runs above target and how far output sits from full capacity.",
+          "zh": "通胀超出目标多远，以及产出距离充分产能有多远。"
+        }
+      ],
+      "vocab": [
+        {
+          "word": "gauge",
+          "pos": "n.",
+          "zh": "仪表；衡量标尺",
+          "note": "原指油量表、压力表，比 indicator 更具画面感，呼应“驾驶经济”的隐喻"
+        },
+        {
+          "word": "capacity",
+          "pos": "n.",
+          "zh": "产能；潜在产出上限",
+          "note": "full capacity 即经济体所有劳动力与设备正常运转、不引发过热时的潜在产出水平"
+        }
+      ],
+      "phrases": [
+        {
+          "en": "link A to B",
+          "zh": "把 A 与 B 挂钩；建立 A 与 B 的对应关系",
+          "note": "点明泰勒规则是用透明公式把利率与宏观数据锚定"
+        },
+        {
+          "en": "full capacity",
+          "zh": "满负荷产能；充分就业潜在产出",
+          "note": "产出高于满负荷容易推高通胀，低于满负荷则意味着失业与资源闲置"
+        }
+      ],
+      "grammar": [
+        {
+          "label": "冒号后两个对称 how far 名词性从句作 two gauges 的同位语",
+          "tag": "重点复现",
+          "focus": "two gauges: how far inflation runs above target and how far output sits from full capacity",
+          "body": "冒号后用两个结构工整的 how far 从句精准展开解释 two gauges（即通胀缺口与产出缺口）；注意两个从句均为陈述语序（inflation runs / output sits），不要把 how far 误当作疑问倒装。"
+        }
+      ]
+    },
+    "p3s3": {
+      "translation": "他的泰勒规则核心系于“泰勒原则”：当通胀每攀升 1 个百分点时，政策制定者必须把名义利率上调超过整整 1 个百分点。",
+      "plainExplain": "说白了：泰勒规则里最反直觉、最值钱的一条叫“泰勒原则”——假如物价涨幅多涨了 1%，央行千万不能跟着也只加息 0.5% 或 1%，而必须加息超过 1%（比如加 1.5%）！原因就在紧接着的下一句里。",
+      "readingSteps": [
+        {
+          "role": "主句主干",
+          "en": "His Taylor Rule hinges on the Taylor Principle:",
+          "zh": "他的泰勒规则核心取决于“泰勒原则”："
+        },
+        {
+          "role": "冒号后 when 条件从句",
+          "en": "when inflation climbs by one percentage point,",
+          "zh": "当通胀率上升一个百分点时，"
+        },
+        {
+          "role": "核心操作主干",
+          "en": "policymakers must raise nominal rates by more than one full point.",
+          "zh": "政策制定者必须将名义利率提高超过整整一个百分点。"
+        }
+      ],
+      "vocab": [
+        {
+          "word": "nominal",
+          "pos": "adj.",
+          "zh": "名义上的（未扣除通胀的票面数值）",
+          "note": "宏观经济学必背对照：nominal rate（银行挂牌利率）vs real rate（扣除通胀后的实际利率）"
+        }
+      ],
+      "phrases": [
+        {
+          "en": "hinge on",
+          "zh": "完全取决于；以……为关键支点",
+          "note": "原指门靠合页（hinge）转动，比 depend on 更强调“整套机制成败全系于此”"
+        },
+        {
+          "en": "percentage point",
+          "zh": "百分点（区别于百分比相对增幅）",
+          "note": "利率从 2% 升至 3% 是上升 1 个百分点（1 percentage point），而不是上升 1%"
+        },
+        {
+          "en": "by more than",
+          "zh": "以超过……的幅度",
+          "note": "介词 by 引出具体增减幅度，more than 是整条原则不可妥协的数学底线"
+        }
+      ],
+      "grammar": [
+        {
+          "label": "must 强约束情态动词 + by 表示增减幅度",
+          "tag": "限定词避坑",
+          "focus": "when inflation climbs by one percentage point, policymakers must raise nominal rates by more than one full point",
+          "body": "注意两次介词 by 都表示“净变动幅度”（而非“达到某个水平”to）；情态动词 must 搭配 more than one full point 构成严格不等式条件，读懂“超过 1 比 1 加息”是理解下句实际利率变化的关键。"
+        }
+      ]
+    },
+    "p3s4": {
+      "translation": "否则，经过通胀调整后的实际利率反而会下降，非但没能给需求降温，还阴差阳错地给过热的经济浇上了油。",
+      "plainExplain": "说白了：算笔小账就秒懂——本来通胀 2%、银行利率 4%，你借钱的真实利息是 2%；现在通胀涨到 4%，央行磨磨蹭蹭只把利率提到 5%，结果真实利息反而跌到了 1%！借钱比以前更划算，大家更疯抢消费，等于给大火泼汽油！",
+      "readingSteps": [
+        {
+          "role": "反向条件副词 + 主句主干",
+          "en": "Otherwise, the inflation-adjusted real interest rate actually drops,",
+          "zh": "否则，经通胀调整后的实际利率反而会下降，"
+        },
+        {
+          "role": "现在分词结果状语",
+          "en": "accidentally pouring fuel on an overheating economy",
+          "zh": "阴差阳错地给过热的经济火上浇油，"
+        },
+        {
+          "role": "instead of 反向对比短语",
+          "en": "instead of cooling demand down.",
+          "zh": "而不是让需求冷静下来。"
+        }
+      ],
+      "vocab": [
+        {
+          "word": "overheating",
+          "pos": "adj.",
+          "zh": "过热的（需求远超供给导致物价狂涨）",
+          "note": "现在分词作定语，与后面的 cooling ... down 形成鲜明冷热隐喻"
+        },
+        {
+          "word": "accidentally",
+          "pos": "adv.",
+          "zh": "无意中；适得其反地",
+          "note": "点明央行本意是灭火，但加息幅度不够反而成了添柴"
+        }
+      ],
+      "phrases": [
+        {
+          "en": "pour fuel on",
+          "zh": "火上浇油；助长（通胀或恐慌）",
+          "note": "生动习语，相当于中文“火上浇油”"
+        },
+        {
+          "en": "cool ... down",
+          "zh": "给……降温；使……冷静下来",
+          "note": "动词短语，宾语 demand 夹在 cool 和副词 down 中间"
+        },
+        {
+          "en": "real interest rate",
+          "zh": "实际利率（名义利率减去通胀率）",
+          "note": "决定家庭和企业真实借贷负担的关键变量"
+        }
+      ],
+      "grammar": [
+        {
+          "label": "Otherwise 含蓄条件副词 + 现在分词结果状语与 instead of 对照",
+          "tag": "重点复现",
+          "focus": "Otherwise, the inflation-adjusted real interest rate actually drops, accidentally pouring fuel on an overheating economy instead of cooling demand down",
+          "body": "句首 Otherwise 承接上句，相当于“如果不按超过 1 比 1 的幅度加息”；复合形容词 inflation-adjusted 作前置定语精准定义 real interest rate；逗号后 pouring ... 与 instead of cooling ... 构成反差鲜明的结果说明。"
+        }
+      ]
+    },
+    "p4s1": {
+      "translation": "那么在严重衰退期间，当短期利率已经被一路砍到零——经济学家称之为“零利率下限”的陷阱时，又会发生什么呢？",
+      "plainExplain": "说白了：平常经济不好就降息踩油门，可要是衰退太猛，利率已经降到 0% 贴地板了，再降难道还要银行倒贴钱？这句提出央行在 2008 和 2012 年真实撞上的“零利率下限”死胡同，引出非常规大招。",
+      "readingSteps": [
+        {
+          "role": "主句设问",
+          "en": "What happens during a severe downturn",
+          "zh": "在严重经济下滑期间会发生什么，"
+        },
+        {
+          "role": "when 时间条件从句",
+          "en": "when short-term rates are already slashed to zero,",
+          "zh": "当短期利率已经被大幅砍到零时——"
+        },
+        {
+          "role": "名词同位语 + 省关系代词定语从句",
+          "en": "a trap economists call the zero lower bound?",
+          "zh": "即经济学家称为“零利率下限”的陷阱？"
+        }
+      ],
+      "vocab": [
+        {
+          "word": "downturn",
+          "pos": "n.",
+          "zh": "经济下滑；低迷期",
+          "note": "down + turn 合成词，泛指经济活动明显走弱的阶段"
+        },
+        {
+          "word": "slash",
+          "pos": "v.",
+          "zh": "大幅削减；猛砍",
+          "note": "比 cut 语气强烈得多，形容危机中央行火速把利率一砍到底"
+        }
+      ],
+      "phrases": [
+        {
+          "en": "zero lower bound",
+          "zh": "零利率下限（ZLB）",
+          "note": "宏观经济学标准术语：由于人们总可以持有零息现金，名义利率很难大幅低于零"
+        },
+        {
+          "en": "slash ... to zero",
+          "zh": "把……一路砍至零",
+          "note": "此处采用被动语态 are already slashed to zero，突出常规降息空间已耗尽"
+        }
+      ],
+      "grammar": [
+        {
+          "label": "名词同位语概括前句境况 + 省关系代词定语从句",
+          "tag": "省略陷阱",
+          "focus": "a trap economists call the zero lower bound",
+          "body": "逗号后的 a trap 对前面整个“利率已被砍至零”的局面作同位语定性；紧跟其后的 economists call the zero lower bound 省略了作 call 宾语的 that/which（完整为 a trap that economists call the zero lower bound）。"
+        }
+      ]
+    },
+    "p4s2": {
+      "translation": "随着常规降息弹药打光，各家央行会伸手拿取两件直指长期借贷成本的非常规工具。",
+      "plainExplain": "说白了：既然短期利率已经降到头没法再压，央行就换个打法——直接去压低大家买房、企业发长期债真正关心的“长期利率”！这句干净利落地引出下面两件大名鼎鼎的非常规武器。",
+      "readingSteps": [
+        {
+          "role": "with 独立主格伴随状语",
+          "en": "With conventional rate cuts spent,",
+          "zh": "常规降息空间用尽之后，"
+        },
+        {
+          "role": "主句主干",
+          "en": "central banks reach for two unconventional tools",
+          "zh": "各国央行转而动用两件非常规工具，"
+        },
+        {
+          "role": "过去分词短语作后置定语",
+          "en": "aimed directly at long-term borrowing costs.",
+          "zh": "它们直接瞄准长期借贷成本。"
+        }
+      ],
+      "vocab": [
+        {
+          "word": "spent",
+          "pos": "adj.",
+          "zh": "耗尽的；用光的",
+          "note": "熟词僻义：不是“花掉的钱”，此处形容降息弹药/空间已经用尽"
+        },
+        {
+          "word": "unconventional",
+          "pos": "adj.",
+          "zh": "非常规的；打破传统套路的",
+          "note": "un- + conventional，与前半句 conventional 构成精准正反对照"
+        }
+      ],
+      "phrases": [
+        {
+          "en": "reach for",
+          "zh": "伸手拿取；转而求助于（某种工具）",
+          "note": "画面感很强的动词短语，仿佛央行从工具箱底层抽出备用器械"
+        },
+        {
+          "en": "aimed at",
+          "zh": "瞄准……；专门针对……",
+          "note": "过去分词短语作后置定语，说明非常规政策不再盯着隔夜利率，而是直击十年期等长期利率"
+        }
+      ],
+      "grammar": [
+        {
+          "label": "with + 名词 + 过去分词独立主格作原因/前提状语",
+          "tag": "省略陷阱",
+          "focus": "With conventional rate cuts spent, central banks reach for two unconventional tools aimed directly at long-term borrowing costs",
+          "body": "句首 With conventional rate cuts spent 相当于 Since conventional rate cuts are spent，用极凝练的独立主格交代背景；句末 aimed directly at ... 也是过去分词短语作后置定语修饰 tools，注意全句唯一谓语动词是 reach。"
+        }
+      ]
+    },
+    "p4s3": {
+      "translation": "通过“前瞻指引”——比如德拉吉 2012 年的承诺，或者保证未来数年保持低利率——官员们直接引导市场对未来政策路径的预期。",
+      "plainExplain": "说白了：第一件非常规工具叫“前瞻指引”，说白了就是“提前交底、管住预期”——央行拍胸脯保证未来几年都不加息，或者像德拉吉那样承诺托底，市场立马把长期利率往低里定。这句巧妙地和开篇德拉吉的真实案例首尾呼应。",
+      "readingSteps": [
+        {
+          "role": "方式状语",
+          "en": "Through forward guidance—",
+          "zh": "通过“前瞻指引”——"
+        },
+        {
+          "role": "破折号插入举例",
+          "en": "like Draghi's 2012 pledge or commitments to keep rates low for years—",
+          "zh": "例如德拉吉 2012 年的承诺，或将利率连续多年维持在低位的保证——"
+        },
+        {
+          "role": "主句主干",
+          "en": "officials guide market expectations about the future path of policy.",
+          "zh": "政策官员直接引导市场对未来政策路径的预期。"
+        }
+      ],
+      "vocab": [
+        {
+          "word": "commitment",
+          "pos": "n.",
+          "zh": "公开承诺；政策保证",
+          "note": "后常接不定式 to do，表示具有约束力和可信度的长期表态"
+        }
+      ],
+      "phrases": [
+        {
+          "en": "forward guidance",
+          "zh": "前瞻指引",
+          "note": "现代央行核心沟通工具：通过明确传达未来利率走向来提前影响当下的长期利率"
+        },
+        {
+          "en": "keep rates low",
+          "zh": "维持低利率",
+          "note": "keep + 宾语 + 形容词宾补，简洁表达利率政策取向"
+        }
+      ],
+      "grammar": [
+        {
+          "label": "双破折号插入举例结构（跨过插入语抓主干）",
+          "tag": "重点复现",
+          "focus": "Through forward guidance—like Draghi's 2012 pledge or commitments to keep rates low for years—officials guide market expectations",
+          "body": "阅读时先用视线跳过双破折号之间的插入例证，立刻看到主干 Through forward guidance, officials guide market expectations；插入语中 commitments 后接不定式 to keep ... 作后置定语解释承诺内容。"
+        }
+      ]
+    },
+    "p4s4": {
+      "translation": "通过“量化宽松”，央行购入长期国债和抵押贷款支持债券以压低长期收益率，尽管批评者警告大规模购债可能推高资产价格并拉大贫富差距。",
+      "plainExplain": "说白了：第二件大招叫“量化宽松（QE）”，也就是央行亲自下场大量买长期国债和房贷债券，把长债价格买高、利息压低，顺便给市场注入大把资金；但批评者也指出了它的副作用——股票房子蹭蹭涨，有资产的富人更富，没资产的工薪族被甩得更远。",
+      "readingSteps": [
+        {
+          "role": "方式状语",
+          "en": "Through quantitative easing,",
+          "zh": "通过量化宽松，"
+        },
+        {
+          "role": "主句主干 + 目的状语",
+          "en": "they buy long-term government and mortgage bonds to pull long-term yields down,",
+          "zh": "央行买入长期政府债券与抵押贷款债券以拉低长期收益率，"
+        },
+        {
+          "role": "though 让步边界从句",
+          "en": "though critics warn heavy purchases can inflate asset prices and widen wealth gaps.",
+          "zh": "尽管批评者警告大规模购债可能会吹高资产价格并扩大财富差距。"
+        }
+      ],
+      "vocab": [
+        {
+          "word": "inflate",
+          "pos": "v.",
+          "zh": "使膨胀；推高（价格泡沫）",
+          "note": "动词原意是给气球打气，此处形象指出大放水把股市、楼市价格吹高"
+        }
+      ],
+      "phrases": [
+        {
+          "en": "quantitative easing",
+          "zh": "量化宽松（简称 QE）",
+          "note": "央行在零利率附近通过大规模购买中长期债券直接压低长期融资利率的非常规政策"
+        },
+        {
+          "en": "pull ... down",
+          "zh": "拉低；向下压低",
+          "note": "债券买盘越大价格越高，对应的债券收益率就会被向下拉低"
+        },
+        {
+          "en": "widen wealth gaps",
+          "zh": "拉大财富差距",
+          "note": "QE 常见的分配副作用：持有股票和房产的人群获益远大于纯靠工资的家庭"
+        }
+      ],
+      "grammar": [
+        {
+          "label": "though 引导争议边界从句 + warn 后省 that 宾语从句",
+          "tag": "限定词避坑",
+          "focus": "though critics warn heavy purchases can inflate asset prices and widen wealth gaps",
+          "body": "主句代词 they 延续前段回指 central banks；逗号后 though 引出学界和舆论的真实批评，warn 后省去 that 接宾语从句，情态动词 can 客观表示“可能引发”而非必然，并列动词 inflate 与 widen 共用 can。"
+        }
+      ]
+    },
+    "p5s1": {
+      "translation": "哪怕这两套工具箱都已准备就绪，引导经济也绝不像调节瞬时恒温器那样立竿见影。",
+      "plainExplain": "说白了：空调遥控器按一下 24 度，房间几分钟就凉了；但央行调一次利率，经济可不会马上听话！这句承接上两段的工具盘点，话锋一转切入货币政策最头疼的现实难题——“政策时滞”。",
+      "readingSteps": [
+        {
+          "role": "Even with 独立让步状语",
+          "en": "Even with both toolkits ready,",
+          "zh": "哪怕两套工具箱都已备齐，"
+        },
+        {
+          "role": "主句主干（动名词主语）",
+          "en": "guiding an economy never works like adjusting an instant thermostat.",
+          "zh": "引导经济也绝不会像调节瞬时恒温器那样奏效。"
+        }
+      ],
+      "vocab": [
+        {
+          "word": "thermostat",
+          "pos": "n.",
+          "zh": "恒温器；温控开关",
+          "note": "thermo-（热）+ stat（稳定），常用来反衬宏观经济远非精准可控的机器"
+        },
+        {
+          "word": "toolkit",
+          "pos": "n.",
+          "zh": "工具箱（这里指常规与非常规两套政策手段）",
+          "note": "both toolkits 精准打包了 P2 的常规利率工具与 P4 的非常规工具"
+        }
+      ],
+      "phrases": [
+        {
+          "en": "even with",
+          "zh": "即使拥有……；哪怕具备……",
+          "note": "介词短语表达让步前提，结构为 even with + 名词 + 形容词补语（ready）"
+        },
+        {
+          "en": "work like",
+          "zh": "像……那样起作用",
+          "note": "否定副词 never 彻底打消“央行能精准微调经济”的幻想"
+        }
+      ],
+      "grammar": [
+        {
+          "label": "Even with 独立短语让步 + 双动名词类比结构",
+          "tag": "重点复现",
+          "focus": "Even with both toolkits ready, guiding an economy never works like adjusting an instant thermostat",
+          "body": "句首 Even with both toolkits ready 是“with + 宾语 + 形容词”作让步状语；主句动名词 guiding an economy 作单数主语（谓语 works），介词 like 后对称接动名词 adjusting ...，清晰表达“操控经济绝不像拧空调温控器”。"
+        }
+      ]
+    },
+    "p5s2": {
+      "translation": "在 2022—2023 年美国那轮激进的加息周期中，随着房贷利率跃升，美国房屋销售在几个月内便陷入冰封，然而日常服务业通胀的降温却慢得多。",
+      "plainExplain": "说白了：拿 2022—2023 年美联储猛加息的真实历史一看就懂——最靠贷款的楼市几个月就冻住了，成交量大跌；但理发、餐饮、租房这些日常服务价格，却磨蹭了很久才慢慢回落！这句用刚发生的真实案例把抽象的“时滞”具象化了。",
+      "readingSteps": [
+        {
+          "role": "时间背景状语",
+          "en": "During the aggressive 2022–2023 U.S. hiking cycle,",
+          "zh": "在 2022—2023 年美国激进的加息周期中，"
+        },
+        {
+          "role": "第一分句 + as 伴随原因从句",
+          "en": "U.S. home sales froze within months as mortgage rates jumped,",
+          "zh": "随着房贷利率跳升，美国房屋销售在数月内迅速冰封，"
+        },
+        {
+          "role": "yet 转折分句",
+          "en": "yet everyday services inflation cooled far more slowly.",
+          "zh": "然而日常服务业通胀降温却慢得多。"
+        }
+      ],
+      "vocab": [
+        {
+          "word": "aggressive",
+          "pos": "adj.",
+          "zh": "激进的；力度极猛的",
+          "note": "财经语境中指美联储连续大幅、快节奏加息的态势，不带道德贬义"
+        },
+        {
+          "word": "freeze",
+          "pos": "v.",
+          "zh": "骤然停滞；冰封（过去式 froze）",
+          "note": "形容房贷飙升后买家观望、老房东惜售低息旧房贷导致成交量骤降"
+        }
+      ],
+      "phrases": [
+        {
+          "en": "hiking cycle",
+          "zh": "加息周期",
+          "note": "指央行连续多次上调政策利率的一整个收紧阶段"
+        },
+        {
+          "en": "services inflation",
+          "zh": "服务业通胀（餐饮、医疗、房租等劳务价格上涨）",
+          "note": "相比商品和楼市，服务价格更依赖工资粘性，对加息的反应往往显著滞后"
+        },
+        {
+          "en": "far more slowly",
+          "zh": "慢得多",
+          "note": "far 加强比较级 more slowly，突出不同部门传导速度的巨大时间差"
+        }
+      ],
+      "grammar": [
+        {
+          "label": "as 引导同步因果从句 + yet 转折凸显传导快慢反差",
+          "tag": "重点复现",
+          "focus": "U.S. home sales froze within months as mortgage rates jumped, yet everyday services inflation cooled far more slowly",
+          "body": "前半句用 within months 和 as mortgage rates jumped 点出房地产对利率的即时反应；后半句以 yet 急转，并列对比 services inflation 的缓慢降温，为下一句引出弗里德曼的经典理论打好实证基础。"
+        }
+      ]
+    },
+    "p5s3": {
+      "translation": "早在几十年前，米尔顿·弗里德曼就在 1961 年的一项著名研究中证明，货币政策起效存在“漫长且多变的时滞”。",
+      "plainExplain": "说白了：楼市快、服务慢并不是 2022 年才有的新现象——早在 1961 年，诺奖得主弗里德曼就用大量历史数据证明，货币政策就像开了个反应慢半拍、而且每次慢多久还说不准的巨轮舵盘。这句把近期观察与经济学经典文献无缝对接。",
+      "readingSteps": [
+        {
+          "role": "时间参照状语",
+          "en": "Decades earlier,",
+          "zh": "几十年前，"
+        },
+        {
+          "role": "主句主干",
+          "en": "Milton Friedman famously demonstrated in a 1961 study",
+          "zh": "米尔顿·弗里德曼就在 1961 年一项著名研究中证明，"
+        },
+        {
+          "role": "that 宾语从句",
+          "en": "that monetary policy acts with \"long and variable lags.\"",
+          "zh": "货币政策起效伴随着“漫长且多变的时滞”。"
+        }
+      ],
+      "vocab": [
+        {
+          "word": "demonstrate",
+          "pos": "v.",
+          "zh": "用证据证明；实证阐明",
+          "note": "学术论文高频词，强调弗里德曼是用长期经验数据而非空想得出的结论"
+        },
+        {
+          "word": "lag",
+          "pos": "n.",
+          "zh": "时滞；延迟反应",
+          "note": "指从央行宣布调息到通胀、就业真正出现明显变动之间的时间差"
+        }
+      ],
+      "phrases": [
+        {
+          "en": "monetary policy",
+          "zh": "货币政策",
+          "note": "央行通过利率与流动性工具调节宏观经济的总称"
+        },
+        {
+          "en": "long and variable lags",
+          "zh": "漫长且多变的时滞",
+          "note": "弗里德曼 1961 年论文最著名的经济学名言：不仅等得久（往往 12–18 个月），每次还长短不一"
+        }
+      ],
+      "grammar": [
+        {
+          "label": "demonstrate + that 宾语从句 + with 方式/特征状语",
+          "tag": "重点复现",
+          "focus": "demonstrated in a 1961 study that monetary policy acts with \"long and variable lags.\"",
+          "body": "动词 demonstrated 的直接宾语是后面完整的 that 从句，中间插入的 in a 1961 study 交代文献年代；从句中 acts with 意为“以某种伴随特征发挥作用”，精准保留弗里德曼的原话引用。"
+        }
+      ]
+    },
+    "p5s4": {
+      "translation": "由于今天的加息可能要花上一年甚至更久才释放出全部威力，一家死磕着收紧政策直到物价彻底驯服的央行，很容易冒着触发本可避免的衰退的风险。",
+      "plainExplain": "说白了：想象你在酒店洗澡调水温，拧了冷水龙头十秒还没凉，你一急又猛拧三圈，结果半分钟后冰水浇得你直哆嗦！央行加息一模一样：今天加的息一年后才彻底发威，如果非要看着通胀掉到零才停手，很容易把经济活生生冻进衰退。",
+      "readingSteps": [
+        {
+          "role": "Because 原因状语从句",
+          "en": "Because today's rate hike may take a year or longer to deliver its full bite,",
+          "zh": "因为今天的一次加息可能需要一年甚至更长时间才能发挥全部威力，"
+        },
+        {
+          "role": "主句主语（含 that 定语从句）",
+          "en": "a central bank that keeps tightening until prices look completely tame",
+          "zh": "一家一直持续收紧、直到物价看上去完全驯服的央行，"
+        },
+        {
+          "role": "主句谓语与宾语",
+          "en": "risks triggering an avoidable recession.",
+          "zh": "就会冒着触发一场本可避免的经济衰退的风险。"
+        }
+      ],
+      "vocab": [
+        {
+          "word": "bite",
+          "pos": "n.",
+          "zh": "（政策的）实质冲击力；威力显现",
+          "note": "熟词僻义：不是“咬一口”，政策语境中 full bite 指加息对就业与消费的完整紧缩威力"
+        },
+        {
+          "word": "tame",
+          "pos": "adj.",
+          "zh": "驯服的；温顺可控的",
+          "note": "比喻原本狂飙的物价终于彻底老实下来"
+        },
+        {
+          "word": "avoidable",
+          "pos": "adj.",
+          "zh": "本可避免的",
+          "note": "强调这类衰退并非天灾，而是政策“踩刹车过猛”人为多踩出来的代价"
+        }
+      ],
+      "phrases": [
+        {
+          "en": "a year or longer",
+          "zh": "一年甚至更久",
+          "note": "呼应弗里德曼的“漫长且多变”——既久又难以精确卡点"
+        },
+        {
+          "en": "risk doing",
+          "zh": "冒着导致……的风险",
+          "note": "动词 risk 后必须接动名词（triggering），不可接不定式 to trigger"
+        }
+      ],
+      "grammar": [
+        {
+          "label": "长主语定语从句隔开主谓 + may 审慎限定",
+          "tag": "限定词避坑",
+          "focus": "a central bank that keeps tightening until prices look completely tame risks triggering an avoidable recession",
+          "body": "阅读长主句时先剥离中间的定语从句（that keeps tightening ... tame），就能秒看清主干 a central bank risks triggering ...；前句用情态动词 may（可能）准确体现时滞的不确定性，不把经验规律说死。"
+        }
+      ]
+    },
+    "p6s1": {
+      "translation": "同样重要的是，要认清利率压根儿修不好的那些问题。",
+      "plainExplain": "说白了：除了“慢半拍”，利率工具还有个更根本的天花板——有些麻烦它根本就管不着！这句用倒装开头把注意力拉到末段核心：诚实划清货币政策的真实能力边界。",
+      "readingSteps": [
+        {
+          "role": "表语前置倒装开头",
+          "en": "Just as important is",
+          "zh": "同样重要的是"
+        },
+        {
+          "role": "动名词短语作真正主语（内嵌 what 从句）",
+          "en": "recognizing what interest rates cannot fix at all.",
+          "zh": "认清利率根本无法修复哪些问题。"
+        }
+      ],
+      "vocab": [
+        {
+          "word": "recognize",
+          "pos": "v.",
+          "zh": "认清；正视（局限性）",
+          "note": "此处不是“认出某张脸”，而是强调理性承认政策工具的边界"
+        }
+      ],
+      "phrases": [
+        {
+          "en": "just as important",
+          "zh": "同样重要的",
+          "note": "与前段“政策时滞”并列，表示本段“能力边界”分量不相上下"
+        },
+        {
+          "en": "not ... at all",
+          "zh": "根本不；压根儿不（否定句中强力强调）",
+          "note": "否定句末的 at all 意为“一点儿也不”，彻底排除利率对纯粹供给故障的直接疗效"
+        }
+      ],
+      "grammar": [
+        {
+          "label": "形容词表语前置引起的全部倒装 + what 宾语从句",
+          "tag": "重点复现",
+          "focus": "Just as important is recognizing what interest rates cannot fix at all",
+          "body": "正常语序为 Recognizing what ... is just as important；把表语 Just as important 提至句首并把系动词 is 放在主语之前，既衔接上段又避免头重脚轻；what 在从句中作 fix 的宾语，意为“那些利率完全修不好的东西”。"
+        }
+      ]
+    },
+    "p6s2": {
+      "translation": "更高的借贷成本能通过促使家庭和企业少花钱来给总需求降温，却变不出多余的油井，疏通不了拥堵的港口，也种不出被旱灾毁掉的庄稼。",
+      "plainExplain": "说白了：如果物价涨是因为打仗断了石油、港口堵船或者大旱粮食减产，央行把利率加到天上去，难道地底下就会自己冒石油、农田里就会立刻长麦子吗？绝对不会！这句用三个极接地气的画面，一秒讲透“需求端工具”和“供给端短缺”的根本区别。",
+      "readingSteps": [
+        {
+          "role": "第一分句主干",
+          "en": "Higher borrowing costs cool aggregate demand",
+          "zh": "更高的借贷成本能给总需求降温，"
+        },
+        {
+          "role": "方式状语（by + 动名词）",
+          "en": "by nudging households and businesses to spend less,",
+          "zh": "靠的是促使家庭和企业减少开支，"
+        },
+        {
+          "role": "yet 转折分句（三项并列动词）",
+          "en": "yet they cannot drill extra oil wells, clear jammed ports, or regrow drought-hit crops.",
+          "zh": "但它们既钻不出更多油井，也清不通拥堵的港口，更重新长不出受旱灾打击的庄稼。"
+        }
+      ],
+      "vocab": [
+        {
+          "word": "nudge",
+          "pos": "v.",
+          "zh": "轻推；温和促使",
+          "note": "此处不是强制禁止消费，而是通过提高成本温和推动人们少花钱"
+        },
+        {
+          "word": "jammed",
+          "pos": "adj.",
+          "zh": "堵塞瘫痪的",
+          "note": "clear jammed ports 让人立刻想到疫情期间全球集装箱港口大堵船推高运费的真实场景"
+        }
+      ],
+      "phrases": [
+        {
+          "en": "aggregate demand",
+          "zh": "总需求（全社会消费、投资与支出总和）",
+          "note": "宏观经济学基石术语，正是央行利率政策真正能够直接调节的对象"
+        },
+        {
+          "en": "drought-hit crops",
+          "zh": "遭受旱灾打击的农作物",
+          "note": "名词 + 过去分词构成的复合形容词，简洁精炼，指气候引发的食品供给冲击"
+        }
+      ],
+      "grammar": [
+        {
+          "label": "cannot 统领三项并列动词原形（排比限定）",
+          "tag": "指代",
+          "focus": "yet they cannot drill extra oil wells, clear jammed ports, or regrow drought-hit crops",
+          "body": "代词 they 精准回指前面的复数主语 Higher borrowing costs；情态动词否定 cannot 同时管辖 drill、clear 和 regrow 三个并列动词（否定句列举用 or 而非 and），用三连排比直截了当地点出利率管不到的真实供给缺口。"
+        }
+      ]
+    },
+    "p6s3": {
+      "translation": "当通胀源于供给冲击而非失控的消费热潮时，决策官员便陷入残酷的两难：要么任由高通胀预期扎根，要么不惜以大量失业为代价硬生生压垮需求。",
+      "plainExplain": "说白了：遇到油价飙升或供应链断裂这类供给冲击时，央行最憋屈——不管吧，大家以为物价永远要涨，纷纷要求涨工资、商店跟着再涨价，通胀就彻底刹不住车了；狠狠加息吧，又只能靠把大家买东西的钱压瘪、逼企业裁员来强行按住物价，怎么选都要流血！",
+      "readingSteps": [
+        {
+          "role": "When 条件从句（含 rather than 对比）",
+          "en": "When inflation stems from a supply shock rather than runaway spending,",
+          "zh": "当通胀源于供给冲击而非失控的消费支出时，"
+        },
+        {
+          "role": "主句主干",
+          "en": "officials face a harsh dilemma:",
+          "zh": "政策官员就面临一个残酷的两难："
+        },
+        {
+          "role": "冒号后并列二选一解释",
+          "en": "let high inflation expectations take root, or crush demand at the cost of lost jobs.",
+          "zh": "要么放任高通胀预期生根发芽，要么以丧失大量工作岗位为代价强行压垮需求。"
+        }
+      ],
+      "vocab": [
+        {
+          "word": "runaway",
+          "pos": "adj.",
+          "zh": "脱缰失控的",
+          "note": "runaway spending 指需求极度过热、停不下来的消费狂潮，与 supply shock 形成对照"
+        },
+        {
+          "word": "dilemma",
+          "pos": "n.",
+          "zh": "进退两难的困境",
+          "note": "强调无论选左还是选右，都必须承受沉重代价，不存在无痛完美解"
+        }
+      ],
+      "phrases": [
+        {
+          "en": "stem from",
+          "zh": "源于；由……引起",
+          "note": "比 come from 更正式精准，用来追溯通胀背后的真实病因"
+        },
+        {
+          "en": "supply shock",
+          "zh": "供给冲击（能源、粮食或供应链突发短缺）",
+          "note": "宏观经济学核心术语，往往同时带来物价上涨与产出下滑（滞胀风险）"
+        },
+        {
+          "en": "take root",
+          "zh": "扎根；根深蒂固",
+          "note": "形容一旦公众和企业深信高通胀会长期持续，之后再想压低通胀代价就会成倍上升"
+        },
+        {
+          "en": "at the cost of",
+          "zh": "以……为代价",
+          "note": "精准标明强行压低总需求所要付出的真实就业代价"
+        }
+      ],
+      "grammar": [
+        {
+          "label": "rather than 病因对照 + 冒号后并列动词原形展开两难选项",
+          "tag": "重点复现",
+          "focus": "officials face a harsh dilemma: let high inflation expectations take root, or crush demand at the cost of lost jobs",
+          "body": "前句用 A rather than B 切清供给型通胀与需求型通胀的本质区别；冒号后用动词原形短语 let ... take root 与 crush ... 以 or 连接，直接摊开 dilemma 的两个痛苦选项，简洁有力。"
+        }
+      ]
+    },
+    "p6s4": {
+      "translation": "因此，利率政策是掌舵总需求的强力船舵，却不是包治百病、修理一切经济故障的万能扳手。",
+      "plainExplain": "说白了：全篇学完只需要记住这一句定海神针——央行利率管“花钱太多还是太少”非常管用，但它管不了石油绝产、管不了供应链卡壳，也不能指望它解决所有结构性经济毛病。这句以精准隐喻收束全课。",
+      "readingSteps": [
+        {
+          "role": "结论主句第一表语（肯定定位）",
+          "en": "Interest-rate policy is therefore a potent rudder for total demand,",
+          "zh": "因此，利率政策是掌舵总需求的强力船舵，"
+        },
+        {
+          "role": "否定并列第二表语（划清边界）",
+          "en": "not a universal wrench for every economic breakdown.",
+          "zh": "而并非修理一切经济故障的万能扳手。"
+        }
+      ],
+      "vocab": [
+        {
+          "word": "potent",
+          "pos": "adj.",
+          "zh": "强有力的；效力显著的",
+          "note": "比 powerful 更具专业书面质感，常形容药物或宏观政策工具的效力"
+        },
+        {
+          "word": "rudder",
+          "pos": "n.",
+          "zh": "船舵；方向舵",
+          "note": "呼应 P1 的 steer（掌舵），精准比喻利率只能调大方向、且转向带时滞"
+        },
+        {
+          "word": "wrench",
+          "pos": "n.",
+          "zh": "扳手（修机械的工具）",
+          "note": "universal wrench 即“万能扳手”，强调利率治不了每一种经济毛病"
+        }
+      ],
+      "phrases": [
+        {
+          "en": "total demand",
+          "zh": "总需求（同义呼应前文 aggregate demand）",
+          "note": "用更浅白的表达再次点明货币政策的真实发力点"
+        },
+        {
+          "en": "economic breakdown",
+          "zh": "经济故障；系统性失灵",
+          "note": "涵盖供应链断裂、生产率停滞或金融泡沫等超出单纯利率能力范围的问题"
+        }
+      ],
+      "grammar": [
+        {
+          "label": "A, not B 并列对比表语结构作全篇收束",
+          "tag": "限定词避坑",
+          "focus": "a potent rudder for total demand, not a universal wrench for every economic breakdown",
+          "body": "副词 therefore 汇总全文证据作结；系动词 is 后用“肯定定位（a potent rudder for ...）, not 否定边界（a universal wrench for ...）”的平行名词结构，既肯定威力又严守边界，结构工整有力。"
+        }
+      ]
+    }
+  },
+  "visuals": [
+    {
+      "id": "taylor-rate-sandbox",
+      "title": "泰勒规则与央行利率操控台：亲手测试“泰勒原则”与零利率下限",
+      "kind": "interactive",
+      "badge": "利率策略沙盒",
+      "anchorPara": "P3",
+      "summary": "切换历史情景或拖动「通胀率」与「产出缺口」滑块，实时计算 Taylor (1993) 基准名义利率与实际利率；再试着关闭「泰勒原则」看看加息慢于通胀时实际利率为何不升反降、火上浇油！",
+      "height": 430,
+      "css": "\n.tlab{display:flex;flex-direction:column;gap:10px;padding:10px;color:var(--foreground);font-family:-apple-system,BlinkMacSystemFont,'PingFang SC',sans-serif;}\n.presets{display:flex;flex-wrap:wrap;gap:6px;}\n.pbtn{min-height:34px;padding:5px 10px;border-radius:8px;border:1px solid var(--border);background:var(--card);color:var(--muted-foreground);font-size:11.5px;font-weight:650;cursor:pointer;}\n.pbtn.on{background:var(--primary);border-color:var(--primary);color:var(--primary-foreground);}\n.sliders{display:grid;grid-template-columns:1fr 1fr;gap:8px;}\n@media (max-width:440px){.sliders{grid-template-columns:1fr;}}\n.ctrl{padding:8px 10px;border-radius:9px;border:1px solid var(--border);background:var(--card);display:flex;flex-direction:column;gap:4px;}\n.ctrl-hd{display:flex;justify-content:space-between;font-size:11.5px;font-weight:600;}\n.ctrl input[type=range]{width:100%;accent-color:var(--primary);cursor:pointer;}\n.mode-bar{display:flex;align-items:center;justify-content:space-between;gap:8px;flex-wrap:wrap;}\n.tp-btn{min-height:34px;padding:5px 12px;border-radius:999px;border:1px solid var(--success);background:color-mix(in srgb,var(--success) 14%,var(--card));color:var(--success);font-size:11.5px;font-weight:700;cursor:pointer;}\n.tp-btn.off{border-color:var(--error);background:color-mix(in srgb,var(--error) 14%,var(--card));color:var(--error);}\n.kpis{display:grid;grid-template-columns:repeat(3,1fr);gap:6px;}\n.kpi{padding:8px 6px;border-radius:9px;border:1px solid var(--border);background:color-mix(in srgb,var(--secondary) 55%,var(--card));text-align:center;}\n.kpi small{display:block;font-size:10px;color:var(--muted-foreground);margin-bottom:2px;}\n.kpi strong{font-size:14px;font-variant-numeric:tabular-nums;}\n.channels{display:grid;grid-template-columns:repeat(3,1fr);gap:6px;}\n.ch{padding:7px 8px;border-radius:8px;border:1px solid var(--border);background:var(--card);display:flex;flex-direction:column;gap:4px;}\n.ch-name{font-size:10.5px;font-weight:700;color:var(--muted-foreground);}\n.ch-val{font-size:11.5px;font-weight:700;}\n.bar-bg{height:6px;border-radius:99px;background:var(--secondary);overflow:hidden;}\n.bar-fill{height:100%;border-radius:99px;transition:width .2s,background .2s;}\n.msg{padding:9px 11px;border-radius:9px;border-left:3px solid var(--primary);background:color-mix(in srgb,var(--primary) 9%,transparent);font-size:11.8px;line-height:1.58;}\n.msg.ok{border-left-color:var(--success);background:color-mix(in srgb,var(--success) 10%,transparent);}\n.msg.warn{border-left-color:var(--warning);background:color-mix(in srgb,var(--warning) 12%,transparent);}\n.msg.bad{border-left-color:var(--error);background:color-mix(in srgb,var(--error) 10%,transparent);}\n.note{font-size:10.5px;color:var(--muted-foreground);margin:0;line-height:1.45;}\n",
+      "html": "\n<div class=\"tlab\">\n  <div class=\"presets\" role=\"group\" aria-label=\"选择宏观情景\">\n    <button type=\"button\" class=\"pbtn\" data-pi=\"2.0\" data-y=\"0.0\">温和均衡 (π=2%, y=0%)</button>\n    <button type=\"button\" class=\"pbtn on\" data-pi=\"6.0\" data-y=\"2.0\">高通胀过热 (类 2022)</button>\n    <button type=\"button\" class=\"pbtn\" data-pi=\"0.5\" data-y=\"-4.0\">深度衰退 / 零下限 (类 2012)</button>\n  </div>\n\n  <div class=\"sliders\">\n    <div class=\"ctrl\">\n      <div class=\"ctrl-hd\"><span>当前通胀率 π（目标 2%）</span><strong id=\"piVal\">6.0%</strong></div>\n      <input type=\"range\" id=\"piRange\" min=\"0\" max=\"8\" step=\"0.5\" value=\"6\">\n    </div>\n    <div class=\"ctrl\">\n      <div class=\"ctrl-hd\"><span>经济产出缺口 y（冷 − / 热 +）</span><strong id=\"yVal\">+2.0%</strong></div>\n      <input type=\"range\" id=\"yRange\" min=\"-4\" max=\"4\" step=\"0.5\" value=\"2\">\n    </div>\n  </div>\n\n  <div class=\"mode-bar\">\n    <button type=\"button\" class=\"tp-btn\" id=\"tpBtn\" aria-pressed=\"true\">已遵循泰勒原则：通胀每涨 1%，加息 1.5%</button>\n    <span class=\"note\">点左侧按钮切换“违背原则”对比</span>\n  </div>\n\n  <div class=\"kpis\">\n    <div class=\"kpi\"><small>规则算出名义利率 i</small><strong id=\"nomStat\">11.0%</strong></div>\n    <div class=\"kpi\"><small>央行实际执行利率（≥0）</small><strong id=\"effStat\">11.0%</strong></div>\n    <div class=\"kpi\"><small>实际利率 r = 利率 − 通胀</small><strong id=\"realStat\">+5.0%</strong></div>\n  </div>\n\n  <div class=\"channels\">\n    <div class=\"ch\">\n      <span class=\"ch-name\">① 房贷与企业融资</span>\n      <span class=\"ch-val\" id=\"ch1Txt\">显著收紧</span>\n      <div class=\"bar-bg\"><div class=\"bar-fill\" id=\"ch1Bar\" style=\"width:80%;background:var(--error);\"></div></div>\n    </div>\n    <div class=\"ch\">\n      <span class=\"ch-name\">② 股票与房产估值</span>\n      <span class=\"ch-val\" id=\"ch2Txt\">明显承压</span>\n      <div class=\"bar-bg\"><div class=\"bar-fill\" id=\"ch2Bar\" style=\"width:75%;background:var(--warning);\"></div></div>\n    </div>\n    <div class=\"ch\">\n      <span class=\"ch-name\">③ 本币汇率与进口</span>\n      <span class=\"ch-val\" id=\"ch3Txt\">走强 / 压低进口价</span>\n      <div class=\"bar-bg\"><div class=\"bar-fill\" id=\"ch3Bar\" style=\"width:78%;background:var(--primary);\"></div></div>\n    </div>\n  </div>\n\n  <div class=\"msg\" id=\"verdict\"></div>\n  <p class=\"note\">公式采用 Taylor (1993) 基准系数：i = 2 + π + 0.5(π − 2) + 0.5y（中性实际利率 r* = 2%，通胀目标 π* = 2%）。违背模式改为名义加息系数 0.6（小于 1）以教学演示实际利率反降的机制。</p>\n</div>\n",
+      "js": "\nconst presets = document.querySelectorAll('.pbtn');\nconst piRange = document.getElementById('piRange');\nconst yRange = document.getElementById('yRange');\nconst tpBtn = document.getElementById('tpBtn');\nconst piVal = document.getElementById('piVal');\nconst yVal = document.getElementById('yVal');\nconst nomStat = document.getElementById('nomStat');\nconst effStat = document.getElementById('effStat');\nconst realStat = document.getElementById('realStat');\nconst ch1Txt = document.getElementById('ch1Txt');\nconst ch2Txt = document.getElementById('ch2Txt');\nconst ch3Txt = document.getElementById('ch3Txt');\nconst ch1Bar = document.getElementById('ch1Bar');\nconst ch2Bar = document.getElementById('ch2Bar');\nconst ch3Bar = document.getElementById('ch3Bar');\nconst verdict = document.getElementById('verdict');\n\nlet followTP = true;\n\nfunction render() {\n  const pi = parseFloat(piRange.value);\n  const y = parseFloat(yRange.value);\n  piVal.textContent = pi.toFixed(1) + '%';\n  yVal.textContent = (y >= 0 ? '+' : '') + y.toFixed(1) + '%';\n\n  tpBtn.classList.toggle('off', !followTP);\n  tpBtn.setAttribute('aria-pressed', String(followTP));\n  tpBtn.textContent = followTP\n    ? '已遵循泰勒原则：通胀每涨 1%，加息 1.5%'\n    : '已违背泰勒原则：通胀每涨 1%，仅加息 0.6%';\n\n  // Taylor (1993): i = r* + pi + 0.5(pi - pi*) + 0.5y = 2 + 1.5*pi - 1 + 0.5y\n  // Violating TP: nominal response 0.6 * (pi - 2) from baseline 4%\n  const rawNom = followTP\n    ? 2 + pi + 0.5 * (pi - 2) + 0.5 * y\n    : 4 + 0.6 * (pi - 2) + 0.5 * y;\n  const zlbHit = rawNom <= 0;\n  const effNom = Math.max(0, rawNom);\n  const realRate = effNom - pi;\n\n  nomStat.textContent = rawNom.toFixed(1) + '%';\n  effStat.textContent = zlbHit ? '0.0%（触底）' : effNom.toFixed(1) + '%';\n  realStat.textContent = (realRate >= 0 ? '+' : '') + realRate.toFixed(1) + '%';\n\n  const tightScore = Math.max(8, Math.min(96, Math.round(50 + (realRate - 2) * 14)));\n  if (realRate >= 2.8) {\n    ch1Txt.textContent = '成本大升 · 抑制买房建厂';\n    ch2Txt.textContent = '股房估值明显承压';\n    ch3Txt.textContent = '本币走强 · 压低进口价';\n    ch1Bar.style.background = 'var(--error)';\n    ch2Bar.style.background = 'var(--warning)';\n    ch3Bar.style.background = 'var(--primary)';\n  } else if (realRate <= 0.8) {\n    ch1Txt.textContent = '借贷便宜 · 刺激消费投资';\n    ch2Txt.textContent = '支撑股票与房产估值';\n    ch3Txt.textContent = '本币偏弱 · 利好出口';\n    ch1Bar.style.background = 'var(--success)';\n    ch2Bar.style.background = 'var(--success)';\n    ch3Bar.style.background = 'var(--primary)';\n  } else {\n    ch1Txt.textContent = '接近中性 · 融资平稳';\n    ch2Txt.textContent = '估值基本稳定';\n    ch3Txt.textContent = '汇率大致均衡';\n    ch1Bar.style.background = 'var(--primary)';\n    ch2Bar.style.background = 'var(--primary)';\n    ch3Bar.style.background = 'var(--primary)';\n  }\n  ch1Bar.style.width = tightScore + '%';\n  ch2Bar.style.width = Math.max(12, Math.min(94, tightScore - 4)) + '%';\n  ch3Bar.style.width = Math.max(12, Math.min(94, tightScore - 2)) + '%';\n\n  if (!followTP && pi >= 3.5) {\n    realStat.style.color = 'var(--error)';\n    verdict.className = 'msg bad';\n    verdict.innerHTML = '<strong>反效果警报（违背泰勒原则！）：</strong>通胀升至 <strong>' + pi.toFixed(1) + '%</strong>，但名义加息幅度小于通胀涨幅，导致真实借贷利率反而跌至 <strong>' + (realRate >= 0 ? '+' : '') + realRate.toFixed(1) + '%</strong>！借钱反而更划算，等于给过热经济火上浇油。';\n  } else if (zlbHit) {\n    realStat.style.color = 'var(--warning)';\n    verdict.className = 'msg warn';\n    verdict.innerHTML = '<strong>触发“零利率下限”（ZLB）：</strong>泰勒规则要求名义利率降至 <strong>' + rawNom.toFixed(1) + '%</strong>，但常规利率卡在 0% 动弹不得！此时央行须启用 <strong>前瞻指引</strong>（如德拉吉 2012 承诺）与 <strong>量化宽松（QE）</strong> 直接压低长期利率。';\n  } else if (realRate >= 2.8) {\n    realStat.style.color = 'var(--success)';\n    verdict.className = 'msg ok';\n    verdict.innerHTML = '<strong>有效踩刹车（遵循泰勒原则）：</strong>名义利率跑赢通胀升幅，把实际利率抬升到 <strong>+' + realRate.toFixed(1) + '%</strong>（高于 2% 中性水平），通过三大通道给过热需求降温——但须谨记 Friedman 政策时滞，防踩过头！';\n  } else if (realRate < 1.5 && pi <= 2.5) {\n    realStat.style.color = 'var(--primary)';\n    verdict.className = 'msg';\n    verdict.innerHTML = '<strong>常规踩油门（降息托底）：</strong>通胀温和而经济偏冷，央行将实际利率压低至 <strong>' + (realRate >= 0 ? '+' : '') + realRate.toFixed(1) + '%</strong>，降低房贷与企业融资成本以提振总需求。';\n  } else {\n    realStat.style.color = 'var(--foreground)';\n    verdict.className = 'msg ok';\n    verdict.innerHTML = '<strong>接近中性均衡状态：</strong>通胀贴近 2% 目标且产出平稳，政策利率维持在中性水平附近，既不额外刺激也不过度压制需求。试试拖动通胀滑块或点击切换“违背泰勒原则”！';\n  }\n}\n\npresets.forEach(btn => {\n  btn.addEventListener('click', () => {\n    presets.forEach(b => b.classList.toggle('on', b === btn));\n    piRange.value = btn.dataset.pi;\n    yRange.value = btn.dataset.y;\n    render();\n  });\n});\n[piRange, yRange].forEach(el => el.addEventListener('input', () => {\n  presets.forEach(b => b.classList.remove('on'));\n  render();\n}));\ntpBtn.addEventListener('click', () => { followTP = !followTP; render(); });\nrender();\n"
+    },
+    {
+      "id": "monetary-transmission-svg",
+      "title": "央行利率传导三通道、政策时滞与供给冲击边界",
+      "kind": "svg",
+      "badge": "传导机制图谱",
+      "anchorPara": "P5",
+      "summary": "上半部分追踪单一短期政策利率如何沿三条实体渠道传导至总需求与通胀；下半部分结合 2022–2023 年美国加息实例与 Friedman (1961) 时滞规律，标出利率政策管得到与管不到的硬边界。",
+      "svg": "<svg viewBox=\"0 0 560 365\" xmlns=\"http://www.w3.org/2000/svg\" font-family=\"-apple-system,BlinkMacSystemFont,'PingFang SC',sans-serif\">\n  <defs>\n    <marker id=\"m-pri\" viewBox=\"0 0 10 10\" refX=\"8\" refY=\"5\" markerWidth=\"6\" markerHeight=\"6\" orient=\"auto-start-reverse\">\n      <path d=\"M 0 1 L 10 5 L 0 9 z\" fill=\"var(--primary)\"/>\n    </marker>\n    <marker id=\"m-warn\" viewBox=\"0 0 10 10\" refX=\"8\" refY=\"5\" markerWidth=\"6\" markerHeight=\"6\" orient=\"auto-start-reverse\">\n      <path d=\"M 0 1 L 10 5 L 0 9 z\" fill=\"var(--warning)\"/>\n    </marker>\n  </defs>\n\n  <!-- Top Policy Rate Node -->\n  <rect x=\"115\" y=\"10\" width=\"330\" height=\"42\" rx=\"10\" fill=\"var(--primary)\" fill-opacity=\"0.12\" stroke=\"var(--primary)\" stroke-opacity=\"0.55\"/>\n  <text x=\"280\" y=\"28\" text-anchor=\"middle\" font-size=\"12.5\" font-weight=\"700\" fill=\"var(--primary)\">央行核心杠杆：短期政策利率（+ 前瞻指引 / QE）</text>\n  <text x=\"280\" y=\"44\" text-anchor=\"middle\" font-size=\"10.2\" fill=\"var(--muted-foreground)\">例如美联储准备金余额利率；加息超过 1:1 才能抬高实际利率（泰勒原则）</text>\n\n  <!-- Three Branch Arrows -->\n  <path d=\"M 190 52 L 96 76\" fill=\"none\" stroke=\"var(--primary)\" stroke-width=\"1.5\" marker-end=\"url(#m-pri)\"/>\n  <line x1=\"280\" y1=\"52\" x2=\"280\" y2=\"76\" stroke=\"var(--primary)\" stroke-width=\"1.5\" marker-end=\"url(#m-pri)\"/>\n  <path d=\"M 370 52 L 464 76\" fill=\"none\" stroke=\"var(--primary)\" stroke-width=\"1.5\" marker-end=\"url(#m-pri)\"/>\n\n  <!-- Channel 1 -->\n  <rect x=\"16\" y=\"78\" width=\"164\" height=\"82\" rx=\"9\" fill=\"var(--card)\" stroke=\"var(--border)\"/>\n  <text x=\"98\" y=\"97\" text-anchor=\"middle\" font-size=\"11.8\" font-weight=\"700\" fill=\"var(--foreground)\">通道 1 · 借贷成本</text>\n  <text x=\"98\" y=\"115\" text-anchor=\"middle\" font-size=\"10.5\" fill=\"var(--muted-foreground)\">房贷与企业贷款利率上升</text>\n  <text x=\"98\" y=\"132\" text-anchor=\"middle\" font-size=\"10.5\" fill=\"var(--muted-foreground)\">→ 家庭推迟买房</text>\n  <text x=\"98\" y=\"148\" text-anchor=\"middle\" font-size=\"10.5\" fill=\"var(--muted-foreground)\">→ 企业搁置新建工厂</text>\n\n  <!-- Channel 2 -->\n  <rect x=\"198\" y=\"78\" width=\"164\" height=\"82\" rx=\"9\" fill=\"var(--card)\" stroke=\"var(--border)\"/>\n  <text x=\"280\" y=\"97\" text-anchor=\"middle\" font-size=\"11.8\" font-weight=\"700\" fill=\"var(--foreground)\">通道 2 · 资产估值</text>\n  <text x=\"280\" y=\"115\" text-anchor=\"middle\" font-size=\"10.5\" fill=\"var(--muted-foreground)\">高利率压低股票与楼市估值</text>\n  <text x=\"280\" y=\"132\" text-anchor=\"middle\" font-size=\"10.5\" fill=\"var(--muted-foreground)\">→ 居民账面财富缩水</text>\n  <text x=\"280\" y=\"148\" text-anchor=\"middle\" font-size=\"10.5\" fill=\"var(--muted-foreground)\">→ 消费支出随之收敛</text>\n\n  <!-- Channel 3 -->\n  <rect x=\"380\" y=\"78\" width=\"164\" height=\"82\" rx=\"9\" fill=\"var(--card)\" stroke=\"var(--border)\"/>\n  <text x=\"462\" y=\"97\" text-anchor=\"middle\" font-size=\"11.8\" font-weight=\"700\" fill=\"var(--foreground)\">通道 3 · 汇率与贸易</text>\n  <text x=\"462\" y=\"115\" text-anchor=\"middle\" font-size=\"10.5\" fill=\"var(--muted-foreground)\">国内高收益吸引外资流入</text>\n  <text x=\"462\" y=\"132\" text-anchor=\"middle\" font-size=\"10.5\" fill=\"var(--muted-foreground)\">→ 本币升值、出口变贵</text>\n  <text x=\"462\" y=\"148\" text-anchor=\"middle\" font-size=\"10.5\" fill=\"var(--muted-foreground)\">→ 进口品更便宜压低通胀</text>\n\n  <!-- Converge to Lag Timeline -->\n  <line x1=\"98\" y1=\"160\" x2=\"210\" y2=\"182\" stroke=\"var(--warning)\" stroke-width=\"1.4\" marker-end=\"url(#m-warn)\"/>\n  <line x1=\"280\" y1=\"160\" x2=\"280\" y2=\"182\" stroke=\"var(--warning)\" stroke-width=\"1.4\" marker-end=\"url(#m-warn)\"/>\n  <line x1=\"462\" y1=\"160\" x2=\"350\" y2=\"182\" stroke=\"var(--warning)\" stroke-width=\"1.4\" marker-end=\"url(#m-warn)\"/>\n\n  <!-- Friedman Lag Box -->\n  <rect x=\"16\" y=\"184\" width=\"528\" height=\"78\" rx=\"9\" fill=\"var(--warning)\" fill-opacity=\"0.10\" stroke=\"var(--warning)\" stroke-opacity=\"0.5\"/>\n  <text x=\"28\" y=\"203\" font-size=\"12\" font-weight=\"700\" fill=\"var(--foreground)\">现实阻力：漫长且多变的政策时滞（Friedman 1961 × 2022–2023 美国实证）</text>\n  <!-- Timeline bar -->\n  <line x1=\"34\" y1=\"227\" x2=\"524\" y2=\"227\" stroke=\"var(--border)\" stroke-width=\"3\" stroke-linecap=\"round\"/>\n  <circle cx=\"66\" cy=\"227\" r=\"5.5\" fill=\"var(--primary)\"/>\n  <text x=\"66\" y=\"245\" text-anchor=\"middle\" font-size=\"10\" font-weight=\"650\" fill=\"var(--primary)\">当天：市场预期秒动</text>\n  <circle cx=\"235\" cy=\"227\" r=\"5.5\" fill=\"var(--warning)\"/>\n  <text x=\"235\" y=\"245\" text-anchor=\"middle\" font-size=\"10\" font-weight=\"650\" fill=\"var(--foreground)\">数月内：楼市成交迅速冰封</text>\n  <circle cx=\"440\" cy=\"227\" r=\"5.5\" fill=\"var(--error)\"/>\n  <text x=\"440\" y=\"245\" text-anchor=\"middle\" font-size=\"10\" font-weight=\"650\" fill=\"var(--error)\">一年+：服务通胀才迟缓降温</text>\n  <text x=\"534\" y=\"203\" text-anchor=\"end\" font-size=\"10\" fill=\"var(--error)\">警惕踩刹车过猛</text>\n\n  <!-- Bottom Boundary Comparison -->\n  <rect x=\"16\" y=\"274\" width=\"256\" height=\"80\" rx=\"9\" fill=\"var(--success)\" fill-opacity=\"0.09\" stroke=\"var(--success)\" stroke-opacity=\"0.45\"/>\n  <text x=\"28\" y=\"293\" font-size=\"11.8\" font-weight=\"700\" fill=\"var(--success)\">✓ 利率擅长的：需求端掌舵</text>\n  <text x=\"28\" y=\"311\" font-size=\"10.5\" fill=\"var(--foreground)\">• 消费与投资过热 → 加息降温</text>\n  <text x=\"28\" y=\"327\" font-size=\"10.5\" fill=\"var(--foreground)\">• 信心不足与衰退 → 降息 / 前瞻指引 / QE</text>\n  <text x=\"28\" y=\"343\" font-size=\"10\" fill=\"var(--muted-foreground)\">例：2012 德拉吉一语压低意西国债收益率</text>\n\n  <rect x=\"288\" y=\"274\" width=\"256\" height=\"80\" rx=\"9\" fill=\"var(--error)\" fill-opacity=\"0.09\" stroke=\"var(--error)\" stroke-opacity=\"0.48\"/>\n  <text x=\"300\" y=\"293\" font-size=\"11.8\" font-weight=\"700\" fill=\"var(--error)\">× 利率修不好的：纯供给冲击</text>\n  <text x=\"300\" y=\"311\" font-size=\"10.5\" fill=\"var(--foreground)\">• 钻不出石油、清不通堵港、长不出旱灾庄稼</text>\n  <text x=\"300\" y=\"327\" font-size=\"10.5\" fill=\"var(--foreground)\">• 陷入残酷两难：纵容高通胀预期 vs</text>\n  <text x=\"300\" y=\"343\" font-size=\"10.5\" fill=\"var(--error)\">  硬压总需求、以大量失业换取物价回落</text>\n</svg>"
+    }
+  ],
+  "queued": true,
+  "answers": {},
+  "notes": [],
+  "addedAt": "2026-12-21T00:33:36.260786+08:00"
+}

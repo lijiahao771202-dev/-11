@@ -1,0 +1,1534 @@
+{
+  "id": "knowledge-economics-012",
+  "title": "Tax Incidence: When the Tax Bill Names the Seller, Who Actually Pays?",
+  "level": "经济学 · 第 12 课",
+  "subtitle": "公共经济学 · 法定税负、经济归宿与市场弹性博弈",
+  "knowledgeCourse": "economics",
+  "exam": {
+    "type": "other"
+  },
+  "authorship": {
+    "assistant": "Antigravity"
+  },
+  "source": {
+    "kind": "original",
+    "materialLabel": "公共经济学 · 法定归宿、经济归宿、转嫁与工资刚性",
+    "passageLabel": "第 12 课｜税收归宿：税单写在卖家头上，最后到底是谁在掏钱？",
+    "publisher": "参考 Seiler, Tuchman & Yao (2021 JMR)、Saez, Schoefer & Seim (2019 AER)、美国 1990 年奢侈游艇税与 1993 年废除史实及 CORE Econ",
+    "library": [
+      {
+        "url": "https://doi.org/10.1177/0022243720969401",
+        "label": "Seiler, Tuchman & Yao (2021, JMR) · The Impact of Soda Taxes: Pass-Through, Tax Avoidance, and Nutritional Effects"
+      },
+      {
+        "url": "https://doi.org/10.1257/aer.20171937",
+        "label": "Saez, Schoefer & Seim (2019, AER) · Payroll Taxes, Firm Behavior, and Rent Sharing: Evidence from a Young Workers' Tax Cut in Sweden"
+      },
+      {
+        "url": "https://www.core-econ.org/",
+        "label": "CORE Econ · The Economy 2.0 (Taxes, Price Elasticity, and Tax Incidence)"
+      }
+    ],
+    "setNumberNote": "本课串联 1990 年美国 10% 豪华游艇税重创造船工人并于 1993 年废除的历史教训、费城每盎司 1.5 美分含糖饮料税约 97% 货架转嫁与跨界囤货实证（Seiler 等 2021，JMR），以及瑞典青年工资税减免因职场公平规范与工资刚性打破“税收不变性”定理的顶刊发现（Saez 等 2019，AER）。"
+  },
+  "paragraphs": [
+    {
+      "label": "P1",
+      "sentences": [
+        {
+          "sid": "p1s1",
+          "html": "In 1990, the U.S. Congress enacted a 10 percent federal luxury tax on yachts priced above $100,000, confident that wealthy buyers would shoulder the bill."
+        },
+        {
+          "sid": "p1s2",
+          "html": "Lawmakers quickly received a humbling lesson in how markets actually redistribute taxes."
+        },
+        {
+          "sid": "p1s3",
+          "html": "Rich customers simply purchased boats abroad, held onto their older vessels, or spent their cash on untaxed luxuries, causing U.S. yacht sales to plunge."
+        },
+        {
+          "sid": "p1s4",
+          "html": "Rather than soaking millionaires, the levy slammed thousands of blue-collar shipbuilders, welders, and painters across coastal boatyards until Congress repealed it in 1993."
+        }
+      ]
+    },
+    {
+      "label": "P2",
+      "sentences": [
+        {
+          "sid": "p2s1",
+          "html": "That yacht fiasco captures the central divide in public economics between statutory incidence and economic incidence."
+        },
+        {
+          "sid": "p2s2",
+          "html": "Statutory incidence merely names the party legally required to mail the check to the tax office, whereas economic incidence tracks whose real purchasing power actually shrinks."
+        },
+        {
+          "sid": "p2s3",
+          "html": "In competitive markets, the side with fewer substitutes and higher switching costs absorbs the bulk of a tax, while the more flexible side dodges it."
+        },
+        {
+          "sid": "p2s4",
+          "html": "Economists call that escape hatch price elasticity: yacht buyers had highly elastic demand and walked away effortlessly, leaving specialized shipyards with nowhere to pivot overnight."
+        }
+      ]
+    },
+    {
+      "label": "P3",
+      "sentences": [
+        {
+          "sid": "p3s1",
+          "html": "Now watch the mirror-image elasticity pattern unfold at the grocery checkout."
+        },
+        {
+          "sid": "p3s2",
+          "html": "In 2017, Philadelphia introduced a 1.5-cent-per-ounce tax on sweetened beverages, collecting the money legally from beverage distributors rather than retail shoppers."
+        },
+        {
+          "sid": "p3s3",
+          "html": "Analyzing store-level scanner data across the region, Stephan Seiler, Anna Tuchman, and Song Yao (2021) found that sellers passed roughly 97 percent of the tax straight through into retail shelf prices."
+        },
+        {
+          "sid": "p3s4",
+          "html": "Almost one-for-one pass-through happened because distributors run on thin margins and can cut local shipments, whereas neighborhood soda shoppers had no untaxed twin sitting on the next shelf."
+        }
+      ]
+    },
+    {
+      "label": "P4",
+      "sentences": [
+        {
+          "sid": "p4s1",
+          "html": "Even near-total pass-through, however, did not mean city residents quietly swallowed the higher price without fighting back."
+        },
+        {
+          "sid": "p4s2",
+          "html": "Seiler and his coauthors documented that sales of taxed drinks inside Philadelphia plunged by roughly 46 percent once the new shelf prices took hold."
+        },
+        {
+          "sid": "p4s3",
+          "html": "Yet that steep local drop masked an easy geographic loophole: many households simply drove to suburban supermarkets just outside city limits to stock up on untaxed soda."
+        },
+        {
+          "sid": "p4s4",
+          "html": "Once cross-border shopping was factored in, roughly half of the city's volume decline leaked outside the border, showing how proximity to untaxed rivals reshapes demand elasticity."
+        }
+      ]
+    },
+    {
+      "label": "P5",
+      "sentences": [
+        {
+          "sid": "p5s1",
+          "html": "Standard textbooks go one step further and claim tax invariance: whether a payroll tax is billed to employers or workers, market wages supposedly adjust to reach the exact same split."
+        },
+        {
+          "sid": "p5s2",
+          "html": "Real labor markets recently blew a giant hole in that tidy textbook theorem."
+        },
+        {
+          "sid": "p5s3",
+          "html": "In a 2019 study, Emmanuel Saez, Benjamin Schoefer, and David Seim examined Sweden's sharp payroll-tax cut for employers hiring workers aged 26 and under."
+        },
+        {
+          "sid": "p5s4",
+          "html": "Under simple competitive theory, the employer savings should have flowed straight into higher take-home pay for young workers—yet their net wages barely budged relative to slightly older coworkers."
+        },
+        {
+          "sid": "p5s5",
+          "html": "Instead, employers kept much of the initial windfall, used the extra cash to expand hiring and investment, and later shared firm-wide profits across workers of all ages."
+        }
+      ]
+    },
+    {
+      "label": "P6",
+      "sentences": [
+        {
+          "sid": "p6s1",
+          "html": "Why did Sweden's real-world tax cut defy the clean classroom diagram?"
+        },
+        {
+          "sid": "p6s2",
+          "html": "Inside actual workplaces, fairness norms and rigid pay scales prevent managers from paying a 25-year-old dramatically more than a 27-year-old doing the exact same job."
+        },
+        {
+          "sid": "p6s3",
+          "html": "When wage rigidities block instant pay adjustments, statutory labels suddenly matter because the side that legally receives the cut holds onto the cash first."
+        },
+        {
+          "sid": "p6s4",
+          "html": "Figuring out who truly pays a tax therefore demands two checks: first, who has the easier exit through elasticity, and second, whether workplace norms or sticky prices jam the textbook adjustment."
+        }
+      ]
+    }
+  ],
+  "questions": [],
+  "sentenceAnalysis": {
+    "p1s1": {
+      "translation": "1990 年，美国国会颁布了一项针对售价 10 万美元以上游艇的 10% 联邦奢侈税，自信满满地以为富豪买家会扛下这笔税单。",
+      "plainExplain": "说白了，1990 年美国国会心想“买得起十万美元游艇的都是大富豪，收 10% 奢侈税肯定精准刮在富人身上”。这句一上来就抛出最经典的税收翻车史实。",
+      "readingSteps": [
+        {
+          "role": "时间与主句主干",
+          "en": "In 1990, the U.S. Congress enacted a 10 percent federal luxury tax",
+          "zh": "1990 年，美国国会颁布了一项 10% 的联邦奢侈税"
+        },
+        {
+          "role": "介词短语+过去分词定语",
+          "en": "on yachts priced above $100,000,",
+          "zh": "征收对象是售价高于 10 万美元的游艇，"
+        },
+        {
+          "role": "形容词短语作伴随状语",
+          "en": "confident that wealthy buyers would shoulder the bill.",
+          "zh": "并确信富裕买家会扛下这笔税单。"
+        }
+      ],
+      "vocab": [
+        {
+          "word": "enact",
+          "pos": "v.",
+          "zh": "颁布；立法通过",
+          "note": "正式立法动词，比 pass 更具法案正式生效的语感"
+        },
+        {
+          "word": "shoulder",
+          "pos": "v.",
+          "zh": "承担；扛下（费用或责任）",
+          "note": "熟词作动词！shoulder the bill / burden 是公共财政与新闻高频表达"
+        }
+      ],
+      "phrases": [
+        {
+          "en": "luxury tax",
+          "zh": "奢侈品税",
+          "note": "按直觉瞄准高收入人群的特定消费税"
+        },
+        {
+          "en": "priced above $100,000",
+          "zh": "定价高于 10 万美元的",
+          "note": "过去分词短语后置修饰 yachts，等价于 which were priced above $100,000"
+        },
+        {
+          "en": "shoulder the bill",
+          "zh": "扛下账单；承担税负",
+          "note": "形象对应中文里“谁来买单/掏钱”"
+        }
+      ],
+      "grammar": [
+        {
+          "label": "形容词短语 confident that... 作原因/伴随状语",
+          "tag": "省略陷阱",
+          "focus": "confident that wealthy buyers would shoulder the bill",
+          "body": "逗号后的 confident that... 实质上是省略了主语与系动词的形容词状语结构（相当于 being confident that...），用来点明国会立法的心理预期，其中 would 体现站在 1990 年当时的将来预测。"
+        }
+      ]
+    },
+    "p1s2": {
+      "translation": "立法者很快领教了一堂令人汗颜的现实课：市场究竟是如何重新分配税负的。",
+      "plainExplain": "说白了，法案一落地现实就狠狠给国会上了一课——税单上写谁的名字，根本由不得政客拍板决定谁真掏钱。这句用极短的转折桥段拉满悬念。",
+      "readingSteps": [
+        {
+          "role": "主语与谓语",
+          "en": "Lawmakers quickly received a humbling lesson",
+          "zh": "立法者很快上了一堂令人自省的课，"
+        },
+        {
+          "role": "in 介词+how 宾语从句",
+          "en": "in how markets actually redistribute taxes.",
+          "zh": "关于市场究竟是如何重新分配税负的。"
+        }
+      ],
+      "vocab": [
+        {
+          "word": "humbling",
+          "pos": "adj.",
+          "zh": "令人汗颜的；让人收起傲慢的",
+          "note": "与上句 confident（自信满满）形成精准反差"
+        },
+        {
+          "word": "redistribute",
+          "pos": "v.",
+          "zh": "重新分配；再度转嫁",
+          "note": "re-（重新）+ distribute（分配），指市场通过价格变动把税负重新甩给另一方"
+        }
+      ],
+      "phrases": [
+        {
+          "en": "a humbling lesson in",
+          "zh": "一堂关于……的深刻教训",
+          "note": "lesson in + 名词或从句，表示“在某个领域吃瘪长记性”"
+        }
+      ],
+      "grammar": [
+        {
+          "label": "介词 in 后接 how 引导的名词性宾语从句",
+          "tag": "从句嵌套",
+          "focus": "a humbling lesson in how markets actually redistribute taxes",
+          "body": "英语中 how 引导的从句可以直接跟在介词 in 后面作介词宾语，整体后置修饰 lesson；注意从句内部使用陈述语序 markets actually redistribute，不要误译成疑问句。"
+        }
+      ]
+    },
+    "p1s3": {
+      "translation": "富豪客户干脆跑到海外买船、继续用旧游艇，或者把钱花在不征税的奢侈品上，直接导致美国游艇销量暴跌。",
+      "plainExplain": "说白了，富人根本没必要硬吃这 10% 的税：大不了去欧洲或加勒比买船，或者先玩旧船、转头买私人飞机或名表，结果美国本土游艇订单断崖式下跌。这句用三个并列动作画出买家的“逃生通道”。",
+      "readingSteps": [
+        {
+          "role": "主语与三项并列谓语",
+          "en": "Rich customers simply purchased boats abroad, held onto their older vessels, or spent their cash on untaxed luxuries,",
+          "zh": "富豪客户干脆去海外买船、继续留着旧船，或者把钱花在免税奢侈品上，"
+        },
+        {
+          "role": "现在分词结果状语",
+          "en": "causing U.S. yacht sales to plunge.",
+          "zh": "导致美国游艇销量暴跌。"
+        }
+      ],
+      "vocab": [
+        {
+          "word": "vessel",
+          "pos": "n.",
+          "zh": "船只；舰艇（较正式）",
+          "note": "同义替换 yacht/boat 避免重复；在医学里指血管，在航海里指船只"
+        },
+        {
+          "word": "plunge",
+          "pos": "v.",
+          "zh": "骤降；暴跌",
+          "note": "形象形容销量像跳水一样垂直下坠"
+        }
+      ],
+      "phrases": [
+        {
+          "en": "hold onto",
+          "zh": "继续留着；不换新（守住旧物）",
+          "note": "动词短语，hold 的过去式为 held，别把 onto 看散"
+        },
+        {
+          "en": "spend ... on ...",
+          "zh": "把钱花在……上",
+          "note": "展示高收入买家的跨品类替代选择"
+        },
+        {
+          "en": "cause ... to plunge",
+          "zh": "导致……暴跌",
+          "note": "cause + 宾语 + to do，引出买家撤退对本土销量的直接冲击"
+        }
+      ],
+      "grammar": [
+        {
+          "label": "三动词平行结构 + 现在分词 causing 作自然结果状语",
+          "tag": "重点复现",
+          "focus": "purchased boats abroad, held onto their older vessels, or spent their cash on untaxed luxuries, causing U.S. yacht sales to plunge",
+          "body": "主语 Rich customers 一气带动三个一般过去时谓语 purchased、held onto 和 spent，列举买家的三大替代选项；逗号后的 causing... 总结前面所有回避行为共同导致的市场恶果。"
+        }
+      ]
+    },
+    "p1s4": {
+      "translation": "这项税款非但没有向百万富翁“薅到羊毛”，反而重创了沿海造船厂成千上万名蓝领造船工、焊工和油漆工，直到国会于 1993 年将其废除。",
+      "plainExplain": "说白了，富人拍拍屁股走了，订单没了之后最先丢饭碗的反而是船厂里的普通工人——造船的、焊钢板的、刷漆的全跟着遭殃，闹到最后国会只好在 1993 年灰溜溜把税废了。这句把翻车结局一次落锤。",
+      "readingSteps": [
+        {
+          "role": "否定对比状语",
+          "en": "Rather than soaking millionaires,",
+          "zh": "与其说是向百万富翁征重税，"
+        },
+        {
+          "role": "主句主干",
+          "en": "the levy slammed thousands of blue-collar shipbuilders, welders, and painters across coastal boatyards",
+          "zh": "这项税款反而重创了沿海造船厂成千上万名蓝领造船工、焊工和油漆工，"
+        },
+        {
+          "role": "until 时间终点从句",
+          "en": "until Congress repealed it in 1993.",
+          "zh": "直到国会在 1993 年将它废除。"
+        }
+      ],
+      "vocab": [
+        {
+          "word": "soak",
+          "pos": "v.",
+          "zh": "向……榨取重税；痛宰（口语/财经隐喻）",
+          "note": "熟词僻义！soak the rich 是英文财政辩论经典表达，意为“猛收富人的税”"
+        },
+        {
+          "word": "levy",
+          "pos": "n.",
+          "zh": "税款；征税项目",
+          "note": "与 tax 同义替换，指政府强制征收的款项"
+        },
+        {
+          "word": "repeal",
+          "pos": "v.",
+          "zh": "废除（法律或税种）",
+          "note": "与首句 enact（立法颁布）正好构成一对反义动词"
+        }
+      ],
+      "phrases": [
+        {
+          "en": "rather than",
+          "zh": "非但没有……反而；而不是",
+          "note": "接动名词 soaking，与主句 slammed 形成辛辣反讽"
+        },
+        {
+          "en": "thousands of",
+          "zh": "成千上万的",
+          "note": "点明受损的是大量普通工薪群体而非寥寥几位船厂老板"
+        }
+      ],
+      "grammar": [
+        {
+          "label": "Rather than 动名词对比 + until 引导结果终止从句",
+          "tag": "指代",
+          "focus": "Rather than soaking millionaires, the levy slammed thousands of blue-collar shipbuilders, welders, and painters across coastal boatyards until Congress repealed it in 1993",
+          "body": "句首 Rather than soaking... 的逻辑主语与主句主语 the levy 一致；结尾 until 从句中的代词 it 精确回指 the levy（这项游艇奢侈税），说明这场政策乌龙持续了三年才收场。"
+        }
+      ]
+    },
+    "p2s1": {
+      "translation": "这场游艇税闹剧精准呈现了公共经济学最核心的分野：法定税收归宿与经济税收归宿。",
+      "plainExplain": "说白了，这个惨案直接引出了今天最重要的一对概念——税法条文写着“谁交税”是一回事，现实里“谁真肉疼”是另一回事。这句从具体故事正式提炼出学科核心框架。",
+      "readingSteps": [
+        {
+          "role": "主句主干",
+          "en": "That yacht fiasco captures the central divide in public economics",
+          "zh": "那场游艇税闹剧精准捕捉了公共经济学中最核心的分野"
+        },
+        {
+          "role": "between A and B 介词定语",
+          "en": "between statutory incidence and economic incidence.",
+          "zh": "即法定税收归宿与经济税收归宿之间的区别。"
+        }
+      ],
+      "vocab": [
+        {
+          "word": "fiasco",
+          "pos": "n.",
+          "zh": "彻底失败；惨败闹剧",
+          "note": "语气生动，准确形容原本想劫富却重创工人的政策翻车"
+        },
+        {
+          "word": "statutory",
+          "pos": "adj.",
+          "zh": "法定的；成文法规定的",
+          "note": "来自 statute（法规），statutory incidence 指法律名义上的纳税人"
+        },
+        {
+          "word": "incidence",
+          "pos": "n.",
+          "zh": "（税收的）归宿；最终落点",
+          "note": "熟词僻义！医学里指发病率，公共经济学里专指 tax incidence（税负最终落在谁头上）"
+        }
+      ],
+      "phrases": [
+        {
+          "en": "statutory incidence",
+          "zh": "法定税收归宿（名义纳税人）",
+          "note": "法律规定负责把税款上缴税务局的一方"
+        },
+        {
+          "en": "economic incidence",
+          "zh": "经济税收归宿（实际负税人）",
+          "note": "市场价格调整完毕后，实际福利或收入缩水的一方"
+        }
+      ],
+      "grammar": [
+        {
+          "label": "capture 抽象主语用法 + between A and B 后置修饰 divide",
+          "tag": "重点复现",
+          "focus": "captures the central divide in public economics between statutory incidence and economic incidence",
+          "body": "动词 capture 此处意为“精准刻画/体现”；名词 divide（分野/区别）后面先接范围介词短语 in public economics，再接 between A and B 说明对立的双方概念。"
+        }
+      ]
+    },
+    "p2s2": {
+      "translation": "法定归宿只是点出法律要求哪一方把支票寄给税务局，而经济归宿追踪的才是到底谁的真实购买力缩水了。",
+      "plainExplain": "说白了，法定归宿就像外卖账单上写着谁负责把钱交给平台，但经济归宿才管这笔钱最后是从卖家利润里扣的，还是商家涨价从你钱包里掏的。这句用一句对照把两个专业词彻底讲透。",
+      "readingSteps": [
+        {
+          "role": "前半对比分句",
+          "en": "Statutory incidence merely names the party legally required to mail the check to the tax office,",
+          "zh": "法定归宿只是指明法律要求把支票寄给税务局的那一方，"
+        },
+        {
+          "role": "whereas 转折对比分句",
+          "en": "whereas economic incidence tracks whose real purchasing power actually shrinks.",
+          "zh": "而经济归宿追踪的才是谁的真实购买力实际缩水了。"
+        }
+      ],
+      "vocab": [
+        {
+          "word": "party",
+          "pos": "n.",
+          "zh": "（交易或法律中的）一方当事人",
+          "note": "熟词僻义！在法律和经济学中常指买方或卖方，切勿误译为派对"
+        },
+        {
+          "word": "shrink",
+          "pos": "v.",
+          "zh": "缩水；变小",
+          "note": "此处作不及物动词，主语是 whose real purchasing power"
+        }
+      ],
+      "phrases": [
+        {
+          "en": "mail the check",
+          "zh": "寄出税款支票（形象指代依法缴税动作）",
+          "note": "欧美经济学教材经典比喻，区分“名义交钱动作”与“真实财富损失”"
+        },
+        {
+          "en": "purchasing power",
+          "zh": "购买力（实打实能买到多少东西）",
+          "note": "衡量买家或卖家真实生活水平受损的核心标尺"
+        }
+      ],
+      "grammar": [
+        {
+          "label": "过去分词短语后置定语 + whereas 强对比 + whose 宾语从句",
+          "tag": "从句嵌套",
+          "focus": "the party legally required to mail the check to the tax office, whereas economic incidence tracks whose real purchasing power actually shrinks",
+          "body": "legally required to mail... 是过去分词短语后置修饰 the party（等价于 who is legally required to...）；whereas 构成严格对照，右侧 tracks 后接由 whose 引导的宾语从句，突出“究竟谁真正变穷”。"
+        }
+      ]
+    },
+    "p2s3": {
+      "translation": "在竞争性市场里，替代选择更少、转换成本更高的那一方会扛下绝大部分税负，而更灵活的一方则能金蝉脱壳。",
+      "plainExplain": "说白了，征税之后就像买卖双方在拔河，谁退路少、离了这笔买卖活不下去，税就压在谁身上；谁掉头就能换别的买或卖，谁就能把税甩掉。这句直接给出决定税负归宿的第一条铁律。",
+      "readingSteps": [
+        {
+          "role": "前提条件状语",
+          "en": "In competitive markets,",
+          "zh": "在竞争性市场中，"
+        },
+        {
+          "role": "主句第一分句（缺乏弹性方）",
+          "en": "the side with fewer substitutes and higher switching costs absorbs the bulk of a tax,",
+          "zh": "替代品更少、转换成本更高的那一方会吸收绝大部分税负，"
+        },
+        {
+          "role": "while 对比分句（富有弹性方）",
+          "en": "while the more flexible side dodges it.",
+          "zh": "而更灵活的那一方则会避开它。"
+        }
+      ],
+      "vocab": [
+        {
+          "word": "substitute",
+          "pos": "n.",
+          "zh": "替代品；替代选择",
+          "note": "微观经济学核心词，替代品越多，需求越有弹性，就越容易躲开涨价"
+        },
+        {
+          "word": "dodge",
+          "pos": "v.",
+          "zh": "躲开；绕开（税负或成本）",
+          "note": "动词生动形象，强调并非违法偷税，而是通过退出交易合法避开负担"
+        }
+      ],
+      "phrases": [
+        {
+          "en": "switching costs",
+          "zh": "转换成本（改买别家或转行所需的代价）",
+          "note": "买家的转换成本低就容易跑，卖家的专用厂房转换成本高就只能硬扛"
+        },
+        {
+          "en": "the bulk of",
+          "zh": "……的绝大部分；大头",
+          "note": "数量比例高频短语，精准表达“不是百分之百，但扛走了大头”"
+        }
+      ],
+      "grammar": [
+        {
+          "label": "介词短语 with 后置修饰主语 + while 对照 + it 回指",
+          "tag": "指代",
+          "focus": "the side with fewer substitutes and higher switching costs absorbs the bulk of a tax, while the more flexible side dodges it",
+          "body": "主语中心词是单数 the side，因此要跨过复数名词 substitutes 和 costs 把谓语配成单数 absorbs；后半句 while 表鲜明对比，句末代词 it 精确回指前面的 a tax。"
+        }
+      ]
+    },
+    "p2s4": {
+      "translation": "经济学家把这种逃生通道称为“价格弹性”：游艇买家的需求弹性极高，可以毫不费力地转身离场，却让专业造船厂一夜之间无处转型。",
+      "plainExplain": "说白了，买游艇不是刚需，富人说不买就不买，需求弹性大到惊人；可造船厂的船坞、模具和熟练焊工不可能一觉醒来改做面包，供给极度缺乏弹性，只能硬吃苦果。这句用价格弹性把首段游艇案例彻底收口。",
+      "readingSteps": [
+        {
+          "role": "主句主干（定义术语）",
+          "en": "Economists call that escape hatch price elasticity:",
+          "zh": "经济学家把那种逃生通道称为价格弹性："
+        },
+        {
+          "role": "冒号后主干（买家高弹性）",
+          "en": "yacht buyers had highly elastic demand and walked away effortlessly,",
+          "zh": "游艇买家拥有极高弹性的需求，毫不费力地转身离场，"
+        },
+        {
+          "role": "现在分词结果状语（卖家无退路）",
+          "en": "leaving specialized shipyards with nowhere to pivot overnight.",
+          "zh": "让专业船厂一夜之间无处可转。"
+        }
+      ],
+      "vocab": [
+        {
+          "word": "elasticity",
+          "pos": "n.",
+          "zh": "弹性（价格变动时买卖量退缩的敏感度）",
+          "note": "elastic demand = 需求富有弹性（一涨价就大幅少买），与上文“退路多”无缝衔接"
+        },
+        {
+          "word": "pivot",
+          "pos": "v.",
+          "zh": "转型；调转方向",
+          "note": "商业高频词，指工厂或企业临时改做别的产品线"
+        }
+      ],
+      "phrases": [
+        {
+          "en": "escape hatch",
+          "zh": "逃生舱口；退路",
+          "note": "极其形象的隐喻，帮读者一秒秒懂“弹性”的本质就是退出交易的难易度"
+        },
+        {
+          "en": "walk away",
+          "zh": "转身离场；放弃交易",
+          "note": "与第 11 课收尾遥相呼应，贯通限价与税收两大主题"
+        },
+        {
+          "en": "nowhere to pivot",
+          "zh": "无处转型；没有退路",
+          "note": "nowhere + 不定式作后置定语，刻画专业化资产被锁死的困境"
+        }
+      ],
+      "grammar": [
+        {
+          "label": "call + 宾语 + 宾补 + leaving sb. with... 结果状语",
+          "tag": "重点复现",
+          "focus": "leaving specialized shipyards with nowhere to pivot overnight",
+          "body": "前段 call that escape hatch price elasticity 中 that escape hatch 回指上句的替代空间；冒号后用 leaving + 宾语 + with 介词短语作结果状语，清晰点明买家撤退给船厂留下的被动局面。"
+        }
+      ]
+    },
+    "p3s1": {
+      "translation": "现在，让我们到超市收银台看看完全相反的弹性格局是如何上演的。",
+      "plainExplain": "说白了，游艇案是“买家逃了、卖家扛雷”；接下来去超市买瓶汽水，形势刚好倒过来。这句简短有力地把读者带进第二个重磅实证案例。",
+      "readingSteps": [
+        {
+          "role": "祈使句主干",
+          "en": "Now watch the mirror-image elasticity pattern unfold",
+          "zh": "现在看那套镜像相反的弹性格局如何展开"
+        },
+        {
+          "role": "地点状语",
+          "en": "at the grocery checkout.",
+          "zh": "就在超市收银台前。"
+        }
+      ],
+      "vocab": [
+        {
+          "word": "unfold",
+          "pos": "v.",
+          "zh": "展开；逐步上演",
+          "note": "watch + 宾语 + 动词原形（不带 to），表示目睹全过程发生"
+        },
+        {
+          "word": "checkout",
+          "pos": "n.",
+          "zh": "收银台；结账处",
+          "note": "指日常零售购物现场，与富豪游艇展厅形成鲜明生活反差"
+        }
+      ],
+      "phrases": [
+        {
+          "en": "mirror-image",
+          "zh": "镜像相反的；正好倒过来的",
+          "note": "复合形容词，提示本段买家与卖家的强弱位置完全互换"
+        }
+      ],
+      "grammar": [
+        {
+          "label": "感官动词 watch + 宾语 + 省略 to 的不定式宾补",
+          "tag": "省略陷阱",
+          "focus": "watch the mirror-image elasticity pattern unfold at the grocery checkout",
+          "body": "感官动词 watch 后接复合宾语时，动作动词 unfold 必须用不带 to 的原形（主动语态），意为“看着这一镜像弹性格局徐徐展开”，阅读时不要把 unfold 误判为第二个并列祈使句。"
+        }
+      ]
+    },
+    "p3s2": {
+      "translation": "2017 年，费城对含糖饮料开征每盎司 1.5 美分的税，法律规定向饮料分销商而非零售顾客征收这笔钱。",
+      "plainExplain": "说白了，费城政府当年特意把含糖饮料税的税单开给了批发分销商，字面上看起来没直接找超市顾客要钱。这句先交代清楚费城汽水税的“法定归宿”。",
+      "readingSteps": [
+        {
+          "role": "时间与主句主干",
+          "en": "In 2017, Philadelphia introduced a 1.5-cent-per-ounce tax on sweetened beverages,",
+          "zh": "2017 年，费城对含糖饮料开征每盎司 1.5 美分的税，"
+        },
+        {
+          "role": "现在分词伴随说明",
+          "en": "collecting the money legally from beverage distributors rather than retail shoppers.",
+          "zh": "依法向饮料分销商而非零售消费者收取这笔税款。"
+        }
+      ],
+      "vocab": [
+        {
+          "word": "sweetened",
+          "pos": "adj.",
+          "zh": "含糖的；加了甜味剂的",
+          "note": "费城该税种同时覆盖含糖汽水与代糖饮料，因此用 sweetened beverages"
+        },
+        {
+          "word": "distributor",
+          "pos": "n.",
+          "zh": "分销商；批发商",
+          "note": "处于厂商和零售超市之间的中游环节，是法案规定的法定纳税人"
+        }
+      ],
+      "phrases": [
+        {
+          "en": "1.5-cent-per-ounce",
+          "zh": "每盎司 1.5 美分的（约合一罐 12 盎司汽水加税 18 美分）",
+          "note": "连字符复合数词短语作定语时，单位词 cent 和 ounce 均用单数"
+        },
+        {
+          "en": "rather than",
+          "zh": "而非；而不是",
+          "note": "清晰对比法定纳税人（分销商）与实际终端买家（零售顾客）"
+        }
+      ],
+      "grammar": [
+        {
+          "label": "复合数词定语单数规则 + collecting 现在分词补充说明",
+          "tag": "数量表达",
+          "focus": "a 1.5-cent-per-ounce tax on sweetened beverages, collecting the money legally from beverage distributors rather than retail shoppers",
+          "body": "用连字符连成前置定语的 1.5-cent-per-ounce 里，尽管数字大于 1，名词 cent 仍须用单数形式；逗号后的 collecting... 补充交代这项税款的法定征收对象，为下句 97% 价格转嫁制造反差。"
+        }
+      ]
+    },
+    "p3s3": {
+      "translation": "斯特凡·塞勒、安娜·图赫曼和宋尧（2021）分析了该地区门店级的收银扫码数据后发现，卖方把大约 97% 的税款直接转嫁进了零售货架标价里。",
+      "plainExplain": "说白了，虽然税单寄给了分销商，但三位学者拿全城超市扫码数据一查，每征 1 块钱税，货架上的汽水就差不多涨了 9 毛 7——几乎原封不动甩给了买饮料的顾客！这句给出费城案例最核心的实证转嫁率。",
+      "readingSteps": [
+        {
+          "role": "现在分词方法状语",
+          "en": "Analyzing store-level scanner data across the region,",
+          "zh": "通过分析该地区门店级的扫码数据，"
+        },
+        {
+          "role": "主句主干",
+          "en": "Stephan Seiler, Anna Tuchman, and Song Yao (2021) found",
+          "zh": "塞勒、图赫曼与宋尧（2021）发现"
+        },
+        {
+          "role": "that 宾语从句",
+          "en": "that sellers passed roughly 97 percent of the tax straight through into retail shelf prices.",
+          "zh": "卖方把大约 97% 的税款直接转嫁进了零售货架价格中。"
+        }
+      ],
+      "vocab": [
+        {
+          "word": "scanner",
+          "pos": "n.",
+          "zh": "（超市收银）条码扫描仪",
+          "note": "scanner data 指超市结账时逐笔记录的真实零售价与销量，比问卷精确得多"
+        },
+        {
+          "word": "retail",
+          "pos": "adj.",
+          "zh": "零售的",
+          "note": "retail shelf prices 即消费者在货架上亲眼看到的标价"
+        }
+      ],
+      "phrases": [
+        {
+          "en": "pass ... straight through into ...",
+          "zh": "把……几乎原封不动地直接传导/转嫁进……",
+          "note": "pass-through（税收/成本转嫁）的动词拆分写法，straight 强调传导极干脆"
+        },
+        {
+          "en": "roughly 97 percent of",
+          "zh": "大约 97% 的……",
+          "note": "实证点估计，说明几乎达到 100% 全额转嫁"
+        }
+      ],
+      "grammar": [
+        {
+          "label": "动词短语拆分 pass + 宾语 + straight through into",
+          "tag": "重点复现",
+          "focus": "passed roughly 97 percent of the tax straight through into retail shelf prices",
+          "body": "本句将名词术语 pass-through 还原为动词结构 pass [宾语] through into [落点]；因为宾语 roughly 97 percent of the tax 较长，所以夹在动词 passed 和副词小品词 straight through 之间，阅读时要把 passed... through 看成一个整体动作。"
+        }
+      ]
+    },
+    "p3s4": {
+      "translation": "之所以出现几乎一比一的转嫁，是因为分销商本身利润微薄、可以减少本地供货，而社区超市里买汽水的顾客在旁边货架上找不到免税的同款替代品。",
+      "plainExplain": "说白了，批发商本来一箱水就赚点微利，不涨价就亏本，大不了少往费城发货（供给弹性高）；而下楼买瓶可乐解馋的市民，货架上所有含糖饮料一起征税，旁边没有免税平替（店内短期需求缺乏弹性），于是税几乎全落在标价里。这句讲透 97% 转嫁率背后的供需弹性原因。",
+      "readingSteps": [
+        {
+          "role": "主语与谓语",
+          "en": "Almost one-for-one pass-through happened",
+          "zh": "几乎一比一的完全转嫁之所以发生，"
+        },
+        {
+          "role": "because 原因从句（卖方弹性）",
+          "en": "because distributors run on thin margins and can cut local shipments,",
+          "zh": "是因为分销商靠薄利运转且可以削减本地供货，"
+        },
+        {
+          "role": "whereas 对比分句（买方受限）",
+          "en": "whereas neighborhood soda shoppers had no untaxed twin sitting on the next shelf.",
+          "zh": "而社区买汽水的顾客在隔壁货架上并没有免税的同款替代品。"
+        }
+      ],
+      "vocab": [
+        {
+          "word": "shipment",
+          "pos": "n.",
+          "zh": "货运量；配货量",
+          "note": "cut local shipments 指分销商把货调去别的城市，不必硬亏钱卖给费城"
+        },
+        {
+          "word": "twin",
+          "pos": "n.",
+          "zh": "一模一样的替代品（比喻）",
+          "note": "untaxed twin 形象指代“口感一样却免税的饮料”"
+        }
+      ],
+      "phrases": [
+        {
+          "en": "one-for-one",
+          "zh": "一比一的；等额对应的（税涨 1 分价涨 1 分）",
+          "note": "复合形容词，直观转述上句的 97% 转嫁率"
+        },
+        {
+          "en": "pass-through",
+          "zh": "（税负或成本）转嫁率；传导",
+          "note": "公共财政与产业组织学核心名词"
+        },
+        {
+          "en": "run on thin margins",
+          "zh": "靠微薄利润维持运转",
+          "note": "说明卖方根本没有利润垫去自己吞下税负"
+        }
+      ],
+      "grammar": [
+        {
+          "label": "because 原因从句内部嵌套 whereas 对比 + 现在分词定语",
+          "tag": "从句嵌套",
+          "focus": "because distributors run on thin margins and can cut local shipments, whereas neighborhood soda shoppers had no untaxed twin sitting on the next shelf",
+          "body": "because 统领整条因果解释，内部通过 whereas 并列对照卖方（可减供货）与买方（店内缺替代品）两条线索；句末 sitting on the next shelf 是现在分词短语后置修饰 no untaxed twin。"
+        }
+      ]
+    },
+    "p4s1": {
+      "translation": "然而，即便是近乎完全的价格转嫁，也并不意味着费城市民会默默咽下高价而不作反抗。",
+      "plainExplain": "说白了，超市把税全加到标价里，不代表市民就乖乖照单全收——人是有脚的、有车的！这句用转折自然开启下一层反转。",
+      "readingSteps": [
+        {
+          "role": "主语与插入转折词",
+          "en": "Even near-total pass-through, however,",
+          "zh": "然而，即使是近乎完全的转嫁，"
+        },
+        {
+          "role": "否定谓语与宾语从句",
+          "en": "did not mean city residents quietly swallowed the higher price",
+          "zh": "也并不意味着城市居民会默默咽下涨后的价格"
+        },
+        {
+          "role": "without 伴随状语",
+          "en": "without fighting back.",
+          "zh": "而毫不反抗。"
+        }
+      ],
+      "vocab": [
+        {
+          "word": "swallow",
+          "pos": "v.",
+          "zh": "默默忍受；硬着头皮接受（涨价/损失）",
+          "note": "熟词僻义！比 accept 更具“吃哑巴亏”的画面感"
+        }
+      ],
+      "phrases": [
+        {
+          "en": "near-total",
+          "zh": "近乎完全的；接近 100% 的",
+          "note": "精准回指上段 97% 的实证数字，措辞严密"
+        },
+        {
+          "en": "fight back",
+          "zh": "反击；采取对策应对",
+          "note": "在消费行为里指用脚投票、改变购买地点或少买"
+        }
+      ],
+      "grammar": [
+        {
+          "label": "Even 强调主语 + 省 that 宾语从句 + 双重否定语义",
+          "tag": "省略陷阱",
+          "focus": "did not mean city residents quietly swallowed the higher price without fighting back",
+          "body": "mean 后省略了宾语从句引导词 that；句中 did not mean... without fighting back 构成委婉双重否定，实际意思是“市民确实采取了明显反制行动”，引出下句高达 46% 的市内销量暴跌。"
+        }
+      ]
+    },
+    "p4s2": {
+      "translation": "塞勒及其合作者记录显示，新的货架标价一落地，费城市内的征税饮料销量就暴跌了大约 46%。",
+      "plainExplain": "说白了，标价一涨，费城城里超市的含糖饮料销量直接腰斩了一大半，掉了大约 46%。这句先亮出惊人的市内销量跌幅。",
+      "readingSteps": [
+        {
+          "role": "主句主干",
+          "en": "Seiler and his coauthors documented",
+          "zh": "塞勒及其合作者用数据记录到"
+        },
+        {
+          "role": "that 宾语从句",
+          "en": "that sales of taxed drinks inside Philadelphia plunged by roughly 46 percent",
+          "zh": "费城境内的征税饮料销量暴跌了大约 46%"
+        },
+        {
+          "role": "once 时间条件从句",
+          "en": "once the new shelf prices took hold.",
+          "zh": "一旦新的货架价格落地生效。"
+        }
+      ],
+      "vocab": [
+        {
+          "word": "document",
+          "pos": "v.",
+          "zh": "用数据/证据记录证实",
+          "note": "熟词作动词！学术论文高频词，比 show 更强调有扎实一手数据为凭"
+        }
+      ],
+      "phrases": [
+        {
+          "en": "plunge by roughly 46 percent",
+          "zh": "暴跌大约 46%",
+          "note": "介词 by 表下降幅度，roughly 标明统计估算值"
+        },
+        {
+          "en": "take hold",
+          "zh": "落地生根；正式站稳生效",
+          "note": "动词短语，指商家普遍完成调价、新价格全面生效"
+        }
+      ],
+      "grammar": [
+        {
+          "label": "sales of... 复数主语 + once 引导时间状语从句",
+          "tag": "数量表达",
+          "focus": "that sales of taxed drinks inside Philadelphia plunged by roughly 46 percent once the new shelf prices took hold",
+          "body": "宾语从句的主语中心词是 sales，后接两层介词定语 of taxed drinks 和 inside Philadelphia 限定商品与地理边界；注意这里明确限定了 inside Philadelphia（市内），已经悄悄为下句跨城逃逸埋下线索。"
+        }
+      ]
+    },
+    "p4s3": {
+      "translation": "然而，这一陡峭的本地跌幅掩盖了一个轻而易举的地理漏洞：许多家庭干脆开车去市区边界外的郊区超市，成箱囤购免税汽水。",
+      "plainExplain": "说白了，光看费城市内销量狂掉 46%，政府差点以为市民全都改喝白开水了；结果一查城外郊区超市发现，大家不过是周末开车多走十几分钟，跑到市界外面后备箱拉一箱免税可乐回来！这句拆穿了局部数据的幻觉。",
+      "readingSteps": [
+        {
+          "role": "主句主干",
+          "en": "Yet that steep local drop masked an easy geographic loophole:",
+          "zh": "然而，那次陡峭的本地跌幅掩盖了一个轻易可钻的地理漏洞："
+        },
+        {
+          "role": "冒号后解释主干",
+          "en": "many households simply drove to suburban supermarkets just outside city limits",
+          "zh": "许多家庭干脆开车去紧邻市区边界外的郊区超市，"
+        },
+        {
+          "role": "目的不定式",
+          "en": "to stock up on untaxed soda.",
+          "zh": "去大批囤购免税汽水。"
+        }
+      ],
+      "vocab": [
+        {
+          "word": "mask",
+          "pos": "v.",
+          "zh": "掩盖；遮住（真相）",
+          "note": "熟词作动词，说明表面漂亮的本地跌幅其实暗藏水分"
+        },
+        {
+          "word": "loophole",
+          "pos": "n.",
+          "zh": "漏洞；空子",
+          "note": "此处特指行政边界狭窄导致的 geographic loophole（跨界避税通道）"
+        }
+      ],
+      "phrases": [
+        {
+          "en": "city limits",
+          "zh": "市区边界；城市行政界线",
+          "note": "常以复数 limits 表示城市管辖边界线"
+        },
+        {
+          "en": "stock up on",
+          "zh": "大量囤购；备足（某物）",
+          "note": "三词动词短语，极生动地刻画开车去郊区成箱搬饮料的行为"
+        }
+      ],
+      "grammar": [
+        {
+          "label": "冒号解释同位句 + 副词 just 精准修饰介词短语",
+          "tag": "重点复现",
+          "focus": "suburban supermarkets just outside city limits to stock up on untaxed soda",
+          "body": "just outside city limits 中的 just 不是“仅仅”，而是“紧挨着、刚好在……外面”，凸显跨界采购成本极低；结尾 to stock up on... 作目的状语，完整解释开车出城的动机。"
+        }
+      ]
+    },
+    "p4s4": {
+      "translation": "一旦把跨界采购算进来，市内销量跌幅中大约有一半只是漏到了边界之外，这表明离免税竞争对手有多近会重塑需求弹性。",
+      "plainExplain": "说白了，城内少卖的那 46% 里，大概一半根本没戒掉糖，只是换到城外超市买了——所以一座城市越容易开车跨界，消费者的需求弹性就越大，地方单边征税就越容易漏水。这句把地理边界升华成弹性规律。",
+      "readingSteps": [
+        {
+          "role": "Once 条件从句（被动语态）",
+          "en": "Once cross-border shopping was factored in,",
+          "zh": "一旦把跨界购物算入统计，"
+        },
+        {
+          "role": "主句主干",
+          "en": "roughly half of the city's volume decline leaked outside the border,",
+          "zh": "市内销量降幅中大约一半只是漏到了边界之外，"
+        },
+        {
+          "role": "现在分词结果状语（含 how 从句）",
+          "en": "showing how proximity to untaxed rivals reshapes demand elasticity.",
+          "zh": "这展示了距离免税对手的远近如何重塑需求弹性。"
+        }
+      ],
+      "vocab": [
+        {
+          "word": "leak",
+          "pos": "v.",
+          "zh": "流失；漏出（指税基或消费外流）",
+          "note": "形象对应中文“消费外溢/税收漏水”"
+        },
+        {
+          "word": "proximity",
+          "pos": "n.",
+          "zh": "邻近；距离之近",
+          "note": "固定搭配 proximity to...，指费城居民离免税郊区商店极近的地理条件"
+        }
+      ],
+      "phrases": [
+        {
+          "en": "cross-border shopping",
+          "zh": "跨界采购；跨市/跨境购物",
+          "note": "地方消费税最经典的避税漏出渠道"
+        },
+        {
+          "en": "factor in",
+          "zh": "把……纳入考量；算进去",
+          "note": "动词短语，此处用于被动语态 was factored in，千万别把 in 当后面句子的介词"
+        }
+      ],
+      "grammar": [
+        {
+          "label": "动词短语被动式 was factored in + showing how 宾语从句",
+          "tag": "重点复现",
+          "focus": "Once cross-border shopping was factored in, roughly half of the city's volume decline leaked outside the border, showing how proximity to untaxed rivals reshapes demand elasticity",
+          "body": "factor in 是及物动词短语，变被动时介词 in 必须紧跟 factored 后面不能丢；主句末尾 showing... 是现在分词作总结性结果状语，其后 how 从句的主语是抽象单数名词 proximity，因此谓语用单数 reshapes。"
+        }
+      ]
+    },
+    "p5s1": {
+      "translation": "标准教科书甚至更进一步，宣称存在“税收不变性”：无论工资税账单开给雇主还是开给员工，市场工资据称都会自动调整，最终落到完全一样的分担比例上。",
+      "plainExplain": "说白了，传统教科书讲完弹性后还会放一句狠话：哪怕社保或工资税全写雇主交，老板也会压低工资转给你；全写员工交，员工也会要求涨薪，最后两边实际拿到手的钱一模一样，税单写谁毫无影响。这句先立好靶子，马上用瑞典实证把它打穿。",
+      "readingSteps": [
+        {
+          "role": "主句主干",
+          "en": "Standard textbooks go one step further and claim tax invariance:",
+          "zh": "标准教科书更进一步，宣称存在“税收不变性”："
+        },
+        {
+          "role": "whether...or... 让步从句",
+          "en": "whether a payroll tax is billed to employers or workers,",
+          "zh": "无论工资税是开账单给雇主还是给员工，"
+        },
+        {
+          "role": "冒号后结论主干",
+          "en": "market wages supposedly adjust to reach the exact same split.",
+          "zh": "市场工资据称都会调整到完全相同的分担比例。"
+        }
+      ],
+      "vocab": [
+        {
+          "word": "invariance",
+          "pos": "n.",
+          "zh": "不变性；结果恒定不变",
+          "note": "in-（不）+ variance（变化），tax invariance 指法定纳税人改变不影响最终经济归宿"
+        },
+        {
+          "word": "supposedly",
+          "pos": "adv.",
+          "zh": "据称；按理说（隐含作者即将提出质疑）",
+          "note": "极其重要的态度信号副词！看到 supposedly 就知道下文要反驳这个理论假设"
+        }
+      ],
+      "phrases": [
+        {
+          "en": "go one step further",
+          "zh": "更进一步；再往前推一步",
+          "note": "引出比基本弹性原则更强硬的理论推论"
+        },
+        {
+          "en": "payroll tax",
+          "zh": "工资税；薪资税（类似企业与员工按工资基数缴纳的社保税）",
+          "note": "现代国家财政收入支柱，常分为雇主缴纳与雇员代扣两部分"
+        },
+        {
+          "en": "be billed to",
+          "zh": "账单开给……；法定由……缴纳",
+          "note": "bill 作动词意为“向……开账单”"
+        }
+      ],
+      "grammar": [
+        {
+          "label": "whether A or B 引导让步状语从句 + supposedly 态度信号",
+          "tag": "限定词避坑",
+          "focus": "whether a payroll tax is billed to employers or workers, market wages supposedly adjust to reach the exact same split",
+          "body": "冒号后完整解释 tax invariance：whether... or... 引导无条件让步从句（不论开给谁）；主句故意插入副词 supposedly（据说/按理论推算），精准提示这是待检验的教科书假设而非既定事实。"
+        }
+      ]
+    },
+    "p5s2": {
+      "translation": "然而，真实的劳动力市场最近在这条工整的教科书定理上炸开了一个大洞。",
+      "plainExplain": "说白了，这套听起来特别优雅的“税单写谁都一样”定理，最近被真实世界的劳动力市场数据直接撞得粉碎。这句用极富画面感的短句承上启下。",
+      "readingSteps": [
+        {
+          "role": "主语与时间副词",
+          "en": "Real labor markets recently",
+          "zh": "真实的劳动力市场最近"
+        },
+        {
+          "role": "谓语与宾语",
+          "en": "blew a giant hole in that tidy textbook theorem.",
+          "zh": "在那条工整的教科书定理上轰开了一个大洞。"
+        }
+      ],
+      "vocab": [
+        {
+          "word": "tidy",
+          "pos": "adj.",
+          "zh": "整洁工整的；听起来无懈可击的（略带反讽）",
+          "note": "常用来形容纸面很完美但现实立不住的模型"
+        },
+        {
+          "word": "theorem",
+          "pos": "n.",
+          "zh": "定理；理论命题",
+          "note": "指上句提到的“法定归宿无关论 / 税收不变性定理”"
+        }
+      ],
+      "phrases": [
+        {
+          "en": "blow a giant hole in",
+          "zh": "把……撕开一道大口子；彻底击穿（某个论断）",
+          "note": "blow 的过去式为 blew，比 disprove 更鲜活有力"
+        }
+      ],
+      "grammar": [
+        {
+          "label": "不规则动词过去式 blew + 隐喻动宾搭配",
+          "tag": "重点复现",
+          "focus": "blew a giant hole in that tidy textbook theorem",
+          "body": "blew 是 blow 的一般过去式；that tidy textbook theorem 紧扣上句的 tax invariance，用指示代词 that 实现无缝衔接，简短有力地为下文的瑞典实证开场。"
+        }
+      ]
+    },
+    "p5s3": {
+      "translation": "在 2019 年的一项研究中，伊曼纽尔·赛斯、本杰明·舍费尔和大卫·塞姆考察了瑞典针对雇主雇用 26 岁及以下年轻员工所实施的大幅工资税减免。",
+      "plainExplain": "说白了，瑞典当年为了鼓励企业招年轻人，大幅砍掉了雇主给 26 岁及以下员工交的工资税；三位顶刊经济学家拿全国企业与个人税务数据，追踪这笔省下来的钱到底去了谁的口袋。这句引入本课第三个顶刊实证案例。",
+      "readingSteps": [
+        {
+          "role": "背景与主句主干",
+          "en": "In a 2019 study, Emmanuel Saez, Benjamin Schoefer, and David Seim examined",
+          "zh": "在 2019 年的一项研究中，赛斯、舍费尔与塞姆考察了"
+        },
+        {
+          "role": "宾语中心词与修饰",
+          "en": "Sweden's sharp payroll-tax cut for employers",
+          "zh": "瑞典给雇主的大幅工资税减免"
+        },
+        {
+          "role": "现在分词+过去分词多层后置定语",
+          "en": "hiring workers aged 26 and under.",
+          "zh": "针对的是雇用 26 岁及以下员工的雇主。"
+        }
+      ],
+      "vocab": [
+        {
+          "word": "sharp",
+          "pos": "adj.",
+          "zh": "大幅的；剧烈的",
+          "note": "sharp tax cut 指减税力度很大，所以信号清晰、方便识别真实归宿"
+        }
+      ],
+      "phrases": [
+        {
+          "en": "payroll-tax cut",
+          "zh": "工资税减免",
+          "note": "本例是减税而非加税，但遵循同一套税收归宿逻辑：看省下的钱落进谁兜里"
+        },
+        {
+          "en": "aged 26 and under",
+          "zh": "26 岁及以下的",
+          "note": "精准划定了政策覆盖的年龄切点，方便拿 27 岁以上同事做对照"
+        }
+      ],
+      "grammar": [
+        {
+          "label": "双层分词链式后置定语（hiring... aged...）",
+          "tag": "从句嵌套",
+          "focus": "employers hiring workers aged 26 and under",
+          "body": "employers 后紧接现在分词短语 hiring workers 作后置定语，而 workers 后又紧接过去分词短语 aged 26 and under 作第二层定语，环环相扣、用最少词数精准交代受惠人群边界。"
+        }
+      ]
+    },
+    "p5s4": {
+      "translation": "按照简单的竞争理论，雇主省下的税款本应直接流进年轻员工更高的到手工资里——然而与年龄稍长的同事相比，年轻人的净工资几乎纹丝不动。",
+      "plainExplain": "说白了，如果教科书是对的，公司少交了一大笔青年工资税，年轻人的实发工资理应立刻涨一截；结果瑞典全国数据一拉出来，25 岁年轻人的到手薪水和旁边 27 岁同事相比几乎一分没多涨！这句甩出最反直觉的实证反转。",
+      "readingSteps": [
+        {
+          "role": "理论前提状语",
+          "en": "Under simple competitive theory,",
+          "zh": "按照简单的竞争理论，"
+        },
+        {
+          "role": "虚拟语气主干（本应发生）",
+          "en": "the employer savings should have flowed straight into higher take-home pay for young workers—",
+          "zh": "雇主省下的钱本应直接流入年轻员工更高的到手薪资——"
+        },
+        {
+          "role": "破折号后反转事实",
+          "en": "yet their net wages barely budged relative to slightly older coworkers.",
+          "zh": "然而相对于年纪稍长的同事，他们的净工资几乎纹丝不动。"
+        }
+      ],
+      "vocab": [
+        {
+          "word": "budge",
+          "pos": "v.",
+          "zh": "微微挪动；松动（常用于否定或 barely 后）",
+          "note": "barely budged 非常地道，形容工资曲线几乎贴着零线没动弹"
+        },
+        {
+          "word": "net",
+          "pos": "adj.",
+          "zh": "净的；税后到手的",
+          "note": "net wages 即扣除税收后的实际到手工资，与前文 take-home pay 呼应"
+        }
+      ],
+      "phrases": [
+        {
+          "en": "should have done",
+          "zh": "按理本该发生（但现实并未发生）",
+          "note": "虚拟语气黄金信号！一看到 should have flowed，就知道后面必接反转"
+        },
+        {
+          "en": "take-home pay",
+          "zh": "实发工资；到手薪水",
+          "note": "比 net income 更口语直白，指真正打到员工银行卡里的钱"
+        },
+        {
+          "en": "relative to",
+          "zh": "相对于……；与……对照",
+          "note": "对照组是同公司里年龄只大一两岁、不享受减税的同事"
+        }
+      ],
+      "grammar": [
+        {
+          "label": "should have done 与现实相反的虚拟推断 + 破折号强转折",
+          "tag": "限定词避坑",
+          "focus": "the employer savings should have flowed straight into higher take-home pay for young workers—yet their net wages barely budged relative to slightly older coworkers",
+          "body": "should have flowed 明确表达“理论预言本该如此，实则落空”；破折号紧接 yet 抛出真实数据，其中 their 回指 young workers，barely budged 精准描述净工资几乎无变化，与理论预期形成刀锋般对照。"
+        }
+      ]
+    },
+    "p5s5": {
+      "translation": "相反，雇主先留下了这笔意外之财的大头，用多出来的现金扩大了招聘和投资，随后再把公司整体利润分给了公司里各个年龄段的员工。",
+      "plainExplain": "说白了，减税省下的真金白银先稳稳落进了公司账上，老板拿这笔活钱多招了年轻人、添置了设备，等公司赚钱盘子变大后，再把多出的利润通过全员涨薪分给了老老少少所有同事。这句把钱的真实流向交代得明明白白。",
+      "readingSteps": [
+        {
+          "role": "转折与第一谓语",
+          "en": "Instead, employers kept much of the initial windfall,",
+          "zh": "相反，雇主留下了这笔初始意外收益的大头，"
+        },
+        {
+          "role": "第二谓语与目的不定式",
+          "en": "used the extra cash to expand hiring and investment,",
+          "zh": "用多出的现金扩大招聘与投资，"
+        },
+        {
+          "role": "第三谓语（全员利润分享）",
+          "en": "and later shared firm-wide profits across workers of all ages.",
+          "zh": "随后再向公司里所有年龄段的员工分享了全公司范围的利润。"
+        }
+      ],
+      "vocab": [
+        {
+          "word": "windfall",
+          "pos": "n.",
+          "zh": "意外之财；政策红利带来的横财",
+          "note": "原指风吹落的果子，经济学常指政策突变带来的额外现金收益"
+        },
+        {
+          "word": "firm-wide",
+          "pos": "adj.",
+          "zh": "全公司范围的",
+          "note": "说明后续红利并没有只定向给 26 岁以下年轻人，而是由全公司员工共同分享"
+        }
+      ],
+      "phrases": [
+        {
+          "en": "much of",
+          "zh": "……中的很大一部分",
+          "note": "精准限定词，避免夸张成“一分不剩全被老板私吞”"
+        },
+        {
+          "en": "of all ages",
+          "zh": "各个年龄段的",
+          "note": "与前文只针对 26 岁以下员工的法定减税条款形成鲜明错位"
+        }
+      ],
+      "grammar": [
+        {
+          "label": "三阶段时序平行谓语（kept, used, and later shared）",
+          "tag": "重点复现",
+          "focus": "employers kept much of the initial windfall, used the extra cash to expand hiring and investment, and later shared firm-wide profits across workers of all ages",
+          "body": "主语 employers 串起三个按时间先后推进的过去式动词 kept → used → shared，完整还原了减税资金从“留存企业”到“扩招投资”再到“全员共享租金”的三步真实传导链。"
+        }
+      ]
+    },
+    "p6s1": {
+      "translation": "为什么瑞典这场真实的减税会违背干净利落的课堂图示？",
+      "plainExplain": "说白了，瑞典这个反常识结果到底是被什么现实阻力卡住了？这句用简短设问切入终段机理揭秘。",
+      "readingSteps": [
+        {
+          "role": "疑问词与助动词",
+          "en": "Why did Sweden's real-world tax cut",
+          "zh": "为什么瑞典的这场真实世界减税"
+        },
+        {
+          "role": "谓语与宾语",
+          "en": "defy the clean classroom diagram?",
+          "zh": "会违背那张干净利落的课堂示意图？"
+        }
+      ],
+      "vocab": [
+        {
+          "word": "defy",
+          "pos": "v.",
+          "zh": "违背；公然打破（预期或规则）",
+          "note": "比 break 更有“现实不听理论摆布”的张力"
+        }
+      ],
+      "phrases": [
+        {
+          "en": "real-world tax cut",
+          "zh": "真实世界的减税政策",
+          "note": "与后面的 classroom diagram 形成尖锐对照"
+        }
+      ],
+      "grammar": [
+        {
+          "label": "一般过去时特殊疑问句与修饰语对比",
+          "tag": "重点复现",
+          "focus": "Why did Sweden's real-world tax cut defy the clean classroom diagram",
+          "body": "主语用 real-world 修饰 tax cut，宾语用 clean classroom 修饰 diagram，短短 10 个词就把“真实制度摩擦”与“无摩擦纸面推演”的矛盾直接挑明。"
+        }
+      ]
+    },
+    "p6s2": {
+      "translation": "在真实的职场里，公平规范与僵化的薪资等级让经理不敢给干着完全相同工作的 25 岁员工开出比 27 岁同事高出一大截的薪水。",
+      "plainExplain": "说白了，你想象一下办公室画面：两个工位挨着干一模一样活的人，只因为 25 岁那位有政府减税，老板就给他多发 15% 工资，旁边 27 岁的老员工肯定当场炸锅！为了维持团队公平，企业根本没法定向给年轻人涨薪。这句直接点破背后的职场制度真相。",
+      "readingSteps": [
+        {
+          "role": "地点状语",
+          "en": "Inside actual workplaces,",
+          "zh": "在真实的职场内部，"
+        },
+        {
+          "role": "主句主干",
+          "en": "fairness norms and rigid pay scales prevent managers",
+          "zh": "公平规范和僵化的薪资等级会阻止管理者"
+        },
+        {
+          "role": "from 动名词结构（含比较与分词定语）",
+          "en": "from paying a 25-year-old dramatically more than a 27-year-old doing the exact same job.",
+          "zh": "给 25 岁员工开出远高于干着一模一样工作的 27 岁同事的薪水。"
+        }
+      ],
+      "vocab": [
+        {
+          "word": "norm",
+          "pos": "n.",
+          "zh": "规范；不成文的共识标准",
+          "note": "fairness norms 指员工心里默认的“同工同酬”底线"
+        },
+        {
+          "word": "rigid",
+          "pos": "adj.",
+          "zh": "僵化的；缺乏弹性的",
+          "note": "pay scales 指公司按职级定死的薪资档位，很难因年龄税差临时拆开"
+        }
+      ],
+      "phrases": [
+        {
+          "en": "prevent ... from doing ...",
+          "zh": "阻止……去做某事",
+          "note": "核心动词搭配，from 后必须接动名词 paying"
+        },
+        {
+          "en": "pay scales",
+          "zh": "薪资等级表；薪酬档位制度",
+          "note": "大中型企业普遍使用的标准化定薪框架"
+        }
+      ],
+      "grammar": [
+        {
+          "label": "prevent sb. from doing + 现在分词后置定语",
+          "tag": "重点复现",
+          "focus": "prevent managers from paying a 25-year-old dramatically more than a 27-year-old doing the exact same job",
+          "body": "复数主语 fairness norms and rigid pay scales 搭配复数谓语 prevent；a 25-year-old 和 a 27-year-old 是连字符复合形容词名词化，意为“25/27 岁的人”；结尾 doing the exact same job 作后置定语限定比较前提。"
+        }
+      ]
+    },
+    "p6s3": {
+      "translation": "当工资刚性挡住了即时的薪酬调整时，法定标签突然就变得举足轻重，因为法律上拿到减税的那一方会率先把现金攥在手里。",
+      "plainExplain": "说白了，只要工资不能随税务变动秒级上下浮动，税单上写谁的名字就绝对不是“走过场”了——钱先退给公司，公司就能决定拿去扩招还是发全员奖金，结果完全不同。这句把瑞典研究最颠覆性的理论结论点透。",
+      "readingSteps": [
+        {
+          "role": "when 条件状语从句",
+          "en": "When wage rigidities block instant pay adjustments,",
+          "zh": "当工资刚性阻挡了即时薪酬调整时，"
+        },
+        {
+          "role": "主句主干",
+          "en": "statutory labels suddenly matter",
+          "zh": "法定纳税标签就突然变得重要起来，"
+        },
+        {
+          "role": "because 原因从句（含定语从句）",
+          "en": "because the side that legally receives the cut holds onto the cash first.",
+          "zh": "因为依法拿到减税的那一方会率先握住现金。"
+        }
+      ],
+      "vocab": [
+        {
+          "word": "rigidity",
+          "pos": "n.",
+          "zh": "刚性；难以灵活调整的特性",
+          "note": "wage rigidities 是宏观与劳动经济学顶流概念，指工资受合同、习惯和公平感牵制调不动"
+        },
+        {
+          "word": "matter",
+          "pos": "v.",
+          "zh": "举足轻重；产生实质影响",
+          "note": "此处呼应上文教科书声称的“法定标签不重要”，形成直接反转"
+        }
+      ],
+      "phrases": [
+        {
+          "en": "statutory labels",
+          "zh": "法定归宿标签（税单上名义写着向谁征/减）",
+          "note": "简洁回扣本课标题“税单写在卖家头上”"
+        },
+        {
+          "en": "hold onto",
+          "zh": "牢牢握住；暂时留存",
+          "note": "与首段富人 held onto older vessels 复现同一动词短语，加深跨语境记忆"
+        }
+      ],
+      "grammar": [
+        {
+          "label": "that 限制性定语从句隔开主语与谓语",
+          "tag": "从句嵌套",
+          "focus": "because the side that legally receives the cut holds onto the cash first",
+          "body": "because 从句的主语是单数 the side，中间插入定语从句 that legally receives the cut 修饰 the side，因此真正谓语 holds onto 落在后面且保持单数；阅读时注意区分从句动词 receives 与主干动词 holds。"
+        }
+      ]
+    },
+    "p6s4": {
+      "translation": "因此，要弄清一项税到底是谁在真正掏钱，需要做两道核查：第一，靠弹性看谁有更容易的退路；第二，查清职场规范或粘性价格有没有卡住教科书里的自动调整。",
+      "plainExplain": "说白了，以后再看到新闻说“政府给企业加税”或“给老板减税”，别急着下结论，连查两步就行：第一步看买卖双方谁能轻松跑路（弹性大小），第二步看现实里有没有同工同酬、调价阻力卡住自动传导。这句干净利落收束全文，给读者一套拿来就能用的双层分析清单。",
+      "readingSteps": [
+        {
+          "role": "动名词主语（含特殊疑问从句）",
+          "en": "Figuring out who truly pays a tax",
+          "zh": "弄清究竟是谁真正在缴纳一项税"
+        },
+        {
+          "role": "谓语与宾语",
+          "en": "therefore demands two checks:",
+          "zh": "因此需要做两项核查："
+        },
+        {
+          "role": "第一项核查",
+          "en": "first, who has the easier exit through elasticity,",
+          "zh": "第一，从弹性看谁拥有更容易的退路，"
+        },
+        {
+          "role": "第二项核查（whether 从句）",
+          "en": "and second, whether workplace norms or sticky prices jam the textbook adjustment.",
+          "zh": "第二，职场规范或粘性价格是否卡住了教科书所设想的自动调整。"
+        }
+      ],
+      "vocab": [
+        {
+          "word": "sticky",
+          "pos": "adj.",
+          "zh": "粘性的；变动缓慢的（价格或工资）",
+          "note": "sticky prices/wages 是宏观经济学专有名词，形象比喻价格像沾了胶水调不动"
+        },
+        {
+          "word": "jam",
+          "pos": "v.",
+          "zh": "卡住；阻塞（机制运转）",
+          "note": "熟词僻义！作动词意为像齿轮被卡死一样阻断价格/工资自动调整"
+        }
+      ],
+      "phrases": [
+        {
+          "en": "figure out",
+          "zh": "弄清楚；查明",
+          "note": "动词短语，此处用动名词形式 Figuring out... 作整句主语"
+        },
+        {
+          "en": "sticky prices",
+          "zh": "粘性价格（短期难随成本或税收瞬间变动的标价）",
+          "note": "与前文 wage rigidities 相互呼应，拓展到更广泛的市场摩擦"
+        }
+      ],
+      "grammar": [
+        {
+          "label": "动名词嵌套宾语从句作主语 + 冒号后双名词性从句并列",
+          "tag": "重点复现",
+          "focus": "Figuring out who truly pays a tax therefore demands two checks: first, who has the easier exit through elasticity, and second, whether workplace norms or sticky prices jam the textbook adjustment",
+          "body": "主语是单数概念的动名词短语 Figuring out who truly pays a tax，故谓语用单数 demands；冒号后用 first... and second... 整齐并列一个 who 从句和一个 whether 从句，作为 two checks 的同位语解释，结构清晰零拖泥带水。"
+        }
+      ]
+    }
+  },
+  "visuals": [
+    {
+      "id": "tax-incidence-tug-of-war",
+      "title": "税收归宿拔河模拟器：弹性逃生口 vs 现实工资刚性",
+      "kind": "interactive",
+      "badge": "税负分摊模拟",
+      "anchorPara": "P2",
+      "summary": "点击顶部三个真实案例按钮，或自由拖动买卖双方弹性滑块，并切换「法定税单归属」与「现实刚性开关」，亲眼验证灵活市场中的税收不变性如何被现实工资刚性打破。",
+      "height": 440,
+      "css": "\n.tug{display:flex;flex-direction:column;gap:10px;padding:10px;color:var(--foreground);font-family:-apple-system,BlinkMacSystemFont,'PingFang SC',sans-serif;}\n.presets{display:grid;grid-template-columns:repeat(3,1fr);gap:6px;}\n.pbtn{padding:6px 8px;border-radius:8px;border:1px solid var(--border);background:var(--card);color:var(--muted-foreground);font-size:11.5px;font-weight:700;cursor:pointer;min-height:36px;line-height:1.25;}\n.pbtn.on{background:var(--primary);border-color:var(--primary);color:var(--primary-foreground);}\n.card{padding:11px;border-radius:10px;border:1px solid var(--border);background:var(--card);display:flex;flex-direction:column;gap:9px;}\n.row{display:flex;flex-direction:column;gap:4px;}\n.rhead{display:flex;justify-content:space-between;align-items:center;font-size:11.5px;font-weight:650;}\n.tag{padding:2px 8px;border-radius:999px;background:var(--secondary);color:var(--foreground);font-size:11px;}\ninput[type=range]{width:100%;accent-color:var(--primary);height:24px;cursor:pointer;}\n.toggles{display:flex;flex-wrap:wrap;gap:6px;}\n.tbtn{padding:5px 10px;border-radius:999px;border:1px solid var(--border);background:var(--secondary);color:var(--muted-foreground);font-size:11.5px;font-weight:650;cursor:pointer;min-height:32px;}\n.tbtn.on{background:color-mix(in srgb,var(--warning) 16%,var(--card));border-color:var(--warning);color:var(--warning);}\n.tbtn.stat-on{background:color-mix(in srgb,var(--primary) 15%,var(--card));border-color:var(--primary);color:var(--primary);}\n.split-wrap{display:flex;flex-direction:column;gap:5px;}\n.split-bar{display:flex;height:28px;border-radius:8px;overflow:hidden;border:1px solid var(--border);font-size:11.5px;font-weight:700;}\n.b-side{background:color-mix(in srgb,var(--primary) 78%,var(--card));color:var(--primary-foreground);display:flex;align-items:center;justify-content:center;transition:width .2s;white-space:nowrap;overflow:hidden;}\n.s-side{background:color-mix(in srgb,var(--warning) 80%,var(--card));color:var(--foreground);display:flex;align-items:center;justify-content:center;transition:width .2s;white-space:nowrap;overflow:hidden;}\n.stats{display:grid;grid-template-columns:repeat(3,1fr);gap:6px;}\n.st{padding:7px 6px;border-radius:8px;background:color-mix(in srgb,var(--secondary) 65%,var(--card));border:1px solid var(--border);text-align:center;}\n.st small{display:block;font-size:10px;color:var(--muted-foreground);margin-bottom:2px;}\n.st strong{font-size:13px;font-variant-numeric:tabular-nums;}\n.verdict{padding:9px 11px;border-radius:9px;border-left:3px solid var(--primary);background:color-mix(in srgb,var(--primary) 10%,transparent);font-size:12px;line-height:1.58;}\n.verdict.warn{border-left-color:var(--warning);background:color-mix(in srgb,var(--warning) 11%,transparent);}\n.hint{margin:0;font-size:10.5px;color:var(--muted-foreground);line-height:1.48;}\n",
+      "html": "\n<div class=\"tug\">\n  <div class=\"presets\" id=\"presetBar\">\n    <button type=\"button\" class=\"pbtn on\" data-p=\"yacht\">案例 1：1990 美国游艇税</button>\n    <button type=\"button\" class=\"pbtn\" data-p=\"soda\">案例 2：费城饮料税</button>\n    <button type=\"button\" class=\"pbtn\" data-p=\"sweden\">案例 3：瑞典青年工资税</button>\n  </div>\n\n  <div class=\"card\">\n    <div class=\"toggles\">\n      <button type=\"button\" class=\"tbtn stat-on\" id=\"statBtn\">法定税单写给：卖方 / 雇主（点击切换）</button>\n      <button type=\"button\" class=\"tbtn\" id=\"rigidBtn\">现实摩擦：关闭（价格灵活）</button>\n    </div>\n\n    <div class=\"row\">\n      <div class=\"rhead\">\n        <span>买方 / 顾客退路多寡（需求弹性 |Ed|）</span>\n        <span class=\"tag\" id=\"edLbl\">极高 3.0（可海外买或弃买）</span>\n      </div>\n      <input type=\"range\" id=\"edSlider\" min=\"0.2\" max=\"4.0\" step=\"0.2\" value=\"3.0\">\n    </div>\n\n    <div class=\"row\">\n      <div class=\"rhead\">\n        <span>卖方 / 工厂退路多寡（供给弹性 Es）</span>\n        <span class=\"tag\" id=\"esLbl\">很低 0.6（专用船坞难转型）</span>\n      </div>\n      <input type=\"range\" id=\"esSlider\" min=\"0.2\" max=\"4.0\" step=\"0.2\" value=\"0.6\">\n    </div>\n\n    <div class=\"split-wrap\">\n      <div class=\"rhead\">\n        <span>实际经济负担分摊（买方 vs 卖方）</span>\n        <span class=\"tag\" id=\"splitTag\">谁弹性小，谁扛大头</span>\n      </div>\n      <div class=\"split-bar\">\n        <div class=\"b-side\" id=\"buyerBar\">买方 17%</div>\n        <div class=\"s-side\" id=\"sellerBar\">卖方 83%</div>\n      </div>\n    </div>\n\n    <div class=\"stats\">\n      <div class=\"st\"><small>法定纳税人</small><strong id=\"stStat\">卖方/船厂</strong></div>\n      <div class=\"st\"><small>买方实际承担</small><strong id=\"stBuyer\">17%</strong></div>\n      <div class=\"st\"><small>卖方实际承担</small><strong id=\"stSeller\">83%</strong></div>\n    </div>\n\n    <div class=\"verdict\" id=\"verdict\"></div>\n    <p class=\"hint\">注：竞争弹性公式为「买方承担比例 = Es / (Es + |Ed|)」（教学模型）；点击顶部三个按钮可载入对应真实案例机制，并标注 Seiler 等 (2021) 与 Saez 等 (2019) 论文原测数据。</p>\n  </div>\n</div>\n",
+      "js": "\nlet preset = 'yacht';\nlet statutorySeller = true;\nlet frictionOn = false;\n\nconst pBtns = document.querySelectorAll('#presetBar .pbtn');\nconst statBtn = document.getElementById('statBtn');\nconst rigidBtn = document.getElementById('rigidBtn');\nconst edSlider = document.getElementById('edSlider');\nconst esSlider = document.getElementById('esSlider');\nconst edLbl = document.getElementById('edLbl');\nconst esLbl = document.getElementById('esLbl');\nconst buyerBar = document.getElementById('buyerBar');\nconst sellerBar = document.getElementById('sellerBar');\nconst stStat = document.getElementById('stStat');\nconst stBuyer = document.getElementById('stBuyer');\nconst stSeller = document.getElementById('stSeller');\nconst splitTag = document.getElementById('splitTag');\nconst verdict = document.getElementById('verdict');\n\nfunction applyPreset(p) {\n  preset = p;\n  if (p === 'yacht') {\n    statutorySeller = true;\n    frictionOn = false;\n    edSlider.value = '3.0';\n    esSlider.value = '0.6';\n  } else if (p === 'soda') {\n    statutorySeller = true;\n    frictionOn = false;\n    edSlider.value = '0.2';\n    esSlider.value = '3.8';\n  } else {\n    statutorySeller = true;\n    frictionOn = true;\n    edSlider.value = '1.8';\n    esSlider.value = '0.6';\n  }\n  render();\n}\n\nfunction render() {\n  pBtns.forEach(b => b.classList.toggle('on', b.dataset.p === preset));\n  const ed = Number(edSlider.value);\n  const es = Number(esSlider.value);\n\n  statBtn.textContent = statutorySeller ? '法定税单写给：卖方 / 雇主（点击切换）' : '法定税单写给：买方 / 员工（点击切换）';\n  rigidBtn.classList.toggle('on', frictionOn);\n  rigidBtn.textContent = frictionOn ? '现实工资/价格刚性：已开启（打破不变性）' : '现实工资/价格刚性：关闭（灵活出清）';\n\n  edLbl.textContent = `|Ed| = ${ed.toFixed(1)}（${ed >= 2.2 ? '退路多 · 易撤离' : ed <= 0.8 ? '替代少 · 难躲开' : '中等弹性'}）`;\n  esLbl.textContent = `Es = ${es.toFixed(1)}（${es >= 2.2 ? '薄利可调货 · 易转嫁' : es <= 0.8 ? '专用资产 · 难转型' : '中等弹性'}）`;\n\n  let buyerShare = Math.round((es / (es + ed)) * 100);\n  if (frictionOn) {\n    // When price/wage rigidity jams immediate adjustment, statutory side absorbs/retains much more initially\n    buyerShare = statutorySeller ? Math.max(15, Math.round(buyerShare * 0.35)) : Math.min(85, Math.round(100 - (100 - buyerShare) * 0.35));\n  }\n  const sellerShare = 100 - buyerShare;\n\n  buyerBar.style.width = buyerShare + '%';\n  sellerBar.style.width = sellerShare + '%';\n  buyerBar.textContent = buyerShare >= 16 ? (preset === 'sweden' ? `年轻员工直接得 ${buyerShare}%` : `买方 ${buyerShare}%`) : '';\n  sellerBar.textContent = sellerShare >= 16 ? (preset === 'sweden' ? `雇主先留存 ${sellerShare}%` : `卖方 ${sellerShare}%`) : '';\n\n  stStat.textContent = preset === 'sweden'\n    ? (statutorySeller ? '雇主（减税方）' : '员工（假设切换）')\n    : (statutorySeller ? '卖方/分销商' : '买方/消费者');\n  stBuyer.textContent = buyerShare + '%';\n  stSeller.textContent = sellerShare + '%';\n\n  if (preset === 'yacht' && !frictionOn) {\n    splitTag.textContent = '1990 游艇税逻辑：买家退路多';\n    verdict.className = 'verdict warn';\n    verdict.innerHTML = '<strong>1990 美国豪华游艇税（10% &gt;$100k）：</strong>富豪买家可去海外买船或换其他奢侈品（高需求弹性），美国本土游艇销量骤降，专用造船厂与数千名蓝领工人被迫承受主要冲击，国会于 1993 年废除该税。试着点上方「切换法定税单」，在灵活市场中分担比例不变。';\n  } else if (preset === 'soda' && !frictionOn) {\n    splitTag.textContent = 'Seiler 等 (2021)：货架转嫁 ~97%';\n    verdict.className = 'verdict';\n    verdict.innerHTML = '<strong>费城含糖饮料税（1.5 美分/盎司）：</strong>法定向分销商征收，但 Seiler, Tuchman &amp; Yao (2021, JMR) 发现卖方把约 <strong>97%</strong> 转嫁入货架标价；费城市内销量大跌约 <strong>46%</strong>，但居民开车去郊区超市跨界囤货抵消了其中大约一半！';\n  } else if (preset === 'sweden' && frictionOn) {\n    splitTag.textContent = 'Saez 等 (2019)：刚性打破教科书不变性';\n    verdict.className = 'verdict warn';\n    verdict.innerHTML = '<strong>瑞典青年工资税减免（Saez, Schoefer &amp; Seim 2019, AER）：</strong>因职场“同工同酬”公平规范与薪资档位刚性，雇主无法只给 25 岁员工大幅加薪。法定减税给雇主时，企业先留住现金扩招与投资，再在全公司各年龄员工间分享利润——试着关闭「现实刚性」对比教科书预测！';\n  } else {\n    splitTag.textContent = frictionOn ? '价格/工资刚性开启：法定标签起作用' : '灵活市场：弹性决定归宿（法定标签无效）';\n    verdict.className = frictionOn ? 'verdict warn' : 'verdict';\n    verdict.innerHTML = frictionOn\n      ? `<strong>刚性摩擦模式（教学模拟）：</strong>当工资或标价短期调不动时，法定税单写给「${statutorySeller ? '卖方/雇主' : '买方/员工'}」会直接改变初始负担与现金归属——点击切换法定税单，立刻能看到柱状条剧烈摆动。`\n      : `<strong>弹性拔河规律（教学模拟）：</strong>当前买方承担 <strong>${buyerShare}%</strong>、卖方承担 <strong>${sellerShare}%</strong>。此时点击「切换法定税单」，分摊比例完全不变——这就是无摩擦市场中的“税收不变性”。`;\n  }\n}\n\npBtns.forEach(b => b.addEventListener('click', () => applyPreset(b.dataset.p)));\nstatBtn.addEventListener('click', () => { statutorySeller = !statutorySeller; render(); });\nrigidBtn.addEventListener('click', () => { frictionOn = !frictionOn; render(); });\nedSlider.addEventListener('input', () => { preset = 'custom'; render(); });\nesSlider.addEventListener('input', () => { preset = 'custom'; render(); });\napplyPreset('yacht');\n"
+    },
+    {
+      "id": "incidence-three-cases-svg",
+      "title": "法定税单 ≠ 实际掏钱人：三大真实案例传导路径",
+      "kind": "svg",
+      "badge": "三案对照图",
+      "anchorPara": "P5",
+      "summary": "按行对照 1990 美国游艇税、2017 费城含糖饮料税与瑞典青年工资税减免，串联「法定纳税人 → 弹性与刚性机制 → 真实经济归宿」的完整因果链。",
+      "svg": "<svg viewBox=\"0 0 560 340\" xmlns=\"http://www.w3.org/2000/svg\" font-family=\"-apple-system,BlinkMacSystemFont,'PingFang SC',sans-serif\">\n  <defs>\n    <marker id=\"ar-p\" viewBox=\"0 0 10 10\" refX=\"8\" refY=\"5\" markerWidth=\"6\" markerHeight=\"6\" orient=\"auto-start-reverse\">\n      <path d=\"M 0 1 L 10 5 L 0 9 z\" fill=\"var(--primary)\"/>\n    </marker>\n    <marker id=\"ar-w\" viewBox=\"0 0 10 10\" refX=\"8\" refY=\"5\" markerWidth=\"6\" markerHeight=\"6\" orient=\"auto-start-reverse\">\n      <path d=\"M 0 1 L 10 5 L 0 9 z\" fill=\"var(--warning)\"/>\n    </marker>\n    <marker id=\"ar-e\" viewBox=\"0 0 10 10\" refX=\"8\" refY=\"5\" markerWidth=\"6\" markerHeight=\"6\" orient=\"auto-start-reverse\">\n      <path d=\"M 0 1 L 10 5 L 0 9 z\" fill=\"var(--error)\"/>\n    </marker>\n  </defs>\n\n  <text x=\"280\" y=\"24\" text-anchor=\"middle\" font-size=\"13.5\" font-weight=\"700\" fill=\"var(--foreground)\">法定税单 ≠ 实际掏钱人：三大真实案例传导图谱</text>\n\n  <!-- Column headers -->\n  <text x=\"84\" y=\"46\" text-anchor=\"middle\" font-size=\"11\" font-weight=\"700\" fill=\"var(--muted-foreground)\">法定政策与对象</text>\n  <text x=\"274\" y=\"46\" text-anchor=\"middle\" font-size=\"11\" font-weight=\"700\" fill=\"var(--muted-foreground)\">关键机制（弹性 / 刚性）</text>\n  <text x=\"466\" y=\"46\" text-anchor=\"middle\" font-size=\"11\" font-weight=\"700\" fill=\"var(--muted-foreground)\">真实经济归宿与后果</text>\n\n  <!-- Row 1: Yacht Tax -->\n  <rect x=\"12\" y=\"56\" width=\"144\" height=\"70\" rx=\"8\" fill=\"var(--card)\" stroke=\"var(--border)\"/>\n  <text x=\"84\" y=\"76\" text-anchor=\"middle\" font-size=\"11.5\" font-weight=\"700\" fill=\"var(--foreground)\">1990 美国游艇税</text>\n  <text x=\"84\" y=\"94\" text-anchor=\"middle\" font-size=\"10.5\" fill=\"var(--muted-foreground)\">超 $10 万收 10% 税</text>\n  <text x=\"84\" y=\"111\" text-anchor=\"middle\" font-size=\"10\" fill=\"var(--primary)\">意图：让富豪买家掏钱</text>\n\n  <line x1=\"156\" y1=\"91\" x2=\"180\" y2=\"91\" stroke=\"var(--error)\" stroke-width=\"1.6\" marker-end=\"url(#ar-e)\"/>\n\n  <rect x=\"182\" y=\"56\" width=\"184\" height=\"70\" rx=\"8\" fill=\"var(--error)\" fill-opacity=\"0.1\" stroke=\"var(--error)\" stroke-opacity=\"0.45\"/>\n  <text x=\"274\" y=\"76\" text-anchor=\"middle\" font-size=\"11.5\" font-weight=\"700\" fill=\"var(--error)\">需求极富弹性 · 供给无退路</text>\n  <text x=\"274\" y=\"94\" text-anchor=\"middle\" font-size=\"10.5\" fill=\"var(--foreground)\">富人转去海外买船或弃购</text>\n  <text x=\"274\" y=\"111\" text-anchor=\"middle\" font-size=\"10\" fill=\"var(--muted-foreground)\">美国船厂与熟练工难一夜转型</text>\n\n  <line x1=\"366\" y1=\"91\" x2=\"390\" y2=\"91\" stroke=\"var(--error)\" stroke-width=\"1.6\" marker-end=\"url(#ar-e)\"/>\n\n  <rect x=\"392\" y=\"56\" width=\"156\" height=\"70\" rx=\"8\" fill=\"var(--card)\" stroke=\"var(--error)\" stroke-opacity=\"0.5\"/>\n  <text x=\"470\" y=\"76\" text-anchor=\"middle\" font-size=\"11.5\" font-weight=\"700\" fill=\"var(--error)\">蓝领工人扛下重击</text>\n  <text x=\"470\" y=\"94\" text-anchor=\"middle\" font-size=\"10.5\" fill=\"var(--muted-foreground)\">本土销量骤降，数千人受损</text>\n  <text x=\"470\" y=\"111\" text-anchor=\"middle\" font-size=\"10\" fill=\"var(--muted-foreground)\">国会于 1993 年黯然废除</text>\n\n  <!-- Row 2: Philadelphia Soda Tax -->\n  <rect x=\"12\" y=\"138\" width=\"144\" height=\"72\" rx=\"8\" fill=\"var(--card)\" stroke=\"var(--border)\"/>\n  <text x=\"84\" y=\"158\" text-anchor=\"middle\" font-size=\"11.5\" font-weight=\"700\" fill=\"var(--foreground)\">2017 费城汽水税</text>\n  <text x=\"84\" y=\"176\" text-anchor=\"middle\" font-size=\"10.5\" fill=\"var(--muted-foreground)\">1.5 美分/盎司</text>\n  <text x=\"84\" y=\"193\" text-anchor=\"middle\" font-size=\"10\" fill=\"var(--primary)\">法定：向饮料分销商征</text>\n\n  <line x1=\"156\" y1=\"174\" x2=\"180\" y2=\"174\" stroke=\"var(--primary)\" stroke-width=\"1.6\" marker-end=\"url(#ar-p)\"/>\n\n  <rect x=\"182\" y=\"138\" width=\"184\" height=\"72\" rx=\"8\" fill=\"var(--primary)\" fill-opacity=\"0.1\" stroke=\"var(--primary)\" stroke-opacity=\"0.45\"/>\n  <text x=\"274\" y=\"158\" text-anchor=\"middle\" font-size=\"11.5\" font-weight=\"700\" fill=\"var(--primary)\">卖方薄利 + 地理跨界逃逸</text>\n  <text x=\"274\" y=\"176\" text-anchor=\"middle\" font-size=\"10.5\" fill=\"var(--foreground)\">Seiler 等 (2021, JMR) 扫码实证</text>\n  <text x=\"274\" y=\"193\" text-anchor=\"middle\" font-size=\"10\" fill=\"var(--muted-foreground)\">店内缺平替，但可开车去郊区囤</text>\n\n  <line x1=\"366\" y1=\"174\" x2=\"390\" y2=\"174\" stroke=\"var(--primary)\" stroke-width=\"1.6\" marker-end=\"url(#ar-p)\"/>\n\n  <rect x=\"392\" y=\"138\" width=\"156\" height=\"72\" rx=\"8\" fill=\"var(--card)\" stroke=\"var(--primary)\" stroke-opacity=\"0.5\"/>\n  <text x=\"470\" y=\"158\" text-anchor=\"middle\" font-size=\"11.5\" font-weight=\"700\" fill=\"var(--primary)\">~97% 转入货架标价</text>\n  <text x=\"470\" y=\"176\" text-anchor=\"middle\" font-size=\"10.5\" fill=\"var(--muted-foreground)\">市内销量大跌约 46%</text>\n  <text x=\"470\" y=\"193\" text-anchor=\"middle\" font-size=\"10\" fill=\"var(--warning)\">跨界采购抵消约一半跌幅</text>\n\n  <!-- Row 3: Sweden Payroll Tax -->\n  <rect x=\"12\" y=\"222\" width=\"144\" height=\"72\" rx=\"8\" fill=\"var(--card)\" stroke=\"var(--border)\"/>\n  <text x=\"84\" y=\"242\" text-anchor=\"middle\" font-size=\"11.5\" font-weight=\"700\" fill=\"var(--foreground)\">瑞典青年工资税减免</text>\n  <text x=\"84\" y=\"260\" text-anchor=\"middle\" font-size=\"10.5\" fill=\"var(--muted-foreground)\">≤26 岁大幅减工资税</text>\n  <text x=\"84\" y=\"277\" text-anchor=\"middle\" font-size=\"10\" fill=\"var(--primary)\">法定：直接减免雇主端</text>\n\n  <line x1=\"156\" y1=\"258\" x2=\"180\" y2=\"258\" stroke=\"var(--warning)\" stroke-width=\"1.6\" marker-end=\"url(#ar-w)\"/>\n\n  <rect x=\"182\" y=\"222\" width=\"184\" height=\"72\" rx=\"8\" fill=\"var(--warning)\" fill-opacity=\"0.12\" stroke=\"var(--warning)\" stroke-opacity=\"0.5\"/>\n  <text x=\"274\" y=\"242\" text-anchor=\"middle\" font-size=\"11.5\" font-weight=\"700\" fill=\"var(--warning)\">工资刚性 &amp; 同工同酬规范</text>\n  <text x=\"274\" y=\"260\" text-anchor=\"middle\" font-size=\"10.5\" fill=\"var(--foreground)\">Saez 等 (2019, AER) 打破不变性</text>\n  <text x=\"274\" y=\"277\" text-anchor=\"middle\" font-size=\"10\" fill=\"var(--muted-foreground)\">不敢只给 25 岁发远高于 27 岁薪水</text>\n\n  <line x1=\"366\" y1=\"258\" x2=\"390\" y2=\"258\" stroke=\"var(--warning)\" stroke-width=\"1.6\" marker-end=\"url(#ar-w)\"/>\n\n  <rect x=\"392\" y=\"222\" width=\"156\" height=\"72\" rx=\"8\" fill=\"var(--card)\" stroke=\"var(--warning)\" stroke-opacity=\"0.55\"/>\n  <text x=\"470\" y=\"242\" text-anchor=\"middle\" font-size=\"11.5\" font-weight=\"700\" fill=\"var(--success)\">雇主留现扩招 + 全员分红</text>\n  <text x=\"470\" y=\"260\" text-anchor=\"middle\" font-size=\"10.5\" fill=\"var(--muted-foreground)\">年轻员工净薪几乎未单涨</text>\n  <text x=\"470\" y=\"277\" text-anchor=\"middle\" font-size=\"10\" fill=\"var(--muted-foreground)\">法定标签在刚性下举足轻重</text>\n\n  <!-- Bottom rule -->\n  <rect x=\"12\" y=\"304\" width=\"536\" height=\"28\" rx=\"7\" fill=\"var(--secondary)\" stroke=\"var(--border)\"/>\n  <text x=\"280\" y=\"322\" text-anchor=\"middle\" font-size=\"11\" font-weight=\"700\" fill=\"var(--foreground)\">双层检验法：① 弹性比谁更容易离场 → ② 刚性与公平规范是否卡住自动调价</text>\n</svg>"
+    }
+  ],
+  "queued": true,
+  "answers": {},
+  "notes": [],
+  "addedAt": "2026-12-21T00:33:35.792712+08:00"
+}

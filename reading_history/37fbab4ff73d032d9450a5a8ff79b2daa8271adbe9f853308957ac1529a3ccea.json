@@ -1,0 +1,1548 @@
+{
+  "id": "knowledge-economics-013",
+  "title": "What Does GDP Actually Measure—and Why Doesn't It Equal Well-Being?",
+  "level": "经济学 · 第 13 课",
+  "subtitle": "宏观经济学 · 国内生产总值、统计幻觉与福祉边界",
+  "knowledgeCourse": "economics",
+  "exam": {
+    "type": "other"
+  },
+  "authorship": {
+    "assistant": "Antigravity"
+  },
+  "source": {
+    "kind": "original",
+    "materialLabel": "宏观经济学 · 国民收入核算、统计边界与多维福祉",
+    "passageLabel": "第 13 课｜GDP 到底衡量什么？为什么它重要却并不等于幸福感",
+    "publisher": "参考 Simon Kuznets (1934 美国国会报告)、Stiglitz-Sen-Fitoussi Commission (2009)、尼日利亚 2014 GDP 重算与爱尔兰 2015 GNI* 统计案例、CORE Econ 与 OECD 资料",
+    "library": [
+      {
+        "url": "https://www.core-econ.org/",
+        "label": "CORE Econ · The Economy 2.0 (Measuring the Aggregate Economy, GDP, and Well-Being)"
+      },
+      {
+        "url": "https://www.oecd.org/",
+        "label": "OECD · How's Life? & Well-Being Framework (Beyond GDP Dashboards)"
+      }
+    ],
+    "setNumberNote": "本课以尼日利亚 2014 年更新统计基期导致 GDP 一夜跃升约 89%、西蒙·库兹涅茨 1934 年向美国国会提交的原始警示、爱尔兰 2015 年跨国知识产权迁入引发 26.3%“矮妖经济学”暴涨并催生修正国民总收入 GNI* 为核心真实案例，系统拆解 GDP 的计入原则、四大福祉盲区、Stiglitz-Sen-Fitoussi (2009) 与 OECD 多维仪表盘，以及 GDP 作为宏观“体温计”不可替代的价值。"
+  },
+  "paragraphs": [
+    {
+      "label": "P1",
+      "sentences": [
+        {
+          "sid": "p1s1",
+          "html": "On an April Sunday in 2014, Nigeria's economy leaped by roughly 89 percent overnight, overtaking South Africa as Africa's largest economy on paper."
+        },
+        {
+          "sid": "p1s2",
+          "html": "Not a single new factory opened its doors that morning, and no household woke up with extra cash in its pocket."
+        },
+        {
+          "sid": "p1s3",
+          "html": "Statisticians had simply updated Nigeria's GDP base year from 1990 to 2010, finally counting booming mobile telecoms, e-commerce, and the Nollywood film industry."
+        },
+        {
+          "sid": "p1s4",
+          "html": "That overnight jump exposes a basic reality: GDP is not a natural gauge of prosperity, but an accounting yardstick with sharp blind spots."
+        }
+      ]
+    },
+    {
+      "label": "P2",
+      "sentences": [
+        {
+          "sid": "p2s1",
+          "html": "Formally, Gross Domestic Product tallies the market value of all final goods and services produced within a country's borders during a set period."
+        },
+        {
+          "sid": "p2s2",
+          "html": "Focusing on final output prevents double-counting: statisticians record a loaf of bread at the bakery rather than adding wheat, flour, and bread again."
+        },
+        {
+          "sid": "p2s3",
+          "html": "Modern national income accounts took shape during the Great Depression under economist Simon Kuznets, who helped the U.S. government track collapsing output."
+        },
+        {
+          "sid": "p2s4",
+          "html": "Yet in his 1934 report to Congress, Kuznets issued a blunt warning that officials still brush aside: \"the welfare of a nation can scarcely be inferred from a measurement of national income.\""
+        }
+      ]
+    },
+    {
+      "label": "P3",
+      "sentences": [
+        {
+          "sid": "p3s1",
+          "html": "Few episodes confirmed Kuznets's caution more vividly than Ireland in 2015, when official figures showed real GDP jumping 26.3 percent in one year."
+        },
+        {
+          "sid": "p3s2",
+          "html": "Ordinary Irish households had not suddenly grown a quarter richer, nor had local wages or retail spending surged at that pace."
+        },
+        {
+          "sid": "p3s3",
+          "html": "Instead, giant multinationals relocated intellectual property and corporate balance sheets into Ireland for tax reasons, inflating output booked inside Irish borders."
+        },
+        {
+          "sid": "p3s4",
+          "html": "Critics mocked the jump as \"Leprechaun Economics,\" and Ireland's statistics office invented Modified GNI* to strip out multinational distortions and track what residents actually earn."
+        }
+      ]
+    },
+    {
+      "label": "P4",
+      "sentences": [
+        {
+          "sid": "p4s1",
+          "html": "Even without cross-border accounting quirks, GDP counts almost every market dollar spent as a gain, whether or not that spending improves human life."
+        },
+        {
+          "sid": "p4s2",
+          "html": "Burn extra gasoline stuck in a two-hour traffic jam, pay for oil-spill cleanup, or rebuild homes flattened by a hurricane, and GDP ticks upward as though society had grown wealthier."
+        },
+        {
+          "sid": "p4s3",
+          "html": "Meanwhile, the mirror-image blind spot erases vast streams of genuine value simply because no money changes hands."
+        },
+        {
+          "sid": "p4s4",
+          "html": "Caring for aging parents, raising children, or enjoying extra leisure scores zero in GDP—yet if two neighbors pay each other to babysit, GDP instantly climbs."
+        }
+      ]
+    },
+    {
+      "label": "P5",
+      "sentences": [
+        {
+          "sid": "p5s1",
+          "html": "GDP per person also divides total output by population, hiding whether gains reach typical households or concentrate tightly at the top."
+        },
+        {
+          "sid": "p5s2",
+          "html": "If median wages stagnate while top financial incomes soar, average GDP per capita signals brisk growth even as most citizens feel left behind."
+        },
+        {
+          "sid": "p5s3",
+          "html": "Equally critical, GDP logs annual flows without deducting natural-capital depletion: clear-cutting a forest boosts timber sales today while recording zero loss for the vanished ecosystem."
+        },
+        {
+          "sid": "p5s4",
+          "html": "In 2009, the Stiglitz-Sen-Fitoussi Commission urged governments to pair GDP with household median income, wealth balance sheets, health, and environmental sustainability."
+        },
+        {
+          "sid": "p5s5",
+          "html": "Institutions like the OECD now publish well-being dashboards covering housing, education, safety, and life satisfaction because no single number captures human flourishing."
+        }
+      ]
+    },
+    {
+      "label": "P6",
+      "sentences": [
+        {
+          "sid": "p6s1",
+          "html": "For all these glaring flaws, tossing GDP in the trash would be a costly mistake."
+        },
+        {
+          "sid": "p6s2",
+          "html": "Across nations and decades, sustained rises in real GDP per person align closely with longer life expectancy, lower infant mortality, broader schooling, and stronger tax capacity for public health."
+        },
+        {
+          "sid": "p6s3",
+          "html": "During recessions, quarterly GDP paired with unemployment data remains an indispensable early radar for central banks and treasuries trying to contain collapsing demand."
+        },
+        {
+          "sid": "p6s4",
+          "html": "The wisest stance is to read GDP like a thermometer: vital for spotting a fever or freeze, yet foolish to mistake for a full checkup of national well-being."
+        }
+      ]
+    }
+  ],
+  "questions": [],
+  "sentenceAnalysis": {
+    "p1s1": {
+      "translation": "2014 年 4 月的一个周日，尼日利亚的经济规模在一夜之间暴涨了大约 89%，在账面上反超南非成为非洲第一大经济体。",
+      "plainExplain": "说白了，2014 年某天醒来，尼日利亚的 GDP 突然几乎翻了一倍，纸面上一举坐上非洲头把交椅。这句用一个极具戏剧性的真实统计事件开场，瞬间把读者从枯燥定义拉进现实悬念。",
+      "readingSteps": [
+        {
+          "role": "时间状语",
+          "en": "On an April Sunday in 2014,",
+          "zh": "2014 年 4 月的一个周日，"
+        },
+        {
+          "role": "主句主干",
+          "en": "Nigeria's economy leaped by roughly 89 percent overnight,",
+          "zh": "尼日利亚的经济一夜之间跃升了大约 89%，"
+        },
+        {
+          "role": "现在分词结果状语",
+          "en": "overtaking South Africa as Africa's largest economy on paper.",
+          "zh": "在纸面上反超南非，成为非洲最大的经济体。"
+        }
+      ],
+      "vocab": [
+        {
+          "word": "leap",
+          "pos": "v.",
+          "zh": "骤增；猛跃（过去式 leaped/leapt）",
+          "note": "比 grow 更生动，凸显增幅不是慢慢爬上去而是瞬间跳升"
+        },
+        {
+          "word": "overtake",
+          "pos": "v.",
+          "zh": "反超；赶超",
+          "note": "常见于经济总量排名的赶超，此处用现在分词作结果状语"
+        }
+      ],
+      "phrases": [
+        {
+          "en": "by roughly 89 percent",
+          "zh": "增长了大约 89%",
+          "note": "by 接变化幅度，roughly 表示官方重算后的约数"
+        },
+        {
+          "en": "on paper",
+          "zh": "在纸面上；按账面统计（暗示现实未必如此）",
+          "note": "极妙的伏笔短语，直接预告下一句的反转"
+        }
+      ],
+      "grammar": [
+        {
+          "label": "现在分词短语作自然结果状语 + on paper 态度暗示",
+          "tag": "数量表达",
+          "focus": "leaped by roughly 89 percent overnight, overtaking South Africa as Africa's largest economy on paper",
+          "body": "by roughly 89 percent 精确交代跃升幅度；逗号后的 overtaking... 承接前面的骤增动作表结果，末尾短语 on paper 像一个轻巧的引号，提示这只是统计账面上的“反超”。"
+        }
+      ]
+    },
+    "p1s2": {
+      "translation": "那天清晨，没有一家新工厂拉开大门开工，也没有任何一户人家一觉醒来发现兜里多了一分钱。",
+      "plainExplain": "说白了，全国没有一夜之间变出成排新厂房，老百姓口袋里的钞票也没多出一张，实体生活其实纹丝未动。这句和上句的“暴涨 89%”迎头相撞，把荒诞感推向高潮。",
+      "readingSteps": [
+        {
+          "role": "第一否定分句",
+          "en": "Not a single new factory opened its doors that morning,",
+          "zh": "那天清晨没有一家新工厂开门投产，"
+        },
+        {
+          "role": "and 并列第二否定分句",
+          "en": "and no household woke up with extra cash in its pocket.",
+          "zh": "也没有任何一户人家醒来时兜里多出额外的现金。"
+        }
+      ],
+      "vocab": [
+        {
+          "word": "household",
+          "pos": "n.",
+          "zh": "家庭；住户（经济学基本消费单元）",
+          "note": "宏观经济学中习惯用 household 指代一个共同开支的家庭单位"
+        }
+      ],
+      "phrases": [
+        {
+          "en": "not a single",
+          "zh": "一个也没有；连一家都没有",
+          "note": "比普通的 no 语气强烈得多，专门强化反差"
+        },
+        {
+          "en": "wake up with",
+          "zh": "一觉醒来就拥有/面对……",
+          "note": "生动呈现“一夜之间”的荒诞感"
+        }
+      ],
+      "grammar": [
+        {
+          "label": "Not a single 强否定主语 + 双否定并列句",
+          "tag": "重点复现",
+          "focus": "Not a single new factory opened its doors that morning, and no household woke up with extra cash in its pocket",
+          "body": "两个并列分句分别用 Not a single... 和 no... 作否定主语，谓语动词 opened 和 woke up 保持肯定形式，这正是英文“把否定词前置在主语上”的地道强调节奏；两个 its 分别回指 factory 和 household。"
+        }
+      ]
+    },
+    "p1s3": {
+      "translation": "统计学家只是把尼日利亚的 GDP 计算基期从 1990 年更新到了 2010 年，终于把蓬勃发展的移动通信、电子商务和“诺莱坞”电影产业纳入了统计。",
+      "plainExplain": "说白了，尼日利亚之前一直拿 1990 年的老行业清单算账——那年头哪有手机运营商、网购和火爆全非的本地电影产业？2014 年把清单更新到 2010 年口径，原本早就存在却漏算的新经济一下子全入账了。这句一语道破 89% 暴涨的真相。",
+      "readingSteps": [
+        {
+          "role": "主句主干（过去完成时）",
+          "en": "Statisticians had simply updated Nigeria's GDP base year from 1990 to 2010,",
+          "zh": "统计学家只是把尼日利亚的 GDP 基准年从 1990 年更新到了 2010 年，"
+        },
+        {
+          "role": "现在分词结果状语",
+          "en": "finally counting booming mobile telecoms, e-commerce, and the Nollywood film industry.",
+          "zh": "终于把蓬勃发展的移动通信、电商和诺莱坞电影业统计了进来。"
+        }
+      ],
+      "vocab": [
+        {
+          "word": "statistician",
+          "pos": "n.",
+          "zh": "统计学家；国家统计局核算人员",
+          "note": "国民经济核算（national accounts）的实际操盘手"
+        },
+        {
+          "word": "booming",
+          "pos": "adj.",
+          "zh": "蓬勃发展的；高速扩张的",
+          "note": "凸显这些新产业其实早已红火多年，只是被旧基期漏掉了"
+        }
+      ],
+      "phrases": [
+        {
+          "en": "base year",
+          "zh": "基期；基准年（统计核算与权重校准的参照年份）",
+          "note": "宏观统计核心概念，调整基期称为 GDP rebasing"
+        },
+        {
+          "en": "from 1990 to 2010",
+          "zh": "从 1990 年更新至 2010 年",
+          "note": "整整二十年没更新权重，解释了为何一次重算幅度高达 89%"
+        }
+      ],
+      "grammar": [
+        {
+          "label": "过去完成时 had updated 表“过去的过去” + finally counting 结果",
+          "tag": "重点复现",
+          "focus": "Statisticians had simply updated Nigeria's GDP base year from 1990 to 2010, finally counting booming mobile telecoms, e-commerce, and the Nollywood film industry",
+          "body": "主句用过去完成时 had updated，是因为统计重算发生在周日对外公布“一夜暴涨”之前，精确交代时间先后；逗号后 finally counting... 列出三个原本被 1990 年旧结构遗漏的现代大产业。"
+        }
+      ]
+    },
+    "p1s4": {
+      "translation": "这次一夜暴涨揭露了一个基本现实：GDP 并不是衡量繁荣的天然仪表，而是一把带有鲜明盲区的会计标尺。",
+      "plainExplain": "说白了，GDP 不是老天爷自带的精准仪表，而是人类自己画出来的会计账本——口径怎么定，数字就怎么变，还有不少死角。这句从尼日利亚故事升华出全篇的核心命题。",
+      "readingSteps": [
+        {
+          "role": "主句主干",
+          "en": "That overnight jump exposes a basic reality:",
+          "zh": "那次一夜跃升暴露了一个基本事实："
+        },
+        {
+          "role": "冒号后 not A but B 对照结构",
+          "en": "GDP is not a natural gauge of prosperity, but an accounting yardstick",
+          "zh": "GDP 并非繁荣的天然计量表，而是一把会计标尺"
+        },
+        {
+          "role": "with 介词短语后置定语",
+          "en": "with sharp blind spots.",
+          "zh": "带有鲜明的盲区。"
+        }
+      ],
+      "vocab": [
+        {
+          "word": "gauge",
+          "pos": "n.",
+          "zh": "计量仪表；测量标尺",
+          "note": "与后文 yardstick（量尺）呼应，强调 GDP 的“测量工具”属性"
+        },
+        {
+          "word": "yardstick",
+          "pos": "n.",
+          "zh": "标尺；衡量准则",
+          "note": "原指一码长的木尺，常比喻评价经济或绩效的标尺"
+        }
+      ],
+      "phrases": [
+        {
+          "en": "not A, but B",
+          "zh": "不是 A，而是 B",
+          "note": "纠偏句式，一刀切开大众对 GDP 的误解与它的真实本质"
+        },
+        {
+          "en": "blind spots",
+          "zh": "盲区；测度死角",
+          "note": "与开车后视镜盲区同源，完美预告下文对 GDP 四大遗漏项的拆解"
+        }
+      ],
+      "grammar": [
+        {
+          "label": "冒号揭秘 + not A, but B 强纠偏结构",
+          "tag": "重点复现",
+          "focus": "GDP is not a natural gauge of prosperity, but an accounting yardstick with sharp blind spots",
+          "body": "冒号后完整阐明 a basic reality 的内容；not... but... 否定大众把 GDP 当作“天然繁荣仪表”的错觉，把重点牢牢锚定在会计标尺（accounting yardstick）及其附带的测度盲区上。"
+        }
+      ]
+    },
+    "p2s1": {
+      "translation": "严格来说，国内生产总值统计的是一国国境之内在规定时期内生产的所有最终商品和服务的市场价值。",
+      "plainExplain": "说白了，GDP 的正式定义卡死了四个硬条件：必须是“按市场价算钱的”、必须是“最终成品”、必须在“本国国境线内生产”、并且限定在“一个季度或一年之内”。这句先立住最核心的标准定义。",
+      "readingSteps": [
+        {
+          "role": "副词与主语谓语",
+          "en": "Formally, Gross Domestic Product tallies the market value",
+          "zh": "严格来说，国内生产总值汇总的是市场价值"
+        },
+        {
+          "role": "of 范围定语",
+          "en": "of all final goods and services",
+          "zh": "涵盖所有最终商品和服务，"
+        },
+        {
+          "role": "过去分词后置定语（空间+时间）",
+          "en": "produced within a country's borders during a set period.",
+          "zh": "限定为一国国境内在规定时期内所生产的。"
+        }
+      ],
+      "vocab": [
+        {
+          "word": "tally",
+          "pos": "v.",
+          "zh": "汇总统计；逐笔计总",
+          "note": "比 count 更具记账汇总的画面感，呼应上段 accounting yardstick"
+        },
+        {
+          "word": "domestic",
+          "pos": "adj.",
+          "zh": "国内的；本国境内的",
+          "note": "GDP 里的 D 即 Domestic，按“国境线”划界而非按公民国籍划界，这直接伏笔第 3 段爱尔兰案"
+        }
+      ],
+      "phrases": [
+        {
+          "en": "final goods and services",
+          "zh": "最终商品和服务",
+          "note": "GDP 定义的防重复计算核心词，区别于小麦、面粉等中间品"
+        },
+        {
+          "en": "within a country's borders",
+          "zh": "在一国国境线之内",
+          "note": "点明 GDP 的属地原则：只要账面记在国境内生产就算入本国 GDP"
+        }
+      ],
+      "grammar": [
+        {
+          "label": "过去分词短语 produced within... during... 双重限定",
+          "tag": "限定词避坑",
+          "focus": "all final goods and services produced within a country's borders during a set period",
+          "body": "produced... 是过去分词短语后置修饰 goods and services（等价于 that are produced...），内部连用 within（空间属地）和 during（时间流量）两个介词短语，每个限定词都直接对应下文的一个真实漏洞。"
+        }
+      ]
+    },
+    "p2s2": {
+      "translation": "只统计最终产出可以避免重复计算：统计员只在面包房记录那条面包的价值，而不是把小麦、面粉和面包反复再加一遍。",
+      "plainExplain": "说白了，一条 20 块钱的面包里本来就已经包含了农民种的小麦和磨坊磨的面粉，如果每道工序都重复加进 GDP，账面就会凭空虚胖好几倍。这句用面包例子把定义里最易混的“最终”二字瞬间讲透。",
+      "readingSteps": [
+        {
+          "role": "动名词主语与主句主干",
+          "en": "Focusing on final output prevents double-counting:",
+          "zh": "聚焦于最终产出能够防止重复计算："
+        },
+        {
+          "role": "冒号后正向做法",
+          "en": "statisticians record a loaf of bread at the bakery",
+          "zh": "统计员只在面包店记录一条面包的价值，"
+        },
+        {
+          "role": "rather than 对比动名词",
+          "en": "rather than adding wheat, flour, and bread again.",
+          "zh": "而不是把小麦、面粉和面包反复再加一遍。"
+        }
+      ],
+      "vocab": [
+        {
+          "word": "bakery",
+          "pos": "n.",
+          "zh": "面包房；烘焙店",
+          "note": "代表面包的最终零售环节"
+        },
+        {
+          "word": "wheat",
+          "pos": "n.",
+          "zh": "小麦",
+          "note": "与 flour（面粉）同属制造面包的中间投入品（intermediate goods）"
+        }
+      ],
+      "phrases": [
+        {
+          "en": "focus on",
+          "zh": "聚焦于；只统计（某类对象）",
+          "note": "动名词短语 Focusing on final output 作整句单数主语"
+        },
+        {
+          "en": "double-counting",
+          "zh": "重复计算",
+          "note": "国民经济核算的头号大忌，也是 GDP 必须盯住“最终价值”或“各环节增加值”的原因"
+        },
+        {
+          "en": "rather than",
+          "zh": "而不是；而非",
+          "note": "后接动名词 adding，与前文只记录成品面包的正确做法形成对照"
+        }
+      ],
+      "grammar": [
+        {
+          "label": "动名词短语作主语 + rather than 后接动名词对照",
+          "tag": "重点复现",
+          "focus": "Focusing on final output prevents double-counting: statisticians record a loaf of bread at the bakery rather than adding wheat, flour, and bread again",
+          "body": "主语 Focusing on final output 为单数动名词短语，故谓语用单数 prevents；冒号后用 rather than adding... 排除错误算法，清晰对比“只记成品”与“把中间投入品层层重复相加”的区别。"
+        }
+      ]
+    },
+    "p2s3": {
+      "translation": "现代国民收入核算体系成型于大萧条时期，在经济学家西蒙·库兹涅茨的主导下，他帮助美国政府追踪当时一路崩塌的产出。",
+      "plainExplain": "说白了，1930 年代大萧条爆发时，美国政府连全国经济到底跌了多少都两眼一抹黑，于是请来经济学家库兹涅茨从零搭起了现代国民账户这套账本。这句补上 GDP 诞生的历史初衷。",
+      "readingSteps": [
+        {
+          "role": "主句主干",
+          "en": "Modern national income accounts took shape during the Great Depression",
+          "zh": "现代国民收入账户在大萧条时期成形，"
+        },
+        {
+          "role": "主导者介词短语",
+          "en": "under economist Simon Kuznets,",
+          "zh": "在经济学家西蒙·库兹涅茨的主导下，"
+        },
+        {
+          "role": "非限制性定语从句",
+          "en": "who helped the U.S. government track collapsing output.",
+          "zh": "他当时帮助美国政府追踪正在崩塌的经济产出。"
+        }
+      ],
+      "vocab": [
+        {
+          "word": "account",
+          "pos": "n.",
+          "zh": "账户；核算账表（常作复数 accounts）",
+          "note": "national income accounts 专指国家层面的国民收入核算体系，不是个人银行账户"
+        },
+        {
+          "word": "collapsing",
+          "pos": "adj.",
+          "zh": "正在崩塌的；急剧萎缩的",
+          "note": "现在分词前置修饰 output，精准还原大萧条时期的危机紧迫感"
+        }
+      ],
+      "phrases": [
+        {
+          "en": "take shape",
+          "zh": "成形；初具规模",
+          "note": "take 的过去式为 took，说明国民核算体系是在危机应对中逐步搭建起来的"
+        },
+        {
+          "en": "the Great Depression",
+          "zh": "1930 年代美国经济大萧条",
+          "note": "专有名词须首字母大写并带定冠词 the"
+        }
+      ],
+      "grammar": [
+        {
+          "label": "who 引导非限制性定语从句 + help sb. (to) do",
+          "tag": "省略陷阱",
+          "focus": "under economist Simon Kuznets, who helped the U.S. government track collapsing output",
+          "body": "逗号后的 who 明确指代人名 Simon Kuznets，补充介绍他搭建国民账户的实战目的；动词 helped 后接宾语 the U.S. government 和省略了 to 的动词原形 track。"
+        }
+      ]
+    },
+    "p2s4": {
+      "translation": "然而，在 1934 年提交给美国国会的报告中，库兹涅茨就发出了至今仍被官员置若罔闻的直白警告：“一个国家的福祉几乎不可能从国民收入的测算中推断出来。”",
+      "plainExplain": "说白了，连亲手造出这套指标的“GDP 之父”库兹涅茨，早在 1934 年第一份正式报告里就当面提醒美国国会：我这套账本是算产出的，千万别拿它来代表老百姓幸不幸福！这句用震撼原话直接奠定全篇的反思基调。",
+      "readingSteps": [
+        {
+          "role": "转折与出处状语",
+          "en": "Yet in his 1934 report to Congress,",
+          "zh": "然而在他 1934 年提交给国会的报告中，"
+        },
+        {
+          "role": "主句主干与定语从句",
+          "en": "Kuznets issued a blunt warning that officials still brush aside:",
+          "zh": "库兹涅茨发出了官员们至今仍置之不理的直白警告："
+        },
+        {
+          "role": "冒号后原话引语（被动语态）",
+          "en": "\"the welfare of a nation can scarcely be inferred from a measurement of national income.\"",
+          "zh": "“一个国家的福祉几乎无法从国民收入的测度中推断出来。”"
+        }
+      ],
+      "vocab": [
+        {
+          "word": "blunt",
+          "pos": "adj.",
+          "zh": "直率的；不留情面的",
+          "note": "形容库兹涅茨没有拐弯抹角，直接把话挑明"
+        },
+        {
+          "word": "scarcely",
+          "pos": "adv.",
+          "zh": "几乎不；很难（带强烈否定意味）",
+          "note": "can scarcely be inferred 等价于“几乎绝不可能被推断出来”，切勿误读成肯定"
+        },
+        {
+          "word": "infer",
+          "pos": "v.",
+          "zh": "推断；推论",
+          "note": "搭配 infer A from B，此处用被动式 be inferred from"
+        }
+      ],
+      "phrases": [
+        {
+          "en": "brush aside",
+          "zh": "置之不理；把（警告）随手扫到一边",
+          "note": "动词短语，生动讽刺后世政客把创始人的忠告当耳旁风"
+        },
+        {
+          "en": "national income",
+          "zh": "国民收入",
+          "note": "现代 GDP 体系的前身核心概念"
+        }
+      ],
+      "grammar": [
+        {
+          "label": "that 限制性定语从句 + 否定副词 scarcely 的被动情态结构",
+          "tag": "限定词避坑",
+          "focus": "that officials still brush aside: \"the welfare of a nation can scarcely be inferred from a measurement of national income.\"",
+          "body": "that 引导定语从句修饰 a blunt warning（that 作 brush aside 的宾语）；原话引语中情态动词被动结构 can scarcely be inferred from... 带有半否定副词 scarcely，把整句意思牢牢钉在“不可据收入推知福祉”。"
+        }
+      ]
+    },
+    "p3s1": {
+      "translation": "很少有事件比 2015 年的爱尔兰更生动地印证了库兹涅茨的警示——那一年官方数据显示，爱尔兰的实际 GDP 在一年内暴涨了 26.3%。",
+      "plainExplain": "说白了，一个本来已经很发达的欧洲国家，2015 年官方报表突然宣布一年实际 GDP 狂飙 26.3%，听起来简直像一夜挖出超级金矿！这句用“矮妖经济学”真实轰动案例把属地统计的荒谬推上舞台。",
+      "readingSteps": [
+        {
+          "role": "否定比较主句",
+          "en": "Few episodes confirmed Kuznets's caution more vividly than Ireland in 2015,",
+          "zh": "很少有事件比 2015 年的爱尔兰更生动地印证了库兹涅茨的警示，"
+        },
+        {
+          "role": "when 非限制性定语从句",
+          "en": "when official figures showed real GDP jumping 26.3 percent in one year.",
+          "zh": "当时官方数据显示，实际 GDP 在一年内跳涨了 26.3%。"
+        }
+      ],
+      "vocab": [
+        {
+          "word": "episode",
+          "pos": "n.",
+          "zh": "事件；插曲（历史或经济史上的典型一幕）",
+          "note": "经济学评论高频词，指一段可复盘的真实案例"
+        },
+        {
+          "word": "vividly",
+          "pos": "adv.",
+          "zh": "生动鲜明地",
+          "note": "与否定主语 Few... more vividly than 配合表达最高级强调"
+        }
+      ],
+      "phrases": [
+        {
+          "en": "real GDP",
+          "zh": "实际 GDP（已剔除物价通胀影响）",
+          "note": "强调这 26.3% 甚至不是通货膨胀吹出来的，而是剔除物价后的“实际”账面暴涨"
+        },
+        {
+          "en": "in one year",
+          "zh": "在短短一年之内",
+          "note": "发达国家常态增速仅 1%–3%，一年 26.3% 显得极度违背常识"
+        }
+      ],
+      "grammar": [
+        {
+          "label": "Few + 比较级表达最高级含义 + show + 宾语 + 现在分词",
+          "tag": "数量表达",
+          "focus": "Few episodes confirmed Kuznets's caution more vividly than Ireland in 2015, when official figures showed real GDP jumping 26.3 percent in one year",
+          "body": "Few... more vividly than... 用“否定主语+比较级”强力表达“2015 年爱尔兰是最生动的印证之一”；逗号后 when 修饰 2015，内部动词 showed 接宾语 real GDP 与现在分词 jumping，紧凑呈现 26.3% 的惊人跃升。"
+        }
+      ]
+    },
+    "p3s2": {
+      "translation": "普通爱尔兰家庭并没有突然变富四分之一，当地工资和零售消费也没有以那种速度飙升。",
+      "plainExplain": "说白了，爱尔兰街头的普通人完全没觉得自己突然有钱了 25%，工资条和商场收银机都平平静静，跟报表上那 26.3% 根本对不上号。这句再次制造“账面狂飙 vs 体感平静”的强烈对照。",
+      "readingSteps": [
+        {
+          "role": "第一否定分句",
+          "en": "Ordinary Irish households had not suddenly grown a quarter richer,",
+          "zh": "普通爱尔兰家庭并没有突然变富四分之一，"
+        },
+        {
+          "role": "nor 引导倒装第二否定分句",
+          "en": "nor had local wages or retail spending surged at that pace.",
+          "zh": "当地工资或零售支出也没有以那种速度飙升。"
+        }
+      ],
+      "vocab": [
+        {
+          "word": "quarter",
+          "pos": "n.",
+          "zh": "四分之一（25%）",
+          "note": "a quarter richer 精准呼应上句的 26.3%，用生活化分数帮读者直观感受有多离谱"
+        },
+        {
+          "word": "surge",
+          "pos": "v.",
+          "zh": "飙升；激增",
+          "note": "与前面 jumping 呼应，刻画如果真涨 26% 消费和工资理应出现的猛增"
+        }
+      ],
+      "phrases": [
+        {
+          "en": "retail spending",
+          "zh": "零售消费支出",
+          "note": "反映本国居民日常逛街买东西的真实消费脉搏"
+        },
+        {
+          "en": "at that pace",
+          "zh": "以那种速度/节奏",
+          "note": "that pace 精准回指上句 26.3% 的年增速"
+        }
+      ],
+      "grammar": [
+        {
+          "label": "nor 引导的否定部分倒装（nor + had + 主语 + 过去分词）",
+          "tag": "重点复现",
+          "focus": "nor had local wages or retail spending surged at that pace",
+          "body": "否定连词 nor 放在分句句首承接前一个否定句时，必须触发部分倒装，把助动词 had 提前到主语 local wages or retail spending 之前，意为“当地工资和零售消费也同样没有那样飙升”。"
+        }
+      ]
+    },
+    "p3s3": {
+      "translation": "相反，大型跨国公司出于税务考量，把知识产权和企业资产负债表迁进了爱尔兰，从而把记在爱尔兰国境内的账面产出吹高了。",
+      "plainExplain": "说白了，因为爱尔兰企业税率极低，跨国巨头把全球专利权和巨额资产负债表搬到了爱尔兰子公司名下——按 GDP“认国境不认国籍”的规则，这些跨国利润全算进了爱尔兰 GDP，可钱根本不是爱尔兰居民赚走的！这句精准揭开“矮妖经济学”的会计底牌。",
+      "readingSteps": [
+        {
+          "role": "转折与主句主干",
+          "en": "Instead, giant multinationals relocated intellectual property and corporate balance sheets into Ireland",
+          "zh": "相反，跨国巨头把知识产权和企业资产负债表迁入了爱尔兰，"
+        },
+        {
+          "role": "目的/原因介词短语",
+          "en": "for tax reasons,",
+          "zh": "出于税务考量，"
+        },
+        {
+          "role": "现在分词结果状语",
+          "en": "inflating output booked inside Irish borders.",
+          "zh": "虚增了入账在爱尔兰国境内的产出。"
+        }
+      ],
+      "vocab": [
+        {
+          "word": "multinational",
+          "pos": "n.",
+          "zh": "跨国公司（常作复数 multinationals）",
+          "note": "由形容词名词化，专指在全球跨国布局、进行税务筹划的商业巨头"
+        },
+        {
+          "word": "relocate",
+          "pos": "v.",
+          "zh": "迁入；重新安置（资产或总部）",
+          "note": "此处并非搬来实体工厂，而是把专利产权与财务注册地搬过去"
+        },
+        {
+          "word": "book",
+          "pos": "v.",
+          "zh": "入账；记入财务报表",
+          "note": "熟词僻义！在会计与经济语境里，book output/revenue 指“把产出/收入记在某地账上”"
+        }
+      ],
+      "phrases": [
+        {
+          "en": "intellectual property",
+          "zh": "知识产权（专利、商标、算法与版权等无形资产）",
+          "note": "极易跨境转移的无形资产，也是最容易扭曲属地 GDP 的源头"
+        },
+        {
+          "en": "balance sheets",
+          "zh": "资产负债表",
+          "note": "财务核心报表，反映企业名下资产与负债规模"
+        }
+      ],
+      "grammar": [
+        {
+          "label": "现在分词结果状语 inflating + 过去分词后置定语 booked",
+          "tag": "从句嵌套",
+          "focus": "inflating output booked inside Irish borders",
+          "body": "inflating... 是现在分词作结果状语；其宾语 output 后紧跟过去分词短语 booked inside Irish borders 作后置定语（等价于 which was booked...），短短六个词精准呼应第 2 段“属地原则”的制度漏洞。"
+        }
+      ]
+    },
+    "p3s4": {
+      "translation": "批评者将这场暴涨戏称为“矮妖经济学”，爱尔兰统计局也不得不发明了修正国民总收入（Modified GNI*），用来剔除跨国公司扭曲、追踪本国居民真正赚到的收入。",
+      "plainExplain": "说白了，连诺奖得主克鲁格曼都吐槽这数据像爱尔兰传说里的“小矮妖变戏法”，爱尔兰中央统计局实在看不下去，干脆专门造了一个新指标 GNI*，把跨国公司借道避税的水分挤干，好真实反映爱尔兰老百姓自己的收入。这句把案例落到制度纠偏上。",
+      "readingSteps": [
+        {
+          "role": "前半并列分句",
+          "en": "Critics mocked the jump as \"Leprechaun Economics,\"",
+          "zh": "批评者把这场暴涨讽刺为“矮妖经济学”，"
+        },
+        {
+          "role": "后半并列分句主干",
+          "en": "and Ireland's statistics office invented Modified GNI*",
+          "zh": "爱尔兰统计局也发明了修正国民总收入（Modified GNI*），"
+        },
+        {
+          "role": "目的不定式（双并列动作）",
+          "en": "to strip out multinational distortions and track what residents actually earn.",
+          "zh": "用来剔除跨国公司扭曲，并追踪本国居民实际赚取的收入。"
+        }
+      ],
+      "vocab": [
+        {
+          "word": "mock",
+          "pos": "v.",
+          "zh": "嘲讽；戏称",
+          "note": "搭配 mock A as B，传神再现经济学界对 26.3% 失真数字的调侃"
+        },
+        {
+          "word": "distortion",
+          "pos": "n.",
+          "zh": "扭曲；失真",
+          "note": "multinational distortions 指跨国公司避税与资产重排给宏观统计带来的水分"
+        }
+      ],
+      "phrases": [
+        {
+          "en": "strip out",
+          "zh": "剥离；剔除（干扰或水分）",
+          "note": "动词短语，财报与统计分析超高频表达"
+        },
+        {
+          "en": "Modified GNI*",
+          "zh": "修正国民总收入（爱尔兰中央统计局专设指标）",
+          "note": "区别于按国境算的 GDP，GNI* 剔除了跨国公司 IP 折旧、飞机租赁和红移利润"
+        }
+      ],
+      "grammar": [
+        {
+          "label": "目的不定式并列（to strip out... and track...）+ what 宾语从句",
+          "tag": "重点复现",
+          "focus": "to strip out multinational distortions and track what residents actually earn",
+          "body": "一个不定式标记 to 同时管辖两个并列动词原形 strip out 和 track；track 后接 what 引导的名词性宾语从句，意思是“居民真正赚到的那部分收入”，直接点明 GNI* 的设计初衷。"
+        }
+      ]
+    },
+    "p4s1": {
+      "translation": "即便没有跨境会计怪象，GDP 也会把几乎每一笔花在市场里的钱都算作正向收获，不管这笔花费有没有改善人类生活。",
+      "plainExplain": "说白了，就算抛开跨国避税不谈，GDP 本身还有个更深层的“近视眼”毛病——它只管钱有没有流过收银台，根本不问这钱花得是开心的还是倒霉的。这句顺滑切入 GDP 的内在价值盲区。",
+      "readingSteps": [
+        {
+          "role": "让步状语",
+          "en": "Even without cross-border accounting quirks,",
+          "zh": "即便没有跨境会计怪象，"
+        },
+        {
+          "role": "主句主干",
+          "en": "GDP counts almost every market dollar spent as a gain,",
+          "zh": "GDP 也会把市场上花掉的几乎每一美元都算作增益，"
+        },
+        {
+          "role": "whether or not 让步从句",
+          "en": "whether or not that spending improves human life.",
+          "zh": "无论那笔支出究竟有没有改善人类生活。"
+        }
+      ],
+      "vocab": [
+        {
+          "word": "quirk",
+          "pos": "n.",
+          "zh": "怪现象；蹊跷之处",
+          "note": "cross-border accounting quirks 简洁打包承接上段的爱尔兰跨国入账案例"
+        }
+      ],
+      "phrases": [
+        {
+          "en": "count ... as ...",
+          "zh": "把……算作……；计入……",
+          "note": "核心搭配，宾语 almost every market dollar spent 含过去分词 spent 作后置定语"
+        },
+        {
+          "en": "whether or not",
+          "zh": "无论是否；不管有没有",
+          "note": "引出 GDP “只问交易额、不问好坏”的中性统计局限"
+        }
+      ],
+      "grammar": [
+        {
+          "label": "count A as B + 过去分词 spent 后置定语 + whether or not 让步从句",
+          "tag": "限定词避坑",
+          "focus": "counts almost every market dollar spent as a gain, whether or not that spending improves human life",
+          "body": "注意 spent 不是主句谓语，而是过去分词后置修饰 every market dollar（意为“花出去的每一美元”）；almost 严谨限定范围（如纯粹二手转让和政府转移支付不计入），末尾 whether or not 从句点出“不辨善恶”的核心缺陷。"
+        }
+      ]
+    },
+    "p4s2": {
+      "translation": "在两小时的大堵车里多烧一箱汽油、花钱清理石油泄漏，或者重建被飓风夷为平地的房屋，GDP 都会像社会变得更富裕了一样往上跳。",
+      "plainExplain": "说白了，堵在路上干烧油、海面漏油砸钱清污、台风把房子吹塌再花钱重盖，全都是糟心事，可因为加油站、清污公司和建筑队收到了钱，GDP 居然欢快地涨上去了！这句用三个扎心例子把“遗憾性支出（regrettables）”演活了。",
+      "readingSteps": [
+        {
+          "role": "三项并列祈使条件",
+          "en": "Burn extra gasoline stuck in a two-hour traffic jam, pay for oil-spill cleanup, or rebuild homes flattened by a hurricane,",
+          "zh": "在两小时堵车里多烧汽油、花钱清理漏油，或者重建被飓风夷平的房屋，"
+        },
+        {
+          "role": "and 引出必然结果",
+          "en": "and GDP ticks upward",
+          "zh": "GDP 就会向上跳动，"
+        },
+        {
+          "role": "as though 虚拟方式从句",
+          "en": "as though society had grown wealthier.",
+          "zh": "仿佛社会真的变得更富裕了一样。"
+        }
+      ],
+      "vocab": [
+        {
+          "word": "flatten",
+          "pos": "v.",
+          "zh": "夷为平地；彻底摧毁",
+          "note": "过去分词 flattened by a hurricane 后置修饰 homes，画面极具冲击力"
+        },
+        {
+          "word": "tick",
+          "pos": "v.",
+          "zh": "（仪表数字）滴答跳动上升",
+          "note": "tick upward 生动延续前文“会计仪表”的意象"
+        }
+      ],
+      "phrases": [
+        {
+          "en": "stuck in a traffic jam",
+          "zh": "被堵在车流里",
+          "note": "过去分词短语表状态，省去 while you are"
+        },
+        {
+          "en": "as though",
+          "zh": "仿佛；好像（常接虚拟语气表达与事实相反）",
+          "note": "等价于 as if，后接 had grown 揭露“社会其实并未变富”的荒诞"
+        }
+      ],
+      "grammar": [
+        {
+          "label": "祈使句 + and + 陈述句（条件句式）+ as though 虚拟语气",
+          "tag": "重点复现",
+          "focus": "Burn extra gasoline stuck in a two-hour traffic jam, pay for oil-spill cleanup, or rebuild homes flattened by a hurricane, and GDP ticks upward as though society had grown wealthier",
+          "body": "本句采用干练的“祈使句 + and + 结果句”结构等价于 If you burn..., GDP ticks upward；结尾 as though 后使用过去完成时 had grown（虚拟语气），明确反讽“实际上灾后重建与堵车只是在弥补损失，并非净增财富”。"
+        }
+      ]
+    },
+    "p4s3": {
+      "translation": "与此同时，镜像相反的另一大盲区仅仅因为没有金钱易手，就把海量真实价值一笔抹去。",
+      "plainExplain": "说白了，一边把堵车和救灾这种倒霉钱当成好事加进去，另一边却把生活中最珍贵但不花钱的付出全剔除在外。这句承上启下，翻转到 GDP 漏算的另一面。",
+      "readingSteps": [
+        {
+          "role": "过渡副词与主句主干",
+          "en": "Meanwhile, the mirror-image blind spot erases vast streams of genuine value",
+          "zh": "与此同时，镜像相反的盲区抹去了海量真实价值，"
+        },
+        {
+          "role": "原因从句",
+          "en": "simply because no money changes hands.",
+          "zh": "仅仅因为没有金钱发生易手。"
+        }
+      ],
+      "vocab": [
+        {
+          "word": "erase",
+          "pos": "v.",
+          "zh": "抹去；在账本上清零",
+          "note": "比 ignore 更有视觉冲击力，表示真实劳动在统计眼里直接变零"
+        },
+        {
+          "word": "genuine",
+          "pos": "adj.",
+          "zh": "货真价实的；真正的",
+          "note": "与前文堵车/灾后重建的“虚假繁荣”形成鲜明对比"
+        }
+      ],
+      "phrases": [
+        {
+          "en": "streams of",
+          "zh": "源源不断的；海量的",
+          "note": "vast streams of genuine value 形容每天都在发生的庞大非市场劳动与福利"
+        },
+        {
+          "en": "change hands",
+          "zh": "易手；转手交易（指钱款或产权流转）",
+          "note": "固定习惯搭配，注意 hands 永远用复数且不加冠词"
+        }
+      ],
+      "grammar": [
+        {
+          "label": "simply because 强因果限定 + no money 单数主谓一致",
+          "tag": "重点复现",
+          "focus": "simply because no money changes hands",
+          "body": "副词 simply 修饰整个 because 原因从句，突出“仅仅因为没经收银台就把真实价值清零”的荒诞；不可数名词 money 作主语，谓语动词用第三人称单数 changes。"
+        }
+      ]
+    },
+    "p4s4": {
+      "translation": "照料年迈父母、养育孩子或享受额外闲暇，在 GDP 里全都记为零——但如果两户邻居互相付钱替对方带娃，GDP 立刻就会攀升。",
+      "plainExplain": "说白了，你在家悉心照顾老人、陪伴孩子，甚至少加班两小时陪家人散步，在 GDP 账本里一分不算；可要是你给邻居 500 块请他帮你带娃，邻居再转给你 500 块请你帮他带娃，俩娃还是那俩娃，GDP 却凭空多了 1000 块！这句用经济学最著名的“互相带娃悖论”一针见血。",
+      "readingSteps": [
+        {
+          "role": "三项动名词主语与主干",
+          "en": "Caring for aging parents, raising children, or enjoying extra leisure scores zero in GDP—",
+          "zh": "照料年迈父母、养育孩子或享受额外闲暇，在 GDP 里记分为零——"
+        },
+        {
+          "role": "破折号后反转条件句",
+          "en": "yet if two neighbors pay each other to babysit, GDP instantly climbs.",
+          "zh": "然而如果两户邻居互相付钱替对方看孩子，GDP 立刻就会攀升。"
+        }
+      ],
+      "vocab": [
+        {
+          "word": "leisure",
+          "pos": "n.",
+          "zh": "闲暇；自由支配的休息时间",
+          "note": "如果一个国家靠拼命加班把 GDP 推高，居民损失的闲暇福祉并不会在 GDP 里扣减"
+        },
+        {
+          "word": "babysit",
+          "pos": "v.",
+          "zh": "替人照看小孩；当临时保姆",
+          "note": "动词，一进入付费交易环节就会被计入市场服务产出"
+        }
+      ],
+      "phrases": [
+        {
+          "en": "care for",
+          "zh": "照料；照顾",
+          "note": "unpaid family care（无偿家庭照护）是全球经济中最庞大的隐形劳动部门"
+        },
+        {
+          "en": "pay each other to",
+          "zh": "互相付钱请对方去做……",
+          "note": "一旦家庭照护变成市场雇佣，同样的劳动立刻计入 GDP"
+        }
+      ],
+      "grammar": [
+        {
+          "label": "or 连接三项动名词主语配单数谓语 scores + 破折号反转",
+          "tag": "词形辨析",
+          "focus": "Caring for aging parents, raising children, or enjoying extra leisure scores zero in GDP",
+          "body": "三个动名词短语用 or（而非 and）连接作主语，强调“其中任何一项都计为零”，因此谓语动词采用单数 scores；破折号后用 yet if... 抛出经典的“互雇带娃”思想实验，瞬间击穿 GDP 与真实价值的错位。"
+        }
+      ]
+    },
+    "p5s1": {
+      "translation": "此外，人均 GDP 只是把总产出除以总人口，它掩盖了增长成果究竟是惠及普通家庭，还是高度集中在顶端少数人手里。",
+      "plainExplain": "说白了，人均 GDP 就是一个简单除法——哪怕马斯克走进一家坐着十个普通人的咖啡馆，屋里“人均身家”瞬间飙到几百亿，可普通人一分钱也没多！这句切入第三大盲区：收入分配不平等。",
+      "readingSteps": [
+        {
+          "role": "主句主干",
+          "en": "GDP per person also divides total output by population,",
+          "zh": "人均 GDP 也只是把总产出除以总人口，"
+        },
+        {
+          "role": "现在分词结果状语（含 whether...or...）",
+          "en": "hiding whether gains reach typical households or concentrate tightly at the top.",
+          "zh": "掩盖了增长收益究竟是流向了普通家庭，还是紧密集中在金字塔顶端。"
+        }
+      ],
+      "vocab": [
+        {
+          "word": "typical",
+          "pos": "adj.",
+          "zh": "典型的；普通大多数的",
+          "note": "typical households 在经济学里往往对应中位数家庭，区别于被极值拉高的平均数"
+        },
+        {
+          "word": "concentrate",
+          "pos": "v.",
+          "zh": "集中；汇聚",
+          "note": "此处作不及物动词，搭配 at the top 指财富向最高收入群体集中"
+        }
+      ],
+      "phrases": [
+        {
+          "en": "GDP per person",
+          "zh": "人均 GDP（同 GDP per capita）",
+          "note": "总产值除以人口得到的平均值，最容易受极端高收入拉偏"
+        },
+        {
+          "en": "divide A by B",
+          "zh": "用 A 除以 B",
+          "note": "数学基础搭配，精准点出人均指标的算术局限"
+        },
+        {
+          "en": "at the top",
+          "zh": "在（收入分布的）最顶端",
+          "note": "指高收入或高净值少数群体"
+        }
+      ],
+      "grammar": [
+        {
+          "label": "hiding 现在分词结果状语 + whether... or... 选择性宾语从句",
+          "tag": "从句嵌套",
+          "focus": "hiding whether gains reach typical households or concentrate tightly at the top",
+          "body": "逗号后的 hiding... 说明简单做除法带来的信息遮蔽后果，后面由 whether... or... 引导宾语从句，呈现“普惠增长”与“顶层集中”两种完全不同却在人均 GDP 上一模一样的社会图景。"
+        }
+      ]
+    },
+    "p5s2": {
+      "translation": "如果中位数工资停滞不前而顶层金融收入一路飙升，人均 GDP 依然会发出强劲增长的信号，即便大多数公民觉得自己被落在了后面。",
+      "plainExplain": "说白了，这就解释了为什么新闻里常播“人均 GDP 创历史新高”，街头普通打工人却觉得日子紧巴巴——均值被高收入拉上去了，而代表普通人的中位数工资原地踏步。这句紧接上句给出清晰的日常对照。",
+      "readingSteps": [
+        {
+          "role": "if 条件状语从句（含 while 对比）",
+          "en": "If median wages stagnate while top financial incomes soar,",
+          "zh": "如果中位数工资停滞不前而顶层金融收入飙升，"
+        },
+        {
+          "role": "主句主干",
+          "en": "average GDP per capita signals brisk growth",
+          "zh": "人均 GDP 仍会发出强劲增长的信号，"
+        },
+        {
+          "role": "even as 让步伴随从句",
+          "en": "even as most citizens feel left behind.",
+          "zh": "即便大多数公民感觉自己被甩在了后面。"
+        }
+      ],
+      "vocab": [
+        {
+          "word": "stagnate",
+          "pos": "v.",
+          "zh": "停滞不前；原地踏步",
+          "note": "宏观经济高频词，常与 soar（飙升）构成强烈反义对举"
+        },
+        {
+          "word": "brisk",
+          "pos": "adj.",
+          "zh": "轻快的；强劲活跃的",
+          "note": "brisk growth 指报表上看起来红火利落的经济增长"
+        }
+      ],
+      "phrases": [
+        {
+          "en": "GDP per capita",
+          "zh": "人均 GDP（per capita 来自拉丁语“按人头”）",
+          "note": "经济学正式文献高频写法，与上句 GDP per person 互换"
+        },
+        {
+          "en": "feel left behind",
+          "zh": "感觉自己被甩在后面；缺乏获得感",
+          "note": "精准刻画统计增长与民众真实体感之间的温差"
+        }
+      ],
+      "grammar": [
+        {
+          "label": "If... while... 嵌套对比 + even as 同步让步从句",
+          "tag": "限定词避坑",
+          "focus": "If median wages stagnate while top financial incomes soar, average GDP per capita signals brisk growth even as most citizens feel left behind",
+          "body": "本句连用两重对比连词：If 从句内用 while 对比中位数停滞与顶层飙升；主句末尾用 even as（正当……之时却/即便同时）突出宏观均值亮眼与普通人失落感在同一时刻并存。"
+        }
+      ]
+    },
+    "p5s3": {
+      "translation": "同样关键的是，GDP 只记录每年的流量而不扣除自然资本耗竭：砍光一片森林会推高今天的木材销售额，却对消失的生态系统记为零损失。",
+      "plainExplain": "说白了，这就像一家公司把祖传的厂房和机器全拆了当废铁卖掉，账上现金流今年暴涨，却不提家底已经卖空了——GDP 把砍光森林、抽干地下水算成收入，却从来不记生态资产折旧。这句直击第四大盲区：自然资本透支。",
+      "readingSteps": [
+        {
+          "role": "递进过渡与主句主干",
+          "en": "Equally critical, GDP logs annual flows without deducting natural-capital depletion:",
+          "zh": "同样关键的是，GDP 记录年度流量却不扣除自然资本耗竭："
+        },
+        {
+          "role": "冒号后动名词主语与谓语",
+          "en": "clear-cutting a forest boosts timber sales today",
+          "zh": "把一片森林全部砍伐会在今天推高木材销售额，"
+        },
+        {
+          "role": "while 分词对比状语",
+          "en": "while recording zero loss for the vanished ecosystem.",
+          "zh": "同时对已经消失的生态系统记为零损失。"
+        }
+      ],
+      "vocab": [
+        {
+          "word": "deduct",
+          "pos": "v.",
+          "zh": "扣除；减去（成本或折旧）",
+          "note": "财务会计动词，企业利润表会扣减机器折旧，传统 GDP 却不扣生态折旧"
+        },
+        {
+          "word": "depletion",
+          "pos": "n.",
+          "zh": "耗竭；枯竭",
+          "note": "natural-capital depletion 指森林、矿产、清洁水源与气候稳定性的永久透支"
+        },
+        {
+          "word": "clear-cut",
+          "pos": "v.",
+          "zh": "皆伐；把整片树林全部砍光",
+          "note": "林业与环境经济学高频复合动词，此处用动名词 clear-cutting 作主语"
+        }
+      ],
+      "phrases": [
+        {
+          "en": "annual flows",
+          "zh": "年度流量（区别于存量资产 stock）",
+          "note": "经济学基本分野：GDP 测的是今年卖了多少的“流量”，不看地球家底的“存量”"
+        },
+        {
+          "en": "natural-capital depletion",
+          "zh": "自然资本耗竭",
+          "note": "环境经济学核心术语，指生态环境家底的永久损耗"
+        }
+      ],
+      "grammar": [
+        {
+          "label": "Equally critical 评注状语 + while 分词省略结构",
+          "tag": "省略陷阱",
+          "focus": "clear-cutting a forest boosts timber sales today while recording zero loss for the vanished ecosystem",
+          "body": "句首 Equally critical 相当于 What is equally critical is that...，紧凑衔接上文；冒号后动名词结构 clear-cutting a forest 作单数主语配 boosts，末尾 while recording 省略主语 GDP 及助动词，强烈对比“短期入账”与“长期零折旧”。"
+        }
+      ]
+    },
+    "p5s4": {
+      "translation": "2009 年，斯蒂格利茨—森—菲图西委员会敦促各国政府将 GDP 与家庭中位数收入、财富资产负债表、健康以及环境可持续性配对考量。",
+      "plainExplain": "说白了，为了给 GDP 补课，2009 年两位诺贝尔经济学奖得主斯蒂格利茨、阿马蒂亚·森联手法国经济学家菲图西交出了一份里程碑报告：别再只盯着 GDP 一个数了，得把普通人中位数收入、家底资产表、健康寿命和环境底线配在一起看。这句引入权威国际改革文献。",
+      "readingSteps": [
+        {
+          "role": "时间与主句主干",
+          "en": "In 2009, the Stiglitz-Sen-Fitoussi Commission urged governments to pair GDP",
+          "zh": "2009 年，斯蒂格利茨—森—菲图西委员会敦促各国政府把 GDP 配对结合"
+        },
+        {
+          "role": "with 四项核心维度",
+          "en": "with household median income, wealth balance sheets, health, and environmental sustainability.",
+          "zh": "搭配家庭中位数收入、财富资产负债表、健康与环境可持续性。"
+        }
+      ],
+      "vocab": [
+        {
+          "word": "commission",
+          "pos": "n.",
+          "zh": "（官方或国际授权的）专门委员会",
+          "note": "该委员会受托发布《经济表现与社会进步测度报告》，是“超越 GDP”运动的标志文献"
+        },
+        {
+          "word": "sustainability",
+          "pos": "n.",
+          "zh": "可持续性（不透支下一代资源的能力）",
+          "note": "直接回应上句砍光森林的自然资本透支问题"
+        }
+      ],
+      "phrases": [
+        {
+          "en": "pair A with B",
+          "zh": "将 A 与 B 配对结合使用",
+          "note": "关键动词搭配：委员会主张给 GDP 配齐配套指标，而非一刀废除 GDP"
+        },
+        {
+          "en": "household median income",
+          "zh": "家庭中位数收入",
+          "note": "直接补齐前文人均 GDP 受极值拉偏的统计短板"
+        }
+      ],
+      "grammar": [
+        {
+          "label": "urge sb. to pair A with B 四项平行补足结构",
+          "tag": "重点复现",
+          "focus": "urged governments to pair GDP with household median income, wealth balance sheets, health, and environmental sustainability",
+          "body": "动词 pair... with... 极其精准地传达了报告立场——保留 GDP 但将其与四项核心补丁指标配对使用；with 后并列四项名词成分，恰好逐一回应前文指出的分配、存量、健康与生态盲区。"
+        }
+      ]
+    },
+    "p5s5": {
+      "translation": "像经合组织（OECD）这样的机构如今会发布涵盖住房、教育、安全与生活满意度的福祉仪表盘，因为没有任何单一数字能捕捉人类的全面繁荣。",
+      "plainExplain": "说白了，现在像 OECD 这样的国际机构早就推出了“美好生活指数”这类多维仪表盘，把房子、教育、治安和主观幸福感一起放出来看——就像开飞机不能只看油表，得看整块驾驶舱仪表盘。这句把理论呼吁落到当代统计实践。",
+      "readingSteps": [
+        {
+          "role": "主句主干",
+          "en": "Institutions like the OECD now publish well-being dashboards",
+          "zh": "像经合组织这样的机构如今会发布福祉仪表盘，"
+        },
+        {
+          "role": "现在分词后置定语",
+          "en": "covering housing, education, safety, and life satisfaction",
+          "zh": "涵盖住房、教育、安全和生活满意度，"
+        },
+        {
+          "role": "because 原因从句",
+          "en": "because no single number captures human flourishing.",
+          "zh": "因为没有任何单一数字能够捕捉人类的全面繁荣。"
+        }
+      ],
+      "vocab": [
+        {
+          "word": "flourishing",
+          "pos": "n.",
+          "zh": "全面繁荣；兴盛充实的生活状态",
+          "note": "比简单的 happiness 更具厚度，涵盖健康、尊严、能力与发展机会"
+        },
+        {
+          "word": "dashboard",
+          "pos": "n.",
+          "zh": "仪表盘（多维数据对照面板）",
+          "note": "与前文单根尺子 yardstick 形成升级对照"
+        }
+      ],
+      "phrases": [
+        {
+          "en": "well-being dashboards",
+          "zh": "福祉仪表盘",
+          "note": "OECD 等国际机构用以多角度监测民生质量的核心工具"
+        },
+        {
+          "en": "life satisfaction",
+          "zh": "生活满意度",
+          "note": "主观幸福感调查的核心指标，补足纯客观产值的缺口"
+        }
+      ],
+      "grammar": [
+        {
+          "label": "现在分词 covering 后置修饰 dashboards + no single 绝对否定",
+          "tag": "重点复现",
+          "focus": "well-being dashboards covering housing, education, safety, and life satisfaction because no single number captures human flourishing",
+          "body": "covering... 作后置定语具体展开仪表盘里的四个民生维度；because 从句用 no single number 作单数主语（配单数谓语 captures），直截了当地点明“任何单一数字都有天然天花板”。"
+        }
+      ]
+    },
+    "p6s1": {
+      "translation": "尽管存在这些显眼的缺陷，把 GDP 直接扔进垃圾桶却会是一个代价高昂的错误。",
+      "plainExplain": "说白了，吐槽完 GDP 这么多短板，千万别走另一个极端觉得“GDP 一无是处干脆别算了”——真扔掉它反而会出大事！这句在终段一开头立刻把视角拉回务实平衡。",
+      "readingSteps": [
+        {
+          "role": "For all 让步状语",
+          "en": "For all these glaring flaws,",
+          "zh": "尽管存在所有这些显眼的缺陷，"
+        },
+        {
+          "role": "动名词主语与主句主干",
+          "en": "tossing GDP in the trash would be a costly mistake.",
+          "zh": "把 GDP 扔进垃圾桶将会是一个代价高昂的错误。"
+        }
+      ],
+      "vocab": [
+        {
+          "word": "glaring",
+          "pos": "adj.",
+          "zh": "显眼刺眼的；一目了然的",
+          "note": "glaring flaws 指前文拆解的那些不容忽视的硬伤"
+        },
+        {
+          "word": "toss",
+          "pos": "v.",
+          "zh": "随手扔掉；抛弃",
+          "note": "toss... in the trash 是干脆利落的口语表达，反对因噎废食"
+        }
+      ],
+      "phrases": [
+        {
+          "en": "for all ...",
+          "zh": "尽管有……；虽说存在……",
+          "note": "极易误译的让步介词短语！这里不是“为了所有……”，而是等价于 despite all..."
+        },
+        {
+          "en": "in the trash",
+          "zh": "扔进垃圾桶；彻底废弃",
+          "note": "生动比喻全盘否定 GDP 的极端做法"
+        }
+      ],
+      "grammar": [
+        {
+          "label": "For all 引导让步短语 + 动名词作主语配 would 虚拟推断",
+          "tag": "限定词避坑",
+          "focus": "For all these glaring flaws, tossing GDP in the trash would be a costly mistake",
+          "body": "务必盯紧句首的 For all，它在正式英语中是高频让步短语，意为“尽管存在（所有这些缺陷）”；主语为动名词短语 tossing GDP in the trash，谓语用 would be 表达“若真这么做将造成的假设性恶果”。"
+        }
+      ]
+    },
+    "p6s2": {
+      "translation": "纵观不同国家和数十年历史，人均实际 GDP 的持续增长与更长的预期寿命、更低的婴儿死亡率、更普及的教育以及支撑公共医疗的更强财税能力高度吻合。",
+      "plainExplain": "说白了，把全球各国几十年的硬数据铺开看，凡是人均实际 GDP 长期稳步提高的地方，老百姓通常活得更久、新生儿夭折率更低、孩子都能上学，政府也才有真金白银建医院和净水厂。这句用扎实经验规律讲清 GDP 为什么绝非无用数字。",
+      "readingSteps": [
+        {
+          "role": "跨国跨期范围状语",
+          "en": "Across nations and decades,",
+          "zh": "纵观各国与数十年历史，"
+        },
+        {
+          "role": "主句主语与谓语",
+          "en": "sustained rises in real GDP per person align closely with",
+          "zh": "人均实际 GDP 的持续上升高度吻合于"
+        },
+        {
+          "role": "四项平行民生结果",
+          "en": "longer life expectancy, lower infant mortality, broader schooling, and stronger tax capacity for public health.",
+          "zh": "更长的预期寿命、更低的婴儿死亡率、更广泛的教育以及支撑公共卫生的更强征税能力。"
+        }
+      ],
+      "vocab": [
+        {
+          "word": "sustained",
+          "pos": "adj.",
+          "zh": "持续的；长期稳健的",
+          "note": "精准区分“长期真实增长”与前面尼日利亚/爱尔兰那种一次性统计跳水或纸面暴涨"
+        },
+        {
+          "word": "mortality",
+          "pos": "n.",
+          "zh": "死亡率",
+          "note": "infant mortality（婴儿死亡率）是衡量一个社会底线福祉最硬的客观指标之一"
+        }
+      ],
+      "phrases": [
+        {
+          "en": "align closely with",
+          "zh": "与……高度一致/紧密相关",
+          "note": "严谨表达跨国长期相关性，避免粗暴说成唯一因果"
+        },
+        {
+          "en": "life expectancy",
+          "zh": "预期寿命",
+          "note": "发展经济学与公共卫生核心指标"
+        },
+        {
+          "en": "tax capacity",
+          "zh": "财税能力（政府筹集公共服务资金的底气）",
+          "note": "点出经济增长转化为公共医院和基础教育的关键桥梁"
+        }
+      ],
+      "grammar": [
+        {
+          "label": "sustained 限定长期趋势 + align with 四项比较级平行列举",
+          "tag": "限定词避坑",
+          "focus": "sustained rises in real GDP per person align closely with longer life expectancy, lower infant mortality, broader schooling, and stronger tax capacity for public health",
+          "body": "主语中心词是复数 rises（受 sustained 修饰，强调“持续”而非短期统计噪音），因此谓语用复数 align；with 后四个比较级短语（longer / lower / broader / stronger）高度对称，密集呈现真实增长带来的实质民生改善。"
+        }
+      ]
+    },
+    "p6s3": {
+      "translation": "在经济衰退期间，季度 GDP 配合失业率数据，仍然是央行和财政部试图遏制需求崩塌时不可或缺的早期雷达。",
+      "plainExplain": "说白了，经济一旦踩刹车要进衰退，季度 GDP 和失业率就像驾驶舱里的急坠警报器——央行靠它决定要不要赶紧降息救市，不然等大规模裁员蔓延开来就晚了。这句讲出 GDP 不可替代的宏观预警功能。",
+      "readingSteps": [
+        {
+          "role": "情景状语",
+          "en": "During recessions,",
+          "zh": "在经济衰退期间，"
+        },
+        {
+          "role": "主语与过去分词定语",
+          "en": "quarterly GDP paired with unemployment data",
+          "zh": "配合失业数据的季度 GDP"
+        },
+        {
+          "role": "主句系表结构",
+          "en": "remains an indispensable early radar",
+          "zh": "仍然是一部不可或缺的早期雷达，"
+        },
+        {
+          "role": "适用对象与分词定语",
+          "en": "for central banks and treasuries trying to contain collapsing demand.",
+          "zh": "服务于试图遏制需求崩塌的央行和财政部。"
+        }
+      ],
+      "vocab": [
+        {
+          "word": "indispensable",
+          "pos": "adj.",
+          "zh": "不可或缺的；极关键的",
+          "note": "in-（不）+ dispensable（可省去的），强调其在宏观危机响应中的不可替代性"
+        },
+        {
+          "word": "contain",
+          "pos": "v.",
+          "zh": "遏制；控制住（危机蔓延）",
+          "note": "熟词僻义！这里不是“包含”，而是像控火一样“把需求崩塌稳住不让扩散”"
+        }
+      ],
+      "phrases": [
+        {
+          "en": "paired with",
+          "zh": "与……配对结合使用",
+          "note": "过去分词短语后置修饰 quarterly GDP，强调不能孤立看单指标"
+        },
+        {
+          "en": "central banks and treasuries",
+          "zh": "中央银行与财政部",
+          "note": "分别掌管货币政策（利率）和财政政策（支出与税收）的两大宏观决策机关"
+        }
+      ],
+      "grammar": [
+        {
+          "label": "双层分词定语（paired with... + trying to...）配单数主谓",
+          "tag": "重点复现",
+          "focus": "quarterly GDP paired with unemployment data remains an indispensable early radar for central banks and treasuries trying to contain collapsing demand",
+          "body": "主语核心是单数 quarterly GDP，中间的 paired with unemployment data 是过去分词修饰成分，不影响主谓一致，所以谓语用单数 remains；末尾 trying to contain... 修饰 central banks and treasuries，说明决策机构的当下目标。"
+        }
+      ]
+    },
+    "p6s4": {
+      "translation": "最明智的态度，是像读体温计那样读懂 GDP：察觉发烧或骤冷时至关重要，但把它误当成国民福祉的全面体检就太愚蠢了。",
+      "plainExplain": "说白了，医生绝不会扔掉体温计，因为发高烧或失温得靠它第一时间发现；但医生也绝不会光量个体温就敢宣布“你全身健康没毛病”。读 GDP 同理——用好它的预警价值，看清它的测量边界，绝不迷信它能代表全部幸福。这句用一个精准比喻稳稳收尾全篇。",
+      "readingSteps": [
+        {
+          "role": "主句主干",
+          "en": "The wisest stance is to read GDP like a thermometer:",
+          "zh": "最明智的态度是像看体温计那样读懂 GDP："
+        },
+        {
+          "role": "冒号后正向价值（省主系）",
+          "en": "vital for spotting a fever or freeze,",
+          "zh": "用来察觉发烧或骤冷时至关重要，"
+        },
+        {
+          "role": "yet 转折边界（省主系）",
+          "en": "yet foolish to mistake for a full checkup of national well-being.",
+          "zh": "却愚蠢得不能把它误当成国民福祉的全面体检。"
+        }
+      ],
+      "vocab": [
+        {
+          "word": "stance",
+          "pos": "n.",
+          "zh": "立场；看待问题的态度",
+          "note": "比 idea 更显理性与清醒的方法论视角"
+        },
+        {
+          "word": "checkup",
+          "pos": "n.",
+          "zh": "全面体检",
+          "note": "与 thermometer（体温计）完美配对，将“单一宏观指标”与“多维福祉评估”的差异讲得不言自明"
+        }
+      ],
+      "phrases": [
+        {
+          "en": "vital for",
+          "zh": "对……至关重要",
+          "note": "精炼表达 GDP 在宏观预警上的不可替代性"
+        },
+        {
+          "en": "mistake ... for ...",
+          "zh": "把……误当成……",
+          "note": "本句中宾语 GDP 承前省略，意为 foolish to mistake (it) for a full checkup"
+        }
+      ],
+      "grammar": [
+        {
+          "label": "冒号后对称省略形容词评注（vital... yet foolish...）",
+          "tag": "省略陷阱",
+          "focus": "vital for spotting a fever or freeze, yet foolish to mistake for a full checkup of national well-being",
+          "body": "冒号后采用高度精炼的对称省略结构——vital (it is vital for...) 与 yet foolish (it is foolish to mistake it for...) 形成鲜明对照，其中 mistake 后承前省去了宾语 it（回指 GDP），用体温计 vs 全面体检把整课核心一锤定音。"
+        }
+      ]
+    }
+  },
+  "visuals": [
+    {
+      "id": "gdp-ledger-xray",
+      "title": "GDP 账本透视机：账面数字 vs 居民真实福祉对照",
+      "kind": "interactive",
+      "badge": "账本透视实验",
+      "anchorPara": "P4",
+      "summary": "点击 8 个真实历史事件与国民核算情景，实时比较「GDP 账面读数」与「居民真实福祉」是背离还是同步，看透统计基期、跨境税务、遗憾支出、无偿照护与自然资本折旧的底层规则。",
+      "height": 455,
+      "css": "\n.xray{display:flex;flex-direction:column;gap:10px;padding:10px;color:var(--foreground);font-family:-apple-system,BlinkMacSystemFont,'PingFang SC',sans-serif;}\n.filters{display:flex;flex-wrap:wrap;gap:5px;}\n.fbtn{padding:5px 10px;border-radius:999px;border:1px solid var(--border);background:var(--card);color:var(--muted-foreground);font-size:11.5px;font-weight:650;cursor:pointer;min-height:32px;}\n.fbtn.on{background:var(--primary);border-color:var(--primary);color:var(--primary-foreground);}\n.grid{display:grid;grid-template-columns:1fr 1fr;gap:6px;}\n.ev{padding:8px 9px;border-radius:9px;border:1px solid var(--border);background:var(--card);color:var(--foreground);text-align:left;cursor:pointer;min-height:46px;display:flex;flex-direction:column;gap:3px;transition:all .15s;}\n.ev.on{border-color:var(--primary);background:color-mix(in srgb,var(--primary) 11%,var(--card));box-shadow:0 0 0 1px var(--primary);}\n.ev-title{font-size:11.5px;font-weight:700;line-height:1.3;}\n.ev-tag{font-size:10px;color:var(--muted-foreground);}\n.meters{display:grid;grid-template-columns:1fr 1fr;gap:8px;padding:10px;border-radius:10px;border:1px solid var(--border);background:var(--card);}\n.meter{display:flex;flex-direction:column;gap:4px;}\n.m-head{display:flex;justify-content:space-between;font-size:11.5px;font-weight:700;}\n.m-val{font-size:13px;font-weight:750;}\n.m-bar{height:10px;border-radius:999px;background:var(--secondary);overflow:hidden;}\n.m-fill{height:100%;border-radius:999px;transition:width .25s;}\n.detail{padding:10px 11px;border-radius:9px;border-left:3px solid var(--primary);background:color-mix(in srgb,var(--primary) 9%,transparent);font-size:12px;line-height:1.6;}\n.detail.warn{border-left-color:var(--warning);background:color-mix(in srgb,var(--warning) 11%,transparent);}\n.detail.bad{border-left-color:var(--error);background:color-mix(in srgb,var(--error) 10%,transparent);}\n.detail.good{border-left-color:var(--success);background:color-mix(in srgb,var(--success) 11%,transparent);}\n.hint{margin:0;font-size:10.5px;color:var(--muted-foreground);line-height:1.45;}\n",
+      "html": "\n<div class=\"xray\">\n  <div class=\"filters\" id=\"filterBar\">\n    <button type=\"button\" class=\"fbtn on\" data-f=\"all\">全部 8 个真实/经典情景</button>\n    <button type=\"button\" class=\"fbtn\" data-f=\"illusion\">统计幻觉</button>\n    <button type=\"button\" class=\"fbtn\" data-f=\"blindspot\">计入却非好事 / 遗漏价值</button>\n    <button type=\"button\" class=\"fbtn\" data-f=\"real\">实质福祉增长</button>\n  </div>\n\n  <div class=\"grid\" id=\"evGrid\"></div>\n\n  <div class=\"meters\">\n    <div class=\"meter\">\n      <div class=\"m-head\"><span>账面 GDP 变化</span><span class=\"m-val\" id=\"gdpVal\">暴涨 +89%</span></div>\n      <div class=\"m-bar\"><div class=\"m-fill\" id=\"gdpFill\" style=\"background:var(--primary)\"></div></div>\n    </div>\n    <div class=\"meter\">\n      <div class=\"m-head\"><span>居民真实福祉</span><span class=\"m-val\" id=\"wellVal\">当早 0 变化</span></div>\n      <div class=\"m-bar\"><div class=\"m-fill\" id=\"wellFill\" style=\"background:var(--warning)\"></div></div>\n    </div>\n  </div>\n\n  <div class=\"detail warn\" id=\"detailBox\"></div>\n  <p class=\"hint\">点击任意事件卡片，即时对比「GDP 账面读数」与「居民真实福祉」的背离或一致；尼日利亚 +89% 与爱尔兰 +26.3% 均为官方历史统计数字，其余为标准国民核算机制示范。</p>\n</div>\n",
+      "js": "\nconst EVENTS = [\n  {\n    id: 'nigeria', cat: 'illusion',\n    title: '尼日利亚 2014 基期重算', tag: '1990→2010 口径更新',\n    gdpTxt: '一夜暴涨 +89%', gdpPct: 92, gdpCol: 'var(--primary)',\n    wellTxt: '当早 0 变化', wellPct: 12, wellCol: 'var(--muted-foreground)',\n    cls: 'warn',\n    desc: '<strong>统计基期重算（真实历史）：</strong>把统计基准年从 1990 更新到 2010 后，原本漏算的移动通信、电商和诺莱坞电影业一夜入账，账面 GDP 暴涨约 89% 跃居非洲第一，但当天清晨没有新工厂投产，居民兜里也没多出新现金。'\n  },\n  {\n    id: 'ireland', cat: 'illusion',\n    title: '爱尔兰 2015“矮妖经济学”', tag: '跨国公司迁入 IP 资产',\n    gdpTxt: '一年飙升 +26.3%', gdpPct: 86, gdpCol: 'var(--primary)',\n    wellTxt: '本土体感温和', wellPct: 24, wellCol: 'var(--warning)',\n    cls: 'warn',\n    desc: '<strong>跨境税务与属地扭曲（真实历史）：</strong>跨国巨头把知识产权与资产负债表迁入爱尔兰避税，导致 2015 年实际 GDP 暴涨 26.3%，但普通家庭工资与零售远未翻番。爱尔兰统计局因此专门发明 <strong>GNI*</strong> 剥离跨国水分。'\n  },\n  {\n    id: 'traffic', cat: 'blindspot',\n    title: '两小时大堵车 + 漏油清污', tag: '遗憾性支出（Regrettables）',\n    gdpTxt: '向上跳升 ↑', gdpPct: 68, gdpCol: 'var(--warning)',\n    wellTxt: '净福祉下降 ↓', wellPct: 16, wellCol: 'var(--error)',\n    cls: 'bad',\n    desc: '<strong>把糟糕事计成产出：</strong>堵车多烧的汽油、漏油后的清污医疗费、飓风后的房屋重建都要经过市场付钱，因此全部推高 GDP；但这些支出只是在弥补损失或忍受痛苦，并未让生活更幸福。'\n  },\n  {\n    id: 'forest', cat: 'blindspot',\n    title: '砍光整片森林卖木材', tag: '忽略自然资本折旧',\n    gdpTxt: '当年营收大涨 ↑', gdpPct: 74, gdpCol: 'var(--warning)',\n    wellTxt: '长期生态净亏 ↓', wellPct: 14, wellCol: 'var(--error)',\n    cls: 'bad',\n    desc: '<strong>只记流量、不扣生态家底：</strong>把森林一次性皆伐卖木头会让当年 GDP 亮眼增长，但 GDP 账本对消失的生态系统与未来水土流失记为 <strong>0 损失</strong>——这也是 Stiglitz-Sen-Fitoussi (2009) 重点呼吁补齐的盲区。'\n  },\n  {\n    id: 'care', cat: 'blindspot',\n    title: '在家照顾老人与陪伴孩子', tag: '无偿家庭照护 & 闲暇',\n    gdpTxt: '账面记为 0', gdpPct: 6, gdpCol: 'var(--muted-foreground)',\n    wellTxt: '极高真实价值 ↑', wellPct: 86, wellCol: 'var(--success)',\n    cls: 'good',\n    desc: '<strong>无货币易手就被清零：</strong>养育孩子、照料年迈父母、社区志愿服务以及少加班换来的闲暇时光创造了海量真实福祉，但因为没有现金流过收银台，在 GDP 里通通记为零。'\n  },\n  {\n    id: 'babysit', cat: 'blindspot',\n    title: '两户邻居互相付钱带娃', tag: '经典核算悖论',\n    gdpTxt: '瞬间上涨 ↑', gdpPct: 60, gdpCol: 'var(--primary)',\n    wellTxt: '实质照护不变', wellPct: 18, wellCol: 'var(--muted-foreground)',\n    cls: 'warn',\n    desc: '<strong>市场化边界悖论：</strong>两户人家原本各自在家免费带娃时 GDP 记为 0；一旦改成你给我付钱、我给你付钱互看对方孩子，同样的人干着同样的活，GDP 却凭空涨出一截。'\n  },\n  {\n    id: 'ineq', cat: 'blindspot',\n    title: '顶层金融收入暴涨，中位停滞', tag: '平均数遮蔽分配不均',\n    gdpTxt: '人均 GDP 走高 ↑', gdpPct: 72, gdpCol: 'var(--primary)',\n    wellTxt: '多数人无感', wellPct: 22, wellCol: 'var(--warning)',\n    cls: 'warn',\n    desc: '<strong>平均数的幻觉：</strong>人均 GDP = 总产出 ÷ 总人口。当增长高度集中在顶端少数人、中位数工资原地踏步时，人均均值仍会亮起绿灯，掩盖大多数普通家庭的停滞体感。'\n  },\n  {\n    id: 'health', cat: 'real',\n    title: '长期生产率提升 + 公共医疗普及', tag: 'GDP 依然重要的核心理由',\n    gdpTxt: '持续稳健上升 ↑', gdpPct: 84, gdpCol: 'var(--success)',\n    wellTxt: '寿命/教育齐升 ↑', wellPct: 90, wellCol: 'var(--success)',\n    cls: 'good',\n    desc: '<strong>为什么绝不能扔掉 GDP：</strong>跨国与数十年历史数据显示，人均实际 GDP 的持续稳健上升，与更长预期寿命、更低婴儿死亡率、更普及教育及强健公卫财税能力高度吻合——就像医生离不开体温计，只需别把它当成全身完整体检。'\n  }\n];\n\nlet filter = 'all';\nlet selected = 'nigeria';\n\nconst filterBtns = document.querySelectorAll('#filterBar .fbtn');\nconst evGrid = document.getElementById('evGrid');\nconst gdpVal = document.getElementById('gdpVal');\nconst wellVal = document.getElementById('wellVal');\nconst gdpFill = document.getElementById('gdpFill');\nconst wellFill = document.getElementById('wellFill');\nconst detailBox = document.getElementById('detailBox');\n\nfunction render() {\n  filterBtns.forEach(b => b.classList.toggle('on', b.dataset.f === filter));\n  const list = filter === 'all' ? EVENTS : EVENTS.filter(e => e.cat === filter);\n  if (!list.some(e => e.id === selected)) selected = list[0].id;\n\n  evGrid.innerHTML = list.map(e => `\n    <button type=\"button\" class=\"ev ${e.id === selected ? 'on' : ''}\" data-id=\"${e.id}\">\n      <span class=\"ev-title\">${e.title}</span>\n      <span class=\"ev-tag\">${e.tag}</span>\n    </button>\n  `).join('');\n\n  evGrid.querySelectorAll('.ev').forEach(btn => {\n    btn.addEventListener('click', () => {\n      selected = btn.dataset.id;\n      render();\n    });\n  });\n\n  const cur = EVENTS.find(e => e.id === selected);\n  gdpVal.textContent = cur.gdpTxt;\n  gdpVal.style.color = cur.gdpCol;\n  gdpFill.style.width = cur.gdpPct + '%';\n  gdpFill.style.background = cur.gdpCol;\n\n  wellVal.textContent = cur.wellTxt;\n  wellVal.style.color = cur.wellCol;\n  wellFill.style.width = cur.wellPct + '%';\n  wellFill.style.background = cur.wellCol;\n\n  detailBox.className = 'detail ' + cur.cls;\n  detailBox.innerHTML = cur.desc;\n}\n\nfilterBtns.forEach(b => {\n  b.addEventListener('click', () => {\n    filter = b.dataset.f;\n    render();\n  });\n});\n\nrender();\n"
+    },
+    {
+      "id": "gdp-scope-blindspots-svg",
+      "title": "GDP 测度边界图谱：统计圈内算什么，圈外漏了什么？",
+      "kind": "svg",
+      "badge": "测度边界图谱",
+      "anchorPara": "P3",
+      "summary": "上方对照尼日利亚 +89% 与爱尔兰 +26.3% 两大统计冲击；中间并列展示 GDP 圈内混入项与圈外遗漏的三大福祉维度；底部串联库兹涅茨 (1934) 与 OECD 多维仪表盘的“体温计”共识。",
+      "svg": "<svg viewBox=\"0 0 560 345\" xmlns=\"http://www.w3.org/2000/svg\" font-family=\"-apple-system,BlinkMacSystemFont,'PingFang SC',sans-serif\">\n  <!-- Top statistical shock strip -->\n  <rect x=\"12\" y=\"10\" width=\"260\" height=\"58\" rx=\"9\" fill=\"var(--primary)\" fill-opacity=\"0.1\" stroke=\"var(--primary)\" stroke-opacity=\"0.45\"/>\n  <text x=\"142\" y=\"29\" text-anchor=\"middle\" font-size=\"11.5\" font-weight=\"700\" fill=\"var(--primary)\">冲击 1 · 尼日利亚 2014 重算基期</text>\n  <text x=\"142\" y=\"46\" text-anchor=\"middle\" font-size=\"10.5\" fill=\"var(--foreground)\">基期 1990→2010，GDP 一夜跳升 ~89%</text>\n  <text x=\"142\" y=\"61\" text-anchor=\"middle\" font-size=\"9.5\" fill=\"var(--muted-foreground)\">补计电信/电商/诺莱坞，实体工厂零新增</text>\n\n  <rect x=\"288\" y=\"10\" width=\"260\" height=\"58\" rx=\"9\" fill=\"var(--warning)\" fill-opacity=\"0.12\" stroke=\"var(--warning)\" stroke-opacity=\"0.5\"/>\n  <text x=\"418\" y=\"29\" text-anchor=\"middle\" font-size=\"11.5\" font-weight=\"700\" fill=\"var(--warning)\">冲击 2 · 爱尔兰 2015“矮妖经济学”</text>\n  <text x=\"418\" y=\"46\" text-anchor=\"middle\" font-size=\"10.5\" fill=\"var(--foreground)\">跨国公司迁入 IP 避税，实际 GDP +26.3%</text>\n  <text x=\"418\" y=\"61\" text-anchor=\"middle\" font-size=\"9.5\" fill=\"var(--muted-foreground)\">官方另设修正国民总收入 GNI* 剥离水分</text>\n\n  <!-- Main comparison: Inside GDP vs Outside GDP -->\n  <rect x=\"12\" y=\"80\" width=\"260\" height=\"170\" rx=\"10\" fill=\"var(--card)\" stroke=\"var(--border)\"/>\n  <rect x=\"12\" y=\"80\" width=\"260\" height=\"30\" rx=\"10\" fill=\"var(--secondary)\"/>\n  <text x=\"142\" y=\"100\" text-anchor=\"middle\" font-size=\"12\" font-weight=\"700\" fill=\"var(--foreground)\">统计圈内：计入 GDP 的项目</text>\n\n  <rect x=\"24\" y=\"120\" width=\"236\" height=\"52\" rx=\"7\" fill=\"var(--success)\" fill-opacity=\"0.1\" stroke=\"var(--success)\" stroke-opacity=\"0.4\"/>\n  <text x=\"34\" y=\"138\" font-size=\"11\" font-weight=\"700\" fill=\"var(--success)\">✓ 常规最终商品与服务（防重复计算）</text>\n  <text x=\"34\" y=\"155\" font-size=\"10\" fill=\"var(--muted-foreground)\">面包房成品、教育医疗、设备投资（长期提升</text>\n  <text x=\"34\" y=\"167\" font-size=\"10\" fill=\"var(--muted-foreground)\">与寿命延长、低婴儿死亡率及公卫能力强相关）</text>\n\n  <rect x=\"24\" y=\"180\" width=\"236\" height=\"58\" rx=\"7\" fill=\"var(--error)\" fill-opacity=\"0.1\" stroke=\"var(--error)\" stroke-opacity=\"0.4\"/>\n  <text x=\"34\" y=\"198\" font-size=\"11\" font-weight=\"700\" fill=\"var(--error)\">! 被错当正向增长混入的账面项</text>\n  <text x=\"34\" y=\"214\" font-size=\"10\" fill=\"var(--muted-foreground)\">• 堵车多烧油、漏油清污、飓风后重建房屋</text>\n  <text x=\"34\" y=\"229\" font-size=\"10\" fill=\"var(--muted-foreground)\">• 跨国公司跨境账面利润、皆伐森林卖木收入</text>\n\n  <rect x=\"288\" y=\"80\" width=\"260\" height=\"170\" rx=\"10\" fill=\"var(--card)\" stroke=\"var(--border)\"/>\n  <rect x=\"288\" y=\"80\" width=\"260\" height=\"30\" rx=\"10\" fill=\"var(--secondary)\"/>\n  <text x=\"418\" y=\"100\" text-anchor=\"middle\" font-size=\"12\" font-weight=\"700\" fill=\"var(--foreground)\">统计圈外：被 GDP 遗漏的关键福祉</text>\n\n  <rect x=\"300\" y=\"120\" width=\"236\" height=\"38\" rx=\"7\" fill=\"var(--warning)\" fill-opacity=\"0.1\" stroke=\"var(--warning)\" stroke-opacity=\"0.42\"/>\n  <text x=\"310\" y=\"137\" font-size=\"11\" font-weight=\"700\" fill=\"var(--foreground)\">1. 无偿家庭劳动与闲暇时光</text>\n  <text x=\"310\" y=\"151\" font-size=\"10\" fill=\"var(--muted-foreground)\">照料老人/养育子女/志愿服务/休息均记 0</text>\n\n  <rect x=\"300\" y=\"164\" width=\"236\" height=\"36\" rx=\"7\" fill=\"var(--warning)\" fill-opacity=\"0.1\" stroke=\"var(--warning)\" stroke-opacity=\"0.42\"/>\n  <text x=\"310\" y=\"180\" font-size=\"11\" font-weight=\"700\" fill=\"var(--foreground)\">2. 收入分配差距（均值掩盖中位数）</text>\n  <text x=\"310\" y=\"194\" font-size=\"10\" fill=\"var(--muted-foreground)\">顶层飙升拉高人均 GDP，普通家庭仍停滞</text>\n\n  <rect x=\"300\" y=\"206\" width=\"236\" height=\"36\" rx=\"7\" fill=\"var(--warning)\" fill-opacity=\"0.1\" stroke=\"var(--warning)\" stroke-opacity=\"0.42\"/>\n  <text x=\"310\" y=\"222\" font-size=\"11\" font-weight=\"700\" fill=\"var(--foreground)\">3. 自然资本折旧与生态透支</text>\n  <text x=\"310\" y=\"236\" font-size=\"10\" fill=\"var(--muted-foreground)\">砍树记收入却不扣森林消失与气候代价</text>\n\n  <!-- Bottom takeaway -->\n  <rect x=\"12\" y=\"262\" width=\"536\" height=\"72\" rx=\"10\" fill=\"var(--secondary)\" stroke=\"var(--border)\"/>\n  <text x=\"280\" y=\"282\" text-anchor=\"middle\" font-size=\"12\" font-weight=\"700\" fill=\"var(--foreground)\">从库兹涅茨 (1934) 到 Stiglitz-Sen-Fitoussi (2009) 与 OECD 福祉仪表盘</text>\n  <text x=\"280\" y=\"302\" text-anchor=\"middle\" font-size=\"10.5\" fill=\"var(--muted-foreground)\">正确姿态 = 把 GDP 当作「体温计」：衰退预警与长期发展监测绝不可缺，</text>\n  <text x=\"280\" y=\"320\" text-anchor=\"middle\" font-size=\"10.5\" fill=\"var(--foreground)\">但评估人类福祉必须配合中位数收入、财富存量、健康寿命、教育安全与环境可持续性</text>\n</svg>"
+    }
+  ],
+  "queued": true,
+  "answers": {},
+  "notes": [],
+  "addedAt": "2026-12-21T00:33:35.871527+08:00"
+}

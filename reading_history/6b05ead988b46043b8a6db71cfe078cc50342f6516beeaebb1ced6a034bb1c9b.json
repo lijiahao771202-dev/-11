@@ -1,0 +1,1608 @@
+{
+  "id": "knowledge-economics-011",
+  "title": "Price Ceilings and Minimum Wages: Who Gets Protected, and Who Gets Squeezed Out?",
+  "level": "经济学 · 第 11 课",
+  "subtitle": "价格管制 · 租金上限、最低工资与市场权力边界",
+  "knowledgeCourse": "economics",
+  "exam": {
+    "type": "other"
+  },
+  "authorship": {
+    "assistant": "Antigravity"
+  },
+  "source": {
+    "kind": "original",
+    "materialLabel": "微观经济学 · 价格管制、自然实验与买方垄断",
+    "passageLabel": "第 11 课｜价格上限与最低工资：政府限价会保护谁，又会挤掉谁？",
+    "publisher": "参考 Diamond, McQuade & Qian (2019 AER)、Card & Krueger (1994 AER)、Cengiz, Dube, Lindner & Zipperer (2019 QJE) 与 CORE Econ",
+    "library": [
+      {
+        "url": "https://doi.org/10.1257/aer.20181289",
+        "label": "Diamond, McQuade & Qian (2019, AER) · The Effects of Rent Control Expansion on Tenants, Landlords, and Inequality: Evidence from San Francisco"
+      },
+      {
+        "url": "https://www.jstor.org/stable/2118030",
+        "label": "Card & Krueger (1994, AER) · Minimum Wages and Employment: A Case Study of the Fast-Food Industry in New Jersey and Pennsylvania"
+      },
+      {
+        "url": "https://doi.org/10.1093/qje/qjz014",
+        "label": "Cengiz, Dube, Lindner & Zipperer (2019, QJE) · The Effect of Minimum Wages on Low-Wage Jobs"
+      },
+      {
+        "url": "https://www.core-econ.org/",
+        "label": "CORE Econ · The Economy 2.0 (Price-Setting, Labor Markets, and Monopsony)"
+      }
+    ],
+    "setNumberNote": "本课以旧金山 1994 年限租扩围自然实验（Diamond 等 2019，AER）、新泽西与宾州 410 家快餐店边界对比（Card & Krueger 1994，AER）以及美国 138 次州级最低工资上调大样本追踪（Cengiz 等 2019，QJE）为主线，对比价格上限与价格下限的作用机制、雇主买方垄断解释及高底薪与可贸易行业的真实边界。"
+  },
+  "paragraphs": [
+    {
+      "label": "P1",
+      "sentences": [
+        {
+          "sid": "p1s1",
+          "html": "In 1994, San Francisco voters unexpectedly extended rent control to small multi-family apartment buildings constructed before 1980, creating a rare real-world natural experiment."
+        },
+        {
+          "sid": "p1s2",
+          "html": "Whenever a city locks apartment rents below market-clearing levels, tenants already holding a lease naturally celebrate the immediate relief."
+        },
+        {
+          "sid": "p1s3",
+          "html": "Yet a decade later, newcomers hunting for a San Francisco apartment confronted tighter shortages and steeper asking rents than ever before."
+        },
+        {
+          "sid": "p1s4",
+          "html": "Why does freezing a price by law so often backfire on the very market it tries to calm?"
+        }
+      ]
+    },
+    {
+      "label": "P2",
+      "sentences": [
+        {
+          "sid": "p2s1",
+          "html": "Tracking individual San Francisco residents and apartment parcels across two decades, economists Rebecca Diamond, Tim McQuade, and Franklin Qian (2019) measured both sides of that 1994 law."
+        },
+        {
+          "sid": "p2s2",
+          "html": "Incumbent tenants in rent-controlled units benefited substantially, remaining at the same address roughly 20 percent longer while capturing sizable savings from below-market rents."
+        },
+        {
+          "sid": "p2s3",
+          "html": "Landlords, however, did not sit passively while their regulated returns lagged far behind surging local property values."
+        },
+        {
+          "sid": "p2s4",
+          "html": "Many converted rent-controlled apartments into owner-occupied condominiums or redeveloped older buildings to escape the cap, shrinking the city's rental housing supply by 15 percent."
+        }
+      ]
+    },
+    {
+      "label": "P3",
+      "sentences": [
+        {
+          "sid": "p3s1",
+          "html": "That 15 percent drop in supply pushed displaced renters into the remaining uncontrolled apartments, driving citywide market rents roughly 5.1 percent higher for future arrivals."
+        },
+        {
+          "sid": "p3s2",
+          "html": "In effect, a binding price ceiling drew a sharp line between lucky insiders already holding a lease and outsiders squeezed out by dwindling availability."
+        },
+        {
+          "sid": "p3s3",
+          "html": "Once prices can no longer rise to ration scarce housing, competition shifts underground into longer waitlists, stricter tenant screening, neglected repairs, and informal cash buyouts."
+        },
+        {
+          "sid": "p3s4",
+          "html": "Crucially, this classic shortage mechanism relies on a competitive market where sellers can exit or repurpose their assets when legal caps squeeze returns."
+        }
+      ]
+    },
+    {
+      "label": "P4",
+      "sentences": [
+        {
+          "sid": "p4s1",
+          "html": "Now flip the price control upside down: a minimum wage is a price floor, so standard textbook curves predict that raising it above equilibrium must trigger steep layoffs."
+        },
+        {
+          "sid": "p4s2",
+          "html": "In April 1992, New Jersey gave economists David Card and Alan Krueger a clean border test by raising its minimum wage from $4.25 to $5.05 an hour while neighboring Pennsylvania held steady."
+        },
+        {
+          "sid": "p4s3",
+          "html": "Surveying 410 fast-food restaurants across both states before and after the hike, Card and Krueger (1994) uncovered a startling result: employment in New Jersey did not collapse relative to Pennsylvania."
+        },
+        {
+          "sid": "p4s4",
+          "html": "Rather than slashing staff dramatically, restaurant managers largely absorbed the higher wage bill through modest menu-price increases and steadier worker retention."
+        }
+      ]
+    },
+    {
+      "label": "P5",
+      "sentences": [
+        {
+          "sid": "p5s1",
+          "html": "Was New Jersey a lucky fluke, or do real labor markets break the simple textbook diagram?"
+        },
+        {
+          "sid": "p5s2",
+          "html": "In 2019, Doruk Cengiz, Arindrajit Dube, Attila Lindner, and Ben Zipperer tracked 138 U.S. state minimum-wage increases between 1979 and 2016."
+        },
+        {
+          "sid": "p5s3",
+          "html": "Comparing missing jobs just below each new floor with the surge of jobs right at or above it, they found that overall low-wage employment barely fell up to roughly 59 percent of the median wage."
+        },
+        {
+          "sid": "p5s4",
+          "html": "The missing piece in textbook models is employer monopsony power: because job hunting takes time, commutes limit choices, and switching bosses is costly, firms can hold pay below workers' marginal output without losing everyone."
+        },
+        {
+          "sid": "p5s5",
+          "html": "Under monopsony, a moderate wage floor trims excessive employer bargaining power, cuts expensive staff turnover, and lifts pay without wiping out jobs."
+        }
+      ]
+    },
+    {
+      "label": "P6",
+      "sentences": [
+        {
+          "sid": "p6s1",
+          "html": "None of this means minimum wages have no upper limit or that every price floor is costless."
+        },
+        {
+          "sid": "p6s2",
+          "html": "Cengiz and his coauthors caution that evidence beyond 60 percent of the local median wage remains sparse, and tradable industries facing fierce outside competition cannot easily pass higher payrolls onto buyers."
+        },
+        {
+          "sid": "p6s3",
+          "html": "When a wage floor climbs high enough to crush thin profit margins, firms respond by cutting shifts, slowing new hiring, or accelerating automation."
+        },
+        {
+          "sid": "p6s4",
+          "html": "Rent caps and wage floors thus converge on one sharp lesson: you cannot tell who gets protected and who gets squeezed without checking market power and how easily the other side can walk away."
+        }
+      ]
+    }
+  ],
+  "questions": [],
+  "sentenceAnalysis": {
+    "p1s1": {
+      "translation": "1994 年，旧金山选民出人意料地将租金管制扩大到了 1980 年前建成的老旧小型多户公寓楼，造就了一场罕见的真实世界自然实验。",
+      "plainExplain": "说白了，旧金山当年突然把一批原本不管控的老公寓划进了限租范围，刚好给经济学家送来了一个“一边限租、一边不限租”的天然对照现场。这句直接用真实历史事件开篇，把抽象的价格上限拉回现实。",
+      "readingSteps": [
+        {
+          "role": "时间状语",
+          "en": "In 1994,",
+          "zh": "1994 年，"
+        },
+        {
+          "role": "主句主干",
+          "en": "San Francisco voters unexpectedly extended rent control",
+          "zh": "旧金山选民出人意料地扩大了租金管制范围"
+        },
+        {
+          "role": "介词短语+过去分词定语",
+          "en": "to small multi-family apartment buildings constructed before 1980,",
+          "zh": "覆盖到 1980 年前建成的老旧小型多户公寓楼，"
+        },
+        {
+          "role": "现在分词结果状语",
+          "en": "creating a rare real-world natural experiment.",
+          "zh": "造就了一场罕见的真实世界自然实验。"
+        }
+      ],
+      "vocab": [
+        {
+          "word": "extend",
+          "pos": "v.",
+          "zh": "扩大；将（政策/规则）延伸适用到",
+          "note": "搭配 extend A to B，这里不是“延长租期”，而是“把限租令覆盖范围扩大到某类建筑”"
+        },
+        {
+          "word": "multi-family",
+          "pos": "adj.",
+          "zh": "多户型的（指一栋楼里住着多户人家）",
+          "note": "美国房地产术语，区别于独栋别墅 single-family house"
+        }
+      ],
+      "phrases": [
+        {
+          "en": "rent control",
+          "zh": "租金管制；限租政策",
+          "note": "价格上限（price ceiling）在住房市场最经典的现实形态"
+        },
+        {
+          "en": "natural experiment",
+          "zh": "自然实验",
+          "note": "经济学实证高频术语，指并非学者刻意设计、而是由政策或意外事件客观形成的对照条件"
+        }
+      ],
+      "grammar": [
+        {
+          "label": "过去分词后置定语 + 现在分词作结果状语",
+          "tag": "重点复现",
+          "focus": "buildings constructed before 1980, creating a rare real-world natural experiment",
+          "body": "constructed before 1980 是过去分词短语后置修饰 buildings，等价于 which were constructed before 1980；逗号后的 creating... 是现在分词短语作自然结果状语，逻辑主语是前面整件扩围事件，表示“从而造就了……”。"
+        }
+      ]
+    },
+    "p1s2": {
+      "translation": "每当一座城市把公寓租金锁死在低于市场出清的水平时，手上已经握有租约的租客自然会为眼前的减负欢呼。",
+      "plainExplain": "说白了，政府规定房东不能涨租，已经住进去的人每个月少交一大笔房租，肯定第一时间拍手叫好。这句先交代大家最直观的预期，为下一句的反差做铺垫。",
+      "readingSteps": [
+        {
+          "role": "时间/条件状语从句",
+          "en": "Whenever a city locks apartment rents below market-clearing levels,",
+          "zh": "每当一座城市把公寓租金锁在低于市场出清的水平时，"
+        },
+        {
+          "role": "主句主语与后置定语",
+          "en": "tenants already holding a lease",
+          "zh": "已经手握租约的租客"
+        },
+        {
+          "role": "主句谓语与宾语",
+          "en": "naturally celebrate the immediate relief.",
+          "zh": "自然会为眼前的减负而欢呼。"
+        }
+      ],
+      "vocab": [
+        {
+          "word": "lease",
+          "pos": "n.",
+          "zh": "租约；租赁合同",
+          "note": "hold a lease 指“已经签好租房合同、正在租住”，是区分“场内老租客”与“场外新租客”的关键"
+        },
+        {
+          "word": "relief",
+          "pos": "n.",
+          "zh": "缓解；减负；松一口气",
+          "note": "此处指租金压力立刻减轻带来的经济实惠，不要误译为“救济粮”"
+        }
+      ],
+      "phrases": [
+        {
+          "en": "market-clearing levels",
+          "zh": "市场出清水平（供求刚好相等的价格）",
+          "note": "clear 在经济学里指“供需出清、既无短缺也无过剩”"
+        },
+        {
+          "en": "hold a lease",
+          "zh": "持有租约；已签租房合同",
+          "note": "与后文 incumbent tenants 呼应，强调“已经上车的人”"
+        }
+      ],
+      "grammar": [
+        {
+          "label": "Whenever 引导条件从句 + 现在分词后置定语",
+          "tag": "从句嵌套",
+          "focus": "tenants already holding a lease naturally celebrate",
+          "body": "主句真正的主语是 tenants，谓语是 celebrate；中间的 already holding a lease 是现在分词短语作后置定语修饰 tenants（等价于 who already hold a lease），阅读时要跨过修饰语直接把 tenants 和 celebrate 连起来。"
+        }
+      ]
+    },
+    "p1s3": {
+      "translation": "然而十年后，打算在旧金山找房的新来者面对的却是比以往任何时候都更紧缺的房源和更高的挂牌租金。",
+      "plainExplain": "说白了，限租令保护了早早住进去的老租客，但十年后刚来旧金山找房的年轻人发现，能租的房子更少了、没被限价的租金反而更贵了。这句用 Yet 抛出核心反直觉现象。",
+      "readingSteps": [
+        {
+          "role": "转折与时间状语",
+          "en": "Yet a decade later,",
+          "zh": "然而十年后，"
+        },
+        {
+          "role": "主语与现在分词定语",
+          "en": "newcomers hunting for a San Francisco apartment",
+          "zh": "在旧金山找公寓的新来者"
+        },
+        {
+          "role": "谓语与并列比较级宾语",
+          "en": "confronted tighter shortages and steeper asking rents than ever before.",
+          "zh": "面对的是比以往更严重的房源短缺和更高的挂牌租金。"
+        }
+      ],
+      "vocab": [
+        {
+          "word": "confront",
+          "pos": "v.",
+          "zh": "直面；遭遇（棘手局面）",
+          "note": "比 face 语气更强，强调新租客一进市场就撞上高墙"
+        },
+        {
+          "word": "steep",
+          "pos": "adj.",
+          "zh": "高昂的；陡峭的",
+          "note": "形容价格/租金时常用 steep（如 steep rents），指贵得让人喘不过气"
+        }
+      ],
+      "phrases": [
+        {
+          "en": "hunt for",
+          "zh": "四处寻找；寻觅",
+          "note": "apartment hunting / hunting for an apartment 是地道租房表达"
+        },
+        {
+          "en": "asking rents",
+          "zh": "挂牌租金；房东要价",
+          "note": "asking price/rent 特指市场上新挂出来招租的公开报价"
+        },
+        {
+          "en": "than ever before",
+          "zh": "比以往任何时候都……",
+          "note": "修饰前面两个并列比较级 tighter 和 steeper，强化反差"
+        }
+      ],
+      "grammar": [
+        {
+          "label": "比较级并列宾语与现在分词修饰主语",
+          "tag": "重点复现",
+          "focus": "newcomers hunting for a San Francisco apartment confronted tighter shortages and steeper asking rents than ever before",
+          "body": "hunting for a San Francisco apartment 紧跟 newcomers 作后置定语，容易误把 hunting 当谓语；真正谓语是过去式 confronted，其后 tighter shortages 和 steeper asking rents 共用末尾的比较基准 than ever before。"
+        }
+      ]
+    },
+    "p1s4": {
+      "translation": "为什么用法律手段冻结价格，往往会反噬它原本试图稳住的那个市场？",
+      "plainExplain": "说白了，本意是帮大家把价格按住别乱涨，怎么最后反而把市场搞得更紧张？这句用一个精准的设问收束首段，把读者带进下一段的实证拆解。",
+      "readingSteps": [
+        {
+          "role": "疑问词与助动词",
+          "en": "Why does",
+          "zh": "为什么"
+        },
+        {
+          "role": "动名词主语",
+          "en": "freezing a price by law",
+          "zh": "用法律手段冻结价格"
+        },
+        {
+          "role": "谓语动词短语",
+          "en": "so often backfire on",
+          "zh": "如此频繁地反噬"
+        },
+        {
+          "role": "宾语与省关系词定语从句",
+          "en": "the very market it tries to calm?",
+          "zh": "它原本试图稳住的那个市场？"
+        }
+      ],
+      "vocab": [
+        {
+          "word": "backfire",
+          "pos": "v.",
+          "zh": "适得其反；产生反作用",
+          "note": "原指引擎回火，常接介词 on 表示“反噬到某人或某市场头上”"
+        },
+        {
+          "word": "calm",
+          "pos": "v.",
+          "zh": "平息；稳住（过热的市场）",
+          "note": "熟词作动词，此处指给飙升的房租降温"
+        }
+      ],
+      "phrases": [
+        {
+          "en": "by law",
+          "zh": "通过法律手段；依法强制",
+          "note": "强调政府行政或立法硬约束，区别于市场自发降价"
+        },
+        {
+          "en": "backfire on",
+          "zh": "反噬……；对……适得其反",
+          "note": "注意动词短语的介词搭配 on，不能漏看介词边界"
+        },
+        {
+          "en": "the very market",
+          "zh": "恰恰就是那个市场",
+          "note": "very 放在名词前作形容词不是“非常”，而是表强调“正是、恰恰”"
+        }
+      ],
+      "grammar": [
+        {
+          "label": "动名词短语作主语 + the very 强调 + 省关系代词定语从句",
+          "tag": "省略陷阱",
+          "focus": "freezing a price by law so often backfire on the very market it tries to calm",
+          "body": "主语是单数概念的动名词短语 freezing a price by law，因此助动词用 does；the very market 后省略了作 calm 宾语的 that，完整为 the very market (that) it tries to calm，其中 it 回指前面的“立法冻价”。"
+        }
+      ]
+    },
+    "p2s1": {
+      "translation": "经济学家丽贝卡·戴蒙德、蒂姆·麦奎德与钱富林（2019）追踪了旧金山二十年间每一位居民和每一块公寓地块的变动，衡量了这项 1994 年法案的两面影响。",
+      "plainExplain": "说白了，三位经济学家没有靠拍脑袋争论，而是拿着旧金山二十年里每个人和每栋楼的精细数据，把 1994 年限租令带来的好处和副作用一次性算清楚了。这句正式引入全篇第一个顶刊实证案例。",
+      "readingSteps": [
+        {
+          "role": "现在分词方式状语",
+          "en": "Tracking individual San Francisco residents and apartment parcels across two decades,",
+          "zh": "通过追踪二十年间旧金山每位居民与每处公寓地块，"
+        },
+        {
+          "role": "主句主语",
+          "en": "economists Rebecca Diamond, Tim McQuade, and Franklin Qian (2019)",
+          "zh": "经济学家戴蒙德、麦奎德与钱富林（2019）"
+        },
+        {
+          "role": "主句谓语与宾语",
+          "en": "measured both sides of that 1994 law.",
+          "zh": "衡量了那项 1994 年法案的正反两面影响。"
+        }
+      ],
+      "vocab": [
+        {
+          "word": "parcel",
+          "pos": "n.",
+          "zh": "地块；不动产宗地",
+          "note": "熟词僻义！日常意为“快递包裹”，在房地产与城市经济学里专指登记在册的一块土地或楼宇产权"
+        },
+        {
+          "word": "decade",
+          "pos": "n.",
+          "zh": "十年",
+          "note": "across two decades 即跨越二十年的长期追踪，说明不是短期偶然波动"
+        }
+      ],
+      "phrases": [
+        {
+          "en": "across two decades",
+          "zh": "跨越二十年",
+          "note": "across 表时间跨度，突出长期追踪数据的扎实度"
+        },
+        {
+          "en": "both sides of",
+          "zh": "……的正反两面（受益方与受损方）",
+          "note": "呼应下文先讲租客收益、再讲房东与供给收缩的结构"
+        }
+      ],
+      "grammar": [
+        {
+          "label": "句首现在分词短语作方式/手段状语",
+          "tag": "重点复现",
+          "focus": "Tracking individual San Francisco residents and apartment parcels across two decades, economists",
+          "body": "句首 Tracking... 是现在分词短语作方式状语，其逻辑主语必须与逗号后的主句主语 economists 保持一致，表示“通过追踪居民与地块数据，经济学家衡量了……”。"
+        }
+      ]
+    },
+    "p2s2": {
+      "translation": "住在受限租公寓里的原有租客获益颇丰：他们在同一住址停留的时间大约延长了 20%，同时靠低于市场价的房租省下了一大笔开支。",
+      "plainExplain": "说白了，数据证实老租客确实赚到了：他们更舍不得搬家，在同一套房里多住了大概两成时间，也实打实省下了大笔房租差价。这句先把限租令“保护了谁”的正面证据摆出来。",
+      "readingSteps": [
+        {
+          "role": "主句主干",
+          "en": "Incumbent tenants in rent-controlled units benefited substantially,",
+          "zh": "受限租公寓里的原有租客获益颇丰，"
+        },
+        {
+          "role": "现在分词伴随状语",
+          "en": "remaining at the same address roughly 20 percent longer",
+          "zh": "在同一住址停留的时间大约延长了 20%，"
+        },
+        {
+          "role": "while 引导同步伴随结构",
+          "en": "while capturing sizable savings from below-market rents.",
+          "zh": "同时从低于市场价的租金中获得了可观的节余。"
+        }
+      ],
+      "vocab": [
+        {
+          "word": "incumbent",
+          "pos": "adj.",
+          "zh": "原有的；在位的；已经住进去的",
+          "note": "经济学高频词，incumbent tenants 指政策出台时已入住的老租客，与新来者 newcomers 相对"
+        },
+        {
+          "word": "sizable",
+          "pos": "adj.",
+          "zh": "相当可观的；不小的",
+          "note": "同 sizeable，修饰 savings 表示省下的钱不是小数目"
+        }
+      ],
+      "phrases": [
+        {
+          "en": "roughly 20 percent longer",
+          "zh": "大约延长 20%",
+          "note": "roughly 标明这是统计估算均值，而非每个租客分毫不差的数字"
+        },
+        {
+          "en": "below-market rents",
+          "zh": "低于市场价的租金",
+          "note": "连字符合成形容词 below-market 直接前置修饰 rents"
+        }
+      ],
+      "grammar": [
+        {
+          "label": "现在分词伴随状语 + while 分词省略结构",
+          "tag": "数量表达",
+          "focus": "remaining at the same address roughly 20 percent longer while capturing sizable savings",
+          "body": "remaining... 和 while capturing... 两个现在分词结构并列补充说明 benefited substantially 的具体表现；while 后省略了主语 they 和 be 动词，逻辑主语均为 incumbent tenants，且 roughly 限定了 20 percent 的估算边界。"
+        }
+      ]
+    },
+    "p2s3": {
+      "translation": "然而，当受管制的租金回报远远落后于当地飙升的房价时，房东并没有坐以待毙。",
+      "plainExplain": "说白了，房价蹭蹭往上涨，房租却被政府锁死，房东当然不会干坐着吃亏，一定会想办法找出口。这句用 however 把镜头从租客切换到房东的激励反应。",
+      "readingSteps": [
+        {
+          "role": "主语与转折副词",
+          "en": "Landlords, however,",
+          "zh": "然而，房东们"
+        },
+        {
+          "role": "主句否定谓语",
+          "en": "did not sit passively",
+          "zh": "并没有消极坐等"
+        },
+        {
+          "role": "while 时间/对比状语从句",
+          "en": "while their regulated returns lagged far behind surging local property values.",
+          "zh": "当他们受管制的租金回报远远落后于当地飙升的房价时。"
+        }
+      ],
+      "vocab": [
+        {
+          "word": "passively",
+          "pos": "adv.",
+          "zh": "被动地；消极无为地",
+          "note": "sit passively 是形象表达，暗示经济主体一定会针对政策调整行为"
+        },
+        {
+          "word": "surging",
+          "pos": "adj.",
+          "zh": "飙升的；急剧上涨的",
+          "note": "现在分词作定语，描绘旧金山房产市场快速升温的状态"
+        }
+      ],
+      "phrases": [
+        {
+          "en": "lag far behind",
+          "zh": "远远落后于",
+          "note": "far 加强程度，准确对比“被锁死的租金回报”与“一路狂飙的房价”"
+        },
+        {
+          "en": "property values",
+          "zh": "房产价值；房价",
+          "note": "property 在房地产语境下指不动产，values 用复数指各地段房屋估值"
+        }
+      ],
+      "grammar": [
+        {
+          "label": "插入式转折副词 however + while 状语从句",
+          "tag": "重点复现",
+          "focus": "Landlords, however, did not sit passively while their regulated returns lagged far behind",
+          "body": "however 夹在主语 Landlords 和谓语 did not sit 之间用双逗号隔开，强调与上句租客受益形成急转；while 引导时间兼背景对比从句，点明促使房东采取行动的利益落差。"
+        }
+      ]
+    },
+    "p2s4": {
+      "translation": "许多房东为了绕开限租上限，将受管控的出租公寓改造成自住产权公寓，或拆旧重建老楼，结果让全市的出租房供给缩水了 15%。",
+      "plainExplain": "说白了，房东用脚投票的办法很直接：既然不让按市价出租，干脆把楼改成商品房卖给买房自住的人，或者推倒重建变成不受老楼限租令约束的新楼，一下子就把全市出租房砍掉了 15%。这句给出旧金山案例最震撼的实证数字。",
+      "readingSteps": [
+        {
+          "role": "主语与第一谓语动作",
+          "en": "Many converted rent-controlled apartments into owner-occupied condominiums",
+          "zh": "许多房东将限租公寓改造成了业主自住产权公寓，"
+        },
+        {
+          "role": "并列谓语与目的不定式",
+          "en": "or redeveloped older buildings to escape the cap,",
+          "zh": "或者重新开发老旧楼宇以避开限租上限，"
+        },
+        {
+          "role": "现在分词结果状语",
+          "en": "shrinking the city's rental housing supply by 15 percent.",
+          "zh": "使全市出租住房供给缩减了 15%。"
+        }
+      ],
+      "vocab": [
+        {
+          "word": "condominium",
+          "pos": "n.",
+          "zh": "独立产权公寓（常简称 condo）",
+          "note": "指可单套出售给业主自住的公寓，一旦从出租楼转为 condo，就永久退出租房供给池"
+        },
+        {
+          "word": "redevelop",
+          "pos": "v.",
+          "zh": "拆旧重建；重新开发",
+          "note": "旧金山限租只管 1980 年前建的老楼，拆旧建新即可合法跳出限租范围"
+        }
+      ],
+      "phrases": [
+        {
+          "en": "convert ... into ...",
+          "zh": "把……改造成/转化为……",
+          "note": "动词搭配，清晰交代资产用途的合法切换路径"
+        },
+        {
+          "en": "owner-occupied",
+          "zh": "业主自住的",
+          "note": "与 rental（出租的）相对，说明房子没消失但不再对外出租"
+        },
+        {
+          "en": "shrink ... by 15 percent",
+          "zh": "使……缩减了 15%",
+          "note": "注意介词 by 表示变化幅度“减少了 15%”，不是“缩减到 15%”（to 15%）"
+        }
+      ],
+      "grammar": [
+        {
+          "label": "不定式作目的状语 + 介词 by 表增减幅度",
+          "tag": "数量表达",
+          "focus": "redeveloped older buildings to escape the cap, shrinking the city's rental housing supply by 15 percent",
+          "body": "Many 省略了上句主语 landlords；to escape the cap 说明改造和重建的共同动机；末尾 shrinking... 作结果状语，且 by 15 percent 精确表达变化幅度为下降 15%，切勿错看成“跌到只剩 15%”。"
+        }
+      ]
+    },
+    "p3s1": {
+      "translation": "这 15% 的供给萎缩把无处可去的租房需求挤进了剩下的非限租公寓，从而将全市新来者面对的市场租金推高了大约 5.1%。",
+      "plainExplain": "说白了，出租房池子一下子少了 15%，可想租房的人还在，大家只能挤去抢剩下的非限租房源，硬生生把全城的市场租金推高了大约 5.1%。这句用链式因果把上段末尾的数据和首段悬念彻底闭合。",
+      "readingSteps": [
+        {
+          "role": "主语（回指上句数据）",
+          "en": "That 15 percent drop in supply",
+          "zh": "那 15% 的供给下降"
+        },
+        {
+          "role": "谓语与宾语",
+          "en": "pushed displaced renters into the remaining uncontrolled apartments,",
+          "zh": "把被挤出的租客推向了剩下的非限租公寓，"
+        },
+        {
+          "role": "现在分词结果状语",
+          "en": "driving citywide market rents roughly 5.1 percent higher for future arrivals.",
+          "zh": "让未来新来者面对的全市市场租金大约推高了 5.1%。"
+        }
+      ],
+      "vocab": [
+        {
+          "word": "displaced",
+          "pos": "adj.",
+          "zh": "被挤出的；无房可租的",
+          "note": "原指流离失所，此处指因原出租房改为自住公寓而被迫另寻住处的租房需求"
+        },
+        {
+          "word": "citywide",
+          "pos": "adj.",
+          "zh": "全市范围的",
+          "note": "说明租金上涨不是单栋楼现象，而是外溢到了整座城市的市场租金"
+        }
+      ],
+      "phrases": [
+        {
+          "en": "push ... into ...",
+          "zh": "把……挤入/推向……",
+          "note": "形象描述需求在受限市场和未受限市场之间的转移"
+        },
+        {
+          "en": "drive ... higher",
+          "zh": "推高……；促使……上涨",
+          "note": "drive + 宾语 + 形容词比较级，是经济学描述价格变动的高频句式"
+        }
+      ],
+      "grammar": [
+        {
+          "label": "drive + 宾语 + 比较级宾补结构",
+          "tag": "数量表达",
+          "focus": "driving citywide market rents roughly 5.1 percent higher for future arrivals",
+          "body": "现在分词 driving 接宾语 citywide market rents 与形容词比较级宾补 roughly 5.1 percent higher，构成“把租金推高约 5.1%”的使动结果；结尾 for future arrivals 精准限定了承担这一涨价代价的人群。"
+        }
+      ]
+    },
+    "p3s2": {
+      "translation": "实质上，具有约束力的价格上限在两类人之间划下了一道锋利的界线：一侧是已经手握租约的幸运“场内人”，另一侧则是被日益枯竭的房源挤出局的“场外人”。",
+      "plainExplain": "说白了，限租并没有让所有租客一起赢，而是把租客劈成了两拨：早占位子的老租客稳拿红利，后来进场的新人替他们扛下更高房租和找房难。这句直接回答了本课标题“保护谁、挤掉谁”的前半问。",
+      "readingSteps": [
+        {
+          "role": "过渡短语",
+          "en": "In effect,",
+          "zh": "实质上，"
+        },
+        {
+          "role": "主句主干",
+          "en": "a binding price ceiling drew a sharp line",
+          "zh": "一道具有约束力的价格上限划下了一条清晰的界线"
+        },
+        {
+          "role": "between A and B 对比宾补",
+          "en": "between lucky insiders already holding a lease and outsiders squeezed out by dwindling availability.",
+          "zh": "隔开了已握租约的幸运场内人与被不断缩水房源挤出的场外人。"
+        }
+      ],
+      "vocab": [
+        {
+          "word": "binding",
+          "pos": "adj.",
+          "zh": "具有实质约束力的（低于市场均衡价）",
+          "note": "经济学核心词：如果限价高过市价则毫无约束力（non-binding），低于市价才叫 binding"
+        },
+        {
+          "word": "dwindling",
+          "pos": "adj.",
+          "zh": "日渐枯竭的；不断缩水的",
+          "note": "修饰 availability，准确传达可租房源越来越少的体感"
+        }
+      ],
+      "phrases": [
+        {
+          "en": "in effect",
+          "zh": "实质上；在效果上相当于",
+          "note": "用于把具体数据提炼成一句核心机制总结"
+        },
+        {
+          "en": "draw a sharp line between A and B",
+          "zh": "在 A 与 B 之间划出锋利界线",
+          "note": "长距离 between ... and ... 结构，抓住 and 就能一眼拆清对立双方"
+        },
+        {
+          "en": "squeeze out",
+          "zh": "挤出；排挤出局",
+          "note": "动词短语，此处用过去分词 squeezed out 作 outsiders 的后置定语"
+        }
+      ],
+      "grammar": [
+        {
+          "label": "长距离 between A and B 平行对比（现在分词 vs 过去分词）",
+          "tag": "重点复现",
+          "focus": "between lucky insiders already holding a lease and outsiders squeezed out by dwindling availability",
+          "body": "between 连接两组精准对仗的名词结构：insiders 后接主动意义的现在分词 holding a lease，outsiders 后接被动意义的过去分词 squeezed out by...，用主被动语态反差凸显两类人的处境差异。"
+        }
+      ]
+    },
+    "p3s3": {
+      "translation": "一旦价格无法再通过上涨来分配稀缺住房，竞争就会转入地下，化作更长的排队长龙、更苛刻的租客筛选、被忽视的维修以及私下的现金买断。",
+      "plainExplain": "说白了，房租不许明着涨，抢房的竞争并不会消失，只会换个马甲卷回来：你要排更久的队、被房东查祖宗八代、忍受破屋子不修，或者看到房东私下塞钱请老租客搬走。这句揭示价格管制最隐蔽的非价格配给代价。",
+      "readingSteps": [
+        {
+          "role": "条件/时间状语从句",
+          "en": "Once prices can no longer rise to ration scarce housing,",
+          "zh": "一旦价格不能再靠上涨来分配稀缺住房，"
+        },
+        {
+          "role": "主句主干",
+          "en": "competition shifts underground",
+          "zh": "竞争就会转入地下，"
+        },
+        {
+          "role": "into 结果列举短语",
+          "en": "into longer waitlists, stricter tenant screening, neglected repairs, and informal cash buyouts.",
+          "zh": "演变成更长的排队名单、更严的租客筛选、被忽视的维修以及私下现金买断。"
+        }
+      ],
+      "vocab": [
+        {
+          "word": "ration",
+          "pos": "v.",
+          "zh": "配给；定量分配（稀缺资源）",
+          "note": "熟词作动词！经济学里价格本来就是一种配给工具，不靠价格配给就只能靠排队或关系配给"
+        },
+        {
+          "word": "buyout",
+          "pos": "n.",
+          "zh": "买断（此处指房东付一笔现金请受限租保护的租客自愿退租）",
+          "note": "旧金山限租市场上非常普遍的现实副产品"
+        }
+      ],
+      "phrases": [
+        {
+          "en": "no longer",
+          "zh": "不再",
+          "note": "否定副词短语，说明价格调节功能被政策切断"
+        },
+        {
+          "en": "shift underground",
+          "zh": "转入地下；转为隐性形态",
+          "note": "shift into... 连接后面四项并列的非价格配给成本"
+        }
+      ],
+      "grammar": [
+        {
+          "label": "Once 引导条件从句 + shift into 四项平行名词列举",
+          "tag": "重点复现",
+          "focus": "competition shifts underground into longer waitlists, stricter tenant screening, neglected repairs, and informal cash buyouts",
+          "body": "Once 意为“一旦”，引导条件从句；主句谓语 shifts 后跟副词 underground 再接介词 into，引出四个结构整齐的名词短语，逐项具象化“非价格竞争”的真实形态。"
+        }
+      ]
+    },
+    "p3s4": {
+      "translation": "关键在于，这套经典的短缺机制依赖一个前提：市场本身具备竞争性，且当法定上限挤压回报时，卖方能够选择退出或把资产挪作他用。",
+      "plainExplain": "说白了，上面那套“限价必短缺”之所以在旧金山应验，是因为房东手里有退路——不让租就改卖或重建。这句极其关键，它先把旧金山模型的适用前提点出来，为下一段最低工资的反差埋下伏笔。",
+      "readingSteps": [
+        {
+          "role": "句首评价副词与主干",
+          "en": "Crucially, this classic shortage mechanism relies on a competitive market",
+          "zh": "关键在于，这套经典的短缺机制依赖于一个竞争性市场，"
+        },
+        {
+          "role": "where 引导定语从句",
+          "en": "where sellers can exit or repurpose their assets",
+          "zh": "在这个市场里，卖方可以退出或改变资产用途"
+        },
+        {
+          "role": "when 条件状语从句",
+          "en": "when legal caps squeeze returns.",
+          "zh": "当法定上限挤压收益时。"
+        }
+      ],
+      "vocab": [
+        {
+          "word": "repurpose",
+          "pos": "v.",
+          "zh": "改变用途；将资产挪作他用",
+          "note": "re-（重新）+ purpose（用途），精准概括房东把出租楼转成自住 condo 的操作"
+        },
+        {
+          "word": "cap",
+          "pos": "n.",
+          "zh": "上限；最高限额",
+          "note": "日常指帽子，经济学里高频指代“价格或数量天花板”"
+        }
+      ],
+      "phrases": [
+        {
+          "en": "rely on",
+          "zh": "依赖；以……为前提",
+          "note": "点明理论成立的隐含边界条件"
+        },
+        {
+          "en": "squeeze returns",
+          "zh": "挤压投资回报",
+          "note": "与前文 squeeze out 呼应，形成全篇的“挤压”意象"
+        }
+      ],
+      "grammar": [
+        {
+          "label": "where 引导定语从句嵌套 when 状语从句",
+          "tag": "限定词避坑",
+          "focus": "a competitive market where sellers can exit or repurpose their assets when legal caps squeeze returns",
+          "body": "where 修饰抽象地点名词 a competitive market（等价于 in which），说明该机制成立的必要环境；从句末尾再嵌套 when 从句给出触发条件，标明“限价引发短缺”并非无条件放之四海而皆准。"
+        }
+      ]
+    },
+    "p4s1": {
+      "translation": "现在把价格管制倒过来看：最低工资是一道价格下限，因此标准教科书曲线预言，只要把它抬高到均衡线以上，就必然引发大规模裁员。",
+      "plainExplain": "说白了，限租是压天花板，最低工资是抬地板；按传统教科书的供求图一推演，强行把工资垫高，老板用不起人肯定得大量裁员。这句用祈使句干脆利落地切入本课第二大反差主题。",
+      "readingSteps": [
+        {
+          "role": "祈使句引入视角转换",
+          "en": "Now flip the price control upside down:",
+          "zh": "现在把价格管制倒过来看："
+        },
+        {
+          "role": "冒号后定义分句",
+          "en": "a minimum wage is a price floor,",
+          "zh": "最低工资是一道价格下限，"
+        },
+        {
+          "role": "so 结果分句（含宾语从句）",
+          "en": "so standard textbook curves predict that raising it above equilibrium must trigger steep layoffs.",
+          "zh": "因此标准教科书曲线预言，把它抬到均衡之上必然引发大幅裁员。"
+        }
+      ],
+      "vocab": [
+        {
+          "word": "equilibrium",
+          "pos": "n.",
+          "zh": "均衡（价格/工资）；供需平衡点",
+          "note": "微观经济学基石词，指没有外力干预时市场自然形成的工资或价格"
+        },
+        {
+          "word": "layoff",
+          "pos": "n.",
+          "zh": "裁员；解雇",
+          "note": "steep layoffs 指幅度很大的裁员，注意区分动词短语 lay off"
+        }
+      ],
+      "phrases": [
+        {
+          "en": "flip ... upside down",
+          "zh": "把……上下颠倒过来看",
+          "note": "生动表达从“价格上限”切换到镜像概念“价格下限”"
+        },
+        {
+          "en": "price floor",
+          "zh": "价格下限（最低限价）",
+          "note": "与前文 price ceiling 形成精确对称"
+        },
+        {
+          "en": "minimum wage",
+          "zh": "最低工资标准",
+          "note": "劳动力市场最典型的价格下限政策"
+        }
+      ],
+      "grammar": [
+        {
+          "label": "动名词作宾语从句主语 + must 强断言提示",
+          "tag": "限定词避坑",
+          "focus": "that raising it above equilibrium must trigger steep layoffs",
+          "body": "that 引导 predict 的宾语从句，从句主语是动名词短语 raising it above equilibrium（其中 it 回指 a minimum wage）；情态动词 must 故意标出传统教科书模型的绝对化断言，为下文的实证打脸做铺垫。"
+        }
+      ]
+    },
+    "p4s2": {
+      "translation": "1992 年 4 月，新泽西州把最低时薪从 4.25 美元提高到 5.05 美元，而一河之隔的宾夕法尼亚州按兵不动，这给经济学家大卫·卡德和艾伦·克鲁格送来了一场干净利落的跨州边界测试。",
+      "plainExplain": "说白了，1992 年新泽西突然涨了近 19% 的最低工资，紧挨着的宾夕法尼亚州却一分没动，两个州生活习惯和经济环境差不多，刚好凑成了一场拿放大镜看真相的“州界对照实验”。这句引入经济学史上最著名的最低工资实证研究背景。",
+      "readingSteps": [
+        {
+          "role": "时间与主句主干",
+          "en": "In April 1992, New Jersey gave economists David Card and Alan Krueger a clean border test",
+          "zh": "1992 年 4 月，新泽西州给了经济学家卡德和克鲁格一场干净的跨州边界测试，"
+        },
+        {
+          "role": "by 动名词方式状语",
+          "en": "by raising its minimum wage from $4.25 to $5.05 an hour",
+          "zh": "方式是把最低时薪从每小时 4.25 美元提高到 5.05 美元，"
+        },
+        {
+          "role": "while 对比状语从句",
+          "en": "while neighboring Pennsylvania held steady.",
+          "zh": "而相邻的宾夕法尼亚州保持不变。"
+        }
+      ],
+      "vocab": [
+        {
+          "word": "neighboring",
+          "pos": "adj.",
+          "zh": "邻近的；接壤的",
+          "note": "强调两州地理紧邻、共享相似劳动力市场，对照更具说服力"
+        },
+        {
+          "word": "steady",
+          "pos": "adj.",
+          "zh": "稳定的；保持不变的",
+          "note": "hold steady 是固定搭配，指维持原状不动"
+        }
+      ],
+      "phrases": [
+        {
+          "en": "from $4.25 to $5.05 an hour",
+          "zh": "从每小时 4.25 美元涨到 5.05 美元",
+          "note": "an hour 意为“每小时”，涨幅约 18.8%"
+        },
+        {
+          "en": "hold steady",
+          "zh": "保持不变；按兵不动",
+          "note": "在自然实验中指对照组没有发生政策变化"
+        }
+      ],
+      "grammar": [
+        {
+          "label": "双宾语结构 gave sb. sth. + by doing 方式状语 + while 对比",
+          "tag": "重点复现",
+          "focus": "gave economists David Card and Alan Krueger a clean border test by raising its minimum wage from $4.25 to $5.05 an hour while neighboring Pennsylvania held steady",
+          "body": "主句用 gave + 间接宾语（两位学者）+ 直接宾语（a clean border test）；by raising... 解释这场测试怎么产生的，末尾 while 不是“当……时”而是表鲜明对比的“而”，构成典型的双重差分（DiD）思路。"
+        }
+      ]
+    },
+    "p4s3": {
+      "translation": "卡德和克鲁格（1994）在调薪前后调研了横跨两州的 410 家快餐店，得出了一个令人震惊的结论：相对于宾夕法尼亚州，新泽西州的就业人数并没有崩盘。",
+      "plainExplain": "说白了，两位学者在涨薪前和涨薪后分别给两州 410 家汉堡店打电话核对员工数，结果狠狠打了教科书的脸——新泽西快餐店根本没出现预想中的大裁员。这句呈现该项经典论文的硬核发现。",
+      "readingSteps": [
+        {
+          "role": "现在分词方式状语",
+          "en": "Surveying 410 fast-food restaurants across both states before and after the hike,",
+          "zh": "在涨薪前后调研了两州 410 家快餐店后，"
+        },
+        {
+          "role": "主句主干",
+          "en": "Card and Krueger (1994) uncovered a startling result:",
+          "zh": "卡德和克鲁格（1994）发现了一个惊人的结果："
+        },
+        {
+          "role": "冒号后同位语说明",
+          "en": "employment in New Jersey did not collapse relative to Pennsylvania.",
+          "zh": "新泽西州的就业相对于宾夕法尼亚州并没有崩溃。"
+        }
+      ],
+      "vocab": [
+        {
+          "word": "hike",
+          "pos": "n.",
+          "zh": "（价格、工资、利率的）大幅上调",
+          "note": "熟词僻义！日常意为“徒步远足”，财经英语里高频指 wage hike / rate hike（涨薪/加息）"
+        },
+        {
+          "word": "startling",
+          "pos": "adj.",
+          "zh": "令人震惊的；出人意料的",
+          "note": "体现该结论在 1994 年发表时对经济学界造成的巨大震动"
+        }
+      ],
+      "phrases": [
+        {
+          "en": "before and after",
+          "zh": "在……之前与之后",
+          "note": "凸显实证研究前后对比的设计严谨性"
+        },
+        {
+          "en": "relative to",
+          "zh": "相对于……；与……相比",
+          "note": "统计对照核心短语，避免把大环境经济波动误算成涨薪的锅"
+        }
+      ],
+      "grammar": [
+        {
+          "label": "冒号解释结果 + relative to 对照限定",
+          "tag": "限定词避坑",
+          "focus": "employment in New Jersey did not collapse relative to Pennsylvania",
+          "body": "冒号后用完整句子直接揭示 a startling result 的内容；末尾 relative to Pennsylvania 是严格的科学措辞，说明结论不是只看新泽西单边数据，而是扣除了邻州同期经济趋势后的相对比较。"
+        }
+      ]
+    },
+    "p4s4": {
+      "translation": "快餐店经理并没有大幅裁员，而是主要通过温和上调菜单价格和更稳定的员工留存，消化了上涨的工资账单。",
+      "plainExplain": "说白了，老板发现涨薪后员工不那么爱辞职跑路了，省了一大笔反复招人培训的冤枉钱，再把汉堡悄悄涨几毛钱，成本也就消化得差不多了。这句顺势拆解“为什么没裁员”的现场消化渠道。",
+      "readingSteps": [
+        {
+          "role": "否定对比短语",
+          "en": "Rather than slashing staff dramatically,",
+          "zh": "与其大幅裁减员工，"
+        },
+        {
+          "role": "主句主干",
+          "en": "restaurant managers largely absorbed the higher wage bill",
+          "zh": "餐馆经理们在很大程度上消化了更高的工资支出"
+        },
+        {
+          "role": "through 方式介词短语",
+          "en": "through modest menu-price increases and steadier worker retention.",
+          "zh": "渠道是温和上调菜单价格以及更稳定的员工留存。"
+        }
+      ],
+      "vocab": [
+        {
+          "word": "slash",
+          "pos": "v.",
+          "zh": "大幅削减；猛砍",
+          "note": "语气比 cut 更强，常用于 slash staff / slash prices"
+        },
+        {
+          "word": "retention",
+          "pos": "n.",
+          "zh": "留存率；留住员工的能力",
+          "note": "快餐业平时流动性极高，加薪能显著减少员工频繁离职"
+        }
+      ],
+      "phrases": [
+        {
+          "en": "rather than",
+          "zh": "而不是；与其……不如",
+          "note": "后接动名词 slashing，与主句实际采取的做法形成直接对比"
+        },
+        {
+          "en": "absorb the higher wage bill",
+          "zh": "消化上涨的工资成本",
+          "note": "absorb 在商业英语里常译为“自行消化（成本冲击）”，bill 指总工资账单"
+        }
+      ],
+      "grammar": [
+        {
+          "label": "Rather than + 动名词作对比状语 + largely 程度限定",
+          "tag": "限定词避坑",
+          "focus": "Rather than slashing staff dramatically, restaurant managers largely absorbed the higher wage bill",
+          "body": "句首 Rather than 后接动名词 slashing 作让步否定对比，逻辑主语为后面的 restaurant managers；副词 largely（主要地/在很大程度上）谨慎限定幅度，避免把复杂现实说成“百分之百无痛消化”。"
+        }
+      ]
+    },
+    "p5s1": {
+      "translation": "新泽西州只是一次侥幸的特例，还是说真实的劳动力市场本来就会打破简单的教科书图示？",
+      "plainExplain": "说白了，当年很多人怀疑卡德和克鲁格只是碰巧抓到了一个特例，不能以偏概全；那放到全美国几十年的数据里看，真相到底是什么？这句用设问自然引出 2019 年大样本综合研究。",
+      "readingSteps": [
+        {
+          "role": "第一选择问句",
+          "en": "Was New Jersey a lucky fluke,",
+          "zh": "新泽西州只是一次侥幸的特例吗，"
+        },
+        {
+          "role": "or 引出第二选择问句",
+          "en": "or do real labor markets break the simple textbook diagram?",
+          "zh": "还是真实的劳动力市场本来就打破了简单的教科书图示？"
+        }
+      ],
+      "vocab": [
+        {
+          "word": "fluke",
+          "pos": "n.",
+          "zh": "侥幸；偶然特例",
+          "note": "指全靠运气碰上的异常结果，学术争论中常用来质疑单一案例的可推广性"
+        },
+        {
+          "word": "diagram",
+          "pos": "n.",
+          "zh": "示意图；供求曲线图",
+          "note": "指传统微观经济学里完美竞争的静态供求交叉图"
+        }
+      ],
+      "phrases": [
+        {
+          "en": "a lucky fluke",
+          "zh": "一次纯属侥幸的偶然现象",
+          "note": "口语与学术评论都极常用的质疑表达"
+        },
+        {
+          "en": "labor markets",
+          "zh": "劳动力市场",
+          "note": "用复数强调各行业、各地区的真实用工市场"
+        }
+      ],
+      "grammar": [
+        {
+          "label": "or 连接的选择疑问句与时态切换",
+          "tag": "重点复现",
+          "focus": "Was New Jersey a lucky fluke, or do real labor markets break the simple textbook diagram",
+          "body": "前半句谈 1992 年的历史个案所以用一般过去时 Was，后半句上升到普遍规律追问所以切换为一般现在时 do... break，时态切换清晰划分了“个案”与“机制”两个层次。"
+        }
+      ]
+    },
+    "p5s2": {
+      "translation": "2019 年，多鲁克·森吉兹、阿林德拉吉特·杜贝、阿提拉·林德纳和本·齐珀雷尔追踪了 1979 年至 2016 年间美国各州的 138 次最低工资上调。",
+      "plainExplain": "说白了，为了结束几十年的口水战，四位学者把美国近四十年里 138 次州级涨薪打包做了次超大规模体检。这句摆出本课第三份顶刊重磅研究的数据体量。",
+      "readingSteps": [
+        {
+          "role": "时间与作者主语",
+          "en": "In 2019, Doruk Cengiz, Arindrajit Dube, Attila Lindner, and Ben Zipperer",
+          "zh": "2019 年，森吉兹、杜贝、林德纳与齐珀雷尔"
+        },
+        {
+          "role": "谓语与宾语",
+          "en": "tracked 138 U.S. state minimum-wage increases",
+          "zh": "追踪了美国各州 138 次最低工资上调"
+        },
+        {
+          "role": "时间范围后置定语",
+          "en": "between 1979 and 2016.",
+          "zh": "时间跨度从 1979 年至 2016 年。"
+        }
+      ],
+      "vocab": [
+        {
+          "word": "track",
+          "pos": "v.",
+          "zh": "追踪；持续统计",
+          "note": "此处强调基于跨期面板数据做系统跟踪，而非单次抽查"
+        }
+      ],
+      "phrases": [
+        {
+          "en": "minimum-wage increases",
+          "zh": "最低工资上调（事件）",
+          "note": "连字符复合词作定语修饰复数名词 increases"
+        },
+        {
+          "en": "between 1979 and 2016",
+          "zh": "在 1979 年至 2016 年间",
+          "note": "横跨 37 年、138 次政策变动，彻底回应上句“是否只是个案”的疑问"
+        }
+      ],
+      "grammar": [
+        {
+          "label": "四作者并列主语 + 复合名词定语 + 介词时间范围",
+          "tag": "数量表达",
+          "focus": "tracked 138 U.S. state minimum-wage increases between 1979 and 2016",
+          "body": "138 U.S. state minimum-wage increases 是多层前置定语叠放的名词短语，核心中心词在最后的 increases；between 1979 and 2016 后置限定这些调薪事件的时间区间。"
+        }
+      ]
+    },
+    "p5s3": {
+      "translation": "通过对比每次新底薪线下方“消失的岗位”和底薪线及上方“新增的岗位”，他们发现：只要最低工资不超过当地工资中位数的大约 59%，低薪岗位的总体就业几乎没有下降。",
+      "plainExplain": "说白了，他们用了一招特别聪明的方法：看涨薪线以下少了多少低薪岗，再看涨薪线附近多了多少提薪岗，一减一加发现差不多抵消了——只要底薪不超过当地中位数工资的 59% 左右，总岗位几乎没掉。这句给出了现代最低工资研究最核心的量化边界。",
+      "readingSteps": [
+        {
+          "role": "现在分词方法状语",
+          "en": "Comparing missing jobs just below each new floor with the surge of jobs right at or above it,",
+          "zh": "通过对比每道新底薪正下方消失的岗位与底薪线上及上方激增的岗位，"
+        },
+        {
+          "role": "主句主干",
+          "en": "they found that overall low-wage employment barely fell",
+          "zh": "他们发现低薪岗位的总体就业几乎没有下降"
+        },
+        {
+          "role": "范围边界状语",
+          "en": "up to roughly 59 percent of the median wage.",
+          "zh": "在最高约达当地中位数工资 59% 的区间内。"
+        }
+      ],
+      "vocab": [
+        {
+          "word": "surge",
+          "pos": "n.",
+          "zh": "激增；猛增",
+          "note": "此处作名词，指原本拿低薪的岗位被抬升后集中堆在新的最低工资线附近"
+        },
+        {
+          "word": "median",
+          "pos": "adj.",
+          "zh": "中位数的",
+          "note": "median wage（中位数工资）比平均工资更能代表当地普通打工人的真实薪资水平"
+        }
+      ],
+      "phrases": [
+        {
+          "en": "compare A with B",
+          "zh": "将 A 与 B 进行对比",
+          "note": "抓住 with 就能看清“底薪下方消失岗”与“底薪上方新增岗”的精准配对"
+        },
+        {
+          "en": "barely fell",
+          "zh": "几乎没有下降",
+          "note": "否定色彩副词 barely 非常精准：不是绝对为零，而是统计上微乎其微"
+        },
+        {
+          "en": "up to roughly 59 percent",
+          "zh": "最高可达大约 59%",
+          "note": "up to 设定了极为关键的上限边界，超过这个比例结论就不再自动成立"
+        }
+      ],
+      "grammar": [
+        {
+          "label": "compare A with B 分词状语 + it 回指 + up to 上限边界",
+          "tag": "指代",
+          "focus": "Comparing missing jobs just below each new floor with the surge of jobs right at or above it, they found that overall low-wage employment barely fell up to roughly 59 percent of the median wage",
+          "body": "句首 Comparing... with... 交代该论文著名的“工资分布堆叠法”，其中代词 it 精确回指前面的 each new floor；that 宾语从句中的 barely fell 配合 up to roughly 59 percent，既给出主结论又牢牢锁死证据有效区间。"
+        }
+      ]
+    },
+    "p5s4": {
+      "translation": "传统教科书模型漏掉的那块拼图，叫做雇主的“买方垄断力量”：由于找工作费时间、通勤限制选择、跳槽代价高，企业完全可以把工资压在员工边际产出之下，却不至于让所有人立刻辞职。",
+      "plainExplain": "说白了，教科书以为员工不满意薪水就能一秒跳槽，可现实里找下家要请假面试、离家太远去不了、换老板有风险，企业就占了议价便宜，故意少给点钱你也不一定马上走——这就叫“买方垄断力量”。这句一针见血讲透背后的底层经济学机制。",
+      "readingSteps": [
+        {
+          "role": "主句主干（揭晓机制）",
+          "en": "The missing piece in textbook models is employer monopsony power:",
+          "zh": "教科书模型遗漏的关键拼图是雇主的买方垄断力量："
+        },
+        {
+          "role": "冒号后原因从句（三项并列）",
+          "en": "because job hunting takes time, commutes limit choices, and switching bosses is costly,",
+          "zh": "因为找工作耗时、通勤限制选择、换老板代价高，"
+        },
+        {
+          "role": "冒号后核心结果",
+          "en": "firms can hold pay below workers' marginal output without losing everyone.",
+          "zh": "企业可以把工资压在员工边际产出以下而不至于流失所有员工。"
+        }
+      ],
+      "vocab": [
+        {
+          "word": "monopsony",
+          "pos": "n.",
+          "zh": "买方垄断（劳动力市场中雇主相对求职者的议价优势）",
+          "note": "对比 monopoly（卖方垄断）；这里不必只有一家工厂，只要跳槽摩擦大，雇主就有动态买方垄断力"
+        },
+        {
+          "word": "commute",
+          "pos": "n.",
+          "zh": "通勤（距离与时间）",
+          "note": "用复数 commutes 泛指各地打工人面对的交通半径限制"
+        }
+      ],
+      "phrases": [
+        {
+          "en": "the missing piece",
+          "zh": "遗漏的关键拼图；缺失的环节",
+          "note": "比喻说法，点出经典教科书模型与现实之间的缺口"
+        },
+        {
+          "en": "marginal output",
+          "zh": "边际产出（多雇一人或一小时带来的新增产值）",
+          "note": "完全竞争下工资等于边际产出；买方垄断下企业能把工资压低到边际产出之下"
+        },
+        {
+          "en": "hold pay below",
+          "zh": "把薪酬压低在……之下",
+          "note": "动词搭配，清晰表达企业向下压价的能力"
+        }
+      ],
+      "grammar": [
+        {
+          "label": "冒号深度释义 + because 三重并列原因从句 + without 动名词",
+          "tag": "从句嵌套",
+          "focus": "because job hunting takes time, commutes limit choices, and switching bosses is costly, firms can hold pay below workers' marginal output without losing everyone",
+          "body": "冒号后完整解释什么是 employer monopsony power：because 一次统领三个并列短小分句（注意动名词短语 job hunting 和 switching bosses 分别作第一、三分句主语，谓语用单数），结尾 without losing everyone 作伴随结果，解释为何压薪不会立刻引发全员离职。"
+        }
+      ]
+    },
+    "p5s5": {
+      "translation": "在买方垄断环境下，适度的工资下限削减了雇主过度的议价优势，降低了高昂的员工离职率，从而在不消灭岗位的前提下抬高了收入。",
+      "plainExplain": "说白了，既然老板本来就把工资压得偏低，政府适度垫高底薪，反倒像把被压弯的弹簧扶正——员工干得更稳、老板省了招人成本，大家工资涨了岗位也保住了。这句把买方垄断如何化解裁员魔咒收拢成一条清晰因果链。",
+      "readingSteps": [
+        {
+          "role": "条件介词短语",
+          "en": "Under monopsony,",
+          "zh": "在买方垄断条件下，"
+        },
+        {
+          "role": "主语与三项并列谓语",
+          "en": "a moderate wage floor trims excessive employer bargaining power, cuts expensive staff turnover, and lifts pay",
+          "zh": "一道适度的工资下限会削减雇主过度的议价权、降低高昂的员工流动率，并提高薪酬"
+        },
+        {
+          "role": "without 结果状语",
+          "en": "without wiping out jobs.",
+          "zh": "同时不会消灭就业岗位。"
+        }
+      ],
+      "vocab": [
+        {
+          "word": "trim",
+          "pos": "v.",
+          "zh": "修剪；削减（多余部分）",
+          "note": "用词克制精准，表明适度底薪只是削掉“过度”的压价空间，而非摧毁企业"
+        },
+        {
+          "word": "turnover",
+          "pos": "n.",
+          "zh": "人员流动率；员工离职率",
+          "note": "熟词僻义！在财务里指营业额，在人力资源与劳动经济学里指 staff turnover（员工走马灯式离职）"
+        }
+      ],
+      "phrases": [
+        {
+          "en": "bargaining power",
+          "zh": "议价能力；谈判筹码",
+          "note": "经济学核心短语，决定交易剩余在劳资双方之间怎么分"
+        },
+        {
+          "en": "wipe out",
+          "zh": "彻底消灭；一扫而光",
+          "note": "动词短语，与前文 collapse 呼应，强调岗位并未如担忧那样被抹平"
+        }
+      ],
+      "grammar": [
+        {
+          "label": "三动词平行谓语（trims, cuts, and lifts）+ moderate 关键词限定",
+          "tag": "限定词避坑",
+          "focus": "a moderate wage floor trims excessive employer bargaining power, cuts expensive staff turnover, and lifts pay without wiping out jobs",
+          "body": "单一主语 a moderate wage floor 连续带动三个第三人称单数谓语 trims、cuts 和 lifts，节奏紧凑；务必注意前置定语 moderate（适度的），这是该结论成立的核心前提，不是任意高底薪都适用。"
+        }
+      ]
+    },
+    "p6s1": {
+      "translation": "这一切绝不意味着最低工资没有上限，也不意味着任何价格下限都是零代价的。",
+      "plainExplain": "说白了，千万别把上面的研究看偏了，以为最低工资想涨多少都没事！这句在收尾段一开头就拉住缰绳，主动标明买方垄断机制的边界。",
+      "readingSteps": [
+        {
+          "role": "主句主干",
+          "en": "None of this means",
+          "zh": "这一切都绝不意味着"
+        },
+        {
+          "role": "第一宾语从句（省 that）",
+          "en": "minimum wages have no upper limit",
+          "zh": "最低工资没有上限，"
+        },
+        {
+          "role": "or 连接第二宾语从句",
+          "en": "or that every price floor is costless.",
+          "zh": "或者每一道价格下限都没有代价。"
+        }
+      ],
+      "vocab": [
+        {
+          "word": "costless",
+          "pos": "adj.",
+          "zh": "无代价的；零成本的",
+          "note": "cost + -less，常用于否定语境提醒政策总存在权衡边界"
+        }
+      ],
+      "phrases": [
+        {
+          "en": "none of this",
+          "zh": "这一切都不……",
+          "note": "回指上段新泽西与 138 次州级调薪的温和结果，强力防止读者过度外推"
+        },
+        {
+          "en": "upper limit",
+          "zh": "上限；天花板",
+          "note": "强调超过某个临界点后，原本温和的效应就会发生逆转"
+        }
+      ],
+      "grammar": [
+        {
+          "label": "双宾语从句并列（首个省 that、第二个保留 that）",
+          "tag": "省略陷阱",
+          "focus": "None of this means minimum wages have no upper limit or that every price floor is costless",
+          "body": "means 后接两个由 or 连接的宾语从句：第一个省略了引导词 that，第二个保留 that 是英语正式写作的标准规则，用来清晰标出并列从句的起点；主句否定词 None of this 同时否定后面两条判断。"
+        }
+      ]
+    },
+    "p6s2": {
+      "translation": "森吉兹及其合作者提醒道，高于当地中位数工资 60% 以上的实证证据仍然寥寥无几，而且面临激烈外部竞争的可贸易行业很难把上涨的人工成本转嫁给买家。",
+      "plainExplain": "说白了，研究作者自己也很诚实：超过当地中位数 60% 会怎样，手里数据还很单薄；而且快餐店可以把汉堡涨价转给附近食客，但做出口或跨省卖货的工厂，只要敢涨价客户就转头找外地同行了。这句精准点出“幅度边界”和“行业边界”两大硬约束。",
+      "readingSteps": [
+        {
+          "role": "主句第一分句（含宾语从句）",
+          "en": "Cengiz and his coauthors caution that evidence beyond 60 percent of the local median wage remains sparse,",
+          "zh": "森吉兹及其合作者提醒，高于当地中位数工资 60% 的证据仍然稀少，"
+        },
+        {
+          "role": "and 并列第二分句主语",
+          "en": "and tradable industries facing fierce outside competition",
+          "zh": "而且面临激烈外部竞争的可贸易行业"
+        },
+        {
+          "role": "第二分句谓语与宾语",
+          "en": "cannot easily pass higher payrolls onto buyers.",
+          "zh": "无法轻易把更高的工资成本转嫁给买家。"
+        }
+      ],
+      "vocab": [
+        {
+          "word": "sparse",
+          "pos": "adj.",
+          "zh": "稀少的；稀疏的；单薄的",
+          "note": "学术严谨用词，表示高比例调薪样本太少，不能贸然拍胸脯下结论"
+        },
+        {
+          "word": "tradable",
+          "pos": "adj.",
+          "zh": "可贸易的（能跨地区或跨国销售竞争的）",
+          "note": "经济学关键分类：制造业属 tradable，受外地价格压制；本地快餐/理发属 non-tradable"
+        }
+      ],
+      "phrases": [
+        {
+          "en": "beyond 60 percent of",
+          "zh": "超过……的 60%",
+          "note": "直接衔接前文 59% 的实证上限，点明超出区间的未知风险"
+        },
+        {
+          "en": "pass ... onto ...",
+          "zh": "把（成本/税负）转嫁给……",
+          "note": "商业与公共经济学超高频短语，也直接为下一课税收转嫁埋下伏笔"
+        }
+      ],
+      "grammar": [
+        {
+          "label": "caution that 宾语从句 + 现在分词作行业后置定语",
+          "tag": "限定词避坑",
+          "focus": "tradable industries facing fierce outside competition cannot easily pass higher payrolls onto buyers",
+          "body": "本句由 and 连接两个并列分句（或同受 caution that 统领的两条警示）；后半句中 facing fierce outside competition 是现在分词短语后置修饰 tradable industries，解释了为何这类行业不像本地快餐店那样能轻松涨价转嫁。"
+        }
+      ]
+    },
+    "p6s3": {
+      "translation": "一旦工资下限高到足以压垮微薄的利润空间，企业就会通过削减排班、放缓招聘或加速自动化来应对。",
+      "plainExplain": "说白了，如果底薪抬得太高、连企业原本微薄的利润都被吞光了，老板就不只是少赚一点的问题，而是真的会少排班、少招新人，甚至咬牙上自助点单机和机器人。这句讲清越过边界后的真实替代反应。",
+      "readingSteps": [
+        {
+          "role": "when 条件状语从句",
+          "en": "When a wage floor climbs high enough to crush thin profit margins,",
+          "zh": "当工资下限攀升到足以压垮微薄利润空间时，"
+        },
+        {
+          "role": "主句主干",
+          "en": "firms respond",
+          "zh": "企业就会做出应对"
+        },
+        {
+          "role": "by 三项动名词方式状语",
+          "en": "by cutting shifts, slowing new hiring, or accelerating automation.",
+          "zh": "具体方式是削减班次、放缓新招或加速自动化。"
+        }
+      ],
+      "vocab": [
+        {
+          "word": "margin",
+          "pos": "n.",
+          "zh": "利润率；利润空间",
+          "note": "thin profit margins 指薄利行业几乎没有缓冲垫，成本一涨就可能亏损"
+        },
+        {
+          "word": "automation",
+          "pos": "n.",
+          "zh": "自动化（以机器/自助设备替代人工）",
+          "note": "劳动力变贵时的长期资本替代路径"
+        }
+      ],
+      "phrases": [
+        {
+          "en": "high enough to",
+          "zh": "高到足以……",
+          "note": "adj. + enough + to do 结构，明确标出量变引起质变的临界点"
+        },
+        {
+          "en": "respond by",
+          "zh": "通过……来应对/回应",
+          "note": "后接三个平行 -ing 短语，清楚展示企业除直接裁员外的多种调整手段"
+        }
+      ],
+      "grammar": [
+        {
+          "label": "adj. + enough + to do 结果结构 + by 后三项平行动名词",
+          "tag": "重点复现",
+          "focus": "firms respond by cutting shifts, slowing new hiring, or accelerating automation",
+          "body": "When 从句中的 high enough to crush... 说明触发条件在于“高到压垮利润”；主句介词 by 一次统领三个并列动名词短语 cutting shifts、slowing new hiring 和 accelerating automation，语法形式完全对称。"
+        }
+      ]
+    },
+    "p6s4": {
+      "translation": "因此，租金上限与工资下限最终指向同一个犀利的启示：如果不看清市场势力格局，也不查明另一方有多容易抽身离场，你就无法判断限价到底保护了谁、又挤掉了谁。",
+      "plainExplain": "说白了，无论是按住房租还是抬高底薪，别只盯着政策善意的口号，要盯住两个硬问题：哪一方本来有议价霸权？另一方有没有退路能抽身？房东能改卖所以房源缩水，快餐店本来占了雇主议价便宜所以温和涨薪能扛住。这句一锤定音，把全篇两大案例统一到同一套底层分析框架里。",
+      "readingSteps": [
+        {
+          "role": "主句主干（双案例汇流）",
+          "en": "Rent caps and wage floors thus converge on one sharp lesson:",
+          "zh": "租金上限和工资下限因此汇聚到同一条犀利的启示："
+        },
+        {
+          "role": "冒号后结论主干",
+          "en": "you cannot tell who gets protected and who gets squeezed",
+          "zh": "你无法判断谁受到保护、谁被挤出局"
+        },
+        {
+          "role": "without 否定条件（含双宾语）",
+          "en": "without checking market power and how easily the other side can walk away.",
+          "zh": "如果不去检视市场势力以及另一方抽身离场的难易程度。"
+        }
+      ],
+      "vocab": [
+        {
+          "word": "converge",
+          "pos": "v.",
+          "zh": "汇聚；最终归结到（同一结论）",
+          "note": "搭配 converge on，精准表达一上一下两种看似相反的限价政策其实遵循同一底层逻辑"
+        },
+        {
+          "word": "tell",
+          "pos": "v.",
+          "zh": "判断；分辨清楚",
+          "note": "熟词僻义！在 can/cannot tell 后常作“判断、分清”，而非“告诉”"
+        }
+      ],
+      "phrases": [
+        {
+          "en": "converge on",
+          "zh": "汇聚于；归结到同一个结论",
+          "note": "收束全文的强力学术动词短语"
+        },
+        {
+          "en": "market power",
+          "zh": "市场势力（影响价格或工资的议价能力）",
+          "note": "贯穿全篇区分完全竞争与买方垄断的核心变量"
+        },
+        {
+          "en": "walk away",
+          "zh": "抽身离场；转身退出交易",
+          "note": "比喻交易一方的退出选项（如房东把出租房改卖、或高薪下企业转用自动化）"
+        }
+      ],
+      "grammar": [
+        {
+          "label": "get + 过去分词被动式 + without checking 并列双宾语",
+          "tag": "重点复现",
+          "focus": "you cannot tell who gets protected and who gets squeezed without checking market power and how easily the other side can walk away",
+          "body": "tell 后接两个并列特殊疑问从句 who gets protected 和 who gets squeezed（get + 过去分词比 be 更强调动态遭遇的结果）；without checking 后同时管辖名词短语 market power 和由 how easily 引导的宾语从句，注意从句保持陈述语序。"
+        }
+      ]
+    }
+  },
+  "visuals": [
+    {
+      "id": "price-control-lab",
+      "title": "价格管制实验室：旧金山限租 vs 最低工资买方垄断模拟",
+      "kind": "interactive",
+      "badge": "双情景实验",
+      "anchorPara": "P5",
+      "summary": "上方可切换「价格上限（旧金山限租）」与「价格下限（最低工资）」：拖动滑块对比场内人保护与供给缩水，或切换完全竞争与买方垄断模型，看清 59%–60% 实证边界前后的变化。",
+      "height": 420,
+      "css": "\n.lab{display:flex;flex-direction:column;gap:10px;padding:10px;color:var(--foreground);font-family:-apple-system,BlinkMacSystemFont,'PingFang SC',sans-serif;}\n.tabs{display:grid;grid-template-columns:1fr 1fr;gap:6px;}\n.tab{padding:7px 10px;border-radius:9px;border:1px solid var(--border);background:var(--card);color:var(--muted-foreground);font-size:12px;font-weight:700;cursor:pointer;min-height:36px;transition:all .15s;}\n.tab.on{background:var(--primary);border-color:var(--primary);color:var(--primary-foreground);}\n.panel{display:flex;flex-direction:column;gap:10px;padding:11px;border-radius:10px;border:1px solid var(--border);background:var(--card);}\n.ctrl-row{display:flex;flex-direction:column;gap:5px;}\n.ctrl-head{display:flex;justify-content:space-between;align-items:center;font-size:12px;font-weight:650;}\n.badge-val{padding:2px 8px;border-radius:999px;background:color-mix(in srgb,var(--primary) 15%,transparent);color:var(--primary);font-variant-numeric:tabular-nums;font-size:11.5px;}\ninput[type=range]{width:100%;accent-color:var(--primary);height:26px;cursor:pointer;}\n.mode-pills{display:flex;gap:6px;flex-wrap:wrap;}\n.pill{padding:5px 10px;border-radius:999px;border:1px solid var(--border);background:var(--secondary);color:var(--muted-foreground);font-size:11.5px;font-weight:650;cursor:pointer;min-height:32px;}\n.pill.on{background:color-mix(in srgb,var(--primary) 16%,var(--card));border-color:var(--primary);color:var(--primary);}\n.metrics{display:grid;grid-template-columns:repeat(3,1fr);gap:6px;}\n.m{padding:8px 6px;border-radius:8px;background:color-mix(in srgb,var(--secondary) 65%,var(--card));border:1px solid var(--border);text-align:center;}\n.m small{display:block;font-size:10.5px;color:var(--muted-foreground);margin-bottom:3px;}\n.m strong{font-size:14px;font-variant-numeric:tabular-nums;}\n.bars{display:flex;flex-direction:column;gap:6px;}\n.bar-row{display:flex;align-items:center;gap:8px;font-size:11px;}\n.bar-lbl{width:88px;color:var(--muted-foreground);flex-shrink:0;}\n.bar-track{flex:1;height:10px;border-radius:999px;background:var(--secondary);overflow:hidden;}\n.bar-fill{height:100%;border-radius:999px;transition:width .2s;}\n.bar-num{width:46px;text-align:right;font-weight:700;font-variant-numeric:tabular-nums;}\n.verdict{padding:9px 11px;border-radius:9px;border-left:3px solid var(--primary);background:color-mix(in srgb,var(--primary) 10%,transparent);font-size:12px;line-height:1.58;}\n.verdict.warn{border-left-color:var(--warning);background:color-mix(in srgb,var(--warning) 11%,transparent);}\n.verdict.bad{border-left-color:var(--error);background:color-mix(in srgb,var(--error) 10%,transparent);}\n.verdict.good{border-left-color:var(--success);background:color-mix(in srgb,var(--success) 11%,transparent);}\n.hint{margin:0;font-size:10.5px;color:var(--muted-foreground);line-height:1.5;}\n",
+      "html": "\n<div class=\"lab\">\n  <div class=\"tabs\" role=\"tablist\">\n    <button type=\"button\" class=\"tab on\" data-tab=\"rent\">场景 A：价格上限（旧金山限租）</button>\n    <button type=\"button\" class=\"tab\" data-tab=\"wage\">场景 B：价格下限（最低工资）</button>\n  </div>\n\n  <div class=\"panel\" id=\"rentPanel\">\n    <div class=\"ctrl-row\">\n      <div class=\"ctrl-head\">\n        <span>拖动设置：法定租金上限压低幅度（相对市场均衡价）</span>\n        <span class=\"badge-val\" id=\"rentCapVal\">-20%（接近旧金山实证情景）</span>\n      </div>\n      <input type=\"range\" id=\"rentSlider\" min=\"0\" max=\"35\" step=\"5\" value=\"20\">\n    </div>\n    <div class=\"metrics\">\n      <div class=\"m\"><small>老租客留存意愿</small><strong id=\"rInsider\">+20%</strong></div>\n      <div class=\"m\"><small>全市出租房供给</small><strong id=\"rSupply\">-15%</strong></div>\n      <div class=\"m\"><small>非限租市场租金</small><strong id=\"rSpill\">+5.1%</strong></div>\n    </div>\n    <div class=\"bars\">\n      <div class=\"bar-row\">\n        <span class=\"bar-lbl\">老租客账面受益</span>\n        <div class=\"bar-track\"><div class=\"bar-fill\" id=\"bInsider\" style=\"background:var(--success)\"></div></div>\n        <span class=\"bar-num\" id=\"bnInsider\">高</span>\n      </div>\n      <div class=\"bar-row\">\n        <span class=\"bar-lbl\">房东改售/退出</span>\n        <div class=\"bar-track\"><div class=\"bar-fill\" id=\"bExit\" style=\"background:var(--warning)\"></div></div>\n        <span class=\"bar-num\" id=\"bnExit\">强</span>\n      </div>\n      <div class=\"bar-row\">\n        <span class=\"bar-lbl\">新租客寻房压力</span>\n        <div class=\"bar-track\"><div class=\"bar-fill\" id=\"bOut\" style=\"background:var(--error)\"></div></div>\n        <span class=\"bar-num\" id=\"bnOut\">陡升</span>\n      </div>\n    </div>\n    <div class=\"verdict warn\" id=\"rentVerdict\"></div>\n    <p class=\"hint\">注：滑块位于 -20% 处标出 Diamond, McQuade &amp; Qian (2019, AER) 旧金山 1994 限租扩围的真实实证数字（老租客停留 +20%、出租供给 -15%、市场租金 +5.1%）；其余档位为教学方向模拟。</p>\n  </div>\n\n  <div class=\"panel\" id=\"wagePanel\" style=\"display:none;\">\n    <div class=\"mode-pills\" id=\"wageModes\">\n      <button type=\"button\" class=\"pill on\" data-mode=\"monopsony\">现实模型：雇主买方垄断（含跳槽摩擦）</button>\n      <button type=\"button\" class=\"pill\" data-mode=\"competitive\">传统教科书：完全竞争市场</button>\n    </div>\n    <div class=\"ctrl-row\">\n      <div class=\"ctrl-head\">\n        <span>拖动设置：最低工资占当地中位数工资比例</span>\n        <span class=\"badge-val\" id=\"wageVal\">55%（Cengiz 等 2019 实证覆盖区）</span>\n      </div>\n      <input type=\"range\" id=\"wageSlider\" min=\"40\" max=\"75\" step=\"5\" value=\"55\">\n    </div>\n    <div class=\"metrics\">\n      <div class=\"m\"><small>低薪总体就业变化</small><strong id=\"wEmp\">≈ 0%</strong></div>\n      <div class=\"m\"><small>员工离职摩擦</small><strong id=\"wTurn\">明显下降</strong></div>\n      <div class=\"m\"><small>薄利/自动化风险</small><strong id=\"wRisk\">较低</strong></div>\n    </div>\n    <div class=\"verdict good\" id=\"wageVerdict\"></div>\n    <p class=\"hint\">注：≤59% 中位数工资区间对应 Cengiz, Dube, Lindner &amp; Zipperer (2019, QJE) 对美国 138 次州级调薪的实证发现；超过 60% 为研究提示的高不确定与利润挤压风险区（教学模拟）。</p>\n  </div>\n</div>\n",
+      "js": "\nlet activeTab = 'rent';\nlet wageMode = 'monopsony';\n\nconst tabs = document.querySelectorAll('.tab');\nconst rentPanel = document.getElementById('rentPanel');\nconst wagePanel = document.getElementById('wagePanel');\nconst rentSlider = document.getElementById('rentSlider');\nconst rentCapVal = document.getElementById('rentCapVal');\nconst rInsider = document.getElementById('rInsider');\nconst rSupply = document.getElementById('rSupply');\nconst rSpill = document.getElementById('rSpill');\nconst bInsider = document.getElementById('bInsider');\nconst bExit = document.getElementById('bExit');\nconst bOut = document.getElementById('bOut');\nconst bnInsider = document.getElementById('bnInsider');\nconst bnExit = document.getElementById('bnExit');\nconst bnOut = document.getElementById('bnOut');\nconst rentVerdict = document.getElementById('rentVerdict');\n\nconst wageBtns = document.querySelectorAll('#wageModes .pill');\nconst wageSlider = document.getElementById('wageSlider');\nconst wageVal = document.getElementById('wageVal');\nconst wEmp = document.getElementById('wEmp');\nconst wTurn = document.getElementById('wTurn');\nconst wRisk = document.getElementById('wRisk');\nconst wageVerdict = document.getElementById('wageVerdict');\n\nfunction renderRent() {\n  const drop = Number(rentSlider.value);\n  if (drop === 0) {\n    rentCapVal.textContent = '0%（无限租，按市价出清）';\n    rInsider.textContent = '基准 0%';\n    rInsider.style.color = 'var(--foreground)';\n    rSupply.textContent = '基准 0%';\n    rSupply.style.color = 'var(--foreground)';\n    rSpill.textContent = '0%';\n    rSpill.style.color = 'var(--foreground)';\n    bInsider.style.width = '12%'; bnInsider.textContent = '基准';\n    bExit.style.width = '8%'; bnExit.textContent = '无';\n    bOut.style.width = '25%'; bnOut.textContent = '按市价';\n    rentVerdict.className = 'verdict';\n    rentVerdict.innerHTML = '<strong>无约束上限：</strong>市场由租金出清，房东没有动力拆楼或把出租公寓改卖，新老租客按同一市价竞争。';\n  } else if (drop === 20) {\n    rentCapVal.textContent = '-20%（旧金山 1994 实证锚点）';\n    rInsider.textContent = '停留 +20%';\n    rInsider.style.color = 'var(--success)';\n    rSupply.textContent = '-15%';\n    rSupply.style.color = 'var(--error)';\n    rSpill.textContent = '+5.1%';\n    rSpill.style.color = 'var(--error)';\n    bInsider.style.width = '72%'; bnInsider.textContent = '+20%';\n    bExit.style.width = '68%'; bnExit.textContent = '-15%';\n    bOut.style.width = '74%'; bnOut.textContent = '+5.1%';\n    rentVerdict.className = 'verdict warn';\n    rentVerdict.innerHTML = '<strong>Diamond 等 (2019) 旧金山实证结果：</strong>已签租约的老租客显著获益（同址多住约 20%），但房东将公寓改为自住 condo 或重建，把全市出租房砍掉 <strong>15%</strong>，反过来将新来者面对的市价租金推高约 <strong>5.1%</strong>。';\n  } else {\n    const insider = Math.round(drop * 1.0);\n    const supply = Math.round(drop * 0.75);\n    const spill = (drop * 0.26).toFixed(1);\n    rentCapVal.textContent = `-${drop}%（教学模拟档位）`;\n    rInsider.textContent = `约 +${insider}%`;\n    rInsider.style.color = 'var(--success)';\n    rSupply.textContent = `约 -${supply}%`;\n    rSupply.style.color = drop >= 25 ? 'var(--error)' : 'var(--warning)';\n    rSpill.textContent = `约 +${spill}%`;\n    rSpill.style.color = drop >= 25 ? 'var(--error)' : 'var(--warning)';\n    bInsider.style.width = Math.min(95, 18 + drop * 2.2) + '%'; bnInsider.textContent = `+${insider}%`;\n    bExit.style.width = Math.min(95, 12 + drop * 2.4) + '%'; bnExit.textContent = `-${supply}%`;\n    bOut.style.width = Math.min(95, 20 + drop * 2.3) + '%'; bnOut.textContent = `+${spill}%`;\n    rentVerdict.className = drop >= 25 ? 'verdict bad' : 'verdict warn';\n    rentVerdict.innerHTML = drop >= 25\n      ? '<strong>深度限价（模拟）：</strong>租金与房价落差越大，房东改售、停修或现金买断的动机越强，场内老租客与场外新租客的割裂急剧拉大。'\n      : '<strong>轻中度限价（模拟）：</strong>即使上限温和，只要低于市场出清价且房东能改换资产用途，就会逐步减少出租供给并催生排队与筛选。';\n  }\n}\n\nfunction renderWage() {\n  const pct = Number(wageSlider.value);\n  wageBtns.forEach(b => b.classList.toggle('on', b.dataset.mode === wageMode));\n  if (wageMode === 'competitive') {\n    wageVal.textContent = `${pct}% 中位数工资（完全竞争教科书推演）`;\n    const cut = pct <= 45 ? -2 : -Math.round((pct - 40) * 0.65);\n    wEmp.textContent = `${cut}%（预测裁员）`;\n    wEmp.style.color = 'var(--error)';\n    wTurn.textContent = '模型忽略';\n    wTurn.style.color = 'var(--muted-foreground)';\n    wRisk.textContent = pct >= 60 ? '极高' : '偏高';\n    wRisk.style.color = 'var(--error)';\n    wageVerdict.className = 'verdict bad';\n    wageVerdict.innerHTML = '<strong>传统完全竞争图示的盲区：</strong>假设员工零成本随时跳槽、工资早已严格等于边际产出，因此只要一设高于均衡的底薪就线性预言裁员——这正是 1994 年卡德与克鲁格在 410 家快餐店中未能观察到的崩盘。';\n  } else {\n    if (pct <= 59) {\n      wageVal.textContent = `${pct}% 中位数工资（Cengiz 等 2019 实证覆盖区）`;\n      wEmp.textContent = '几乎无下降';\n      wEmp.style.color = 'var(--success)';\n      wTurn.textContent = '离职率下降';\n      wTurn.style.color = 'var(--success)';\n      wRisk.textContent = '温和可控';\n      wRisk.style.color = 'var(--primary)';\n      wageVerdict.className = 'verdict good';\n      wageVerdict.innerHTML = '<strong>买方垄断下的适度区间（≤~59% 实证规律）：</strong>现实中找工作与通勤摩擦让雇主原本能压低工资。适度抬高底薪主要削减雇主过度议价权，并通过减少离职与温和菜单调价消化成本，总就业几乎不跌。';\n    } else {\n      wageVal.textContent = `${pct}% 中位数工资（超过 60% 高风险边界）`;\n      wEmp.textContent = '下滑风险上升';\n      wEmp.style.color = 'var(--error)';\n      wTurn.textContent = '边际收益递减';\n      wTurn.style.color = 'var(--warning)';\n      wRisk.textContent = '排班缩减/自动化';\n      wRisk.style.color = 'var(--error)';\n      wageVerdict.className = 'verdict bad';\n      wageVerdict.innerHTML = '<strong>越过 60% 实证边界（模拟预警）：</strong>Cengiz 等人提醒此处数据稀疏；当底薪超过员工边际产出、压垮薄利与可贸易行业（如制造业）利润时，企业会削减排班、放缓招聘或加速机器替代。';\n    }\n  }\n}\n\ntabs.forEach(t => {\n  t.addEventListener('click', () => {\n    activeTab = t.dataset.tab;\n    tabs.forEach(x => x.classList.toggle('on', x.dataset.tab === activeTab));\n    rentPanel.style.display = activeTab === 'rent' ? 'flex' : 'none';\n    wagePanel.style.display = activeTab === 'wage' ? 'flex' : 'none';\n  });\n});\n\nwageBtns.forEach(b => {\n  b.addEventListener('click', () => {\n    wageMode = b.dataset.mode;\n    renderWage();\n  });\n});\n\nrentSlider.addEventListener('input', renderRent);\nwageSlider.addEventListener('input', renderWage);\nrenderRent();\nrenderWage();\n"
+    },
+    {
+      "id": "rent-vs-wage-mechanism",
+      "title": "为什么限租缩减了 15% 房源，适度最低工资却未引发就业崩盘？",
+      "kind": "svg",
+      "badge": "实证机制对比",
+      "anchorPara": "P2",
+      "summary": "左列梳理旧金山 1994 年限租扩围如何通过房东改售把压力转嫁给新来者；右列对比美国最低工资自然实验如何借助雇主买方垄断机制吸收温和涨薪，并标出 60% 与可贸易行业的边界。",
+      "svg": "<svg viewBox=\"0 0 560 335\" xmlns=\"http://www.w3.org/2000/svg\" font-family=\"-apple-system,BlinkMacSystemFont,'PingFang SC',sans-serif\">\n  <defs>\n    <marker id=\"a-err\" viewBox=\"0 0 10 10\" refX=\"8\" refY=\"5\" markerWidth=\"6\" markerHeight=\"6\" orient=\"auto-start-reverse\">\n      <path d=\"M 0 1 L 10 5 L 0 9 z\" fill=\"var(--error)\"/>\n    </marker>\n    <marker id=\"a-ok\" viewBox=\"0 0 10 10\" refX=\"8\" refY=\"5\" markerWidth=\"6\" markerHeight=\"6\" orient=\"auto-start-reverse\">\n      <path d=\"M 0 1 L 10 5 L 0 9 z\" fill=\"var(--success)\"/>\n    </marker>\n    <marker id=\"a-warn\" viewBox=\"0 0 10 10\" refX=\"8\" refY=\"5\" markerWidth=\"6\" markerHeight=\"6\" orient=\"auto-start-reverse\">\n      <path d=\"M 0 1 L 10 5 L 0 9 z\" fill=\"var(--warning)\"/>\n    </marker>\n  </defs>\n\n  <rect x=\"12\" y=\"10\" width=\"260\" height=\"32\" rx=\"8\" fill=\"var(--error)\" fill-opacity=\"0.13\" stroke=\"var(--error)\" stroke-opacity=\"0.48\"/>\n  <text x=\"142\" y=\"30\" text-anchor=\"middle\" font-size=\"12.5\" font-weight=\"700\" fill=\"var(--error)\">价格上限 · 旧金山 1994 限租扩围</text>\n\n  <rect x=\"288\" y=\"10\" width=\"260\" height=\"32\" rx=\"8\" fill=\"var(--success)\" fill-opacity=\"0.13\" stroke=\"var(--success)\" stroke-opacity=\"0.48\"/>\n  <text x=\"418\" y=\"30\" text-anchor=\"middle\" font-size=\"12.5\" font-weight=\"700\" fill=\"var(--success)\">价格下限 · 美国最低工资自然实验</text>\n\n  <!-- Left column -->\n  <rect x=\"20\" y=\"54\" width=\"244\" height=\"42\" rx=\"8\" fill=\"var(--card)\" stroke=\"var(--border)\"/>\n  <text x=\"142\" y=\"71\" text-anchor=\"middle\" font-size=\"11.5\" font-weight=\"700\" fill=\"var(--foreground)\">1. 已有租客获保护（Diamond 等 2019）</text>\n  <text x=\"142\" y=\"87\" text-anchor=\"middle\" font-size=\"10.5\" fill=\"var(--success)\">原址停留时间延长约 +20%，省下大笔房租</text>\n\n  <line x1=\"142\" y1=\"96\" x2=\"142\" y2=\"112\" stroke=\"var(--error)\" stroke-width=\"1.5\" marker-end=\"url(#a-err)\"/>\n\n  <rect x=\"20\" y=\"114\" width=\"244\" height=\"44\" rx=\"8\" fill=\"var(--warning)\" fill-opacity=\"0.12\" stroke=\"var(--warning)\" stroke-opacity=\"0.5\"/>\n  <text x=\"142\" y=\"132\" text-anchor=\"middle\" font-size=\"11.5\" font-weight=\"700\" fill=\"var(--foreground)\">2. 房东有退路：改售 Condo 或重建</text>\n  <text x=\"142\" y=\"148\" text-anchor=\"middle\" font-size=\"10.5\" fill=\"var(--muted-foreground)\">合法跳出限租上限 → 出租房供给缩水 15%</text>\n\n  <line x1=\"142\" y1=\"158\" x2=\"142\" y2=\"174\" stroke=\"var(--error)\" stroke-width=\"1.5\" marker-end=\"url(#a-err)\"/>\n\n  <rect x=\"20\" y=\"176\" width=\"244\" height=\"46\" rx=\"8\" fill=\"var(--error)\" fill-opacity=\"0.12\" stroke=\"var(--error)\" stroke-opacity=\"0.5\"/>\n  <text x=\"142\" y=\"194\" text-anchor=\"middle\" font-size=\"11.5\" font-weight=\"700\" fill=\"var(--error)\">3. 场外新来者被挤出，市价涨 +5.1%</text>\n  <text x=\"142\" y=\"211\" text-anchor=\"middle\" font-size=\"10.5\" fill=\"var(--muted-foreground)\">衍生隐性配给：长排队、严筛选、少维修、买断</text>\n\n  <!-- Right column -->\n  <rect x=\"296\" y=\"54\" width=\"244\" height=\"42\" rx=\"8\" fill=\"var(--card)\" stroke=\"var(--border)\"/>\n  <text x=\"418\" y=\"71\" text-anchor=\"middle\" font-size=\"11.5\" font-weight=\"700\" fill=\"var(--foreground)\">1. 雇主本有买方垄断力（跳槽/通勤摩擦）</text>\n  <text x=\"418\" y=\"87\" text-anchor=\"middle\" font-size=\"10.5\" fill=\"var(--muted-foreground)\">现实工资常被压在员工边际产出下方</text>\n\n  <line x1=\"418\" y1=\"96\" x2=\"418\" y2=\"112\" stroke=\"var(--success)\" stroke-width=\"1.5\" marker-end=\"url(#a-ok)\"/>\n\n  <rect x=\"296\" y=\"114\" width=\"244\" height=\"44\" rx=\"8\" fill=\"var(--primary)\" fill-opacity=\"0.1\" stroke=\"var(--primary)\" stroke-opacity=\"0.45\"/>\n  <text x=\"418\" y=\"132\" text-anchor=\"middle\" font-size=\"11.5\" font-weight=\"700\" fill=\"var(--primary)\">2. 适度涨薪未现崩盘（Card &amp; Krueger 1994）</text>\n  <text x=\"418\" y=\"148\" text-anchor=\"middle\" font-size=\"10.5\" fill=\"var(--muted-foreground)\">410 家快餐店 + 138 次州级调薪（≤~59% 中位数）</text>\n\n  <line x1=\"418\" y1=\"158\" x2=\"418\" y2=\"174\" stroke=\"var(--warning)\" stroke-width=\"1.5\" marker-end=\"url(#a-warn)\"/>\n\n  <rect x=\"296\" y=\"176\" width=\"244\" height=\"46\" rx=\"8\" fill=\"var(--warning)\" fill-opacity=\"0.12\" stroke=\"var(--warning)\" stroke-opacity=\"0.52\"/>\n  <text x=\"418\" y=\"194\" text-anchor=\"middle\" font-size=\"11.5\" font-weight=\"700\" fill=\"var(--warning)\">3. 真实边界：&gt;60% 与薄利可贸易行业</text>\n  <text x=\"418\" y=\"211\" text-anchor=\"middle\" font-size=\"10.5\" fill=\"var(--muted-foreground)\">转嫁不了成本时：减排班、慢招聘、加速自动化</text>\n\n  <!-- Bottom unified takeaway -->\n  <rect x=\"12\" y=\"242\" width=\"536\" height=\"80\" rx=\"10\" fill=\"var(--secondary)\" stroke=\"var(--border)\"/>\n  <text x=\"280\" y=\"264\" text-anchor=\"middle\" font-size=\"12.5\" font-weight=\"700\" fill=\"var(--foreground)\">底层统一法则：判断限价后果，盯紧「市场势力」与「退出退路」</text>\n  <text x=\"280\" y=\"285\" text-anchor=\"middle\" font-size=\"11\" fill=\"var(--muted-foreground)\">• 卖方竞争充分 + 资产能改卖（旧金山房东）→ 限价大幅缩减供给，保护场内人、挤伤场外人</text>\n  <text x=\"280\" y=\"305\" text-anchor=\"middle\" font-size=\"11\" fill=\"var(--muted-foreground)\">• 买方存在垄断议价 + 调薪幅度适中（≤59% 中位数）→ 消化于低离职与微调价，越界仍会触发替代</text>\n</svg>"
+    }
+  ],
+  "queued": true,
+  "answers": {},
+  "notes": [],
+  "addedAt": "2026-12-21T00:33:35.716038+08:00"
+}

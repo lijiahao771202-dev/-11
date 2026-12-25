@@ -1,0 +1,1680 @@
+{
+  "id": "knowledge-cbt-mbct-003",
+  "title": "Three Layers of Cognition: From Passing Thoughts to Rules and Deep Schemas",
+  "level": "CBT 与 MBCT · 第 03 课",
+  "subtitle": "第 3 课 · 认知三层结构：自动思维、中间信念（规则与假设）与核心信念（图式）",
+  "knowledgeCourse": "cbt-mbct",
+  "exam": {
+    "type": "other"
+  },
+  "authorship": {
+    "assistant": "Antigravity"
+  },
+  "source": {
+    "kind": "original",
+    "materialLabel": "CBT 认知层级模型 · Aaron Beck (1964) 图式理论与 Judith Beck (2020) 三层信念及三类负性核心信念",
+    "passageLabel": "第 3 课 · 认知的三层结构：从自动思维、中间信念（规则与假设）到核心信念（图式）",
+    "publisher": "参考 Aaron T. Beck (1964), Aaron T. Beck et al. (1979), Judith S. Beck (2020)",
+    "library": [
+      {
+        "url": "https://doi.org/10.1001/archpsyc.1964.01720240015003",
+        "label": "Beck (1964) · Archives of General Psychiatry 10(6): 561–571 (Thinking and Depression: II. Theory and Therapy)"
+      },
+      {
+        "url": "https://www.guilford.com/books/Cognitive-Behavior-Therapy/Judith-Beck/9781462544196",
+        "label": "Judith S. Beck (2020) · Cognitive Behavior Therapy: Basics and Beyond (3rd ed., Guilford Press)"
+      },
+      {
+        "url": "https://www.guilford.com/books/Cognitive-Therapy-of-Depression/Beck-Rush-Shaw-Emery-DeRubeis-Hollon/9781572305823",
+        "label": "Beck, Rush, Shaw & Emery (1979) · Cognitive Therapy of Depression (Guilford Press)"
+      }
+    ],
+    "setNumberNote": "本课依据 Aaron T. Beck (1964) 图式理论、Beck 等人 (1979) 认知模型及 Judith S. Beck (2020) 第三版经典教材，系统拆解 CBT 的认知三层架构（自动思维、含态度/规则/条件假设与代偿策略的中间信念、深层核心信念/图式），介绍无助感、不可爱与无价值三类负性核心信念及图式选择性信息过滤机制，并明确界定科普理解与专业临床支持的边界。"
+  },
+  "paragraphs": [
+    {
+      "label": "P1",
+      "sentences": [
+        {
+          "sid": "p1s1",
+          "html": "On Tuesday afternoon, Maya manages to talk herself down after panicking over a tough design critique at work."
+        },
+        {
+          "sid": "p1s2",
+          "html": "Yet by Friday morning, a harmless typo in a team group chat sets off the exact same wave of shame."
+        },
+        {
+          "sid": "p1s3",
+          "html": "In cognitive behavior therapy, this frustrating pattern reveals why challenging surface automatic thoughts one by one rarely solves the whole puzzle."
+        },
+        {
+          "sid": "p1s4",
+          "html": "Trimming each passing thought in isolation can feel like pulling weeds above ground while leaving the deeper root system untouched."
+        }
+      ]
+    },
+    {
+      "label": "P2",
+      "sentences": [
+        {
+          "sid": "p2s1",
+          "html": "Building on Aaron T. Beck's 1964 schema theory, Judith S. Beck organizes cognition into three stacked levels in the 2020 third edition of \"Cognitive Behavior Therapy: Basics and Beyond.\""
+        },
+        {
+          "sid": "p2s2",
+          "html": "At the surface sit automatic thoughts—the rapid, situation-specific words or mental images that flash across your mind in daily life."
+        },
+        {
+          "sid": "p2s3",
+          "html": "Directly beneath them lie intermediate beliefs, which function like a middle operating system of silent attitudes, rules, and assumptions."
+        },
+        {
+          "sid": "p2s4",
+          "html": "At the deepest layer, those middle guidelines rest on deeply held core beliefs, often called schemas: broad, taken-for-granted conclusions about yourself, other people, and the world."
+        }
+      ]
+    },
+    {
+      "label": "P3",
+      "sentences": [
+        {
+          "sid": "p3s1",
+          "html": "Intermediate beliefs bridge deep convictions and everyday reactions through three distinct forms: attitudes, rules, and conditional assumptions."
+        },
+        {
+          "sid": "p3s2",
+          "html": "An attitude voices a stark judgment (\"It is terrible to make a mistake\"), whereas a rule issues a rigid command (\"I must work harder than everyone else\")."
+        },
+        {
+          "sid": "p3s3",
+          "html": "A conditional assumption links them in an if-then bargain: \"If I stay flawless, people won't notice my flaws; if I slip, I'll be exposed.\""
+        },
+        {
+          "sid": "p3s4",
+          "html": "To live up to such demanding terms, people rely on everyday compensatory strategies—such as over-preparing, perfectionism, or avoiding delegation."
+        },
+        {
+          "sid": "p3s5",
+          "html": "These habits can keep acute stress temporarily at bay, yet they steadily drain energy and reinforce the fear that ordinary effort is never enough."
+        }
+      ]
+    },
+    {
+      "label": "P4",
+      "sentences": [
+        {
+          "sid": "p4s1",
+          "html": "Beneath those coping rules lie core beliefs, or schemas—global, rigid, unconditional verdicts about oneself, others, and the world forged through repeated early and significant life experiences."
+        },
+        {
+          "sid": "p4s2",
+          "html": "Unlike testable ideas, a core belief feels like plain reality, as though saying \"I am incompetent\" were no different from naming your eye color."
+        },
+        {
+          "sid": "p4s3",
+          "html": "In Judith S. Beck's 2020 framework, negative core beliefs about the self fall into three broad categories: helplessness (\"I am incompetent, weak, or a failure\"), unlovability (\"I am defective or bound to be rejected\"), and worthlessness (\"I am morally bad or undeserving\")."
+        },
+        {
+          "sid": "p4s4",
+          "html": "Crucially, the exact same surface phrase—\"I'm not good enough\"—can stem from completely different deeper categories, reflecting doubted capability in one person yet fear of rejection or moral shame in another."
+        }
+      ]
+    },
+    {
+      "label": "P5",
+      "sentences": [
+        {
+          "sid": "p5s1",
+          "html": "Why do entrenched schemas hold firm even in the face of clear counterevidence?"
+        },
+        {
+          "sid": "p5s2",
+          "html": "Drawing on Aaron T. Beck's 1964 and 1979 cognitive models, Judith S. Beck explains that an activated core belief acts as an information-processing filter—much like a selective filing cabinet."
+        },
+        {
+          "sid": "p5s3",
+          "html": "Matching setbacks fit straight into the open folder, whereas disconfirming positive evidence gets shrunk, ignored, or distorted (\"My boss only praised the report to be polite\")."
+        },
+        {
+          "sid": "p5s4",
+          "html": "Because this mental filter edits incoming experience before it registers, sheer praise from caring friends rarely melts an entrenched core belief overnight."
+        }
+      ]
+    },
+    {
+      "label": "P6",
+      "sentences": [
+        {
+          "sid": "p6s1",
+          "html": "At the same time, cognitive theory draws a clear scientific boundary: people are not defined by a single broken schema."
+        },
+        {
+          "sid": "p6s2",
+          "html": "Most people hold balanced, adaptive core beliefs alongside dormant negative ones that surface mainly under severe stress, fatigue, or loss."
+        },
+        {
+          "sid": "p6s3",
+          "html": "That nuance warns against pop-psychology self-labeling—such as diagnosing your whole childhood from one stressful afternoon or treating every anxious thought as a permanent flaw."
+        },
+        {
+          "sid": "p6s4",
+          "html": "In practice, identifying and gently reshaping core beliefs takes careful evidence over time—and when distress runs deep, it calls for qualified clinical help rather than solo guesswork."
+        }
+      ]
+    }
+  ],
+  "questions": [],
+  "sentenceAnalysis": {
+    "p1s1": {
+      "translation": "周二下午，玛雅在工作中遭遇了一场严厉的设计评审、陷入恐慌之后，总算设法把自己安抚了下来。",
+      "plainExplain": "说白了：周二在会上被严厉点评设计方案时，玛雅一开始慌得不行，但靠着自我疏导总算缓过来了。这句先立一个贴近职场的具体场景，用来和下一句的“旧态复萌”形成反差。",
+      "readingSteps": [
+        {
+          "role": "时间状语",
+          "en": "On Tuesday afternoon,",
+          "zh": "周二下午，"
+        },
+        {
+          "role": "主句主干",
+          "en": "Maya manages to talk herself down",
+          "zh": "玛雅设法把自己安抚了下来"
+        },
+        {
+          "role": "介词+动名词时间状语",
+          "en": "after panicking over a tough design critique at work.",
+          "zh": "——在工作中因一场严厉的设计评审而陷入恐慌之后。"
+        }
+      ],
+      "vocab": [
+        {
+          "word": "critique",
+          "pos": "n.",
+          "zh": "评审；专业批评",
+          "note": "来自法语借词，在设计、写作或学术场景中指有条理的点评审视，不等同于情绪化的骂人"
+        },
+        {
+          "word": "panicking",
+          "pos": "v.",
+          "zh": "惊慌失措",
+          "note": "动词 panic 变现在分词和过去式时必须先加 k（panicking / panicked），以保持字母 c 发 /k/ 音"
+        }
+      ],
+      "phrases": [
+        {
+          "en": "talk oneself down",
+          "zh": "把（激动/恐慌中的）自己劝稳、安抚下来",
+          "note": "源自 talk someone down（劝住情绪失控者），加反身代词指通过理性自我对话让情绪降温"
+        },
+        {
+          "en": "manage to do",
+          "zh": "设法做成（隐含并不轻松）",
+          "note": "区别于 try to do（尝试但未必成功），manage to 强调费了一番劲儿最后做到了"
+        },
+        {
+          "en": "panic over",
+          "zh": "因……而惊慌",
+          "note": "over 在此引出触发恐慌的具体事件，常见搭配还有 panic about"
+        }
+      ],
+      "grammar": [
+        {
+          "label": "介词 after + 动名词短语 + 动词短语副词边界",
+          "tag": "动词短语",
+          "focus": "talk herself down after panicking over a tough design critique",
+          "body": "本句用一般现在时营造案例现场感；talk herself down 中代词宾语 herself 必须放在动词 talk 与副词小品词 down 之间；其后 after 是介词而非连词，直接接动名词 panicking over... 表示“在恐慌之后”，省略了重复主语 Maya。"
+        }
+      ]
+    },
+    "p1s2": {
+      "translation": "然而到了周五早上，团队群聊里一个无伤大雅的错别字，又瞬间引爆了一模一样的羞耻感浪潮。",
+      "plainExplain": "说白了：明明周二刚把自己劝好，结果周五只不过在工作群里打错一个字，那种熟悉的丢脸和自责又原封不动地涌了上来。这句与上一句构成强烈反转，抛出了全课最核心的临床困惑。",
+      "readingSteps": [
+        {
+          "role": "转折与时间状语",
+          "en": "Yet by Friday morning,",
+          "zh": "然而到了周五早上，"
+        },
+        {
+          "role": "主语及后置定语",
+          "en": "a harmless typo in a team group chat",
+          "zh": "团队群聊里一个无伤大雅的错别字"
+        },
+        {
+          "role": "谓语与宾语",
+          "en": "sets off the exact same wave of shame.",
+          "zh": "又引爆了一模一样的羞耻感浪潮。"
+        }
+      ],
+      "vocab": [
+        {
+          "word": "typo",
+          "pos": "n.",
+          "zh": "打字错误；笔误",
+          "note": "typographical error 的日常缩略形式，复数为 typos，专指输入或排版中的拼写错漏"
+        },
+        {
+          "word": "shame",
+          "pos": "n.",
+          "zh": "羞耻感；无地自容",
+          "note": "心理学里常区分 guilt（针对某件事做错的愧疚）与 shame（针对“我这个人有问题”的羞耻）"
+        }
+      ],
+      "phrases": [
+        {
+          "en": "set off",
+          "zh": "触发；引爆（情绪、警报或连锁反应）",
+          "note": "熟词多义的动词短语：除了“出发”，接情绪或反应时意思是“瞬间点燃/引爆”"
+        },
+        {
+          "en": "wave of shame",
+          "zh": "一阵涌上心头的羞耻感",
+          "note": "用 wave 形容情绪像海浪一样成片袭来，常见类似搭配有 a wave of anxiety / relief"
+        }
+      ],
+      "grammar": [
+        {
+          "label": "时间介词 by 的截止义 + 动词短语边界识别",
+          "tag": "动词短语",
+          "focus": "by Friday morning, a harmless typo in a team group chat sets off",
+          "body": "句首 Yet 承接上句形成强转折，by Friday morning 强调“才到周五早上这么短的时间内”；主语核心词是单数名词 typo，中间隔着介词短语 in a team group chat 后才接三单动词短语 sets off，切勿把 sets off 误读成“出发”。"
+        }
+      ]
+    },
+    "p1s3": {
+      "translation": "在认知行为疗法中，这种令人沮丧的反复模式揭示了为什么逐一质疑表层自动思维很少能彻底解开整个谜团。",
+      "plainExplain": "说白了：在 CBT 看来，玛雅这种“按下一个想法、换个小事又冒出来”的窘境说明，光盯着冒出来的单个念头去反驳，往往治标不治本。这句把具体故事拉升到理论问题上。",
+      "readingSteps": [
+        {
+          "role": "领域状语",
+          "en": "In cognitive behavior therapy,",
+          "zh": "在认知行为疗法中，"
+        },
+        {
+          "role": "主语与谓语",
+          "en": "this frustrating pattern reveals",
+          "zh": "这种令人沮丧的模式揭示了"
+        },
+        {
+          "role": "why 宾语从句",
+          "en": "why challenging surface automatic thoughts one by one rarely solves the whole puzzle.",
+          "zh": "为什么逐一质疑表层自动思维很少能彻底解开整个谜团。"
+        }
+      ],
+      "vocab": [
+        {
+          "word": "frustrating",
+          "pos": "adj.",
+          "zh": "令人挫败的；让人抓狂的",
+          "note": "修饰事物（pattern）用 -ing，形容人感到挫败才用 frustrated"
+        },
+        {
+          "word": "surface",
+          "pos": "adj.",
+          "zh": "表层的；浮在上面的",
+          "note": "名词作定语前置，修饰 automatic thoughts，暗示下面还藏着更深的心理层级"
+        }
+      ],
+      "phrases": [
+        {
+          "en": "cognitive behavior therapy",
+          "zh": "认知行为疗法（CBT）",
+          "note": "临床心理学核心循证疗法名称，美国教材常用 behavior（不带 u），英国文献常拼为 behaviour"
+        },
+        {
+          "en": "automatic thoughts",
+          "zh": "自动思维",
+          "note": "CBT 术语，指不假思索瞬间蹦进脑海的表层想法或画面，上两课已建立基础概念"
+        },
+        {
+          "en": "one by one",
+          "zh": "一个接一个地；逐一",
+          "note": "副词性短语，放在动名词短语 challenging ... 后修饰动作方式，强调“零敲碎打”"
+        }
+      ],
+      "grammar": [
+        {
+          "label": "why 宾语从句嵌套动名词长主语 + 频率限定词 rarely",
+          "tag": "限定词避坑",
+          "focus": "why challenging surface automatic thoughts one by one rarely solves the whole puzzle",
+          "body": "reveals 后面接 why 引导的宾语从句，从句真实主语是动名词短语 challenging surface automatic thoughts one by one，因此谓语动词用第三人称单数 solves；注意副词 rarely 表示“很少”，并未断言“完全无效”，符合临床科学的严谨限定。"
+        }
+      ]
+    },
+    "p1s4": {
+      "translation": "孤立地修剪每一个一闪而过的念头，感觉就像只拔掉地面上的杂草，却让深埋地下的根系完好无损。",
+      "plainExplain": "说白了：如果只处理冒出来的单个想法而不看底层的根，就像割草不除根，过两天春风一吹又长满院子。这句用一个极形象的除草比喻收束第 1 段，顺理成章引出第 2 段的“认知三层结构”。",
+      "readingSteps": [
+        {
+          "role": "动名词主语",
+          "en": "Trimming each passing thought in isolation",
+          "zh": "孤立地修剪每一个一闪而过的念头"
+        },
+        {
+          "role": "主句谓语与比喻",
+          "en": "can feel like pulling weeds above ground",
+          "zh": "感觉就像在地面上拔杂草"
+        },
+        {
+          "role": "while 伴随对比状语",
+          "en": "while leaving the deeper root system untouched.",
+          "zh": "却让更深的根系完好无损。"
+        }
+      ],
+      "vocab": [
+        {
+          "word": "trimming",
+          "pos": "v.",
+          "zh": "修剪；削去表层",
+          "note": "动词 trim（修剪枝叶）的动名词形式，和后文 weeds / root system 构成统一的园艺隐喻"
+        },
+        {
+          "word": "untouched",
+          "pos": "adj.",
+          "zh": "未受触动的；完好无损的",
+          "note": "作宾语补足语（leave + 宾语 + untouched），表示动作之后目标依旧原封不动"
+        }
+      ],
+      "phrases": [
+        {
+          "en": "in isolation",
+          "zh": "孤立地；脱离背景单独地",
+          "note": "高频学术介词短语，反义表达是 in context（放在语境/整体中）"
+        },
+        {
+          "en": "root system",
+          "zh": "根系",
+          "note": "植物学名词借用到心理学中，精准比喻藏在表层念头之下的信念网络"
+        }
+      ],
+      "grammar": [
+        {
+          "label": "while 省略分词结构 + leave + 宾语 + 过去分词宾补",
+          "tag": "省略陷阱",
+          "focus": "while leaving the deeper root system untouched",
+          "body": "句首 Trimming... 为动名词作主语；while leaving... 省略了主语与助动词，与前面的 pulling weeds 形成“一边拔草、一边留根”的动作对照；leave + the deeper root system + untouched 是典型“使……保持某状态”结构，untouched 是形容词化过去分词作宾补。"
+        }
+      ]
+    },
+    "p2s1": {
+      "translation": "在亚伦·贝克 1964 年图式理论的基础上，朱迪思·贝克在其 2020 年第三版教材《认知行为疗法：基础与应用》中将认知整理为层层叠加的三个层级。",
+      "plainExplain": "说白了：为了把“地面杂草和地下根系”讲成一套清晰的地图，CBT 创始人贝克的女儿朱迪思·贝克延续父亲 1964 年的理论，在 2020 年第三版标准教材里把人的想法画成了三层楼。这句正式亮出权威学术出处。",
+      "readingSteps": [
+        {
+          "role": "现在分词背景状语",
+          "en": "Building on Aaron T. Beck's 1964 schema theory,",
+          "zh": "在亚伦·贝克 1964 年图式理论的基础上，"
+        },
+        {
+          "role": "主句主干",
+          "en": "Judith S. Beck organizes cognition into three stacked levels",
+          "zh": "朱迪思·贝克将认知整理为层层叠加的三个层级"
+        },
+        {
+          "role": "出处地点状语",
+          "en": "in the 2020 third edition of \"Cognitive Behavior Therapy: Basics and Beyond.\"",
+          "zh": "——在其 2020 年第三版《认知行为疗法：基础与应用》中。"
+        }
+      ],
+      "vocab": [
+        {
+          "word": "schema",
+          "pos": "n.",
+          "zh": "图式；深层认知框架",
+          "note": "心理学核心词，指大脑用来归类、筛选和解释生活经验的底层模板，复数为 schemas 或 schemata"
+        },
+        {
+          "word": "stacked",
+          "pos": "adj.",
+          "zh": "层层叠放的；分级堆叠的",
+          "note": "由 stack（堆叠）派生，形象传达认知三层并非并列散落，而是上下嵌套依托的关系"
+        }
+      ],
+      "phrases": [
+        {
+          "en": "build on",
+          "zh": "建立在……之上；承接并发展",
+          "note": "学术写作高频搭配，交代理论传承脉络（此处指 Judith Beck 承接 Aaron Beck 1964 年论文）"
+        },
+        {
+          "en": "organize ... into ...",
+          "zh": "把……整理/划分为……",
+          "note": "介词 into 标示分类或梳理后的结构形态，常与 levels / categories / stages 连用"
+        }
+      ],
+      "grammar": [
+        {
+          "label": "句首现在分词短语作背景状语（逻辑主语一致）",
+          "tag": "分词状语",
+          "focus": "Building on Aaron T. Beck's 1964 schema theory, Judith S. Beck organizes",
+          "body": "句首 Building on... 是现在分词短语作状语，其隐含逻辑主语必须与主句主语 Judith S. Beck 一致，表示“她在前人理论基础上进行梳理”；注意区分 Aaron T. Beck（1964 年提出图式理论的 CBT 奠基人）与 Judith S. Beck（2020 年第三版教材作者）。"
+        }
+      ]
+    },
+    "p2s2": {
+      "translation": "位于最表层的是自动思维——那些在日常生活中针对具体情境、瞬间闪过脑海的念头或心理画面。",
+      "plainExplain": "说白了：最顶上第一层就是“自动思维”，像手机弹窗一样，遇到某件事刷一下蹦出来的那句话或画面，比如发错字那一秒脑中闪过的“我真蠢”。这句开始自上而下介绍三层架构的第一层。",
+      "readingSteps": [
+        {
+          "role": "地点状语+完全倒装主干",
+          "en": "At the surface sit automatic thoughts—",
+          "zh": "位于最表层的是自动思维——"
+        },
+        {
+          "role": "破折号同位语解释",
+          "en": "the rapid, situation-specific words or mental images",
+          "zh": "那些快速、随具体情境冒出的词语或心理画面"
+        },
+        {
+          "role": "that 定语从句",
+          "en": "that flash across your mind in daily life.",
+          "zh": "在日常生活中瞬间闪过你的脑海。"
+        }
+      ],
+      "vocab": [
+        {
+          "word": "situation-specific",
+          "pos": "adj.",
+          "zh": "特定情境下的；随具体场合触发的",
+          "note": "复合形容词，强调自动思维紧贴当下某个具体事件，而非脱离场合的空泛标签"
+        },
+        {
+          "word": "rapid",
+          "pos": "adj.",
+          "zh": "迅疾的；瞬间的",
+          "note": "强调自动思维往往快到人还没来得及审视，情绪反应就已经起来了"
+        }
+      ],
+      "phrases": [
+        {
+          "en": "mental images",
+          "zh": "心理画面；脑海中的意象",
+          "note": "重要临床细节：自动思维不只是内部语言（words），也常常表现为闪现的尴尬或灾难画面"
+        },
+        {
+          "en": "flash across one's mind",
+          "zh": "瞬间闪过脑海",
+          "note": "非常地道的动词搭配，比 appear in one's mind 更精准地刻画自动思维稍纵即逝的速度感"
+        }
+      ],
+      "grammar": [
+        {
+          "label": "地点介词短语前置引发完全倒装 + 破折号同位语",
+          "tag": "倒装结构",
+          "focus": "At the surface sit automatic thoughts",
+          "body": "本句为突出空间层级，把地点状语 At the surface 提到句首，触发主谓完全倒装：真实主语是复数名词 automatic thoughts，因此倒装后的谓语 sit 用复数原形；破折号后名词短语及 that 从句整体作同位语，精准界定自动思维的特征。"
+        }
+      ]
+    },
+    "p2s3": {
+      "translation": "紧贴在它们下方的是中间信念，其作用宛如一套由隐秘态度、规则和假设构成的中间操作系统。",
+      "plainExplain": "说白了：自动思维底下藏着第二层叫“中间信念”，它像电脑后台默默运行的操作系统——你平时不一定挂在嘴边，但它用一堆暗含的规矩和前提，决定着弹窗该弹出什么内容。这句承接上句继续往下钻一层。",
+      "readingSteps": [
+        {
+          "role": "地点状语+完全倒装主干",
+          "en": "Directly beneath them lie intermediate beliefs,",
+          "zh": "紧贴在它们下方的是中间信念，"
+        },
+        {
+          "role": "which 非限制性定语从句",
+          "en": "which function like a middle operating system",
+          "zh": "它们像一套中间操作系统一样运转，"
+        },
+        {
+          "role": "of 构成内容定语",
+          "en": "of silent attitudes, rules, and assumptions.",
+          "zh": "由无声的态度、规则和假设组成。"
+        }
+      ],
+      "vocab": [
+        {
+          "word": "intermediate",
+          "pos": "adj.",
+          "zh": "中间的；居中的",
+          "note": "前缀 inter-（在……之间）+ med-（中间），指介于表层自动思维与最深核心信念之间的承上启下层"
+        },
+        {
+          "word": "assumptions",
+          "pos": "n.",
+          "zh": "假设；预设前提",
+          "note": "此处并非科学实验里的显性假设，而是人暗自默认的人生运行前提"
+        }
+      ],
+      "phrases": [
+        {
+          "en": "intermediate beliefs",
+          "zh": "中间信念",
+          "note": "Judith Beck 三层认知模型中的第二层标准术语，涵盖态度、规则与条件假设"
+        },
+        {
+          "en": "operating system",
+          "zh": "操作系统",
+          "note": "借用计算机隐喻，说明中间信念虽然藏在后台（silent），却统领着日常行为与反应脚本"
+        }
+      ],
+      "grammar": [
+        {
+          "label": "地点倒装延续 + 代词 them 回指 + which 非限制性定语从句",
+          "tag": "指代",
+          "focus": "Directly beneath them lie intermediate beliefs, which function like",
+          "body": "代词 them 严格回指上一句的主语 automatic thoughts；与前句一样，地点状语 Directly beneath them 前置触发完全倒装（主语为复数 intermediate beliefs，谓语用 lie）；逗号后 which 指代 intermediate beliefs，复数谓语用 function。"
+        }
+      ]
+    },
+    "p2s4": {
+      "translation": "在最深的一层，那些中层准则依托于根深蒂固的核心信念——常被称为图式——也就是关于自己、他人和世界的宽泛且被视为理所当然的底层结论。",
+      "plainExplain": "说白了：再往最底层挖，就是整个心理大楼的地基——“核心信念（图式）”。它是你早就不去怀疑、默认成真理的总判断，涵盖了你怎么看自己、怎么看别人、怎么看这个世界。这句把三层架构的底座拼完整了。",
+      "readingSteps": [
+        {
+          "role": "地点状语",
+          "en": "At the deepest layer,",
+          "zh": "在最深的一层，"
+        },
+        {
+          "role": "主句主干",
+          "en": "those middle guidelines rest on deeply held core beliefs,",
+          "zh": "那些中层准则依托于根深蒂固的核心信念，"
+        },
+        {
+          "role": "过去分词补充说明",
+          "en": "often called schemas:",
+          "zh": "常被称为图式："
+        },
+        {
+          "role": "冒号同位语定义",
+          "en": "broad, taken-for-granted conclusions about yourself, other people, and the world.",
+          "zh": "即关于你自己、他人和世界的宽泛且习以为常的结论。"
+        }
+      ],
+      "vocab": [
+        {
+          "word": "guidelines",
+          "pos": "n.",
+          "zh": "准则；行事指南",
+          "note": "此处作为上下文同义替换，回指前一句的 intermediate beliefs，避免单词重复"
+        },
+        {
+          "word": "taken-for-granted",
+          "pos": "adj.",
+          "zh": "被视为理所当然的；不加质疑的",
+          "note": "由短语 take ... for granted 转化而来的连字符复合形容词，准确点出图式“隐形默认”的特点"
+        }
+      ],
+      "phrases": [
+        {
+          "en": "rest on",
+          "zh": "建立在……之上；依托于",
+          "note": "动词短语，强调物理或逻辑上的承重关系：中间规则如果没有底层核心信念撑着，就立不住"
+        },
+        {
+          "en": "core beliefs",
+          "zh": "核心信念",
+          "note": "CBT 三层模型的最底层术语；在贝克体系中，核心信念常被视作图式（schemas）里的具体内容"
+        },
+        {
+          "en": "deeply held",
+          "zh": "根深蒂固的；深信不疑的",
+          "note": "高频副词+过去分词搭配，常用来修饰 beliefs / convictions / values"
+        }
+      ],
+      "grammar": [
+        {
+          "label": "过去分词短语后置修饰 + 冒号同位语展开",
+          "tag": "核心句法",
+          "focus": "deeply held core beliefs, often called schemas: broad, taken-for-granted conclusions",
+          "body": "主干为 those middle guidelines rest on core beliefs；逗号后 often called schemas 是过去分词短语作非限制性定语，相当于 which are often called schemas；冒号后 broad... conclusions 作 core beliefs / schemas 的同位语，一次性交代核心信念指向自我、他人、世界三个对象。"
+        }
+      ]
+    },
+    "p3s1": {
+      "translation": "中间信念通过三种清晰可辨的形式——态度、规则和条件假设——在深层信念与日常反应之间架起桥梁。",
+      "plainExplain": "说白了：为什么脑子最深处的“我不行”会变成日常里一发错字就崩溃？靠的就是中间信念这座桥，它具体拆成态度、规则、条件假设三种形态。这句是第 3 段的总起句，预告下面要逐一拆解这三个部件。",
+      "readingSteps": [
+        {
+          "role": "主句主干",
+          "en": "Intermediate beliefs bridge deep convictions and everyday reactions",
+          "zh": "中间信念在深层信念与日常反应之间架起桥梁"
+        },
+        {
+          "role": "方式介词短语",
+          "en": "through three distinct forms:",
+          "zh": "通过三种截然不同的形式："
+        },
+        {
+          "role": "冒号并列枚举",
+          "en": "attitudes, rules, and conditional assumptions.",
+          "zh": "态度、规则和条件假设。"
+        }
+      ],
+      "vocab": [
+        {
+          "word": "bridge",
+          "pos": "v.",
+          "zh": "连接；在……之间架桥",
+          "note": "名词活用作及物动词（bridge A and B），比 connect 更形象地体现“跨层级衔接”"
+        },
+        {
+          "word": "convictions",
+          "pos": "n.",
+          "zh": "笃定的信念；深信不疑的看法",
+          "note": "一词多义注意：法律语境里指“定罪”，心理学与日常写作中指“深层信念”（回指 core beliefs）"
+        }
+      ],
+      "phrases": [
+        {
+          "en": "conditional assumptions",
+          "zh": "条件假设（如果……就……）",
+          "note": "CBT 中间信念里最具操控力的一类，通常长成“如果我做到 A，就能避免 B；否则就会 C”的句式"
+        },
+        {
+          "en": "distinct forms",
+          "zh": "截然不同的形式",
+          "note": "distinct 强调界限清晰、彼此容易区分，而非模糊混为一谈"
+        }
+      ],
+      "grammar": [
+        {
+          "label": "名词活用动词 bridge A and B + 冒号列举结构",
+          "tag": "熟词僻义",
+          "focus": "bridge deep convictions and everyday reactions through three distinct forms",
+          "body": "本句主干简明有力：bridge 作及物动词，直接把 deep convictions（底层）和 everyday reactions（表层）连在一起；介词 through 引出实现桥梁作用的具体路径，冒号后的三项名词并列充当 three distinct forms 的同位说明，结构清晰对称。"
+        }
+      ]
+    },
+    "p3s2": {
+      "translation": "态度表达的是一种斩钉截铁的评价（“犯错太可怕了”），而规则下达的则是一道死板的命令（“我必须比其他所有人都更拼命”）。",
+      "plainExplain": "说白了：同样是心里给自己的紧箍咒，“态度”像是在贴可怕标签（犯错不得了），而“规则”则像严厉教官直接下死命令（必须比谁都拼）。这句通过直接引语对比，让两个抽象概念一眼就能分辨开。",
+      "readingSteps": [
+        {
+          "role": "前半对比分句",
+          "en": "An attitude voices a stark judgment (\"It is terrible to make a mistake\"),",
+          "zh": "态度表达一种直白严厉的评价（“犯错太可怕了”），"
+        },
+        {
+          "role": "whereas 对比连词+后半分句",
+          "en": "whereas a rule issues a rigid command (\"I must work harder than everyone else\").",
+          "zh": "而规则下达一道僵硬的命令（“我必须比其他所有人都更努力”）。"
+        }
+      ],
+      "vocab": [
+        {
+          "word": "stark",
+          "pos": "adj.",
+          "zh": "尖锐的；毫不含糊的；赤裸裸的",
+          "note": "形容判断非黑即白、没有缓冲余地，和后半句的 rigid（僵硬死板）相呼应"
+        },
+        {
+          "word": "rigid",
+          "pos": "adj.",
+          "zh": "僵化的；毫无弹性的",
+          "note": "CBT 评估信念健康与否的关键尺度之一：健康的愿望有弹性，功能失调的规则极其僵硬"
+        },
+        {
+          "word": "voices",
+          "pos": "v.",
+          "zh": "表达出；说出",
+          "note": "名词 voice 活用作动词，与后半句的 issues（发布/下达）形成精准的动词搭配呼应"
+        }
+      ],
+      "phrases": [
+        {
+          "en": "make a mistake",
+          "zh": "犯错误",
+          "note": "固定动宾搭配，括号内形式主语 It is terrible to make a mistake 示范典型“态度”句型"
+        },
+        {
+          "en": "issue a command",
+          "zh": "下达命令",
+          "note": "issue 在正式语境中指“正式发布指令、警告或文件”，贴切刻画内心规则的强制压迫感"
+        }
+      ],
+      "grammar": [
+        {
+          "label": "whereas 对照连词 + 形式主语 It + 强制情态动词 must",
+          "tag": "限定词避坑",
+          "focus": "whereas a rule issues a rigid command (\"I must work harder than everyone else\")",
+          "body": "连词 whereas 用来并置对比前后两类中间信念的功能差异；前括号内 It is terrible to make a mistake 采用 It 作形式主语替代真正主语 to make a mistake；后括号内 must 标示“规则”特有的绝对化语气（区别于弹性的 prefer / want）。"
+        }
+      ]
+    },
+    "p3s3": {
+      "translation": "条件假设则把它们串成一笔“如果……就……”的心理交易：“如果我保持滴水不漏，别人就不会注意到我的缺陷；只要我一失手，我就会彻底露馅。”",
+      "plainExplain": "说白了：把前两句的态度和规则合在一起，大脑就会和现实签一份隐形条约——“只要我完美无缺就安全，但凡出一点岔子就全完了”。这句解释了为什么人会对小失误如此如临大敌。",
+      "readingSteps": [
+        {
+          "role": "主句主干",
+          "en": "A conditional assumption links them in an if-then bargain:",
+          "zh": "条件假设把它们连接成一笔“如果……就……”的心理交易："
+        },
+        {
+          "role": "正向条件半句",
+          "en": "\"If I stay flawless, people won't notice my flaws;",
+          "zh": "“如果我保持完美无缺，别人就不会注意到我的缺陷；"
+        },
+        {
+          "role": "负向条件半句",
+          "en": "if I slip, I'll be exposed.\"",
+          "zh": "如果我稍有失误，我就会被彻底看穿。”"
+        }
+      ],
+      "vocab": [
+        {
+          "word": "flawless",
+          "pos": "adj.",
+          "zh": "完美无瑕的；滴水不漏的",
+          "note": "由名词 flaw（缺陷）+ 否定后缀 -less 构成，与紧接着的复数 flaws 构成刻意呼应"
+        },
+        {
+          "word": "exposed",
+          "pos": "adj.",
+          "zh": "暴露的；被揭穿底细的",
+          "note": "此处并非简单的“曝光”，而是指内心害怕被别人戳穿“原来我根本不行”的羞耻恐慌"
+        },
+        {
+          "word": "bargain",
+          "pos": "n.",
+          "zh": "交易；协议；交换条件",
+          "note": "常见义是“便宜货”，但在心理和谈判语境中指“以某种付出换取安全的条件约定”"
+        }
+      ],
+      "phrases": [
+        {
+          "en": "if-then bargain",
+          "zh": "“如果……就……”式的心理交易",
+          "note": "生动概括 CBT 中条件假设（conditional assumption）的双面结构：做到就暂保平安，做不到就灾难降临"
+        },
+        {
+          "en": "link ... in ...",
+          "zh": "把……串联进某种框架之中",
+          "note": "介词 in 引出连接后的组织形态，此处代词 them 回指前句的 attitude 和 rule"
+        }
+      ],
+      "grammar": [
+        {
+          "label": "分号并列双条件句（主将从现）+ 被动语态",
+          "tag": "核心句法",
+          "focus": "If I stay flawless, people won't notice my flaws; if I slip, I'll be exposed",
+          "body": "主句代词 them 指代前一句的 attitude 与 rule；冒号后用分号串联正反两组真实条件句，均遵守“主句用将来时（won't notice / 'll be exposed）、if 条件从句用一般现在时（stay / slip）”；结尾 I'll be exposed 用被动语态，突出当事人感到自己沦为被审视、被揭穿对象的无力感。"
+        }
+      ]
+    },
+    "p3s4": {
+      "translation": "为了兑现如此苛刻的条款，人们会依赖日常的代偿策略——例如过度准备、追求完美，或是回避把任务委派给他人。",
+      "plainExplain": "说白了：既然心里签了“不能出错”的霸王条款，行动上自然会拼命找补——提前熬夜做十遍预案、抠每个像素、什么活都自己扛着不敢交出去。这句把抽象信念落实到了看得见的日常行为习惯上。",
+      "readingSteps": [
+        {
+          "role": "不定式目的状语",
+          "en": "To live up to such demanding terms,",
+          "zh": "为了达到如此苛刻的条款要求，"
+        },
+        {
+          "role": "主句主干",
+          "en": "people rely on everyday compensatory strategies—",
+          "zh": "人们依赖日常的代偿策略——"
+        },
+        {
+          "role": "破折号举例说明",
+          "en": "such as over-preparing, perfectionism, or avoiding delegation.",
+          "zh": "例如过度准备、完美主义或回避委派任务。"
+        }
+      ],
+      "vocab": [
+        {
+          "word": "demanding",
+          "pos": "adj.",
+          "zh": "要求严苛的；耗费心力的",
+          "note": "修饰 terms（条件条款），回扣前一句的心理交易（bargain），体现其不近人情的高门槛"
+        },
+        {
+          "word": "delegation",
+          "pos": "n.",
+          "zh": "委派；授权分工",
+          "note": "职场高频词，源于动词 delegate（把任务交托给他人）；害怕露馅的人往往不敢分工，怕失控"
+        }
+      ],
+      "phrases": [
+        {
+          "en": "live up to",
+          "zh": "达到（高标准/期望）；兑现（条件）",
+          "note": "三词固定动词短语，后接标准、承诺或期待，此处指拼命去满足内心的严苛条约"
+        },
+        {
+          "en": "compensatory strategies",
+          "zh": "代偿策略；补偿性应对方式",
+          "note": "Judith Beck 认知概念化核心术语，指人为了掩盖或抵消底层负性核心信念而发展出的固定行为套路"
+        },
+        {
+          "en": "rely on",
+          "zh": "依赖；倚重",
+          "note": "常见动词介词搭配，暗示这些行为逐渐成了当事人离开就会焦虑的拐杖"
+        }
+      ],
+      "grammar": [
+        {
+          "label": "句首不定式表目的 + 破折号三项并列举例",
+          "tag": "平行结构",
+          "focus": "To live up to such demanding terms, people rely on everyday compensatory strategies",
+          "body": "句首 To live up to... 作目的状语，交代人们采取后文行为的深层动因，such demanding terms 回指前句的苛刻条件假设；破折号后 such as 引导动名词 over-preparing、名词 perfectionism 与动名词短语 avoiding delegation 三项并列，具体拆解何为代偿策略。"
+        }
+      ]
+    },
+    "p3s5": {
+      "translation": "这些习惯虽然能暂时挡住剧烈的压力，却会持续耗干人的精力，并不断强化“普通的努力永远不够安全”的恐惧。",
+      "plainExplain": "说白了：过度准备和完美主义短期确实能让你松一口气，像止痛药一样把焦虑压下去；可代价是人越活越累，而且大脑反而更笃定“要不是我拼了老命，早完蛋了”。这句点破代偿策略自我强化的陷阱，收束第 3 段。",
+      "readingSteps": [
+        {
+          "role": "前半让步分句",
+          "en": "These habits can keep acute stress temporarily at bay,",
+          "zh": "这些习惯能把剧烈压力暂时挡在门外，"
+        },
+        {
+          "role": "yet 转折并列谓语",
+          "en": "yet they steadily drain energy and reinforce the fear",
+          "zh": "但它们会持续消耗精力，并强化这样一种恐惧"
+        },
+        {
+          "role": "that 同位语从句",
+          "en": "that ordinary effort is never enough.",
+          "zh": "——即普通的努力永远都不够。"
+        }
+      ],
+      "vocab": [
+        {
+          "word": "acute",
+          "pos": "adj.",
+          "zh": "剧烈的；急性的",
+          "note": "医学与心理学常用词，与 chronic（慢性的/长期的）相对，此处指眼前迫在眉睫的强烈焦虑"
+        },
+        {
+          "word": "reinforce",
+          "pos": "v.",
+          "zh": "强化；加固",
+          "note": "前缀 re-（再）+ in- + force（力量），心理学中指某种结果反过来让旧模式更加稳固"
+        }
+      ],
+      "phrases": [
+        {
+          "en": "keep ... at bay",
+          "zh": "将（压力、恐惧、威胁等）挡在外面；暂时控制住",
+          "note": "高频地道习语，宾语 acute stress 和副词 temporarily 插在 keep 与 at bay 之间，读时务必连起来看"
+        },
+        {
+          "en": "drain energy",
+          "zh": "耗干精力；掏空能量",
+          "note": "drain 原意是“排干水分”，比 consume 更具“慢慢被抽空”的疲惫画面感"
+        }
+      ],
+      "grammar": [
+        {
+          "label": "分隔动词短语 keep ... at bay + that 同位语从句辨析",
+          "tag": "动词短语",
+          "focus": "keep acute stress temporarily at bay, yet they steadily drain energy and reinforce the fear that ordinary effort is never enough",
+          "body": "注意 keep...at bay 被宾语 acute stress 与副词 temporarily 拆开，需跨越中间成分抓出完整短语；结尾 that 引导的是 the fear 的同位语从句（而非定语从句），因为从句 ordinary effort is never enough 主系表完全不缺成分，用于直接揭示恐惧的具体内容。"
+        }
+      ]
+    },
+    "p4s1": {
+      "translation": "在这些应对规则之下潜伏着核心信念，又称图式——它们是在反复的早年及重大人生经历中锻造出的、关于自我、他人和世界的全局性、僵化且无条件的定论。",
+      "plainExplain": "说白了：扒开中层的应付规矩，最底下就是核心信念。它不是一两天冒出来的，而是从小到大在反复的挫折或关键经历里慢慢焊死的一句绝对宣判，而且不带任何“如果”的缓冲余地。这句正式开启第 4 段对核心信念的深度拆解。",
+      "readingSteps": [
+        {
+          "role": "地点状语+完全倒装主干",
+          "en": "Beneath those coping rules lie core beliefs, or schemas—",
+          "zh": "在这些应对规则之下是核心信念，又称图式——"
+        },
+        {
+          "role": "破折号同位语核心",
+          "en": "global, rigid, unconditional verdicts about oneself, others, and the world",
+          "zh": "关于自己、他人和世界的全局性、僵化且无条件的裁决"
+        },
+        {
+          "role": "过去分词后置定语",
+          "en": "forged through repeated early and significant life experiences.",
+          "zh": "是在反复的早年及重大人生经历中锻造形成的。"
+        }
+      ],
+      "vocab": [
+        {
+          "word": "unconditional",
+          "pos": "adj.",
+          "zh": "无条件的；不附加前提的",
+          "note": "直接与第 3 段的 conditional（有条件的）形成对照：中间信念有“如果”，核心信念直接下死结论"
+        },
+        {
+          "word": "verdicts",
+          "pos": "n.",
+          "zh": "裁决；最终定论",
+          "note": "借用法庭术语，比 opinions 更有分量，形容核心信念像终审判决一样不容上诉"
+        },
+        {
+          "word": "forged",
+          "pos": "v.",
+          "zh": "锻造；经反复锤炼而成",
+          "note": "原指铁匠反复敲打成型，形象说明核心信念通常源于多次重要经历而非单一偶然小事"
+        }
+      ],
+      "phrases": [
+        {
+          "en": "coping rules",
+          "zh": "应对规则",
+          "note": "指上一段讲到的中间规则与代偿做法，起到承上启下的段落衔接作用"
+        },
+        {
+          "en": "life experiences",
+          "zh": "人生经历",
+          "note": "注意前面并列修饰 repeated early and significant，表明不只是童年，成年后的重大经历同样会塑造图式"
+        }
+      ],
+      "grammar": [
+        {
+          "label": "地点倒装 + 三联定语修饰同位语 + 过去分词后置定语",
+          "tag": "倒装结构",
+          "focus": "Beneath those coping rules lie core beliefs, or schemas—global, rigid, unconditional verdicts",
+          "body": "句首地点状语 Beneath those coping rules 引发完全倒装（主语 core beliefs，谓语 lie）；破折号后 verdicts 连用 global、rigid、unconditional 三个递进形容词定义其性质；结尾 forged through... 是过去分词短语作后置定语修饰 verdicts，省去了 which are，切勿把 forged 误认成主句谓语。"
+        }
+      ]
+    },
+    "p4s2": {
+      "translation": "与可以检验的想法不同，核心信念给人的体感就像赤裸裸的现实，仿佛说“我无能”跟说出自己的眼睛颜色没有任何区别。",
+      "plainExplain": "说白了：平时咱们提出一个猜测，心里知道它可能是错的；但核心信念深到让你根本不觉得那是个“看法”，而是像“我身高一米七、眼睛是黑色的”一样板上钉钉的客观事实。这句解释了核心信念为什么这么难靠自己察觉。",
+      "readingSteps": [
+        {
+          "role": "对比介词短语",
+          "en": "Unlike testable ideas,",
+          "zh": "与可检验的想法不同，"
+        },
+        {
+          "role": "主句主干",
+          "en": "a core belief feels like plain reality,",
+          "zh": "核心信念让人感觉就是赤裸裸的现实，"
+        },
+        {
+          "role": "as though 虚拟方式状语从句",
+          "en": "as though saying \"I am incompetent\" were no different from naming your eye color.",
+          "zh": "仿佛说出“我无能”与报出你的眼睛颜色毫无二致。"
+        }
+      ],
+      "vocab": [
+        {
+          "word": "incompetent",
+          "pos": "adj.",
+          "zh": "无能的；不胜任的",
+          "note": "否定前缀 in- + competent（有能力的/胜任的），是“无助感”类核心信念的典型高频词"
+        },
+        {
+          "word": "plain",
+          "pos": "adj.",
+          "zh": "明摆着的；平白无奇的",
+          "note": "熟词深义：此处不是“朴素”或“平原”，而是强调“显而易见、无需证明的事实”"
+        }
+      ],
+      "phrases": [
+        {
+          "en": "as though",
+          "zh": "仿佛；好像（常接虚拟语气）",
+          "note": "等同于 as if，后接与事实相反或比喻性的情形时，be 动词正式用法一律用 were"
+        },
+        {
+          "en": "no different from",
+          "zh": "与……没有任何区别",
+          "note": "比 the same as 语气更强，强调主观感觉把“评价”和“客观体征”完全混为一谈"
+        }
+      ],
+      "grammar": [
+        {
+          "label": "as though 虚拟语气（动名词主语 + were）",
+          "tag": "虚拟语气",
+          "focus": "as though saying \"I am incompetent\" were no different from naming your eye color",
+          "body": "as though 引导方式状语从句，因“把自我贬低等同于眼睛颜色”并非客观真实，从句采用虚拟语气——尽管主语是单数动名词短语 saying \"I am incompetent\"，系动词依然用 were 而非 is/was；from 后并列接动名词 naming，与前面的 saying 严格对称。"
+        }
+      ]
+    },
+    "p4s3": {
+      "translation": "在朱迪思·贝克 2020 年的框架中，关于自我的负性核心信念大致分为三大类别：无助感（“我无能、软弱或是一个失败者”）、不可爱（“我有缺陷，注定会被拒绝”）以及无价值（“我在道德上是坏的，或不配得到善待”）。",
+      "plainExplain": "说白了：千奇百怪的自我否定追到最底，朱迪思·贝克把它们归成了三大抽屉——觉得自己“干不成事”（无助）、“没人会真心爱我”（不可爱），或者“我这个人本质上很糟糕、不配活着或不被尊重”（无价值）。这句给出全课最重要的临床分类地图。",
+      "readingSteps": [
+        {
+          "role": "出处框架状语",
+          "en": "In Judith S. Beck's 2020 framework,",
+          "zh": "在朱迪思·贝克 2020 年的框架中，"
+        },
+        {
+          "role": "主句主干",
+          "en": "negative core beliefs about the self fall into three broad categories:",
+          "zh": "关于自我的负性核心信念分为三大类别："
+        },
+        {
+          "role": "类别一：无助感",
+          "en": "helplessness (\"I am incompetent, weak, or a failure\"),",
+          "zh": "无助感（“我无能、软弱或是一个失败者”），"
+        },
+        {
+          "role": "类别二：不可爱",
+          "en": "unlovability (\"I am defective or bound to be rejected\"),",
+          "zh": "不可爱（“我有缺陷或注定会被拒绝”），"
+        },
+        {
+          "role": "类别三：无价值",
+          "en": "and worthlessness (\"I am morally bad or undeserving\").",
+          "zh": "以及无价值（“我在道德上是坏的或不配得的”）。"
+        }
+      ],
+      "vocab": [
+        {
+          "word": "helplessness",
+          "pos": "n.",
+          "zh": "无助感；无力胜任感",
+          "note": "在贝克分类中涵盖“无能、失控、脆弱、不如人”等与能力和掌控感相关的核心信念"
+        },
+        {
+          "word": "unlovability",
+          "pos": "n.",
+          "zh": "不可爱；不值得被爱感",
+          "note": "聚焦人际依恋与亲密关系：核心恐惧是被嫌弃、被抛弃、注定孤独"
+        },
+        {
+          "word": "worthlessness",
+          "pos": "n.",
+          "zh": "无价值感",
+          "note": "贝克教材后来单列出的第三大类，比单纯“做不好事”更沉重，常带有道德羞耻或自我厌恶色彩"
+        },
+        {
+          "word": "defective",
+          "pos": "adj.",
+          "zh": "有缺陷的；残次的",
+          "note": "原多用于形容残次品，用在自我信念上反映“我身上有某种别人一靠近就会嫌弃的硬伤”"
+        }
+      ],
+      "phrases": [
+        {
+          "en": "fall into",
+          "zh": "归入；可分为（某几个类别）",
+          "note": "学术分类超高频动词短语（fall into three categories），切勿按字面直译为“掉进”"
+        },
+        {
+          "en": "bound to",
+          "zh": "注定会；必然会",
+          "note": "固定表达 be bound to do，在此与被动不定式 to be rejected 连用，体现强烈的宿命绝望感"
+        }
+      ],
+      "grammar": [
+        {
+          "label": "冒号三项平行分类结构 + 括号直引界定 + be bound to 被动式",
+          "tag": "平行结构",
+          "focus": "fall into three broad categories: helplessness (\"I am incompetent, weak, or a failure\"), unlovability (\"I am defective or bound to be rejected\"), and worthlessness",
+          "body": "本句虽长达 41 词，但骨架极工整：主语 negative core beliefs about the self 通过谓语 fall into 引出 three broad categories，冒号后以三组“抽象名词 + 括号第一人称例句”严格并列；注意第二个括号里 or 并列连接形容词 defective 与短语 bound to be rejected，共承前方的 I am。"
+        }
+      ]
+    },
+    "p4s4": {
+      "translation": "关键在于，字面上完全相同的一句话——“我不够好”——可能源自截然不同的深层类别：在一个人身上反映的是对能力的怀疑，而在另一个人身上却指向对被拒绝的恐惧或道德上的羞耻。",
+      "plainExplain": "说白了：两个人都哭着说“我不够好”，听起来一模一样，但心里痛的地方可能完全不同——一个怕的是“我干不赢别人”，另一个怕的是“没人愿意留在我身边”或“我人品很差”。这句点出了临床区分这三类的真正实用价值。",
+      "readingSteps": [
+        {
+          "role": "评注副词+主语+破折号同位语",
+          "en": "Crucially, the exact same surface phrase—\"I'm not good enough\"—",
+          "zh": "关键在于，字面上完全相同的表层话语——“我不够好”——"
+        },
+        {
+          "role": "主句谓语与宾语",
+          "en": "can stem from completely different deeper categories,",
+          "zh": "可能源自完全不同的深层类别，"
+        },
+        {
+          "role": "现在分词伴随阐释",
+          "en": "reflecting doubted capability in one person yet fear of rejection or moral shame in another.",
+          "zh": "在一个人身上反映对能力的怀疑，而在另一个人身上却反映对被拒绝的恐惧或道德羞耻。"
+        }
+      ],
+      "vocab": [
+        {
+          "word": "crucially",
+          "pos": "adv.",
+          "zh": "关键在于；至关重要的是",
+          "note": "句首评注副词，提示读者这句话藏着最容易忽略的实操要点"
+        },
+        {
+          "word": "capability",
+          "pos": "n.",
+          "zh": "能力；胜任力",
+          "note": "对应前一句的 helplessness（无助感），与后半部的 rejection（不可爱）、moral shame（无价值）一一对齐"
+        }
+      ],
+      "phrases": [
+        {
+          "en": "stem from",
+          "zh": "源自于；根源于",
+          "note": "源自植物“茎干（stem）长自根部”的意象，恰好呼应第 1 段的“除草留根”比喻"
+        },
+        {
+          "en": "one ... another",
+          "zh": "在一个人身上……在另一个人身上……",
+          "note": "对比配对框架，此处 another 承前省略了 person，完整为 in another (person)"
+        }
+      ],
+      "grammar": [
+        {
+          "label": "双破折号插入同位语 + 现在分词伴随对照 + 承前省略",
+          "tag": "省略陷阱",
+          "focus": "reflecting doubted capability in one person yet fear of rejection or moral shame in another",
+          "body": "主干先跨越双破折号读出 the exact same surface phrase can stem from completely different deeper categories；逗号后 reflecting... 作结果/阐释状语，其下用 yet 并置两块对称宾语（doubted capability in one person vs. fear of rejection or moral shame in another），句末 another 省略了重复名词 person。"
+        }
+      ]
+    },
+    "p5s1": {
+      "translation": "为什么根深蒂固的图式即便面对明摆着的反面证据，依然纹丝不动？",
+      "plainExplain": "说白了：你可能会纳闷——既然这些深层想法这么偏激，生活中明明经常有打脸它们的好事发生，为什么它们还是死死不松口？这句用设问句切换焦距，把第 4 段的“是什么”自然推进到第 5 段的“为什么改不动”。",
+      "readingSteps": [
+        {
+          "role": "疑问主干",
+          "en": "Why do entrenched schemas hold firm",
+          "zh": "为什么根深蒂固的图式依然稳固不动"
+        },
+        {
+          "role": "让步介词短语",
+          "en": "even in the face of clear counterevidence?",
+          "zh": "——即便面对明摆着的反面证据？"
+        }
+      ],
+      "vocab": [
+        {
+          "word": "entrenched",
+          "pos": "adj.",
+          "zh": "根深蒂固的；难以撼动的",
+          "note": "原意为军队“挖好深战壕（trench）死守”，用来形容多年固化、极难凭几句话拆掉的旧观念"
+        },
+        {
+          "word": "counterevidence",
+          "pos": "n.",
+          "zh": "反证；反面证据",
+          "note": "前缀 counter-（相反/对抗）+ evidence（证据），指与负性核心信念相矛盾的积极事实"
+        }
+      ],
+      "phrases": [
+        {
+          "en": "hold firm",
+          "zh": "坚挺不动；屹立不倒",
+          "note": "系表式动词搭配（hold + 形容词 firm），比 stay strong 更有“顶住冲击不退让”的力学感"
+        },
+        {
+          "en": "in the face of",
+          "zh": "面对着（困难、压力或相反事实）",
+          "note": "复合介词短语，前面加 even 强化让步反差，注意后面只能接名词短语而不能直接接完整句子"
+        }
+      ],
+      "grammar": [
+        {
+          "label": "设问句过渡 + even in the face of 介词让步结构",
+          "tag": "核心句法",
+          "focus": "hold firm even in the face of clear counterevidence",
+          "body": "本句用特殊疑问句充当段落过渡钩子；谓语 hold 在此作半系动词，后接形容词 firm（而非副词 firmly）表示保持稳固状态；even in the face of 为复合介词短语，后接名词短语 clear counterevidence，切勿误当连词在其后硬接主谓句。"
+        }
+      ]
+    },
+    "p5s2": {
+      "translation": "借鉴亚伦·贝克 1964 年与 1979 年的认知模型，朱迪思·贝克解释说，被激活的核心信念就像一枚信息加工滤镜——很像一只会挑拣文件的档案柜。",
+      "plainExplain": "说白了：贝克父女的理论指出，一旦你心底的负性图式被触发启动，大脑就会自动扣上一副“有色滤镜”，像个偏心的档案柜一样，对每天收进来的信息先筛一遍。这句直接给出上一句疑问的核心机制答案。",
+      "readingSteps": [
+        {
+          "role": "现在分词理论依据状语",
+          "en": "Drawing on Aaron T. Beck's 1964 and 1979 cognitive models,",
+          "zh": "借鉴亚伦·贝克 1964 年与 1979 年的认知模型，"
+        },
+        {
+          "role": "主句主谓",
+          "en": "Judith S. Beck explains",
+          "zh": "朱迪思·贝克解释说"
+        },
+        {
+          "role": "that 宾语从句",
+          "en": "that an activated core belief acts as an information-processing filter—",
+          "zh": "被激活的核心信念会充当信息加工滤镜——"
+        },
+        {
+          "role": "破折号类比补充",
+          "en": "much like a selective filing cabinet.",
+          "zh": "很像一只会选择性归档的档案柜。"
+        }
+      ],
+      "vocab": [
+        {
+          "word": "activated",
+          "pos": "adj.",
+          "zh": "被激活的；进入运转状态的",
+          "note": "极其关键的限定词：图式平时可能处于休眠状态，只有被触发激活后才会强力过滤信息"
+        },
+        {
+          "word": "selective",
+          "pos": "adj.",
+          "zh": "选择性的；挑三拣四的",
+          "note": "说明档案柜不是有啥收啥，而是专门按自己的标准偏心筛选"
+        }
+      ],
+      "phrases": [
+        {
+          "en": "draw on",
+          "zh": "借鉴；依托（前人研究或经验）",
+          "note": "学术高频动词短语，与第 2 段的 build on 互为近义替换，表示吸收已有成果"
+        },
+        {
+          "en": "information-processing filter",
+          "zh": "信息加工滤镜",
+          "note": "认知心理学核心概念，指大脑在接收、编码和回忆信息时进行的自动筛查机制"
+        },
+        {
+          "en": "filing cabinet",
+          "zh": "档案柜",
+          "note": "经典教学类比，用来具象呈现大脑如何把相符的负性经验“咔哒”一声收进现成文件夹"
+        }
+      ],
+      "grammar": [
+        {
+          "label": "句首分词引出文献 + that 宾语从句 + 限定定语 activated",
+          "tag": "限定词避坑",
+          "focus": "that an activated core belief acts as an information-processing filter",
+          "body": "句首 Drawing on... 为现在分词短语表依据，逻辑主语与主句 Judith S. Beck 一致；that 引导 explains 的宾语从句，从句主语前特别加了过去分词定语 activated（被激活的），为第 6 段区分“休眠图式”埋下伏笔；破折号后 much like... 为简化类比短语，修饰前方的 filter。"
+        }
+      ]
+    },
+    "p5s3": {
+      "translation": "与信念吻合的挫折会顺顺当当地塞进敞开的文件夹里，而与之相反的正面证据则会被缩小、忽略或扭曲（“老板夸这份报告只是出于礼貌”）。",
+      "plainExplain": "说白了：这套滤镜极其“双标”——坏消息完全合胃口，二话不说直接存档盖章；好消息跟信念打架，大脑要么当没看见、要么把功劳缩水，或者硬拐成“老板只是客气一下”。这句用具体例子把档案柜比喻演活了。",
+      "readingSteps": [
+        {
+          "role": "前半对比分句",
+          "en": "Matching setbacks fit straight into the open folder,",
+          "zh": "吻合的挫折径直装进敞开的文件夹里，"
+        },
+        {
+          "role": "whereas 对比分句",
+          "en": "whereas disconfirming positive evidence gets shrunk, ignored, or distorted",
+          "zh": "而反证性的正面证据则会被缩小、忽略或扭曲"
+        },
+        {
+          "role": "括号内心理例句",
+          "en": "(\"My boss only praised the report to be polite\").",
+          "zh": "（“我老板夸这份报告只是为了客气一下”）。"
+        }
+      ],
+      "vocab": [
+        {
+          "word": "setbacks",
+          "pos": "n.",
+          "zh": "挫折；小失利",
+          "note": "复数形式，涵盖工作批评、群里打错字等大大小小不顺心的插曲"
+        },
+        {
+          "word": "disconfirming",
+          "pos": "adj.",
+          "zh": "反证的；推翻原有假设的",
+          "note": "否定前缀 dis- + confirm（证实）+ -ing，心理学与科学哲学高频词，与 matching（吻合的）直接对立"
+        },
+        {
+          "word": "distorted",
+          "pos": "v.",
+          "zh": "扭曲；曲解",
+          "note": "动词 distort 的过去分词，指把原本正面的事实硬掰成负性或无意义的解释"
+        }
+      ],
+      "phrases": [
+        {
+          "en": "fit straight into",
+          "zh": "径直套进；严丝合缝地归入",
+          "note": "副词 straight 强化“毫无阻力、瞬间归档”的画面感，与后半句的层层打折形成反差"
+        },
+        {
+          "en": "get shrunk, ignored, or distorted",
+          "zh": "被缩小、被忽略或被曲解",
+          "note": "get + 过去分词构成口语与生动科普中常见的动态被动语态，比 be 被动更有“被加工处理掉”的动作感"
+        }
+      ],
+      "grammar": [
+        {
+          "label": "whereas 强对比 + get 被动并列三态 + only ... to be 贬抑限定",
+          "tag": "限定词避坑",
+          "focus": "whereas disconfirming positive evidence gets shrunk, ignored, or distorted (\"My boss only praised the report to be polite\")",
+          "body": "whereas 连接前后相反的两种加工命运；后半句用单数不可数名词 evidence 配动态被动 gets，一气带动 shrunk、ignored、distorted 三个并列过去分词（shrink 的不规则过去分词为 shrunk）；括号里 only 与目的不定式 to be polite 联手，把赞美贬低为纯属客套，精准演示了扭曲机制。"
+        }
+      ]
+    },
+    "p5s4": {
+      "translation": "由于这层心理滤镜在外界经验真正进入意识认可之前就已经完成了篡改，来自热心朋友的单纯夸赞很少能在一夜之间融化根深蒂固的核心信念。",
+      "plainExplain": "说白了：正因为好话还没进到你心里，就在门口被滤镜改得面目全非了，所以朋友哪怕反复安慰“你已经很棒了”，通常也很难一下子把你多年形成的自我否定彻底融化。这句解释了日常生活中“别人越夸我越不信”的真实体验。",
+      "readingSteps": [
+        {
+          "role": "Because 原因状语从句",
+          "en": "Because this mental filter edits incoming experience before it registers,",
+          "zh": "因为这层心理滤镜在传入的经验真正被采信之前就已经编辑了它，"
+        },
+        {
+          "role": "主句主语",
+          "en": "sheer praise from caring friends",
+          "zh": "来自热心朋友的单纯夸赞"
+        },
+        {
+          "role": "主句谓语与结果",
+          "en": "rarely melts an entrenched core belief overnight.",
+          "zh": "很少能在一夜之间融化一个根深蒂固的核心信念。"
+        }
+      ],
+      "vocab": [
+        {
+          "word": "registers",
+          "pos": "v.",
+          "zh": "被大脑登记；真正进入意识并产生触动",
+          "note": "熟词僻义重点：此处不是“注册/挂号”，而是心理学与日常地道用法，指某信息“真正被心里接纳并作数”"
+        },
+        {
+          "word": "sheer",
+          "pos": "adj.",
+          "zh": "单纯的；仅仅靠……的",
+          "note": "修饰 praise，强调“光靠口头夸奖本身（而没有结构化检验与体验修正）”往往力道不够"
+        },
+        {
+          "word": "melts",
+          "pos": "v.",
+          "zh": "融化；消解",
+          "note": "把僵化的核心信念比作坚冰，动词 melts 与句末 overnight（一夜之间）配合，画面感极强"
+        }
+      ],
+      "phrases": [
+        {
+          "en": "incoming experience",
+          "zh": "新进入的生活经验/信息",
+          "note": "延续前文信息加工（information-processing）的术语脉络，指不断涌入的新事件与反馈"
+        },
+        {
+          "en": "melt ... overnight",
+          "zh": "在一夜之间消融/彻底瓦解",
+          "note": "常见隐喻搭配，加上否定倾向词 rarely 后，实事求是地打破“被夸两句就能立刻想通”的误解"
+        }
+      ],
+      "grammar": [
+        {
+          "label": "Because 原因从句嵌套 before 时间从句 + it 指代与熟词僻义",
+          "tag": "指代",
+          "focus": "Because this mental filter edits incoming experience before it registers",
+          "body": "主从复合句中，Because 原因从句内部又嵌套了一层 before 时间状语从句；代词 it 回指紧邻的不可数名词短语 incoming experience，不可误看成指代 filter；谓语 registers 为不及物动词，表“信息真正入心作数”，主句 rarely + overnight 构成双重谨慎限定。"
+        }
+      ]
+    },
+    "p6s1": {
+      "translation": "与此同时，认知理论也划出了一条清晰的科学边界：人并不是由某一个“坏掉的图式”所定义的。",
+      "plainExplain": "说白了：讲完图式的威力之后，必须马上拉一道刹车线——可千万别觉得每个人脑子里都只住着一个残缺的核心信念、一辈子就靠它定型了。这句开启第 6 段的科学纠偏与边界说明，防止读者过度悲观或贴标签。",
+      "readingSteps": [
+        {
+          "role": "平行转折过渡",
+          "en": "At the same time,",
+          "zh": "与此同时，"
+        },
+        {
+          "role": "主句主干",
+          "en": "cognitive theory draws a clear scientific boundary:",
+          "zh": "认知理论划出了一条清晰的科学边界："
+        },
+        {
+          "role": "冒号解释分句",
+          "en": "people are not defined by a single broken schema.",
+          "zh": "人并不是由单一一个残缺的图式所定义的。"
+        }
+      ],
+      "vocab": [
+        {
+          "word": "boundary",
+          "pos": "n.",
+          "zh": "边界；适用界限",
+          "note": "科学阅读的核心意识：好理论不仅讲清自己能解释什么，更会主动划出不能过度推演的红线"
+        },
+        {
+          "word": "defined",
+          "pos": "v.",
+          "zh": "定义；限定本质",
+          "note": "被动语态 be not defined by... 是极其地道的表达，意为“不能用某个缺陷来概括整个人”"
+        }
+      ],
+      "phrases": [
+        {
+          "en": "at the same time",
+          "zh": "与此同时；另一方面",
+          "note": "用于引出平衡视角，在不否定前文机制的前提下补充关键限定"
+        },
+        {
+          "en": "draw a boundary",
+          "zh": "划定界限；明确边界",
+          "note": "高频动宾搭配（类比 draw a line），常用于区分科学模型与过度外推"
+        }
+      ],
+      "grammar": [
+        {
+          "label": "冒号解释完整分句 + 被动语态否定绝对化",
+          "tag": "限定词避坑",
+          "focus": "people are not defined by a single broken schema",
+          "body": "冒号后的完整主谓句直接充当 scientific boundary 的具体内容；被动语态 are not defined by 与限定词 a single 联用，明确否定“把人简化为单一创伤或单一坏图式”的机械决定论，语气清晰而有分寸。"
+        }
+      ]
+    },
+    "p6s2": {
+      "translation": "大多数人在拥有潜伏的负性核心信念的同时，也持有平衡、适应性的核心信念，而那些负性信念主要只在严重压力、疲惫或重大丧失时才会浮出水面。",
+      "plainExplain": "说白了：绝大多数人平常运转靠的其实是相对健康、客观的自我认知（比如“我大体还行，偶尔犯错也正常”）；那些负性图式更像休眠程序，平时躲在后台，往往只有在极度高压、累垮了或遭遇重大打击时才冒出来接管画面。这句为上一句提供了坚实的理论依据。",
+      "readingSteps": [
+        {
+          "role": "主句主干",
+          "en": "Most people hold balanced, adaptive core beliefs",
+          "zh": "大多数人持有平衡、适应性的核心信念"
+        },
+        {
+          "role": "alongside 并存介词短语",
+          "en": "alongside dormant negative ones",
+          "zh": "——与此同时并存着处于休眠状态的负性信念"
+        },
+        {
+          "role": "that 定语从句",
+          "en": "that surface mainly under severe stress, fatigue, or loss.",
+          "zh": "后者主要在严重压力、疲惫或丧失之下才会浮现出来。"
+        }
+      ],
+      "vocab": [
+        {
+          "word": "adaptive",
+          "pos": "adj.",
+          "zh": "适应性的；有助于现实应对的",
+          "note": "心理学核心词，与 maladaptive（适应不良的）相对，指既不过度盲目乐观又能帮人正常生活的健康信念"
+        },
+        {
+          "word": "dormant",
+          "pos": "adj.",
+          "zh": "休眠的；潜伏未激活的",
+          "note": "原指休眠火山（dormant volcano）或冬眠种子，贴切说明负性核心信念并非每时每刻都在折磨人"
+        },
+        {
+          "word": "surface",
+          "pos": "v.",
+          "zh": "浮出水面；显露出来",
+          "note": "词性活用重点：在第 1 段作定语（surface thoughts），这里作不及物动词，指潜伏念头冒出表层"
+        }
+      ],
+      "phrases": [
+        {
+          "en": "adaptive core beliefs",
+          "zh": "适应性核心信念",
+          "note": "Judith Beck 教材反复强调的概念：治疗不仅削弱负性信念，也要强化原本就存在或新建立的平衡信念"
+        },
+        {
+          "en": "surface under",
+          "zh": "在……（压力/情境）之下浮现",
+          "note": "介词 under 搭配 stress / fatigue / loss，精准标示触发潜伏图式的外部负荷条件"
+        }
+      ],
+      "grammar": [
+        {
+          "label": "替代代词 ones + surface 活用动词 + mainly 范围限定",
+          "tag": "指代",
+          "focus": "alongside dormant negative ones that surface mainly under severe stress, fatigue, or loss",
+          "body": "复数代词 ones 避免重复，精准替代前面的 core beliefs；紧随其后的 that 定语从句仅修饰 dormant negative ones（而非前面的 adaptive core beliefs），其中 surface 是动词原形配复数先行词；副词 mainly（主要地）体现科学严谨，留出个体差异空间。"
+        }
+      ]
+    },
+    "p6s3": {
+      "translation": "这种细微差别提醒我们要警惕流行心理学式的自我贴标签——比如仅凭一个压力重重的下午就给自己整个童年下诊断，或者把每一个焦虑念头都当成永久性的性格缺陷。",
+      "plainExplain": "说白了：明白了“人人都有休眠负性信念、高压时难免冒头”，就不会动不动拿网上的心理词汇给自己乱盖章——比如加完一次班心态崩了，就立刻认定“我童年创伤无药可救”。这句把严谨理论转化成防踩坑的现实提醒。",
+      "readingSteps": [
+        {
+          "role": "主句主干",
+          "en": "That nuance warns against pop-psychology self-labeling—",
+          "zh": "这种细微差别警示人们不要陷入流行心理学的自我贴标签——"
+        },
+        {
+          "role": "such as 举例一",
+          "en": "such as diagnosing your whole childhood from one stressful afternoon",
+          "zh": "例如仅凭一个压力重重的下午就给整个童年下诊断，"
+        },
+        {
+          "role": "or 并列举例二",
+          "en": "or treating every anxious thought as a permanent flaw.",
+          "zh": "或把每一个焦虑念头都当作永久性的缺陷。"
+        }
+      ],
+      "vocab": [
+        {
+          "word": "nuance",
+          "pos": "n.",
+          "zh": "细微差别；分寸感",
+          "note": "回指上一句“适应性信念与潜伏负性信念并存”的精细区分，是学术阅读里高频的指代承接词"
+        },
+        {
+          "word": "diagnosing",
+          "pos": "v.",
+          "zh": "诊断；草率下临床结论",
+          "note": "此处带轻微警示反讽意味，提醒不要把专业临床评估降格成随意给自己盖章"
+        }
+      ],
+      "phrases": [
+        {
+          "en": "warn against",
+          "zh": "告诫不要；提醒警惕……",
+          "note": "固定动词介词搭配，后接名词或动名词，表达“劝阻某种常见误区”"
+        },
+        {
+          "en": "self-labeling",
+          "zh": "自我贴标签",
+          "note": "在网络心理科普泛滥时尤其常见，把临时状态硬贴成固定人格标签反而加重无力感"
+        },
+        {
+          "en": "treat ... as ...",
+          "zh": "把……当作……来看待",
+          "note": "高频动介搭配，as 后接被误认成的身份或属性（a permanent flaw）"
+        }
+      ],
+      "grammar": [
+        {
+          "label": "指示回指 That nuance + such as 引导双动名词短语并列",
+          "tag": "平行结构",
+          "focus": "such as diagnosing your whole childhood from one stressful afternoon or treating every anxious thought as a permanent flaw",
+          "body": "主语 That nuance 整体回指 P6S2 揭示的“平衡与潜伏并存”机制；破折号后 such as 为介词短语，严格要求后接名词或动名词，因此由 or 并列连接 diagnosing... 与 treating... 两个动名词短语，并分别搭配介词 from（依据……）与 as（当作……）。"
+        }
+      ]
+    },
+    "p6s4": {
+      "translation": "在真实实践中，识别并温和地重塑核心信念需要随着时间推移积累严谨的证据——而当痛苦深重时，它需要的是合格的专业临床帮助，而不是一个人凭空猜测。",
+      "plainExplain": "说白了：真正松动核心信念靠的不是一天顿悟，而是像做长期记录一样，慢慢用真实经历和温和检验去改写旧档案；如果痛苦已经很深、持续很久，最靠谱的做法是找有资质的心理治疗师或精神科医生，别一个人硬扛瞎猜。这句为全课划出稳妥负责的收尾。",
+      "readingSteps": [
+        {
+          "role": "场景状语",
+          "en": "In practice,",
+          "zh": "在实际操作中，"
+        },
+        {
+          "role": "双动名词并列主语+谓语",
+          "en": "identifying and gently reshaping core beliefs takes careful evidence over time—",
+          "zh": "识别并温和地重塑核心信念需要经年累月的严谨证据——"
+        },
+        {
+          "role": "and 并列条件分句",
+          "en": "and when distress runs deep,",
+          "zh": "而当痛苦非常深重时，"
+        },
+        {
+          "role": "后半主干与对照",
+          "en": "it calls for qualified clinical help rather than solo guesswork.",
+          "zh": "它需要的是合格的临床专业帮助，而非孤身瞎猜。"
+        }
+      ],
+      "vocab": [
+        {
+          "word": "reshaping",
+          "pos": "v.",
+          "zh": "重塑；逐步改写",
+          "note": "特意选用 gently reshaping（温和重塑）而非 erasing（彻底抹除），符合 CBT 循序渐进修正图式的科学共识"
+        },
+        {
+          "word": "distress",
+          "pos": "n.",
+          "zh": "痛苦；心理困扰",
+          "note": "临床心理学常用标准词，指达到干扰生活或令人煎熬程度的心理痛苦"
+        },
+        {
+          "word": "qualified",
+          "pos": "adj.",
+          "zh": "具备专业资质的；合格的",
+          "note": "强调受过正规临床训练的心理师或精神科医生，区别于未经训练的情感博主"
+        }
+      ],
+      "phrases": [
+        {
+          "en": "over time",
+          "zh": "随着时间推移；日积月累地",
+          "note": "与第 5 段的 overnight（一夜之间）首尾遥相呼应，强调信念修正的渐进周期"
+        },
+        {
+          "en": "run deep",
+          "zh": "根深蒂固；程度很深",
+          "note": "固定表达，常接情绪或问题（distress / feelings / roots run deep），此处主语为不可数名词 distress，动词用三单 runs"
+        },
+        {
+          "en": "call for",
+          "zh": "需要；要求（采取某种严肃措施）",
+          "note": "动词短语，比普通 need 更具“基于现实情况理应匹配相应支持”的分寸感"
+        },
+        {
+          "en": "rather than",
+          "zh": "而不是……",
+          "note": "明确并列取舍连词，连接 qualified clinical help 与 solo guesswork 两个名词短语"
+        }
+      ],
+      "grammar": [
+        {
+          "label": "整体概念双动名词作单数主语 + 代词 it 概括回指",
+          "tag": "主谓一致",
+          "focus": "identifying and gently reshaping core beliefs takes careful evidence over time—and when distress runs deep, it calls for qualified clinical help rather than solo guesswork",
+          "body": "句中 identifying and gently reshaping core beliefs 虽含两个动名词，但合指“识别并重塑”这一完整连续过程，故谓语动词用单数 takes；破折号后 and 引出并列分句，主语 it 概括回指前文“处理核心信念与深层痛苦这件事”，内嵌时间/条件从句 when distress runs deep，清晰收束科普与专业诊疗的边界。"
+        }
+      ]
+    }
+  },
+  "visuals": [
+    {
+      "id": "cbt-003-iceberg-explorer",
+      "title": "认知三层透视器：切换核心信念，看规则、策略与图式滤镜如何运作",
+      "kind": "interactive",
+      "badge": "三层透视",
+      "anchorPara": "P4",
+      "summary": "先在顶部切换朱迪思·贝克（2020）区分的三类负性核心信念，观察底层信念怎样逐层长出中间规则、代偿策略与表层自动思维；再切换下方两种新证据，直观体验「图式滤镜」如何曲解夸赞、放大失误。",
+      "height": 440,
+      "css": "\n.cbt-exp{display:flex;flex-direction:column;gap:10px;padding:10px;color:var(--foreground);font-family:-apple-system,BlinkMacSystemFont,'PingFang SC',sans-serif;}\n.sec-label{font-size:11px;font-weight:700;color:var(--muted-foreground);letter-spacing:.2px;}\n.realm-row{display:grid;grid-template-columns:repeat(3,1fr);gap:6px;}\n.realm-btn{min-height:38px;padding:6px 8px;border-radius:9px;border:1px solid var(--border);background:var(--card);color:var(--foreground);font-size:11.5px;font-weight:650;cursor:pointer;line-height:1.3;transition:all .15s;}\n.realm-btn .sub{display:block;font-size:10px;font-weight:500;color:var(--muted-foreground);margin-top:1px;}\n.realm-btn.on{background:color-mix(in srgb,var(--primary) 14%,var(--card));border-color:var(--primary);color:var(--primary);}\n.realm-btn.on .sub{color:var(--primary);opacity:.85;}\n.stack{display:flex;flex-direction:column;gap:6px;}\n.tier{padding:8px 10px;border-radius:9px;border:1px solid var(--border);background:var(--card);border-left:4px solid var(--primary);}\n.tier.mid{border-left-color:var(--warning);}\n.tier.core{border-left-color:var(--error);background:color-mix(in srgb,var(--error) 5%,var(--card));}\n.tier-head{display:flex;justify-content:space-between;align-items:center;gap:6px;flex-wrap:wrap;margin-bottom:3px;}\n.tier-tag{font-size:11px;font-weight:750;}\n.tier.top .tier-tag{color:var(--primary);}\n.tier.mid .tier-tag{color:var(--warning);}\n.tier.core .tier-tag{color:var(--error);}\n.tier-en{font-size:10px;color:var(--muted-foreground);font-weight:600;}\n.tier-body{font-size:12px;line-height:1.5;color:var(--foreground);}\n.tier-sub{margin-top:4px;padding-top:4px;border-top:1px dashed var(--border);font-size:11px;line-height:1.45;color:var(--muted-foreground);}\n.same-phrase{padding:6px 9px;border-radius:8px;background:var(--secondary);border:1px solid var(--border);font-size:11px;line-height:1.45;color:var(--foreground);}\n.same-phrase strong{color:var(--primary);}\n.ev-row{display:grid;grid-template-columns:1fr 1fr;gap:6px;}\n.ev-btn{min-height:36px;padding:6px 9px;border-radius:9px;border:1px solid var(--border);background:var(--card);color:var(--foreground);font-size:11.5px;font-weight:650;cursor:pointer;line-height:1.35;transition:all .15s;}\n.ev-btn.on.pos{background:color-mix(in srgb,var(--success) 14%,var(--card));border-color:var(--success);color:var(--success);}\n.ev-btn.on.neg{background:color-mix(in srgb,var(--error) 13%,var(--card));border-color:var(--error);color:var(--error);}\n.filter-box{padding:9px 11px;border-radius:10px;border:1px solid var(--border);background:var(--secondary);display:flex;flex-direction:column;gap:6px;}\n.filter-top{display:flex;justify-content:space-between;align-items:center;gap:8px;flex-wrap:wrap;}\n.filter-title{font-size:11.5px;font-weight:750;color:var(--foreground);}\n.status-pill{display:inline-block;padding:2px 8px;border-radius:999px;font-size:10.5px;font-weight:700;}\n.status-pill.deflect{background:color-mix(in srgb,var(--warning) 18%,transparent);color:var(--warning);border:1px solid color-mix(in srgb,var(--warning) 45%,transparent);}\n.status-pill.amplify{background:color-mix(in srgb,var(--error) 16%,transparent);color:var(--error);border:1px solid color-mix(in srgb,var(--error) 45%,transparent);}\n.filter-grid{display:grid;grid-template-columns:1fr 1fr;gap:7px;}\n.f-cell{padding:7px 9px;border-radius:8px;background:var(--card);border:1px solid var(--border);}\n.f-k{font-size:10px;font-weight:700;color:var(--muted-foreground);margin-bottom:2px;}\n.f-v{font-size:11.5px;line-height:1.48;color:var(--foreground);}\n.note{margin:0;font-size:10.5px;line-height:1.45;color:var(--muted-foreground);}\n@media (max-width:440px){.realm-row,.ev-row,.filter-grid{grid-template-columns:1fr;}}\n",
+      "html": "\n<div class=\"cbt-exp\">\n  <div class=\"sec-label\">第一步：切换三类负性核心信念（Judith S. Beck, 2020）</div>\n  <div class=\"realm-row\" id=\"realmRow\" role=\"group\" aria-label=\"选择核心信念类别\">\n    <button type=\"button\" data-r=\"helpless\" class=\"realm-btn on\">① 无助感<span class=\"sub\">Helplessness</span></button>\n    <button type=\"button\" data-r=\"unlovable\" class=\"realm-btn\">② 不可爱<span class=\"sub\">Unlovability</span></button>\n    <button type=\"button\" data-r=\"worthless\" class=\"realm-btn\">③ 无价值<span class=\"sub\">Worthlessness</span></button>\n  </div>\n\n  <div class=\"stack\">\n    <div class=\"tier core\">\n      <div class=\"tier-head\">\n        <span class=\"tier-tag\">底层 · 核心信念 / 图式</span>\n        <span class=\"tier-en\">Core Belief (Schema)</span>\n      </div>\n      <div class=\"tier-body\" id=\"coreText\"></div>\n    </div>\n    <div class=\"tier mid\">\n      <div class=\"tier-head\">\n        <span class=\"tier-tag\">中层 · 规则与条件假设 → 代偿策略</span>\n        <span class=\"tier-en\">Intermediate Beliefs &amp; Coping</span>\n      </div>\n      <div class=\"tier-body\" id=\"midRule\"></div>\n      <div class=\"tier-sub\" id=\"midStrategy\"></div>\n    </div>\n    <div class=\"tier top\">\n      <div class=\"tier-head\">\n        <span class=\"tier-tag\">表层 · 情境自动思维</span>\n        <span class=\"tier-en\">Surface Automatic Thought</span>\n      </div>\n      <div class=\"tier-body\" id=\"topThought\"></div>\n    </div>\n  </div>\n\n  <div class=\"same-phrase\" id=\"samePhrase\"></div>\n\n  <div class=\"sec-label\">第二步：给激活后的「图式滤镜」输入新证据，看它如何加工</div>\n  <div class=\"ev-row\" id=\"evRow\" role=\"group\" aria-label=\"切换输入证据\">\n    <button type=\"button\" data-e=\"pos\" class=\"ev-btn on pos\">+ 输入新证据：朋友/同事夸赞你做得很好</button>\n    <button type=\"button\" data-e=\"neg\" class=\"ev-btn neg\">− 输入新证据：出现一个小失误</button>\n  </div>\n\n  <div class=\"filter-box\">\n    <div class=\"filter-top\">\n      <span class=\"filter-title\" id=\"filterTitle\"></span>\n      <span class=\"status-pill\" id=\"statusPill\"></span>\n    </div>\n    <div class=\"filter-grid\">\n      <div class=\"f-cell\">\n        <div class=\"f-k\">客观发生的事件</div>\n        <div class=\"f-v\" id=\"rawEvent\"></div>\n      </div>\n      <div class=\"f-cell\">\n        <div class=\"f-k\">经图式滤镜改写后的归档结论</div>\n        <div class=\"f-v\" id=\"filteredOut\"></div>\n      </div>\n    </div>\n  </div>\n\n  <p class=\"note\">教学演示说明：三层信念结构、三类负性核心信念及选择性信息过滤机制依据 Judith S. Beck (2020) 与 Aaron T. Beck (1964)；具体对白与情境为教学示意，不构成临床评估或诊断。</p>\n</div>\n",
+      "js": "\nconst REALMS = {\n  helpless: {\n    core: '「我无能、软弱，早晚会搞砸（I am incompetent, weak, or a failure）。」',\n    rule: '规则：「我必须比所有人都更拼命」｜ 条件假设：「如果我做到滴水不漏，别人就不会发现我的短板；一旦失手，我就会彻底露馅。」',\n    strategy: '常见代偿策略：过度准备、事事追求完美、不敢委派任务（短期压住焦虑，长期耗干精力并强化“普通努力不安全”的恐惧）。',\n    thought: '遇到设计评审或群里打错字时闪念：「完蛋了，大家肯定一眼看出来我根本胜任不了这份工作。」',\n    same: '同一句表层话「我不够好」在此处的真实含义：<strong>「我能力不够格，撑不住场面、干不成事。」</strong>',\n    ev: {\n      pos: {\n        title: '图式滤镜处理【正向夸赞】',\n        badge: '被缩小 / 曲解拒收',\n        cls: 'deflect',\n        raw: '同事/主管认真夸赞：「这份方案结构非常清楚，你做得真不错。」',\n        out: '「老板只是出于礼貌客气一下，或者正好这次任务简单罢了——不算真本事。」→ 正向反证被挡在档案柜外，旧信念毫发无伤。'\n      },\n      neg: {\n        title: '图式滤镜处理【微小失误】',\n        badge: '直通归档并放大',\n        cls: 'amplify',\n        raw: '在团队群聊发消息时不小心打错了一个无伤大雅的字。',\n        out: '「果然被看穿了！连这么小的事都做不对，证明我本质上就是个不称职的人。」→ 瞬间塞进敞开的负性文件夹，羞耻感全面引爆。'\n      }\n    }\n  },\n  unlovable: {\n    core: '「我有缺陷、不招人喜欢，注定会被拒绝或抛弃（I am defective or bound to be rejected）。」',\n    rule: '规则：「绝对不能给别人添麻烦或显露真实弱点」｜ 条件假设：「如果我处处讨好顺从，大家才会留下我；一旦让人不满，他们就会离开。」',\n    strategy: '常见代偿策略：过度讨好、压抑真实需求、刻意保持安全距离以避免被真正看清后遭到拒绝。',\n    thought: '消息发出后对方几小时没回时闪念：「他肯定烦我了，只要别人了解真实的我，迟早都会疏远我。」',\n    same: '同一句表层话「我不够好」在此处的真实含义：<strong>「我不够讨人喜欢，没人会真心接纳并留在我身边。」</strong>',\n    ev: {\n      pos: {\n        title: '图式滤镜处理【正向夸赞】',\n        badge: '被缩小 / 曲解拒收',\n        cls: 'deflect',\n        raw: '朋友真诚夸奖并主动约你周末一起吃饭：「和你聊天总是很舒服！」',\n        out: '「他只是还没看到我私下糟糕的一面，或者只是随便客套一句，真熟了肯定会嫌弃我。」→ 温情反馈被滤镜折损，关系不安全感不变。'\n      },\n      neg: {\n        title: '图式滤镜处理【微小失误】',\n        badge: '直通归档并放大',\n        cls: 'amplify',\n        raw: '聚会或群聊里说错了一句小玩笑，现场短暂冷场了两秒。',\n        out: '「我就知道！我身上果然有让人反感的毛病，大家现在肯定在心里排斥我了。」→ 微小社交插曲直接坐实“注定被拒”的旧档案。'\n      }\n    }\n  },\n  worthless: {\n    core: '「我在道德上是坏的、不配得到善待或尊重（I am morally bad or undeserving）。」',\n    rule: '规则：「我必须不停弥补过错才能抵消自己的糟糕」｜ 条件假设：「如果我从不自私、永远牺牲自己，或许还能算个好人；一旦出错，就说明我本质恶劣。」',\n    strategy: '常见代偿策略：过度自责道歉、回避接受他人善意或正当回报、习惯性自我惩罚。',\n    thought: '工作稍有疏漏或拒绝他人请求时闪念：「我真是个自私又糟糕的人，根本不配得到大家的信任。」',\n    same: '同一句表层话「我不够好」在此处的真实含义：<strong>「我这个人本质上很差劲，配不上被尊重或拥有好结果。」</strong>',\n    ev: {\n      pos: {\n        title: '图式滤镜处理【正向夸赞】',\n        badge: '被缩小 / 曲解拒收',\n        cls: 'deflect',\n        raw: '伙伴感谢你的帮助并称赞你既靠谱又善良：「多亏有你，大家安心多了。」',\n        out: '「那只是我装出来的，他们要是知道我心里其实有很多自私的念头，绝对不会这么说。」→ 正向认可被扭曲为“我不配”，内疚感仍在。'\n      },\n      neg: {\n        title: '图式滤镜处理【微小失误】',\n        badge: '直通归档并放大',\n        cls: 'amplify',\n        raw: '因为实在太累，忘了一件原本顺手答应帮忙的小事。',\n        out: '「看吧，我果然是个不可救药的坏人，总在辜负别人，活该被责怪。」→ 普通疏忽被直接升格为道德审判，立刻归档强化无价值感。'\n      }\n    }\n  }\n};\n\nlet curRealm = 'helpless';\nlet curEv = 'pos';\n\nconst realmBtns = document.querySelectorAll('#realmRow button');\nconst evBtns = document.querySelectorAll('#evRow button');\nconst coreText = document.getElementById('coreText');\nconst midRule = document.getElementById('midRule');\nconst midStrategy = document.getElementById('midStrategy');\nconst topThought = document.getElementById('topThought');\nconst samePhrase = document.getElementById('samePhrase');\nconst filterTitle = document.getElementById('filterTitle');\nconst statusPill = document.getElementById('statusPill');\nconst rawEvent = document.getElementById('rawEvent');\nconst filteredOut = document.getElementById('filteredOut');\n\nfunction render() {\n  realmBtns.forEach(b => b.classList.toggle('on', b.dataset.r === curRealm));\n  evBtns.forEach(b => b.classList.toggle('on', b.dataset.e === curEv));\n  const r = REALMS[curRealm];\n  const e = r.ev[curEv];\n  coreText.textContent = r.core;\n  midRule.textContent = r.rule;\n  midStrategy.textContent = r.strategy;\n  topThought.textContent = r.thought;\n  samePhrase.innerHTML = r.same;\n  filterTitle.textContent = e.title;\n  statusPill.textContent = e.badge;\n  statusPill.className = 'status-pill ' + e.cls;\n  rawEvent.textContent = e.raw;\n  filteredOut.textContent = e.out;\n}\n\nrealmBtns.forEach(b => b.addEventListener('click', () => { curRealm = b.dataset.r; render(); }));\nevBtns.forEach(b => b.addEventListener('click', () => { curEv = b.dataset.e; render(); }));\n\nrender();\n"
+    },
+    {
+      "id": "cbt-003-three-tier-pyramid",
+      "title": "CBT 认知三层结构与图式选择性过滤示意",
+      "kind": "svg",
+      "badge": "层级架构",
+      "anchorPara": "P2",
+      "summary": "左侧自浅入深呈现贝克认知三层架构（自动思维 → 中间信念与代偿策略 → 核心信念/图式及三大负性类别）；右侧展示激活后的图式滤镜如何挡回正向夸赞、却让负性小失误直通归档。",
+      "svg": "<svg viewBox=\"0 0 560 355\" xmlns=\"http://www.w3.org/2000/svg\" font-family=\"-apple-system,BlinkMacSystemFont,'PingFang SC',sans-serif\">\n  <defs>\n    <marker id=\"arr-up\" viewBox=\"0 0 10 10\" refX=\"8\" refY=\"5\" markerWidth=\"6\" markerHeight=\"6\" orient=\"auto\">\n      <path d=\"M 0 1 L 10 5 L 0 9 z\" fill=\"var(--primary)\"/>\n    </marker>\n    <marker id=\"arr-err\" viewBox=\"0 0 10 10\" refX=\"8\" refY=\"5\" markerWidth=\"6\" markerHeight=\"6\" orient=\"auto\">\n      <path d=\"M 0 1 L 10 5 L 0 9 z\" fill=\"var(--error)\"/>\n    </marker>\n    <marker id=\"arr-warn\" viewBox=\"0 0 10 10\" refX=\"8\" refY=\"5\" markerWidth=\"6\" markerHeight=\"6\" orient=\"auto\">\n      <path d=\"M 0 1 L 10 5 L 0 9 z\" fill=\"var(--warning)\"/>\n    </marker>\n  </defs>\n\n  <!-- Section Titles -->\n  <text x=\"14\" y=\"20\" font-size=\"11.5\" font-weight=\"700\" fill=\"var(--muted-foreground)\">一、CBT 认知三层结构（浅 → 深）</text>\n  <text x=\"362\" y=\"20\" font-size=\"11.5\" font-weight=\"700\" fill=\"var(--muted-foreground)\">二、激活后的图式滤镜</text>\n\n  <!-- Layer 1: Surface Automatic Thoughts -->\n  <rect x=\"38\" y=\"30\" width=\"280\" height=\"70\" rx=\"9\" fill=\"var(--card)\" stroke=\"var(--primary)\" stroke-opacity=\"0.6\"/>\n  <rect x=\"38\" y=\"30\" width=\"280\" height=\"23\" rx=\"9\" fill=\"var(--primary)\" fill-opacity=\"0.14\"/>\n  <text x=\"178\" y=\"45.5\" text-anchor=\"middle\" font-size=\"11.2\" font-weight=\"700\" fill=\"var(--primary)\">表层 · 自动思维 (Automatic Thoughts)</text>\n  <text x=\"178\" y=\"67\" text-anchor=\"middle\" font-size=\"10.2\" fill=\"var(--foreground)\">具体情境中瞬间闪现的想法或心理画面</text>\n  <text x=\"178\" y=\"85\" text-anchor=\"middle\" font-size=\"9.8\" fill=\"var(--muted-foreground)\">例：群里打错字 →「大家肯定觉得我极不专业」</text>\n\n  <!-- Upward arrow Layer 2 -> Layer 1 -->\n  <line x1=\"178\" y1=\"116\" x2=\"178\" y2=\"103\" stroke=\"var(--primary)\" stroke-width=\"1.5\" marker-end=\"url(#arr-up)\"/>\n  <text x=\"186\" y=\"113\" font-size=\"9.2\" font-weight=\"600\" fill=\"var(--muted-foreground)\">触发闪念</text>\n\n  <!-- Layer 2: Intermediate Beliefs -->\n  <rect x=\"24\" y=\"118\" width=\"308\" height=\"86\" rx=\"9\" fill=\"var(--card)\" stroke=\"var(--warning)\" stroke-opacity=\"0.6\"/>\n  <rect x=\"24\" y=\"118\" width=\"308\" height=\"23\" rx=\"9\" fill=\"var(--warning)\" fill-opacity=\"0.14\"/>\n  <text x=\"178\" y=\"133.5\" text-anchor=\"middle\" font-size=\"11.2\" font-weight=\"700\" fill=\"var(--warning)\">中层 · 中间信念 (Intermediate Beliefs)</text>\n  <text x=\"34\" y=\"154\" font-size=\"10\" fill=\"var(--foreground)\">• 态度：「犯错太可怕了」  • 规则：「必须比别人更拼」</text>\n  <text x=\"34\" y=\"172\" font-size=\"10\" fill=\"var(--foreground)\">• 条件假设：「滴水不漏才安全；一旦失误就会露馅」</text>\n  <text x=\"34\" y=\"191\" font-size=\"9.8\" fill=\"var(--muted-foreground)\">→ 代偿策略：过度准备、完美主义、回避委派（耗能）</text>\n\n  <!-- Upward arrow Layer 3 -> Layer 2 -->\n  <line x1=\"178\" y1=\"220\" x2=\"178\" y2=\"207\" stroke=\"var(--primary)\" stroke-width=\"1.5\" marker-end=\"url(#arr-up)\"/>\n  <text x=\"186\" y=\"217\" font-size=\"9.2\" font-weight=\"600\" fill=\"var(--muted-foreground)\">塑造规则</text>\n\n  <!-- Layer 3: Core Beliefs / Schemas -->\n  <rect x=\"12\" y=\"222\" width=\"332\" height=\"86\" rx=\"9\" fill=\"var(--card)\" stroke=\"var(--error)\" stroke-opacity=\"0.65\"/>\n  <rect x=\"12\" y=\"222\" width=\"332\" height=\"23\" rx=\"9\" fill=\"var(--error)\" fill-opacity=\"0.13\"/>\n  <text x=\"178\" y=\"237.5\" text-anchor=\"middle\" font-size=\"11.2\" font-weight=\"700\" fill=\"var(--error)\">底层 · 核心信念 / 图式 (Core Beliefs / Schemas)</text>\n  <text x=\"178\" y=\"256\" text-anchor=\"middle\" font-size=\"9.6\" fill=\"var(--muted-foreground)\">全局性、僵化、无条件的底层定论（Judith S. Beck 2020 三类）</text>\n\n  <!-- Three negative core belief pills -->\n  <rect x=\"20\" y=\"264\" width=\"99\" height=\"36\" rx=\"6\" fill=\"var(--error)\" fill-opacity=\"0.09\" stroke=\"var(--error)\" stroke-opacity=\"0.4\"/>\n  <text x=\"69.5\" y=\"279\" text-anchor=\"middle\" font-size=\"10.2\" font-weight=\"700\" fill=\"var(--error)\">无助感</text>\n  <text x=\"69.5\" y=\"293\" text-anchor=\"middle\" font-size=\"9\" fill=\"var(--foreground)\">无能 · 软弱 · 失败</text>\n\n  <rect x=\"128.5\" y=\"264\" width=\"99\" height=\"36\" rx=\"6\" fill=\"var(--error)\" fill-opacity=\"0.09\" stroke=\"var(--error)\" stroke-opacity=\"0.4\"/>\n  <text x=\"178\" y=\"279\" text-anchor=\"middle\" font-size=\"10.2\" font-weight=\"700\" fill=\"var(--error)\">不可爱</text>\n  <text x=\"178\" y=\"293\" text-anchor=\"middle\" font-size=\"9\" fill=\"var(--foreground)\">有缺陷 · 会被拒</text>\n\n  <rect x=\"237\" y=\"264\" width=\"99\" height=\"36\" rx=\"6\" fill=\"var(--error)\" fill-opacity=\"0.09\" stroke=\"var(--error)\" stroke-opacity=\"0.4\"/>\n  <text x=\"286.5\" y=\"279\" text-anchor=\"middle\" font-size=\"10.2\" font-weight=\"700\" fill=\"var(--error)\">无价值</text>\n  <text x=\"286.5\" y=\"293\" text-anchor=\"middle\" font-size=\"9\" fill=\"var(--foreground)\">道德差 · 不配得</text>\n\n  <!-- Link from Core Beliefs to Schema Filter Panel -->\n  <line x1=\"344\" y1=\"265\" x2=\"358\" y2=\"265\" stroke=\"var(--error)\" stroke-width=\"1.4\" stroke-dasharray=\"3 2\"/>\n\n  <!-- Right Panel: Schema Information-Processing Filter -->\n  <rect x=\"358\" y=\"30\" width=\"190\" height=\"278\" rx=\"10\" fill=\"var(--card)\" stroke=\"var(--border)\"/>\n\n  <!-- Incoming Positive Evidence -->\n  <rect x=\"368\" y=\"40\" width=\"82\" height=\"46\" rx=\"7\" fill=\"var(--success)\" fill-opacity=\"0.12\" stroke=\"var(--success)\" stroke-opacity=\"0.55\"/>\n  <text x=\"409\" y=\"58\" text-anchor=\"middle\" font-size=\"10.2\" font-weight=\"700\" fill=\"var(--success)\">+ 正向夸赞</text>\n  <text x=\"409\" y=\"74\" text-anchor=\"middle\" font-size=\"9.2\" fill=\"var(--foreground)\">「报告很扎实」</text>\n\n  <!-- Incoming Negative Evidence -->\n  <rect x=\"456\" y=\"40\" width=\"82\" height=\"46\" rx=\"7\" fill=\"var(--error)\" fill-opacity=\"0.11\" stroke=\"var(--error)\" stroke-opacity=\"0.55\"/>\n  <text x=\"497\" y=\"58\" text-anchor=\"middle\" font-size=\"10.2\" font-weight=\"700\" fill=\"var(--error)\">− 微小失误</text>\n  <text x=\"497\" y=\"74\" text-anchor=\"middle\" font-size=\"9.2\" fill=\"var(--foreground)\">「群里打错字」</text>\n\n  <!-- Arrows into Filter -->\n  <line x1=\"409\" y1=\"86\" x2=\"409\" y2=\"110\" stroke=\"var(--warning)\" stroke-width=\"1.5\" stroke-dasharray=\"3 2\" marker-end=\"url(#arr-warn)\"/>\n  <line x1=\"497\" y1=\"86\" x2=\"497\" y2=\"110\" stroke=\"var(--error)\" stroke-width=\"1.6\" marker-end=\"url(#arr-err)\"/>\n\n  <!-- Filter Bar -->\n  <rect x=\"368\" y=\"114\" width=\"170\" height=\"38\" rx=\"8\" fill=\"var(--secondary)\" stroke=\"var(--primary)\" stroke-dasharray=\"4 3\"/>\n  <text x=\"453\" y=\"130\" text-anchor=\"middle\" font-size=\"10.6\" font-weight=\"700\" fill=\"var(--primary)\">图式选择性滤镜</text>\n  <text x=\"453\" y=\"144\" text-anchor=\"middle\" font-size=\"9.2\" fill=\"var(--muted-foreground)\">信息加工筛网 (Beck 1964)</text>\n\n  <!-- Diverging outputs below filter -->\n  <line x1=\"409\" y1=\"152\" x2=\"409\" y2=\"171\" stroke=\"var(--warning)\" stroke-width=\"1.5\" stroke-dasharray=\"3 2\" marker-end=\"url(#arr-warn)\"/>\n  <line x1=\"497\" y1=\"152\" x2=\"497\" y2=\"171\" stroke=\"var(--error)\" stroke-width=\"1.6\" marker-end=\"url(#arr-err)\"/>\n\n  <!-- Deflected Positive Box -->\n  <rect x=\"368\" y=\"174\" width=\"82\" height=\"64\" rx=\"7\" fill=\"var(--warning)\" fill-opacity=\"0.12\" stroke=\"var(--warning)\" stroke-opacity=\"0.55\"/>\n  <text x=\"409\" y=\"191\" text-anchor=\"middle\" font-size=\"10\" font-weight=\"700\" fill=\"var(--warning)\">被缩小 / 曲解</text>\n  <text x=\"409\" y=\"207\" text-anchor=\"middle\" font-size=\"9.2\" fill=\"var(--foreground)\">「只是客套话」</text>\n  <text x=\"409\" y=\"223\" text-anchor=\"middle\" font-size=\"9\" fill=\"var(--muted-foreground)\">挡在档案柜外</text>\n\n  <!-- Accepted Negative Box -->\n  <rect x=\"456\" y=\"174\" width=\"82\" height=\"64\" rx=\"7\" fill=\"var(--error)\" fill-opacity=\"0.12\" stroke=\"var(--error)\" stroke-opacity=\"0.55\"/>\n  <text x=\"497\" y=\"191\" text-anchor=\"middle\" font-size=\"10\" font-weight=\"700\" fill=\"var(--error)\">直通放行</text>\n  <text x=\"497\" y=\"207\" text-anchor=\"middle\" font-size=\"9.2\" fill=\"var(--foreground)\">「果然被看穿」</text>\n  <text x=\"497\" y=\"223\" text-anchor=\"middle\" font-size=\"9\" fill=\"var(--muted-foreground)\">迅速进入归档</text>\n\n  <!-- Arrow into Selective Filing Cabinet -->\n  <line x1=\"497\" y1=\"238\" x2=\"497\" y2=\"252\" stroke=\"var(--error)\" stroke-width=\"1.6\" marker-end=\"url(#arr-err)\"/>\n\n  <!-- Selective Filing Cabinet -->\n  <rect x=\"368\" y=\"255\" width=\"170\" height=\"43\" rx=\"8\" fill=\"var(--error)\" fill-opacity=\"0.13\" stroke=\"var(--error)\" stroke-opacity=\"0.6\"/>\n  <text x=\"453\" y=\"273\" text-anchor=\"middle\" font-size=\"10.4\" font-weight=\"700\" fill=\"var(--error)\">选择性档案柜（旧信念固化）</text>\n  <text x=\"453\" y=\"289\" text-anchor=\"middle\" font-size=\"9.4\" fill=\"var(--foreground)\">单靠旁人夸赞很难一夜消融</text>\n\n  <!-- Bottom Scientific Boundary Banner -->\n  <rect x=\"12\" y=\"316\" width=\"536\" height=\"32\" rx=\"8\" fill=\"var(--secondary)\" stroke=\"var(--border)\"/>\n  <text x=\"280\" y=\"336\" text-anchor=\"middle\" font-size=\"10.4\" font-weight=\"700\" fill=\"var(--foreground)\">科学边界：多数人同时拥有平衡的适应性信念；潜伏负性图式多在高压、疲惫或丧失时才被激活</text>\n</svg>"
+    }
+  ],
+  "queued": true,
+  "answers": {},
+  "notes": [],
+  "addedAt": "2026-12-23T20:46:45.833313+08:00"
+}
